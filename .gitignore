@@ -1,0 +1,25 @@
+# installed packages and environments (reinstall with `npm install` / the pipeline's requirements)
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# build output: `npm run build` in pyq-app makes dist/ again
+pyq-app/dist/
+
+# scratch work: screenshots, test output, page renders, zoomed crops and backups
+pyq-app/pipeline/work/tmp/
+pyq-app/pipeline/work/zoom/
+pyq-app/pipeline/work/pages/
+pyq-app/pipeline/work/backup-*/
+pyq-app/smoke-shots/
+smoke-shots/
+*.log
+
+# local tool and editor files
+.claude/settings.local.json
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*

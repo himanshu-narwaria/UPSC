@@ -1,0 +1,293 @@
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { Stat } from '../components/Bars'
+import { MockAnalysis } from '../components/Insights'
+import { Confetti, Ring } from '../components/Visuals'
+import { useBank } from '../lib/bank'
+import { CSAT_QUALIFYING, fmtMarks, isScorable, judge, scoreMock, type ScoreBucket } from '../lib/scoring'
+import { okToReplace, startSession, type Session } from '../lib/session'
+import { CONFIDENCE_LABEL, pct } from '../lib/stats'
+import { useProgress } from '../lib/store'
+import { freshScore } from '../lib/seen'
+import { mockPaper, mockQuestions, mockTitle, sectionMark } from '../lib/sections'
+import { usePractice } from '../lib/usePractice'
+import type { Question } from '../types'
+import { passMark } from './Mocks'
+
+function minutes(ms: number): string {
+  const m = Math.round(ms / 60000)
+  return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`
+}
+
+function Row({ label, b }: { label: string; b: ScoreBucket }) {
+  const attempted = b.correct + b.wrong
+  return (
+    <tr>
+      <th scope="row">{label}</th>
+      <td>{b.correct}</td>
+      <td>{b.wrong}</td>
+      <td className="narrow-hide">{b.blank}</td>
+      <td className="narrow-hide">{attempted ? pct(b.correct / attempted) : '–'}</td>
+      <td className="num-strong">
+        {fmtMarks(b.score)} <span className="muted">/ {fmtMarks(b.max)}</span>
+      </td>
+    </tr>
+  )
+}
+
+export default function MockResult() {
+  const { id = '' } = useParams()
+  const bank = useBank()
+  const progress = useProgress()
+  const navigate = useNavigate()
+  const practise = usePractice()
+  const mock = progress.mocks.find((m) => m.id === id)
+  if (!mock) return <Navigate to="/mock" replace />
+  if (!mock.submittedAt) return <Navigate to={'/mock/' + id} replace />
+
+  const questions = mockQuestions(bank, mock)
+  const isTest = !!mock.section
+  const info = isTest ? undefined : bank.paperByKey.get(mock.paperKey)
+  const paper = mockPaper(bank, mock)
+  const s = scoreMock(questions, mock.answers, mock.confidence)
+  const shaky = questions.filter((q) => q.answerStatus === 'unverified' || q.answerStatus === 'single-source').length
+  const provisional = questions.some((q) => q.answerStatus === 'provisional')
+
+  const review = (list: Question[], title: string) => {
+    if (!list.length) return
+    const answered: Session['answered'] = {}
+    for (const q of list) {
+      const marks = mock.marks?.[q.id]
+      // statements judged in the mock show in review even when the question was left blank
+      if (mock.answers[q.id] || marks) {
+        answered[q.id] = { choice: mock.answers[q.id] ?? null, confidence: mock.confidence[q.id] ?? null, ...(marks ? { marks } : {}) }
+      }
+    }
+    if (!okToReplace()) return
+    startSession({ kind: 'review', title, ids: list.map((q) => q.id), answered, back: `/mock/${id}/result` })
+    navigate('/practice')
+  }
+  const wrong = questions.filter((q) => judge(q, mock.answers[q.id]) === false)
+  const blank = questions.filter((q) => !mock.answers[q.id] && isScorable(q))
+  const name = mockTitle(bank, mock)
+  const mark = isTest ? sectionMark(paper, s.max) : info ? passMark(info) : null
+  // the questions to work on straight away: wrong ones, and right ones that were only guesses
+  const toFix = questions.filter(
+    (q) => judge(q, mock.answers[q.id]) === false || (judge(q, mock.answers[q.id]) === true && mock.confidence[q.id] === 'guess'),
+  )
+  const cleared = mark !== null && s.score >= mark
+  const fresh = freshScore(questions, progress, mock)
+  const seenShare = fresh.total ? fresh.seen / fresh.total : 0
+  // with a fifth or more of the paper already practised, the raw score mostly measures memory
+  const overstated = seenShare >= 0.2
+  const confRows = (['sure', 'fair', 'guess', 'unmarked'] as const).filter((l) => s.byConfidence[l].counted > 0)
+
+  return (
+    <div className="page">
+      <p className="eyebrow">
+        <Link to="/mock">Mocks</Link> · {name} · {new Date(mock.submittedAt).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}
+      </p>
+      <section className={'card result-hero' + (cleared ? ' is-cleared' : '')}>
+        {cleared && <Confetti />}
+        <Ring value={Math.max(0, s.score) / Math.max(s.max, 1)} size={148} stroke={13} label="Score out of 200" className={cleared ? 'is-done' : ''}>
+          <strong className="hero-number">{fmtMarks(s.score)}</strong>
+          <small>of {fmtMarks(s.max)}</small>
+        </Ring>
+        <div className="result-hero-main">
+          <h1>
+            {mark === null
+              ? 'Paper submitted'
+              : cleared
+                ? overstated
+                  ? `Above the mark, but you had seen ${Math.round(seenShare * 100)}% of this paper`
+                  : paper === 'csat'
+                    ? isTest
+                      ? 'At the qualifying share'
+                      : 'Qualified'
+                    : isTest
+                      ? 'At the cut-off rate'
+                      : 'You would have cleared it'
+                : paper === 'csat'
+                  ? isTest
+                    ? 'Below the qualifying share this time'
+                    : 'Not qualified this time'
+                  : isTest
+                    ? 'Below the cut-off rate this time'
+                    : 'Short of the cut-off this time'}
+          </h1>
+          {mark !== null ? (
+            <>
+              <p>
+                {isTest
+                  ? paper === 'csat'
+                    ? `CSAT needs a third of the marks (${CSAT_QUALIFYING} of 200); here that is ${fmtMarks(mark)} of ${fmtMarks(s.max)}.`
+                    : `Recent GS cut-offs averaged ${Math.round((mark / Math.max(s.max, 1)) * 200)} of 200; here that is ${fmtMarks(mark)} of ${fmtMarks(s.max)}.`
+                  : paper === 'csat'
+                    ? `CSAT needs ${CSAT_QUALIFYING} marks.`
+                    : `The General-category cut-off in ${info?.year} was ${fmtMarks(mark)}.`}{' '}
+                You are{' '}
+                <strong>
+                  {fmtMarks(Math.abs(s.score - mark))} {s.score >= mark ? 'above' : 'below'}
+                </strong>{' '}
+                it.
+              </p>
+              <div className="cut-bar" role="img" aria-label={`Your score ${fmtMarks(s.score)} against the mark of ${fmtMarks(mark)}, out of ${fmtMarks(s.max)}`}>
+                <i style={{ width: `${Math.max(0, Math.min(100, (s.score / Math.max(s.max, 1)) * 100))}%` }} />
+                <b style={{ left: `${(mark / Math.max(s.max, 1)) * 100}%` }}>
+                  <span>{fmtMarks(mark)}</span>
+                </b>
+              </div>
+              {fresh.seen > 0 && isTest && (
+                <div className={'fresh-note' + (overstated ? ' is-warn' : '')}>
+                  <strong>
+                    {fresh.seen} of these {fresh.total} questions were ones you had practised
+                  </strong>{' '}
+                  (the test takes untried questions first and had run short), so the score flatters you a little.
+                </div>
+              )}
+              {fresh.seen > 0 && !isTest && (
+                <div className={'fresh-note' + (overstated ? ' is-warn' : '')}>
+                  <strong>
+                    You had practised {fresh.seen} of these {fresh.total} questions before this mock.
+                  </strong>{' '}
+                  {fresh.per200 === null
+                    ? 'Every question was one you had seen, so this score measures memory, not readiness.'
+                    : `On the ${fresh.total - fresh.seen} that were new to you, you scored ${fmtMarks(fresh.score)} of ${fmtMarks(fresh.max)}: a rate of ${fmtMarks(fresh.per200)} out of 200, which is ${
+                        fresh.per200 >= mark ? `${fmtMarks(fresh.per200 - mark)} above` : `${fmtMarks(mark - fresh.per200)} below`
+                      } the mark. That is the better guide to the real exam.`}
+                </div>
+              )}
+              {!cleared && s.wrong > 0 && (
+                <p className="muted small">
+                  Wrong answers cost you {fmtMarks((s.wrong * (s.max / Math.max(s.counted, 1))) / 3)} marks. Without them your score
+                  would be {fmtMarks(s.score + (s.wrong * (s.max / Math.max(s.counted, 1))) / 3)}.
+                </p>
+              )}
+            </>
+          ) : (
+            <>
+              <p className="muted">UPSC has not announced the cut-off for this paper yet.</p>
+              {fresh.seen > 0 && (
+                <div className={'fresh-note' + (overstated ? ' is-warn' : '')}>
+                  <strong>
+                    You had practised {fresh.seen} of these {fresh.total} questions before this mock.
+                  </strong>{' '}
+                  {fresh.per200 === null
+                    ? 'Every question was one you had seen, so this score measures memory, not readiness.'
+                    : `On the ${fresh.total - fresh.seen} that were new to you, you scored at a rate of ${fmtMarks(fresh.per200)} out of 200. That is the better guide to the real exam.`}
+                </div>
+              )}
+            </>
+          )}
+        </div>
+      </section>
+
+      <div className="stats">
+        <Stat label="Correct" value={s.correct} sub={`+${fmtMarks(s.correct * (s.max / Math.max(s.counted, 1)))} marks`} />
+        <Stat label="Wrong" value={s.wrong} sub={`−${fmtMarks(s.wrong * (s.max / Math.max(s.counted, 1)) / 3)} marks`} />
+        <Stat label="Left blank" value={s.blank} sub="No marks, no penalty" />
+        <Stat label="Time used" value={minutes(mock.submittedAt - mock.startedAt)} sub={`of ${minutes(mock.durationMs)}`} />
+      </div>
+
+      {(s.dropped > 0 || shaky > 0 || provisional) && (
+        <p className="muted small">
+          {s.dropped > 0 && `${s.dropped} question${s.dropped > 1 ? 's were' : ' was'} dropped by UPSC and not scored. `}
+          {provisional && 'Scored against UPSC’s provisional key; the final key may change a few answers. '}
+          {provisional &&
+            info?.year === 2026 &&
+            'Candidates have challenged up to 27 questions of the 2026 papers before the Central Administrative Tribunal; no ruling had been reported by 21 November 2026. '}
+          {shaky > 0 && `${shaky} answer${shaky > 1 ? 's' : ''} in this paper could not be fully verified, so the score may be off by a little.`}
+        </p>
+      )}
+
+      {/* the "cut-off + 10" target is for full papers; a short test is measured against its scaled mark above */}
+      <MockAnalysis questions={questions} mock={mock} mark={isTest ? null : mark} />
+
+      {toFix.length > 0 && (
+        <section className="card section fix-set">
+          <div>
+            <h2>Fix set</h2>
+            <p className="muted small">
+              The {toFix.length} question{toFix.length === 1 ? '' : 's'} you got wrong or only guessed right, to answer again now with the
+              explanation after each. They are in your revision queue as well.
+            </p>
+          </div>
+          <button className="btn btn-big" onClick={() => practise(toFix, `${name} · fix set`, { kind: 'revision', back: `/mock/${id}/result` })}>
+            Start the fix set
+          </button>
+        </section>
+      )}
+
+      <div className="row gap wrap section">
+        <button className="btn btn-quiet" disabled={!wrong.length} onClick={() => review(wrong, `${name} · wrong answers`)}>
+          Review {wrong.length} wrong
+        </button>
+        <button className="btn btn-quiet" disabled={!blank.length} onClick={() => review(blank, `${name} · left blank`)}>
+          Review {blank.length} blank
+        </button>
+        <button className="btn btn-quiet" onClick={() => review(questions, `${name} · all questions`)}>
+          {isTest ? 'Review the whole test' : 'Review whole paper'}
+        </button>
+      </div>
+
+      <section className="card section">
+        <h2>By subject</h2>
+        <div className="table-wrap">
+          <table className="data">
+            <thead>
+              <tr>
+                <th>Subject</th>
+                <th>Correct</th>
+                <th>Wrong</th>
+                <th className="narrow-hide">Blank</th>
+                <th className="narrow-hide">Accuracy</th>
+                <th>Marks</th>
+              </tr>
+            </thead>
+            <tbody>
+              {bank
+                .subjectsFor(paper)
+                .filter((sub) => s.bySubject[sub.id])
+                .map((sub) => (
+                  <Row key={sub.id} label={sub.name} b={s.bySubject[sub.id]} />
+                ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {confRows.some((l) => l !== 'unmarked') && (
+        <section className="card section">
+          <h2>By how sure you were</h2>
+          <div className="table-wrap">
+            <table className="data">
+              <thead>
+                <tr>
+                  <th>Confidence</th>
+                  <th>Correct</th>
+                  <th>Wrong</th>
+                  <th>Accuracy</th>
+                  <th>Net marks</th>
+                </tr>
+              </thead>
+              <tbody>
+                {confRows.map((l) => {
+                  const b = s.byConfidence[l]
+                  return (
+                    <tr key={l}>
+                      <th scope="row">{l === 'unmarked' ? 'Not marked' : CONFIDENCE_LABEL[l]}</th>
+                      <td>{b.correct}</td>
+                      <td>{b.wrong}</td>
+                      <td>{pct(b.correct / (b.correct + b.wrong))}</td>
+                      <td className="num-strong">{fmtMarks(b.score)}</td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+      <p className="muted small">Wrong answers from this mock are now in your revision queue.</p>
+    </div>
+  )
+}
