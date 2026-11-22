@@ -81,6 +81,11 @@ npm run build      # rebuilds dist/, which is what the two files above open
   and a button to practise them oldest first. Shown on each subject page, on Trends ("Asked again and
   again"), on its own page (Trends → All repeated concepts), and under any answered question that
   belongs to one. Papers kept back for mocks stay out of concept practice.
+- **From the options** (Today → From the options): new practice questions made from the options, statements and
+  pairs UPSC printed in GS Paper 1, added one paper at a time from 2026 backwards. Each is AI-written, answered
+  blind and fact-checked by a second AI (web-checked for anything time-sensitive), and labelled "not a UPSC
+  question", with its sources and the UPSC question it came from. Kept fully apart: its answers live in their own
+  store and never touch UPSC coverage, accuracy, streak, revision or mocks; backups include them.
 - **Questions**: the full bank with filters (paper, year, subject, topic, format, your status) and
   text search. Search ignores formatting and punctuation (CO2 finds CO₂, "ecommerce" finds
   "e-commerce"), looks in passages and explanations too (matches in the question itself come first,
@@ -178,6 +183,12 @@ The source data lives in `data/`, one file per paper:
 - `data/concepts.json`: repeated concepts by theme, made by `pipeline/merge_concepts.py pipeline/work/concepts` from the per-subject
   groupings written to `pipeline/CONCEPTS-SPEC.md` (AI-grouped, then checked: real ids, 2+ years, a
   question in at most 2 concepts). Names in `data/concepts-drop.json` are left out.
+- `data/option-questions/<year>-gs.json`: the accepted "From the options" questions, and `registry.json` (each
+  option or statement used, where UPSC printed it, which questions came from it). Made by the steps in
+  `pipeline/OPTION-QUESTIONS-SPEC.md`: `option_items.py <year>` (source items) → writer agents (drafts) →
+  `option_blind.py <year>` → checker agents (blind answers, verdicts) → `option_accept.py <year>` →
+  `build_options.py --strict`, which writes `public/data/options-bank.js` (separate from `bank.js`). Rejected
+  questions and reasons: `pipeline/work/option-questions/rejected/`.
 - `data/figures/`: figure and passage crops
 
 After editing any of these, rebuild the bank the app loads, then the app:

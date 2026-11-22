@@ -2,13 +2,15 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App'
 import { BankContext, loadBank } from './lib/bank'
+import { loadOptProgress } from './lib/optionStore'
 import { loadProgress } from './lib/store'
 import './styles.css'
 
 const root = createRoot(document.getElementById('root')!)
 root.render(<p className="boot">Loading the question bank…</p>)
 
-Promise.all([loadBank(), loadProgress()])
+// the options progress is small; loading it here means a backup always includes it
+Promise.all([loadBank(), loadProgress(), loadOptProgress()])
   .then(([bank]) => {
     root.render(
       <StrictMode>

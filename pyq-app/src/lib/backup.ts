@@ -1,4 +1,5 @@
 import type { Progress } from '../types'
+import { getOptProgress } from './optionStore'
 import { actions } from './store'
 
 export function downloadJson(name: string, data: unknown) {
@@ -14,7 +15,8 @@ export function downloadJson(name: string, data: unknown) {
 
 /** Save a backup file and remember when, for the reminder. */
 export function exportProgress(progress: Progress) {
-  downloadJson(`prelims-pyq-progress-${new Date().toISOString().slice(0, 10)}.json`, progress)
+  // the "From the options" answers ride along in their own field, so the file stays a normal progress file
+  downloadJson(`prelims-pyq-progress-${new Date().toISOString().slice(0, 10)}.json`, { ...progress, optionPractice: getOptProgress() })
   actions.setSettings({ lastBackup: Date.now() })
 }
 

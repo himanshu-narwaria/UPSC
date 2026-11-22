@@ -6,6 +6,7 @@ import { bankLink } from '../lib/filters'
 import { fmtMarks, MARKS } from '../lib/scoring'
 import { accuracy, BREAK_EVEN, CONFIDENCE_LABEL, confidenceStats, pct, tallyBy } from '../lib/stats'
 import { exportProgress } from '../lib/backup'
+import { cleanOptProgress, optActions, type OptProgress } from '../lib/optionStore'
 import { countNew } from '../lib/progressData'
 import { actions, parseProgress, undoInfo, useProgress, useStorageHealth } from '../lib/store'
 import { dayNumber, dayToDate } from '../lib/srs'
@@ -98,7 +99,7 @@ export default function Me() {
   const practise = usePractice()
   const fileRef = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState('')
-  const [pending, setPending] = useState<{ data: Progress; name: string; dropped: number; fresh: { attempts: number; mocks: number } } | null>(null)
+  const [pending, setPending] = useState<{ data: Progress; options: OptProgress | null; name: string; dropped: number; fresh: { attempts: number; mocks: number } } | null>(null)
   const [undo, setUndo] = useState<Awaited<ReturnType<typeof undoInfo>>>(null)
   const refreshUndo = () => void undoInfo().then(setUndo)
   const health = useStorageHealth()
@@ -163,10 +164,13 @@ export default function Me() {
     if (!file) return
     try {
       const report = { dropped: 0 }
-      const parsed = parseProgress(JSON.parse(await file.text()), report)
+      const raw = JSON.parse(await file.text())
+      const parsed = parseProgress(raw, report)
       if (!parsed) throw new Error('not a progress file')
       const fresh = countNew(progress, parsed)
-      setPending({ data: parsed, name: file.name, dropped: report.dropped, fresh })
+      // "From the options" answers travel in the same file; older backups simply have none
+      const options = raw && typeof raw === 'object' ? cleanOptProgress((raw as { optionPractice?: unknown }).optionPractice) : null
+      setPending({ data: parsed, options, name: file.name, dropped: report.dropped, fresh })
       setMessage('')
     } catch {
       setPending(null)
@@ -179,6 +183,8 @@ export default function Me() {
   const finishImport = async (how: 'merge' | 'replace') => {
     if (!pending) return
     await actions.importProgress(pending.data, how)
+    if (pending.options) await optActions.importFrom(pending.options, how)
+    else await optActions.forgetUndo()
     setMessage(
       how === 'merge'
         ? `Merged: added ${pending.fresh.attempts} answers and ${pending.fresh.mocks} mocks from the file. Nothing here was removed.`
@@ -377,6 +383,7 @@ export default function Me() {
                 const what = undo.kind === 'import' ? `the import at ${when}` : `the reset at ${when}`
                 if (!window.confirm(`Undo ${what}? Your progress goes back exactly to how it was just before it.`)) return
                 const ok = await actions.undoImport()
+                if (ok) await optActions.undoImport()
                 setUndo(null)
                 setMessage(
                   ok
@@ -393,7 +400,8 @@ export default function Me() {
         {pending && (
           <div className="import-choice">
             <p>
-              <strong>{pending.name}</strong> holds {pending.data.attempts.length} answers and {pending.data.mocks.length} mocks.{' '}
+              <strong>{pending.name}</strong> holds {pending.data.attempts.length} answers and {pending.data.mocks.length} mocks
+              {pending.options && pending.options.attempts.length > 0 && `, plus ${pending.options.attempts.length} answers from From the options`}.{' '}
               {pending.fresh.attempts} answers and {pending.fresh.mocks} mocks in it are not on this device yet.
               {pending.dropped > 0 && ` ${pending.dropped} damaged records in the file will be skipped.`}
             </p>
@@ -571,7 +579,7 @@ export default function Me() {
           className="btn btn-danger"
           onClick={() => {
             if (window.confirm('Delete all answers, notes, bookmarks and mock scores on this device? You can undo this from the backup section until you answer anything new.')) {
-              void actions.resetAll().then(() => {
+              void Promise.all([actions.resetAll(), optActions.reset()]).then(() => {
                 refreshUndo()
                 setMessage('All progress deleted. "Undo the reset" above brings it back, until you answer anything new or for a day.')
               })

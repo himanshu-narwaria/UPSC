@@ -12,6 +12,8 @@ import MockResult from './pages/MockResult'
 import MockRun from './pages/MockRun'
 import Mocks from './pages/Mocks'
 import Practice from './pages/Practice'
+import OptionPractice from './pages/OptionPractice'
+import OptionsHome from './pages/OptionsHome'
 import Repeats from './pages/Repeats'
 import Revision from './pages/Revision'
 import Subject from './pages/Subject'
@@ -41,6 +43,8 @@ function screenName(pathname: string, subjectName: (id: string) => string | unde
     '/revision': 'Revise',
     '/trends': 'Trends',
     '/repeats': 'What UPSC repeats',
+    '/options': 'From the options',
+    '/options/practice': 'From the options · practice',
     '/me': 'My numbers',
   }
   return names[pathname] ?? 'Today'
@@ -58,7 +62,8 @@ function Shell() {
     document.title = `${screenName(pathname, (id) => bank.subjectById.get(id)?.name)} · Prelims PYQ`
   }, [pathname, bank])
   // a question on screen gets the whole phone: no tab bar
-  const focused = pathname === '/practice' || pathname === '/drill' || /^\/mock\/[^/]+$/.test(pathname)
+  const focused =
+    pathname === '/practice' || pathname === '/drill' || pathname === '/options/practice' || /^\/mock\/[^/]+$/.test(pathname)
 
   return (
     <div className={'app' + (focused ? ' is-focused' : '')}>
@@ -91,6 +96,8 @@ function Shell() {
           <Route path="/revision" element={<Revision />} />
           <Route path="/trends" element={<Trends />} />
           <Route path="/repeats" element={<Repeats />} />
+          <Route path="/options" element={<OptionsHome />} />
+          <Route path="/options/practice" element={<OptionPractice />} />
           <Route path="/me" element={<Me />} />
           <Route path="*" element={<Home />} />
         </Routes>

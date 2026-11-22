@@ -337,6 +337,15 @@ export default function Home() {
         </Link>
       </div>
 
+      <Link className="options-entry card" to="/options">
+        <span className="options-badge">Not UPSC questions</span>
+        <strong>From the options</strong>
+        <span className="muted small">
+          New practice questions made from the options and statements UPSC printed, newest paper first. Kept apart
+          from your UPSC progress.
+        </span>
+      </Link>
+
       <section className="section-plain">
         <div className="section-head">
           <h2>Subjects</h2>
