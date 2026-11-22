@@ -1,0 +1,13 @@
+# Vercel builds the app from src/ and public/; nothing else is needed to deploy it.
+# Each line is anchored with "/" to this folder: a bare "data" would also drop public/data,
+# where the question bank lives.
+/node_modules
+/dist
+/pipeline
+/data
+/scripts
+/smoke-shots
+/*.bat
+/Open Prelims PYQ.html
+/.env*
+/.vercel
