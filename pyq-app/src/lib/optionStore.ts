@@ -1,6 +1,7 @@
 import { del, get, set } from 'idb-keyval'
 import { useSyncExternalStore } from 'react'
-import type { Choice, Confidence } from '../types'
+import type { Choice, Confidence, Srs, WhyWrong } from '../types'
+import { dayNumber, nextSrs } from './srs'
 
 /**
  * Progress on the "From the options" practice questions. Kept apart from the main progress on purpose:
@@ -16,13 +17,27 @@ export interface OptAttempt {
   correct: boolean | null
   confidence: Confidence | null
   skipped?: boolean
+  /** why the student thinks they missed it, and when they said so */
+  why?: WhyWrong
+  wu?: number
+}
+
+/** What is kept per question besides its answers. The record with the later `u` wins when merging. */
+export interface OptQState {
+  bookmarked?: boolean
+  note?: string
+  /** "I think this question or its answer is wrong" */
+  flag?: { text: string; t: number }
+  /** place on the 1, 3, 7, 21, 60-day revision ladder (same rules as the main app) */
+  srs?: Srs
+  mastered?: boolean
+  u: number
 }
 
 export interface OptProgress {
   version: 1
   attempts: OptAttempt[]
-  /** qid -> { on, u }: the latest change wins when merging */
-  bookmarks: Record<string, { on: boolean; u: number }>
+  q: Record<string, OptQState>
   settings: { recall?: boolean }
   settingsAt?: number
   savedAt?: number
@@ -38,63 +53,89 @@ const KEY = 'pyq-options-v1'
 const UNDO_KEY = 'pyq-options-before-import'
 
 export function emptyOptProgress(): OptProgress {
-  return { version: 1, attempts: [], bookmarks: {}, settings: {} }
+  return { version: 1, attempts: [], q: {}, settings: {} }
 }
 
 const CHOICE = new Set(['a', 'b', 'c', 'd'])
 const CONF = new Set(['sure', 'fair', 'guess'])
+const WHY = new Set(['unknown', 'confused', 'misread', 'overthought', 'slip'])
+const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v)
 
 /** Anything in, a safe OptProgress out (or null when it is not one). Damaged records are dropped. */
 export function cleanOptProgress(data: unknown): OptProgress | null {
-  if (!data || typeof data !== 'object') return null
-  const d = data as Partial<OptProgress>
-  if (!Array.isArray(d.attempts)) return null
+  if (!isObj(data) || !Array.isArray(data.attempts)) return null
   const attempts: OptAttempt[] = []
-  for (const a of d.attempts as Partial<OptAttempt>[]) {
-    if (!a || typeof a.qid !== 'string' || typeof a.t !== 'number') continue
-    const choice = a.choice && CHOICE.has(a.choice) ? a.choice : null
-    const confidence = a.confidence && CONF.has(a.confidence) ? a.confidence : null
-    const correct = typeof a.correct === 'boolean' ? a.correct : null
-    const rec: OptAttempt = { qid: a.qid, t: a.t, choice, correct, confidence }
+  for (const a of data.attempts as unknown[]) {
+    if (!isObj(a) || typeof a.qid !== 'string' || typeof a.t !== 'number') continue
+    const rec: OptAttempt = {
+      qid: a.qid,
+      t: a.t,
+      choice: typeof a.choice === 'string' && CHOICE.has(a.choice) ? (a.choice as Choice) : null,
+      correct: typeof a.correct === 'boolean' ? a.correct : null,
+      confidence: typeof a.confidence === 'string' && CONF.has(a.confidence) ? (a.confidence as Confidence) : null,
+    }
     if (a.skipped) rec.skipped = true
+    if (typeof a.why === 'string' && WHY.has(a.why)) rec.why = a.why as WhyWrong
+    if (typeof a.wu === 'number') rec.wu = a.wu
     attempts.push(rec)
   }
   attempts.sort((x, y) => x.t - y.t)
-  const bookmarks: OptProgress['bookmarks'] = {}
-  if (d.bookmarks && typeof d.bookmarks === 'object') {
-    for (const [k, v] of Object.entries(d.bookmarks)) {
-      if (v && typeof v === 'object' && typeof v.u === 'number') bookmarks[k] = { on: !!v.on, u: v.u }
+
+  const q: OptProgress['q'] = {}
+  if (isObj(data.q)) {
+    for (const [id, raw] of Object.entries(data.q)) {
+      if (!isObj(raw)) continue
+      const s: OptQState = { u: typeof raw.u === 'number' ? raw.u : 0 }
+      if (raw.bookmarked === true) s.bookmarked = true
+      if (typeof raw.note === 'string' && raw.note.trim()) s.note = raw.note
+      if (isObj(raw.flag) && typeof raw.flag.text === 'string' && typeof raw.flag.t === 'number') {
+        s.flag = { text: raw.flag.text, t: raw.flag.t }
+      }
+      if (isObj(raw.srs) && typeof raw.srs.box === 'number' && typeof raw.srs.due === 'number') {
+        s.srs = { box: raw.srs.box, due: raw.srs.due }
+        if (raw.srs.hot === true) s.srs.hot = true
+      }
+      if (raw.mastered === true) s.mastered = true
+      q[id] = s
     }
   }
-  const settings = d.settings && typeof d.settings === 'object' ? { recall: !!d.settings.recall } : {}
+  // the first version kept bookmarks in their own map
+  if (isObj(data.bookmarks)) {
+    for (const [id, raw] of Object.entries(data.bookmarks)) {
+      if (!isObj(raw) || typeof raw.u !== 'number' || (q[id] && q[id].u >= raw.u)) continue
+      q[id] = { ...q[id], u: raw.u }
+      if (raw.on) q[id].bookmarked = true
+      else delete q[id].bookmarked
+    }
+  }
+  const settings: OptProgress['settings'] = isObj(data.settings) && typeof data.settings.recall === 'boolean' ? { recall: data.settings.recall } : {}
   return {
     version: 1,
     attempts,
-    bookmarks,
+    q,
     settings,
-    settingsAt: typeof d.settingsAt === 'number' ? d.settingsAt : undefined,
-    savedAt: typeof d.savedAt === 'number' ? d.savedAt : undefined,
+    settingsAt: typeof data.settingsAt === 'number' ? data.settingsAt : undefined,
+    savedAt: typeof data.savedAt === 'number' ? data.savedAt : undefined,
   }
 }
 
-/** Everything on both sides kept: attempts joined (one per question and moment), latest bookmark and settings win. */
+/** Everything on both sides kept: attempts joined (one per question and moment), the later per-question record and settings win. */
 export function mergeOptProgress(a: OptProgress, b: OptProgress): OptProgress {
-  const seen = new Set<string>()
-  const attempts: OptAttempt[] = []
+  const byKey = new Map<string, OptAttempt>()
   for (const x of [...a.attempts, ...b.attempts]) {
     const k = `${x.qid}|${x.t}`
-    if (seen.has(k)) continue
-    seen.add(k)
-    attempts.push(x)
+    const prev = byKey.get(k)
+    // the same answer on both sides: keep the copy with the later "why" tag
+    if (!prev || (x.wu ?? 0) > (prev.wu ?? 0)) byKey.set(k, x)
   }
-  attempts.sort((x, y) => x.t - y.t)
-  const bookmarks = { ...a.bookmarks }
-  for (const [k, v] of Object.entries(b.bookmarks)) if (!bookmarks[k] || bookmarks[k].u < v.u) bookmarks[k] = v
+  const attempts = [...byKey.values()].sort((x, y) => x.t - y.t)
+  const q = { ...a.q }
+  for (const [id, s] of Object.entries(b.q)) if (!q[id] || q[id].u < s.u) q[id] = s
   const bNewer = (b.settingsAt ?? 0) > (a.settingsAt ?? 0)
   return {
     version: 1,
     attempts,
-    bookmarks,
+    q,
     settings: bNewer ? b.settings : a.settings,
     settingsAt: Math.max(a.settingsAt ?? 0, b.settingsAt ?? 0) || undefined,
     savedAt: Math.max(a.savedAt ?? 0, b.savedAt ?? 0) || undefined,
@@ -120,6 +161,40 @@ export function summarizeOpt(p: OptProgress): Map<string, OptSummary> {
 }
 let cacheFor: OptAttempt[] | null = null
 let cache = new Map<string, OptSummary>()
+
+function patchQ(q: OptProgress['q'], qid: string, patch: Partial<OptQState>, u: number = Date.now()): OptProgress['q'] {
+  const next: OptQState = { ...q[qid], ...patch, u }
+  for (const k of Object.keys(next) as (keyof OptQState)[]) {
+    if (k !== 'u' && (next[k] === undefined || next[k] === false || next[k] === '')) delete next[k]
+  }
+  // an emptied record stays as { u } so that merging does not bring the old one back
+  return { ...q, [qid]: next }
+}
+
+/** One answer applied: logged, and the question moved along the revision ladder. Pure, so it can be tested. */
+export function applyOptAnswer(
+  p: OptProgress,
+  qid: string,
+  choice: Choice,
+  correct: boolean,
+  confidence: Confidence | null,
+  t: number = Date.now(),
+): OptProgress {
+  const { srs, mastered } = nextSrs(p.q[qid] ?? {}, correct, confidence, dayNumber(t))
+  return {
+    ...p,
+    attempts: [...p.attempts, { qid, t, choice, correct, confidence }],
+    q: patchQ(p.q, qid, { srs, mastered }, t),
+  }
+}
+
+/** Ids due for revision today or earlier; mistakes made while "Sure" first, then the longest overdue. */
+export function dueOptIds(p: OptProgress, today: number = dayNumber()): string[] {
+  return Object.entries(p.q)
+    .filter(([, s]) => s.srs && s.srs.due <= today)
+    .sort((a, b) => Number(!!b[1].srs!.hot) - Number(!!a[1].srs!.hot) || a[1].srs!.due - b[1].srs!.due)
+    .map(([id]) => id)
+}
 
 // ---------------------------------------------------------------- live state
 let state: OptProgress = emptyOptProgress()
@@ -214,13 +289,38 @@ export function useOptProgress(): OptProgress {
 
 export const optActions = {
   answer(qid: string, choice: Choice, correct: boolean, confidence: Confidence | null) {
-    mutate((p) => ({ ...p, attempts: [...p.attempts, { qid, t: Date.now(), choice, correct, confidence }] }))
+    mutate((p) => applyOptAnswer(p, qid, choice, correct, confidence))
   },
   skip(qid: string) {
     mutate((p) => ({ ...p, attempts: [...p.attempts, { qid, t: Date.now(), choice: null, correct: null, confidence: null, skipped: true }] }))
   },
+  /** Tag the latest wrong answer to a question with the reason the student gives. */
+  tagMistake(qid: string, why: WhyWrong | null) {
+    mutate((p) => {
+      let idx = -1
+      for (let i = p.attempts.length - 1; i >= 0; i--) {
+        if (p.attempts[i].qid === qid && p.attempts[i].correct === false) {
+          idx = i
+          break
+        }
+      }
+      if (idx < 0) return p
+      const attempts = [...p.attempts]
+      const a: OptAttempt = { ...attempts[idx], wu: Date.now() }
+      if (why) a.why = why
+      else delete a.why
+      attempts[idx] = a
+      return { ...p, attempts }
+    })
+  },
   toggleBookmark(qid: string) {
-    mutate((p) => ({ ...p, bookmarks: { ...p.bookmarks, [qid]: { on: !p.bookmarks[qid]?.on, u: Date.now() } } }))
+    mutate((p) => ({ ...p, q: patchQ(p.q, qid, { bookmarked: !p.q[qid]?.bookmarked }) }))
+  },
+  setNote(qid: string, note: string) {
+    mutate((p) => ({ ...p, q: patchQ(p.q, qid, { note: note.trim() ? note : undefined }) }))
+  },
+  setFlag(qid: string, text: string | null) {
+    mutate((p) => ({ ...p, q: patchQ(p.q, qid, { flag: text === null ? undefined : { text, t: Date.now() } }) }))
   },
   setRecall(on: boolean) {
     mutate((p) => ({ ...p, settings: { ...p.settings, recall: on }, settingsAt: Date.now() }))
@@ -259,7 +359,7 @@ export const optActions = {
     saveIdb()
     await optActions.forgetUndo()
   },
-  /** Clear answers and bookmarks (called alongside "Delete all my progress"); kept for one undo. */
+  /** Clear answers and per-question records (called alongside "Delete all my progress"); kept for one undo. */
   async reset() {
     await loadOptProgress()
     syncFromDisk()

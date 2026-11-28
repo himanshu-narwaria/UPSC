@@ -2,6 +2,9 @@ import { useMemo } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ConceptRow, ThemeBlock } from '../components/Concepts'
 import { paperLabel, useBank } from '../lib/bank'
+import { CONCEPT_FILTER_LABEL, conceptMatches, conceptState, type ConceptFilter } from '../lib/concepts'
+import { summarize, useProgress } from '../lib/store'
+import { reservedPapers } from '../lib/today'
 import type { PaperKind } from '../types'
 
 /** Every concept UPSC has asked in two or more years, by subject and theme or ranked by repeats. */
@@ -17,10 +20,20 @@ export default function Repeats() {
   const subjectId = subjects.some((s) => s.id === subjectParam) ? subjectParam! : ''
   const view = params.get('view') === 'ranked' && !opened ? 'ranked' : 'themes'
 
-  const themes = useMemo(
-    () => bank.themes.filter((t) => (subjectId ? t.subject === subjectId : subjects.some((s) => s.id === t.subject))),
-    [bank, subjectId, subjects],
-  )
+  const progress = useProgress()
+  const summary = summarize(progress)
+  const showParam = params.get('show') ?? ''
+  // a link to one concept shows it whatever filter was on
+  const filter: ConceptFilter = !opened && (showParam === 'fact' || showParam === 'new' || showParam === 'weak') ? showParam : ''
+  const themes = useMemo(() => {
+    const reserved = reservedPapers(bank, progress)
+    return bank.themes
+      .filter((t) => (subjectId ? t.subject === subjectId : subjects.some((s) => s.id === t.subject)))
+      .map((t) =>
+        filter ? { ...t, concepts: t.concepts.filter((c) => conceptMatches(filter, c, conceptState(bank, c, summary, reserved))) } : t,
+      )
+      .filter((t) => t.concepts.length > 0)
+  }, [bank, subjectId, subjects, filter, summary, progress])
   const ranked = useMemo(
     () =>
       themes
@@ -77,6 +90,28 @@ export default function Repeats() {
         ))}
       </div>
 
+      <div className="chips" role="group" aria-label="Show">
+        {(['', 'fact', 'new', 'weak'] as ConceptFilter[]).map((f) => (
+          <button
+            key={f}
+            className={'chip chip-soft' + (filter === f ? ' is-on' : '')}
+            aria-pressed={filter === f}
+            title={
+              f === 'fact'
+                ? 'Concepts where UPSC asked essentially the same fact again'
+                : f === 'new'
+                  ? 'Concepts you have not tried any question of'
+                  : f === 'weak'
+                    ? 'Concepts with a question you last got wrong'
+                    : 'Every repeated concept'
+            }
+            onClick={() => set({ show: f })}
+          >
+            {CONCEPT_FILTER_LABEL[f]}
+          </button>
+        ))}
+      </div>
+
       <div className="section-head">
         <p className="muted small" style={{ margin: 0 }}>
           {ranked.length} concepts in {themes.length} themes · {qCount} questions
@@ -94,7 +129,7 @@ export default function Repeats() {
       {view === 'themes' ? (
         <div className="theme-list">
           {themes.map((t) => (
-            <ThemeBlock key={t.id} theme={t} openId={openId} showSubject={!subjectId} limit={subjectId ? 3 : 0} />
+            <ThemeBlock key={t.id} theme={t} openId={openId} showSubject={!subjectId} limit={subjectId || filter ? 3 : 0} />
           ))}
         </div>
       ) : (
@@ -104,7 +139,15 @@ export default function Repeats() {
           ))}
         </div>
       )}
-      {!themes.length && <p className="muted">No repeated concepts for this choice yet.</p>}
+      {!themes.length && (
+        <p className="muted">
+          {filter === 'weak'
+            ? 'Nothing needs work here: no concept has a question you last got wrong.'
+            : filter === 'new'
+              ? 'You have started every concept here.'
+              : 'No repeated concepts for this choice yet.'}
+        </p>
+      )}
     </div>
   )
 }

@@ -4,7 +4,7 @@ import { Ring, SubjectChip } from '../components/Visuals'
 import { useBank } from '../lib/bank'
 import { useOptionBank, type OptionQuestion } from '../lib/optionBank'
 import { saveOptSession, validOptSession } from '../lib/optionSession'
-import { loadOptProgress, summarizeOpt, useOptProgress } from '../lib/optionStore'
+import { dueOptIds, loadOptProgress, summarizeOpt, useOptProgress } from '../lib/optionStore'
 import { pct } from '../lib/stats'
 
 const ALL_YEARS = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016]
@@ -54,7 +54,11 @@ export default function OptionsHome() {
   const done = pool.filter((q) => summary.has(q.id))
   const right = done.filter((q) => summary.get(q.id)!.firstCorrect).length
   const wrong = pool.filter((q) => summary.get(q.id)?.status === 'wrong')
-  const bookmarked = pool.filter((q) => progress.bookmarks[q.id]?.on)
+  const bookmarked = pool.filter((q) => progress.q[q.id]?.bookmarked)
+  const inPool = new Set(pool.map((q) => q.id))
+  const due = dueOptIds(progress)
+    .filter((id) => inPool.has(id))
+    .map((id) => ready.byId.get(id)!)
   const subjName = subject ? bank.subjectById.get(subject)?.short : ''
   const pending = ALL_YEARS.filter((y) => !ready.years.includes(y))
 
@@ -74,7 +78,8 @@ export default function OptionsHome() {
           </p>
           <p className="muted small">
             AI-written and checked by a second AI, with sources for every fact; not official. GS Paper 1 only. Your
-            answers here are kept separate and never count in your UPSC progress, revision or mocks.
+            answers here are kept separate and never count in your UPSC progress, revision or mocks. Wrong answers
+            and guesses come back here after 1, 3, 7, 21 and 60 days.
           </p>
         </div>
         <Ring value={pool.length ? done.length / pool.length : 0} size={84} stroke={8} label="Done">
@@ -98,7 +103,12 @@ export default function OptionsHome() {
               Continue ({openLeft.index + 1} of {openLeft.ids.length})
             </button>
           )}
-          <button className={'btn' + (openLeft ? ' btn-quiet' : '')} disabled={wrong.length === 0} onClick={() => start(wrong, 'From the options · my mistakes')}>
+          {due.length > 0 && (
+            <button className={'btn' + (openLeft ? ' btn-quiet' : '')} onClick={() => start(due, 'From the options · due for revision')}>
+              Due for revision ({due.length})
+            </button>
+          )}
+          <button className={'btn' + (openLeft || due.length ? ' btn-quiet' : '')} disabled={wrong.length === 0} onClick={() => start(wrong, 'From the options · my mistakes')}>
             My mistakes ({wrong.length})
           </button>
           {bookmarked.length > 0 && (

@@ -13,6 +13,7 @@ import { backupDue, exportProgress } from '../lib/backup'
 import { withTwins } from '../lib/insights'
 import { usePractice } from '../lib/usePractice'
 import { coverage, daysSincePractised, FINAL_WEEKS_DAYS, nextMock, whenText } from '../lib/plan'
+import { nextConcept } from '../lib/concepts'
 import type { PaperKind } from '../types'
 
 export default function Home() {
@@ -66,6 +67,15 @@ export default function Home() {
   const summary = summarize(progress)
   const backup = backupDue(progress)
   const drillDue = Object.values(progress.drill ?? {}).filter((d) => !d.ok).length
+  // the repeated concept to do next: one with a wrong answer first, else the most repeated one still open
+  const repeat = nextConcept(bank, paper, summary, reservedPapers(bank, progress))
+  const repeatYears = repeat ? bank.conceptYears(repeat.concept) : []
+  const repeatSet = repeat
+    ? [
+        ...repeat.state.playable.filter((q) => summary.get(q.id)?.status === 'wrong'),
+        ...repeat.state.untried,
+      ]
+    : []
 
   const inPaper = useMemo(() => bank.questions.filter((q) => q.paper === paper), [bank, paper])
   const bySubject = tallyBy(inPaper, progress, (q) => q.subject)
@@ -336,6 +346,29 @@ export default function Home() {
           <small>{drillDue ? 'Statements you missed' : 'True or false, 20 at a go'}</small>
         </Link>
       </div>
+
+      {repeat && (
+        <div className="nudge-card card repeat-next" style={subjectStyle(repeat.theme.subject)}>
+          <div>
+            <p className="eyebrow">{repeat.reason === 'fix' ? 'Repeated concept to fix' : 'Most repeated concept still open'}</p>
+            <strong>{repeat.concept.name}</strong>
+            <p className="muted small">
+              UPSC asked it in {repeatYears.length} years ({repeatYears.join(', ')}).{' '}
+              {repeat.reason === 'fix'
+                ? `You last got ${repeat.state.wrongNow} of its questions wrong.`
+                : `${repeat.state.untried.length} of its questions are new to you.`}
+            </p>
+          </div>
+          <div className="row gap wrap">
+            <button className="btn btn-quiet" onClick={() => practise(repeatSet, repeat.concept.name, { back: '/' })}>
+              Practise {repeatSet.length}
+            </button>
+            <Link className="btn btn-quiet" to={`/repeats?c=${encodeURIComponent(repeat.concept.id)}`}>
+              See the concept
+            </Link>
+          </div>
+        </div>
+      )}
 
       <Link className="options-entry card" to="/options">
         <span className="options-badge">Not UPSC questions</span>

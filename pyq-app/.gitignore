@@ -1,7 +1,11 @@
 node_modules
 dist
 pipeline/.venv
-pipeline/work
+# scratch work stays local, except the two folders that are the only record of how data was made:
+# the option-question drafts, checker verdicts and rejects, and the raw repeated-concept groups
+pipeline/work/*
+!pipeline/work/option-questions/
+!pipeline/work/concepts/
 
 .vercel
 .env*

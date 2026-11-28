@@ -2,9 +2,12 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App'
 import { BankContext, loadBank } from './lib/bank'
+import { setUpOffline } from './lib/offline'
 import { loadOptProgress } from './lib/optionStore'
 import { loadProgress } from './lib/store'
 import './styles.css'
+
+setUpOffline()
 
 const root = createRoot(document.getElementById('root')!)
 root.render(<p className="boot">Loading the question bank…</p>)

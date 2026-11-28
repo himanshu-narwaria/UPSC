@@ -12,6 +12,11 @@ to the same place.)
 **On your phone:** double-click **`Use on phone.bat`**, keep its window open, and on a phone that is
 on the same Wi-Fi open the "Network" address it prints (for example `http://192.168.1.20:4173`).
 
+**On the hosted site** (if you have put it online): it can be installed like an app and works with no
+connection. Open it once while connected, then choose "Add to Home screen" or "Install" in the browser's menu.
+The app and every question are kept on the device; a scanned page is kept once you have opened it. *Me* shows
+"Offline: ready" when this is set up. (The double-clicked file on the laptop is always offline anyway.)
+
 **Your progress is stored in the browser, per address.** The laptop file, the phone address and
 `localhost` each keep their own progress, as do different browsers. Pick one way of opening the app
 on each device and stay with it. Clearing the browser's site data deletes it, so:
@@ -28,7 +33,7 @@ on each device and stay with it. Clearing the browser's site data deletes it, so
 
 ```sh
 npm install        # first time only
-npm run build      # rebuilds dist/, which is what the two files above open
+npm run build      # rebuilds dist/, which is what the two files above open (and what the hosted site serves)
 ```
 
 `npm run dev` runs a live-reloading version at http://localhost:5173 for development.
@@ -85,7 +90,12 @@ npm run build      # rebuilds dist/, which is what the two files above open
   pairs UPSC printed in GS Paper 1, added one paper at a time from 2026 backwards. Each is AI-written, answered
   blind and fact-checked by a second AI (web-checked for anything time-sensitive), and labelled "not a UPSC
   question", with its sources and the UPSC question it came from. Kept fully apart: its answers live in their own
-  store and never touch UPSC coverage, accuracy, streak, revision or mocks; backups include them.
+  store and never touch UPSC coverage, accuracy, streak, revision or mocks; backups include them. It has its own
+  notes, "Report an error" flags (exported with the others from *Me*), "why did you miss it" tags, and its own
+  1, 3, 7, 21, 60-day revision of wrong answers and guesses (*Due for revision* on its page).
+- **Repeated concepts in your plan**: Today shows the repeated concept to do next (one with a wrong answer
+  first, otherwise the most repeated one you have not finished), and *What UPSC repeats* can be narrowed to
+  *Same fact re-asked*, *Not started* or *Needs work*.
 - **Questions**: the full bank with filters (paper, year, subject, topic, format, your status) and
   text search. Search ignores formatting and punctuation (CO2 finds CO₂, "ecommerce" finds
   "e-commerce"), looks in passages and explanations too (matches in the question itself come first,
@@ -189,6 +199,10 @@ The source data lives in `data/`, one file per paper:
   `option_blind.py <year>` → checker agents (blind answers, verdicts) → `option_accept.py <year>` →
   `build_options.py --strict`, which writes `public/data/options-bank.js` (separate from `bank.js`). Rejected
   questions and reasons: `pipeline/work/option-questions/rejected/`.
+  Upkeep: `option_revise_plan.py <year>` → reviser agents → `option_revise_accept.py <year> --blind` → checker
+  agents → `option_revise_accept.py <year>` repairs an accepted year (a revision replaces a question only if its
+  checker agrees); `option_sources.py` opens every source link and lists dated facts older than six months, which
+  should be web-checked again before each exam season.
 - `data/figures/`: figure and passage crops
 
 After editing any of these, rebuild the bank the app loads, then the app:
@@ -216,7 +230,10 @@ in mock review, the drill count, Undo, revision coming first in today's set, moc
 subject practice); `node scripts/plan-check.mjs` (the plan line and reminders on Today, timed tests and
 the fix set, the "how many" drill, recall-first revision, the final weeks, the reserve setting);
 `node scripts/friction-check.mjs` (on a phone: Next in reach, page lengths, titles, search, the
-"leave this set?" question, pop-ups, tables, 200% text, contrast, the drill exit). The instructions used to produce each data stage are in
+"leave this set?" question, pop-ups, tables, 200% text, contrast, the drill exit);
+`node scripts/concepts-check.mjs` (the repeated-concepts screens); `node scripts/options-check.mjs` (From the
+options: practice, separation from UPSC progress, backup round trip); `node scripts/offline-check.mjs` (the
+hosted app opens with no connection; each bank ships once). The instructions used to produce each data stage are in
 `pipeline/*-SPEC.md`.
 
 To fix a question someone flagged in the app: *Me → Export flags* gives the question ids; edit the

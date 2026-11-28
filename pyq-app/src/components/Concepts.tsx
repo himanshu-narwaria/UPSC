@@ -168,7 +168,11 @@ export function ThemeBlock({
       )}
       {shown.length < theme.concepts.length && (
         <button className="btn btn-quiet btn-small theme-all" onClick={() => setAll(true)} aria-expanded={false}>
-          {shown.length ? `Show all ${theme.concepts.length} concepts` : `Show the ${theme.concepts.length} concepts`}
+          {shown.length
+            ? `Show all ${theme.concepts.length} concepts`
+            : theme.concepts.length === 1
+              ? 'Show the concept'
+              : `Show the ${theme.concepts.length} concepts`}
         </button>
       )}
     </section>

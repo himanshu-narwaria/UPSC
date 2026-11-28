@@ -3258,3 +3258,12 @@ textarea {
 .options-pending {
   margin: 12px 2px 0;
 }
+
+/* Today: the repeated concept to do next */
+.repeat-next {
+  margin: 12px 0 0;
+  border-left: 4px solid var(--subj-edge);
+}
+.repeat-next > .row {
+  flex: 0 0 auto;
+}

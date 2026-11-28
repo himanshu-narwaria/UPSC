@@ -6,7 +6,8 @@ import { bankLink } from '../lib/filters'
 import { fmtMarks, MARKS } from '../lib/scoring'
 import { accuracy, BREAK_EVEN, CONFIDENCE_LABEL, confidenceStats, pct, tallyBy } from '../lib/stats'
 import { exportProgress } from '../lib/backup'
-import { cleanOptProgress, optActions, type OptProgress } from '../lib/optionStore'
+import { canWorkOffline, offlineReady } from '../lib/offline'
+import { cleanOptProgress, optActions, useOptProgress, type OptProgress } from '../lib/optionStore'
 import { countNew } from '../lib/progressData'
 import { actions, parseProgress, undoInfo, useProgress, useStorageHealth } from '../lib/store'
 import { dayNumber, dayToDate } from '../lib/srs'
@@ -128,7 +129,9 @@ export default function Me() {
   )
   const activeDays = cells.filter((c) => c.n > 0).length
 
-  const flags = Object.entries(progress.q).filter(([, s]) => s.flag)
+  const optProgress = useOptProgress()
+  // flags on UPSC questions and on the AI-written From the options questions (ids starting op-)
+  const flags = [...Object.entries(progress.q), ...Object.entries(optProgress.q)].filter(([, s]) => s.flag)
   const subject = tallyBy(
     bank.questions.filter((q) => q.paper === paper),
     progress,
@@ -447,6 +450,7 @@ export default function Me() {
                   ) : (
                     <strong>{id}</strong>
                   )}
+                  {id.startsWith('op-') && <span className="options-badge">From the options</span>}
                   <span className="muted">{s.flag!.text}</span>
                 </li>
               ))}
@@ -571,6 +575,14 @@ export default function Me() {
           </ul>
         </details>
         <p className="muted small">Bank built {new Date(bank.bank.builtAt).toLocaleString()}.</p>
+        {canWorkOffline() && (
+          <p className="muted small">
+            {offlineReady()
+              ? 'Offline: ready. The app and all questions are kept on this device, so it opens with no connection. Scanned pages are kept once you have opened them.'
+              : 'Offline: being set up. Open the app once more while connected and it will then work with no connection.'}{' '}
+            To use it like an app, choose “Add to Home screen” (or “Install”) in your browser’s menu.
+          </p>
+        )}
       </section>
 
       <section className="card section">

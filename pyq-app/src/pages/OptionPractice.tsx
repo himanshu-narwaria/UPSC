@@ -8,10 +8,12 @@ import { useBank } from '../lib/bank'
 import { shortcutBlocked } from '../lib/keys'
 import { asQuestion, itemLabel, sourceLabel, useOptionBank, type OptionQuestion } from '../lib/optionBank'
 import { clearOptSession, saveOptSession, validOptSession, type OptSession } from '../lib/optionSession'
+import { WHY_LABEL } from '../lib/insights'
 import { loadOptProgress, optActions, useOptProgress } from '../lib/optionStore'
+import { dayNumber, dayToDate } from '../lib/srs'
 import { CONFIDENCE_LABEL } from '../lib/stats'
 import { subjectStyle } from '../lib/subjects'
-import type { Choice, Confidence } from '../types'
+import type { Choice, Confidence, WhyWrong } from '../types'
 
 const LEVELS: Confidence[] = ['sure', 'fair', 'guess']
 
@@ -188,7 +190,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
   }
 
   const shownChoice = done ? done.choice : null
-  const bookmarked = progress.bookmarks[oq.id]?.on
+  const bookmarked = progress.q[oq.id]?.bookmarked
   let run = 0
   for (let i = session.index; i >= 0; i--) {
     const a = session.answered[session.ids[i]]
@@ -283,7 +285,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
             </div>
           )}
 
-          {revealed && <OptionAnswer oq={oq} choice={shownChoice} />}
+          {revealed && <OptionAnswer key={oq.id} oq={oq} choice={shownChoice} />}
         </article>
       </div>
 
@@ -310,11 +312,49 @@ function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | nul
       ? { cls: 'good', text: 'Correct' }
       : { cls: 'bad', text: `Wrong. The answer is (${oq.answer})` }
   const links = oq.facts.filter((f) => /https?:\/\//.test(f.basis))
+  const progress = useOptProgress()
+  const qs = progress.q[oq.id]
+  const [panel, setPanel] = useState<'' | 'note' | 'flag'>('')
+  const [note, setNote] = useState(qs?.note ?? '')
+  const [flag, setFlag] = useState(qs?.flag?.text ?? '')
+  let why: WhyWrong | undefined
+  for (let i = progress.attempts.length - 1; i >= 0; i--) {
+    const a = progress.attempts[i]
+    if (a.qid === oq.id && a.correct === false) {
+      why = a.why
+      break
+    }
+  }
+  let revisionLine = ''
+  if (qs?.srs) {
+    const days = qs.srs.due - dayNumber()
+    revisionLine =
+      days <= 0
+        ? 'Due for revision today, in From the options.'
+        : `Comes back for revision ${days === 1 ? 'tomorrow' : 'on ' + dayToDate(qs.srs.due).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}, in From the options.`
+  }
   return (
     <div className="answer-panel">
       <div className={'verdict verdict-' + verdict.cls} role="status">
         {verdict.text}
       </div>
+      {verdict.cls === 'bad' && (
+        <div className="why-chips" role="group" aria-label="Why did you miss it?">
+          <span className="muted small">Why did you miss it?</span>
+          {(['unknown', 'confused', 'misread', 'overthought'] as WhyWrong[]).map((w) => (
+            <button
+              key={w}
+              type="button"
+              className={'chip chip-soft' + (why === w ? ' is-on' : '')}
+              aria-pressed={why === w}
+              onClick={() => optActions.tagMistake(oq.id, why === w ? null : w)}
+            >
+              {WHY_LABEL[w]}
+            </button>
+          ))}
+        </div>
+      )}
+      {revisionLine && <p className="muted small">{revisionLine}</p>}
       <section className="explanation">
         <h3>
           Explanation <span className="tag">AI-written study note</span>
@@ -355,6 +395,70 @@ function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | nul
           </button>
         </details>
       )}
+      <div className="tools">
+        <div className="row gap wrap">
+          <button className={'btn btn-quiet' + (qs?.note ? ' is-on' : '')} onClick={() => setPanel(panel === 'note' ? '' : 'note')}>
+            {qs?.note ? 'Edit note' : 'Add note'}
+          </button>
+          <button className={'btn btn-quiet' + (qs?.flag ? ' is-warn' : '')} onClick={() => setPanel(panel === 'flag' ? '' : 'flag')}>
+            {qs?.flag ? 'Flagged' : 'Report an error'}
+          </button>
+        </div>
+        {qs?.note && panel !== 'note' && <p className="note-preview">{qs.note}</p>}
+        {panel === 'note' && (
+          <div className="tool-panel">
+            <label htmlFor="opt-note">My note on this question</label>
+            <textarea id="opt-note" rows={3} value={note} onChange={(e) => setNote(e.target.value)} autoFocus />
+            <div className="row gap">
+              <button
+                className="btn"
+                onClick={() => {
+                  optActions.setNote(oq.id, note)
+                  setPanel('')
+                }}
+              >
+                Save note
+              </button>
+              <button className="btn btn-quiet" onClick={() => setPanel('')}>
+                Cancel
+              </button>
+            </div>
+          </div>
+        )}
+        {panel === 'flag' && (
+          <div className="tool-panel">
+            <label htmlFor="opt-flag">What looks wrong? (a fact, the answer, a source, or the wording)</label>
+            <textarea id="opt-flag" rows={2} value={flag} onChange={(e) => setFlag(e.target.value)} autoFocus />
+            <div className="row gap">
+              <button
+                className="btn"
+                onClick={() => {
+                  optActions.setFlag(oq.id, flag.trim() || 'Flagged')
+                  setPanel('')
+                }}
+              >
+                Save flag
+              </button>
+              {qs?.flag && (
+                <button
+                  className="btn btn-quiet"
+                  onClick={() => {
+                    optActions.setFlag(oq.id, null)
+                    setFlag('')
+                    setPanel('')
+                  }}
+                >
+                  Remove flag
+                </button>
+              )}
+            </div>
+            <p className="muted small">
+              These questions are AI-written, so a flag is useful. Flags are saved on this device; export them from the
+              Me tab to get them fixed.
+            </p>
+          </div>
+        )}
+      </div>
       {scan && source && <PageModal q={source} onClose={() => setScan(false)} />}
     </div>
   )
@@ -362,7 +466,17 @@ function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | nul
 
 /** A source line with any URL shown as a link. */
 function SourceText({ text }: { text: string }) {
-  const parts = text.split(/(https?:\/\/[^\s)]+)/g)
+  // a closing bracket or full stop right after a link belongs to the sentence, unless the link has an opening bracket
+  const parts: string[] = []
+  for (const piece of text.split(/(https?:\/\/[^\s]+)/g)) {
+    if (!/^https?:\/\//.test(piece)) {
+      parts.push(piece)
+      continue
+    }
+    let url = piece.replace(/[.,;]+$/, '')
+    while (url.endsWith(')') && (url.match(/\(/g)?.length ?? 0) < (url.match(/\)/g)?.length ?? 0)) url = url.slice(0, -1).replace(/[.,;]+$/, '')
+    parts.push(url, piece.slice(url.length))
+  }
   return (
     <>
       {parts.map((p, i) =>
