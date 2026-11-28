@@ -1,0 +1,528 @@
+{
+  "group": "science-tech",
+  "themes": [
+    {
+      "name": "Biotechnology and genetic engineering",
+      "summary": "UPSC returns every year or two to what modern genetic tools are, what they can already do and how India uses them in crops and genomics.",
+      "concepts": [
+        {
+          "name": "CRISPR-Cas9 gene editing and editing the human germline",
+          "core": "CRISPR-Cas9 is a gene-editing tool: a guide RNA leads the Cas9 enzyme ('molecular scissors') to a matching DNA sequence and cuts it there. It is a biotechnology tool, not particle physics, and it can edit genes in early embryos and in egg- or sperm-producing (germline) cells, so changes can pass to later generations.",
+          "twist": "2018 hid it in a mismatched pair (CRISPR-Cas9 paired with particle physics); 2019 asked directly what Cas9 is; 2020 moved to applications, asking whether germline cells and early embryos can be edited and whether human iPS cells can be injected into pig embryos (all yes).",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-064",
+            "2019-gs-099",
+            "2020-gs-044"
+          ]
+        },
+        {
+          "name": "What lab biotechnology can already do: cloning, synthetic DNA, chimeras",
+          "core": "Somatic cell nuclear transfer (putting a body-cell nucleus into an egg whose nucleus has been removed) is how animals such as Dolly are cloned. DNA can be made artificially and copied outside cells (PCR), cells can be made to divide in culture dishes, and human stem cells have been injected into animal embryos.",
+          "twist": "2017 asked what SCNT is used for (reproductive cloning); 2019 flipped to 'which is not correct' and made the trap the claim that functional chromosomes can be built from DNA of different species; 2020 treated human-pig chimera embryos and embryo editing as things already possible.",
+          "strength": "same-concept",
+          "questions": [
+            "2017-gs-078",
+            "2019-gs-093",
+            "2020-gs-044"
+          ]
+        },
+        {
+          "name": "Genome sequencing, '-ome' terms and India's genome project",
+          "core": "The genome is all of an organism's DNA and the transcriptome all of its RNA transcripts (chiefly mRNA) at a given time. Sequencing genomes finds markers for traits such as disease resistance, speeds up breeding and reveals host-pathogen links; India's GenomeIndia Project (DBT-funded, a national project) catalogues the genetic diversity of Indians.",
+          "twist": "2016 asked the meaning of 'transcriptome'; 2017 asked how genome sequencing helps crop breeding (all three statements true); 2026 moved to an Indian project, with the trap that GenomeIndia is part of the international Human Genome Project.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-gs-031",
+            "2017-gs-045",
+            "2026-gs-048"
+          ]
+        },
+        {
+          "name": "Identifying species from DNA: barcoding, eDNA and microsatellites",
+          "core": "Short standard DNA regions (barcodes) and fast-changing repeat sequences (microsatellites) let scientists identify species, separate look-alike species, detect unwanted material in processed food and study population and evolutionary relationships. DNA filtered from air or water (environmental DNA, metagenomics) shows which species live in a habitat. DNA does not tell an organism's age.",
+          "twist": "2022 asked what DNA barcoding can do, with 'assess the age of a plant or animal' as the trap; 2023 asked two direct definitions in the same paper: aerial metagenomics (DNA sampled from the air, not bird genetics) and microsatellite DNA (evolutionary relationships among species).",
+          "strength": "same-concept",
+          "questions": [
+            "2022-gs-099",
+            "2023-gs-069",
+            "2023-gs-070"
+          ]
+        },
+        {
+          "name": "Mitochondrial replacement therapy ('three-parent babies')",
+          "core": "Mitochondrial DNA is passed on only through the mother's egg, so mitochondrial diseases are inherited from the mother. Mitochondrial replacement therapy swaps in a donor's healthy mitochondria while keeping the parents' nuclear DNA, either before fertilisation (spindle transfer) or after it (pronuclear transfer).",
+          "twist": "2020 asked what 'pronuclear transfer' is used for (preventing mitochondrial disease in offspring); 2021 recast the same idea as two statements: MRT can be done before or after IVF fertilisation, and the disease comes only from the mother.",
+          "strength": "same-fact",
+          "questions": [
+            "2020-gs-037",
+            "2021-gs-066"
+          ]
+        },
+        {
+          "name": "GM crops in India: Bt cotton (Bollgard) and GM mustard",
+          "core": "Bt cotton carries Cry genes from the soil bacterium Bacillus thuringiensis that make it toxic to bollworms (Bollgard I has one gene, Bollgard II two). GM mustard DMH-11 is different: its barnase-barstar genes create male sterility and restore fertility so hybrid seed can be made; it is not a pest-resistant crop.",
+          "twist": "2018 used GM mustard and planted a Bt-style 'pest resistance' claim as the trap (along with a wrong claim about who developed it); 2021 asked directly what Bollgard I and II refer to (GM crops).",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-063",
+            "2021-gs-067"
+          ]
+        },
+        {
+          "name": "Gene-based medicine: RNA interference and genetic therapies",
+          "core": "RNA interference uses small RNA molecules to silence particular genes; it is used for gene-silencing drugs, cancer research and virus-resistant crops. Genetic medicines more broadly correct or compensate for a faulty gene, are carried into cells by engineered viruses or lipid nanoparticles, and act on specific genes, not the whole DNA sequence.",
+          "twist": "2019 asked why RNAi is popular (trap: hormone replacement therapy); 2026 asked about genetic medicine in general, with the overreach trap that it alters the entire DNA sequence.",
+          "strength": "same-concept",
+          "questions": [
+            "2019-gs-096",
+            "2026-gs-041"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microbes, viruses and infectious disease",
+      "summary": "Basic microbiology keeps returning, often as sweeping 'can/cannot' statements about viruses, bacteria and drug resistance.",
+      "concepts": [
+        {
+          "name": "How viruses live: only inside cells, DNA or RNA genomes, host receptors",
+          "core": "Viruses are obligate intracellular parasites: unlike bacteria and fungi they cannot be grown on a lifeless artificial medium, they enter cells by binding receptors (SARS-CoV-2 uses ACE2), and they take over the host cell's machinery, including its transcription. Their genome may be DNA (adenoviruses, double-stranded) or RNA (retroviruses such as HIV, which copy RNA into DNA).",
+          "twist": "2021 came at it from three angles in one paper: what can be cultured in a synthetic medium, adenovirus vs retrovirus genomes (statement 1 reversed the facts), and what ACE2 is; 2025 flipped to absolute 'no virus can...' statements, all false, including that viruses cannot alter host transcription.",
+          "strength": "same-concept",
+          "questions": [
+            "2021-gs-069",
+            "2021-gs-070",
+            "2021-gs-073",
+            "2025-gs-049"
+          ]
+        },
+        {
+          "name": "Antimicrobial resistance: what drives it and what reduces it",
+          "core": "Resistance develops in the microbes when antibiotics are misused (wrong doses, incomplete courses, routine use in livestock), not because of a patient's genes or chronic illness. Biofilms make bacteria harder to kill with antibiotics, and vaccines such as the pneumococcal conjugate vaccine cut infections and so the need for antibiotics.",
+          "twist": "2019 asked the causes of multidrug resistance in India (traps: genetic predisposition, chronic diseases); 2020 approached it through a vaccine's benefit (PCV reduces dependence on antibiotics); 2022 tied it to biofilms showing antibiotic resistance.",
+          "strength": "same-concept",
+          "questions": [
+            "2019-gs-098",
+            "2020-gs-045",
+            "2022-gs-037"
+          ]
+        },
+        {
+          "name": "Where microbes live: biofilms, gut probiotics, extremophiles",
+          "core": "Microbes live almost everywhere: as biofilms on medical implants and food-processing surfaces, as natural residents of the human gut (the bacteria and yeasts sold as probiotics, some of which help digest milk sugar), and as extremophiles that grow above 100 degrees C, below 0 degrees C or below pH 3.",
+          "twist": "2022 asked two such sets in one paper (biofilms, all true; probiotics, with the trap that probiotic organisms do not occur naturally in the gut); 2023 switched to extremophiles in a 'how many' format (all three true).",
+          "strength": "same-concept",
+          "questions": [
+            "2022-gs-037",
+            "2022-gs-038",
+            "2023-gs-018"
+          ]
+        },
+        {
+          "name": "Viruses infect every kind of life, even bacteria",
+          "core": "Viruses infect bacteria (bacteriophages), fungi, plants and animals, and they are abundant in ocean water.",
+          "twist": "2016 asked positively whether viruses can infect bacteria, fungi and plants (all yes); 2025 asked the same idea in negative form ('no virus can infect bacteria', 'no virus can survive in ocean waters'), all false.",
+          "strength": "same-fact",
+          "questions": [
+            "2016-gs-059",
+            "2025-gs-049"
+          ]
+        },
+        {
+          "name": "Aedes-borne viral diseases (dengue, Zika) and Wolbachia control",
+          "core": "Aedes aegypti spreads dengue, Zika and chikungunya; Zika can also pass through sex and from mother to foetus. The Wolbachia method puts a bacterium into Aedes mosquitoes that reduces their ability to transmit these viruses.",
+          "twist": "2017 asked whether Zika shares dengue's mosquito and can spread sexually (both yes); 2023 asked what the Wolbachia method is for (controlling the same mosquito-borne viral diseases).",
+          "strength": "same-concept",
+          "questions": [
+            "2017-gs-031",
+            "2023-gs-067"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defence technology and drones",
+      "summary": "UPSC regularly asks what a named weapon, aircraft or drone system is, often by swapping the defining features of two types.",
+      "concepts": [
+        {
+          "name": "Missile types and missile defence: ballistic vs cruise, THAAD, FOBS",
+          "core": "Ballistic missiles are rocket-powered only in the boost phase and then follow an unpowered arc (Agni-V is a long-range ballistic missile); cruise missiles are powered throughout and fly a guided, low path (BrahMos is a supersonic cruise missile). THAAD is an American system that intercepts ballistic missiles in their final phase, and a Fractional Orbital Bombardment System puts a warhead into partial orbit and deorbits it over the target.",
+          "twist": "2018 asked what THAAD is; 2022 asked the idea behind FOBS; 2023 swapped the features of ballistic and cruise missiles, and of Agni-V and BrahMos, in two statements (both wrong).",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-043",
+            "2022-gs-034",
+            "2023-gs-058"
+          ]
+        },
+        {
+          "name": "Drones and UAVs: uses, designs and swarms",
+          "core": "Drones can spray crops, inspect volcano craters and collect whale breath samples. Not all UAVs can hover, land vertically or run only on batteries (fixed-wing and fuel-engined types exist). Drones in a swarm talk to each other, and GPS spoofing and jamming are common ways to counter them.",
+          "twist": "2020 asked which tasks drones can do now (all three); 2025 used 'all types of UAVs can...' absolutes, all false; 2026 asked about drone swarms, with Terahertz communication as the trap.",
+          "strength": "same-concept",
+          "questions": [
+            "2020-gs-042",
+            "2025-gs-042",
+            "2026-gs-047"
+          ]
+        },
+        {
+          "name": "Military aircraft: generations, roles and stealth",
+          "core": "Fifth-generation fighters (such as the F-22, F-35, Su-57 and J-20) combine full stealth with sensor fusion; Rafale, MiG-29 and Tejas Mk-1 are fourth or 4.5 generation. Stealth means a very small radar cross-section and radar-absorbing coatings, though stealth aircraft can still be picked up at some frequencies. IL-76 and C-17 are transport aircraft; Dornier-228 does maritime patrol.",
+          "twist": "2024 asked how many of three fighters are fifth generation (none); 2025 matched aircraft to roles, with the IL-76 wrongly called a supersonic combat aircraft; 2026 asked about stealth, with the trap that metamaterial coatings increase scattering.",
+          "strength": "same-concept",
+          "questions": [
+            "2024-gs-035",
+            "2025-gs-084",
+            "2026-gs-043"
+          ]
+        },
+        {
+          "name": "Indian defence platforms: what each is and whether India builds it",
+          "core": "Know what each named platform in Indian service does and where it comes from: INS Astradharini is an indigenous torpedo launch and recovery vessel; Su-30 MKI (HAL, Nashik) and T-90 tanks (Avadi) are licence-built in India; Akula-class submarines are Russian and India only leased one; Dornier-228 is built by HAL.",
+          "twist": "2016 asked what a named ship is; 2025 matched aircraft in India's inventory to their roles; 2026 asked which hardware is made in India, with the leased Akula-class submarine as the trap.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-gs-046",
+            "2025-gs-084",
+            "2026-gs-068"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Digital platforms, security and connected devices",
+      "summary": "UPSC keeps asking what a digital-era term means, either by describing a scenario or by swapping two definitions.",
+      "concepts": [
+        {
+          "name": "Connected and immersive tech: IoT, wearables, AR vs VR, metaverse",
+          "core": "In the Internet of Things, everyday devices with sensors share data over the internet and act on it; wearables that track location, sleep or assist hearing are one form. Augmented reality adds digital content onto the real world (often through a phone camera), virtual reality shuts out the real world for full immersion, and the metaverse is a network of shared 3D virtual worlds.",
+          "twist": "2018 described a smart-home day and asked the term (IoT); 2019 swapped the definitions of AR and VR in two of four statements and, in the same paper, asked what wearables can do; 2024 again gave a description and asked for the term (metaverse).",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-066",
+            "2019-gs-091",
+            "2019-gs-095",
+            "2024-gs-048"
+          ]
+        },
+        {
+          "name": "Digital signatures and Public Key Infrastructure",
+          "core": "A digital signature is an electronic way of signing a document that identifies the signer and shows the content has not changed; the record that names the issuing certifying authority is the Digital Signature Certificate. Both rest on Public Key Infrastructure (key pairs, certificates, certifying authorities), which is digital security infrastructure set up under the IT Act, 2000.",
+          "twist": "2019 tested what a digital signature is, separating it from the certificate; 2020 asked simply what 'Public Key Infrastructure' refers to (digital security).",
+          "strength": "same-concept",
+          "questions": [
+            "2019-gs-094",
+            "2020-gs-046"
+          ]
+        },
+        {
+          "name": "India Stack: open APIs and open-source public digital platforms",
+          "core": "Aadhaar provides open APIs, so its authentication (fingerprint, iris, OTP) can be built into any device or application, and public platforms such as Aarogya Setu, CoWIN, DigiLocker and DIKSHA are built on open-source digital platforms.",
+          "twist": "2018 asked what Aadhaar's open APIs imply (both statements true); 2022 asked which public apps are built on open-source platforms (all four).",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-017",
+            "2022-gs-031"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Energy technologies: nuclear, storage and biofuels",
+      "summary": "Beyond hydrogen, UPSC tests how non-fossil energy is produced and stored, usually by mixing up processes or overstating claims.",
+      "concepts": [
+        {
+          "name": "Fission, fusion and radioactive decay: which process powers what",
+          "core": "Power reactors use uranium fission and need only natural or low-enriched uranium (a few per cent U-235), not 60 per cent; India's pressurised heavy water reactors run on natural uranium. ITER is a fusion experiment that joins hydrogen isotopes as in the Sun, and the radioisotope thermoelectric generators on spacecraft turn heat from the natural decay of plutonium-238 into electricity, with no chain reaction.",
+          "twist": "2016 asked what ITER's success would give India (fusion reactors, not thorium use or better fission); 2023 used statement-reason on why India still relies on coal, with an inflated enrichment figure; 2024 asked about RTGs, with the trap that they are miniature fission reactors.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-gs-079",
+            "2023-gs-011",
+            "2024-gs-031"
+          ]
+        },
+        {
+          "name": "Energy storage and distributed energy: batteries, pumped hydro, DERs",
+          "core": "Distributed energy resources are small generation or storage units close to the user (rooftop solar, batteries, fuel cells, small biomass generators). Pumped-storage hydropower is long-duration storage that pumps water uphill when power is surplus and releases it through turbines at peak demand. In lithium-ion batteries the cathode contains lithium with metals such as nickel and cobalt, while graphite is the anode.",
+          "twist": "2024 asked twice in one paper: which items are DERs (all four) and what pumped storage is for (long-duration storage, not irrigation); 2025 went inside the battery, asking which elements usually make up cathodes (graphite is the odd one out).",
+          "strength": "same-concept",
+          "questions": [
+            "2024-gs-027",
+            "2024-gs-038",
+            "2025-gs-043"
+          ]
+        },
+        {
+          "name": "Advanced biofuels: algae and Sustainable Aviation Fuel feedstocks",
+          "core": "Biofuels can be made from algae grown on land (ponds, raceways, photobioreactors) as well as at sea, and Sustainable Aviation Fuel can be made from agricultural residues, corn grain, sewage sludge and wood waste. The barriers are costly technology and the large scale needed for viability.",
+          "twist": "2017 asked what limits algal biofuel in developing countries (trap: algae can be grown only in seas); 2024 asked which feedstocks can make SAF (all four).",
+          "strength": "same-concept",
+          "questions": [
+            "2017-gs-022",
+            "2024-gs-046"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Astrophysics and gravitational waves",
+      "summary": "The physics of black holes, gravitational waves and stars comes back whenever a big discovery or mission is in the news.",
+      "concepts": [
+        {
+          "name": "Gravitational waves and their detectors (LIGO, LISA)",
+          "core": "Gravitational waves are ripples in space-time predicted by general relativity; LIGO first detected them in 2015, from two merging black holes. eLISA (now LISA) is a planned space detector: three spacecraft flying in a triangle with lasers between them to measure tiny changes in distance.",
+          "twist": "2017 asked the purpose of eLISA; 2019 asked the significance of observing a black-hole merger (gravitational waves detected); 2020 described the three-spacecraft laser triangle and asked its name (Evolved LISA, with LISA Pathfinder as the trap).",
+          "strength": "same-fact",
+          "questions": [
+            "2017-gs-087",
+            "2019-gs-097",
+            "2020-gs-043"
+          ]
+        },
+        {
+          "name": "General relativity, black holes and cosmology terms",
+          "core": "General relativity says matter warps space-time, so gravity bends light and the universe can expand. A black hole has an event horizon, beyond which nothing escapes, and a singularity at its centre; string theory and the Standard Model are frameworks for fundamental physics. All these belong to the study of the universe.",
+          "twist": "2017 grouped four terms and asked their context (understanding the universe); 2018 asked which phenomena general relativity predicted (key: all three); 2019 used 'singularity' and 'wormhole' as distractors in the black-hole merger question.",
+          "strength": "same-concept",
+          "questions": [
+            "2017-gs-044",
+            "2018-gs-062",
+            "2019-gs-097"
+          ]
+        },
+        {
+          "name": "Stars and their life cycle: giants vs dwarfs, pulsars, cepheids",
+          "core": "Massive stars fuse their fuel much faster and so live much shorter lives than dwarf stars; when massive stars run out of fuel and collapse they can form neutron stars seen as pulsars. Cepheids are stars that brighten and dim at a regular period, and nebulae are clouds of gas and dust.",
+          "twist": "2023 matched cepheids, nebulae and pulsars against swapped descriptions (only pulsars right); 2024 used statement-reason, pairing a true reason (giants fuse faster) with a false claim (giants live longer).",
+          "strength": "same-concept",
+          "questions": [
+            "2023-gs-056",
+            "2024-gs-032"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hydrogen as a fuel",
+      "summary": "Hydrogen has been asked almost every year since 2023 because of India's National Green Hydrogen Mission and clean-transport push.",
+      "concepts": [
+        {
+          "name": "Hydrogen in vehicles: H-CNG blends and fuel cell vehicles",
+          "core": "Hydrogen can be blended with CNG (around a fifth by volume was proposed for buses) to cut CO2, carbon monoxide and hydrocarbon emissions, though it does not eliminate carbon monoxide and costs more. In a fuel cell, hydrogen combines with oxygen to make electricity and the only exhaust is water vapour; battery and fuel cell vehicles are alternative powertrains.",
+          "twist": "2019 tested H-CNG for buses (traps: it 'eliminates' CO and is cheaper); 2023 listed direct combustion, gas blending and fuel cells as uses of green hydrogen; 2024 asked what a fuel cell vehicle emits (water vapour); 2025 asked whether battery, fuel cell and fuel cell-hybrid vehicles are alternative powertrains (all three).",
+          "strength": "same-concept",
+          "questions": [
+            "2019-gs-043",
+            "2023-gs-060",
+            "2024-gs-037",
+            "2025-gs-041"
+          ]
+        },
+        {
+          "name": "Green hydrogen: how it is made and which industries it decarbonises",
+          "core": "Green hydrogen is made by electrolysis of water using renewable electricity; hydrogen from natural gas is grey, and blue if the carbon is captured and stored. It can replace fossil-based hydrogen in fertiliser (ammonia), oil refining and steel making.",
+          "twist": "2023 asked twice in one paper, about its uses as a fuel and the industries it can decarbonise (all correct both times); 2026 tested the definition, with blue hydrogen offered as green, plus the mission's emission-cut target.",
+          "strength": "same-concept",
+          "questions": [
+            "2023-gs-060",
+            "2023-gs-099",
+            "2026-gs-045"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blockchain and the decentralised web",
+      "summary": "Blockchain and what is built on it (Web 3.0, NFTs, the metaverse) has been asked across 2018-2026, mostly about its defining features.",
+      "concepts": [
+        {
+          "name": "Blockchain as a shared, tamper-resistant ledger (not only crypto)",
+          "core": "A blockchain is a ledger copied across many computers, with blocks linked by cryptographic hashes and updated by consensus, so no single user controls it and recorded data are very hard to change. Cryptocurrency is only one use, and anyone can build applications on a public (permissionless) blockchain.",
+          "twist": "2018 simply paired blockchain with digital currency; 2020 tested public-ledger and permissionless features, with the trap that all its data are about cryptocurrency; 2026 added types of blockchain, treating 'consortium = blend of public and private' as wrong (that describes a hybrid chain).",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-064",
+            "2020-gs-040",
+            "2026-gs-086"
+          ]
+        },
+        {
+          "name": "Decentralised web: Web 3.0, NFTs and the metaverse",
+          "core": "Web 3.0 is a blockchain-based internet where users control their own data and networks are run collectively, not by one company. NFTs are unique, non-interchangeable blockchain tokens that can represent digital or physical assets, and the metaverse is a network of interoperable 3D virtual worlds where users can own virtual items.",
+          "twist": "2022 asked two sets in one paper (Web 3.0, all true; NFTs, with the trap that they trade at equivalency, which is what 'fungible' means); 2024 gave the definition and asked for the term (metaverse).",
+          "strength": "same-concept",
+          "questions": [
+            "2022-gs-032",
+            "2022-gs-069",
+            "2024-gs-048"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Materials and display technology",
+      "summary": "UPSC asks what new materials and lighting technologies can do, usually with one overstated use among true ones.",
+      "concepts": [
+        {
+          "name": "Lighting and display technologies: OLED, LED, sodium lamps, phosphors",
+          "core": "OLED pixels make their own light, so OLED screens can be flexible, rollable and transparent, unlike backlit LCDs. LED street lights are directional, last longer and show colours better than sodium lamps, which glow in all directions with a nearly single-colour yellow light. Some rare earth elements (europium, terbium) are phosphors used in screens.",
+          "twist": "2017 asked the advantages of OLED over LCD (all three); 2021 compared sodium and LED street lights (trap: sodium lamps last longer); 2025 used statement-reason to link rare earths in flat screens to their phosphorescence.",
+          "strength": "same-concept",
+          "questions": [
+            "2017-gs-074",
+            "2021-gs-072",
+            "2025-gs-081"
+          ]
+        },
+        {
+          "name": "Nanomaterials and hydrogels in medicine and products",
+          "core": "Carbon nanotubes can carry drugs and antigens in the body and are used in biosensors. Nanoparticles also occur naturally (volcanic ash, smoke), metal-oxide nanoparticles such as titanium dioxide and zinc oxide are used in cosmetics, and some released into the environment are unsafe. Hydrogels are used for controlled drug delivery.",
+          "twist": "2020 asked uses of carbon nanotubes (artificial capillaries rejected; the key also accepted biodegradability); 2022 tested nanoparticles with the trap that they do not exist in nature; 2024 asked where hydrogels are used, accepting only drug delivery.",
+          "strength": "same-concept",
+          "questions": [
+            "2020-gs-041",
+            "2022-gs-098",
+            "2024-gs-036"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI and quantum computing",
+      "summary": "Frontier computing is a recent favourite, with AI and quantum questions in 2020, 2022 and each year from 2025.",
+      "concepts": [
+        {
+          "name": "What AI and machine learning can do and how they work",
+          "core": "Machine learning is a subset of AI, and deep learning a subset of machine learning. Large language models assign probabilities to possible next words and are trained by optimisation to reduce prediction error; their outputs can be biased. UPSC treats established uses such as energy optimisation, disease diagnosis and text-to-speech as AI tasks.",
+          "twist": "2020 asked which tasks AI could do (traps: 'meaningful' stories and songs, wireless power transmission); 2025 slipped 'deep learning is a subset of machine learning' into a quantum chip question; 2026 asked how LLMs work, with 'unbiased outputs' as the trap.",
+          "strength": "same-concept",
+          "questions": [
+            "2020-gs-038",
+            "2025-gs-047",
+            "2026-gs-042"
+          ]
+        },
+        {
+          "name": "Quantum computing: qubits, new chips and the National Quantum Mission",
+          "core": "Quantum computers use qubits, which can be in a superposition of 0 and 1 and can be entangled. Microsoft's Majorana 1 chip (2025) aims at more stable topological qubits, and India's National Quantum Mission (2023) targets intermediate-scale computers of 50-1000 physical qubits through four thematic hubs.",
+          "twist": "2022 only asked the context of the word 'qubit'; 2025 tested a new chip and its maker (Microsoft, not AWS); 2026 tested the Indian mission's qubit target and hub structure.",
+          "strength": "same-concept",
+          "questions": [
+            "2022-gs-035",
+            "2025-gs-047",
+            "2026-gs-049"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wireless and optical communication",
+      "summary": "UPSC tests what a named communication technology is, its medium and its range.",
+      "concepts": [
+        {
+          "name": "Wireless tech types: LTE/VoLTE, short-range devices, balloon internet",
+          "core": "LTE is the 4G data standard and VoLTE carries voice calls as data over it. Short-range devices such as RFID, Wi-Fi and wireless CCTV links are low-power radio systems for short distances, and Project Loon used stratospheric balloons to bring wireless internet to remote areas.",
+          "twist": "2016 asked what Project Loon was (wireless communication); 2019 tested LTE vs VoLTE with wrong generation labels and a 'voice-only' trap; 2022 asked which technologies count as short-range devices (all three).",
+          "strength": "same-concept",
+          "questions": [
+            "2016-gs-035",
+            "2019-gs-075",
+            "2022-gs-036"
+          ]
+        },
+        {
+          "name": "Li-Fi and visible light communication",
+          "core": "Li-Fi, a form of visible light communication, sends data by flickering LED light (roughly 375-780 nm) too fast for the eye to see. It is wireless and very fast and causes no radio interference, but it works only over short range because light does not pass through walls.",
+          "twist": "2016 asked two basic statements on Li-Fi (light as the medium, faster than WiFi); 2020 renamed it VLC and added wavelength, interference and range, with 'long-range' as the trap.",
+          "strength": "same-fact",
+          "questions": [
+            "2016-gs-005",
+            "2020-gs-039"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indian space missions and launch vehicles",
+      "summary": "ISRO's missions and rockets come back regularly, usually with an inflated 'first/only country' or a swapped vehicle role.",
+      "concepts": [
+        {
+          "name": "Indian space missions: what each did or achieved",
+          "core": "Know each mission's purpose and real claims: Mangalyaan (Mars Orbiter Mission) made India the first to reach Mars orbit on its first attempt, but not the second country; AstroSat is a multi-wavelength observatory, and India was not the only country besides the USA and Russia to launch one. Axiom-4 and Gaganyaan support microgravity research, while SpaDeX demonstrated docking.",
+          "twist": "2016 asked two mission questions built on inflated 'only/second country' claims and wrong numbers (AstroSat's mass and orbit); 2025 asked which of three recent missions support microgravity research (the key left out SpaDeX).",
+          "strength": "same-concept",
+          "questions": [
+            "2016-gs-087",
+            "2016-gs-091",
+            "2025-gs-083"
+          ]
+        },
+        {
+          "name": "Launch vehicles: PSLV, GSLV and private rockets",
+          "core": "PSLV mainly places earth-observation satellites in polar orbits, and GSLV mainly launches communication satellites towards geostationary orbit. Since 2020, IN-SPACe authorises and supports private launch firms such as Skyroot (Vikram rockets) and Agnikul (Agnibaan, with a 3D-printed engine).",
+          "twist": "2018 tested PSLV vs GSLV roles and stage make-up (PSLV's solid-liquid stage pattern was pinned on GSLV Mk III); 2026 moved to private players and IN-SPACe, with the trap that Skyroot developed liquid fuel for GSLV.",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-095",
+            "2026-gs-046"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Satellite navigation",
+      "summary": "Satellite navigation systems and what GPS is used for have been asked in 2018, 2023 and 2025.",
+      "concepts": [
+        {
+          "name": "Regional satellite navigation: NavIC (IRNSS) and Japan's QZSS",
+          "core": "Global systems are GPS (USA), GLONASS (Russia), Galileo (EU) and BeiDou (China); regional ones are India's NavIC and Japan's QZSS. NavIC has seven satellites, three geostationary and four geosynchronous, and covers India and about 1,500 km beyond its borders.",
+          "twist": "2018 tested NavIC's constellation, its coverage figure and a false claim of global coverage by 2019; 2023 asked which country has its own system (Japan), among countries that do not.",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-061",
+            "2023-gs-057"
+          ]
+        },
+        {
+          "name": "Uses of GPS and its augmentation (GAGAN)",
+          "core": "GPS provides precise time as well as position, so mobile networks, banks and power grids use it to synchronise. GAGAN, India's satellite-based augmentation system built by ISRO and the Airports Authority of India, corrects GPS signals for better accuracy and integrity, mainly for air traffic but also for other transport.",
+          "twist": "2018 asked where GPS can be used (all three, through timing); 2025 asked about GAGAN, with the trap that it benefits only aviation.",
+          "strength": "same-concept",
+          "questions": [
+            "2018-gs-055",
+            "2025-gs-094"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vaccines and immunity",
+      "summary": "COVID-19 and Nipah brought vaccine platforms and antibody-based treatment into the paper in 2021, 2022 and 2025.",
+      "concepts": [
+        {
+          "name": "Vaccine platforms: viral vector, mRNA and inactivated",
+          "core": "Vector vaccines are made by genetic engineering: a harmless virus or bacterium carries a gene for the pathogen's antigen into the body's cells. Covishield and Sputnik V use adenovirus vectors, Covaxin uses inactivated whole virus, and the Pfizer and Moderna vaccines use mRNA.",
+          "twist": "2021 asked in general terms whether vector vaccines use genetic engineering and whether both bacteria and viruses serve as vectors (both yes); 2022 tested the platform of named COVID-19 vaccines, with Covishield wrongly labelled mRNA.",
+          "strength": "same-concept",
+          "questions": [
+            "2021-gs-065",
+            "2022-gs-039"
+          ]
+        },
+        {
+          "name": "Adaptive immunity: B cells, T cells and monoclonal antibodies",
+          "core": "B cells make antibodies and T cells kill infected cells or coordinate the response, together protecting the body from pathogens. Monoclonal antibodies are lab-made copies of a single antibody that bind one specific antigen; they are used against cancers and viral infections.",
+          "twist": "2022 asked the role of B and T cells in one line; 2025 moved to man-made monoclonal antibodies, adding their use against Nipah virus.",
+          "strength": "same-concept",
+          "questions": [
+            "2022-gs-097",
+            "2025-gs-048"
+          ]
+        }
+      ]
+    }
+  ]
+}

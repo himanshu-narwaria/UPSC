@@ -1,0 +1,476 @@
+[
+ {
+  "qid": "2026-gs-041",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "Which of the following statements with regard to genetic medicine is/are correct?\n\n1. Genetic medicines correct/compensate for the faulty genes responsible for disease.\n2. Engineered viruses and lipid nanoparticles are used as carriers of the genetic medicine.\n3. Genetic medicines alter the entire DNA sequence.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Genetic medicine treats disease by acting on genes: adding a working copy, silencing a faulty one, or editing a specific error.\n\n- **1. Correct.** The aim is to correct or compensate for the faulty gene behind a disease.\n- **2. Correct.** Genetic material has to be carried into cells, usually by engineered viruses (such as adeno-associated virus and lentivirus vectors) or by lipid nanoparticles (also used for mRNA vaccines).\n- **3. Incorrect.** These therapies target a particular gene or a small stretch of DNA; they do not alter the entire DNA sequence of a person.\n\nRelated facts: CRISPR-based therapy for sickle cell disease and beta-thalassaemia was approved in the UK and US in 2023. Somatic gene therapy affects only the patient; germline editing (heritable changes) is widely prohibited.",
+  "items": [
+   {
+    "key": "2026-gs-041:1",
+    "label": "1",
+    "text": "Genetic medicines correct/compensate for the faulty genes responsible for disease.",
+    "role": "true-statement",
+    "why": "The aim is to correct or compensate for the faulty gene behind a disease."
+   },
+   {
+    "key": "2026-gs-041:2",
+    "label": "2",
+    "text": "Engineered viruses and lipid nanoparticles are used as carriers of the genetic medicine.",
+    "role": "true-statement",
+    "why": "Genetic material has to be carried into cells, usually by engineered viruses (such as adeno-associated virus and lentivirus vectors) or by lipid nanoparticles (also used for mRNA vaccines)."
+   },
+   {
+    "key": "2026-gs-041:3",
+    "label": "3",
+    "text": "Genetic medicines alter the entire DNA sequence.",
+    "role": "false-statement",
+    "why": "These therapies target a particular gene or a small stretch of DNA; they do not alter the entire DNA sequence of a person."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-042",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "Which of the following statements with regard to Large Language Models (LLMs) used in machine learning is/are correct?\n\n1. LLMs assign probabilities to the next possible words and then pick the one with the highest probability.\n2. LLMs process data through mathematical optimization to minimise prediction errors.\n3. LLMs produce unbiased outputs.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Large Language Models are neural networks trained on huge amounts of text to predict the next word (token) from the words before it.\n\n- **1. Accepted as correct.** The model assigns a probability to each possible next token. Choosing the most likely one is \"greedy\" decoding; in practice many systems sample from the distribution, which is why the same prompt can give different answers. The statement is a simplification, but it captures the basic idea.\n- **2. Correct.** Training adjusts the model's parameters by mathematical optimisation (gradient descent) to minimise prediction error, measured by a loss function.\n- **3. Incorrect.** LLMs can reproduce and even amplify biases present in their training data, so their outputs are not guaranteed to be unbiased.\n\nRelated fact: LLMs are based on the transformer architecture, introduced in 2017, whose \"attention\" mechanism weighs the relevance o",
+  "items": [
+   {
+    "key": "2026-gs-042:1",
+    "label": "1",
+    "text": "LLMs assign probabilities to the next possible words and then pick the one with the highest probability.",
+    "role": "true-statement",
+    "why": "The model assigns a probability to each possible next token. Choosing the most likely one is \"greedy\" decoding; in practice many systems sample from the distribution, which is why the same prompt can give different answers. The statement is a simplification, but it captures the basic idea."
+   },
+   {
+    "key": "2026-gs-042:2",
+    "label": "2",
+    "text": "LLMs process data through mathematical optimization to minimise prediction errors.",
+    "role": "true-statement",
+    "why": "Training adjusts the model's parameters by mathematical optimisation (gradient descent) to minimise prediction error, measured by a loss function."
+   },
+   {
+    "key": "2026-gs-042:3",
+    "label": "3",
+    "text": "LLMs produce unbiased outputs.",
+    "role": "false-statement",
+    "why": "LLMs can reproduce and even amplify biases present in their training data, so their outputs are not guaranteed to be unbiased."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-043",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "stem": "Which of the following statements with regard to stealth technology is/are correct?\n\n1. Stealth objects have a very small radar cross-section and are coated with Radar Absorbing Material.\n2. Stealth objects can be detected using specific frequencies.\n3. Stealth objects are coated with metamaterials to increase the scattering of electromagnetic radiation.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Stealth technology reduces how visible an object is to radar (and to infrared and other sensors), mainly by shaping and special coatings.\n\n- **1. Correct.** Stealth aircraft are shaped to have a very small **radar cross-section** and are coated with **radar-absorbing material** (RAM) that soaks up radar energy.\n- **2. Correct.** Stealth is tuned to particular radar bands. Low-frequency radars (VHF/UHF) and some other techniques can detect stealth aircraft more easily, though less precisely.\n- **3. Incorrect.** Metamaterial coatings are studied to *reduce* or redirect the reflection of radar waves back to the radar. Increasing scattering of radiation would make an object easier to detect.\n\nRelated fact: early stealth aircraft include the US F-117 and B-2; India's planned AMCA is a fifth-generation stealth fighter project.",
+  "items": [
+   {
+    "key": "2026-gs-043:1",
+    "label": "1",
+    "text": "Stealth objects have a very small radar cross-section and are coated with Radar Absorbing Material.",
+    "role": "true-statement",
+    "why": "Stealth aircraft are shaped to have a very small **radar cross-section** and are coated with **radar-absorbing material** (RAM) that soaks up radar energy."
+   },
+   {
+    "key": "2026-gs-043:2",
+    "label": "2",
+    "text": "Stealth objects can be detected using specific frequencies.",
+    "role": "true-statement",
+    "why": "Stealth is tuned to particular radar bands. Low-frequency radars (VHF/UHF) and some other techniques can detect stealth aircraft more easily, though less precisely."
+   },
+   {
+    "key": "2026-gs-043:3",
+    "label": "3",
+    "text": "Stealth objects are coated with metamaterials to increase the scattering of electromagnetic radiation.",
+    "role": "false-statement",
+    "why": "Metamaterial coatings are studied to *reduce* or redirect the reflection of radar waves back to the radar. Increasing scattering of radiation would make an object easier to detect."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-044",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "stem": "Which of the following statements with regard to Black Boxes used in modern aircrafts is/are correct?\n\n1. They carry a beacon emitting red light pulses to facilitate underwater detection.\n2. They record both the cockpit voice and flight data.\n3. Their memory units are made using either stainless steel or titanium.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Aircraft \"black boxes\" are flight recorders built to survive a crash; despite the name, they are painted bright orange so they can be found.\n\n- **1. Incorrect.** Their underwater locator beacon sends out **ultrasonic acoustic pulses** (about 37.5 kHz), detectable by sonar, not red light.\n- **2. Correct (as keyed).** The two recorders are the **Cockpit Voice Recorder** (cockpit audio and crew talk) and the **Flight Data Recorder** (speed, altitude, heading, control inputs and many other parameters). Together they record both kinds of data; some aircraft use a combined unit.\n- **3. Correct.** The crash-survivable memory unit is protected by a casing of stainless steel or titanium, with insulation against fire and impact.\n\nRelated fact: in India, accident investigations are carried out by the Aircraft Accident Investigation Bureau (AAIB) under the Ministry of Civil Aviation.",
+  "items": [
+   {
+    "key": "2026-gs-044:1",
+    "label": "1",
+    "text": "They carry a beacon emitting red light pulses to facilitate underwater detection.",
+    "role": "false-statement",
+    "why": "Their underwater locator beacon sends out **ultrasonic acoustic pulses** (about 37.5 kHz), detectable by sonar, not red light."
+   },
+   {
+    "key": "2026-gs-044:2",
+    "label": "2",
+    "text": "They record both the cockpit voice and flight data.",
+    "role": "true-statement",
+    "why": "The two recorders are the **Cockpit Voice Recorder** (cockpit audio and crew talk) and the **Flight Data Recorder** (speed, altitude, heading, control inputs and many other parameters). Together they record both kinds of data; some aircraft use a combined unit."
+   },
+   {
+    "key": "2026-gs-044:3",
+    "label": "3",
+    "text": "Their memory units are made using either stainless steel or titanium.",
+    "role": "true-statement",
+    "why": "The crash-survivable memory unit is protected by a casing of stainless steel or titanium, with insulation against fire and impact."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-045",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "Which of the following statements with regard to Green Hydrogen is/are correct?\n\n1. It is decarbonized hydrogen obtained from natural gas reforming combined with carbon capture and storage (CCS).\n2. It is produced using electrolysis of water with electricity generated by renewable energy.\n3. National Green Hydrogen Mission of India aims for abatement of nearly 50 MMT of annual greenhouse gas emissions by 2030.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "\"Green\" hydrogen is hydrogen made with renewable energy, chiefly by splitting water through electrolysis.\n\n- **1. Incorrect.** Hydrogen from natural gas reforming with carbon capture and storage is called **blue** hydrogen. Without capture it is **grey** hydrogen.\n- **2. Correct.** Electrolysis of water using electricity from renewable sources is the standard route for green hydrogen.\n- **3. Correct.** The National Green Hydrogen Mission (approved January 2023) targets about 5 MMT of green hydrogen production a year by 2030 and the abatement of nearly 50 MMT of annual greenhouse gas emissions.\n**Disputed:** This question is under challenge before the CAT; our sources do not give the petitioners' grounds. One arguable point is that India's Green Hydrogen Standard (2023) defines green hydrogen by an emissions ceiling and also allows routes such as biomass conversion, so statement 2 describ",
+  "items": [
+   {
+    "key": "2026-gs-045:1",
+    "label": "1",
+    "text": "It is decarbonized hydrogen obtained from natural gas reforming combined with carbon capture and storage (CCS).",
+    "role": "false-statement",
+    "why": "Hydrogen from natural gas reforming with carbon capture and storage is called **blue** hydrogen. Without capture it is **grey** hydrogen."
+   },
+   {
+    "key": "2026-gs-045:2",
+    "label": "2",
+    "text": "It is produced using electrolysis of water with electricity generated by renewable energy.",
+    "role": "true-statement",
+    "why": "Electrolysis of water using electricity from renewable sources is the standard route for green hydrogen."
+   },
+   {
+    "key": "2026-gs-045:3",
+    "label": "3",
+    "text": "National Green Hydrogen Mission of India aims for abatement of nearly 50 MMT of annual greenhouse gas emissions by 2030.",
+    "role": "true-statement",
+    "why": "The National Green Hydrogen Mission (approved January 2023) targets about 5 MMT of green hydrogen production a year by 2030 and the abatement of nearly 50 MMT of annual greenhouse gas emissions."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-046",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "Consider the following statements with regard to involvement of private entities in India’s space programme:\n\n1. The Indian National Space Promotion and Authorisation Centre (IN-SPACe) is an autonomous agency formed to facilitate participation of private entities.\n2. Agnikul Cosmos launched the world’s first flight using 3D-printed rocket engine.\n3. Skyroot Aerospace has developed liquid fuel for GSLV.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "India opened the space sector to private firms in 2020, with IN-SPACe as the single-window regulator and promoter.\n\n- **1. Correct.** IN-SPACe is an autonomous agency under the Department of Space that authorises and supports private space activities.\n- **2. Accepted as correct.** Agnikul Cosmos launched Agnibaan SOrTeD from its own launchpad at Sriharikota on 30 May 2024, powered by Agnilet, which the company describes as the world's first single-piece 3D-printed (semi-cryogenic) rocket engine.\n- **3. Incorrect.** Skyroot Aerospace builds its own Vikram rockets; Vikram-S (November 2022) was India's first privately built rocket to fly. It has not developed liquid fuel for ISRO's GSLV.\n\n**Disputed:** Statement 2 is the weak point: other companies flew 3D-printed engines earlier (for example, Rocket Lab's Electron used largely 3D-printed engines from 2017). Agnikul's \"first\" claim is speci",
+  "items": [
+   {
+    "key": "2026-gs-046:1",
+    "label": "1",
+    "text": "The Indian National Space Promotion and Authorisation Centre (IN-SPACe) is an autonomous agency formed to facilitate participation of private entities.",
+    "role": "true-statement",
+    "why": "IN-SPACe is an autonomous agency under the Department of Space that authorises and supports private space activities."
+   },
+   {
+    "key": "2026-gs-046:2",
+    "label": "2",
+    "text": "Agnikul Cosmos launched the world’s first flight using 3D-printed rocket engine.",
+    "role": "true-statement",
+    "why": "Agnikul Cosmos launched Agnibaan SOrTeD from its own launchpad at Sriharikota on 30 May 2024, powered by Agnilet, which the company describes as the world's first single-piece 3D-printed (semi-cryogenic) rocket engine."
+   },
+   {
+    "key": "2026-gs-046:3",
+    "label": "3",
+    "text": "Skyroot Aerospace has developed liquid fuel for GSLV.",
+    "role": "false-statement",
+    "why": "Skyroot Aerospace builds its own Vikram rockets; Vikram-S (November 2022) was India's first privately built rocket to fly. It has not developed liquid fuel for ISRO's GSLV."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-047",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "stem": "Which of the following statements with regard to drone swarms is/are correct?\n\n1. They use Terahertz band of frequency to communicate with the command centre.\n2. Individual drones in the swarm can communicate with other drones in the swarm.\n3. GPS Spoofing is a commonly used technique to counter drone swarm attack.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "A drone swarm is a group of drones that coordinate with each other to act together, often with a degree of autonomy.\n\n- **1. Incorrect.** Drones and swarms usually communicate over ordinary radio frequencies (for example 2.4 GHz and 5.8 GHz bands) or satellite links. Terahertz communication is still largely experimental and is not the standard band.\n- **2. Correct.** Drones in a swarm share position and task information with each other (often through a mesh network), which lets them adjust as a group without separate commands for each drone.\n- **3. Correct.** Counter-drone systems commonly use **GPS spoofing** (feeding false navigation signals) and **jamming**, alongside lasers, interceptor drones and guns.\n\nRelated fact: swarms are hard to stop with conventional air defence because they are cheap, numerous and can absorb losses, which is why electronic counter-measures matter.",
+  "items": [
+   {
+    "key": "2026-gs-047:1",
+    "label": "1",
+    "text": "They use Terahertz band of frequency to communicate with the command centre.",
+    "role": "false-statement",
+    "why": "Drones and swarms usually communicate over ordinary radio frequencies (for example 2.4 GHz and 5.8 GHz bands) or satellite links. Terahertz communication is still largely experimental and is not the standard band."
+   },
+   {
+    "key": "2026-gs-047:2",
+    "label": "2",
+    "text": "Individual drones in the swarm can communicate with other drones in the swarm.",
+    "role": "true-statement",
+    "why": "Drones in a swarm share position and task information with each other (often through a mesh network), which lets them adjust as a group without separate commands for each drone."
+   },
+   {
+    "key": "2026-gs-047:3",
+    "label": "3",
+    "text": "GPS Spoofing is a commonly used technique to counter drone swarm attack.",
+    "role": "true-statement",
+    "why": "Counter-drone systems commonly use **GPS spoofing** (feeding false navigation signals) and **jamming**, alongside lasers, interceptor drones and guns."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-048",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "Which of the following statements with regard to GenomeIndia Project is/are correct?\n\n1. It is a part of the Human Genome Project.\n2. The project is funded by the Department of Biotechnology (DBT), Government of India.\n3. Its primary aim is to build a catalogue of genetic diversity of the Indian population.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "The GenomeIndia Project, launched in 2020, set out to build a reference map of the genetic diversity of Indians.\n\n- **1. Incorrect.** It is an Indian national project, not part of the international Human Genome Project (1990–2003).\n- **2. Correct.** It is funded and coordinated by the **Department of Biotechnology**, with a consortium of research institutions taking part.\n- **3. Correct.** Its main aim is a catalogue of genetic variation across Indian populations, based on whole-genome sequencing of 10,000 healthy individuals from many communities.\n\nRelated facts: the data are held at the Indian Biological Data Centre in Faridabad. Such a database helps in finding disease-linked variants, designing diagnostic tests and developing precision medicine suited to Indian populations.",
+  "items": [
+   {
+    "key": "2026-gs-048:1",
+    "label": "1",
+    "text": "It is a part of the Human Genome Project.",
+    "role": "false-statement",
+    "why": "It is an Indian national project, not part of the international Human Genome Project (1990–2003)."
+   },
+   {
+    "key": "2026-gs-048:2",
+    "label": "2",
+    "text": "The project is funded by the Department of Biotechnology (DBT), Government of India.",
+    "role": "true-statement",
+    "why": "It is funded and coordinated by the **Department of Biotechnology**, with a consortium of research institutions taking part."
+   },
+   {
+    "key": "2026-gs-048:3",
+    "label": "3",
+    "text": "Its primary aim is to build a catalogue of genetic diversity of the Indian population.",
+    "role": "true-statement",
+    "why": "Its main aim is a catalogue of genetic variation across Indian populations, based on whole-genome sequencing of 10,000 healthy individuals from many communities."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-049",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "Which of the following statements with regard to the National Quantum Mission (NQM) is/are correct?\n\n1. It aims at developing intermediate-scale quantum computers with 50 – 1000 physical qubits.\n2. Its implementation includes setting up of four Thematic Hubs (T-Hubs) in academic and national R&D institutes across India.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "The National Quantum Mission was approved by the Union Cabinet in April 2023 and runs to 2030–31 under the Department of Science and Technology.\n\n- **1. Correct.** One of its targets is intermediate-scale quantum computers with **50–1000 physical qubits** over about eight years, on platforms such as superconducting and photonic technologies.\n- **2. Correct.** It is implemented through **four Thematic Hubs (T-Hubs)** in leading institutes: quantum computing, quantum communication, quantum sensing and metrology, and quantum materials and devices.\n\nSo both statements are correct. Other aims include satellite-based secure quantum communication between ground stations about 2,000 km apart, inter-city quantum key distribution, and magnetometers and atomic clocks of high sensitivity. The hubs are hosted at institutions such as IISc Bengaluru, IIT Madras, IIT Bombay and IIT Delhi.",
+  "items": [
+   {
+    "key": "2026-gs-049:1",
+    "label": "1",
+    "text": "It aims at developing intermediate-scale quantum computers with 50 – 1000 physical qubits.",
+    "role": "true-statement",
+    "why": "One of its targets is intermediate-scale quantum computers with **50–1000 physical qubits** over about eight years, on platforms such as superconducting and photonic technologies."
+   },
+   {
+    "key": "2026-gs-049:2",
+    "label": "2",
+    "text": "Its implementation includes setting up of four Thematic Hubs (T-Hubs) in academic and national R&D institutes across India.",
+    "role": "true-statement",
+    "why": "It is implemented through **four Thematic Hubs (T-Hubs)** in leading institutes: quantum computing, quantum communication, quantum sensing and metrology, and quantum materials and devices."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-068",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "stem": "Which of the following items of defence hardware is/are manufactured in India?\n\n1. Su-30 MKI Fighter Jets\n2. T-90 MK-III Tanks\n3. Akula Class Submarine\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 and 2",
+   "b": "1 and 3",
+   "c": "1 only",
+   "d": "2 only"
+  },
+  "answer": "a",
+  "explanation": "**Su-30 MKI** and **T-90** are built in India under licence from Russia; Akula-class submarines are Russian-built.\n\n- **1. Yes.** Hindustan Aeronautics Limited builds the Su-30 MKI at its Nashik plant.\n- **2. Yes.** T-90 tanks (the \"Bhishma\") are produced at the Heavy Vehicles Factory, Avadi (Chennai), under licence, and later variants are also made there.\n- **3. No.** Akula-class nuclear-powered attack submarines are Russian. India has **leased** one (as INS Chakra); it did not build them.\n\nIndia's own nuclear submarine programme is the Arihant class of ballistic missile submarines, built at Visakhapatnam.",
+  "items": [
+   {
+    "key": "2026-gs-068:1",
+    "label": "1",
+    "text": "Su-30 MKI Fighter Jets",
+    "role": "true-statement",
+    "why": "Hindustan Aeronautics Limited builds the Su-30 MKI at its Nashik plant."
+   },
+   {
+    "key": "2026-gs-068:2",
+    "label": "2",
+    "text": "T-90 MK-III Tanks",
+    "role": "true-statement",
+    "why": "T-90 tanks (the \"Bhishma\") are produced at the Heavy Vehicles Factory, Avadi (Chennai), under licence, and later variants are also made there."
+   },
+   {
+    "key": "2026-gs-068:3",
+    "label": "3",
+    "text": "Akula Class Submarine",
+    "role": "false-statement",
+    "why": "Akula-class nuclear-powered attack submarines are Russian. India has **leased** one (as INS Chakra); it did not build them."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-079",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "Which of the following statements about DHRUV64 is/are correct?\n\n1. It is the third chip fabricated under the DIR-V Programme with an overall aim to enable the creation of microprocessors for India.\n2. It is India’s first homegrown 1.0 GHz, 64-bit dual-core microprocessor.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "**DHRUV64** is a microprocessor developed by **C-DAC** and launched in December 2025, under the **Digital India RISC-V (DIR-V)** programme.\n\n- **1. Correct.** It is the third chip fabricated under DIR-V, after THEJAS32 and THEJAS64. DIR-V aims to create a family of indigenous microprocessors based on the open-source RISC-V instruction set.\n- **2. Correct.** It is described as India's first homegrown **1.0 GHz, 64-bit dual-core** microprocessor.\n\nIt is meant for uses such as telecom equipment, industrial automation, automotive electronics and networking. Related fact: RISC-V is an open, royalty-free instruction set, unlike proprietary ones such as x86 and ARM, which suits indigenous chip design. Earlier Indian processor projects include SHAKTI from IIT Madras.",
+  "items": [
+   {
+    "key": "2026-gs-079:1",
+    "label": "1",
+    "text": "It is the third chip fabricated under the DIR-V Programme with an overall aim to enable the creation of microprocessors for India.",
+    "role": "true-statement",
+    "why": "It is the third chip fabricated under DIR-V, after THEJAS32 and THEJAS64. DIR-V aims to create a family of indigenous microprocessors based on the open-source RISC-V instruction set."
+   },
+   {
+    "key": "2026-gs-079:2",
+    "label": "2",
+    "text": "It is India’s first homegrown 1.0 GHz, 64-bit dual-core microprocessor.",
+    "role": "true-statement",
+    "why": "It is described as India's first homegrown **1.0 GHz, 64-bit dual-core** microprocessor."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-080",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "stem": "The Bureau of Indian Standard (BIS) recently introduced a national standard to test and assess bomb disposal system. Which of the following statements with regard to this system is/are correct?\n\n1. The new standard is known as IS 19445 : 2025.\n2. It will improve interoperability of equipment across agencies.\n3. It was developed by TBRL, DRDO in collaboration with the 30<sup>th</sup> Central Scientific Research Institute, Russia.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1 only"
+  },
+  "answer": "c",
+  "explanation": "In December 2025 the Bureau of Indian Standards issued **IS 19445:2025**, India's first standard for testing bomb disposal systems such as bomb blankets, baskets and inhibitors.\n\n- **1. Correct.** The standard is IS 19445:2025, covering performance tests such as blast-pressure reduction, fragment impact and fireball size.\n- **2. Correct.** A common benchmark lets agencies (police, central armed forces, airport security and others) compare and procure equipment that works to the same specifications, improving interoperability.\n- **3. Incorrect.** It was developed through BIS's own committee process, by a panel convened by DRDO's **Terminal Ballistics Research Laboratory (TBRL), Chandigarh**, at the request of the Ministry of Home Affairs and TBRL. Official accounts mention no collaboration with a Russian institute.\n\nThe standard is voluntary, meant for procurement agencies, manufacturers ",
+  "items": [
+   {
+    "key": "2026-gs-080:1",
+    "label": "1",
+    "text": "The new standard is known as IS 19445 : 2025.",
+    "role": "true-statement",
+    "why": "The standard is IS 19445:2025, covering performance tests such as blast-pressure reduction, fragment impact and fireball size."
+   },
+   {
+    "key": "2026-gs-080:2",
+    "label": "2",
+    "text": "It will improve interoperability of equipment across agencies.",
+    "role": "true-statement",
+    "why": "A common benchmark lets agencies (police, central armed forces, airport security and others) compare and procure equipment that works to the same specifications, improving interoperability."
+   },
+   {
+    "key": "2026-gs-080:3",
+    "label": "3",
+    "text": "It was developed by TBRL, DRDO in collaboration with the 30<sup>th</sup> Central Scientific Research Institute, Russia.",
+    "role": "false-statement",
+    "why": "It was developed through BIS's own committee process, by a panel convened by DRDO's **Terminal Ballistics Research Laboratory (TBRL), Chandigarh**, at the request of the Ministry of Home Affairs and TBRL. Official accounts mention no collaboration with a Russian institute."
+   }
+  ]
+ },
+ {
+  "qid": "2026-gs-086",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "Which of the following statements regarding the features of blockchain technology are correct?\n\n1. Records stored in the database may be made visible to relevant stakeholders without risk of alteration.\n2. Copies of the entire database are stored on multiple computers on a network, syncing within seconds.\n3. Consortium blockchain is a blend of public and private blockchains allowing selective data access.\n4. Mathematical algorithms make it impossible to change or delete any data once recorded and accepted.\n\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 and 3",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 4",
+   "d": "1 and 4 only"
+  },
+  "answer": "c",
+  "explanation": "Blockchain is a shared, distributed ledger: records are grouped into blocks, chained by cryptographic hashes and agreed by consensus. The key accepts 1, 2 and 4.\n\n- **1. Correct.** Records can be shared with permitted stakeholders while hashing makes tampering evident.\n- **2. Correct.** Every participating node keeps a copy of the ledger, and copies are updated across the network.\n- **3. Not accepted.** A consortium blockchain is run by a group of organisations that control who joins. A blend of public and private chains is usually called a **hybrid** blockchain.\n- **4. Accepted as correct.** Changing an accepted block would mean redoing all later blocks across most of the network, so records are in practice immutable.\n\n**Disputed:** Under challenge before the CAT. \"Impossible\" in statement 4 overstates immutability: whoever controls most of a network's computing power can rewrite recent",
+  "items": [
+   {
+    "key": "2026-gs-086:1",
+    "label": "1",
+    "text": "Records stored in the database may be made visible to relevant stakeholders without risk of alteration.",
+    "role": "true-statement",
+    "why": "Records can be shared with permitted stakeholders while hashing makes tampering evident."
+   },
+   {
+    "key": "2026-gs-086:2",
+    "label": "2",
+    "text": "Copies of the entire database are stored on multiple computers on a network, syncing within seconds.",
+    "role": "true-statement",
+    "why": "Every participating node keeps a copy of the ledger, and copies are updated across the network."
+   },
+   {
+    "key": "2026-gs-086:3",
+    "label": "3",
+    "text": "Consortium blockchain is a blend of public and private blockchains allowing selective data access.",
+    "role": "false-statement",
+    "why": "A consortium blockchain is run by a group of organisations that control who joins. A blend of public and private chains is usually called a **hybrid** blockchain."
+   },
+   {
+    "key": "2026-gs-086:4",
+    "label": "4",
+    "text": "Mathematical algorithms make it impossible to change or delete any data once recorded and accepted.",
+    "role": "true-statement",
+    "why": "Changing an accepted block would mean redoing all later blocks across most of the network, so records are in practice immutable."
+   }
+  ]
+ }
+]

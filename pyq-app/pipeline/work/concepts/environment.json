@@ -1,0 +1,681 @@
+{
+ "group": "environment",
+ "themes": [
+  {
+   "name": "Animal and plant natural history",
+   "summary": "Since about 2019 UPSC asks general-biology facts about familiar animals and plants, usually as 'how many of these' sets.",
+   "concepts": [
+    {
+     "name": "Animal behaviour and life-history traits",
+     "core": "Elephant herds are led by an older female and gestation can reach about 22 months; hedgehogs and pangolins roll up for defence; the Malabar civet is nocturnal; Indian squirrels nest in trees and store food in the ground; orangutans use sticks as tools; lions have no fixed breeding season, cheetahs do not roar, and leopards do scent-mark; honeybees use the waggle dance; gibbons brachiate.",
+     "twist": "Statement sets on one animal (2016 Kharai camel, 2020 elephants, 2023 squirrels, 2024 big cats, 2026 gibbons) alternate with 'which animal does X' items (2021 rolling up, 2023 nocturnal, waggle dance and tool use).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-044",
+      "2020-gs-072",
+      "2021-gs-023",
+      "2023-gs-014",
+      "2023-gs-015",
+      "2023-gs-017",
+      "2023-gs-019",
+      "2024-gs-025",
+      "2026-gs-022"
+     ]
+    },
+    {
+     "name": "'Some species of group X can do Y' statements",
+     "core": "Large groups almost always contain species with unusual traits: herbivorous turtles, fish and marine mammals; viviparous snakes; symbiotic cnidarians, fungi and protozoa; medicinal, psychoactive, insecticidal and bioluminescent mushrooms; poisonous butterflies, fish and frogs. Parasitoids, however, are found in beetles, flies and wasps but not centipedes or termites.",
+     "twist": "In 2019, 2021, 2023 and 2024 (poisonous species) the answer was 'all', which trains students to pick 'all'; the 2024 parasitoid question broke the pattern with 'only three'.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-028",
+      "2021-gs-030",
+      "2023-gs-016",
+      "2024-gs-018",
+      "2024-gs-029"
+     ]
+    },
+    {
+     "name": "Identify the animal group from a list of names",
+     "core": "Ceylon frogmouth, coppersmith barbet, grey-chinned minivet and white-throated redstart are birds; golden mahseer is a fish; cicada, froghopper and pond skater are insects (true bugs); the Gooty tarantula is a spider, not a crustacean.",
+     "twist": "2020 and 2024 asked what group a list belongs to; 2022 flipped it to 'which is not a bird'; 2025 hid the classification inside a statement about a tarantula.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-074",
+      "2022-gs-047",
+      "2024-gs-021",
+      "2025-gs-037"
+     ]
+    },
+    {
+     "name": "Useful plants and fungi in the news",
+     "core": "Himalayan nettle gives textile fibre; lemongrass is used in natural mosquito repellent; tamarind is mostly collected as minor forest produce and India exports tamarind and moringa seeds; gucchi is a wild morel fungus of Himalayan forests, not commercially cultivated.",
+     "twist": "Every version asks what the species is used for or where it comes from, changing species each time (2019 nettle, 2021 lemongrass and moringa/tamarind, 2022 gucchi).",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-031",
+      "2021-gs-021",
+      "2021-gs-063",
+      "2022-gs-045"
+     ]
+    },
+    {
+     "name": "Legumes and nitrogen-fixing plants",
+     "core": "Members of the pea family (Fabaceae), such as alfalfa, clover, chickpea, groundnut, horse-gram and soybean, host Rhizobium in root nodules and fix nitrogen; moringa, amaranth, spinach and purslane are not legumes.",
+     "twist": "2021 slipped 'moringa is leguminous' into a tree statement set (false); 2022 asked which plants fix nitrogen; 2024 asked how many crops belong to the pea family.",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-063",
+      "2022-gs-048",
+      "2024-gs-019"
+     ]
+    },
+    {
+     "name": "Symbiosis and coevolved partnerships",
+     "core": "Symbiosis is a close long-term relationship between species: corals with algae, fungi in lichens and mycorrhizae, protozoa in termite guts; leafcutter ants farm fungi; each fig species depends on its own fig wasp for pollination.",
+     "twist": "2021 asked which groups have symbiotic species; 2022 asked which organism farms fungi; 2024 asked which tree has a single coevolved pollinator (fig).",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-030",
+      "2022-gs-090",
+      "2024-gs-028"
+     ]
+    },
+    {
+     "name": "Invasive species and who tracks them",
+     "core": "Prosopis juliflora is an invasive shrub that reduces local biodiversity; IUCN's Invasive Species Specialist Group runs the Global Invasive Species Database.",
+     "twist": "2018 asked why a named invader is in the news; 2023 asked which organisation the ISSG belongs to.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-086",
+      "2023-gs-013"
+     ]
+    },
+    {
+     "name": "State symbols: state butterfly and state flower",
+     "core": "Maharashtra was the first state to name a State Butterfly (Blue Mormon, 2015); the foxtail orchid is the state flower of Arunachal Pradesh and Assam.",
+     "twist": "2016 asked which state declared a butterfly first; 2026 put the state-flower fact inside a three-statement set on the orchid.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-090",
+      "2026-gs-036"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pollution sources, pollutants and treatment",
+   "summary": "UPSC keeps asking which pollutant comes from which source and which everyday product hides a harmful chemical.",
+   "concepts": [
+    {
+     "name": "Harmful chemicals hidden in everyday products",
+     "core": "Lead has been found in lipstick, brominated vegetable oil in soft drinks and MSG in fast food; carbofuran, phorate and similar are pesticides; BPA is a building block of polycarbonate; triclosan is in toiletries; PFAS 'forever chemicals' persist and bioaccumulate.",
+     "twist": "2017 matched products to chemicals; 2019 asked what a list of chemicals is used as; 2021 asked twice from opposite ends (which plastic contains BPA, which product contains triclosan); 2024 tested PFAS properties in a statement set.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-073",
+      "2019-gs-039",
+      "2021-gs-074",
+      "2021-gs-075",
+      "2024-gs-017"
+     ]
+    },
+    {
+     "name": "Plastics in unexpected places and plastic types",
+     "core": "Microbeads in cosmetics harm marine life; BPA belongs to polycarbonate; PET can be blended with natural fibres and recycled but is not safe for every alcoholic drink and emits greenhouse gases when burnt; chewing-gum base, cigarette filters, eyeglass lenses and car tyres contain plastic.",
+     "twist": "2019 and 2021 asked single facts; 2022 used a four-statement set on PET; 2024 turned chewing gum into a Statement I/II item; 2025 asked 'how many contain plastic' (all three).",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-030",
+      "2021-gs-074",
+      "2022-gs-046",
+      "2024-gs-022",
+      "2025-gs-044"
+     ]
+    },
+    {
+     "name": "Sulphur dioxide from coal, smelters and fuel oil",
+     "core": "SO2 comes mainly from burning sulphur-bearing fuels and ores: coal power plants (the largest source, per the US EPA), copper smelting from sulphide ores and furnace oil; coal ash also carries arsenic, lead and mercury, and Indian coal has high ash content.",
+     "twist": "2020 asked about coal plants, 2021 asked about copper smelters (CO was the trap) and furnace oil in the same paper, and 2024 asked which source is largest.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-079",
+      "2021-gs-017",
+      "2021-gs-018",
+      "2024-gs-090"
+     ]
+    },
+    {
+     "name": "Which gases count: AQI, acid rain, crop burning, WHO guidelines",
+     "core": "India's AQI uses pollutants such as CO, NO2, SO2, ozone and particulates (not CO2 or methane); acid rain comes from SO2 and NOx; burning crop residue releases CO, methane, SO2 and ozone-forming gases; the 2021 WHO guidelines set PM2.5 at 15 µg/m³ (24-hour) and 5 µg/m³ (annual).",
+     "twist": "2016 asked which gases enter the AQI; 2019 asked which gases crop burning releases (all four); 2022 asked both acid-rain gases and WHO guideline numbers, where PM10 entering the bloodstream and ozone peaking in bad weather were the false lines.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-086",
+      "2019-gs-035",
+      "2022-gs-044",
+      "2022-gs-100"
+     ]
+    },
+    {
+     "name": "Slag and ash: reuse in roads and their hazards",
+     "core": "Steel slag can be used for road bases, soil improvement and cement; copper slag, cold-mix asphalt and geotextiles are preferred for low-carbon rural roads; copper slag can leach heavy metals, and coal ash contains toxic trace elements.",
+     "twist": "2020 asked twice from the reuse side (steel slag uses, rural road materials) and once on coal ash; 2021 turned to the hazard side of copper slag.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-076",
+      "2020-gs-078",
+      "2020-gs-079",
+      "2021-gs-017"
+     ]
+    },
+    {
+     "name": "Sources of specific toxic pollutants: benzene, magnetite, mercury",
+     "core": "Benzene exposure comes from vehicle exhaust, tobacco smoke and wood burning; magnetite nanoparticles come from vehicle brakes and engines and power plants; mercury comes mainly from small-scale gold mining and coal-fired power plants.",
+     "twist": "Every version gives a list of possible sources and asks which ones apply (2020, 2021); 2023 added a trap claim that there is no known safe level of mercury exposure, which the key treated as wrong.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-048",
+      "2021-gs-025",
+      "2023-gs-059"
+     ]
+    },
+    {
+     "name": "Clean-up technologies: bioremediation, waste-to-energy, activated carbon",
+     "core": "Bioremediation speeds up natural biodegradation (and can use engineered microbes) but cannot fully remove every heavy metal; pyrolysis and plasma gasification turn waste into fuel; activated carbon removes pollutants from effluents by adsorption on its large surface area.",
+     "twist": "2017 tested limits of bioremediation; 2019 asked which field two technical terms belong to; 2025 used a three-statement explain-the-claim format on activated carbon.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-014",
+      "2019-gs-026",
+      "2025-gs-050"
+     ]
+    },
+    {
+     "name": "Water quality and biological wastewater treatment",
+     "core": "BOD measures the oxygen microbes need to break down organic matter and is a standard test of water pollution; biofilters in recirculating aquaculture use bacteria to turn ammonia into nitrate; membrane bioreactors combine biological treatment with membrane filtration for wastewater.",
+     "twist": "2017 asked what BOD measures; 2023 asked how many functions of biofilters are right; 2024 asked which field membrane bioreactors belong to.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-059",
+      "2023-gs-055",
+      "2024-gs-039"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Protected areas and where species live",
+   "summary": "Locating a species or park on India's map is one of UPSC's most reliable environment patterns.",
+   "concepts": [
+    {
+     "name": "Where to find a species in its natural habitat",
+     "core": "Match species to habitat: Great Hornbill in the Western Ghats, gharial in the Chambal, hard-ground barasingha in Kanha, musk deer in high Himalayan parks like Askot and Gangotri, blue-finned mahseer in the Cauvery, rusty-spotted cat in the Eastern Ghats, western hoolock gibbon in north-east sanctuaries; Kuno was the proposed second home for Gir lions.",
+     "twist": "The same idea is asked as a single 'best place to see' (2016, 2017), a site for translocation (2017), a pair-matching table (2019, Irrawaddy dolphin in the Chambal was false), a park known for a subspecies (2020), a multi-select of sanctuaries (2020) and statements about one species (2026).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-022",
+      "2017-gs-067",
+      "2017-gs-095",
+      "2019-gs-029",
+      "2020-gs-075",
+      "2020-gs-077",
+      "2026-gs-022"
+     ]
+    },
+    {
+     "name": "Native, endemic or introduced? Natural range of species",
+     "core": "Red sanders is endemic to a small part of South India (dry forests, not rain forests); the Asiatic lion lives wild only in India; marsupials are not native to India; cashew and papaya came from the Americas; lemurs such as the indri live only in Madagascar; the foxtail orchid is not limited to the north-east.",
+     "twist": "Red sanders came back as the same fact (2016 statement, 2024 'how many are native'); 2019 asked which animals are found only in India; 2023 used a Statement I/II on marsupials; 2024 paired countries with animals (none correct); 2026 tested endemism of a state-flower orchid.",
+     "strength": "same-fact",
+     "questions": [
+      "2016-gs-053",
+      "2019-gs-022",
+      "2023-gs-012",
+      "2024-gs-023",
+      "2024-gs-030",
+      "2026-gs-036"
+     ]
+    },
+    {
+     "name": "Southern Western Ghats protected areas and corridors",
+     "core": "The Western Ghats are ecologically fragile (Gadgil and Kasturirangan reports); Sathyamangalam links the Western and Eastern Ghats; Agasthyamala Biosphere Reserve includes Neyyar, Peppara and Shendurney sanctuaries and Kalakad Mundanthurai; Nagarhole, Sathyamangalam and Wayanad lie in the Cauvery basin.",
+     "twist": "2016 asked what the two committee reports are about; 2017 asked which area links the two Ghats; 2019 asked which group of sanctuaries forms Agasthyamala; 2020 asked which areas lie in the Cauvery basin (Papikonda, on the Godavari, was the trap).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-068",
+      "2017-gs-004",
+      "2019-gs-027",
+      "2020-gs-073"
+     ]
+    },
+    {
+     "name": "Locate the protected area: state, zone and features",
+     "core": "Pakhui (Pakke) is in Arunachal Pradesh; the Valley of Flowers lies wholly in the temperate alpine zone; Desert National Park spans Jaisalmer and Barmer, has villages inside and shelters the Great Indian Bustard; Madhav National Park is in Madhya Pradesh only, became a tiger reserve in 2025 and contains the Sakhya Sagar Ramsar site.",
+     "twist": "2018 asked the state directly; 2019 asked which park is completely alpine; 2020 and 2026 switched to statement sets about one park (districts, habitation, species, states shared).",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-094",
+      "2019-gs-018",
+      "2020-gs-095",
+      "2026-gs-032"
+     ]
+    },
+    {
+     "name": "Wetlands: Ramsar obligations, locations and functions",
+     "core": "The Ramsar Convention asks for wise use of wetlands, not protection of every wetland; India's wetland rules cover catchments as decided by the authority; wetlands work like 'kidneys' because their plants absorb heavy metals and excess nutrients; know which state each Ramsar site is in.",
+     "twist": "2019 tested legal obligations; 2022 asked both location pairs (Hokera is in J&K, Sasthamkotta in Kerala) and the 'kidneys' function in a separate item.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-040",
+      "2022-gs-030",
+      "2022-gs-043"
+     ]
+    },
+    {
+     "name": "Tiger reserve management and records",
+     "core": "M-STrIPES is the software patrolling and monitoring system for tiger reserves; Nagarjunsagar-Srisailam has the largest Critical Tiger Habitat; Madhav (Madhya Pradesh) was notified as a tiger reserve in 2025.",
+     "twist": "2017 decoded an acronym; 2020 asked a 'largest' record; 2026 asked about the newest reserve in a statement set.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-080",
+      "2020-gs-100",
+      "2026-gs-032"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Climate agreements, carbon markets and mitigation",
+   "summary": "Climate negotiations and carbon-removal ideas are in the news every year, so UPSC tests the instruments, terms and techniques behind them.",
+   "concepts": [
+    {
+     "name": "Carbon capture, removal and geoengineering techniques",
+     "core": "CO2 can be stored in depleted oil and gas fields, unmineable coal seams and deep saline formations, or removed by enhanced rock weathering, ocean alkalinity enhancement and direct air capture; solar geoengineering (stratospheric sulphate aerosols, cirrus cloud thinning) instead cools the planet without removing CO2.",
+     "twist": "2017 listed storage sites (all three valid); 2019 asked what sulphate aerosol injection is for; 2023 asked how many of basalt spreading, adding lime to oceans and pumping carbonated water underground count (all three); 2025 asked about uses of DAC carbon (sequestration, plastics and food, synthetic aviation fuel).",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-025",
+      "2019-gs-025",
+      "2023-gs-068",
+      "2025-gs-036"
+     ]
+    },
+    {
+     "name": "India's emission profile and climate commitments",
+     "core": "India submitted its INDC in 2015, announced net zero by 2070 at COP26 and filed a Long-Term Low Emission Development Strategy; its per-capita CO2 is about 2 tonnes (far below the world average) and electricity and heat generation is its biggest CO2 source.",
+     "twist": "2016 asked only what an INDC is; 2025 tested a wrong per-capita figure (below 0.5 t) and India's reasons for not signing the COP28 health declaration (the declaration is not binding); 2026 turned LT-LEDS and BUR-4 into a reasoning question about how statements support or contradict each other.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-006",
+      "2025-gs-032",
+      "2025-gs-038",
+      "2026-gs-021"
+     ]
+    },
+    {
+     "name": "Paris Agreement: NDCs, temperature goal and Article 6",
+     "core": "The Paris Agreement (COP21, 2015) aims to keep warming well below 2 °C and pursue 1.5 °C; each country sets its own pledge (INDC, which becomes an NDC on ratification), and Article 6 lets countries cooperate through carbon markets and non-market approaches.",
+     "twist": "2016 asked what an INDC is and then tested false add-ons to the Agreement (signed by all UN members, $1000 billion a year); 2025 went one layer deeper, asking whether Article 6 covers both market and non-market cooperation in the three-statement format.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-006",
+      "2016-gs-097",
+      "2025-gs-034"
+     ]
+    },
+    {
+     "name": "Carbon markets and Kyoto-era mechanisms (CDM, CERs, credits)",
+     "core": "Carbon markets put a price on emissions through cap-and-trade or tradable credits; the Clean Development Mechanism and Certified Emission Reductions come from the Kyoto Protocol, and Article 6 of the Paris Agreement carries market cooperation forward.",
+     "twist": "2016 matched terms to their treaty (CDM to Kyoto was the only right pair); 2023 used a Statement I/II item on whether carbon markets move resources from private sector to the State; 2025 asked whether Article 6 sets out carbon-market principles.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-030",
+      "2023-gs-023",
+      "2025-gs-034"
+     ]
+    },
+    {
+     "name": "Short-lived climate pollutants: methane, black carbon, HFCs",
+     "core": "Methane, black carbon and HFCs are potent warming agents that stay in the air for a short time (methane oxidises to CO2 in about a decade); the Climate and Clean Air Coalition (UNEP-led, 2012) targets them, and HFCs replaced ozone-depleting CFCs in aerosols, foams and fire suppression.",
+     "twist": "2017 asked whether the CCAC is a G20 initiative (no) and which pollutants it targets; 2019 shifted to methane hydrate deposits and methane's lifetime; 2023 asked in how many listed products HFCs are used (aerosols, foam agents and fire retardants, not lubricants).",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-065",
+      "2019-gs-034",
+      "2023-gs-020"
+     ]
+    },
+    {
+     "name": "REDD+ and forest-based climate pledges",
+     "core": "REDD+ rewards developing countries for reducing emissions from deforestation and forest degradation and for conserving and enhancing forest carbon, with co-benefits for biodiversity, resilience and livelihoods; forest pledges such as the New York Declaration on Forests (2014) are voluntary.",
+     "twist": "2016 asked what UN-REDD+ can contribute to (all three benefits); 2021 tested the NYDF (2014 UN Climate Summit, non-binding, India not an original endorser); 2026 asked which was India's first Plan Vivo certified REDD+ project (Khasi Hills, Meghalaya).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-054",
+      "2021-gs-024",
+      "2026-gs-040"
+     ]
+    },
+    {
+     "name": "Climate vocabulary: carbon fertilisation, social cost of carbon, blue carbon",
+     "core": "Carbon fertilisation is faster plant growth under higher CO2; the social cost of carbon is the money value of the long-term damage from one extra tonne of CO2 emitted in a year; blue carbon is carbon stored by oceans and coastal ecosystems such as mangroves, salt marshes and seagrass.",
+     "twist": "Each year UPSC asks for the one-line meaning of a new term (2018, 2020, 2021), and the wrong options are always neighbouring ideas: ocean acidification, carbon footprint, forest and soil carbon.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-065",
+      "2020-gs-085",
+      "2021-gs-019"
+     ]
+    },
+    {
+     "name": "National Action Plan on Climate Change missions",
+     "core": "The NAPCC (2008) has eight national missions; the Green India Mission restores forest cover for adaptation and mitigation, and the National Mission for Sustainable Agriculture includes Rainfed Area Development, which promotes integrated farming systems.",
+     "twist": "2016 asked the aim of the Green India Mission with distractors on green accounting and a second green revolution; 2026 asked the objective of RAD under NMSA with distractors on monoculture and more rice.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-033",
+      "2026-gs-028"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Global environmental initiatives: who runs what",
+   "summary": "UPSC repeatedly names an initiative and asks who launched it, what it does, or whether it is binding.",
+   "concepts": [
+    {
+     "name": "Climate alliances: founder, purpose and membership",
+     "core": "Know who leads each alliance: the International Solar Alliance (India and France, COP21 2015), the Global Climate Change Alliance (EU), the CCAC (UNEP with six countries), GACSA (UN Climate Summit, New York 2014, non-binding), Momentum for Change (UNFCCC secretariat) and The Climate Group (non-profit running EP100 and the Under2 Coalition).",
+     "twist": "The trap moves each year: 2016 claimed ISA includes all UN members; 2017 credited GCCA to WRI/WBCSD and CCAC to the G20; 2018 credited GACSA to Paris and India; 2022 credited EP100 and Under2 to the IEA. Formats moved from 2-3 statements to a five-statement set.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-081",
+      "2017-gs-052",
+      "2017-gs-065",
+      "2018-gs-035",
+      "2018-gs-088",
+      "2022-gs-042"
+     ]
+    },
+    {
+     "name": "Carbon accounting and tracking tools",
+     "core": "The Greenhouse Gas Protocol is a standard for measuring and reporting emissions; UNEP's Common Carbon Metric measures emissions from building operations; the Climate Action Tracker is an independent research consortium that rates countries' climate pledges.",
+     "twist": "2016 and 2021 asked what the tool is for, with distractors widening its scope (a UN treaty, a whole-country footprint); 2022 asked what kind of body the Climate Action Tracker is, with distractors calling it an IPCC wing or UNFCCC committee.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-055",
+      "2021-gs-029",
+      "2022-gs-041"
+     ]
+    },
+    {
+     "name": "Biodiversity networks hosted by IUCN, WWF and UNEP",
+     "core": "TEEB (economics of nature) is hosted by UNEP; TRAFFIC (wildlife trade monitoring) is a joint WWF-IUCN programme; the Invasive Species Specialist Group, which runs the Global Invasive Species Database, belongs to IUCN's Species Survival Commission.",
+     "twist": "Each year the wrong option swaps the parent body: 2016 added IMF and WEF as TEEB hosts, 2017 called TRAFFIC a UNEP bureau, 2023 offered UNEP and WWF for the ISSG.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-052",
+      "2017-gs-006",
+      "2023-gs-013"
+     ]
+    },
+    {
+     "name": "Earth Summit lineage: Agenda 21, Rio+20, SDGs",
+     "core": "Agenda 21 came from the 1992 Rio Earth Summit; the 2012 Rio+20 conference produced 'The Future We Want', the Partnership for Action on Green Economy and the process that led to the SDGs, which were adopted in 2015 with a 2030 deadline.",
+     "twist": "2016 asked two pairs of statements with wrong origins (Agenda 21 placed at Johannesburg 2002, SDGs at the Club of Rome 1972); 2018 asked where PAGE emerged, offering Johannesburg, Paris and New Delhi as distractors.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-057",
+      "2016-gs-098",
+      "2018-gs-083"
+     ]
+    },
+    {
+     "name": "European Union climate and nature laws",
+     "core": "The EU runs the Global Climate Change Alliance (2007), passed the Net-Zero Industry Act to build clean-tech manufacturing, aims for climate neutrality by 2050, and enacted the Nature Restoration Law (2024) to restore damaged ecosystems.",
+     "twist": "2017 asked whether GCCA is an EU initiative; 2024 tested the EU's neutrality year (2040 was the wrong claim) in a Statement I/II item; 2025 asked directly which body enacted the Nature Restoration Law.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-052",
+      "2024-gs-096",
+      "2025-gs-090"
+     ]
+    },
+    {
+     "name": "What each protocol covers: Kyoto, Cartagena, Nagoya",
+     "core": "Annex I parties, CERs and the CDM belong to the UNFCCC/Kyoto system; the Cartagena Protocol covers biosafety of living modified organisms; the Nagoya Protocol covers access and benefit sharing, which India implements through the Biological Diversity Act and local Biodiversity Management Committees that can levy collection fees.",
+     "twist": "2016 matched terms to the wrong protocols (Annex I to Cartagena, CERs to Nagoya); 2023 approached Nagoya from the Indian side, asking whether BMCs are key to its objectives and can levy fees (both true).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-030",
+      "2023-gs-079"
+     ]
+    },
+    {
+     "name": "FAO programmes: GIAHS and Blue Transformation",
+     "core": "FAO's Globally Important Agricultural Heritage Systems (2002) safeguard traditional farming landscapes, agro-biodiversity and knowledge; FAO's strategic framework rests on the 'four betters' (better production, nutrition, environment and life), which frame its Blue Transformation for fisheries and aquaculture.",
+     "twist": "2016 asked the goal of GIAHS with distractors on modern technology and GI tags; 2026 asked the exact wording of the four betters, with 'better ocean' and 'better coral reefs' as traps.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-027",
+      "2026-gs-038"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Indian environmental law and institutions",
+   "summary": "Statutes, schedules and the legal basis of bodies give UPSC exact, checkable facts every year.",
+   "concepts": [
+    {
+     "name": "Legal basis of environmental bodies (EPA 1986, NGT Act, CAF Act)",
+     "core": "Section 3(3) of the Environment (Protection) Act, 1986 was used to set up bodies such as the Central Ground Water Authority (1997) and the National Ganga River Basin Authority (2009, chaired by the Prime Minister); the Act empowers the Centre to set emission standards; the NGT comes from the NGT Act 2010, the CPCB from the Water Act 1974, and the CAF Act 2016 creates national and state CAMPAs.",
+     "twist": "2016 tested NGRBA features (chair rotating among CMs was false); 2018 claimed the CPCB was an executive creation; 2019 asked what the EPA empowers and whether CAMPA exists at both levels; 2020 and 2022 both asked that the CGWA was made under the EPA, once as a statement and once as a direct question.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-023",
+      "2018-gs-004",
+      "2019-gs-058",
+      "2019-gs-068",
+      "2020-gs-098",
+      "2022-gs-075"
+     ]
+    },
+    {
+     "name": "Wildlife (Protection) Act schedules and what listing means",
+     "core": "Schedule I gives the highest protection (a tortoise listed there is protected like the tiger) and scheduled animals cannot be hunted except as the Act allows; before the 2022 amendment, Schedule VI listed plants that need a licence to cultivate and a vermin schedule existed; a protected animal is protected inside and outside protected areas.",
+     "twist": "2017 asked twice from different ends (which animals cannot be hunted; what Schedule I implies); 2020 moved to Schedule VI plants; 2022 tested general principles (wild animals are not all government property, mere apprehension of danger is not enough to kill); 2024 asked about the flying fox as vermin, which UPSC dropped as ambiguous after the schedules were rewritten.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-035",
+      "2017-gs-091",
+      "2020-gs-081",
+      "2022-gs-089",
+      "2024-gs-020"
+     ]
+    },
+    {
+     "name": "Forest Rights Act 2006: rights, minor forest produce, nodal ministry",
+     "core": "The Forest Rights Act is implemented by the Ministry of Tribal Affairs; it defines Critical Wildlife Habitat, recognises habitat rights of PVTGs (the Baigas were first), treats bamboo as minor forest produce and gives forest dwellers ownership of MFP.",
+     "twist": "2018 tested habitat rights and wrongly placed the decision with the Environment Ministry; 2019 set the FRA against the 2017 Indian Forest Act amendment on bamboo; 2021 asked the nodal ministry directly.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-098",
+      "2019-gs-055",
+      "2021-gs-084"
+     ]
+    },
+    {
+     "name": "Legal categories of protected habitat: CTH, CWH, community reserve",
+     "core": "Critical Tiger Habitat is the inviolate core of a tiger reserve under the Wildlife Act; Critical Wildlife Habitat is defined in the Forest Rights Act; community reserves (2002 amendment) are declared by the State Government on community or private land, are run by a local committee, and do not allow hunting.",
+     "twist": "2018 asked where CWH is defined; 2020 asked which tiger reserve has the largest CTH (Nagarjunsagar-Srisailam); 2023 asked how many consequences of a community reserve are right, with the Chief Wildlife Warden as governing authority as the trap.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-098",
+      "2020-gs-100",
+      "2023-gs-038"
+     ]
+    },
+    {
+     "name": "Waste rules and e-waste: SWM Rules 2016, EPR, R2",
+     "core": "The Solid Waste Management Rules 2016 require segregation into three streams, apply well beyond urban local bodies and give detailed criteria for siting landfills; Extended Producer Responsibility was first introduced in India in the e-waste rules of 2011; R2 (Responsible Recycling) is a standard for electronics recyclers.",
+     "twist": "2019 asked two separate items (SWM rule details and where EPR began); 2021 continued the e-waste thread by asking what the R2 Code is for.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-059",
+      "2019-gs-078",
+      "2021-gs-016"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ecology concepts and ecosystems",
+   "summary": "Basic ecology (food chains, biomes, nutrient cycles, reefs and mangroves) is tested directly and through applied cases.",
+   "concepts": [
+    {
+     "name": "Trophic roles: producers, filter feeders, detritivores, pollinators",
+     "core": "Ocean primary producers are photosynthetic plankton such as cyanobacteria and diatoms (copepods and foraminifera are consumers); oysters are filter feeders; earthworms, millipedes and woodlice are detritivores; butterflies matter as pollinators and as food for wasps, spiders and birds.",
+     "twist": "2017 asked the knock-on effects of a butterfly crash; 2021 asked three separate role questions in the same paper (producers, filter feeder, detritivores).",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-021",
+      "2021-gs-022",
+      "2021-gs-026",
+      "2021-gs-028"
+     ]
+    },
+    {
+     "name": "Biome traits: rainforest soils, savanna, desert plants",
+     "core": "Tropical rainforests decompose litter very fast, so the soil is nutrient-poor and the nutrients sit in living biomass, with climbers and epiphytes reaching the canopy; savannas are kept open by fire, grazing and seasonal rainfall; desert plants cut water loss with waxy, tiny or spine-like leaves.",
+     "twist": "2021 described a biome and asked which it is; 2023 reused the same rainforest decomposition fact as a Statement I/II trap (soil is poor, not rich); 2018 and 2021 asked which adaptations or conditions apply.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-002",
+      "2021-gs-060",
+      "2021-gs-061",
+      "2023-gs-063"
+     ]
+    },
+    {
+     "name": "Nutrient cycles: phosphorus, sulphur and nitrogen",
+     "core": "Phosphorus has a sedimentary cycle that starts with rock weathering; soil plays a central role in the sulphur cycle, and organic matter raises its water-holding capacity; legumes bring atmospheric nitrogen into the cycle through root-nodule bacteria.",
+     "twist": "2018 used false absolute statements about soil (no role in sulphur cycle); 2021 asked which cycle depends on rock weathering; 2022 asked which plants fix nitrogen.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-082",
+      "2021-gs-027",
+      "2022-gs-048"
+     ]
+    },
+    {
+     "name": "Environmental buzzwords: sixth extinction, Miyawaki, greenwashing",
+     "core": "The sixth mass extinction is the current, human-driven loss of species; the Miyawaki method plants dense native mini forests, often in cities; greenwashing is giving a false impression that a company's products are eco-friendly.",
+     "twist": "Each is a one-line 'what does this term mean' item (2018, 2022 twice), with distractors drawn from related but wrong ideas (GM crops, meteorites, green accounting).",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-060",
+      "2022-gs-050",
+      "2022-gs-080"
+     ]
+    },
+    {
+     "name": "Ocean phytoplankton as producers and oxygen source",
+     "core": "Marine phytoplankton and photosynthetic bacteria are the base of ocean food chains and produce about half of the world's oxygen; rainforests use up most of the oxygen they make.",
+     "twist": "2021 asked which organisms are ocean producers; 2025 tested the oxygen share and claimed wrongly that rainforests out-produce oceans.",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-022",
+      "2025-gs-040"
+     ]
+    },
+    {
+     "name": "Coral reefs: distribution, diversity and restoration",
+     "core": "Most reefs are in warm tropical waters, more than a third lie in Australia, Indonesia and the Philippines, and reefs host more animal phyla than rainforests; biorock (mineral accretion) uses a low electric current on a steel frame to restore damaged reefs.",
+     "twist": "2018 asked three facts about reef distribution; 2022 asked what biorock technology is used for.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-087",
+      "2022-gs-049"
+     ]
+    },
+    {
+     "name": "Mangroves and coastal blue-carbon ecosystems",
+     "core": "Mangroves, salt marshes and seagrasses store large amounts of 'blue carbon', and mangroves act as bio-shields against storm surges while supporting coastal livelihoods.",
+     "twist": "2021 asked the meaning of blue carbon; 2026 asked the climate-resilience case for mangroves, with false options about paddy and freshwater aquaculture.",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-019",
+      "2026-gs-023"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sustainable agriculture and water use",
+   "summary": "Farm practices that save water, soil and emissions come up almost every year, often as 'advantages of' questions.",
+   "concepts": [
+    {
+     "name": "Conservation agriculture: zero tillage, residue cover, rotation",
+     "core": "Conservation agriculture rests on minimum soil disturbance, permanent soil cover with crop residue, and crop rotation; zero tillage lets wheat be sown without burning rice stubble and builds soil carbon; permaculture avoids monoculture and relies on mulching.",
+     "twist": "2017 framed it as water conservation; 2018 asked which practices fall under it; 2020 asked advantages of zero tillage and which practices are eco-friendly; 2021 compared permaculture with chemical farming.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-071",
+      "2018-gs-059",
+      "2020-gs-083",
+      "2020-gs-090",
+      "2021-gs-051"
+     ]
+    },
+    {
+     "name": "Climate-smart agriculture initiatives",
+     "core": "GACSA (2014, New York) is a voluntary alliance; Climate-Smart Villages in India are run by CCAFS under CGIAR, with ICRISAT as a CGIAR centre; '100 Million Farmers' is a World Economic Forum platform for net-zero, nature-positive food systems; Rainfed Area Development promotes integrated farming.",
+     "twist": "2018 asked GACSA's origin and binding nature; 2021 tested the CCAFS-CGIAR-ICRISAT chain; 2024 asked what '100 Million Farmers' is; 2026 asked RAD's objectives.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-035",
+      "2021-gs-059",
+      "2024-gs-026",
+      "2026-gs-028"
+     ]
+    },
+    {
+     "name": "India's groundwater: scale of use and regulator",
+     "core": "India extracts more groundwater than any other country (over a quarter of world withdrawal, mostly for irrigation) and has the largest groundwater-irrigated area; the CGWA under the EPA regulates it; heavy sand mining lowers the water table and exposes groundwater to pollution.",
+     "twist": "2018 asked effects of sand mining; 2020 tested the regulator and a false 36% district figure; 2022 asked which body was made under the EPA; 2023 used a Statement I/II item where the reason (drinking water) was wrong.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-081",
+      "2020-gs-098",
+      "2022-gs-075",
+      "2023-gs-076"
+     ]
+    },
+    {
+     "name": "Water-saving irrigation: drip, fertigation, SRI",
+     "core": "Drip irrigation wets only the root zone, cutting weeds and erosion; fertigation delivers soluble fertilisers through drip, raising nutrient availability and reducing leaching; the System of Rice Intensification uses fewer seeds and alternate wetting and drying, cutting methane and pumping power.",
+     "twist": "2016 and 2020 asked 'advantages of' a technique, each with one false line (soil salinity; rock phosphate application); 2022 asked the results of SRI (all three).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-083",
+      "2020-gs-091",
+      "2022-gs-022"
+     ]
+    },
+    {
+     "name": "Agriculture as a source of methane, N2O and reactive nitrogen",
+     "core": "Flooded rice paddies release methane (anaerobic decay) and nitrous oxide (from fertiliser); farm soils, cattle and poultry release reactive nitrogen compounds such as NOx and ammonia; alternate wetting and drying cuts paddy methane.",
+     "twist": "2019 asked which farm sources release reactive nitrogen (all three); 2022 asked which crop emits both methane and N2O (rice) and, separately, what SRI reduces.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-041",
+      "2022-gs-021",
+      "2022-gs-022"
+     ]
+    }
+   ]
+  }
+ ]
+}

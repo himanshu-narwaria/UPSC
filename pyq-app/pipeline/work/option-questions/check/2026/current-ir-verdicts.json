@@ -1,0 +1,728 @@
+[
+ {
+  "id": "op-2026-gs-060-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-064-2-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis URLs: the Rajya Sabha PDF (rsdebate.nic.in) now redirects to a generic sansad.in page and no longer supports the claims. Replaced with the Netherlands treaty database (C122 parties: India ratified 17-11-1998) and the Indian Economic Service Arthapedia page. The Permanent Mission of India page (6 of 8 core conventions) and the ILO India brochure (C138/C182, June 2017) were checked and hold.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "India has ratified 6 of the 8 original core ILO conventions; the two not ratified are Nos. 87 and 98.",
+     "basis": "Permanent Mission of India, Geneva, https://pmindiaun.gov.in/pageinfo/MTQ5Mg,, ; Indian Economic Service, Arthapedia, https://ies.gov.in/arthapedia/concept/international-labour-standards-and-india"
+    },
+    {
+     "claim": "India ratified C122 (Employment Policy Convention) on 17 November 1998; it is a governance (priority) convention.",
+     "basis": "Netherlands Treaty Database, Employment Policy Convention parties, https://treatydatabase.overheid.nl/en/Treaty/Details/004434_p ; Arthapedia, https://ies.gov.in/arthapedia/concept/international-labour-standards-and-india"
+    },
+    {
+     "claim": "India ratified Conventions 138 and 182 in June 2017.",
+     "basis": "ILO, ILO in India brochure, https://www.ilo.org/sites/default/files/2025-02/ILO%20in%20India%20Brochure_0.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-064-3-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the OHCHR page returns 403 to every fetch, so it could not be confirmed. Replaced with the UN Treaty Collection status page: adopted at New York on 18 December 1990 (A/RES/45/158), in force 1 July 2003, and it refers to the Committee on Migrant Workers.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Adopted by UNGA resolution 45/158 of 18 December 1990; entered into force 1 July 2003; its treaty body is the Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families.",
+     "basis": "UN Treaty Collection, Chapter IV.13, https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-13&chapter=4&clang=_en"
+    },
+    {
+     "claim": "18 December is International Migrants Day.",
+     "basis": "UN, https://www.un.org/en/observances/migrants-day"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-064-4-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the ICRC IHL database page is script-only and shows nothing to a fetch; the India Code link was only the site home page (now a migration notice). Replaced: the annex of UN Secretary-General report A/79/174 (2024) does not list India among the parties to Additional Protocols I and II; the Netherlands treaty database confirms India's ratification on 9 November 1950; the India Code record for Act 6 of 1960 is handle 1559. All three statements were checked and hold.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "India ratified the 1949 Geneva Conventions on 9 November 1950.",
+     "basis": "Netherlands Treaty Database, Geneva Convention IV parties, https://treatydatabase.overheid.nl/en/Treaty/Details/007128_p"
+    },
+    {
+     "claim": "India is not a party to Additional Protocols I and II of 1977 (absent from the list of States parties).",
+     "basis": "UN Secretary-General, Status of the Protocols Additional to the Geneva Conventions, A/79/174 (2024), annex, https://documents.un.org/doc/undoc/gen/n24/213/11/pdf/n2421311.pdf"
+    },
+    {
+     "claim": "India was the first State in Asia to ratify the Geneva Conventions.",
+     "basis": "ICRC, Did you know, https://ir.icrc.org/app/uploads/2019/06/did_you_know.pdf"
+    },
+    {
+     "claim": "The Geneva Conventions Act, 1960 (Act 6 of 1960) gives effect to the Conventions in India.",
+     "basis": "India Code, Geneva Conventions Act, 1960, https://www.indiacode.nic.in/handle/123456789/1559"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-064-5-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the UN Treaty Collection link given (ViewDetails, V-3) loads an empty shell, and the UNHCR page does not state the General Assembly mandate. Replaced with the UNTC status pages for the 1954 (V-3) and 1961 (V-4) conventions, neither of which lists India, the UN Audiovisual Library note on the 1961 Convention (rules on nationality at birth and on loss of nationality), and UNGA resolution 50/152 (paras 14-16 on UNHCR's statelessness role).",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "India is not a party to the 1954 Convention relating to the Status of Stateless Persons or the 1961 Convention on the Reduction of Statelessness.",
+     "basis": "UN Treaty Collection, Chapter V.3, https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-3&chapter=5&clang=_en ; Chapter V.4, https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-4&chapter=5&clang=_en"
+    },
+    {
+     "claim": "The General Assembly has entrusted UNHCR with activities on behalf of stateless persons and with the prevention and reduction of statelessness.",
+     "basis": "UNGA resolution 50/152 (1995), paras 14-16, https://hrlibrary.umn.edu/resolutions/50/152GA1995.html ; UNHCR, Ending statelessness, https://www.unhcr.org/what-we-do/protect-human-rights/ending-statelessness"
+    },
+    {
+     "claim": "The 1961 Convention sets rules to prevent statelessness at birth and on loss of nationality.",
+     "basis": "UN Audiovisual Library of International Law, Convention on the Reduction of Statelessness, https://legal.un.org/avl/ha/crs/crs.html"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-065-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-065-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-065-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-066-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the Lok Sabha and Rajya Sabha PDFs no longer resolve (eparlib.nic.in is gone; rsdebate redirects to a generic page). Replaced with PIB releases from the Ministry of Ports (May 2023) and the MEA text of the 2008 Framework Agreement. Removed the unsourced '158 km' figure from the explanation.",
+  "fixed": {
+   "explanation": "The Kaladan project, under an India–Myanmar Framework Agreement of 2008, gives the North-East a route to the sea that avoids the Siliguri Corridor.\n\n- **1 is correct.** The sea leg runs from Kolkata to **Sittwe**, the port of Rakhine State, built with Indian funding.\n- **2 is correct.** An inland waterway runs up the **Kaladan river** to **Paletwa**.\n- **3 is correct.** A road from Paletwa reaches **Zorinpui** on the Mizoram border; this road is the last section still being built.\n- **4 is not correct.** It is a **bilateral** India–Myanmar project. BBIN covers Bangladesh, Bhutan, India and Nepal, not Myanmar.\n\n*Made from statement 1 of UPSC 2026 GS Q66.*",
+   "facts": [
+    {
+     "claim": "Route: Kolkata-Sittwe by sea; Sittwe-Paletwa by inland waterway on the Kaladan; Paletwa-Zorinpui (Mizoram) by road.",
+     "basis": "PIB, Ministry of Ports, Shipping and Waterways, 5 May 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1922176 ; PIB, 4 May 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1921928"
+    },
+    {
+     "claim": "Framework Agreement signed at New Delhi on 2 April 2008 between India and Myanmar (a bilateral project).",
+     "basis": "MEA, Framework Agreement, https://mea.gov.in/Portal/LegalTreatiesDoc/MM08B0360.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-066-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the Lok Sabha PDFs on eparlib.nic.in no longer resolve. Replaced with the ICWA Sapru House Paper on the Trilateral Highway (Moreh to Mae Sot; Act East) and the ERIA study.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "The Trilateral Highway runs about 1,360 km from Moreh (Manipur) through Myanmar to Mae Sot (Thailand) and is central to the connectivity agenda of the Act East Policy.",
+     "basis": "ICWA, Sapru House Paper on the India-Myanmar-Thailand Trilateral Highway, https://www.icwa.in/WriteReadData/RTF1984/3085555445.pdf ; ERIA, Trilateral Highway study, executive summary, https://www.eria.org/uploads/media/Research-Project-Report/2020-02-Trilateral-Highway-Report/Executive-Summary.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-066-3-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: Railway Gazette returns 503; replaced with ORF. Grant figure checked and holds (Rs 392.52 crore grant for the Bangladesh section: Outlook, ORF). Maitree Express restoration in April 2008 after 43 years checked and holds (bdnews24). The explanation said the Maitree Express 'has run since 2008'. That misleads, because the service was suspended in 2020-22 and again from 2024, so it was reworded.",
+  "fixed": {
+   "explanation": "The Agartala–Akhaura line joins Tripura with Akhaura in Bangladesh. It is a bilateral India–Bangladesh project, which is why UPSC treated it as outside India–ASEAN cooperation.\n\n- **1 is correct.** The two Prime Ministers inaugurated it virtually on **1 November 2023**.\n- **2 is correct.** India funded it through **grant assistance** (about Rs 392 crore for the Bangladesh section). The line is about 12 km long.\n- **3 is not correct.** Several cross-border rail links already ran, for example Petrapole–Benapole and Gede–Darshana, and the Kolkata–Dhaka Maitree Express was restored in 2008 after 43 years.\n\n*Made from statement 3 of UPSC 2026 GS Q66.*",
+   "facts": [
+    {
+     "claim": "Inaugurated virtually by the PMs of India and Bangladesh on 1 November 2023; India gave Rs 392.52 crore as grant assistance for the Bangladesh section; about 12.24 km.",
+     "basis": "Outlook, 1 Nov 2023, https://www.outlookindia.com/national/pm-narendra-modi-bangladeshi-pm-sheikh-hasina-inaugurate-key-rail-link-between-two-countries-other-projects-news-328108 ; ORF, https://www.orfonline.org/expert-speak/significance-of-the-akhaura-agartala-rail-link-for-india-and-bangladesh"
+    },
+    {
+     "claim": "Earlier India-Bangladesh rail links include Petrapole-Benapole and Gede-Darshana; the Maitree Express was restored in April 2008 after 43 years.",
+     "basis": "bdnews24, https://bdnews24.com/bangladesh/indian-express-rolls-into-dhaka-after-43-years ; Drishti IAS, https://www.drishtiias.com/daily-updates/daily-news-analysis/india-bangladesh-railway-links-restored"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-067-A-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-067-B-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the Dawn and narendramodi.in links could not be reached. Replaced with the PMO text of the PM's address at the Herat dam (4 June 2016), which also recalls inaugurating the Afghan Parliament building in Kabul 'last December', plus AKDN/AKTC and Business Standard for the Stor Palace. The '42 MW' figure has no source and was removed from the explanation.",
+  "fixed": {
+   "explanation": "India's best-known projects in Afghanistan were built in the years before 2021.\n\n- **1 is correct.** The 19th-century **Stor Palace** in Kabul was restored under a tripartite arrangement of India, Afghanistan and the Aga Khan Development Network, and was inaugurated in **August 2016**.\n- **2 is not correct.** The **Salma Dam** is in **Herat province** in western Afghanistan, not Kandahar. It was jointly inaugurated in June 2016 and provides irrigation and electricity.\n- **3 is correct.** The Prime Minister inaugurated the India-built **Parliament building** in Kabul in December 2015.\n\n*Made from pair B of UPSC 2026 GS Q67.*",
+   "facts": [
+    {
+     "claim": "Stor Palace, Kabul: restored by the Aga Khan Trust for Culture under an India-Afghanistan-AKDN tripartite arrangement; jointly inaugurated by video link on 22 August 2016.",
+     "basis": "AKDN, https://www.akdn.org/project/restoration-stor-palace-kabul ; AKTC, https://static.the.akdn/53832/1641881236-2016_aktc-the_conservation_of_the_stor_palace.pdf ; Business Standard/IANS, 22 Aug 2016, https://www.business-standard.com/article/news-ians/pm-inaugurates-stor-palace-in-kabul-via-video-link-116082200537_1.html"
+    },
+    {
+     "claim": "The Afghanistan-India Friendship (Salma) Dam is in Herat; inaugurated 4 June 2016; provides irrigation and electricity.",
+     "basis": "PMO, PM's address at the inauguration of the Afghanistan-India Friendship Dam in Herat, https://www.pmindia.gov.in/?p=758251"
+    },
+    {
+     "claim": "The PM inaugurated the India-built Afghan Parliament building in Kabul in December 2015.",
+     "basis": "PMO, same address, https://www.pmindia.gov.in/?p=758251"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-067-C-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: narendramodi.in could not be reached. Replaced with the MEA record of the PM's address to the Indian-origin Tamil community at Dickoya (May 2017) and the High Commission project sheet (Central Province, plantation community, LKR 1.2 billion).",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "150-bed hospital in Dickoya built by the Government of India for the plantation community of the Central Province; cost LKR 1.2 billion.",
+     "basis": "High Commission of India, Colombo, https://www.hcicolombo.gov.in/pdf/15_150_bed_hospital_in_Dickoya.pdf"
+    },
+    {
+     "claim": "The PM addressed the Indian-origin Tamil community at Dickoya during his May 2017 visit.",
+     "basis": "MEA, Address by Prime Minister to the Indian Origin Tamil Community in Dickoya, https://www.mea.gov.in/press-releases.htm?dtl/28458"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-067-D-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Checked the NCPLE identification and it holds: the Maldivian President's Office confirms the National College of Policing and Law Enforcement in Addu City was inaugurated on 27 March 2022; edition.mv says it was built by the Indian government; the Maldives Foreign Ministry says it was set up under Indian grant assistance. The explanation's aside that the Maldivian press calls it the 'Institute of Security and Law Enforcement Studies' (an earlier name) only confuses, so it was removed. The finance.gov.mv page gives only the title of the credit line, so the French Treasury note (islands, 6.7 km, USD 400m credit plus USD 100m grant) was added. BIMSTEC members are now cited from the Charter.",
+  "fixed": {
+   "explanation": "India is the Maldives' largest development partner in several sectors.\n\n- **1 is correct.** The police training institute in **Addu City** was built with Indian grant aid and inaugurated in **March 2022** by the Maldivian President and India's External Affairs Minister.\n- **2 is correct.** The **Greater Malé Connectivity Project**, a bridge-and-causeway link of about 6.7 km, is funded by an Indian grant of USD 100 million and a line of credit of USD 400 million.\n- **3 is not correct.** BIMSTEC has seven members: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand. The Maldives is not one.\n\n*Made from pair D of UPSC 2026 GS Q67.*",
+   "facts": [
+    {
+     "claim": "The police college in Addu City was built with Indian grant assistance and inaugurated on 27 March 2022 by President Solih with EAM Jaishankar present.",
+     "basis": "President's Office, Maldives, https://presidency.gov.mv/Press/Article/26437 ; Maldives Foreign Ministry, https://foreign.gov.mv/index.php/en/media-center/news/minister-of-external-affairs-of-the-republic-of-india-arrives-in-maldives-on-an-official-visit-2 ; edition.mv, https://edition.mv/police_academy/24290"
+    },
+    {
+     "claim": "GMCP links Malé with Villingili, Gulhifalhu and Thilafushi by about 6.7 km of bridges and causeways; financed by a USD 400 million Exim Bank credit line (signed 12 October 2020) and a USD 100 million grant.",
+     "basis": "French Treasury (DG Trésor), 16 Oct 2020, https://www.tresor.economie.gouv.fr/Articles/2020/10/16/signature-d-une-ligne-de-credit-de-400-m-usd-avec-l-inde-pour-le-projet-de-connectivite-du-grand-male ; Ministry of Finance, Maldives, https://finance.gov.mv/media/press-releases/signing-a-dollar-credit-line-agreement-with-the-export-import-bank-of-india-for-the-purpose-of-financing-the-greater-male-connectivity-male-to-thilafushi-link-project"
+    },
+    {
+     "claim": "BIMSTEC's seven members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand.",
+     "basis": "BIMSTEC Charter, Article 4, https://www.mea.gov.in/Portal/LegalTreatiesDoc/022M3847.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-069-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The explanation says Colombo Process decisions are 'by consensus', but no source says so (IOM, MEA and the Colombo Process site all leave it out). Reworded to what the official site says ('member state-driven, non-binding and informal'). Added colomboprocess.org to the basis. The IOM page was fetched and holds (2003, IOM support, 12 members).",
+  "fixed": {
+   "explanation": "The **Colombo Process** began in **2003**, when Asian labour-sending countries met in Colombo with the support of the International Organization for Migration (IOM). It has twelve members, including India, Bangladesh, Nepal, Pakistan, Sri Lanka, the Philippines, Indonesia, Viet Nam and China.\n\n- **(c) Correct.** It is a forum of **countries of origin** on overseas employment and contractual labour. It is a member state-driven, **non-binding** and informal forum.\n- **(a) Wrong.** Gulf destination countries meet origin countries in the separate **Abu Dhabi Dialogue** (2008).\n- **(b) and (d) Wrong.** It deals with labour migration, not maritime security or trafficking alone.\n\n*Made from statement 1 of UPSC 2026 GS Q69.*",
+   "facts": [
+    {
+     "claim": "The Colombo Process was set up in 2003 by Asian labour-sending countries; IOM provides technical and administrative support; 12 member states incl. India; a member state-driven, non-binding and informal forum.",
+     "basis": "Colombo Process, https://www.colomboprocess.org/about-the-colombo-process ; IOM, https://www.iom.int/regional-consultative-process-overseas-employment-and-contractual-labor-countries-origin-asia-colombo-process ; MEA, https://mea.gov.in/multilateral-co-operation"
+    },
+    {
+     "claim": "The Abu Dhabi Dialogue (2008) brings together Asian countries of origin and destination.",
+     "basis": "IOM, https://www.iom.int/ministerial-consultation-overseas-employment-and-contractual-labour-countries-origin-and-destination-asia-abu-dhabi-dialogue ; MEA, https://mea.gov.in/multilateral-co-operation"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-069-2-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the UAE MoHRE news link could not be reached. Replaced with the MEA page, which says the ADD permanent secretariat is provided by the UAE. The other facts were checked and hold (IOM lists the 12 Colombo Process members and the 17 ADD members, including Malaysia and the six GCC states).",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Colombo Process members are 12 Asian countries of origin; Gulf states are not members.",
+     "basis": "IOM, https://www.iom.int/regional-consultative-process-overseas-employment-and-contractual-labor-countries-origin-asia-colombo-process"
+    },
+    {
+     "claim": "The Abu Dhabi Dialogue (2008) adds destination countries (GCC states and Malaysia) to Asian origin countries; voluntary and non-binding; permanent secretariat provided by the UAE.",
+     "basis": "IOM, https://www.iom.int/ministerial-consultation-overseas-employment-and-contractual-labour-countries-origin-and-destination-asia-abu-dhabi-dialogue ; MEA, https://mea.gov.in/multilateral-co-operation"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-069-3-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the UAE MoHRE link could not be reached; replaced with MEA. Added the GFMD background page ('an informal, non-binding, state-led dialogue'). The first meeting (Brussels, 9-11 July 2007) is confirmed on the GFMD 2007 page.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "GFMD grew out of the 2006 UN High-Level Dialogue; first meeting in Brussels, 9-11 July 2007; it is an informal, non-binding, state-led dialogue, not a UN agency.",
+     "basis": "GFMD, Belgium 2007, https://gfmd.org/node/229 ; GFMD, Background, https://www.gfmd.org/process/background ; UN DESA, Chair's conclusions 2007, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/unpd-cm6-2007-11-gfmd_final_conclusions_recommend_chair-regine_de_clercq.pdf"
+    },
+    {
+     "claim": "The UAE provides the permanent secretariat of the Abu Dhabi Dialogue.",
+     "basis": "MEA, https://mea.gov.in/multilateral-co-operation"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-070-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the UNICEF 'about' page does not name New York and the UNHCR 'about' page returns 403. Replaced with the UNICEF Archives page ('our New York Headquarters') and the UNHCR contact page ('UNHCR Headquarters, Geneva'). Added the Nobel 1954 page for UNHCR's first prize.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "WFP headquarters: Rome; Nobel Peace Prize 2020.",
+     "basis": "WFP, https://www.wfp.org/overview ; https://www.nobelprize.org/prizes/peace/2020/summary/"
+    },
+    {
+     "claim": "UNICEF headquarters: New York; Nobel Peace Prize 1965.",
+     "basis": "UNICEF Archives, https://www.unicef.org/who-we-are/history/archives ; https://www.nobelprize.org/prizes/peace/1965/summary/"
+    },
+    {
+     "claim": "ILO headquarters: Geneva; Nobel Peace Prize 1969.",
+     "basis": "ILO, https://www.ilo.org ; https://www.nobelprize.org/prizes/peace/1969/summary/"
+    },
+    {
+     "claim": "UNHCR headquarters: Geneva; Nobel Peace Prize 1954 and 1981.",
+     "basis": "UNHCR, Contact us, https://www.unhcr.org/contact-us ; https://www.nobelprize.org/prizes/peace/1954/summary/ ; https://www.nobelprize.org/prizes/peace/1981/summary/"
+    },
+    {
+     "claim": "IAEA and UNIDO are in Vienna.",
+     "basis": "UN Office at Vienna, https://www.unvienna.org"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-070-2-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The explanation says UNFPA 'began work in 1969'; UNFPA's own page says it began in 1967 as the UN Trust Fund for Population Activities. Corrected. Added the UNICEF FAQ for the 1953 change of name.",
+  "fixed": {
+   "explanation": "**UNICEF** was created by the UN General Assembly in **December 1946** as the United Nations International Children's Emergency Fund, to give food and health care to children in post-war Europe and Asia. In 1953 it became a permanent part of the UN and dropped 'International' and 'Emergency' from its name, keeping the acronym. It won the Nobel Peace Prize once, in **1965**.\n\n- **(a) UNHCR** was set up in **1950** for refugees.\n- **(b) WFP** was set up in the early **1960s** for food aid.\n- **(c) UNFPA**, the UN Population Fund, began in **1967** as a UN trust fund for population activities.\n\n*Made from item 2 of UPSC 2026 GS Q70.*",
+   "facts": [
+    {
+     "claim": "UNICEF was created in 1946 as the UN International Children's Emergency Fund after WWII; it became a permanent part of the UN in 1953, when its name was shortened and the acronym kept.",
+     "basis": "UNICEF, History, https://www.unicef.org/history ; UNICEF FAQ, https://www.unicef.org/about-unicef/frequently-asked-questions"
+    },
+    {
+     "claim": "UNICEF won the Nobel Peace Prize in 1965.",
+     "basis": "https://www.nobelprize.org/prizes/peace/1965/summary/"
+    },
+    {
+     "claim": "UNHCR was established by the UN General Assembly in 1950.",
+     "basis": "UNHCR, History, https://www.unhcr.org/about-unhcr/overview/history-unhcr"
+    },
+    {
+     "claim": "WFP was set up in 1961; UNFPA began in 1967 as the UN Trust Fund for Population Activities.",
+     "basis": "WFP, https://www.wfp.org/history ; UNFPA, https://www.unfpa.org/about-us"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-070-3-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: unhcr.org/in/ is behind a bot check (403), so it could not be read directly. Search found the UNHCR India factsheet (Jan-Feb 2026), which confirms registration in New Delhi, with most refugees from Myanmar and Afghanistan. The factsheet is behind the same bot check, so only the search index confirms it. UNTC confirms India is not among the parties to the 1951 Convention.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "UNHCR was established by the UNGA in 1950; headquarters Geneva; Nobel Peace Prize 1954 and 1981.",
+     "basis": "UNHCR, History, https://www.unhcr.org/about-unhcr/overview/history-unhcr ; UNHCR, Contact us, https://www.unhcr.org/contact-us ; https://www.nobelprize.org/prizes/peace/1981/summary/"
+    },
+    {
+     "claim": "India is not a party to the 1951 Refugee Convention.",
+     "basis": "UN Treaty Collection, Chapter V.2, https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-2&chapter=5"
+    },
+    {
+     "claim": "UNHCR has an office in New Delhi that registers refugees and asylum-seekers, mainly from Myanmar and Afghanistan.",
+     "basis": "UNHCR India, https://www.unhcr.org/in/ ; UNHCR India factsheet Jan-Feb 2026, https://www.unhcr.org/sites/default/files/2026-05/india-factsheet-january-february-2026.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-070-4-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the ILO history page does not mention tripartism; added ILO 'How the ILO works' (governments, employers and workers). The other claims were checked and hold.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "The ILO was created in 1919 as part of the Treaty of Versailles and in 1946 became a specialised agency of the UN.",
+     "basis": "ILO, History of the ILO, https://www.ilo.org/about-ilo/history-ilo"
+    },
+    {
+     "claim": "The ILO brings together governments, employers and workers (tripartism).",
+     "basis": "ILO, How the ILO works, https://www.ilo.org/about-ilo/how-ilo-works"
+    },
+    {
+     "claim": "India is a founding member of the ILO since 1919 and a Governing Body member since 1922.",
+     "basis": "ILO, ILO in India brochure, https://www.ilo.org/sites/default/files/2025-02/ILO%20in%20India%20Brochure_0.pdf"
+    },
+    {
+     "claim": "The ILO received the Nobel Peace Prize in 1969.",
+     "basis": "https://www.nobelprize.org/prizes/peace/1969/summary/"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-071-A-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the UN News link returns 404, the UN Peacekeeping node returns an empty page, and the CRPF link redirects. Replaced with a UN Photo caption ('first all-female Formed Police Unit to be deployed by the UN arrives from India in Monrovia', 30 Jan 2007), UN Africa Renewal (rotations since 2007), the CRPF page at its new address (first all-female police team in any UN peacekeeping force) and the UN past-operations list (UNMIL Sep 2003 to Mar 2018).",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "India's all-female Formed Police Unit, the first deployed by the UN, arrived in Monrovia, Liberia (UNMIL), on 30 January 2007.",
+     "basis": "UN Photo caption, https://static.un.org/en/events/peacekeepersday/2008/photos2/dest4/pages/womenPlain.shtml"
+    },
+    {
+     "claim": "The unit was drawn from the CRPF, and Indian all-female units served in rotations from 2007.",
+     "basis": "CRPF, Liberia Mission, https://crpf.mha.gov.in/UN-Mission/Liberia-Mission ; UN Africa Renewal, https://africarenewal.un.org/en/magazine/hailed-role-models-all-female-indian-police-unit-departs-un-mission-liberia"
+    },
+    {
+     "claim": "UNMIL ran from September 2003 to March 2018.",
+     "basis": "UN Peacekeeping, Past operations, https://peacekeeping.un.org/en/past-peacekeeping-operations"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-071-C-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-071-D-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: The ASEAN Magazine link only redirects, so it was dropped (All India Radio confirms the 11th member, 26 Oct 2025, KL). The UN UNTAET background says Indonesia 'intervened militarily and integrated East Timor ... in 1976' and gives no 1975 date, so the year was removed from the explanation and the fact.",
+  "fixed": {
+   "explanation": "Timor-Leste occupies the eastern half of the island of Timor, north of Australia.\n\n- **1 is correct.** After the 1999 vote to leave Indonesia, the **UN Transitional Administration in East Timor (UNTAET)** ran the territory until independence on **20 May 2002**; the support mission **UNMISET** followed (2002–2005).\n- **2 is correct.** It was a **Portuguese** colony for centuries before Portugal withdrew and Indonesia occupied it; Portuguese is still an official language.\n- **3 is correct.** It joined **ASEAN as its eleventh member on 26 October 2025** at the summit in Kuala Lumpur, the bloc's first expansion since the 1990s.\n\n*Made from pair D of UPSC 2026 GS Q71.*",
+   "facts": [
+    {
+     "claim": "UNTAET administered East Timor (Oct 1999-May 2002) until independence on 20 May 2002; UNMISET then ran 2002-2005.",
+     "basis": "UN Peacekeeping, Past operations, https://peacekeeping.un.org/en/past-peacekeeping-operations"
+    },
+    {
+     "claim": "East Timor was administered by Portugal; after Portugal withdrew, Indonesia intervened militarily and integrated it.",
+     "basis": "UN Peacekeeping, UNTAET background, https://peacekeeping.un.org/sites/default/files/past/etimor/UntaetB.htm"
+    },
+    {
+     "claim": "Timor-Leste became ASEAN's 11th member on 26 October 2025 at the 47th ASEAN Summit, Kuala Lumpur.",
+     "basis": "All India Radio, https://www.newsonair.gov.in/timor-leste-joins-asean-as-11th-member"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-072-C-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: ncmrwf.gov.in could not be reached, and the MoES home page is generic. Kept the BIMSTEC page (BCWC at NCMRWF, Noida; MoA 4 March 2014; Host Country Agreement 24 August 2023) and replaced the others with the IITM (Pune) and NRSC (Hyderabad) sites. INCOIS is in Hyderabad; this is a standard fact, but its site gave no readable text.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "BCWC is located at NCMRWF, Noida; MoA signed 4 March 2014; Host Country Agreement signed 24 August 2023.",
+     "basis": "BIMSTEC, https://bimstec.org/bimstec-centre-for-weather-and-climate"
+    },
+    {
+     "claim": "IITM is in Pune; NRSC (ISRO) is in Hyderabad; INCOIS is in Hyderabad.",
+     "basis": "IITM, https://www.tropmet.res.in/ ; NRSC, https://www.nrsc.gov.in ; INCOIS, https://incois.gov.in/"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-072-D-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-073-c-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Checked hard, from news sources only, and it holds. ThePrint returns 403 and the Daily Excelsior link redirects to its home page; replaced with Business Standard/ANI (20th Raising Day: 'raised on September 1, 1999, in the aftermath of the Kargil War') and PTI via NewsDrum (26th Raising Day, raised at Leh after Operation Vijay). Corps-to-command mapping (14/15/16 Corps under Northern Command; 3/4/33 under Eastern Command) from GlobalSecurity, with Eastern Command for 4 Corps also stated in IANS (Jul 2026). The Indian Army home page is generic and was dropped.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "14 Corps (Fire and Fury Corps) is at Leh and comes under Northern Command (its GOC and the Northern Command GOC-in-C briefed the Army Chief in Ladakh).",
+     "basis": "PIB, Chief of Army Staff visits Ladakh, https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1824863"
+    },
+    {
+     "claim": "14 Corps (Fire and Fury Corps) was raised at Leh on 1 September 1999 after the Kargil War (Operation Vijay).",
+     "basis": "Business Standard/ANI, 1 Sep 2019, https://www.business-standard.com/article/news-ani/fir-fury-corps-celebrate-20th-raising-day-in-leh-119090100882_1.html ; NewsDrum/PTI, 1 Sep 2025, https://www.newsdrum.in/national/ladakh-based-fire-and-fury-corps-of-army-celebrates-26th-raising-day-9776292"
+    },
+    {
+     "claim": "Northern Command (Udhampur) controls 14 (Leh), 15 (Srinagar) and 16 (Nagrota) Corps; Eastern Command (Kolkata) controls 3, 4 and 33 Corps.",
+     "basis": "GlobalSecurity, Indian Army commands, https://www.globalsecurity.org/military/world/india/commands.htm ; NewKerala/IANS, Jul 2026, https://www.newkerala.com/news/a/army-chief-pays-visit-tezpur-based-gajraj-corps-under-198.htm"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-073-d-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: 'UPSC 2026 GS Q73 key' and the Indian Army home page are not sources for the claims. Replaced with GlobalSecurity (corps headquarters) and IANS (Gajraj at Tezpur, Spear at Dimapur, Trishakti at Sukna). Drishti (from PIB, Nov 2026) confirms 33 Corps HQ at Sukna.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Trishakti Corps headquarters is at Sukna (Raksha Mantri visit, November 2026).",
+     "basis": "PIB, 7 Nov 2026, https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2334029"
+    },
+    {
+     "claim": "33 Corps (Trishakti Corps) is headquartered at Sukna, West Bengal.",
+     "basis": "Drishti IAS (from PIB, Nov 2026), https://www.drishtiias.com/state-pcs-current-affairs/rajnath-singh-reviews-operational-preparedness-of-trishakti-corps-at-sukna ; NewKerala/IANS, https://www.newkerala.com/news/a/army-chief-pays-visit-tezpur-based-gajraj-corps-under-198.htm"
+    },
+    {
+     "claim": "15 Corps: Srinagar; 4 Corps (Gajraj): Tezpur; 3 Corps (Spear): Rangapahar, Dimapur.",
+     "basis": "GlobalSecurity, https://www.globalsecurity.org/military/world/india/commands.htm ; NewKerala/IANS, https://www.newkerala.com/news/a/army-chief-pays-visit-tezpur-based-gajraj-corps-under-198.htm"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-073-a-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The explanation gives areas of responsibility that no source supports (3 Corps 'Nagaland, Manipur and the central and eastern parts of Arunachal'; 4 Corps 'western Arunachal ... including Tawang'). Trimmed to what IANS states (Gajraj: Assam and parts of Arunachal Pradesh). The Indian Army home page is generic and was replaced. Chinar Corps = 15 Corps, Srinagar, from Wikipedia and All India Radio.",
+  "fixed": {
+   "explanation": "Army corps are often named in the news by their popular names.\n\n- **1 is correct.** **3 Corps**, at Rangapahar near Dimapur, is the **Spear Corps**.\n- **2 is correct.** **4 Corps**, at Tezpur, is the **Gajraj Corps**. It is responsible for Assam and parts of Arunachal Pradesh.\n- **3 is correct.** **15 Corps**, at Srinagar, is the **Chinar Corps**, named after the chinar tree of the Kashmir valley.\n\nSo all three pairs are correctly matched.\n\n*Made from option (a) of UPSC 2026 GS Q73.*",
+   "facts": [
+    {
+     "claim": "Chinar Corps is 15 Corps, with its war memorial at Srinagar.",
+     "basis": "PIB, President at Chinar Corps (15 Corps) War Memorial, Srinagar, https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1580384"
+    },
+    {
+     "claim": "Gajraj Corps is based at Tezpur.",
+     "basis": "Indian Army, Gajraj Corps hosts Royal Bhutan Army delegation at Tezpur, https://indianarmy.nic.in/Site/FormTemplete/frmTempSimple.aspx?MnId=jvvRrSc8vWyrL/D1VjpTVg%3D%3D&ParentID=r85wjEWPcwrv1RMHVfqtbA%3D%3D&flag=8CKP966uzg96kLov0aWdfQ%3D%3D"
+    },
+    {
+     "claim": "3 Corps is the Spear Corps (Dimapur); 4 Corps is the Gajraj Corps (Tezpur), responsible for Assam and parts of Arunachal Pradesh.",
+     "basis": "NewKerala/IANS, Jul 2026, https://www.newkerala.com/news/a/army-chief-pays-visit-tezpur-based-gajraj-corps-under-198.htm ; GlobalSecurity, https://www.globalsecurity.org/military/world/india/commands.htm"
+    },
+    {
+     "claim": "15 Corps at Srinagar is the Chinar Corps.",
+     "basis": "Wikipedia, XV Corps (India), https://en.wikipedia.org/wiki/XV_Corps_(India) ; All India Radio search (GOC Chinar Corps, Srinagar), https://www.newsonair.gov.in/?s=Chinar+Corps"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-074-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-074-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-074-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-075-1-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: Britannica returns 403. Replaced with the Embassy of India, Minsk factsheet ('landlocked, bordered by Russia, Ukraine, Poland, Lithuania and Latvia'). The EAEU page was checked and holds.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Belarus is landlocked and borders Russia, Ukraine, Poland, Lithuania and Latvia (not Estonia).",
+     "basis": "Embassy of India, Minsk, Factsheet on Belarus, https://eoiminsk.gov.in/page/factsheet-on-belarus"
+    },
+    {
+     "claim": "Belarus is a member state of the Eurasian Economic Union.",
+     "basis": "Eurasian Economic Union, http://www.eaeunion.org/?lang=en#about-countries"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-075-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-075-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-075-4-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: the EFTA 'about' page returns 403. Fetching efta.int/eea confirms Switzerland is not in the EEA and that the EEA EFTA states are Iceland, Liechtenstein and Norway. Added the European Parliament factsheet (Swiss voters rejected the EEA on 6 December 1992) and Council Decision 2008/903/EC (Schengen fully applied in Switzerland from 12 December 2008).",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Swiss voters rejected the EEA Agreement in a referendum on 6 December 1992; Switzerland relates to the EU through bilateral agreements; the EEA EFTA states are Iceland, Liechtenstein and Norway.",
+     "basis": "European Parliament factsheet, https://www.europarl.europa.eu/factsheets/en/sheet/169/the-european-economic-area-eea-switzerland-and-the-north ; EFTA, https://www.efta.int/eea"
+    },
+    {
+     "claim": "Switzerland is a non-EU Schengen country; the Schengen acquis applies there from 12 December 2008.",
+     "basis": "European Commission, Schengen Area, https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en ; EUR-Lex, Council Decision 2008/903/EC, https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008D0903"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-076-A-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Basis: cbi.gov.in/interpol returns 404 (a guessed URL). Replaced with a CBI statement reported by Business Standard ('CBI, as National Central Bureau (NCB New Delhi) for Interpol in India'). INTERPOL pages return 403 to every fetch, but the Silver Notice news page shows up in search results with a matching title (first Silver Notice, 10 January 2025, at Italy's request, mafia assets), so it was kept.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "INTERPOL's General Secretariat is in Lyon, France.",
+     "basis": "INTERPOL, General Secretariat, https://www.interpol.int/en/Who-we-are/General-Secretariat"
+    },
+    {
+     "claim": "The CBI is the National Central Bureau for INTERPOL in India (NCB New Delhi).",
+     "basis": "Business Standard (CBI statement), Sep 2024, https://www.business-standard.com/india-news/interpol-issued-100-red-notices-on-india-s-request-in-2023-cbi-chief-124090501005_1.html"
+    },
+    {
+     "claim": "A Red Notice is a request to locate and provisionally arrest a person pending extradition; it is not an arrest warrant.",
+     "basis": "INTERPOL, Red Notices, https://www.interpol.int/en/How-we-work/Notices/Red-Notices"
+    },
+    {
+     "claim": "INTERPOL published its first Silver Notice on 10 January 2025 at the request of Italy, to trace assets of a senior mafia member.",
+     "basis": "INTERPOL news, https://www.interpol.int/en/News-and-Events/News/2025/INTERPOL-publishes-first-Silver-Notice-targeting-criminal-assets"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-076-C-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-078-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-078-4-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-081-b-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-081-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-081-d-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-082-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-085-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ }
+]

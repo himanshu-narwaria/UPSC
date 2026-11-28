@@ -1,0 +1,416 @@
+{
+ "year": 2026,
+ "group": "sci-tech",
+ "revised": [
+  {
+   "id": "op-2026-gs-041-1-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-041",
+   "item": "1",
+   "itemText": "Genetic medicines correct/compensate for the faulty genes responsible for disease.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to gene therapy, consider the following statements:\n\n1. In somatic gene therapy, the genetic changes stay in the treated patient and are not passed on to the patient's children.\n\n2. In ex vivo gene therapy, the vector carrying the gene is injected directly into the patient's body.\n\n3. In germline gene therapy, the changes are made in eggs, sperm or early embryos and can be inherited by future generations.\n\n4. The first clinical gene therapy, given in 1990, was for a patient with sickle-cell anaemia.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 and 4 only",
+    "c": "1, 3 and 4 only",
+    "d": "1 and 3 only"
+   },
+   "answer": "d",
+   "explanation": "Gene therapy adds, silences or repairs genes. It is classified by which cells are changed and where the change is made.\n\n- **1 is correct.** Somatic cells are body cells other than eggs and sperm, so changes in them affect only the patient.\n- **2 is not correct.** That describes *in vivo* therapy. In *ex vivo* therapy, cells are taken out of the patient, given the gene in the laboratory and put back.\n- **3 is correct.** Eggs, sperm and early embryos pass their DNA to offspring, so edits there are heritable. This is why germline editing is widely restricted.\n- **4 is not correct.** The first clinical gene therapy (1990) was given to a four-year-old girl with **adenosine deaminase (ADA) deficiency**, an immune disorder; her lymphocytes received a working ADA gene through a retroviral vector.\n\n*Made from statement 1 of UPSC 2026 GS Q41.*",
+   "facts": [
+    {
+     "claim": "Somatic gene therapy/editing affects only the treated individual; germline editing (eggs, sperm, embryos) produces heritable changes.",
+     "basis": "NHGRI, 'What is genome editing?', https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing"
+    },
+    {
+     "claim": "The first clinical gene therapy was given in 1990 to a 4-year-old girl with adenosine deaminase (ADA) deficiency (not sickle-cell anaemia); lymphocytes were taken from the patient, given a functional ADA cDNA through a retroviral vector in culture, and returned (ex vivo approach).",
+     "basis": "NCERT Biology Class XII, chapter 'Biotechnology and its Applications', section 'Gene Therapy'"
+    },
+    {
+     "claim": "In vivo gene therapy delivers the vector directly into the body; ex vivo modifies cells outside the body.",
+     "basis": "ASGCT Patient Education, Glossary of terms (Ex Vivo Gene Therapy; In Vivo Gene Therapy; Somatic Gene Therapy; Germline Therapy), https://patienteducation.asgct.org/understanding-cell-gene-therapy/glossary-of-terms"
+    }
+   ],
+   "asOf": null,
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-043-1-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-043",
+   "item": "1",
+   "itemText": "Stealth objects have a very small radar cross-section and are coated with Radar Absorbing Material.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-code",
+   "stem": "With reference to stealth aircraft, consider the following statements:\n\n1. The radar cross-section of an aircraft depends only on its physical size.\n\n2. Carrying weapons in internal bays rather than under the wings helps lower the radar cross-section.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "Radar cross-section (RCS) measures how strongly an object reflects radar back to the radar. Stealth design lowers it mainly by shape and coatings.\n\n- **1 is not correct.** RCS depends on shape, surface material, the viewing angle and the radar's frequency, not just size. A large stealth aircraft can show a smaller RCS than a small conventional one.\n- **2 is correct.** Missiles and bombs hung under the wings form corners and edges that reflect radar strongly; keeping them inside the fuselage avoids this. India's planned AMCA has an internal weapons bay for this reason.\n\n*Made from statement 1 of UPSC 2026 GS Q43.*",
+   "facts": [
+    {
+     "claim": "RCS depends on target shape, material, aspect angle and radar frequency, not only physical size.",
+     "basis": "M. I. Skolnik, Introduction to Radar Systems, chapter on radar cross section of targets"
+    },
+    {
+     "claim": "Internal weapons bays are used to reduce the radar signature of an aircraft; AMCA is designed with an internal weapons bay.",
+     "basis": "Aeronautical Development Agency (DRDO), AMCA programme, https://www.ada.gov.in"
+    }
+   ],
+   "asOf": null,
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-044-2-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-044",
+   "item": "2",
+   "itemText": "They record both the cockpit voice and flight data.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-how-many",
+   "stem": "With reference to aircraft flight recorders ('black boxes'), consider the following statements:\n\n1. They are painted bright orange so that they can be found easily after a crash.\n\n2. Modern recorders store data on magnetic tape, which has replaced the solid-state memory chips of older recorders.\n\n3. In India, aircraft accidents are investigated by the Directorate General of Civil Aviation (DGCA), the civil aviation regulator.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "The \"black box\" is really two recorders, the cockpit voice recorder and the flight data recorder, built to survive a crash and to be found.\n\n- **1 is correct.** Despite the name, they are painted bright orange to make recovery from wreckage easier.\n- **2 is not correct.** It is the other way round: early analogue units recorded on magnetic tape, while modern digital ones use solid-state memory chips, which survive impact better and hold more data.\n- **3 is not correct.** Accidents are investigated by the **Aircraft Accident Investigation Bureau (AAIB)**, set up in 2012 and now an attached office of the Ministry of Civil Aviation. Keeping the investigator separate from the DGCA, which regulates safety, follows ICAO practice that investigations be independent.\n\n*Made from statement 2 of UPSC 2026 GS Q44.*",
+   "facts": [
+    {
+     "claim": "Flight recorders are painted orange to help their recovery after an accident.",
+     "basis": "SKYbrary (EUROCONTROL aviation safety knowledge base), Flight Data Recorder: recorders required to be painted bright orange (or bright yellow) to make them easier to locate at a crash site, https://skybrary.aero/articles/flight-data-recorder-fdr"
+    },
+    {
+     "claim": "Older recorders used magnetic tape as the storage medium; newer digital units use memory chips (solid state).",
+     "basis": "US NTSB, 'Cockpit Voice Recorders (CVR) and Flight Data Recorders (FDR)', https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+    },
+    {
+     "claim": "The AAIB was set up in the Ministry of Civil Aviation on 30 July 2012 and investigates aircraft accidents and serious incidents; it is an attached office of the Ministry.",
+     "basis": "AAIB, About us, https://aaib.gov.in/aboutaaib.html; Ministry of Civil Aviation, https://civilaviation.gov.in/node/4095"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-045-1-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-045",
+   "item": "1",
+   "itemText": "It is decarbonized hydrogen obtained from natural gas reforming combined with carbon capture and storage (CCS).",
+   "role": "false-statement",
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Type of hydrogen | Usual method of production |\n|---|---|---|\n| 1. | Grey hydrogen | Pyrolysis of methane, which leaves carbon behind as a solid |\n| 2. | Blue hydrogen | Steam reforming of natural gas without capturing the carbon dioxide |\n| 3. | Turquoise hydrogen | Reforming of natural gas combined with carbon capture and storage |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "Hydrogen is labelled by \"colour\" according to how it is made and how much carbon dioxide that releases. Here all three methods are real, but each is set against the wrong colour.\n\n- **1 is not correctly matched.** Methane pyrolysis, which leaves solid carbon and gives off no CO₂ gas, makes **turquoise** hydrogen.\n- **2 is not correctly matched.** Reforming natural gas with the CO₂ released into the air makes **grey** hydrogen; most hydrogen today is made this way.\n- **3 is not correctly matched.** Reforming natural gas with the CO₂ **captured and stored** makes **blue** hydrogen.\n\nGreen hydrogen uses renewable energy, chiefly through electrolysis of water.\n\n*Made from statement 1 of UPSC 2026 GS Q45.*",
+   "facts": [
+    {
+     "claim": "Grey hydrogen is produced from fossil fuels (steam methane reforming or coal gasification) without capture; blue hydrogen is fossil-based with carbon capture and storage.",
+     "basis": "IRENA, 'Green hydrogen: A guide to policy making' (2020), https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Nov/IRENA_Green_hydrogen_policy_2020.pdf; IRENA, Policies for green hydrogen, https://www.irena.org/Energy-Transition/Policy/Policies-for-green-hydrogen"
+    },
+    {
+     "claim": "Turquoise hydrogen is produced from methane by pyrolysis, with the carbon left as a solid product.",
+     "basis": "IRENA, 'Green hydrogen: A guide to policy making' (2020), https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Nov/IRENA_Green_hydrogen_policy_2020.pdf"
+    }
+   ],
+   "asOf": null,
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-046-2-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-046",
+   "item": "2",
+   "itemText": "Agnikul Cosmos launched the world’s first flight using 3D-printed rocket engine.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to Agnikul Cosmos's Agnibaan SOrTeD mission of May 2024, consider the following statements:\n\n1. It was launched from 'Dhanush', India's first privately developed launchpad, at Sriharikota.\n\n2. Its engine, Agnilet, is a semi-cryogenic engine.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "Agnibaan SOrTeD (Sub-Orbital Technological Demonstrator), by the Chennai start-up Agnikul Cosmos, flew a short suborbital test flight on 30 May 2024.\n\n- **1 is correct.** It lifted off from Agnikul's own launchpad, Dhanush, at Sriharikota, the first in India not operated by ISRO.\n- **2 is correct.** Agnilet, 3D-printed as a single piece, is **semi-cryogenic**: it burns cryogenic liquid oxygen with a kerosene-type fuel kept at ordinary temperature. It was the first flight of a semi-cryogenic engine in India.\n\nAgnibaan was the second privately built Indian rocket to fly; the first was Skyroot Aerospace's Vikram-S (Mission Prarambh, November 2022).\n\n*Made from statement 2 of UPSC 2026 GS Q46.*",
+   "facts": [
+    {
+     "claim": "Agnibaan SOrTeD launched on 30 May 2024 from Agnikul's private launchpad (Dhanush/ALP-01) at Sriharikota, powered by the single-piece 3D-printed semi-cryogenic Agnilet engine; it was India's second privately built rocket after Vikram-S.",
+     "basis": "All India Radio News (Prasar Bharati), 30 May 2024: Agnibaan SOrTeD is India's first semi-cryogenic engine-powered rocket launch, launched from 'Dhanush', India's first privately developed launchpad, at Sriharikota, https://www.newsonair.gov.in/indias-iit-madras-startup-agnikul-cosmos-makes-history-with-the-worlds-first-3d-printed-engine-rocket-launch; IIT Madras Shaastra, https://shaastramag.iitm.ac.in/news-brief/space-start-takes-history"
+    },
+    {
+     "claim": "Agnilet burns liquid oxygen with kerosene-type fuel (ATF).",
+     "basis": "IIT Madras Shaastra, https://shaastramag.iitm.ac.in/news-brief/space-start-takes-history; IEEE Spectrum, https://spectrum.ieee.org/3d-printed-rockets-india-agnikul"
+    },
+    {
+     "claim": "Vikram-S (Mission Prarambh, 18 November 2022) was the first rocket built by an Indian private company to be launched.",
+     "basis": "PIB, Department of Space, 18 Nov 2022, https://pib.gov.in/PressReleasePage.aspx?PRID=1877015; ISRO, https://www.isro.gov.in/mission_prarambh.html"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-047-3-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-047",
+   "item": "3",
+   "itemText": "GPS Spoofing is a commonly used technique to counter drone swarm attack.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-code",
+   "stem": "With reference to electronic techniques used against drones, consider the following statements:\n\n1. GPS jamming works by sending fake satellite signals that make the drone calculate a wrong position.\n\n2. GPS spoofing can make a drone believe it is somewhere else, steering it off course.\n\n3. Military GPS signals are easier to spoof than civilian ones because, unlike civilian signals, they are not encrypted.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "2 and 3 only"
+   },
+   "answer": "b",
+   "explanation": "Satellite navigation signals reach the ground very weak, so they can be drowned out or imitated.\n\n- **1 is not correct.** That describes spoofing. **Jamming** broadcasts strong noise on GPS frequencies so the receiver loses the signal altogether; the drone may then hover, land or return home.\n- **2 is correct.** **Spoofing** transmits counterfeit GPS-like signals, so the receiver computes a false position, and a drone can be led off course or into a chosen landing.\n- **3 is not correct.** It is the reverse. The structure of civilian signals is public and unencrypted, so they can be imitated. Military signals (P(Y) and M-code) are encrypted, which protects them against spoofing, though not against jamming.\n\n*Made from statement 3 of UPSC 2026 GS Q47.*",
+   "facts": [
+    {
+     "claim": "GPS can lose reception in the presence of intentional radio jamming devices.",
+     "basis": "GPS.gov, Frequently Asked Questions, https://www.gps.gov/support/faq"
+    },
+    {
+     "claim": "Encrypted military GPS signals (P(Y), M-code) resist spoofing; unencrypted civil signals with publicly documented structure can be spoofed.",
+     "basis": "US Patent 8,712,051, 'Spoofing detection for civilian GNSS signals', https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8712051; Aerospace CSPS, history of GPS policy (civil signals freely available; military signals encrypted), https://csps.aerospace.org/sites/default/files/2025-09/Weeden_HistoryOfGPSpolicy_20250911.pdf"
+    }
+   ],
+   "asOf": null,
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-049-1-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-049",
+   "item": "1",
+   "itemText": "It aims at developing intermediate-scale quantum computers with 50 – 1000 physical qubits.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to India's National Quantum Mission, consider the following statements:\n\n1. It is being implemented by the Department of Science and Technology.\n\n2. It was approved in 2023 for the period 2023-24 to 2030-31.\n\n3. One of its goals is satellite-based secure quantum communication between ground stations about 2,000 km apart within India.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "The Union Cabinet approved the National Quantum Mission on 19 April 2023 at a cost of ₹6,003.65 crore.\n\n- **1 is correct.** The Mission is implemented by the **Department of Science and Technology** (Ministry of Science and Technology), not by the Ministry of Electronics and Information Technology.\n- **2 is correct.** It runs for eight years, from 2023-24 to 2030-31.\n- **3 is correct.** Its communication goals include satellite-based secure quantum communication between ground stations about 2,000 km apart in India, inter-city quantum key distribution over 2,000 km, and multi-node quantum networks.\n\nIts other goals include quantum computers of 50–1000 physical qubits and high-sensitivity magnetometers and atomic clocks.\n\n*Made from statement 1 of UPSC 2026 GS Q49.*",
+   "facts": [
+    {
+     "claim": "NQM approved by the Union Cabinet on 19 April 2023 at a total cost of Rs 6,003.65 crore, from 2023-24 to 2030-31; deliverables include satellite-based secure quantum communications between ground stations over a range of 2000 km within India, inter-city QKD over 2000 km and multi-node quantum networks, intermediate-scale quantum computers with 50-1000 physical qubits, magnetometers and atomic clocks.",
+     "basis": "PIB, Cabinet, 'Cabinet approves National Quantum Mission' (19 April 2023), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1917888; DST, National Quantum Mission, https://dst.gov.in/national-quantum-mission-nqm"
+    },
+    {
+     "claim": "The Department of Science & Technology (DST) is implementing the National Quantum Mission at an outlay of Rs 6,003.65 crore for a period of eight years.",
+     "basis": "PIB, Ministry of Science & Technology, 'Parliament Question: Promotion of Quantum Technologies' (18 Dec 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205926"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-049-2-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-049",
+   "item": "2",
+   "itemText": "Its implementation includes setting up of four Thematic Hubs (T-Hubs) in academic and national R&D institutes across India.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Thematic Hub (T-Hub) under the National Quantum Mission | Host institution |\n|---|---|---|\n| 1. | Quantum Computing | IISc Bengaluru |\n| 2. | Quantum Communication | IIT Bombay |\n| 3. | Quantum Sensing and Metrology | IIT Delhi |\n| 4. | Quantum Materials and Devices | IIT Madras |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "The four T-Hubs of the National Quantum Mission were announced on 30 September 2024. Each is a Section 8 foundation at its host institute, with partner institutions across the country.\n\n- **1 is correctly matched.** Quantum Computing: IISc Bengaluru.\n- **2 is not correctly matched.** Quantum Communication is hosted by **IIT Madras**, together with the Centre for Development of Telematics (C-DOT), New Delhi.\n- **3 is not correctly matched.** Quantum Sensing and Metrology is hosted by **IIT Bombay**.\n- **4 is not correctly matched.** Quantum Materials and Devices is hosted by **IIT Delhi**.\n\nThe three IITs have been rotated among the last three hubs, so only the first pair is correct.\n\n*Made from statement 2 of UPSC 2026 GS Q49.*",
+   "facts": [
+    {
+     "claim": "T-Hubs announced 30 September 2024: Quantum Computing at IISc Bengaluru; Quantum Communication at IIT Madras with C-DOT New Delhi; Quantum Sensing & Metrology at IIT Bombay; Quantum Materials & Devices at IIT Delhi.",
+     "basis": "PIB, Ministry of Science & Technology, 30 Sep 2024, https://pib.gov.in/PressReleasePage.aspx?PRID=2060435; DST, 'NQM Landmark: T-Hubs announced', https://dst.gov.in/nqm-landmark-t-hubs-announced-lead-indias-quantum-revolution"
+    },
+    {
+     "claim": "Under the Mission, four T-Hubs are established at IISc Bengaluru (Quantum Computing), IIT Madras in association with C-DoT (Quantum Communication), IIT Bombay (Quantum Sensing & Metrology) and IIT Delhi (Quantum Materials & Devices).",
+     "basis": "PIB, Ministry of Science & Technology, 'Parliament Question: Promotion of Quantum Technologies' (18 Dec 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205926"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-068-2-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-068",
+   "item": "2",
+   "itemText": "T-90 MK-III Tanks",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-code",
+   "stem": "With reference to the T-90 tanks of the Indian Army, consider the following statements:\n\n1. The T-90 is a tank of Russian origin, known as 'Bhishma' in Indian service.\n\n2. In India it is built at the Heavy Vehicles Factory, Avadi, which also builds the Arjun tank.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "India's tank fleet combines a Russian design built under licence with an indigenous one, both made in the same factory near Chennai.\n\n- **1 is correct.** India signed the contract for the T-90 with Russia in 2001; in the Indian Army the tank is called **Bhishma**.\n- **2 is correct.** The **Heavy Vehicles Factory, Avadi** (now under the defence PSU Armoured Vehicles Nigam Limited) builds the T-90 under licence from Russia. The same factory builds the **Arjun**, designed by DRDO's Combat Vehicles Research and Development Establishment (CVRDE), also at Avadi; in 2021 it received an order for 118 Arjun Mk-1A tanks.\n\nThe Arjun, unlike the T-90, is an Indian design.\n\n*Made from item 2 of UPSC 2026 GS Q68.*",
+   "facts": [
+    {
+     "claim": "India signed a contract with Russia in 2001 for licence production of T-90 tanks; the tanks are produced at the Heavy Vehicles Factory (HVF), Avadi.",
+     "basis": "PIB, Ministry of Defence, 'Procurement of T-90 main battle tanks' (Lok Sabha reply, 30 Nov 2006), https://www.pib.gov.in/newsite/erelcontent.aspx?relid=22583"
+    },
+    {
+     "claim": "The T-90S is called Bhishma in India and is produced in India under licence; Bhishma T-90 tanks are manufactured by HVF/AVNL, Avadi.",
+     "basis": "PIB backgrounder 'India-Russia Relations at a Glance' (December 2025): 'Licensed production of the T-90S Bhishma main battle tanks in India', https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025124716801.pdf; Department of Defence Production, 'Bhishma T90 Tank', https://www.ddpmod.gov.in/en/resources/products/bhishma-t90-tank"
+    },
+    {
+     "claim": "CVRDE, a DRDO laboratory at Chennai (Avadi), develops armoured fighting vehicles and developed MBT Arjun with other DRDO labs.",
+     "basis": "ISTI Portal (Office of PSA), CVRDE, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/combat-vehicles-research-development-establishment-cvrde; PIB, MoD (23 Sep 2021), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+    },
+    {
+     "claim": "MoD placed a supply order for 118 Arjun Mk-1A on HVF Avadi on 23 September 2021.",
+     "basis": "PIB, MoD, 'MoD places supply order for 118 Main Battle Tanks Arjun Mk-1A' (23 Sep 2021), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-068-3-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-068",
+   "item": "3",
+   "itemText": "Akula Class Submarine",
+   "role": "false-statement",
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-code",
+   "stem": "With reference to submarines of the Indian Navy, consider the following statements:\n\n1. India has operated a Russian Akula-class nuclear-powered submarine on lease, as INS Chakra.\n\n2. INS Arihant is a nuclear-powered attack submarine meant mainly to hunt enemy ships and submarines.\n\n3. The Kalvari-class submarines, built at Mazagon Dock, Mumbai, under Project-75, are of a Russian design.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "3 only",
+    "b": "1 only",
+    "c": "1 and 3 only",
+    "d": "2 and 3 only"
+   },
+   "answer": "b",
+   "explanation": "India builds some submarines at home and has leased others; the type of submarine decides its role.\n\n- **1 is correct.** The Akula-class attack submarine Nerpa was commissioned as **INS Chakra** at Visakhapatnam in April 2012, on lease from Russia. India did not build Akula-class boats.\n- **2 is not correct.** INS Arihant, India's first indigenously built nuclear-powered submarine, is a **ballistic missile submarine (SSBN)**, built to carry nuclear-armed missiles. Its first deterrence patrol, in 2018, completed India's nuclear triad.\n- **3 is not correct.** The six Kalvari-class boats are diesel-electric submarines of the **French Scorpène** design, built by Mazagon Dock in collaboration with Naval Group, France.\n\n*Made from item 3 of UPSC 2026 GS Q68.*",
+   "facts": [
+    {
+     "claim": "INS Chakra, a Russian-origin nuclear-powered submarine leased from Russia, was commissioned at Visakhapatnam on 4 April 2012.",
+     "basis": "PIB, MoD, 'Antony Commissions Nuclear Submarine INS Chakra into Indian Navy' (4 Apr 2012), https://www.pib.gov.in/newsite/erelcontent.aspx?relid=82089"
+    },
+    {
+     "claim": "INS Arihant, India's SSBN, completed its first deterrence patrol in November 2018, completing the nuclear triad.",
+     "basis": "PMO, 'PM felicitates crew of INS Arihant on completion of Nuclear Triad' (5 Nov 2018), https://www.pmindia.gov.in/en/news_updates/pm-felicitates-crew-of-ins-arihant-on-completion-of-nuclear-triad/"
+    },
+    {
+     "claim": "Kalvari-class (Project-75) boats are Scorpene-class submarines (a French design, not Russian), built in India by Mazagon Dock Shipbuilders Limited, Mumbai, in collaboration with Naval Group, France.",
+     "basis": "PIB, Ministry of Defence, 'INS Karanj - third Kalvari class Submarine commissioned' (10 March 2021), https://pib.gov.in/PressReleasePage.aspx?PRID=1703732"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-079-2-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-079",
+   "item": "2",
+   "itemText": "It is India’s first homegrown 1.0 GHz, 64-bit dual-core microprocessor.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to India's indigenous microprocessors, consider the following statements:\n\n1. THEJAS32, the first chip under the Digital India RISC-V (DIR-V) programme, was fabricated at the Semiconductor Laboratory (SCL), Mohali.\n\n2. DHRUV64 was developed by the Centre for Development of Advanced Computing (C-DAC) under the Microprocessor Development Programme.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "DHRUV64, launched on 15 December 2025, is the third chip fabricated under the Digital India RISC-V programme of the Ministry of Electronics and IT.\n\n- **1 is not correct.** THEJAS32 was fabricated abroad, at the **Silterra** facility in **Malaysia**. It was the second chip, THEJAS64, that was manufactured at the Semiconductor Laboratory, Mohali.\n- **2 is correct.** C-DAC developed DHRUV64 under the Microprocessor Development Programme.\n\nIts successors, DHANUSH64 and DHANUSH64+ system-on-chip variants, are under development. Earlier Indian processors include SHAKTI (IIT Madras, 2018) and AJIT (IIT Bombay, 2018), and the VIKRAM processor for space use (ISRO–SCL, 2025).\n\n*Made from statement 2 of UPSC 2026 GS Q79.*",
+   "facts": [
+    {
+     "claim": "DHRUV64 developed by C-DAC under the Microprocessor Development Programme, launched 15 December 2025; third chip fabricated under DIR-V; THEJAS32 fabricated at Silterra, Malaysia; THEJAS64 manufactured at SCL Mohali; DHANUSH64/DHANUSH64+ under development; SHAKTI (2018, IIT Madras), AJIT (2018, IIT Bombay), VIKRAM (2025, ISRO-SCL).",
+     "basis": "PIB backgrounder 'DHRUV64: India's First 1.0 GHz, 64-bit dual-core Microprocessor' (15 Dec 2025), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251215731801.pdf"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  },
+  {
+   "id": "op-2026-gs-080-1-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-080",
+   "item": "1",
+   "itemText": "The new standard is known as IS 19445 : 2025.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-how-many",
+   "stem": "With reference to IS 19445 : 2025, the Indian Standard on bomb disposal systems released in December 2025, consider the following statements:\n\n1. It covers the testing of bomb blankets, bomb baskets and bomb inhibitors.\n\n2. The Bureau of Indian Standards, which issued it, functions under the Ministry of Home Affairs.\n\n3. Its adoption is compulsory for all manufacturers of such equipment.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "IS 19445:2025, *Bomb Disposal Systems — Performance Evaluation and Requirements*, lays down how such equipment is to be tested against blast and splinters.\n\n- **1 is correct.** It covers bomb blankets, bomb baskets and bomb inhibitors.\n- **2 is not correct.** BIS, the national standards body under the Bureau of Indian Standards Act, 2016, comes under the **Ministry of Consumer Affairs, Food and Public Distribution**. The Ministry of Home Affairs, with DRDO's Terminal Ballistics Research Laboratory, only asked for the standard to be framed.\n- **3 is not correct.** It is meant for **voluntary** adoption by procurement agencies, manufacturers and testing bodies. Indian Standards are voluntary unless the government makes one compulsory, for instance through a Quality Control Order.\n\n*Made from statement 1 of UPSC 2026 GS Q80.*",
+   "facts": [
+    {
+     "claim": "IS 19445:2025, 'Bomb Disposal Systems - Performance Evaluation and Requirements', was released by the Union Minister for Consumer Affairs, Food & Public Distribution on the occasion of National Consumer Day 2025 (release dated 28 December 2025). It covers bomb disposal systems such as bomb blankets, bomb baskets and bomb inhibitors, evaluated for blast loads and splinter effects. Its formulation was initiated at the request of the Ministry of Home Affairs and TBRL, DRDO. It is intended for voluntary adoption by procurement agencies, manufacturers and testing bodies.",
+     "basis": "PIB, Ministry of Consumer Affairs, Food & Public Distribution, 'Pralhad Joshi ... releases Indian Standard on Bomb Disposal Systems on National Consumer Day 2025' (28 Dec 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209191; BIS, Standards of the Month, https://www.bis.gov.in/wp-content/uploads/2026/03/SOM_Feb_1_2026.pdf"
+    },
+    {
+     "claim": "BIS is the National Standards Body of India under the BIS Act 2016, under the Department of Consumer Affairs, Ministry of Consumer Affairs, Food and Public Distribution (not the Ministry of Home Affairs).",
+     "basis": "BIS, https://www.bis.gov.in/"
+    },
+    {
+     "claim": "Indian Standards are voluntary unless the Central Government directs compulsory use of the Standard Mark for notified goods (done through Quality Control Orders).",
+     "basis": "Bureau of Indian Standards Act, 2016, section 16"
+    }
+   ],
+   "asOf": "November 2026",
+   "status": "revised"
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

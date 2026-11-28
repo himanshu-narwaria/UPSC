@@ -1,0 +1,689 @@
+{
+  "group": "csat-reasoning",
+  "themes": [
+    {
+      "name": "Data sufficiency",
+      "summary": "Since 2019 UPSC sets several two-statement data-sufficiency items every year, and the same few number and ordering traps keep coming back.",
+      "concepts": [
+        {
+          "name": "Data sufficiency: parity and integer properties",
+          "core": "Decide odd/even or integer status by finding one allowed value that gives Yes and one that gives No; a statement is sufficient only if every allowed value gives the same answer. Remember: any even factor makes a product even, a square has the same parity as its base, and adding two integer expressions may only prove that a multiple such as 3(x + y) is an integer, not x + y itself.",
+          "twist": "2019 asked whether pq is odd when p, q are primes with an odd sum; 2022 and 2024 switched to 'is x (or x + y) an integer?' with fractions like 1/3 as the trap; 2026 ran parity through squares (x²y², 1 + x² + y²) and through a set made of odd and even numbers.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-058",
+            "2022-csat-019",
+            "2024-csat-068",
+            "2026-csat-003",
+            "2026-csat-004"
+          ]
+        },
+        {
+          "name": "Data sufficiency: algebraic inequalities (simplify, then test signs)",
+          "core": "Simplify the question before reading the statements: (p + q − r) > (p − q + r) is just q > r, and (p + q)² − 4pq is (p − q)². Then test positive, negative and fractional values; p² > q² only tells you |p| > |q|, and between 0 and 1 squaring makes a number smaller.",
+          "twist": "2023 used sign of pq, p² > q² and a disguised q > r; 2024 gave sums of marks where adding the statements proves P > R but not the asked P > Q; 2025 hid (p − q)² inside an expression; 2026 compared two reals between 0 and 1 using x² and √x.",
+          "strength": "same-method",
+          "questions": [
+            "2023-csat-056",
+            "2023-csat-057",
+            "2024-csat-070",
+            "2025-csat-074",
+            "2026-csat-002"
+          ]
+        },
+        {
+          "name": "Data sufficiency: who is largest or smallest from partial comparisons",
+          "core": "Write every statement as an inequality chain and join them; the answer is fixed only when one item sits above (or below) all the others. A statement that repeats what another already implies adds nothing, and 'not more than' allows equality.",
+          "twist": "2020 asked for the largest of four numbers and the youngest of four people; 2021 asked for the heaviest, where the wording 'none of them is the heaviest' made UPSC accept two options; 2024 moved to shares given as fractions of the others' total and to prices bounded by 'not more than'.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-028",
+            "2020-csat-036",
+            "2021-csat-039",
+            "2024-csat-065",
+            "2024-csat-069"
+          ]
+        },
+        {
+          "name": "Data sufficiency: primes, factors and divisibility",
+          "core": "List the candidates that fit each statement (primes in a range, factor pairs, remainders) and see whether exactly one survives. Key facts: 2 is the only even prime, so three distinct primes with a prime sum must all be odd; factorising the given number usually settles the question.",
+          "twist": "2020 asked for a prime between 10 and 20 that leaves remainder 1 on division by 4; 2024 asked for three primes with a prime sum; 2025 asked for the smallest 1-digit number with exactly 4 factors, where the question answers itself; 2026 factorised 116 and 261 to decide whether x is prime.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-029",
+            "2024-csat-067",
+            "2025-csat-068",
+            "2026-csat-005"
+          ]
+        },
+        {
+          "name": "Data sufficiency: ages from equations",
+          "core": "Two unknown ages need two independent equations; one age gap or one ratio alone is never enough. When ages are evenly spaced, one extra fact (eldest = k × youngest, or the average, which equals the middle age) fixes all of them.",
+          "twist": "2022 paired a 24-year gap with a ratio 5 years later (both needed); 2023 gave five ages 2 years apart where either statement alone works; 2024 made the two ages digit reversals of each other with sum = 11/6 of the difference.",
+          "strength": "same-method",
+          "questions": [
+            "2022-csat-049",
+            "2023-csat-060",
+            "2024-csat-073"
+          ]
+        },
+        {
+          "name": "Data sufficiency: digit-based numbers",
+          "core": "Write the number in place-value form (10a + b, 100a + 10b + c) and use digit limits (0 to 9, leading digit non-zero). A number minus its reverse is 9 × (difference of digits) and their sum is 11 × (sum of digits).",
+          "twist": "2023 used a 3-digit number whose digit sum equals digit product (only 1, 2, 3 work); 2024 used reversed-digit ages; 2025 used the cryptarithm PP × PQ = RRSS with small digit bounds.",
+          "strength": "same-method",
+          "questions": [
+            "2023-csat-059",
+            "2024-csat-073",
+            "2025-csat-069"
+          ]
+        },
+        {
+          "name": "Data sufficiency: list every case or bound the range",
+          "core": "When a statement allows many values, find the minimum and maximum, or list every possible case; the data is sufficient only if the whole range gives one answer.",
+          "twist": "2020 bounded figures in a 51-page book (51 to 102, which straddles 100); 2025 asked whether a team trailing by 3 wins, with unknown goals by the other side; 2026 listed all ten totals of three different coins.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-017",
+            "2025-csat-073",
+            "2026-csat-001"
+          ]
+        },
+        {
+          "name": "Data sufficiency: finding two numbers from sum, product and conditions",
+          "core": "Each condition is one equation; a sum and a product together fix a pair, but check whether 'natural', 'distinct' or an order like m > n is needed to make the pair unique.",
+          "twist": "2020 gave product 21 and sum 10; 2024 used m + n > mn (which forces n = 1) with mn = 24, and 'x/y is odd' with xy = 12.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-030",
+            "2024-csat-059",
+            "2024-csat-064"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grid and counting puzzles",
+      "summary": "Early papers (2016 to 2018) carried long puzzle sets, and single puzzles of the same type still appear.",
+      "concepts": [
+        {
+          "name": "Multi-attribute matching grid (puzzle sets)",
+          "core": "Draw a table of people against attributes (profession, city, colour, subject), fill the direct clues first, then eliminate; one solved grid answers every question in the set.",
+          "twist": "2016 had three sets (professions, balls in coloured boxes, surnames and garments); 2017 matched lecturers to cities and subjects; 2018 matched students to colleges, states and cities; 2026 placed seven people in three cars.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-015",
+            "2016-csat-016",
+            "2016-csat-017",
+            "2016-csat-018",
+            "2016-csat-019",
+            "2016-csat-034",
+            "2016-csat-035",
+            "2016-csat-036",
+            "2016-csat-054",
+            "2016-csat-055",
+            "2016-csat-056",
+            "2017-csat-069",
+            "2017-csat-070",
+            "2017-csat-071",
+            "2018-csat-043",
+            "2018-csat-044",
+            "2018-csat-045",
+            "2018-csat-046",
+            "2018-csat-047",
+            "2018-csat-048",
+            "2026-csat-035"
+          ]
+        },
+        {
+          "name": "Minimum-count puzzles: find the counting insight",
+          "core": "Look for the one observation that fixes the count: every knock-out match removes one player, each weighing has three outcomes, and a train's round trip sets how many trains a daily service needs.",
+          "twist": "2016 asked for the bridge-crossing time and the number of trains for a 42-hour shuttle; 2022 counted matches in a 150-player knock-out; 2026 asked for the fewest balance weighings to find a light cube among seven.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-csat-027",
+            "2016-csat-038",
+            "2022-csat-017",
+            "2026-csat-051"
+          ]
+        },
+        {
+          "name": "Who has all the listed properties (common-attribute elimination)",
+          "core": "List the members for each property separately, then intersect the lists; the item common to all the affected people and absent from the others is the answer.",
+          "twist": "2016 found the fruit that caused sickness; 2017 found the tennis-playing bank employee and the teacher with most subjects; 2021 found old blue-covered Gazetteers among seven books.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-007",
+            "2017-csat-029",
+            "2017-csat-072",
+            "2021-csat-025"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coding, symbols and hidden rules",
+      "summary": "Coding questions appear almost every year; the rule types (letter shifts, position arithmetic, symbol swaps) are few and reused.",
+      "concepts": [
+        {
+          "name": "Hidden rule from worked examples (number operations)",
+          "core": "Test simple operations on the given examples and confirm the rule on every one: row or column sums and differences, digit sum of a total, √(a² + b²), cubes and cube roots.",
+          "twist": "2018 used a column rule (top − middle + bottom); 2021 a number-letter matrix (middle = first + third); 2023 an operator meaning 'digit sum of the total'; 2025 an operator giving the hypotenuse of a Pythagorean triple and a cube code (64 → 343, i.e. 4³ → 7³).",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-003",
+            "2021-csat-027",
+            "2023-csat-024",
+            "2025-csat-016",
+            "2025-csat-066"
+          ]
+        },
+        {
+          "name": "Letter-shift codes (constant, rising, alternating)",
+          "core": "Compare each letter with its code using positions A = 1 to Z = 26 and find the shift, wrapping Z to A. The shift is constant (+3), rising (+1, +2, +3 …) or alternating (−1, +1).",
+          "twist": "2018 used rising backward shifts (MUMBAI → LSJXVC); 2020 put rising shifts in a letter analogy (ACPQ : BESU); 2021 and 2026 used alternating −1/+1 (MATHEMATICS, ZERO → ADSN); 2023 used a constant +3 (ZERO → CHUR).",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-021",
+            "2020-csat-049",
+            "2021-csat-056",
+            "2023-csat-037",
+            "2026-csat-067"
+          ]
+        },
+        {
+          "name": "Rearranged or reversed alphabet and letter positions",
+          "core": "Write out the altered alphabet before counting, or use the rule that in a reversed alphabet the letter at position n becomes the one at 27 − n (A ↔ Z, L ↔ O).",
+          "twist": "2019 put alternate letters in lower case; 2021 reversed blocks of four and swapped Y and Z; 2022 coded LUCKNOW with the reversed alphabet; 2023 sorted a word's letters in reverse alphabetical order and asked which positions stay unchanged.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-068",
+            "2021-csat-040",
+            "2022-csat-016",
+            "2023-csat-080"
+          ]
+        },
+        {
+          "name": "Symbol-to-operator substitution with BODMAS",
+          "core": "Replace every symbol at once, then apply BODMAS (÷ and × before + and −); working left to right is the usual trap.",
+          "twist": "2019 gave three symbols to replace; 2024 swapped the four operators among themselves, all simultaneously; 2025 reversed it, asking which set of symbols makes the equation equal 20.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-074",
+            "2024-csat-075",
+            "2025-csat-038"
+          ]
+        },
+        {
+          "name": "Codes from alphabet positions (product or joined number)",
+          "core": "Replace letters by their positions and test the product, the sum or the joined-up number; ABCD = 1 × 2 × 3 × 4 = 24.",
+          "twist": "2020 joined positions and doubled them (GHI = 789 × 2 = 1578); 2024 multiplied four positions (EFGH = 1680); 2025 multiplied positions as a word grew letter by letter (NO, NOT, NOTE, NOTES).",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-048",
+            "2024-csat-077",
+            "2025-csat-056"
+          ]
+        },
+        {
+          "name": "Substitution codes read off the given examples",
+          "core": "Each letter or word keeps one fixed symbol; match the letters or words shared between the given codes to read the key, then build the new word.",
+          "twist": "2017 worked at word level (common digits = common words in 'red colour chalk'); 2018 and 2025 worked letter by letter (RAMON/DINESH → HAMAM; FRANCE/GERMANY → YEMEN).",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-060",
+            "2018-csat-022",
+            "2025-csat-057"
+          ]
+        },
+        {
+          "name": "Rearrangement codes (reversal of word or halves)",
+          "core": "If the code uses the same letters as the word, look for a reversal of the whole word or of each half, or a letter added at a fixed place.",
+          "twist": "2016 reversed each half (SYSTEM → SYSMET); 2024 reversed the whole word and added A in front (POT → ATOP).",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-061",
+            "2024-csat-078"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ordering, ranking and seating",
+      "summary": "Arrangements are asked every year from 2016 to 2026, switching between ranks, rows, circles and symbol-coded comparisons.",
+      "concepts": [
+        {
+          "name": "Ordering with conditional and negative clues",
+          "core": "Fix the most definite clue first (a fixed position or rank), then test each remaining case; 'if … then' clues and 'not in position k' clues are handled by trying the few possible cases.",
+          "twist": "2017 placed four tests on four days; 2019 ran a three-question set on rankings with 'if C is top, E is last' rules; 2022 asked it as data sufficiency on lecture periods; 2026 used ranks with 'not 2', 'not 3' limits and two rods with matching coloured parts.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-013",
+            "2019-csat-076",
+            "2019-csat-077",
+            "2019-csat-078",
+            "2022-csat-050",
+            "2026-csat-033",
+            "2026-csat-034"
+          ]
+        },
+        {
+          "name": "Chained inequalities and symbol-coded comparisons",
+          "core": "Two items can be compared only if every sign on the path between them points the same way (A ≥ B > C gives A > C); a sign pointing the other way breaks the chain. Translate coded symbols into >, <, ≤, ≥, = first.",
+          "twist": "2016 and 2018 gave plain chains (ages, Pen < Pencil < Book > Cap); 2023 asked how many statements are needed to find the oldest and coded the signs as +, −, ×, ÷; 2024 coded them as letters P, Q, R, S, T with multiples (2x, 3y); 2025 gave long mixed chains to test.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-032",
+            "2018-csat-037",
+            "2023-csat-038",
+            "2023-csat-070",
+            "2024-csat-076",
+            "2025-csat-019"
+          ]
+        },
+        {
+          "name": "Rank from both ends of a row or list",
+          "core": "Position from top + position from bottom = total + 1; the number of people between two positions is their difference minus 1.",
+          "twist": "2016 added a boys/girls split; 2017 removed failed students before ranking; 2020 found the row length from two overlapping references; 2021 set it as data sufficiency in a class of 40; 2022 asked for the minimum queue length given gaps between three people.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-074",
+            "2017-csat-018",
+            "2020-csat-035",
+            "2021-csat-038",
+            "2022-csat-030"
+          ]
+        },
+        {
+          "name": "Seating around a circular table",
+          "core": "Fix one person's seat (rotations are the same arrangement), then place blocks of neighbours; with an even number of seats each seat has exactly one opposite. For 'must be true', one valid arrangement that breaks an option rules it out.",
+          "twist": "2016 used five seats and 'two seats away'; 2022 used eight seats with 'neither adjacent nor opposite', and a six-seat data-sufficiency version; 2026 used eight seats and counted people passed going clockwise.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-012",
+            "2022-csat-040",
+            "2022-csat-048",
+            "2026-csat-014"
+          ]
+        },
+        {
+          "name": "Linear seating where facing direction sets left and right",
+          "core": "Number the places 1 to n and read 'left' and 'right' from the direction people face; 'k-th to the left of' means k places away.",
+          "twist": "2017 used eight people in a row facing north; 2018 turned it into offices on both sides of a corridor, where 'his left' depends on which side E faces.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-059",
+            "2018-csat-025",
+            "2018-csat-026"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Logical statements and syllogisms",
+      "summary": "Almost every paper has an all/some/no syllogism or a statement-conclusion item; papers from 2023 add if-then and truth-lie logic.",
+      "concepts": [
+        {
+          "name": "Syllogisms with all / some / no: draw the minimal Venn diagram",
+          "core": "Draw the least-overlap diagram that fits the statements; a conclusion follows only if it is true in every possible diagram. Two 'some' statements never link the end terms; 'all' passes along a chain (all A are B, all B are C, so all A are C).",
+          "twist": "2019 and 2021 mixed some/some/no and asked which conclusions follow; 2020 used numbers divisible by 2 and 3 and 'disregard known facts'; 2021 added 'certainly' to conclusions; 2022 used 'no chair is a pen' with four conclusions; 2026 went back to a pure 'every A is B' chain.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-013",
+            "2020-csat-032",
+            "2020-csat-033",
+            "2021-csat-010",
+            "2021-csat-015",
+            "2021-csat-049",
+            "2022-csat-038",
+            "2022-csat-039",
+            "2026-csat-048"
+          ]
+        },
+        {
+          "name": "Reading quantifiers (some, many, no, not all) in a factual set-up",
+          "core": "'Some are not' is the exact contradiction of 'all are', and 'many' does not mean 'all'; ask only what the stated facts guarantee, not what is likely.",
+          "twist": "2016 used faculty members where many (not all) women knew music; 2017 used party supporters who knew Z and a set of all/some/no statements about colours; 2019 asked which conclusions cannot be drawn about cricketers and two-wheelers.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-csat-011",
+            "2017-csat-009",
+            "2017-csat-010",
+            "2017-csat-050",
+            "2019-csat-032"
+          ]
+        },
+        {
+          "name": "Statement and conclusion on everyday claims",
+          "core": "A conclusion follows only if the statement itself guarantees it; 'good for' does not mean 'essential', and being the largest producer says nothing about exports or imports.",
+          "twist": "2016 asked which conclusion explains rising population growth; 2017 used a good voice needing practice and morning walks; 2024 used India as the largest milk producer.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-csat-008",
+            "2017-csat-015",
+            "2017-csat-034",
+            "2024-csat-058"
+          ]
+        },
+        {
+          "name": "Either-or claims: what falsifies or follows",
+          "core": "'Either A or B' (inclusive) promises at least one of the two; only 'neither' falsifies it, and ruling one out forces the other (not A means B).",
+          "twist": "2016 asked what would falsify 'picnic or trekking'; 2024 asked which ordered pair of statements about Pradeep (Director or Producer) has the first implying the second.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-csat-010",
+            "2024-csat-074"
+          ]
+        },
+        {
+          "name": "If-then rules and the contrapositive",
+          "core": "'If P then Q' is equivalent to 'if not Q then not P', but not to 'if Q then P'; chain rules through their contrapositives and test conclusions by assuming the opposite.",
+          "twist": "2023 used two rules on five statements P to T; 2026 used three 'if incorrect / if correct' rules on X, Y, Z, W.",
+          "strength": "same-method",
+          "questions": [
+            "2023-csat-078",
+            "2026-csat-036"
+          ]
+        },
+        {
+          "name": "True, false and lying statements",
+          "core": "Start from the statement known to be false (its negation is a hard fact), or assume each suspect guilty in turn and keep only the case consistent with the rules.",
+          "twist": "2023 labelled which statements about job selection were true or false; 2025 gave three suspects' answers with no rule on who lies.",
+          "strength": "same-method",
+          "questions": [
+            "2023-csat-077",
+            "2025-csat-049"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Series and sequences",
+      "summary": "Number and letter series are asked every year; most reduce to a repeating block, prime differences, a changing multiplier or powers.",
+      "concepts": [
+        {
+          "name": "Letter series with blanks: find the repeating block",
+          "core": "Count the string's length, try block sizes that divide it (4, 5, 6) and fill the blanks so each block repeats or changes by a fixed rule; putting each option into the blanks is often fastest.",
+          "twist": "2019 had palindromic blocks (ccacc); 2020 alternating pairs moving up the alphabet; 2021 and 2025 identical repeating blocks (abbaab, ABBCCC); 2023 a rotation (ABCD, DABC, CDAB); 2024 ABCD with the doubled letter moving along; 2026 asked only for positions 7 and 8 of a 15-character string.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-054",
+            "2020-csat-015",
+            "2021-csat-065",
+            "2023-csat-075",
+            "2024-csat-024",
+            "2025-csat-030",
+            "2026-csat-018"
+          ]
+        },
+        {
+          "name": "Number series built on prime numbers",
+          "core": "If differences run 2, 3, 5, 7, 11, 13 … or terms are primes plus or minus 1, primes are the key. Know the primes up to 100; 91 = 7 × 13 is the usual fake prime.",
+          "twist": "2019 used a falling series with prime differences; 2020 used primes + 1; 2023 asked for the odd group out (the one containing 91); 2025 used a rising series with prime differences again.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-048",
+            "2020-csat-013",
+            "2023-csat-040",
+            "2025-csat-060"
+          ]
+        },
+        {
+          "name": "Series with a steadily changing multiplier",
+          "core": "When terms rise and fall unevenly, divide each term by the one before: the multipliers often step by 0.5 (×0.5, ×1, ×1.5 …) or follow ×3 + 1.",
+          "twist": "2021 used ×0.5, ×1.5, ×2.5 … (applied to a second sequence) and ×3 + 1; 2022 used ×0.5, ×1, ×1.5 … ×3; 2025 reused the same multipliers with the second term missing.",
+          "strength": "same-method",
+          "questions": [
+            "2021-csat-028",
+            "2021-csat-050",
+            "2022-csat-004",
+            "2025-csat-036"
+          ]
+        },
+        {
+          "name": "Series from squares and cubes",
+          "core": "Compare each term with n² and n³; what is left over (n², n(n + 1)) shows the rule, e.g. n³ + n² gives 2, 12, 36, 80, 150.",
+          "twist": "2019 alternated rising and falling squares of even numbers; 2022 used n³ + n²; 2024 used n³ + n(n + 1).",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-051",
+            "2022-csat-075",
+            "2024-csat-079"
+          ]
+        },
+        {
+          "name": "Two interleaved series",
+          "core": "If a series zigzags, split it into odd-position and even-position terms; each part follows its own simple rule.",
+          "twist": "2019 interleaved squares going up and down; 2021 asked to correct a wrong term where both halves had the same difference pattern.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-051",
+            "2021-csat-026"
+          ]
+        },
+        {
+          "name": "Position in a series of growing groups",
+          "core": "When groups have 1, 2, 3 … members, the first n groups hold n(n + 1)/2 terms; use that to find which group a position falls in.",
+          "twist": "2022 asked for the 100th letter of A, AB, ABC …; 2023 asked for the middle term of Z, Z, Y, Y, Y … where each letter appears one more time than the last.",
+          "strength": "same-method",
+          "questions": [
+            "2022-csat-029",
+            "2023-csat-055"
+          ]
+        },
+        {
+          "name": "Counting terms by their neighbours in a sequence",
+          "core": "Go through the sequence one term at a time, checking the preceding and following term against the condition; a term can serve as both the 'first' and the 'next' of different pairs.",
+          "twist": "2019 counted 5s followed by 7 but not preceded by 3; 2020 counted odd numbers followed by an odd number.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-070",
+            "2020-csat-034"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clocks and calendars",
+      "summary": "Clock and calendar items appeared in nine of the eleven years, almost always using odd days or the 30h − 5.5m formula.",
+      "concepts": [
+        {
+          "name": "Day of the week by counting odd days",
+          "core": "Count days beyond complete weeks: an ordinary year adds 1 odd day, a leap year 2, and months add 3 (31 days), 2 (30) or 0/1 (February). For huge counts take the remainder on division by 7.",
+          "twist": "2018 stepped a date series by 28 days across a leap February; 2020 compared 12 January with 12 July; 2021 and 2022 projected to 2027 and 2099 (the century year and leap rules matter); 2023 asked the day on the 10¹⁰th day, solved by remainders.",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-059",
+            "2020-csat-020",
+            "2021-csat-048",
+            "2022-csat-007",
+            "2023-csat-049"
+          ]
+        },
+        {
+          "name": "Clock hands: angle and coincidence",
+          "core": "Angle at h hours m minutes = |30h − 5.5m|; the hands coincide every 65 5/11 minutes, so 11 times in 12 hours (they meet at 12:00, not between 11 and 12).",
+          "twist": "2021 asked when the hands are 180° apart; 2022 tested whether they coincide between 3:16 and 3:17 (also minute and second hands); 2024 asked both the number of coincidences between 10 a.m. and 2 p.m. and the angle at 4:25.",
+          "strength": "same-method",
+          "questions": [
+            "2021-csat-057",
+            "2022-csat-068",
+            "2024-csat-037",
+            "2024-csat-040"
+          ]
+        },
+        {
+          "name": "How often a weekday falls in a month",
+          "core": "A month has each weekday 4 times plus one extra for each day beyond 28; a '5th Monday' in a 30-day month means the 1st or 2nd is a Monday, and the n-th Saturday falls on date 7(n − 1) + (1 to 7).",
+          "twist": "2017 asked for the fewest working days with 2nd/4th Saturdays and Sundays off; 2019 used a 5th Monday of April and 5th Thursday of November to fix a December date; 2021 set it as data sufficiency (third Saturday on the 17th).",
+          "strength": "same-concept",
+          "questions": [
+            "2017-csat-011",
+            "2019-csat-012",
+            "2021-csat-047"
+          ]
+        },
+        {
+          "name": "Year with the same calendar",
+          "core": "A later year repeats a calendar when the odd days in between add to a multiple of 7 and both years are of the same type (ordinary or leap).",
+          "twist": "2019 asked which year repeats 2009; 2024 asked which year repeats 2025.",
+          "strength": "same-fact",
+          "questions": [
+            "2019-csat-059",
+            "2024-csat-038"
+          ]
+        },
+        {
+          "name": "Clocks that gain or lose time",
+          "core": "Turn the error into a rate: a clock gaining 10 minutes a day shows 1450 minutes for every 1440 real minutes; two clocks drifting in opposite directions separate at the sum of their rates.",
+          "twist": "2017 had one watch losing and one gaining 2 minutes a day and asked when they agree again; 2019 converted a fast clock's reading back to the correct time.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-031",
+            "2019-csat-049"
+          ]
+        },
+        {
+          "name": "Counting gaps, not events (fencepost)",
+          "core": "n events have n − 1 gaps between them: 4 periods need only 3 breaks, 5 strikes have 4 intervals. Check whether the answer key counts gaps or events.",
+          "twist": "2016 used class periods with rests in between; 2017 used a striking clock, where UPSC's key took the simple proportional answer even though the gap method gives a different number.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-026",
+            "2017-csat-033"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Directions and distances",
+      "summary": "Direction-sense items appear in eight of the eleven years and mostly end in a 3-4-5 or 5-12-13 right triangle.",
+      "concepts": [
+        {
+          "name": "Net displacement: cancel opposite moves, then Pythagoras",
+          "core": "Put the start at (0, 0), add up north-south and east-west moves separately, and take √(x² + y²); answers are usually Pythagorean triples (3-4-5, 5-12-13, 60-80-100).",
+          "twist": "2016 used plain walks and NE then NW legs; 2019 used two towns at right angles and two people splitting from a common point; 2021 and 2026 used longer left/right turn sequences; 2022 had two runners turning opposite ways; 2025 placed seven places on a road map and summed road lengths.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-009",
+            "2016-csat-049",
+            "2016-csat-058",
+            "2019-csat-030",
+            "2019-csat-057",
+            "2021-csat-018",
+            "2022-csat-006",
+            "2025-csat-065",
+            "2026-csat-056"
+          ]
+        },
+        {
+          "name": "Left/right turns and final direction",
+          "core": "Track the direction faced after each turn (facing north, right is east; turning clockwise adds degrees); the direction from the start comes from the signs of the net x and y.",
+          "twist": "2020 began from the back of an east-facing house; 2021 asked the direction after a net 6 km north and 8 km east (between east and north-east); 2024 worked backwards from an office lying north-east and used a 225° turn; 2026 asked for both distance and final facing direction.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-031",
+            "2021-csat-020",
+            "2024-csat-056",
+            "2024-csat-057",
+            "2026-csat-056"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blood relations",
+      "summary": "Family-tree questions appear in seven years, sometimes as direct puzzles and sometimes in data-sufficiency form.",
+      "concepts": [
+        {
+          "name": "Family tree from mixed clues: fix genders first",
+          "core": "Draw generations as rows and couples as pairs; settle each person's gender first (son, brother, mother), then use counts like 'three males and three females' or 'two couples' to place the rest.",
+          "twist": "2017 used a coded relation (A + B means son) and a six-member family with equal males and females; 2019 and 2020 used widows, sisters-in-law and two couples; 2022's version was dropped by UPSC; 2025 asked how many of six statements are definitely true; 2026 asked how Q is related to S.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-019",
+            "2017-csat-055",
+            "2019-csat-071",
+            "2020-csat-019",
+            "2022-csat-036",
+            "2025-csat-055",
+            "2026-csat-044"
+          ]
+        },
+        {
+          "name": "Blood relations in data-sufficiency form",
+          "core": "A relation is fixed only when both the link and the gender are known: 'Z is X's brother' needs Z to be a sibling and male.",
+          "twist": "2022 asked if Z is X's brother from sibling statements; 2023 needed all four statements to name E's relation to B; 2025 combined P's sisters with R's father being Q's brother.",
+          "strength": "same-method",
+          "questions": [
+            "2022-csat-025",
+            "2023-csat-039",
+            "2025-csat-070"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cubes and cutting",
+      "summary": "Painted-cube counting is asked regularly, and from 2024 the angle moved to the minimum number of cuts.",
+      "concepts": [
+        {
+          "name": "Painted cube cut into small cubes",
+          "core": "For an n × n × n cube: corners (3 faces) = 8, edges (2 faces) = 12(n − 2), faces (1 face) = 6(n − 2)², unpainted = (n − 2)³; for a cuboid a × b × c, unpainted = (a − 2)(b − 2)(c − 2).",
+          "twist": "2016 asked one-face cubes, 2017 unpainted, 2018 two-face; 2019 mixed big and small pieces with colours on opposite faces; 2023 asked hidden cubes in a 5 × 5 × 5 block and a coloured 7 × 5 × 3 cuboid; 2025 combined it with the minimum cuts for 60 pieces.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-059",
+            "2017-csat-058",
+            "2018-csat-035",
+            "2019-csat-010",
+            "2023-csat-018",
+            "2023-csat-079",
+            "2025-csat-015"
+          ]
+        },
+        {
+          "name": "Minimum number of cuts to make identical pieces",
+          "core": "To cut a block into a × b × c pieces takes (a − 1) + (b − 1) + (c − 1) plane cuts when pieces are not moved, so choose factors as close to each other as possible (64 = 4 × 4 × 4 needs 9).",
+          "twist": "2024 asked the minimum cuts for 64 pieces; 2025 for 60 pieces (3 × 4 × 5); 2026 asked which piece counts are impossible after a fourth cut.",
+          "strength": "same-method",
+          "questions": [
+            "2024-csat-005",
+            "2025-csat-015",
+            "2026-csat-024"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sets and Venn diagrams",
+      "summary": "Two-set overlap questions recur from 2018 to 2024, either as a direct count or as 'at least' reasoning.",
+      "concepts": [
+        {
+          "name": "Two-set union: A + B − both = total − neither",
+          "core": "Total − neither = A + B − both; 'exactly one' = A + B − 2 × both. Convert passes to failures (or the reverse) when the question asks about the other group.",
+          "twist": "2018 used shirts and pants with no one wearing neither; 2019 used shopping and sightseeing in percentages and languages with 3 reading neither; 2023 put it inside data sufficiency with a third drink; 2024 asked who failed in exactly one subject.",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-042",
+            "2019-csat-031",
+            "2019-csat-052",
+            "2023-csat-058",
+            "2024-csat-028"
+          ]
+        },
+        {
+          "name": "Minimum guaranteed overlap",
+          "core": "Two groups must share at least A + B − total members; if their shares add to more than 100%, an overlap is certain.",
+          "twist": "2019 asked how many Indians must be vegetarian; 2021 asked the minimum English-speaking Indians and which of four fractions of villagers must overlap.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-020",
+            "2021-csat-035",
+            "2021-csat-046"
+          ]
+        }
+      ]
+    }
+  ]
+}

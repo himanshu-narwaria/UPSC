@@ -1,0 +1,202 @@
+{
+ "keptOld": [
+  {
+   "id": "op-2026-gs-033-2-1",
+   "reason": "checker rejected the revision: Drift. The item is statement 2 of UPSC Q33: the Andaman and Nicobar Islands get rain from both the south-west and the north-east monsoon. The revised question is about the north-east monsoon over Tamil Nadu and winter rain in Punjab-Haryana. The Andaman and Nicobar Islands appear in neither the stem nor the answer (only in a closing line of the explanation), so it fails 'Stay on the item'. The facts themselves are correct. Note: the accepted version (also about the Coromandel coast and Punjab) has the same drift.",
+   "revision": {
+    "id": "op-2026-gs-033-2-1",
+    "year": 2026,
+    "sourceQid": "2026-gs-033",
+    "item": "2",
+    "itemText": "It receives rainfall from both South-west monsoon and North-east monsoon.",
+    "role": "true-statement",
+    "subject": "geography",
+    "topic": "india-climate-soil-vegetation",
+    "format": "statements-code",
+    "stem": "With reference to the north-east monsoon season in India, consider the following statements:\n\n1. Winter rainfall in Punjab and Haryana is caused mainly by the north-east monsoon.\n\n2. The Coromandel coast of Tamil Nadu receives a large part of its annual rainfall during October to December.\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 only",
+     "b": "2 only",
+     "c": "Both 1 and 2",
+     "d": "Neither 1 nor 2"
+    },
+    "answer": "b",
+    "explanation": "After the south-west monsoon retreats, winds over India blow from the north-east, from land to sea.\n\n- **1 is not correct.** Winter rain in Punjab, Haryana and the north-west comes from **western disturbances**, low-pressure systems from the Mediterranean region carried east by the westerly jet stream.\n- **2 is correct.** Tamil Nadu's Coromandel coast gets much of its annual rain in **October to December**. The north-east winds are dry over land but pick up moisture crossing the Bay of Bengal; the coast lies in the rain shadow during the south-west monsoon.\n\nThe Andaman and Nicobar Islands also get rain in this season, in addition to their south-west monsoon rain.\n\n*Made from statement 2 of UPSC 2026 GS Q33.*",
+    "facts": [
+     {
+      "claim": "Tamil Nadu coast receives much of its rainfall in the retreating/north-east monsoon season (Oct-Dec) as winds gather moisture over the Bay of Bengal.",
+      "basis": "NCERT Class XI Geography, India Physical Environment, ch. 4 Climate (retreating monsoon season)"
+     },
+     {
+      "claim": "Winter rainfall in north-west India is caused by western disturbances from the Mediterranean region.",
+      "basis": "NCERT Class XI Geography, India Physical Environment, ch. 4 Climate (cold weather season)"
+     }
+    ],
+    "asOf": null,
+    "status": "revised"
+   }
+  },
+  {
+   "id": "op-2026-gs-040-a-1",
+   "reason": "checker rejected the revision: Drift. The item is option (a) of UPSC Q40, the 'Uttarakhand REDD+ project'. The revised question is about REDD+ in general (the 'plus', UNFCCC vs CDM, who released India's 2018 strategy). The Uttarakhand project appears in neither the stem nor the answer nor the explanation, so it fails 'Stay on the item': a distractor that names one project does not license a general REDD+ question. The facts themselves are correct. Note: the accepted version has the same drift.",
+   "revision": {
+    "id": "op-2026-gs-040-a-1",
+    "year": 2026,
+    "sourceQid": "2026-gs-040",
+    "item": "a",
+    "itemText": "Uttarakhand REDD+ project",
+    "role": "wrong-option",
+    "subject": "environment",
+    "topic": "climate-change",
+    "format": "statements-code",
+    "stem": "With reference to REDD+, consider the following statements:\n\n1. The \"plus\" covers conservation of forest carbon stocks, sustainable management of forests and enhancement of forest carbon stocks.\n\n2. REDD+ is a mechanism under the Clean Development Mechanism of the Kyoto Protocol.\n\n3. India's National REDD+ Strategy was released in 2018 by the NITI Aayog.\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 only",
+     "b": "1 and 2 only",
+     "c": "2 and 3 only",
+     "d": "1 and 3 only"
+    },
+    "answer": "a",
+    "explanation": "REDD+ rewards developing countries for keeping and growing forest carbon.\n\n- **1 is correct.** Besides **R**educing **E**missions from **D**eforestation and forest **D**egradation, the \"+\" adds conservation, sustainable management of forests and enhancement of forest carbon stocks.\n- **2 is not correct.** REDD+ was developed through decisions of the **UNFCCC** Conference of the Parties (the Warsaw Framework for REDD+, COP19, 2013, and Article 5 of the Paris Agreement). It is not part of the Kyoto Protocol's CDM.\n- **3 is not correct.** The year is right, but the National REDD+ Strategy (2018) was released by the **Ministry of Environment, Forest and Climate Change**, which had it prepared by ICFRE. NITI Aayog did not release it.\n\nOf the REDD+ initiatives named in the UPSC options, the Khasi Hills project in Meghalaya was the first certified under Plan Vivo.\n\n*Made from option (a) of UPSC 2026 GS Q40.*",
+    "facts": [
+     {
+      "claim": "REDD+ activities: reducing emissions from deforestation and forest degradation, conservation, sustainable management of forests, enhancement of forest carbon stocks; Warsaw Framework for REDD+ at COP19 (2013).",
+      "basis": "UNFCCC REDD+ Web Platform, https://redd.unfccc.int/fact-sheets/redd-what-is-it.html ; Paris Agreement, Article 5"
+     },
+     {
+      "claim": "India's National REDD+ Strategy, prepared by ICFRE, was released by the Minister for Environment, Forest and Climate Change on 30 August 2018 (not by NITI Aayog).",
+      "basis": "ICFRE REDD+ portal, https://reddplus.icfre.gov.in/national-REDD-strategy ; strategy text https://redd.unfccc.int/files/india_national_redd__strategy.pdf"
+     }
+    ],
+    "asOf": null,
+    "status": "revised"
+   }
+  },
+  {
+   "id": "op-2026-gs-003-II-1",
+   "reason": "checker rejected the revision: Statement 2 (first gold coins issued by the Kushanas) is contested in standard preparation. NCERT Themes I says the Kushanas; R.S. Sharma (old NCERT) and most test-prep sources say the Indo-Greeks were the first to issue gold coins, which then grew in number under the Kushans. A 'both correct' key cannot rest on it, and the blind pass flagged it too. The accepted version also has this claim (as statement 3), so it should be reviewed.",
+   "revision": {
+    "id": "op-2026-gs-003-II-1",
+    "year": 2026,
+    "sourceQid": "2026-gs-003",
+    "item": "II",
+    "itemText": "The literary evidence from Pali texts is corroborated by archaeological evidence of punch-marked coins from many sites, most of them made of silver.",
+    "role": "true-statement",
+    "subject": "history-ancient",
+    "topic": "ancient-society-economy",
+    "format": "statements-code",
+    "stem": "With reference to early Indian coinage, consider the following statements:\n\n1. Punch-marked coins of silver and copper are among the earliest coins minted and used in the subcontinent.\n\n2. The first gold coins in the subcontinent were issued by the Kushanas, around the first century CE.\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 only",
+     "b": "2 only",
+     "c": "Both 1 and 2",
+     "d": "Neither 1 nor 2"
+    },
+    "answer": "c",
+    "explanation": "NCERT gives a simple sequence for early Indian coins.\n\n- **1 is correct.** Punch-marked coins of silver and copper, from about the sixth century BCE, were among the earliest coins minted and used. They carry stamped symbols, not names.\n- **2 is correct.** The first gold coins were issued by the Kushanas in about the first century CE; they are very like Roman coins in weight.\n\nSo both statements are correct. In between came the Indo-Greeks of the north-west (second century BCE), who issued the first coins bearing the names and images of rulers. Tribal republics such as the Yaudheyas of Punjab and Haryana also issued coins.\n\n*Made from statement II of UPSC 2026 GS Q3.*",
+    "facts": [
+     {
+      "claim": "Punch-marked coins of silver and copper (c. 6th century BCE) were among the earliest coins; first coins with rulers' names and images were Indo-Greek; first gold coins were Kushana, c. 1st century CE.",
+      "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 2 'Kings, Farmers and Towns', section on coins"
+     }
+    ],
+    "asOf": null,
+    "status": "revised"
+   }
+  },
+  {
+   "id": "op-2026-gs-008-2-1",
+   "reason": "checker rejected the revision: Drift. The item is Q8 inference 2, that statement II (weights and graduated measuring scales) shows the Harappans' scientific knowledge. The question tests bronze alloying and brick ratios; weights and scales appear only in the explanation's last line. That is the spec's spindle-whorl case. The facts are right (copper + tin; 4:2:1 bricks, NCERT Themes I ch. 1). The accepted version (Harappan script) drifts even further, so mark the item drift or rewrite it about weights and scales, but avoid the ground already covered by op-2026-gs-008-II-1.",
+   "revision": {
+    "id": "op-2026-gs-008-2-1",
+    "year": 2026,
+    "sourceQid": "2026-gs-008",
+    "item": "2",
+    "itemText": "Statement II suggests the extent of the scientific knowledge that the Harappans possessed.",
+    "role": "true-statement",
+    "subject": "history-ancient",
+    "topic": "prehistory-indus",
+    "format": "statements-code",
+    "stem": "With reference to the technical and scientific knowledge of the Harappans, consider the following statements:\n\n1. The bronze they used was made by mixing copper with zinc.\n\n2. Their bricks, whether sun-dried or baked, were of a standardised ratio, the length and breadth being four times and twice the height respectively.\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 only",
+     "b": "2 only",
+     "c": "Both 1 and 2",
+     "d": "Neither 1 nor 2"
+    },
+    "answer": "b",
+    "explanation": "Harappan technology rested on careful standardisation and a sound knowledge of metals.\n\n- **1 is incorrect.** Bronze is an alloy of copper and **tin**; the tin may have been brought from present-day Afghanistan and Iran. Copper mixed with zinc gives brass.\n- **2 is correct.** Bricks at all Harappan settlements, sun-dried or baked, had a standard ratio: length four times and breadth twice the height.\n\nThe same care shows in their weights and graduated measuring scales, which is why such finds are read as evidence of the scientific knowledge the Harappans possessed.\n\n*Made from item 2 of UPSC 2026 GS Q8.*",
+    "facts": [
+     {
+      "claim": "Harappan bricks, whether sun-dried or baked, were of a standardised ratio (length and breadth four times and twice the height), used at all Harappan settlements.",
+      "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 1 'Bricks, Beads and Bones', section 'Mohenjodaro: a planned urban centre'"
+     },
+     {
+      "claim": "Tin, mixed with copper to produce bronze, may have been brought from present-day Afghanistan and Iran.",
+      "basis": "NCERT Our Pasts I (Class 6), ch. 'In the Earliest Cities'"
+     },
+     {
+      "claim": "Bronze is an alloy of copper and tin; brass is an alloy of copper and zinc.",
+      "basis": "NCERT Science (Class 10), ch. 'Metals and Non-metals' (alloys)"
+     }
+    ],
+    "asOf": null,
+    "status": "revised"
+   }
+  },
+  {
+   "id": "op-2026-gs-010-1-1",
+   "reason": "checker rejected the revision: Drift. The item is the Rigvedic evidence for water-lifting (ashma chakra, ahava, wells). The question tests gavishti = war and yava = barley; nothing in the stem or statements touches wells or water-lifting, which come only in the explanation. That fails 'Stay on the item'. The facts themselves are right (R.S. Sharma). The accepted version has the same drift, so the item should be marked drift or rewritten about ashma chakra and ahava.",
+   "revision": {
+    "id": "op-2026-gs-010-1-1",
+    "year": 2026,
+    "sourceQid": "2026-gs-010",
+    "item": "1",
+    "itemText": "There is evidence in the Rigveda of the use of ashma chakra (stone pulley wheel) and ahava (strapped wooden pails) to draw up water.",
+    "role": "true-statement",
+    "subject": "history-ancient",
+    "topic": "vedic-mahajanapadas",
+    "format": "statements-code",
+    "stem": "With reference to the economy of the Rigvedic period, consider the following statements:\n\n1. The term *gavishti*, literally 'search for cows', was used for war.\n\n2. *Yava*, the cereal mentioned in the Rigveda, is generally taken to mean barley.\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 only",
+     "b": "2 only",
+     "c": "Both 1 and 2",
+     "d": "Neither 1 nor 2"
+    },
+    "answer": "c",
+    "explanation": "Rigvedic people were cattle-keepers who also practised some farming.\n\n- **1 is correct.** Cattle were the chief form of wealth, and war was often called *gavishti*, the search for cows.\n- **2 is correct.** The grain the Rigveda knows is *yava*, generally understood as barley.\n\nSo both statements are correct. Words in the hymns for plough, ploughshare and well show that agriculture and water-lifting were known, though pastoralism dominated. Their metal, *ayas*, is taken to mean copper or bronze; iron appears only in the later Vedic texts.\n\n*Made from information 1 of UPSC 2026 GS Q10.*",
+    "facts": [
+     {
+      "claim": "War called gavishti (search for cows); yava = barley; Rigvedic ayas = copper or bronze; iron (shyama/krishna ayas) appears in later Vedic texts.",
+      "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), chs. on the Rig Vedic age and the later Vedic phase"
+     }
+    ],
+    "asOf": null,
+    "status": "revised"
+   }
+  }
+ ],
+ "removedAsDrift": [
+  {
+   "id": "op-2026-gs-003-II-1",
+   "why": "Reviewed 28 Nov 2026: both the accepted question and its revision key on 'the first gold coins were issued by the Kushanas'. NCERT Themes I says so, but R.S. Sharma and most standard sources credit the Indo-Greeks: a contested fact a student could be marked wrong on either way."
+  },
+  {
+   "id": "op-2026-gs-008-2-1",
+   "why": "Reviewed 28 Nov 2026: off its item. The item is Harappan weights and measuring scales; the accepted question (Harappan script) and its revision (bronze alloy, brick ratio) both test something else."
+  },
+  {
+   "id": "op-2026-gs-010-1-1",
+   "why": "Reviewed 28 Nov 2026: off its item. The item is ashma chakra, ahava and water from wells; both versions test gavishti and yava."
+  },
+  {
+   "id": "op-2026-gs-033-2-1",
+   "why": "Reviewed 28 Nov 2026: off its item. The item is the Andaman and Nicobar Islands getting rain from both monsoons; both versions ask about the Coromandel coast and Punjab-Haryana and never touch the islands."
+  },
+  {
+   "id": "op-2026-gs-040-a-1",
+   "why": "Reviewed 28 Nov 2026: off its item. The item is the Uttarakhand REDD+ project; both versions are about REDD+ in general and never mention it."
+  }
+ ]
+}

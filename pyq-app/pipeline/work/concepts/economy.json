@@ -1,0 +1,779 @@
+{
+ "group": "economy",
+ "themes": [
+  {
+   "name": "Banking system and its regulators",
+   "summary": "UPSC keeps testing what each kind of lender may do, how bad loans are handled and which regulator is in charge.",
+   "concepts": [
+    {
+     "name": "What each lender type may do: payment, small finance, UCB, NBFC, foreign",
+     "core": "Differentiated and non-bank lenders have fixed limits: payment banks take small deposits but cannot lend or issue credit cards; small finance banks lend to small businesses and small farmers; NBFCs cannot take demand deposits and their depositors have no DICGC cover; urban cooperative banks come under the Banking Regulation Act for banking functions.",
+     "twist": "2016 tested payment-bank promoters and the no-lending rule, 2017 the purpose of small finance banks, 2021 urban cooperative banks (brought under the BR Act in 1966, can issue shares), 2024 RBI rules for foreign banks' wholly owned subsidiaries, and 2026 NBFC limits (no demand deposits, no DICGC cover).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-004",
+      "2017-gs-040",
+      "2021-gs-005",
+      "2024-gs-049",
+      "2026-gs-099"
+     ]
+    },
+    {
+     "name": "Which financial regulator oversees what (SEBI vs RBI vs FSDC)",
+     "core": "SEBI regulates securities markets, credit rating agencies, ESG reporting (BRSR) and investment advisers; RBI regulates banks and NBFCs; the FSDC is a coordination council for financial stability chaired by the Finance Minister, not part of NITI Aayog.",
+     "twist": "The trap is usually a wrong regulator: 2016 placed FSDC under NITI Aayog, 2022 placed credit rating agencies under RBI, 2025 placed BRSR under RBI and claimed no body warns options traders, and 2026 matched reform committees (Malhotra, L.C. Gupta, Malegam) to wrong parent bodies.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-056",
+      "2022-gs-063",
+      "2025-gs-004",
+      "2025-gs-008",
+      "2026-gs-098"
+     ]
+    },
+    {
+     "name": "Stressed loans and credit risk: S4A, ICA, interest coverage, syndication",
+     "core": "Banks manage default risk by checking a borrower's ability to pay interest (a higher interest coverage ratio is safer), by spreading big loans across several lenders (consortium or syndicated lending) and through RBI-backed resolution frameworks for stressed assets.",
+     "twist": "2017 asked what S4A was (RBI restructuring of large stressed corporate debt), 2019 the Inter-Creditor Agreement for consortium loans of Rs 50 crore or more, 2020 switched to the borrower's side with the interest coverage ratio, and 2024 asked about syndicated loans (question later dropped).",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-064",
+      "2019-gs-072",
+      "2020-gs-062",
+      "2024-gs-052"
+     ]
+    },
+    {
+     "name": "Credit for small entrepreneurs: MUDRA, Stand-Up India, MSME finance",
+     "core": "Government schemes push formal credit to micro and small businesses: MUDRA brings small non-farm units into the formal system, Stand-Up India targets SC/ST and women entrepreneurs, MSME loans count as priority-sector lending, and TReDS platforms let MSMEs discount invoices raised on large buyers.",
+     "twist": "2016 asked the aim of MUDRA and of Stand-Up India (with SIDBI refinance), 2023 the MSME size limits and their priority-sector status, and 2026 what the TReDS platform M1xchange does (invoice discounting, not collateral loans or ratings).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-026",
+      "2016-gs-073",
+      "2023-gs-071",
+      "2026-gs-093"
+     ]
+    },
+    {
+     "name": "Public sector bank governance: Banks Board Bureau and consolidation",
+     "core": "The Banks Board Bureau (set up in 2016 under the Indradhanush plan) recommends heads of public sector banks and helps them with strategy and capital raising; it is not chaired by the RBI Governor.",
+     "twist": "2018 asked about capital infusion trends and the merger of SBI's associate banks, 2019 asked directly who selects PSB chairmen, and 2022 re-asked the Bureau through its chair and functions.",
+     "strength": "same-fact",
+     "questions": [
+      "2018-gs-096",
+      "2019-gs-073",
+      "2022-gs-064"
+     ]
+    },
+    {
+     "name": "Bank balance sheet basics: capital adequacy and assets vs liabilities",
+     "core": "A bank's deposits are its liabilities, while advances, investments and money at call are its assets; the capital adequacy ratio is own capital held against risk-weighted assets as a loss buffer, and its minimum is set by the regulator, not by each bank.",
+     "twist": "2018 tested the meaning of CAR and who fixes it; 2019 asked which item is not a bank asset (deposits).",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-016",
+      "2019-gs-064"
+     ]
+    },
+    {
+     "name": "Microfinance and Self-Help Group lending",
+     "core": "Microfinance gives small loans, often backed by group responsibility, to the poor; India's SHG-Bank Linkage Programme was started by NABARD as a pilot in 1992, with members jointly responsible and commercial and regional rural banks lending to groups.",
+     "twist": "2021 asked about WaterCredit (microfinance for water and sanitation, run by Water.org rather than WHO or the World Bank); 2023 asked who started the SHG programme and how joint liability works.",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-014",
+      "2023-gs-074"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Financial markets and instruments",
+   "summary": "Bonds, money-market paper and investment vehicles are tested through maturity, issuer, who may buy and how risk is shared.",
+   "concepts": [
+    {
+     "name": "Government securities: who issues, manages and may buy them",
+     "core": "The RBI manages both Central and State government securities; only the Centre issues treasury bills; dated securities sold at auction form a large part of internal debt; retail investors, insurers, pension funds and foreign investors can hold or trade G-secs.",
+     "twist": "2018 tested RBI's role and who issues T-bills, 2021 retail access and the NDS-OM platform, 2022 the share of dated securities in internal debt, and 2024 asked twice, about foreign investors holding G-secs and which investors can trade corporate bonds and G-secs.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-056",
+      "2021-gs-013",
+      "2022-gs-010",
+      "2024-gs-042",
+      "2024-gs-043"
+     ]
+    },
+    {
+     "name": "Investment vehicles: InvITs, AIFs, ETFs, P-Notes, crowdfunding",
+     "core": "Pooled and indirect routes to invest each have a defined form: P-Notes let unregistered foreigners take Indian exposure through registered FPIs; InvITs pool infrastructure assets; AIFs (hedge funds, venture capital) are SEBI-regulated private pools; ETFs and swaps are financial instruments while physical goods are not; crowdfunding raises small sums from many people online.",
+     "twist": "2019 asked what P-Notes are, 2023 the tax treatment of InvIT payouts, 2024 which items are financial instruments, 2025 which of four count as AIFs, and 2026 what crowdfunding is.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-067",
+      "2023-gs-021",
+      "2024-gs-044",
+      "2025-gs-001",
+      "2026-gs-097"
+     ]
+    },
+    {
+     "name": "Money market vs capital market instruments",
+     "core": "Money markets deal in funds up to one year (call money, treasury bills, commercial paper, certificates of deposit, CBLO); capital markets deal in longer-term funds (dated government bonds, shares). Treasury bills are issued at a discount to face value.",
+     "twist": "2018 asked about T-bill discounting, 2020 who issues commercial paper and CDs and for how long, 2023 counted which markets are capital markets, and 2024 asked which market CBLO belongs to.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-056",
+      "2020-gs-070",
+      "2023-gs-025",
+      "2024-gs-040"
+     ]
+    },
+    {
+     "name": "Bond types: Masala, inflation-indexed, convertible, sustainability",
+     "core": "Bond variants trade one feature for another: Masala bonds are rupee-denominated bonds issued abroad (the currency risk sits with the investor); inflation-indexed bonds protect real returns, so they carry lower coupons; convertible bonds pay less interest because of the equity option; sustainability bonds fund a mix of green and social projects.",
+     "twist": "2016 asked about IFC Masala bonds, 2022 asked the advantages of inflation-indexed bonds and the effect of convertibility on interest, and 2026 asked the name for a bond financing both environmental and social projects.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-008",
+      "2022-gs-005",
+      "2022-gs-065",
+      "2026-gs-092"
+     ]
+    },
+    {
+     "name": "Bond risk: seniority over shareholders, sovereign backing and yields",
+     "core": "Bondholders are lenders and are repaid before shareholders, so bonds carry less risk than stocks; government bonds are backed by the state's credit rather than hard assets, and their yields move with central bank actions, inflation and foreign interest rates.",
+     "twist": "2021 asked what influences Indian bond yields (including the US Fed), 2024 used assertion-reason on a US debt default, and 2025 used a three-statement format on bondholders vs stockholders.",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-006",
+      "2024-gs-051",
+      "2025-gs-007"
+     ]
+    },
+    {
+     "name": "What an insurance policy covers (cyber, aviation)",
+     "core": "Insurance products are tested by their scope: individual cyber insurance pays for system restoration, extortion consultants and legal defence but not replacing wilfully damaged hardware; aviation hull insurance covers the aircraft itself, and the Montreal Convention makes airlines strictly liable for passenger death.",
+     "twist": "2020 listed possible cyber-insurance benefits; 2026 asked the same kind of question about aviation hull insurance and airline liability.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-060",
+      "2026-gs-096"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Industry, standards and infrastructure policy",
+   "summary": "Industrial bodies, quality marks, manufacturing schemes, ports and e-commerce rules come back as India builds manufacturing and trade infrastructure.",
+   "concepts": [
+    {
+     "name": "Economic bodies and parent ministries (Tea Board, Coir Board, CCO, QCI)",
+     "core": "UPSC tests the legal status and parent ministry of economic bodies: the Tea Board is statutory and under the Commerce Ministry, the Coir Board is under the MSME Ministry, the Labour Bureau compiles industrial dispute data, and the Quality Council of India was set up jointly by government and industry.",
+     "twist": "2017 asked how QCI was set up and its chair chosen, 2022 asked about the Labour Bureau, the Coal Controller's Organisation and the Tea Board, and 2025 matched boards to the wrong ministries.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-039",
+      "2022-gs-071",
+      "2022-gs-072",
+      "2022-gs-079",
+      "2025-gs-057"
+     ]
+    },
+    {
+     "name": "Quality and certification marks: BIS, AGMARK, BEE star label, Oeko-Tex",
+     "core": "Certification marks signal standards: BIS marks are mandatory for some products such as tyres, AGMARK is an Indian (not FAO) mark for farm produce, the BEE star label rates appliance energy efficiency, and Oeko-Tex certifies textiles tested free of harmful substances.",
+     "twist": "2016 asked which appliances carry the BEE label, 2017 tested BIS and AGMARK and how the Quality Council was set up, and 2026 asked what Oeko-Tex certification means for Eri silk.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-078",
+      "2017-gs-032",
+      "2017-gs-039",
+      "2026-gs-029"
+     ]
+    },
+    {
+     "name": "Ports and maritime policy",
+     "core": "Port-led development is a running policy theme: Sagarmala aims at port-led growth, Vizhinjam is a deep-water transshipment port meant to cut dependence on foreign hubs, and individual ports are known for distinctions such as Mundra being the largest private port.",
+     "twist": "2016 asked which landlocked state planned an artificial inland port, 2023 matched ports to their distinctions, and 2026 asked about Vizhinjam's significance and the logic linking Sagarmala statements.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-096",
+      "2023-gs-002",
+      "2026-gs-024",
+      "2026-gs-035"
+     ]
+    },
+    {
+     "name": "Manufacturing push: NIMZ, NIIF, PLI, semiconductor plants",
+     "core": "Government promotes industry through zones, funds and incentives: National Investment and Manufacturing Zones under the 2011 manufacturing policy, the NIIF infrastructure fund (not a NITI Aayog organ), production-linked incentives and approved semiconductor plants.",
+     "twist": "2016 asked where the first NIMZ was proposed, 2017 tested NIIF's status and corpus, 2023 referred to PLI take-up by firms, and 2026 matched semiconductor plants to states.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-061",
+      "2017-gs-055",
+      "2023-gs-088",
+      "2026-gs-083"
+     ]
+    },
+    {
+     "name": "Intellectual property in India: IPR policy, patents, GI",
+     "core": "India's IP regime follows TRIPS: the 2016 National IPR Policy made DIPP (now DPIIT) the nodal agency, the Patents Act excludes plant varieties, seeds and essentially biological processes, and the GI Act, 1999 met WTO obligations.",
+     "twist": "2017 asked about the National IPR Policy, 2018 why the GI Act was enacted, and 2019 what can be patented and whether an IP appellate board existed.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-034",
+      "2018-gs-026",
+      "2019-gs-057"
+     ]
+    },
+    {
+     "name": "E-commerce models: marketplace vs inventory, dropshipping, ONDC",
+     "core": "India allows FDI in e-commerce only in the marketplace model, so foreign-owned platforms cannot sell their own inventory; a dropshipping seller never holds stock; ONDC is an open, interoperable network meant to reduce the dominance of large platforms.",
+     "twist": "2022 tested FDI rules for foreign-owned e-commerce firms; 2026 asked to name the dropshipping model and the aim of ONDC.",
+     "strength": "same-concept",
+     "questions": [
+      "2022-gs-006",
+      "2026-gs-087",
+      "2026-gs-089"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Budget, deficits and taxation",
+   "summary": "Budget vocabulary, deficit arithmetic, fiscal rules and tax design are core public-finance areas asked across the decade.",
+   "concepts": [
+    {
+     "name": "Fiscal rules: FRBM targets, budget statements and the EU Stability Pact",
+     "core": "Fiscal responsibility rules cap deficits and debt: the FRBM Act, 2003 mandates statements such as the Macro-Economic Framework Statement, its Review Committee proposed a 60% general government debt-to-GDP target (40% Centre, 20% States), and the EU's Stability and Growth Pact limits members' deficits and debt.",
+     "twist": "2017 asked whether tax-to-GDP and fiscal deficit rose steadily (neither did), 2018 tested the FRBM Review Committee targets, 2020 asked which law mandates the Macro-Economic Framework Statement, and 2023 moved abroad to the EU Stability and Growth Pact.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-094",
+      "2018-gs-009",
+      "2020-gs-006",
+      "2023-gs-089"
+     ]
+    },
+    {
+     "name": "Capital vs revenue: classifying receipts and expenditure",
+     "core": "Capital receipts create a liability or reduce assets (borrowings, disinvestment, loan recoveries); capital expenditure creates assets or reduces liabilities (roads, machinery, loans to States). Interest received is a revenue receipt.",
+     "twist": "2016 asked what sits in the capital budget, 2022 applied the idea to a company's spending (new technology is capital expenditure), and 2025 asked about capital receipts and whether interest received creates a liability.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-012",
+      "2022-gs-009",
+      "2025-gs-010"
+     ]
+    },
+    {
+     "name": "Deficits: definitions, computation and what reduces them",
+     "core": "Revenue deficit = revenue expenditure minus revenue receipts; fiscal deficit = the government's total borrowing requirement; primary deficit = fiscal deficit minus interest payments. Cutting revenue spending and rationalising subsidies reduce the deficit.",
+     "twist": "2016 asked which actions reduce a persistent deficit; 2025 turned it into arithmetic twice, once computing all three deficits and once adding non-debt capital receipts as a distractor when computing the gross primary deficit.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-003",
+      "2025-gs-061",
+      "2025-gs-065"
+     ]
+    },
+    {
+     "name": "Taxing multinationals: BEPS, equalisation levy, indirect transfers",
+     "core": "Countries try to tax profits that multinationals shift away: BEPS is the OECD/G20 effort against profit shifting, India's 6% equalisation levy on online ads by non-residents was brought in through the Finance Act outside the Income Tax Act, and an 'indirect transfer' is a foreign share sale that derives its value from Indian assets.",
+     "twist": "2016 asked the context of BEPS, 2018 tested the equalisation levy's legal home and treaty credit, and 2022 asked which situation is an indirect transfer.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-060",
+      "2018-gs-008",
+      "2022-gs-008"
+     ]
+    },
+    {
+     "name": "How a deficit is financed: money creation, borrowing and crowding out",
+     "core": "Financing a deficit by creating new money is the most inflationary route; borrowing instead draws on household savings, and heavy government borrowing can raise interest rates and crowd out private investment.",
+     "twist": "2021 asked which financing method is most inflationary, 2022 whether household savings fund government borrowing, and 2026 defined the crowding-out effect.",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-010",
+      "2022-gs-010",
+      "2026-gs-094"
+     ]
+    },
+    {
+     "name": "Fifteenth Finance Commission: devolution share and criteria",
+     "core": "The 15th Finance Commission set the States' share at 41% of the divisible pool and shared it on income distance, population, area, forest and ecology, demographic performance and tax effort, alongside performance-based grants.",
+     "twist": "2023 asked how many listed items were horizontal devolution criteria; 2025 asked about its grants, the share (41%, not 45%) and the return of the tax effort criterion.",
+     "strength": "same-concept",
+     "questions": [
+      "2023-gs-029",
+      "2025-gs-066"
+     ]
+    },
+    {
+     "name": "GST: what it replaced and what is exempt",
+     "core": "GST replaced many central and state indirect taxes with one tax to create a common national market; basic unprocessed food and newspapers are exempt, while processed and packaged food is taxed.",
+     "twist": "2017 asked the main advantage of GST (a single market, not a lower current account deficit); 2018 asked which listed items are exempt.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-081",
+      "2018-gs-097"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "International economic institutions and trade agreements",
+   "summary": "UPSC repeatedly asks who runs a global financial body or trade pact, what it lends for and who its members are.",
+   "concepts": [
+    {
+     "name": "Multilateral development banks: founders, members, headquarters, mandate",
+     "core": "Development banks differ by sponsor and reach: the New Development Bank is the BRICS bank (Shanghai), AIIB is China-led with members beyond Asia, IBRD lends to middle-income countries and was founded to rebuild post-war Europe, and World Bank and ADB run special facilities such as the Global Infrastructure Facility.",
+     "twist": "2016 asked who set up the NDB and where it sits, 2017 what the Global Infrastructure Facility is, 2019 AIIB membership and largest shareholder, and 2025 asked about the IBRD's role and which bank launched a nature finance hub (ADB).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-067",
+      "2017-gs-056",
+      "2019-gs-071",
+      "2025-gs-035",
+      "2025-gs-067"
+     ]
+    },
+    {
+     "name": "IMF instruments: SDR basket, reserve tranche, emergency lending",
+     "core": "The IMF's toolkit includes the SDR (valued on a basket of major currencies, which added the renminbi), the reserve (gold) tranche a member can draw without conditions, and emergency windows like the Rapid Financing Instrument and Rapid Credit Facility; the IMFC advises its Board of Governors.",
+     "twist": "2016 asked which currency joined the SDR and what the IMFC does, 2020 what the gold tranche is, and 2022 which body runs the RFI and RCF.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-014",
+      "2016-gs-015",
+      "2020-gs-017",
+      "2022-gs-001"
+     ]
+    },
+    {
+     "name": "WTO agreements: farm subsidy boxes, TFA, TRIMs, TRIPS",
+     "core": "WTO rules come as separate agreements: the Agreement on Agriculture sorts farm subsidies into amber, blue and green boxes; the Trade Facilitation Agreement eases customs; TRIMs bans trade-distorting investment measures on goods; TRIPS obligations led to laws such as India's GI Act, 1999.",
+     "twist": "2016 asked where the boxes come from, 2017 the TFA's origin and India's ratification, 2018 which body India's GI Act responds to, and 2020 what TRIMs cover.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-011",
+      "2017-gs-083",
+      "2018-gs-026",
+      "2020-gs-056"
+     ]
+    },
+    {
+     "name": "Regional trade agreements and their members",
+     "core": "Large trade pacts are tested by membership: RCEP is built around ASEAN and its FTA partners, ASEAN's FTA partners include China, Japan, Korea, India, Australia and New Zealand, the TPP was a 12-country Pacific deal, and BTIA is the proposed India-EU agreement.",
+     "twist": "2016 asked about TPP membership and RCEP's grouping, 2017 which partner the BTIA involves, and 2018 which listed countries are ASEAN's free-trade partners.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-041",
+      "2016-gs-077",
+      "2017-gs-082",
+      "2018-gs-034"
+     ]
+    },
+    {
+     "name": "Rescue and debt relief: ESM, IMF rapid windows, G20 Common Framework",
+     "core": "Distressed economies get help through dedicated mechanisms: the European Stability Mechanism lends to eurozone countries, the IMF's rapid windows meet urgent balance-of-payments needs, and the G20 Common Framework (with the Paris Club) restructures debts of low-income countries.",
+     "twist": "2016 asked what the ESM is; 2022 asked which body runs the rapid lending windows and what the G20 Common Framework does.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-082",
+      "2022-gs-001",
+      "2022-gs-004"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "External sector and exchange rates",
+   "summary": "Rupee stability, capital flows and India's trade position are asked often, usually through cause-and-effect statements.",
+   "concepts": [
+    {
+     "name": "Buffers against a currency or external crisis",
+     "core": "A country is safer when its reserves cover many months of imports, it avoids short-term foreign debt and it has steady foreign-currency earnings (IT exports, remittances); most of India's external debt is owed by non-government borrowers and is not all in dollars.",
+     "twist": "2016 defined import cover, 2019 tested the make-up of India's external debt and which inflows reduce currency-crisis risk, and 2020 asked which policies give immunity in a global crisis (not full capital account convertibility).",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-018",
+      "2019-gs-063",
+      "2019-gs-065",
+      "2020-gs-049"
+     ]
+    },
+    {
+     "name": "Trade pattern: India's balance, partners and share of world exports",
+     "core": "India runs a merchandise trade deficit with a services surplus, its share of world goods exports is under 2%, and trade with neighbours fluctuates; after 1991 exports, FDI and reserves rose.",
+     "twist": "2017 asked what changed after 1991, 2020 asked about India's trade balance (question dropped) and South Asian trade partners, and 2023 used assertion-reason on India's export share and PLI take-up.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-077",
+      "2020-gs-052",
+      "2020-gs-064",
+      "2023-gs-088"
+     ]
+    },
+    {
+     "name": "Defending the rupee: forex sales, sterilisation and what weakens it",
+     "core": "To stop the rupee falling, RBI sells dollars and the government curbs non-essential imports or eases foreign borrowing rules; easy monetary policy weakens the rupee. Sterilisation uses open market operations to offset the money-supply effect of forex operations.",
+     "twist": "2019 asked which measure would not stop the rupee's slide (expansionary monetary policy), 2022 asked what RBI does when inflation is high or the rupee is falling, and 2023 asked which RBI activity is sterilisation (OMOs).",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-086",
+      "2022-gs-003",
+      "2023-gs-024"
+     ]
+    },
+    {
+     "name": "Exchange-rate measures and devaluation effects (NEER, REER, PPP)",
+     "core": "PPP rates compare the cost of the same basket of goods across countries; NEER is a trade-weighted nominal exchange rate and REER adjusts it for relative inflation; devaluation makes exports cheaper but does not necessarily improve the trade balance.",
+     "twist": "2019 asked how PPP rates are found and India's PPP rank, 2021 which effects of devaluation are necessary, and 2022 how NEER and REER move with appreciation and relative inflation.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-082",
+      "2021-gs-008",
+      "2022-gs-002"
+     ]
+    },
+    {
+     "name": "What counts as FDI and why it is preferred",
+     "core": "FDI is a lasting equity stake, so it is a largely non-debt creating flow; India counts some equity-linked instruments (convertible bonds, depository receipts, some FII investment) as FDI but not NRI deposits.",
+     "twist": "2020 asked the key characteristic of FDI (non-debt creating); 2021 asked which instruments can be included in FDI.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-051",
+      "2021-gs-007"
+     ]
+    },
+    {
+     "name": "How US Fed tightening and capital flows hit India",
+     "core": "When the US Federal Reserve raises rates, foreign capital can leave India, pushing up bond yields and the rupee cost of servicing external commercial borrowings.",
+     "twist": "2021 asked what influences Indian bond yields (Fed, RBI, inflation); 2022 traced the chain from Fed tightening to capital flight to ECB costs (question dropped).",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-006",
+      "2022-gs-061"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agriculture, food and farm support",
+   "summary": "MSP, procurement, farm credit and fertiliser policy are tested repeatedly, often by asking what a scheme does not do.",
+   "concepts": [
+    {
+     "name": "Fertiliser policy: neem-coated urea, price control, soil health cards",
+     "core": "India's fertiliser policy aims to curb overuse and losses: neem coating slows urea dissolution, soil health cards give crop-wise nutrient advice, urea's retail price is fixed by the government, and the ammonia for urea is made from natural gas.",
+     "twist": "2016 asked why neem-coated urea is promoted, 2017 the aim of the Soil Health Card (checking fertiliser overuse), and 2020 whether fertiliser prices are market-driven and where inputs come from.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-024",
+      "2017-gs-072",
+      "2020-gs-094"
+     ]
+    },
+    {
+     "name": "Minimum Support Price: which crops and what it guarantees",
+     "core": "MSP is announced for a set of mandated crops (cereals, pulses and oilseeds such as groundnut, sesamum and niger, among others) on CACP advice; it is a floor, not a ceiling, and procurement at MSP is not unlimited everywhere.",
+     "twist": "2018 asked which listed crops get MSP, 2020 whether procurement is unlimited and whether MSP caps market prices, and 2023 asked about MSP for niger seed.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-093",
+      "2020-gs-069",
+      "2023-gs-027"
+     ]
+    },
+    {
+     "name": "Food procurement and distribution: FCI economic cost, NFSA, rice prices",
+     "core": "Government shapes food grain prices through MSP, procurement, stockholding and subsidised distribution; FCI's economic cost is MSP (plus any bonus), procurement incidentals and distribution cost, and the NFSA makes the eldest woman (18+) the head of household for ration cards and is not limited to BPL families.",
+     "twist": "2018 tested NFSA provisions, 2019 the components of FCI's economic cost, and 2020 which government actions affect rice prices.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-025",
+      "2019-gs-079",
+      "2020-gs-063"
+     ]
+    },
+    {
+     "name": "Rural and farm credit delivery: Lead Bank, cooperative banks, KCC",
+     "core": "Rural credit flows through the Lead Bank Scheme (with its Service Area Approach), a three-tier cooperative structure in which DCCBs fund PACS, and the Kisan Credit Card for short-term crop, post-harvest and household consumption needs.",
+     "twist": "2019 asked under which scheme the Service Area Approach worked, and 2020 asked twice: whether DCCBs lend more than commercial banks and what KCC credit may be used for.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-061",
+      "2020-gs-059",
+      "2020-gs-066"
+     ]
+    },
+    {
+     "name": "Schemes aimed at small and marginal farmers",
+     "core": "Several farm schemes are pitched at small, marginal and tribal farmers: the millets initiative (INSIMP) using a cluster approach, 'Small Farmer Large Field' where farmers synchronise operations while keeping their own land, and the Rashtriya Gokul Mission for indigenous cattle mostly owned by poor households.",
+     "twist": "2016 asked the features of INSIMP, 2023 what 'Small Farmer Large Field' means, and 2025 why the Gokul Mission matters for the rural poor.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-048",
+      "2023-gs-026",
+      "2025-gs-030"
+     ]
+    },
+    {
+     "name": "Edible oil as India's largest farm import",
+     "core": "India imports more edible oil than it produces, and vegetable oils are its largest agricultural import by value; import duties on them are used to protect domestic oilseed farmers.",
+     "twist": "2018 asked whether imports exceed domestic production and whether duty is zero; 2019 asked which farm import is the largest by value.",
+     "strength": "same-fact",
+     "questions": [
+      "2018-gs-010",
+      "2019-gs-084"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Energy, mining and natural resources",
+   "summary": "Solar policy, coal, mineral law and the petroleum regulator are asked as the energy transition and mining reforms unfold.",
+   "concepts": [
+    {
+     "name": "Solar manufacturing and capacity: DCR, wafers, tariffs, solar parks",
+     "core": "India's solar build-out relies heavily on imported wafers and cells, so policies like the Domestic Content Requirement push local manufacturing; tariffs come from competitive bidding and regulators, not from SECI; Rajasthan's Bhadla is the largest solar park.",
+     "twist": "2017 asked what DCR relates to, 2018 tested India's wafer-making capacity and who sets tariffs, and 2022 tested state records (largest solar park, a fully solar airport in Kerala, floating solar).",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-027",
+      "2018-gs-067",
+      "2022-gs-084"
+     ]
+    },
+    {
+     "name": "Coal sector: nationalisation, allocation and coal bodies",
+     "core": "Coal was nationalised in 1971-73 under Indira Gandhi; blocks are allocated by auction, not lottery, and India still imports coal; the Coal Controller's Organisation compiles coal statistics and monitors captive blocks; thermal plants include seawater-cooled and privately owned units.",
+     "twist": "2019 tested nationalisation, allocation and import status, 2022 the role of the Coal Controller's Organisation, and 2023 false generalisations about coal-based thermal plants.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-048",
+      "2022-gs-072",
+      "2023-gs-066"
+     ]
+    },
+    {
+     "name": "Mining law: minor minerals and District Mineral Foundations",
+     "core": "Under the MMDR Act the Centre notifies what counts as a minor mineral (ordinary sand is one) but State governments make the concession rules and rules against illegal mining; District Mineral Foundations work for people affected by mining.",
+     "twist": "2016 asked the purpose of DMFs, 2019 tested who frames rules for minor minerals, and 2025 re-asked the same Centre-State split as an assertion-reason pair.",
+     "strength": "same-fact",
+     "questions": [
+      "2016-gs-062",
+      "2019-gs-062",
+      "2025-gs-089"
+     ]
+    },
+    {
+     "name": "Critical minerals and rare earths",
+     "core": "India depends on imports for many of the critical minerals it has identified, so it joined the Minerals Security Partnership, amended the MMDR Act in 2023 to let the Centre auction certain critical minerals, and launched a National Critical Mineral Mission in 2025.",
+     "twist": "2025 tested the partnership, India's resource position and the 2023 amendment; 2026 asked about rare earth uses, mining shares and the mission.",
+     "strength": "same-concept",
+     "questions": [
+      "2025-gs-006",
+      "2026-gs-095",
+      "2025-gs-081"
+     ]
+    },
+    {
+     "name": "Petroleum and Natural Gas Regulatory Board: downstream regulator",
+     "core": "PNGRB, set up under a 2006 Act, regulates the downstream oil and gas sector (refining, storage, distribution, marketing, competitive gas markets), not crude oil or gas production; appeals go to the Appellate Tribunal for Electricity.",
+     "twist": "2019 asked whether PNGRB was India's first regulator and where appeals go; 2025 asked how many listed activities it regulates.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-074",
+      "2025-gs-060"
+     ]
+    },
+    {
+     "name": "Rooftop solar for households: net metering and PM Surya Ghar",
+     "core": "Households that generate rooftop solar power use net metering to offset or sell surplus to the grid; PM Surya Ghar Muft Bijli Yojana (2024) targets rooftop solar for one crore homes, with a skilling component.",
+     "twist": "2016 asked what net metering promotes; 2025 asked about the targets and training components of PM Surya Ghar.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-036",
+      "2025-gs-070"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monetary policy and the RBI",
+   "summary": "The RBI's mandate, its tools and how money supply responds are asked almost every year, often through a 'which would RBI not do' twist.",
+   "concepts": [
+    {
+     "name": "Policy stance in inflation vs recession: which rates and spending move",
+     "core": "To fight inflation a central bank tightens (raises policy rates, absorbs liquidity); to fight recession it eases, and governments raise public spending. Expansionary fiscal or monetary policy and higher purchasing power cause demand-pull inflation.",
+     "twist": "2020 asked what RBI would not do under an expansionary policy (raise the MSF rate), 2021 asked the fiscal response to a recession and the causes of demand-pull inflation, and 2023 used an assertion-reason pair on post-pandemic rate hikes by central banks.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-057",
+      "2021-gs-003",
+      "2021-gs-012",
+      "2023-gs-022"
+     ]
+    },
+    {
+     "name": "What changes money supply and the money multiplier",
+     "core": "The money multiplier (broad money divided by reserve money) rises when people keep more money in banks (banking habit) and falls when CRR or SLR rises; switching between cash and demand deposits leaves money supply unchanged.",
+     "twist": "2019 and 2021 asked the identical 'multiplier increases with' question (answer: banking habit); 2020 turned it into a case: withdrawing Rs 1 lakh in cash from a demand deposit leaves money supply unchanged.",
+     "strength": "same-fact",
+     "questions": [
+      "2019-gs-090",
+      "2020-gs-050",
+      "2021-gs-011"
+     ]
+    },
+    {
+     "name": "Inflation targeting: MPC, CPI as the target, RBI's price-stability role",
+     "core": "Under the amended RBI Act the six-member Monetary Policy Committee, chaired by the RBI Governor, fixes the policy repo rate to meet a CPI inflation target set by the government; the RBI, not a ministry, is responsible for price stability.",
+     "twist": "2017 tested MPC size and chair (not 12 members, not the Finance Minister), 2020 compared CPI and WPI and asked which index RBI uses, and 2022 asked simply which body maintains price stability.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-011",
+      "2020-gs-067",
+      "2022-gs-068"
+     ]
+    },
+    {
+     "name": "RBI's legal basis and central-bank functions",
+     "core": "The RBI draws its powers from the RBI Act, 1934, and its Governor is appointed by the Centre; as lender of last resort it gives emergency liquidity to banks; it earns mainly from returns on government securities and foreign-currency assets.",
+     "twist": "2021 asked where the Governor's power comes from and, separately, what 'lender of last resort' means; 2025 asked which activities are sources of RBI income (bonds and forex, not printing notes or lending to companies).",
+     "strength": "same-concept",
+     "questions": [
+      "2021-gs-001",
+      "2021-gs-015",
+      "2025-gs-002"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Digital payments and digital money",
+   "summary": "UPI, NPCI and the digital rupee are high-visibility reforms that UPSC returns to as the systems evolve.",
+   "concepts": [
+    {
+     "name": "UPI and NPCI's payment rails (RuPay, ATM switch, BHIM, UPI abroad)",
+     "core": "NPCI, an umbrella body set up by banks under RBI guidance, runs India's retail payment systems: RuPay cards, the National Financial Switch that links ATMs, UPI and the BHIM app; UPI moves money directly between bank accounts without a separate wallet.",
+     "twist": "2017 asked the likely effect of UPI (mobile wallets become unnecessary) and NPCI's role and RuPay, 2018 asked who links all ATMs and what BHIM allows, 2025 asked which countries accept UPI merchant payments, and 2026 contrasted UPI with the digital rupee.",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-043",
+      "2017-gs-079",
+      "2018-gs-015",
+      "2018-gs-028",
+      "2025-gs-069",
+      "2026-gs-090"
+     ]
+    },
+    {
+     "name": "Digital currencies: Bitcoin vs central bank digital currency (e-rupee)",
+     "core": "A private cryptocurrency like Bitcoin is decentralised and not tracked by any central bank, while a CBDC such as the e-rupee is sovereign money issued by the RBI, appears as an RBI liability, and can carry programmed conditions.",
+     "twist": "2016 tested Bitcoin features, 2023 asked what CBDCs make possible (payments without the dollar or SWIFT, programmable spending conditions), 2024 listed e-rupee properties (RBI liability, not protected against inflation), and 2026 asked who bears the liability in UPI vs the e-rupee.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-066",
+      "2023-gs-072",
+      "2024-gs-053",
+      "2026-gs-090"
+     ]
+    },
+    {
+     "name": "Payment system rules: core banking, MDR, data localisation, RTGS vs NEFT",
+     "core": "Payment plumbing has its own terms: core banking links all branches to one central database, the merchant discount rate is the fee a merchant pays its bank for card payments, RBI requires payment-system data to be stored only in India, and RTGS settles each transaction in real time while NEFT settles in batches.",
+     "twist": "2016 defined core banking, 2018 defined MDR (who pays whom), 2019 asked what the data-storage directive requires, and 2025 compared RTGS and NEFT on settlement, charges and operating hours.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-029",
+      "2018-gs-006",
+      "2019-gs-087",
+      "2025-gs-068"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Basic economic concepts and development",
+   "summary": "Definitions from school-level economics are re-asked with new examples each time.",
+   "concepts": [
+    {
+     "name": "Kinds of capital: human, social, physical (fixed vs working), intangible",
+     "core": "Human capital is people's knowledge and skills (intangible wealth), social capital is trust and cooperation, fixed capital is used over many production cycles (plough, computer) while working capital is used up (yarn, petrol), and brands, IP and client lists are intangible investments.",
+     "twist": "2018 defined human capital formation, 2019 asked what counts as social capital, 2023 counted intangible investments, and 2024 matched items to fixed or working capital.",
+     "strength": "same-concept",
+     "questions": [
+      "2018-gs-049",
+      "2019-gs-080",
+      "2023-gs-028",
+      "2024-gs-047"
+     ]
+    },
+    {
+     "name": "Classifying activity: real vs financial, primary/secondary/tertiary",
+     "core": "The real sector produces goods and services, while lending and bond issuance are financial activities; primary activities extract natural resources, secondary ones process them, tertiary ones (such as storage) are services; non-financial debt is debt owed by households, firms and government.",
+     "twist": "2020 asked what non-financial debt includes, 2022 which activities make up the real sector, and 2024 matched activities to sectors.",
+     "strength": "same-concept",
+     "questions": [
+      "2020-gs-054",
+      "2022-gs-007",
+      "2024-gs-045"
+     ]
+    },
+    {
+     "name": "What changed after the 1991 reforms",
+     "core": "After 1991 agriculture's share of GDP kept falling while exports, FDI and reserves rose; rural areas saw growth in the non-farm economy but slower employment growth.",
+     "twist": "2017 asked about macro outcomes (trade share, FDI, reserves); 2020 switched to labour outcomes (rural non-farm growth, slower rural job growth).",
+     "strength": "same-concept",
+     "questions": [
+      "2017-gs-077",
+      "2020-gs-058"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pensions, labour and poverty",
+   "summary": "Social-security schemes, labour law changes and poverty measurement return with each new scheme or survey.",
+   "concepts": [
+    {
+     "name": "Pension schemes: APY, NPS, PM-SYM",
+     "core": "Contributory pension schemes differ in who can join: Atal Pension Yojana gives a guaranteed minimum pension mainly to unorganised workers, NPS covers government employees from the date their government notifies it, and PM-SYM gives Rs 3,000 a month after 60 to unorganised workers who join between 18 and 40.",
+     "twist": "2016 tested APY rules (spouse gets the same pension), 2017 who can join NPS, and 2024 PM-SYM entry age, age-based contribution and family pension.",
+     "strength": "same-concept",
+     "questions": [
+      "2016-gs-076",
+      "2017-gs-029",
+      "2024-gs-100"
+     ]
+    },
+    {
+     "name": "Labour law: fixed-term work, maternity benefit, casual workers",
+     "core": "Labour rules define worker protections: fixed-term employment ends automatically at the end of the term, the 2017 maternity amendment gives 26 weeks' paid leave (reduced for women with two or more children), and benefits such as EPF do not cover every casual worker.",
+     "twist": "2019 asked twice (fixed-term employment rules and the maternity amendment); 2021 asked which protections apply to all casual workers.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-060",
+      "2019-gs-076",
+      "2021-gs-002"
+     ]
+    },
+    {
+     "name": "Measuring poverty: state poverty lines and the MPI",
+     "core": "Official poverty lines differ by state because price levels differ; the MPI measures deprivation in health, education and living standards using the Alkire-Foster method, and NITI Aayog's national version has 12 indicators.",
+     "twist": "2019 asked why poverty lines vary across states; 2026 asked about MPI methodology and how NITI Aayog's index differs from the UNDP one.",
+     "strength": "same-concept",
+     "questions": [
+      "2019-gs-024",
+      "2026-gs-100"
+     ]
+    }
+   ]
+  }
+ ]
+}

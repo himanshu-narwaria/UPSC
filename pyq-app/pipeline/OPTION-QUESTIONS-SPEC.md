@@ -41,6 +41,11 @@ primary for at most 2 questions.
   statement is a good question.
 - **correct-option / true-statement**: the UPSC question already tested this fact. Ask a **different**
   fact about the same thing. Never the same fact reworded.
+- **Stay on the item.** The question must be about the thing the item names (the raga, the commission, the
+  port, the species, the scheme), so that a student who studied that item is the one who gets it right. The
+  item's subject must appear in the stem or be the answer. Do not slide to a neighbouring topic because it is
+  easier to write (an item on spindle-whorls is not a licence for a general Harappan-crafts question that never
+  mentions spinning). If the item is a judgement or a fragment with no nameable subject, skip it.
 - **Never recreate a UPSC question.** Not the source question and not any other in the bank. If your idea is
   what some PYQ asked, choose another angle.
 - The question must be answerable from standard preparation (NCERTs, Laxmikanth-level polity, standard
@@ -73,6 +78,22 @@ Keep UPSC's exact layout, in Markdown, with a blank line between parts:
   d `"Statement I is not correct but Statement II is correct"`.
 - `pairs-how-many` / `pairs-code`: a Markdown table
   `"Consider the following pairs:\n\n|  | Column A | Column B |\n|---|---|---|\n| 1. | ... | ... |\n| 2. | ... | ... |\n| 3. | ... | ... |\n\nHow many of the pairs given above are correctly matched?"`
+
+**Vary the shape, or the pattern becomes the answer.** The first batch (2026) had exactly two true statements
+out of three in 89 of 101 code questions, and "None" was never the answer to a how-many question: a student
+could score without knowing the facts. UPSC's own 2023-2026 code questions are spread across two, three and four
+statements with one, two or all correct ("all" is right about 40% of the time). So, across your file:
+
+- `statements-code`: about 25% two-statement questions (options exactly `"1 only"`, `"2 only"`,
+  `"Both 1 and 2"`, `"Neither 1 nor 2"`), about 60% three-statement, about 15% four-statement. No single
+  (statements, number correct) shape above 35% of your code questions. All statements correct in 25-40% of
+  them; only one correct in 15-25%. In a two-statement question "Neither" may be the answer now and then.
+- `statements-how-many` / `pairs-how-many`: "None" is the answer in about 15%, "Only one" in about 20%,
+  all correct in about 20%; the rest in between.
+- A false statement must be false for a checkable reason (wrong body, place, date, direction, number), not
+  by a vague twist.
+
+Before finishing, count your shapes and fix the file if it breaks these limits.
 
 **Answer letters**: keep a, b, c, d about equally common across your file (count them before finishing). For
 how-many questions vary which count is right; do not let "Only two" dominate.
@@ -130,6 +151,35 @@ Id: `op-<source qid>-<item label>-<n>`, e.g. `op-2026-gs-014-2-1` for statement 
 Valid JSON, UTF-8. Final reply: counts (items, questions, skipped), format mix, answer-letter counts, and any
 doubts, one line each. Do not paste the questions back.
 
+## Revising an accepted year (a reviser agent)
+
+Used to repair a year already accepted (first for 2026, whose shapes were too uniform).
+
+Input `pipeline/work/option-questions/revise/<year>/<group>-plan.json`: the group's accepted questions in full,
+each with a `todo`:
+
+- `"keep"`: leave it, unless it breaks "Stay on the item" (then rewrite it about its item, or mark it `drift`).
+- a target shape such as `"code 2 statements, 1 correct"`, `"code 3 statements, all correct"`,
+  `"code 4 statements, 3 correct"`, `"how-many: None"`, `"how-many: Only one"`: rewrite the question into that
+  shape. Cheapest safe ways: drop a statement (no new fact needed); swap a false statement for a true one about
+  the same item, or a true one for a false one (the corrected truth goes in the explanation); add a statement.
+  Every new or changed claim needs a `facts` entry with a basis, web-checked if time-sensitive.
+  Keep the question on its item, keep the wording UPSC-like, and rewrite options, answer and explanation to
+  match. If the target shape cannot be reached honestly for this question, leave it and say why.
+
+Keep the answer letters about equal across the questions you change. Output
+`pipeline/work/option-questions/revise/<year>/<group>.json`, saved every 10 or so questions:
+
+```json
+{"year": 2026, "group": "economy",
+ "revised": [ {the full question record with the same "id", changed fields rewritten} ],
+ "unchanged": [{"id": "...", "why": "target shape not reachable honestly: ..."}],
+ "drift": [{"id": "...", "why": "never touches its item; no fair rewrite"}]}
+```
+
+Revised questions are checked like new ones (blind pass, then fact pass). A revised question replaces the
+accepted one only if its checker agrees; otherwise the accepted one stays.
+
 ## Checking (a different agent)
 
 The checker works in two passes and must not look at answers or explanations in pass 1.
@@ -139,7 +189,8 @@ The checker works in two passes and must not look at answers or explanations in 
    Record `blindAnswer` and a one-line reason. Save this to `<group>-blind-answers.json` before pass 2.
 2. **Fact pass.** Now read the full draft. For every question check: the key matches your blind answer (if
    not, work out who is right); every claim in stem, options and explanation is true and grounded; exactly one
-   option is right; the format follows the spec; it does not copy a UPSC question; time-sensitive facts are
+   option is right; the format follows the spec; it does not copy a UPSC question; it stays on its item (see "Stay on the item":
+   a question that never touches its item's subject is a `reject`); time-sensitive facts are
    dated and sourced (re-check them on the web).
 
 Verdict per question, in `pipeline/work/option-questions/check/<year>/<group>-verdicts.json`:

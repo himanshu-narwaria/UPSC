@@ -1,0 +1,977 @@
+{
+  "group": "csat-numeracy",
+  "themes": [
+    {
+      "name": "Digit puzzles and place value",
+      "summary": "UPSC repeatedly builds questions on writing a number as 100a + 10b + c, whether as a reversed number, a letter-for-digit sum or a divisibility test.",
+      "concepts": [
+        {
+          "name": "Letter-for-digit cryptarithms with distinct digits",
+          "core": "Start with the most constrained column: the units digit, the carry (two 2-digit numbers add to less than 200, so a leading 1 is a carry) and the rule that letters stand for distinct digits. Then fix the remaining letters one by one.",
+          "twist": "2020 used a four-digit sum A3BC + DE2F = 15902; 2021 a product PQ × 3 = RQQ; 2022 three rows of digits 1–9 in ratio 1:2:3; 2023 had three variants (ABC + DEF = 1111, ABC × D = 37DD, AB × CD = DEF); 2024 AB + CD = 1CE; 2025 a subtraction PQR − PS = PPT and a pure-condition puzzle on PQRST.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-016",
+            "2021-csat-060",
+            "2022-csat-010",
+            "2023-csat-009",
+            "2023-csat-016",
+            "2023-csat-076",
+            "2024-csat-048",
+            "2025-csat-029",
+            "2025-csat-058"
+          ]
+        },
+        {
+          "name": "A number and its reverse: difference 9(a − b), sum 11(a + b)",
+          "core": "For a two-digit number 10a + b, the reverse is 10b + a; their difference is 9(a − b) and their sum is 11(a + b). For a three-digit number with first and last digits swapped, the difference is 99(a − c).",
+          "twist": "2017 fixed the difference at 27 and asked the largest remainder of larger ÷ smaller; 2018 used a three-digit number with middle zero and difference 198; 2019 gave the ratio 4:7; 2021 the difference 54 in statement form; 2022 the product 2430; 2024 the sum 99; 2026 a difference that is a multiple of 27. 2017 also had a three-digit version with the reverse divisible by 7.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-049",
+            "2017-csat-073",
+            "2017-csat-079",
+            "2018-csat-034",
+            "2019-csat-033",
+            "2021-csat-076",
+            "2022-csat-066",
+            "2024-csat-035",
+            "2026-csat-066"
+          ]
+        },
+        {
+          "name": "Sums of digit rotations and permutations: factors 111 and 1001",
+          "core": "XYZ + YZX + ZXY = 111(X + Y + Z), and the sum of all six arrangements of three digits is 222(X + Y + Z); since 111 = 3 × 37, these sums always have 37 as a factor. XYZXYZ = XYZ × 1001 = XYZ × 7 × 11 × 13, and QQQ = 111 × Q.",
+          "twist": "2020 asked what the rotation sum is not divisible by; 2021 summed all arrangements of 3, 6, 9 and tested divisibility by 74 and 9; 2022 asked the least and greatest value of 222(A + B + C); 2023 used XYZXYZ and a four-digit version (numbers below 2000 from 1, 2, 3, 4); 2025 asked the HCF of QQQ and 481 (13 × 37).",
+          "strength": "same-concept",
+          "questions": [
+            "2020-csat-008",
+            "2021-csat-036",
+            "2022-csat-054",
+            "2023-csat-017",
+            "2023-csat-047",
+            "2025-csat-047"
+          ]
+        },
+        {
+          "name": "Finding a missing digit from a divisibility rule",
+          "core": "Rule of 3 and 9: digit sum; rule of 11: the difference between sums of alternate digits is a multiple of 11; rule of 5: last digit 0 or 5; rule of 7: split into groups of three from the right and take the alternating sum (because 1001 = 7 × 11 × 13).",
+          "twist": "2019 used the rule of 3 twice (5B7 + 136 = 7A3; 4252746B); 2021 the rule of 7 on an 11-digit number; 2022 chained rules of 9, 6 and 5 while deleting digits of an ID number; 2026 applied the rule of 11 and then asked the remainder of x + y.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-060",
+            "2019-csat-075",
+            "2021-csat-006",
+            "2022-csat-005",
+            "2026-csat-060"
+          ]
+        },
+        {
+          "name": "Same-symbol addition puzzles",
+          "core": "Write each term in place-value form (1• = 10 + •, •• = 11 × •), add the terms, set equal to the right side and solve; then check the units digit and that every digit is 0–9.",
+          "twist": "2018 had • + 1• + 2• + •3 + •1 = 21•; 2020 ⊗ + 1⊗ + 5⊗ + ⊗⊗ + ⊗1 = 1⊗⊗; 2021 3P + 4P + PP + PP = RQ2 and asked the mean of all valid sums; 2023 pp + qq + rr = tt0 and asked how many values p and q can take.",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-002",
+            "2020-csat-011",
+            "2021-csat-059",
+            "2023-csat-046"
+          ]
+        },
+        {
+          "name": "How many times a digit appears from 1 to N",
+          "core": "In each place, each non-zero digit appears once in every 10 consecutive numbers: from 1 to 99 a digit such as 5 appears 20 times (10 in units, 10 in tens) and from 1 to 999 it appears 300 times. Count place by place and adjust for the end of the range.",
+          "twist": "2019 counted 5s from 1 to 1000; 2023 asked the sum of all digits from 10 to 100; 2024 counted 5s used in numbering a 260-page book; 2026 limited it to two-digit numbers only.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-009",
+            "2023-csat-029",
+            "2024-csat-045",
+            "2026-csat-049"
+          ]
+        },
+        {
+          "name": "Digits used in page numbering and the n-th digit of 123456789101112...",
+          "core": "Pages 1–9 use 9 digits, 10–99 use 180, 100–999 use 2700. Subtract these blocks from the given total to find the page count, or to locate the n-th digit of the written-out string.",
+          "twist": "2017 went forward (digits printed for 150 pages); 2019 went backward (3089 digits, find the pages); 2025 asked the 489th digit of the string 123456789101112...",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-080",
+            "2019-csat-053",
+            "2025-csat-048"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Counting and arrangements",
+      "summary": "Counting questions repeat a small set of methods: fixing positions, choosing pairs of lines, worst-case picks and counting the ways to make a total.",
+      "concepts": [
+        {
+          "name": "Arrangements with position restrictions",
+          "core": "Place the restricted items first (fixed ends, letters that must be together or apart), then arrange the rest; divide by k! for k identical items; for 'not together', subtract 'together' from the total.",
+          "twist": "2016 had four-digit numbers with four 'not next to' rules; 2017 girls not next to each other; 2020 DELHI starting with D and ending with I; 2021 repeated digits 2, 2, 3, 3, 3 above 30000; 2022 exactly two letters between A and E; 2023 odd digits in odd places and task assignment with two bans; 2026 QUEUE with Q always followed by U.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-072",
+            "2017-csat-057",
+            "2020-csat-067",
+            "2021-csat-066",
+            "2022-csat-024",
+            "2023-csat-019",
+            "2023-csat-068",
+            "2026-csat-009"
+          ]
+        },
+        {
+          "name": "Counting numbers in a range with digit conditions",
+          "core": "Fix the digits place by place: count the choices for each place under the condition (begins with, ends with, decreasing digits, digit sum), and handle the boundaries of the range separately.",
+          "twist": "2016 numbers from 100 to 300 beginning or ending with 2; 2017 numbers with 8 in the units place; 2018 numbers from 700 to 1000 with strictly decreasing digits; 2020 numbers with a 4 but not divisible by 4; 2021 numbers from 700 to 1000 with digit sum 10; 2022 odd-digit numbers divisible by 5 and a PIN with decreasing digits at least 2 apart.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-063",
+            "2017-csat-051",
+            "2018-csat-036",
+            "2020-csat-037",
+            "2021-csat-019",
+            "2022-csat-018",
+            "2022-csat-055"
+          ]
+        },
+        {
+          "name": "Multiplication principle and simple selections",
+          "core": "If one choice can be made in m ways and another in n ways, together they can be made in m × n ways; separate routes add. Choosing at least k items from n is C(n, k) + ... + C(n, n).",
+          "twist": "2016 counted true/false answer patterns for five questions (2⁵); 2020 counted sums using at least three of five notes; 2022 used routes A→B→C plus direct A→C, passwords of vowel–digit–consonant, and decimals 0.XY with distinct digits.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-040",
+            "2020-csat-060",
+            "2022-csat-027",
+            "2022-csat-076",
+            "2022-csat-079"
+          ]
+        },
+        {
+          "name": "Triangles and diagonals from points on a circle or polygon",
+          "core": "Diagonals of an n-gon = n(n − 3)/2; triangles = C(n, 3) minus collinear sets; a triangle on a circle is right-angled only if one side is a diameter; equilateral triangles need points n/3 apart.",
+          "twist": "2018 asked the diagonals of an octagon and equilateral triangles from 24 points on a circle; 2022 right triangles from 8 points using a diameter; 2023 triangles from points on the sides of a square, removing collinear triples.",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-004",
+            "2018-csat-058",
+            "2022-csat-056",
+            "2023-csat-030"
+          ]
+        },
+        {
+          "name": "Ways to make a total from given denominations",
+          "core": "Fix the number of the largest unit, then count the possibilities for the next unit, letting the smallest unit fill the rest; add over all cases.",
+          "twist": "2019 paid ₹107 with ₹1, ₹10 and ₹50; 2023 scored exactly 25 runs with singles, fours and sixes; 2026 made 20 kg from 1, 2, 5 and 10 kg weights with a limit on the 1 kg weights.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-056",
+            "2023-csat-005",
+            "2026-csat-023"
+          ]
+        },
+        {
+          "name": "Colouring with distinct or non-adjacent colours",
+          "core": "Colour one part at a time: the first part has all colours, each next part has the colours not used by its neighbours (or not yet used, if all must differ). For a cube, count by how many faces get each colour, since rotations make many colourings the same.",
+          "twist": "2018 painted a three-block winners' stand with six colours, all different; 2019 painted cube faces black or white; 2023 made a four-stripe flag from three colours with no two adjacent stripes the same.",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-062",
+            "2019-csat-072",
+            "2023-csat-066"
+          ]
+        },
+        {
+          "name": "Worst-case picks (pigeonhole principle)",
+          "core": "To be sure of an outcome, assume the worst luck: take everything that does not help first, then add one.",
+          "twist": "2017 asked balls needed to be sure of all three colours; 2023 asked the most picks for a red pair of shoes, and in one question both 'one full colour group' and 'at least one of each colour'.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-056",
+            "2023-csat-004",
+            "2023-csat-036"
+          ]
+        },
+        {
+          "name": "Choosing consecutive or non-adjacent items",
+          "core": "Count runs of k consecutive items by sliding a window (n − k + 1 in a line, n in a circle); for non-adjacent choices, place the chosen items in the gaps between the unchosen ones.",
+          "twist": "2021 counted 6 consecutive squares along chess-board diagonals and handshakes with 3 of 6 people in a row, none adjacent; 2023 counted 10 consecutive items among 12 in a circle.",
+          "strength": "same-method",
+          "questions": [
+            "2021-csat-064",
+            "2021-csat-069",
+            "2023-csat-048"
+          ]
+        },
+        {
+          "name": "Rectangles or parallelograms from two sets of parallel lines",
+          "core": "Each rectangle or parallelogram needs 2 lines from each set: C(m, 2) × C(n, 2). For 4 and 4 lines this is 6 × 6 = 36.",
+          "twist": "Asked in 2017 as rectangles and squares on a board with 4 horizontal and 4 vertical lines, and again in 2019 as parallelograms from two sets of four parallel lines; same numbers.",
+          "strength": "same-fact",
+          "questions": [
+            "2017-csat-038",
+            "2019-csat-014"
+          ]
+        },
+        {
+          "name": "Integer solutions of a sum (stars and bars)",
+          "core": "The number of positive integer solutions of x₁ + ... + xₖ = n is C(n − 1, k − 1); non-negative solutions number C(n + k − 1, k − 1).",
+          "twist": "2019 asked triplets of natural numbers with x + y + z = 6; 2023 disguised it as ways to score 99% in four papers of 100 (4 marks lost among 4 papers).",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-073",
+            "2023-csat-065"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Percentages, profit and interest",
+      "summary": "Percentage questions recur through a few fixed traps: successive changes, a change of base, constant spending and splitting a population into groups.",
+      "concepts": [
+        {
+          "name": "Successive percentage changes: multiply the factors",
+          "core": "A change of a% then b% gives a net factor (1 + a/100)(1 + b/100); the order does not matter, and an equal rise and fall always gives a net loss of a²/100 %.",
+          "twist": "2017 had a 10% profit sale followed by a 10% loss buy-back; 2020 compared three orders of discounts and tax; 2021 asked −20% then +25%; 2022 three steps (+25, −20, +10); 2025 generalised to +k, −k, +k, −k.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-020",
+            "2020-csat-047",
+            "2021-csat-078",
+            "2022-csat-020",
+            "2025-csat-010"
+          ]
+        },
+        {
+          "name": "Percent more or less depends on the base",
+          "core": "'X is a% less than Z' uses Z as the base; to compare X and Y, convert both to one base first. If B adds 60% to A, removing B reduces the total by 60/160 = 37.5%, not 60%.",
+          "twist": "2016 compared two numbers each a% below a third; 2019 asked the drop when a block is removed after a 60% rise; 2024 chained 20% lower twice, chained 25% and 20% more to split a total, and asked the change from dividing by 4 instead of multiplying.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-csat-037",
+            "2019-csat-011",
+            "2024-csat-026",
+            "2024-csat-027",
+            "2024-csat-047"
+          ]
+        },
+        {
+          "name": "Splitting a population by percentages (two-way table)",
+          "core": "Draw a 2 × 2 table (for example Indian/foreign × boys/girls, or red/black × number) and fill it from the percentages; overlapping groups like married men and married women must be equal in number.",
+          "twist": "2017 used income bands of households with one band given as a count; 2018 balls by colour and number for a probability; 2020 married men and women (counts must match); 2021 nationality and gender; 2022 votes cast and a winning margin.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-032",
+            "2018-csat-039",
+            "2020-csat-055",
+            "2021-csat-009",
+            "2022-csat-064"
+          ]
+        },
+        {
+          "name": "Fixed spending: price rise reduces quantity",
+          "core": "If spending is fixed and the price rises by x%, the quantity falls by x/(100 + x) of the original; equally, buying 10 for the price of 8 means a discount of 2/10 = 20%.",
+          "twist": "2019 asked the discount when 10 handsets cost what 8 did; 2020 asked the original price of rice when a 25% rise buys 6 kg less for ₹1,200; 2025 asked how many km a driver must cut when petrol rises 10%.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-039",
+            "2020-csat-070",
+            "2025-csat-017"
+          ]
+        },
+        {
+          "name": "Cost price from profit, loss and discount",
+          "core": "SP = CP × (1 ± profit%) and SP = MP × (1 − discount%); link the two to find CP. If the same article gives x% profit at one price and x% loss at another, CP is the average of the two prices.",
+          "twist": "2016 combined a 10% cash discount with a 10% gain on a marked price; 2018 used equal profit and loss percentages at ₹40 and ₹20; 2020 asked the cost from a selling price after a 20% loss.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-080",
+            "2018-csat-057",
+            "2020-csat-040"
+          ]
+        },
+        {
+          "name": "Finding the whole from a known percentage",
+          "core": "If a quantity is p% of the whole, the whole = quantity × 100/p; with a defect rate, usable output per day is (100 − d)% of production.",
+          "twist": "2016 used 5% unfit output to find days to fill an order; 2019 asked twice: a runner at 12 km having done 80%, and ₹9,000 being 75% of a price.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-020",
+            "2019-csat-016",
+            "2019-csat-017"
+          ]
+        },
+        {
+          "name": "Marks difference equals a percentage of the higher score",
+          "core": "If A scores d marks more than B and B scores p% less than A, then d = p% of A, so A = 100d/p and B = A − d.",
+          "twist": "Asked almost word for word in 2019 (20 marks more, 5% less) and 2021 (40 marks more, 10% less), with only the numbers changed.",
+          "strength": "same-fact",
+          "questions": [
+            "2019-csat-034",
+            "2021-csat-054"
+          ]
+        },
+        {
+          "name": "Pass marks and marks needed",
+          "core": "Pass mark = pass % × maximum; marks obtained + shortfall = pass mark, so maximum = (obtained + shortfall)/pass %.",
+          "twist": "2016 asked how many more questions are needed to reach 60% from section-wise percentages; 2018 asked the maximum marks from 30 obtained and 30 short at 40%.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-030",
+            "2018-csat-041"
+          ]
+        },
+        {
+          "name": "Income, expenditure and savings",
+          "core": "Savings = income − expenditure; with ratios of incomes and expenses and equal savings, set up two equations. When income and expenses change by different percentages, the change in savings is found from the money amounts, not the percentages.",
+          "twist": "2017 gave incomes 4:3, expenses 3:2 and equal savings of ₹6,000; 2026 gave savings of 10% of salary with salary up 12% and expenses up 10%.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-074",
+            "2026-csat-043"
+          ]
+        },
+        {
+          "name": "Compound interest: instalments and compounding frequency",
+          "core": "Each year the outstanding amount grows by (1 + r); subtract each payment after adding interest. Compounding half-yearly at R% gives more than annual compounding at R%, so the equivalent annual rate S is higher than R.",
+          "twist": "2018 asked the final instalment on a loan at 12.5% after two payments; 2023 compared half-yearly R% with an annual S% giving the same amount.",
+          "strength": "same-concept",
+          "questions": [
+            "2018-csat-069",
+            "2023-csat-044"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Equations, inequalities and maximum–minimum",
+      "summary": "Algebra questions are rarely about solving one equation; UPSC asks what can be concluded, what is always true, or the largest and smallest value under limits.",
+      "concepts": [
+        {
+          "name": "Comparing unknowns from given relations without solving fully",
+          "core": "Subtract or add the given equations so that common terms cancel, then compare what remains; if a relation does not fix the order, show two cases that satisfy it and answer 'cannot be determined'.",
+          "twist": "2017 ranked incomes and test marks from sum statements and compared P and Q built from A and B; 2019 asked who is heaviest and who is lightest from 'twice' relations; 2020 chained p − 2016 = q + 2017 = ...; 2021 compared a pen and a pencil from equal spending; 2022 compared x, y, z from percentage equations; 2024 tested statements about fruit costs; 2026 compared weights from five sum equations.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-014",
+            "2017-csat-030",
+            "2017-csat-040",
+            "2019-csat-079",
+            "2019-csat-080",
+            "2020-csat-009",
+            "2021-csat-053",
+            "2022-csat-060",
+            "2024-csat-050",
+            "2026-csat-008"
+          ]
+        },
+        {
+          "name": "Maximum or minimum of an expression under limits",
+          "core": "For a fixed sum, a product is largest when the parts are as equal as possible; for ranges, the maximum of x − y uses the largest x and smallest y; with negatives allowed, test the ends of the range, since squares and products can flip.",
+          "twist": "2016 asked the largest rectangle area with a perimeter condition; 2018 the range of X² − Y² with negative X; 2019 what is always true for x ≥ 25, y ≤ 40; 2023 the greatest (p + q)(r + s) and the 3-digit number with smallest number/digit-sum ratio; 2025 the ratio of max(x + y) to min(x − y) and max p × q with negatives allowed; 2026 max − min of xy + z.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-050",
+            "2018-csat-023",
+            "2019-csat-037",
+            "2023-csat-010",
+            "2023-csat-026",
+            "2025-csat-026",
+            "2025-csat-076",
+            "2026-csat-029"
+          ]
+        },
+        {
+          "name": "Two unknowns from totals",
+          "core": "Name two unknowns, write one equation for the count and one for the value (bees and flowers, balls and rackets, notes of two kinds) and solve; check the answer against the options.",
+          "twist": "2016 bees and flowers; 2019 balls and rackets bought by two people; 2020 a vessel full vs one-third full; 2021 money of X, Y, Z after transfers; 2022 a bill paid in notes of three kinds (statement form) and notebooks bought by five friends.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-014",
+            "2019-csat-019",
+            "2020-csat-079",
+            "2021-csat-055",
+            "2022-csat-008",
+            "2022-csat-045"
+          ]
+        },
+        {
+          "name": "How fractions and powers behave",
+          "core": "Adding the same positive number to the top and bottom of a proper fraction increases it, and the change is smallest for the fraction closest to 1. Between 0 and 1, x² > x³ and √x > x; t + 1/t is smallest at t = 1.",
+          "twist": "2019 asked what happens to a proper fraction when both parts increase; 2020 which of 2/3, 3/4, 4/5, 5/6 changes least when 5 is added; 2025 statements on x², x³ and √x between 0 and 1; 2026 statements on x + 1/x over a range crossing 1.",
+          "strength": "same-concept",
+          "questions": [
+            "2019-csat-050",
+            "2020-csat-076",
+            "2025-csat-079",
+            "2026-csat-021"
+          ]
+        },
+        {
+          "name": "Correct vs wrong answers (gain per success, loss per failure)",
+          "core": "Let c be correct and w wrong; total attempted = c + w and score = (marks per correct) × c − (penalty) × w; solve the two equations. A toy jumping forward and backward works the same way.",
+          "twist": "2021 had 90 questions at +5/−2 with 387 marks; 2026 had the same marking with a second marking scheme as the second equation, and a toy jumping 5 ft forward and 2 ft back in 31 jumps.",
+          "strength": "same-method",
+          "questions": [
+            "2021-csat-058",
+            "2026-csat-013",
+            "2026-csat-038"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Remainders, unit digits and powers",
+      "summary": "Almost every year has one or two questions where a huge power or product must be reduced by a cycle, a factor count or a remainder rule instead of being calculated.",
+      "concepts": [
+        {
+          "name": "Trailing zeros and the highest power of a prime in a product",
+          "core": "Zeros at the end of a product = number of (2, 5) pairs = the smaller of the powers of 2 and of 5. The power of a prime p in n! is [n/p] + [n/p²] + ...; for a composite base like 35ⁿ take the smaller count of 5s and 7s.",
+          "twist": "2020 used a product of multiples of 5, so 2s were the scarce factor; 2022 asked the power of 3 in 15!; 2024 weighted each factor by an exponent (1²×2⁴×...×25⁵⁰) and asked the last non-zero digit of 30³⁰; 2025 switched the base to 35; 2026 split 75²⁵×25³²×32⁷⁵ into 10ᵐ × 1000 × n.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-007",
+            "2022-csat-074",
+            "2024-csat-009",
+            "2024-csat-017",
+            "2025-csat-035",
+            "2026-csat-019"
+          ]
+        },
+        {
+          "name": "Remainders and divisibility of large powers and power sums",
+          "core": "Find the repeating pattern of remainders for small powers (2ⁿ mod 6 alternates 2, 4; 9ⁿ mod 6 is always 3), or factor out a common base (32⁵ + 2²⁷ = 2²⁵(1 + 4)) to see which numbers divide the expression. Use parity to rule out 2.",
+          "twist": "2023 asked 2¹⁹² ÷ 6 and a number of 99 nines ÷ 13; 2024 moved to 'which numbers divide' 222³³³ + 333²²² and 32⁵ + 2²⁷; 2025 summed a run of powers (9³ + ... + 9¹⁰⁰) ÷ 6 and asked how many distinct remainders 1ⁿ + 2ⁿ leaves on division by 4.",
+          "strength": "same-method",
+          "questions": [
+            "2023-csat-027",
+            "2023-csat-074",
+            "2024-csat-015",
+            "2024-csat-054",
+            "2025-csat-046",
+            "2025-csat-067"
+          ]
+        },
+        {
+          "name": "Unit digit of large powers and products (cyclicity)",
+          "core": "Unit digits of powers repeat in cycles of at most 4 (2: 2,4,8,6; 3: 3,9,7,1; 7: 7,9,3,1; 0, 1, 5, 6 never change), so divide the exponent by 4 and use the remainder (remainder 0 means the 4th term). Any odd product containing 5 ends in 5.",
+          "twist": "2021 disguised it as the remainder of 3²⁰¹⁹ ÷ 10; 2023 used 57242 raised to 9×7×5×3×1; 2024 asked the digit just before the zeros of 30³⁰; 2025 the product of all odd numbers up to 999; 2026 a product of two powers, 6¹²⁹ × 7³⁰⁷.",
+          "strength": "same-method",
+          "questions": [
+            "2021-csat-005",
+            "2023-csat-008",
+            "2024-csat-017",
+            "2025-csat-020",
+            "2026-csat-042"
+          ]
+        },
+        {
+          "name": "Repunits (111...1) and their factors",
+          "core": "111111 = 3 × 7 × 11 × 13 × 37, so 999999 and 111111 are divisible by 7, 11 and 13; 111111 ÷ 7 = 15873. Squares of repunits up to nine 1s are palindromes like 12345678987654321.",
+          "twist": "2021 asked the smallest number that gives all 1s when multiplied by 7; 2023 asked 99 nines ÷ 13 and the digit sum of 111111111²; 2025 reversed it: given N² = 12345678987654321, how many digits has N.",
+          "strength": "same-concept",
+          "questions": [
+            "2021-csat-079",
+            "2023-csat-027",
+            "2023-csat-028",
+            "2025-csat-040"
+          ]
+        },
+        {
+          "name": "Remainder of a product of several numbers",
+          "core": "The remainder of a product equals the product of the remainders, reduced step by step. First factorise the divisor: if the product already contains all its prime factors (4 and 25 for 100, 13 and 97 for 1261), the remainder is 0.",
+          "twist": "2020 and 2023 both divided a five- or six-number product by 100 with different sets (51×27×35×62×75; 85×87×89×91×95×96); 2022 changed the divisor to 1261 = 13 × 97, which the product 91 × 92 × ... × 99 contains.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-056",
+            "2022-csat-058",
+            "2023-csat-007"
+          ]
+        },
+        {
+          "name": "Comparing powers by a common base or exponent",
+          "core": "Rewrite powers to a common base (4¹⁸ = 2³⁶, 8¹² = 2³⁶) or a common exponent before comparing; a negative power of a fraction flips it: (1/a)⁻ⁿ = aⁿ.",
+          "twist": "2020 compared negative powers of fractions (1/2)⁻⁶, (1/3)⁻⁴ and so on; 2022 compared positive powers with different bases (2⁴⁰, 3²¹, 4¹⁸, 8¹²).",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-050",
+            "2022-csat-009"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Factors, multiples, HCF and LCM",
+      "summary": "LCM for things that repeat together and HCF for the largest common measure come back every year, now often with a twist in the wording or a counting step.",
+      "concepts": [
+        {
+          "name": "LCM: when repeating events coincide",
+          "core": "Events that repeat every a, b and c units coincide every LCM(a, b, c) units; to count coincidences in a period, divide the period by the LCM. Read the cycle carefully: 'after a gap of every 2 days' means every 3rd day, and a signal that is green for 25 s and red for 25 s has a 50 s cycle.",
+          "twist": "2016 counted club meetings within 180 days; 2019 hid the cycle in 'a gap of every 2 days'; 2021 converted the LCM (360 days) into a day of the week; 2022 used A = 2B = 3C = ... to find the least total of pens with an extra 'all even' condition; 2023 used traffic signals whose cycle is twice the change time; 2026 counted common landing marks of jumps of 4, 6 and 5 feet.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-013",
+            "2019-csat-035",
+            "2021-csat-075",
+            "2022-csat-047",
+            "2023-csat-050",
+            "2026-csat-010"
+          ]
+        },
+        {
+          "name": "Perfect squares, cubes and powers in a range",
+          "core": "Spot perfect powers: numbers that are both squares and cubes are sixth powers (1, 64, 729); the sum of the first n odd numbers is n²; list squares, cubes or powers of 2 within the range asked.",
+          "twist": "2016 hid n² in 'each student gives as many rupees as there are students' (443 − 2 = 21²); 2017 asked about an age one more than a square and one less than a cube; 2024 asked when savings of 1, 3, 5, ... total a square and a cube; 2026 counted three-digit powers of 2.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-csat-029",
+            "2017-csat-053",
+            "2024-csat-010",
+            "2026-csat-045"
+          ]
+        },
+        {
+          "name": "Counting multiples in a range (inclusion–exclusion)",
+          "core": "Multiples of k up to N = [N/k]. Numbers divisible by both a and b are the multiples of LCM(a, b), not of a × b. 'Not divisible by any' = total − (union found by inclusion–exclusion); a divisor like 9 adds nothing once 3 is counted.",
+          "twist": "2019 asked students whose numbers are divisible by both 4 and 6 (LCM 12); 2020 combined a digit condition (has 4 as a digit) with 'not divisible by 4'; 2025 asked numbers up to 100 not divisible by 2, 3, 5, 7 or 9, where 9 is a redundant trap.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-015",
+            "2020-csat-037",
+            "2025-csat-025"
+          ]
+        },
+        {
+          "name": "LCM with a remainder: k × LCM + r",
+          "core": "A number that leaves the same remainder r on division by a, b and c is k × LCM + r. If the remainders differ but each falls short of its divisor by the same d, the number is k × LCM − d.",
+          "twist": "2020 asked the least four-digit number leaving remainder 2 with 3, 4, 5, 6; 2022 the smallest number above 1000 leaving 3 with 6, 9, 12, 15, 18; 2025 gave different remainders (1, 3, 4, 7 with 3, 5, 6, 9) that all fall short by 2.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-054",
+            "2022-csat-065",
+            "2025-csat-018"
+          ]
+        },
+        {
+          "name": "HCF as the greatest common measure",
+          "core": "The longest length or largest container that measures two quantities exactly is their HCF; convert fractions or decimals to one unit first. The number of possible sizes is the number of divisors of the HCF.",
+          "twist": "2020 asked it twice with fractional lengths (7.5 ft and 3.25 ft sticks; 3½ m and 8¾ m); 2024 turned it into counting how many integer bottle sizes divide both 399 and 532.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-012",
+            "2020-csat-051",
+            "2024-csat-019"
+          ]
+        },
+        {
+          "name": "Divisors from a remainder condition",
+          "core": "If N leaves remainder r when divided by d, then d divides N − r and d must be larger than r. If x divides 7x + 96, then x divides 96. Count the divisors that pass these tests.",
+          "twist": "2023 asked how many x make 7x + 96 divisible by x, and how many numbers leave remainder 31 when dividing 1186 (divisors of 1155 above 31); 2024 used two numbers, 421 and 427, leaving the same remainder 1 (common divisors of 420 and 426 above 1).",
+          "strength": "same-method",
+          "questions": [
+            "2023-csat-025",
+            "2023-csat-045",
+            "2024-csat-018"
+          ]
+        },
+        {
+          "name": "HCF × LCM relations",
+          "core": "For two numbers, HCF × LCM = product of the numbers. For a set with a given LCM and HCF 1, build the members from the prime factors of the LCM.",
+          "twist": "2025 counted sets of three numbers with LCM 1001 (= 7 × 11 × 13) and HCF 1; 2026 said HCF × LCM is the cube of one number, which forces the other to be its square.",
+          "strength": "same-concept",
+          "questions": [
+            "2025-csat-028",
+            "2026-csat-059"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Time, speed, distance and work",
+      "summary": "Relative speed, circular tracks and work rates appear almost every year, usually with an extra step such as a direction change or alternating workers.",
+      "concepts": [
+        {
+          "name": "Work rate from part of the work done",
+          "core": "If a fraction f of the work takes d days, the whole takes d/f days and the daily rate is f/d; add rates when people (or pipes) work together, subtract for an emptying pipe.",
+          "twist": "2016 compared four people each given a different fraction and time; 2016 also split a job after 4 days together; 2020 asked days for 40% together; 2021 increased the work by 50% midway; 2025 combined pipes that fill and empty, and three workers with two quitting.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-060",
+            "2016-csat-076",
+            "2020-csat-071",
+            "2021-csat-080",
+            "2025-csat-045",
+            "2025-csat-059"
+          ]
+        },
+        {
+          "name": "Meetings on a circular track",
+          "core": "Use rounds per hour: in opposite directions they meet (a + b) times per hour, in the same direction (a − b) times per hour; the faster passes the slower once for every extra lap.",
+          "twist": "2016 asked crossings in opposite directions over 1.5 hours; 2018 found a speed ratio from a 30° head start and a meeting at the diametric point; 2022 counted passes in a 3 km race on a 300 m track; 2025 repeated the 2016 setup with a window from 5:20 to 7:00; 2026 had a runner reverse direction and double speed midway.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-075",
+            "2018-csat-040",
+            "2022-csat-015",
+            "2025-csat-037",
+            "2026-csat-037"
+          ]
+        },
+        {
+          "name": "Relative speed in crossing and overtaking",
+          "core": "Same direction: relative speed = difference; opposite: sum. A train crosses a man in (its length)/(relative speed); a chaser catches up after (head start distance)/(speed difference).",
+          "twist": "2017 had an express catching a freight train after a 2-hour start; 2018 a train crossing a standing man; 2021 two walkers approaching with one speeding up each hour; 2025 a tram passing two walkers at different speeds (find its length); 2026 compared crossing times in the same vs opposite direction.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-039",
+            "2018-csat-006",
+            "2021-csat-029",
+            "2025-csat-039",
+            "2026-csat-020"
+          ]
+        },
+        {
+          "name": "Average speed and total time over several legs",
+          "core": "Add the time for each leg (distance ÷ speed); average speed = total distance ÷ total time, which is never the simple average of the speeds.",
+          "twist": "2020 used speeds v, 2v, 3v, 4v over equal distances; 2022 compared a return trip by a longer route at double speed to find a clock error; 2026 compared two riders using the same speeds in a different order, and a train slowed by a half and a quarter at swapped points.",
+          "strength": "same-method",
+          "questions": [
+            "2020-csat-072",
+            "2022-csat-046",
+            "2026-csat-050",
+            "2026-csat-069"
+          ]
+        },
+        {
+          "name": "Workers taking turns",
+          "core": "When workers work one at a time in rotation, find the work done in one full cycle, take as many full cycles as fit, then finish with the remaining partial cycle in the given order.",
+          "twist": "2023 rotated A, B, C on Monday, Tuesday, Wednesday and asked the finishing day; 2024 added a rule that nobody works two hours in a row and asked the minimum total time.",
+          "strength": "same-method",
+          "questions": [
+            "2023-csat-020",
+            "2024-csat-008"
+          ]
+        },
+        {
+          "name": "Men × days is constant",
+          "core": "Total work = number of workers × days (× hours); if days fall from 6k to 5k, workers must rise by 6/5, i.e. 20%.",
+          "twist": "2022 converted men and women into a common unit; 2024 used days of 6k and 5k with k unknown, so only the ratio matters.",
+          "strength": "same-method",
+          "questions": [
+            "2022-csat-057",
+            "2024-csat-007"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ratios, mixtures and partnership",
+      "summary": "Ratio questions keep returning as mixtures, repeated replacement, sharing profit and converting between units of different size.",
+      "concepts": [
+        {
+          "name": "Combining and dividing in ratios",
+          "core": "To join two ratios, make the common term equal (scale 13:10 and 7:5 to the same female count); to divide a sum in fractional ratios, first clear the fractions with the LCM of the denominators.",
+          "twist": "2016 used fractions of a class and basic pay with 65% vs 80% allowances; 2020 divided ₹2,500 in 1/2 : 3/4 : 5/6; 2021 tested statements about which share is largest; 2025 used a continued proportion X:Y = Y:Z with total 37; 2026 equalised female workers across two companies.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-031",
+            "2016-csat-052",
+            "2020-csat-057",
+            "2021-csat-070",
+            "2025-csat-075",
+            "2026-csat-058"
+          ]
+        },
+        {
+          "name": "Mixtures and alligation",
+          "core": "The concentration of a blend is the weighted average of the parts; alligation gives the mixing ratio as (high − mean) : (mean − low). Adding water free of cost raises profit when sold at the cost price of the pure item.",
+          "twist": "2016 compared sugar concentrations and used alligation on average salaries to get the male share; 2017 added 50%-water milk to pure milk; 2022 transferred milk to water and back (each container ends up with equal foreign amount); 2024 asked the water needed for a 20% gain on honey; 2026 mixed two alloys to equal copper and zinc.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-028",
+            "2016-csat-033",
+            "2017-csat-037",
+            "2022-csat-069",
+            "2024-csat-016",
+            "2026-csat-065"
+          ]
+        },
+        {
+          "name": "Repeated removal and replacement: (1 − r/V)ⁿ",
+          "core": "If r out of V is removed and replaced n times, the original substance left is V(1 − r/V)ⁿ; the same factor applies when a fixed fraction leaves a population every year.",
+          "twist": "2017 had one-third of a population migrating every year for 6 years; 2020 replaced 4 L of 20 L twice; 2026 replaced 1 L of 10 L three times and asked the volume of the new chemical.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-012",
+            "2020-csat-068",
+            "2026-csat-079"
+          ]
+        },
+        {
+          "name": "Unit exchange: adults vs children, men vs women",
+          "core": "Turn every unit into one common unit using the given equivalence (18 adults = 30 children; 24 men + 12 women = given work) and then work in that unit only.",
+          "twist": "2018 used lift capacity in adults or children; 2022 converted men and women into work units; 2024 chained weights of boys, girls, men and women.",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-068",
+            "2022-csat-057",
+            "2024-csat-036"
+          ]
+        },
+        {
+          "name": "Sharing profit or earnings in proportion",
+          "core": "Partners share profit in the ratio of capital × time; workers paid together share earnings in the ratio of their work rates.",
+          "twist": "2017 shared earnings by work rates (P = 3Q, P + Q = 4R); 2024 found P's capital from a ₹14,000 difference and unequal months; 2026 gave capital and time both as fractions (1/3 for 1/3, 1/4 for 1/4).",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-054",
+            "2024-csat-025",
+            "2026-csat-078"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Averages and ages",
+      "summary": "Average questions are solved by moving between average and total, and the same few setups (overlapping groups, corrections, age differences) recur.",
+      "concepts": [
+        {
+          "name": "Age problems: the age difference stays constant",
+          "core": "Two people's age difference never changes, so 'when you were born I was ...' fixes the gap directly; write all ages in terms of one unknown at the present time.",
+          "twist": "2019 asked a year of birth from two ratio years and a father's age at marriage; 2020 a teacher and three equal-aged students; 2021 'at the time of your birth I was twice as old as you are now' in statement form; 2024 'n years back I was as old as you are now'.",
+          "strength": "same-method",
+          "questions": [
+            "2019-csat-018",
+            "2019-csat-038",
+            "2020-csat-039",
+            "2021-csat-077",
+            "2024-csat-029"
+          ]
+        },
+        {
+          "name": "Average changes by (change in total) ÷ (number of items)",
+          "core": "New average = old average + change in total / count. A wrong entry corrected changes the total by the difference; a new member keeps the average unchanged only if he equals the average.",
+          "twist": "2016 added a baby that kept a family's average unchanged and raised one income by ₹1,20,000 a year; 2019 corrected 83 to 53 for 100 students; 2020 asked the average of the last ten innings of a batsman; 2026 used two corrections, the first used to find the class size.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-051",
+            "2016-csat-077",
+            "2019-csat-040",
+            "2020-csat-069",
+            "2026-csat-025"
+          ]
+        },
+        {
+          "name": "Overlapping group averages: subtract the totals",
+          "core": "Convert each average to a total; the overlap (the 5th person in 'first 5' and 'last 5') or the shared members (children in both groups) come out by subtracting totals.",
+          "twist": "2017 asked the weight of the 5th of 9 persons and the rainfall on the 5th day; 2019 used children with mother vs children with father; 2022 used two groups sharing B plus a sixth person equal to B.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-028",
+            "2017-csat-068",
+            "2019-csat-055",
+            "2022-csat-080"
+          ]
+        },
+        {
+          "name": "Weighted average of two groups",
+          "core": "Overall average = (n₁a₁ + n₂a₂)/(n₁ + n₂), so the group sizes can be found from how close the overall average sits to each group's average.",
+          "twist": "2016 found the share of males from average salaries; 2020 used English averages to get the boy–girl ratio, then applied it to Hindi.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-033",
+            "2020-csat-018"
+          ]
+        },
+        {
+          "name": "Moving members between groups",
+          "core": "Shifting people between subgroups never changes the average of the whole class. A subgroup's average changes predictably only if every person moved is above (or below) every person who stays.",
+          "twist": "2020 asked about the whole-class average after shifting students between groups (unchanged); 2021 asked whether averages of classes A and B definitely change when four students move, using score ranges.",
+          "strength": "same-concept",
+          "questions": [
+            "2020-csat-059",
+            "2021-csat-037"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Series and number patterns",
+      "summary": "Arithmetic series, consecutive integers and climb-and-slip setups return with new stories each time.",
+      "concepts": [
+        {
+          "name": "Sum of an arithmetic series",
+          "core": "1 + 2 + ... + n = n(n + 1)/2 and 1 + 3 + 5 + ... (n terms) = n²; the mean of an arithmetic run equals its middle term.",
+          "twist": "2016 summed the back-and-forth distances to collect apples; 2017 used the mean of consecutive odd numbers; 2020 found a torn page from a total of 195; 2023 passed a ring 1, 2, 3, ... places around 40 children; 2024 savings of 1, 3, 5, ... and a block sequence 1, 2 1, 3 2 1, ...",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-078",
+            "2017-csat-035",
+            "2020-csat-014",
+            "2023-csat-054",
+            "2024-csat-010",
+            "2024-csat-046"
+          ]
+        },
+        {
+          "name": "Consecutive integers: sum, product and average",
+          "core": "The sum of k consecutive integers is k × middle term; three consecutive integers have sum equal to product only for 1, 2, 3 and −1, 0, 1 (and −3, −2, −1); a set including 0 has product 0.",
+          "twist": "2021 tested whether 5 consecutive integers can sum to 100 and whether three consecutive numbers can have product = sum; 2022 asked how many such triples exist; 2025 asked the minimum average and product of 11 consecutive integers.",
+          "strength": "same-concept",
+          "questions": [
+            "2021-csat-067",
+            "2022-csat-078",
+            "2025-csat-077"
+          ]
+        },
+        {
+          "name": "Climb and slip",
+          "core": "Net gain per attempt = climb − slip, but on the last attempt there is no slip: attempts = (height − climb)/(net gain), rounded up, + 1.",
+          "twist": "2017 had three spiders on pillars with different climbs and slips (find the shortest pillar); 2020 had a frog jumping 30 cm and sliding 15 cm out of a 4.5 m well.",
+          "strength": "same-method",
+          "questions": [
+            "2017-csat-016",
+            "2020-csat-080"
+          ]
+        },
+        {
+          "name": "Gaps versus objects (fence-post counting)",
+          "core": "n objects in a line have n − 1 gaps; the middle of an odd number of steps is the ((n + 1)/2)th.",
+          "twist": "2016 asked the steps of a ladder from 'one step plus 4 more reaches the middle'; 2022 asked the distance across 5 consecutive plants among 101 on 1.01 km.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-053",
+            "2022-csat-026"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geometry and mensuration",
+      "summary": "Mensuration questions recur as Pythagoras in a story, unit conversion of volume and fitting tiles or sheets.",
+      "concepts": [
+        {
+          "name": "Volume, capacity and mass conversions",
+          "core": "1 m³ = 1000 litres = 10⁶ cm³ = 10⁹ mm³; 1 litre of water weighs 1 kg, so 1 cm³ weighs 1 g; 1 hectare = 10,000 m² and 1 metric ton = 1000 kg.",
+          "twist": "2020 asked how many mm³ of water weigh 0.1 g; 2021 how many ml a 1 m cube holds; 2024 put three conversions (litres–m³, ton–kg, hectare–m²) in a statement question.",
+          "strength": "same-fact",
+          "questions": [
+            "2020-csat-078",
+            "2021-csat-068",
+            "2024-csat-030"
+          ]
+        },
+        {
+          "name": "Fitting tiles and cutting sheets",
+          "core": "Check both orientations of a tile against each side of the floor; the number of pieces is limited by area and by whether the sides divide exactly. For mixed tile sizes, write the length as a sum of the tile lengths.",
+          "twist": "2022 asked whether a 20 × 8 sheet can be cut into 4 squares or 10 equal triangles; 2023 the most 140 × 60 cm tiles on a 4 × 2.2 m floor; 2026 the max and min numbers of 3×3, 3×7 and 3×11 tiles to cover 3 × 100.",
+          "strength": "same-concept",
+          "questions": [
+            "2022-csat-059",
+            "2023-csat-067",
+            "2026-csat-068"
+          ]
+        },
+        {
+          "name": "Pythagoras in word problems",
+          "core": "Look for right angles and the common triples (3-4-5, 5-12-13); in 3D, the distance from a corner is √(a² + b² + c²).",
+          "twist": "2016 had a tree broken at 12 m touching the ground 5 m away; 2017 a fly's distance from a corner of two walls and a ceiling; 2018 a rectangle of 3 × 4 squares with diagonal 5 cm.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-057",
+            "2017-csat-075",
+            "2018-csat-060"
+          ]
+        },
+        {
+          "name": "Volume and surface area when reshaping or scaling",
+          "core": "When a shape is reshaped, the area or volume is conserved; when every side is multiplied by k, area scales by k² and volume by k³ (so density changes if mass does not scale the same way).",
+          "twist": "2016 made a closed cube from a 12 × 8 tin sheet and filled a cylinder from a cuboid tank; 2020 compared densities of two cubes when sides double but mass only doubles.",
+          "strength": "same-concept",
+          "questions": [
+            "2016-csat-039",
+            "2016-csat-073",
+            "2020-csat-038"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Primes and parity",
+      "summary": "Statement-style questions test whether a property must hold for every prime, odd or even number, which is settled by remembering that 2 is the only even prime and by trying a counterexample.",
+      "concepts": [
+        {
+          "name": "Prime number properties: 2 is the only even prime",
+          "core": "All primes except 2 are odd, so a sum or difference of primes is odd or even depending on whether 2 is used; p² + k can be prime only if one of them is 2. A number whose digit sum is a multiple of 3 cannot be prime.",
+          "twist": "2020 asked five-digit primes from 1–5 (digit sum 15, so none); 2022 and 2023 asked in statement form whether prime × composite can be odd, whether a quotient or sum can be prime; 2024 the unit digit of a sum of three distinct primes below 10; 2025 primes in arithmetic progression and p² + k prime below 30.",
+          "strength": "same-concept",
+          "questions": [
+            "2020-csat-010",
+            "2022-csat-067",
+            "2023-csat-015",
+            "2024-csat-020",
+            "2025-csat-006",
+            "2025-csat-027"
+          ]
+        },
+        {
+          "name": "Parity and 'must be true' properties of integers",
+          "core": "Odd ± odd = even, even ± odd = odd, and a product is even if any factor is even. For 'must be true' or 'not necessarily true', find one counterexample with small numbers (for two multiples of 5, the sum need not be a multiple of 10).",
+          "twist": "2016 tested sums, products and squares of two multiples of 5; 2020 found n = 9 first and tested which expression is divisible by 4; 2023 had three evens and two odds in unknown positions; 2024 named the odd and even numbers inside squared expressions; 2025 asked how many multiples of 5 lie between two numbers 10 apart.",
+          "strength": "same-method",
+          "questions": [
+            "2016-csat-062",
+            "2020-csat-077",
+            "2023-csat-014",
+            "2024-csat-039",
+            "2025-csat-080"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data interpretation",
+      "summary": "Data questions test reading a chart or table correctly and computing one derived measure, such as growth rate, a pie-chart angle or a rate per ball.",
+      "concepts": [
+        {
+          "name": "Computing one measure from a table or bar chart",
+          "core": "Pick out only the rows needed, compute the measure asked (difference, ratio, runs per ball, weighted score) and compare; subtracting month by month or comparing ratios avoids long sums.",
+          "twist": "2018 read steel imports from bar charts (difference, total value, ratio); 2021 compared strike rates from runs and balls across two innings; 2026 applied weights 0.2, 0.3, 0.5 to find a selection cutoff.",
+          "strength": "same-method",
+          "questions": [
+            "2018-csat-011",
+            "2018-csat-012",
+            "2018-csat-013",
+            "2021-csat-045",
+            "2026-csat-070"
+          ]
+        },
+        {
+          "name": "Natural growth rate = birth rate − death rate",
+          "core": "Population growth rate (ignoring migration) is the gap between the birth-rate and death-rate curves; population can keep rising even when the growth rate is stable or falling.",
+          "twist": "2018 asked it from graphs (growth trend from 1990 to 2010, and whether population or growth rate stabilised); 2020 gave a table of decadal birth and death rates and asked when natural growth was highest.",
+          "strength": "same-concept",
+          "questions": [
+            "2018-csat-063",
+            "2018-csat-064",
+            "2020-csat-052"
+          ]
+        },
+        {
+          "name": "Pie chart: degrees and percentages",
+          "core": "A full pie is 360° = 100%, so 1% = 3.6° and an angle θ is θ/3.6 percent.",
+          "twist": "2021 went from percentages to the angle of a combined sector; 2022 went the other way, from four given angles to the percentage of the fifth item.",
+          "strength": "same-method",
+          "questions": [
+            "2021-csat-074",
+            "2022-csat-070"
+          ]
+        }
+      ]
+    }
+  ]
+}

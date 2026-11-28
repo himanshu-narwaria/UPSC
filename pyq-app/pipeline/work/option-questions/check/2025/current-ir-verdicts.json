@@ -1,0 +1,420 @@
+[
+ {
+  "id": "op-2025-gs-021-I-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-021-I-2",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-021-II-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key and text correct (ECB: Bulgaria joined the euro area 1 January 2026; EU countries list: Romania, Hungary and Poland are EU members without euro-area membership). The fourth fact said its source page was not read; page 2 of the EU list was opened on 28 November 2026 and confirms it, so the basis is replaced.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Bulgaria adopted the euro on 1 January 2026; the lev was converted at BGN 1.95583 = EUR 1.",
+     "basis": "European Central Bank, Bulgaria changeover page, https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html"
+    },
+    {
+     "claim": "Bulgaria has been an EU member since 2007 and a euro-area member since 2026; Hungary is an EU member outside the euro area.",
+     "basis": "European Union, EU countries, https://european-union.europa.eu/principles-countries-history/eu-countries_en"
+    },
+    {
+     "claim": "Bulgaria joined NATO on 29 March 2004.",
+     "basis": "NATO, NATO member countries, https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    },
+    {
+     "claim": "Romania (EU member since 2007) and Poland (since 2004) are not euro-area members.",
+     "basis": "European Union, EU countries, page 2 of the list, https://european-union.europa.eu/principles-countries-history/eu-countries_en?page=1 (checked 28 November 2026)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-021-III-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-021-IV-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-021-V-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-021-VI-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key correct (NATO page: Athens-Skopje name agreement, accession 27 March 2020). The 'Prespa Agreement' fact rested on 'standard knowledge' and an unopened un.org page; replaced with the EU External Action Service release of 17 June 2018 on the agreement signed at Prespa Lake.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Allies welcomed in July 2018 the agreement between Athens and Skopje on the name issue; the country, earlier called the former Yugoslav Republic of Macedonia, is now the Republic of North Macedonia and joined NATO on 27 March 2020.",
+     "basis": "NATO, Relations with the Republic of North Macedonia, https://www.nato.int/cps/en/natohq/topics_48830.htm"
+    },
+    {
+     "claim": "The agreement resolving the name issue was signed by the two Foreign Ministers at Prespa Lake on 17 June 2018 (hence 'Prespa Agreement').",
+     "basis": "EU External Action Service, 'Diplomacy and dialogue achieve win-win solution for Skopje and Athens, as historic agreement on name issue is signed', 17 June 2018, https://www.eeas.europa.eu/node/46651_en"
+    },
+    {
+     "claim": "Bulgaria (2004) and Albania (2009) are NATO members.",
+     "basis": "NATO, NATO member countries, https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-062-a-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-062-b-1",
+  "blindAnswer": "b",
+  "verdict": "reject",
+  "web": true,
+  "problems": "Drift from the item. The item is the wrong option 'India to Central Asia via China'; the question tests membership of the Ashgabat Agreement, which has nothing to do with China, so studying the item does not help. The opening sentence ('India's routes to Central Asia run through Iran and not through China') is a sweeping claim with no source. India's accession date (February 2018) was also not confirmed on an official page I could open (the MEA release body does not load; PIB/PMIndia confirm only the 2016 Cabinet approval).",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-062-c-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-062-d-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-062-d-2",
+  "blindAnswer": "c",
+  "verdict": "reject",
+  "web": true,
+  "problems": "Drift from the item. The item is 'India to Europe through Azerbaijan'; the question is about a different corridor (IMEC, through the Arabian Peninsula), and Azerbaijan appears only as a token in the false statement 3. Statements 1 and 2 are pure IMEC facts that a student who studied the item would not be helped with. The item is already covered on its own subject by op-2025-gs-062-d-1. (The IMEC facts themselves check out against the MoU text and the MEA G20 brief.)",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-092-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-092-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-092-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-092-4-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-092-4-2",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-093-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-093-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-093-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-093-4-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-095-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-095-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key correct (the Elysee signatory list has China and India but neither the US nor the UK). The co-chair fact cited only the UPSC key; replaced with the PM India release.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "The signatories listed for the statement include China, India, France, Germany, Japan, Canada, Australia and Brazil, the African Union Commission and the European Union; the United States and the United Kingdom are not on the list.",
+     "basis": "Elysee, Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet (11 February 2025), https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet"
+    },
+    {
+     "claim": "Prime Minister Narendra Modi co-chaired the AI Action Summit with President Emmanuel Macron in Paris on 11 February 2025.",
+     "basis": "PM India, 'PM co-chairs AI Action Summit in Paris', 11 February 2025, https://www.pmindia.gov.in/en/news_updates/pm-co-chairs-ai-action-summit-in-paris/"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-096-I-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-096-II-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-096-III-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key and core facts correct (Turkmenistan MFA: resolution 78/266 of 21 March 2024, 86 co-sponsors; resolution 50/80 of 12 December 1995). The explanation called the Ashgabat forum of 12 December 2025 the Year's 'closing forum', which no source says; reworded to what the MFA page states.",
+  "fixed": {
+   "explanation": "The country is **Turkmenistan**. It initiated General Assembly resolution 78/266 of 21 March 2024, which proclaimed 2025 the International Year of Peace and Trust and was co-sponsored by 86 states.\n\nThe year was chosen with a purpose: Turkmenistan's status of permanent neutrality was recognised by General Assembly resolution 50/80 of 12 December 1995, so 2025 marked its 30th anniversary. An International Forum dedicated to the Year and to that anniversary was held in Ashgabat on 12 December 2025.\n\nKazakhstan, Uzbekistan and Kyrgyzstan are Central Asian republics too, but none of them has a UN-recognised status of permanent neutrality.\n\nRelated fact: 2021 was also observed as an International Year of Peace and Trust.\n\n*Made from pair III of UPSC 2025 GS Q96.*"
+  }
+ },
+ {
+  "id": "op-2025-gs-096-III-2",
+  "blindAnswer": "d",
+  "verdict": "reject",
+  "web": true,
+  "problems": "Item is a true statement (Peace and Trust = 2025), and statement 1 restates exactly that fact, which the spec forbids for true items. The other three statements are about other international years, a slide to a neighbouring topic. The shape (international years matched to calendar years, answer 'all') also closely mirrors the source question UPSC 2025 Q96 itself.",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-096-IV-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-097-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-097-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-097-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {}
+ },
+ {
+  "id": "op-2025-gs-099-1-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key correct. Sources were Wikipedia only; replaced with PIB, All India Radio and DD News (Prasar Bharati). The explanation's '23 countries' is not consistent across official reports (PIB: 23; AIR at the opening: 20; KKFI pre-event: 24), so it is now attributed to the Sports Ministry and backed with named teams from outside South Asia. Statement 3 is false on any of these counts.",
+  "fixed": {
+   "explanation": "The first Kho Kho World Cup was India's attempt to take an indigenous tag sport to a world audience.\n\n- **1 is correct.** It opened on 13 January 2025 at the Indira Gandhi Indoor Stadium, New Delhi, and both finals were played there on 19 January.\n- **2 is not correct.** It was organised by the Kho Kho Federation of India in partnership with the International Kho Kho Federation. Kho kho is not an Olympic sport, and the International Olympic Committee had no role.\n- **3 is not correct.** According to the Sports Ministry, 23 countries took part, among them Brazil, Peru, South Korea, Iran and Malaysia. There were 20 men's and 19 women's teams.\n\nSo only one statement is correct. India won both titles, beating Nepal in both finals.\n\n*Made from statement I of UPSC 2025 GS Q99.*",
+   "facts": [
+    {
+     "claim": "The Indian men's and women's teams won the inaugural Kho Kho World Cup titles at the Indira Gandhi Indoor Stadium on 19 January 2025, both defeating Nepal; 23 countries took part.",
+     "basis": "PIB (Ministry of Youth Affairs and Sports), 'Union Minister Dr. Mansukh Mandaviya Felicitates Winning Teams of Kho Kho World Cup 2025', 22 January 2025, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2095056"
+    },
+    {
+     "claim": "The first edition was inaugurated on 13 January 2025 at the Indira Gandhi Indoor Stadium, New Delhi.",
+     "basis": "All India Radio News, '1st edition of Kho Kho World Cup begins in Delhi', 13 January 2025, https://newsonair.gov.in/1st-edition-of-kho-kho-world-cup-begins-in-delhi/"
+    },
+    {
+     "claim": "The Kho Kho Federation of India, in partnership with the International Kho Kho Federation, announced and organised the World Cup; KKFI aims at Olympic inclusion in future (kho kho is not now an Olympic sport).",
+     "basis": "DD News, 'India to host first-ever Kho Kho World Cup in 2025', 2 October 2024, https://ddnews.gov.in/en/india-to-host-first-ever-kho-kho-world-cup-in-2025/"
+    },
+    {
+     "claim": "20 men's and 19 women's teams; India's group and early opponents included Nepal, Brazil, Peru, Bhutan (men) and South Korea, Iran, Malaysia (women).",
+     "basis": "DD News, 'India gears up for Kho Kho World Cup 2025 in New Delhi', https://ddnews.gov.in/en/india-gears-up-for-kho-kho-world-cup-2025-in-new-delhi/"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-099-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key correct (men 54-36, women 78-40, both against Nepal). Sources were Wikipedia only; replaced with DD News (Prasar Bharati) for the scores and PIB for the finals.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Women's final: India beat Nepal 78-40; men's final: India beat Nepal 54-36 (Indira Gandhi Indoor Stadium, 19 January 2025).",
+     "basis": "DD News, 'Kho Kho World Cup: India clinches historic double victory in men's and women's titles; PM Modi congratulates teams', https://ddnews.gov.in/en/kho-kho-world-cup-india-clinches-historic-double-victory-in-mens-and-womens-titles-pm-modi-congratulates-teams/"
+    },
+    {
+     "claim": "The Indian men's and women's teams won the inaugural titles on 19 January 2025; both defeated Nepal in their finals.",
+     "basis": "PIB (Ministry of Youth Affairs and Sports), 22 January 2025, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2095056"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-100-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key correct (FIDE: Gukesh beat Ding Liren 7.5-6.5 in game 14, Singapore, 12 December 2024). Sources were Wikipedia and memory; replaced with FIDE pages. Two explanation details not on the official pages opened (start date 25 November; Toronto as the Candidates venue) are removed.",
+  "fixed": {
+   "explanation": "Gukesh defeated the defending champion, **Ding Liren** of China, by 7½–6½ in the World Chess Championship match played in Singapore, which ended on 12 December 2024. He won the fourteenth and last game, and became champion at the age of 18.\n\nWhy the others are wrong:\n\n- **Ian Nepomniachtchi** lost the 2023 title match to Ding Liren; he did not play Gukesh for the title.\n- **Magnus Carlsen** gave up the world title without defending it, which is how Ding became champion in 2023.\n- **Fabiano Caruana** was among Gukesh's rivals in the 2024 Candidates Tournament, which Gukesh won to earn the right to challenge.\n\n*Made from statement I of UPSC 2025 GS Q100.*",
+   "facts": [
+    {
+     "claim": "Gukesh D beat Ding Liren 7.5-6.5, winning game 14 on 12 December 2024 in Singapore; at 18 he became the 18th and youngest World Champion; the 2023 match was Ding Liren v Ian Nepomniachtchi, won by Ding in rapid tie-breaks.",
+     "basis": "FIDE, 'FIDE World Championship Game 14: Gukesh D claims title', 12 December 2024, https://www.fide.com/fide-world-championship-game-14-gukesh-d-claims-title/"
+    },
+    {
+     "claim": "Gukesh won the 2024 Candidates Tournament ahead of Nakamura, Nepomniachtchi and Caruana to become the challenger to Ding Liren.",
+     "basis": "FIDE, 'Gukesh D and Tan Zhongyi are World Championship Challengers', 22 April 2024, https://www.fide.com/gukesh-d-and-tan-zhongyi-are-world-championship-challengers/"
+    },
+    {
+     "claim": "Magnus Carlsen announced he would not defend his title and formally withdrew, after which Ding Liren was invited to the 2023 match.",
+     "basis": "FIDE, 'Ding Liren gets official invitation to take part in FIDE World Championship match 2023', https://fide.com/news/2073 ; FIDE Open Chess Museum, Magnus Carlsen, https://museum.fide.com/champions/magnus-carlsen"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-100-1-2",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key correct (FIDE: India won both Open and Women's sections; closing ceremony in Budapest). Sources were Wikipedia; replaced with FIDE and PM India. The explanation's 'its first Olympiad titles' is unsafe (India shared gold at FIDE's 2020 Online Olympiad) and the exact dates were not on the official pages, so both are reworded.",
+  "fixed": {
+   "explanation": "The Chess Olympiad and the World Chess Championship are different events, and UPSC's false statement mixed them up.\n\n- **Statement I is not correct.** The Olympiad is a **team** event in which countries field national teams in an Open and a Women's section. It has no 'final' between two players and does not decide the world champion. That title is decided by a separate World Championship match.\n- **Statement II is correct.** At the 45th Olympiad in Budapest in September 2024, India won gold in both the Open and the Women's sections, a historic double. Gukesh played on the top board of the Open team and won the individual gold on that board.\n\nRelated fact: the 44th Olympiad was held at Chennai (Mamallapuram) in 2022.\n\n*Made from statement I of UPSC 2025 GS Q100.*",
+   "facts": [
+    {
+     "claim": "India won both the Open and the Women's competitions of the 45th Chess Olympiad; Gukesh won individual gold on the top board; the Open team led throughout.",
+     "basis": "FIDE, 'India triumphs at 45th Chess Olympiad, winning both Open and Women's competitions', https://www.fide.com/india-triumphs-at-45th-chess-olympiad-winning-both-open-and-womens-competitions/"
+    },
+    {
+     "claim": "The 45th Chess Olympiad was held in Budapest (closing ceremony at the BOK Sports and Conference Centre, September 2024).",
+     "basis": "FIDE, 'Triumphant moments: Celebrating the winners of 45th Chess Olympiad', 23 September 2024, https://www.fide.com/triumphant-moments-celebrating-the-winners-of-45th-chess-olympiad/"
+    },
+    {
+     "claim": "India won gold in both the open and women's categories (22 September 2024).",
+     "basis": "PM India, 'PM lauds Indian contingent on winning Gold in both open and women's category at 45th Chess Olympiad', https://www.pmindia.gov.in/en/news_updates/pm-lauds-indian-contingent-on-winning-gold-in-both-open-and-womens-category-at-45th-chess-olympiad/"
+    },
+    {
+     "claim": "The Chess Olympiad is a team competition of national teams; the 44th Olympiad (2022) was held in India for the first time.",
+     "basis": "UPSC 2023 GS Q96 (44th Chess Olympiad, 2022) and its study note; standard knowledge"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-100-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key correct (FIDE: Mishra broke Sergey Karjakin's 2002 record, final norm 30 June 2021 in Budapest at 12y 4m 25d). Sources were Wikipedia and memory; replaced with FIDE and AICF. The distractor lines (Carlsen 'at 13', Gukesh 'missed it by days') were unsourced; reworded to what the official pages support: Karjakin's record stood for 19 years, and Gukesh became the second-youngest GM behind Karjakin in 2019.",
+  "fixed": {
+   "explanation": "He broke the record of **Sergey Karjakin**, who had become a Grandmaster in 2002 at the age of 12 years and 7 months. Mishra earned his final Grandmaster norm at a tournament in Budapest on 30 June 2021, aged 12 years, 4 months and 25 days.\n\nWhy the others are wrong:\n\n- Karjakin's record stood for 19 years, so none of the other three ever held it.\n- **Magnus Carlsen** was a famous prodigy, but he became a Grandmaster after Karjakin had set the mark.\n- **Gukesh Dommaraju** came closest: in January 2019 he became the second-youngest Grandmaster in history at the time, behind Karjakin. **R. Praggnanandhaa**, too, became a Grandmaster without beating the record.\n\nRelated fact: the Grandmaster title is awarded by FIDE, the International Chess Federation.\n\n*Made from statement II of UPSC 2025 GS Q100.*",
+   "facts": [
+    {
+     "claim": "Abhimanyu Mishra became the youngest Grandmaster in history at 12 years, 4 months and 25 days, earning his final norm on 30 June 2021 at the Vezerkepzo GM Mix in Budapest, breaking the 19-year-old record set by Sergey Karjakin in 2002 (12 years and 7 months).",
+     "basis": "FIDE, 'Abhimanyu Mishra is the youngest Grandmaster in history', 30 June 2021, https://www.fide.com/abhimanyu-mishra-is-the-youngest-grandmaster-in-history/"
+    },
+    {
+     "claim": "Gukesh D made his final GM norm at the 17th Delhi International tournament (January 2019) to become the second youngest grandmaster in chess history, behind Sergey Karjakin.",
+     "basis": "All India Chess Federation, 'Gukesh becomes World's Second Youngest Grandmaster', https://aicf.in/gukesh-becomes-worlds-second-youngest-grandmaster/"
+    },
+    {
+     "claim": "Carlsen's Grandmaster title (2004) came after Karjakin's 2002 record, which stood until Mishra in 2021; Praggnanandhaa (GM 2018) did not break it.",
+     "basis": "Follows from the FIDE page above (record held by Karjakin from 2002 to 2021); Carlsen and Praggnanandhaa GM years are standard chess knowledge"
+    }
+   ]
+  }
+ }
+]

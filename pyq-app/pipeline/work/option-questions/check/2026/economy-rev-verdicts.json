@@ -1,0 +1,170 @@
+[
+ {
+  "id": "op-2026-gs-029-2-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key agrees. The Rajya Sabha link in facts (rsdebate.nic.in bitstream) no longer opens the reply: it redirects to the generic sansad.in debates search page. The reply itself was found in the Rajya Sabha question database and read first-hand (Unstarred Q 2283, 20 March 2025: NEHHDC under the Ministry of DoNER has obtained Oeko-Tex certification for eri silk from Germany); link replaced. The line that certificates are 'issued by the independent testing institutes of the OEKO-TEX Association' is not stated on the cited OEKO-TEX page (the site now speaks of accredited certification bodies), and 'central public sector enterprise' is not in the reply; both reworded to what the sources say.",
+  "fixed": {
+   "explanation": "OEKO-TEX is an international system of independent textile testing and certification, not an Indian government standard.\n\n- **1 is correct.** STANDARD 100 certifies that a textile article has been tested for harmful substances. This is what helps Eri silk enter markets that demand chemical-safe fabrics.\n- **2 is correct.** NEHHDC, a corporation under the Ministry of Development of North Eastern Region, has obtained the certification for Eri silk from Germany, as the Ministry told the Rajya Sabha on 20 March 2025.\n\nThe label comes from OEKO-TEX, an international textile-testing association active since 1992; it is not a Bureau of Indian Standards mark.\n\n*Made from statement 2 of UPSC 2026 GS Q29.*",
+   "facts": [
+    {
+     "claim": "STANDARD 100 by OEKO-TEX is a label for textiles tested for harmful substances; OEKO-TEX has been working since 1992.",
+     "basis": "OEKO-TEX official site, https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100 and https://www.oeko-tex.com/en/about-us"
+    },
+    {
+     "claim": "NEHHDC, under the Ministry of DoNER, has obtained Oeko-Tex certification for eri silk from Germany; Oeko-Tex tests textiles for harmful substances (Rajya Sabha Unstarred Question No. 2283, answered 20 March 2025).",
+     "basis": "Rajya Sabha, Ministry of Development of North Eastern Region, reply to Unstarred Q. 2283, 20 March 2025, https://sansad.in/getFile/annex/267/AU2283_Tw1ZXA.pdf?source=pqars"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-083-b-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key agrees. The PIB release of 29 February 2024 (PRID 2010132) was downloaded and read first-hand: it lists the Tata Electronics-PSMC fab at Dholera (50,000 WSPM), the 'Semiconductor ATMP unit in Assam' by TSAT at Morigaon, and the CG Power ATMP unit at Sanand. Both statements stand. The release does not say 'the North-East's first semiconductor unit', so that phrase is dropped from the explanation; the basis note about a refused fetch is replaced.",
+  "fixed": {
+   "explanation": "The India Semiconductor Mission has approved both fabs, which make chips on wafers, and ATMP (OSAT) units, which assemble, test and package chips made elsewhere.\n\n- **1 is correct.** Tata Semiconductor Assembly and Test is setting up an assembly and test (ATMP) unit at Morigaon, Assam. It is not a wafer fab.\n- **2 is correct.** The Cabinet approved three units on 29 February 2024: the TSAT unit in Assam, the Tata Electronics fab at Dholera, Gujarat, with PSMC of Taiwan (50,000 wafer starts a month), and the CG Power ATMP unit at Sanand, Gujarat.\n\nThe two Tata projects are easily confused: the fab is in Gujarat, the assembly and test unit in Assam.\n\n*Made from option (b) of UPSC 2026 GS Q83.*",
+   "facts": [
+    {
+     "claim": "On 29 February 2024 the Union Cabinet approved three semiconductor units under the India Semiconductor Mission: the Tata Electronics fab with PSMC (Taiwan) at Dholera, Gujarat (50,000 wafer starts per month); the Tata Semiconductor Assembly and Test (TSAT) ATMP unit at Morigaon, Assam; and the CG Power ATMP unit at Sanand, Gujarat.",
+     "basis": "PIB, Cabinet, 29 February 2024, 'Cabinet approves three more semiconductor units' (read first-hand, November 2026), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010132"
+    },
+    {
+     "claim": "An ATMP/OSAT unit assembles, tests, marks and packages chips; it does not fabricate chips on wafers, which is done in a fab.",
+     "basis": "Same PIB release (TSAT listed as 'Semiconductor ATMP unit in Assam', the Dholera project as 'Semiconductor Fab'), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010132"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-083-c-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key agrees; all four pairs checked against the Cabinet releases (HCL-Foxconn near Jewar, Uttar Pradesh; CDIL at Mohali, Punjab; 3D Glass Solutions at Bhubaneswar, Odisha; ASIP in Andhra Pradesh). The All India Radio page cited for HCL-Foxconn does not mention display driver chips, which the explanation states; the PIB Cabinet release of 14 May 2025 does, so it is added to facts. Question and explanation unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "The Cabinet approved the HCL-Foxconn joint venture semiconductor unit near Jewar airport (YEIDA), Uttar Pradesh, on 14 May 2025 as the sixth unit under the India Semiconductor Mission; it will make display driver chips.",
+     "basis": "PIB, Cabinet, 14 May 2025, 'Cabinet approves semiconductor unit in Uttar Pradesh', https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128604; also All India Radio News, https://www.newsonair.gov.in/cabinet-approves-6th-semiconductor-unit-to-be-set-up-near-jewar-airport-in-up"
+    },
+    {
+     "claim": "SiCSem and 3D Glass will be set up in Odisha (Info Valley, Bhubaneswar); CDIL is expanding its plant at Mohali, Punjab; ASIP will be set up in Andhra Pradesh with APACT of South Korea; total approved ISM projects reached 10 in 6 States (12 August 2025).",
+     "basis": "Cabinet decision of 12 August 2025, PIB release mirrored at https://www.pmindia.gov.in/en/news_updates/cabinet-approves-semiconductor-manufacturing-units-in-odisha-punjab-and-andhra-pradesh-with-an-outlay-of-rs-4600-crore"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-089-c-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-090-a-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key agrees; both statements match the RBI e-rupee FAQ (updated 1 October 2026, Q10 and Q12). The explanation gives 1 December 2022 for the retail pilot, but the cited FAQ only says 'December 2022'; the RBI press release of 29 November 2022, which gives the day, is added to facts. Question and explanation unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "No minimum balance is required to open or maintain an e₹ wallet; e₹ is available in the same denominations as physical currency; retail e₹ is live in pilot from December 2022.",
+     "basis": "RBI, Digital Rupee (e₹) FAQs, updated 1 October 2026 (re-read November 2026), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=169"
+    },
+    {
+     "claim": "The first pilot for the retail Digital Rupee (e₹-R) was launched on 1 December 2022.",
+     "basis": "RBI press release, 29 November 2022, https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54773"
+    },
+    {
+     "claim": "The first wholesale e₹ pilot (e₹-W) commenced on 1 November 2022 for settlement of secondary market transactions in government securities.",
+     "basis": "RBI press release, 31 October 2022, https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54616"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-090-d-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-091-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-091-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-092-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-093-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-095-4-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-098-4-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key agrees; all four statements checked (sub-committee of the Central Board formed 15 October 2010, report 19 January 2011; collateral-free definition and coverage of banks, co-operative banks and NBFCs in the 2022 Master Direction). The creation of the NBFC-MFI category in December 2011 was sourced to the January 2011 report, which cannot show it; the RBI circular of 2 December 2011 is added to facts. Question and explanation unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Microfinance loan: collateral-free loan to a household with annual household income up to ₹3,00,000; loan repayment obligations capped at 50% of monthly household income; directions apply to commercial banks (incl. SFBs, LABs, RRBs), co-operative banks and NBFCs.",
+     "basis": "RBI Master Direction, Regulatory Framework for Microfinance Loans, 14 March 2022, https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12256&Mode=0; FAQs https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=147"
+    },
+    {
+     "claim": "The RBI's Board of Directors formed a Sub-Committee of the Board under Y.H. Malegam on 15 October 2010 to study issues and concerns in the microfinance sector; it reported in January 2011.",
+     "basis": "RBI, Report of the Sub-Committee of the Central Board of Directors of RBI to Study Issues and Concerns in the MFI Sector (January 2011), https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=608"
+    },
+    {
+     "claim": "Accepting the broad framework recommended by the Malegam sub-committee, the RBI created a separate category of NBFCs, NBFC-MFIs, on 2 December 2011.",
+     "basis": "RBI circular DNBS.CC.PD.No.250/03.10.01/2011-12, 'Introduction of New Category of NBFCs - NBFC-MFIs - Directions', 2 December 2011, https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=6857&Mode=0"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-099-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-099-4-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ }
+]

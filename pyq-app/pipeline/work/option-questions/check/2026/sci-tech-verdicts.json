@@ -1,0 +1,457 @@
+[
+ {
+  "id": "op-2026-gs-041-1-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Cited FDA page (what-gene-therapy) returns 404. Claim is true; source replaced with the ASGCT glossary (ex vivo = cells harvested, modified in the lab and returned; in vivo = vector given to the patient).",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Somatic gene therapy/editing affects only the treated individual; germline editing (eggs, sperm, embryos) produces heritable changes.",
+     "basis": "NHGRI, 'What is genome editing?', https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing"
+    },
+    {
+     "claim": "In the 1990 ADA-deficiency therapy, lymphocytes were taken from the patient, given a functional ADA cDNA through a retroviral vector in culture, and returned (ex vivo approach).",
+     "basis": "NCERT Biology Class XII, chapter 'Biotechnology and its Applications', section on gene therapy (ADA deficiency, 1990)"
+    },
+    {
+     "claim": "In vivo gene therapy delivers the vector directly into the body; ex vivo modifies cells outside the body.",
+     "basis": "ASGCT Patient Education, Glossary of terms (Ex Vivo Gene Therapy; In Vivo Gene Therapy; Somatic Gene Therapy; Germline Therapy), https://patienteducation.asgct.org/understanding-cell-gene-therapy/glossary-of-terms"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-041-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Cited FDA page returns 404. Claim (lentiviral/retroviral vectors integrate) is true; source replaced with MedlinePlus and ASGCT.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "mRNA COVID-19 vaccines deliver mRNA inside lipid nanoparticles; the mRNA does not enter the nucleus or alter DNA and is broken down by the cell.",
+     "basis": "NHGRI fact sheet 'Understanding COVID-19 mRNA Vaccines', https://www.genome.gov/about-genomics/fact-sheets/Understanding-COVID-19-mRNA-Vaccines"
+    },
+    {
+     "claim": "Lentiviruses belong to the retroviruses; retroviral/lentiviral vectors integrate their genetic cargo into the host cell genome.",
+     "basis": "MedlinePlus (US NLM), How does gene therapy work? (retroviruses integrate their genetic material into a chromosome), https://medlineplus.gov/genetics/understanding/therapy/procedures/; ASGCT glossary (engineered lentiviruses insert new DNA into the target cell genome), https://patienteducation.asgct.org/understanding-cell-gene-therapy/glossary-of-terms; NCERT Biology Class XII, Biotechnology and its Applications (retroviral vector)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-041-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-042-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-042-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-042-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-043-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-043-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-043-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-044-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified NTSB: ULB transmits an acoustic signal at 37.5 kHz (above 20 kHz, i.e. ultrasonic)."
+ },
+ {
+  "id": "op-2026-gs-044-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "ATSB URL (atsb.gov.au/node/2244) could not be opened. Orange-for-recovery claim is true; source replaced with SKYbrary. AAIB (set up 30 July 2012, attached office of MoCA) confirmed via civilaviation.gov.in / aaib.gov.in.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Flight recorders are painted orange to help their recovery after an accident.",
+     "basis": "SKYbrary (EUROCONTROL aviation safety knowledge base), Flight Data Recorder: recorders required to be painted bright orange (or bright yellow) to make them easier to locate at a crash site, https://skybrary.aero/articles/flight-data-recorder-fdr"
+    },
+    {
+     "claim": "Older recorders used magnetic tape as the storage medium; newer digital units use memory chips (solid state).",
+     "basis": "US NTSB, 'Cockpit Voice Recorders (CVR) and Flight Data Recorders (FDR)', https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+    },
+    {
+     "claim": "The AAIB was set up in the Ministry of Civil Aviation on 30 July 2012 and investigates aircraft accidents and serious incidents; it is an attached office of the Ministry.",
+     "basis": "AAIB, About us, https://aaib.gov.in/aboutaaib.html; Ministry of Civil Aviation, https://civilaviation.gov.in/node/4095"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-044-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified NTSB: recorders installed in the most crash-survivable part, usually the tail."
+ },
+ {
+  "id": "op-2026-gs-045-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified IRENA 2020 guide Fig. 1.2 (grey; blue = with CCS; turquoise = pyrolysis with solid carbon). Nuclear electrolysis is pink, not blue."
+ },
+ {
+  "id": "op-2026-gs-045-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Standard was sourced from AIR News and Vikaspedia rather than the official release. Claims verified against PIB PRID 1950421 (MNRE; 2 kg CO2e/kg H2 well-to-gate, 12-month average; electrolysis and biomass routes; BEE accreditation); basis replaced.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "MNRE notified the Green Hydrogen Standard for India in August 2023: well-to-gate emissions not more than 2 kg CO2e/kg H2 (12-month average); covers electrolysis-based and biomass-based production; BEE is nodal authority for accreditation of verification agencies.",
+     "basis": "PIB, MNRE, 'India announces definition of Green Hydrogen' (Aug 2023), https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1950421"
+    },
+    {
+     "claim": "Green hydrogen: not more than 2 kg CO2 equivalent per kg of hydrogen; biomass conversion also allowed within the same limit.",
+     "basis": "PIB backgrounder on green hydrogen (November 2025), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251112690301.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-045-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified PMO/MNRE Cabinet release (4 Jan 2023) and PIB backgrounder."
+ },
+ {
+  "id": "op-2026-gs-046-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified: ISRO IN-SPACe page (Bopal, Ahmedabad); Indian Space Policy 2023 text on NSIL and ISRO roles."
+ },
+ {
+  "id": "op-2026-gs-046-2-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Dhanush / semi-cryogenic facts rested on Business Standard and Deccan Herald. Verified against All India Radio News (public broadcaster) and IIT Madras Shaastra; Vikram-S first-private-rocket claim verified on PIB PRID 1877015. Basis strengthened; content unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Agnibaan SOrTeD launched on 30 May 2024 from Agnikul's private launchpad (Dhanush/ALP-01) at Sriharikota, powered by the single-piece 3D-printed semi-cryogenic Agnilet engine; it was India's second privately built rocket after Vikram-S.",
+     "basis": "All India Radio News (Prasar Bharati), 30 May 2024: Agnibaan SOrTeD is India's first semi-cryogenic engine-powered rocket launch, launched from 'Dhanush', India's first privately developed launchpad, at Sriharikota, https://www.newsonair.gov.in/indias-iit-madras-startup-agnikul-cosmos-makes-history-with-the-worlds-first-3d-printed-engine-rocket-launch; IIT Madras Shaastra, https://shaastramag.iitm.ac.in/news-brief/space-start-takes-history"
+    },
+    {
+     "claim": "Agnilet burns liquid oxygen with kerosene-type fuel (ATF).",
+     "basis": "IIT Madras Shaastra, https://shaastramag.iitm.ac.in/news-brief/space-start-takes-history; IEEE Spectrum, https://spectrum.ieee.org/3d-printed-rockets-india-agnikul"
+    },
+    {
+     "claim": "Vikram-S (Mission Prarambh, 18 November 2022) was the first rocket built by an Indian private company to be launched.",
+     "basis": "PIB, Department of Space, 18 Nov 2022, https://pib.gov.in/PressReleasePage.aspx?PRID=1877015; ISRO, https://www.isro.gov.in/mission_prarambh.html"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-046-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified: PIB PRID 1877015 and ISRO Mission Prarambh page (Vikram-S, 18 Nov 2022, about 89.5 km, three payloads); AIR News confirms the Agnibaan firsts used in (b)/(c)."
+ },
+ {
+  "id": "op-2026-gs-046-3-2",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "notes": "GSLV-D5 (5 Jan 2014), C25/CE-20 and Vikas propellants are standard ISRO facts."
+ },
+ {
+  "id": "op-2026-gs-047-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-047-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-047-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-048-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-048-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified PIB PRID 2091577 (10,000 genomes, FeED protocols, IBDC) and managed-access model; PM remarks cite more than 20 institutions."
+ },
+ {
+  "id": "op-2026-gs-048-3-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "IBDC site (ibdc.dbtindia.gov.in) could not be opened and ThePrint is a news source. Location and role confirmed on PIB PRID 1874984 and 2091577; basis replaced.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "IBDC, India's first national repository for life-science data, supported by DBT, is located at Faridabad, Haryana (Regional Centre for Biotechnology), and archives the GenomeIndia data set released in January 2025.",
+     "basis": "PIB, Ministry of Science & Technology, IBDC dedicated to the nation at Faridabad (Nov 2022), https://pib.gov.in/PressReleasePage.aspx?PRID=1874984; PIB, 'Launch of Indian Genomic Data Set & IBDC Portals' (9 Jan 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2091577"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-049-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified DST NQM page: DST implements; 2023-24 to 2030-31; 2000 km satellite quantum communication."
+ },
+ {
+  "id": "op-2026-gs-049-1-2",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-049-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified T-Hub hosts on DST/PIB (30 Sep 2024)."
+ },
+ {
+  "id": "op-2026-gs-068-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The 12-aircraft contract and the '222 built by 2020' figure both rested on Janes. The December 2024 contract is confirmed by PIB PRID 2083948 (Nashik, 62.6% indigenous), so the explanation now cites that. The 222-by-2020 figure has no official source and is removed. The answer is unchanged.",
+  "fixed": {
+   "explanation": "The Su-30 MKI is a twin-engine, two-seat multirole fighter of Russian (Sukhoi) design and the mainstay of the Indian Air Force. HAL assembles it under licence at its **Nashik** (Maharashtra) division. In December 2024 the Ministry of Defence signed a contract with HAL for 12 more, to be built at the Nashik division with 62.6% indigenous content.\n\nHAL's Bengaluru complex is best known for the indigenous Tejas fighter and helicopters, its Kanpur division for transport aircraft such as the Dornier 228, and Lucknow for aircraft accessories, so none of them is the Su-30 MKI line.\n\n*Made from item 1 of UPSC 2026 GS Q68.*",
+   "facts": [
+    {
+     "claim": "MoD signed a contract with HAL on 12 December 2024 for 12 Su-30MKI aircraft, to be manufactured by HAL Nasik division, with 62.6% indigenous content.",
+     "basis": "PIB, Ministry of Defence, 'Ministry of Defence signs contract with HAL for procurement of 12 Su-30MKI aircraft' (12 Dec 2024), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083948"
+    },
+    {
+     "claim": "HAL divisions: Nashik (aircraft manufacture incl. Su-30MKI), Kanpur (Transport Aircraft Division, Dornier 228), Lucknow (Accessories), Bengaluru complex.",
+     "basis": "HAL, https://hal-india.co.in/"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-068-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "DRDO CVRDE pages return 404 (DRDO site restructured) and the 118-tank order cited Deccan Herald. Claims are true; sources replaced with the ISTI Portal and PIB PRID 1757320.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "CVRDE, a DRDO laboratory at Chennai (Avadi), develops armoured fighting vehicles and developed MBT Arjun with other DRDO labs.",
+     "basis": "ISTI Portal (Office of PSA), CVRDE, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/combat-vehicles-research-development-establishment-cvrde; PIB, MoD (23 Sep 2021), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+    },
+    {
+     "claim": "Bhishma T-90 tanks are manufactured at HVF/AVNL Avadi; T-90 licence production is under transfer of technology from Russia.",
+     "basis": "Department of Defence Production, 'Bhishma T90 Tank', https://www.ddpmod.gov.in/hi/node/8045"
+    },
+    {
+     "claim": "MoD placed a supply order for 118 Arjun Mk-1A on HVF Avadi on 23 September 2021.",
+     "basis": "PIB, MoD, 'MoD places supply order for 118 Main Battle Tanks Arjun Mk-1A' (23 Sep 2021), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-068-3-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The ten-year lease and the June 2021 return date rested on The Week and Wikipedia. The explanation now keeps only what PIB confirms: INS Chakra was commissioned at Visakhapatnam on 4 April 2012, on lease. The Kalvari/Mazagon Dock (PIB PRID 1703732) and Arihant SSBN (PMO) claims are confirmed. The answer is unchanged.",
+  "fixed": {
+   "explanation": "India builds some submarines at home and has leased others; the type of submarine decides its role.\n\n- **1 is correct.** The Akula-class attack submarine Nerpa was commissioned as **INS Chakra** at Visakhapatnam in April 2012, on lease from Russia. India did not build Akula-class boats.\n- **2 is not correct.** INS Arihant, India's first indigenously built nuclear-powered submarine, is a **ballistic missile submarine (SSBN)**, built to carry nuclear-armed missiles. Its first deterrence patrol, in 2018, completed India's nuclear triad.\n- **3 is correct.** The six Kalvari-class boats are diesel-electric submarines of the French Scorpène design, built by Mazagon Dock with technology transfer from Naval Group.\n\n*Made from item 3 of UPSC 2026 GS Q68.*",
+   "facts": [
+    {
+     "claim": "INS Chakra, a Russian-origin nuclear-powered submarine leased from Russia, was commissioned at Visakhapatnam on 4 April 2012.",
+     "basis": "PIB, MoD, 'Antony Commissions Nuclear Submarine INS Chakra into Indian Navy' (4 Apr 2012), https://www.pib.gov.in/newsite/erelcontent.aspx?relid=82089"
+    },
+    {
+     "claim": "INS Arihant, India's SSBN, completed its first deterrence patrol in November 2018, completing the nuclear triad.",
+     "basis": "PMO, 'PM felicitates crew of INS Arihant on completion of Nuclear Triad' (5 Nov 2018), https://www.pmindia.gov.in/en/news_updates/pm-felicitates-crew-of-ins-arihant-on-completion-of-nuclear-triad/"
+    },
+    {
+     "claim": "Kalvari-class (Project-75) are Scorpene-design diesel-electric submarines built by Mazagon Dock Shipbuilders with Naval Group, France.",
+     "basis": "PIB, Ministry of Defence (INS Karanj commissioning, March 2021), https://pib.gov.in/PressReleasePage.aspx?PRID=1703732"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-079-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified PIB DHRUV64 backgrounder."
+ },
+ {
+  "id": "op-2026-gs-079-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "notes": "Verified PIB DHRUV64 backgrounder (15 Dec 2025): THEJAS32 at Silterra Malaysia, THEJAS64 at SCL Mohali, DHRUV64 by C-DAC under MDP."
+ },
+ {
+  "id": "op-2026-gs-080-1-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The claims that IS 19445 is 'meant for voluntary adoption' and is the standard 'of December 2025' rested on Business Today and do not appear in the BIS document. Both are removed from the explanation. The answer depends only on BIS's ministry, the rule that standards are voluntary unless made compulsory, and BIS hallmarking, all of which are stable.",
+  "fixed": {
+   "explanation": "BIS is India's national standards body, working under the Bureau of Indian Standards Act, 2016. It publishes Indian Standards with numbers like **IS 19445:2025** (bomb disposal systems).\n\n- **1 is correct.** BIS comes under the Department of Consumer Affairs, Ministry of Consumer Affairs, Food and Public Distribution.\n- **2 is not correct.** Indian Standards are voluntary unless the government makes one compulsory, for instance through a Quality Control Order.\n- **3 is not correct.** Gold hallmarking is a **BIS** scheme. AGMARK is the grading mark for agricultural produce, run by the Directorate of Marketing and Inspection.\n\n*Made from statement 1 of UPSC 2026 GS Q80.*",
+   "facts": [
+    {
+     "claim": "BIS is the National Standards Body of India under the BIS Act 2016, under the Department of Consumer Affairs, Ministry of Consumer Affairs, Food and Public Distribution; it operates the hallmarking scheme for gold jewellery.",
+     "basis": "BIS, https://www.bis.gov.in/"
+    },
+    {
+     "claim": "IS 19445:2025 is the Indian Standard on Bomb Disposal Systems - Performance Evaluation and Requirements.",
+     "basis": "BIS, Standards of the Month, https://www.bis.gov.in/wp-content/uploads/2026/03/SOM_Feb_1_2026.pdf"
+    },
+    {
+     "claim": "AGMARK is the certification mark for agricultural produce under the Agricultural Produce (Grading and Marking) Act, 1937, administered by the Directorate of Marketing and Inspection.",
+     "basis": "Directorate of Marketing and Inspection, https://dmi.gov.in/"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-080-3-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The DRDO lab URLs for TBRL, CVRDE, GTRE and NPOL return 404, so they are replaced with ISTI Portal pages, which confirm each lab's work. The opening line claimed the IS 19445 panel was convened by TBRL and that 'no Russian institute' was involved. It rested on Vajiram and Deccan Herald, and the BIS document does not mention it, so it is removed. The answer is unchanged.",
+  "fixed": {
+   "explanation": "DRDO works through specialised laboratories, each with its own area of work.\n\n- **1 is correctly matched.** TBRL, Chandigarh, studies terminal ballistics (what happens when a weapon hits its target) and develops high explosives.\n- **2 is correctly matched.** DRDL, Hyderabad, is DRDO's main missile laboratory.\n- **3 is correctly matched.** CVRDE, Avadi (Chennai), designs armoured fighting vehicles, including the Arjun tank.\n- **4 is not correctly matched.** GTRE, Bengaluru, develops aero gas-turbine engines such as the **Kaveri**. Naval sonars come from the **Naval Physical and Oceanographic Laboratory (NPOL), Kochi**.\n\n*Made from statement 3 of UPSC 2026 GS Q80.*",
+   "facts": [
+    {
+     "claim": "TBRL, Chandigarh, works on high explosive compositions and on blast, lethality and fragmentation of warheads and shells (terminal ballistics).",
+     "basis": "ISTI Portal (Office of PSA), TBRL, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/terminal-ballistics-research-laboratory-tbrl"
+    },
+    {
+     "claim": "CVRDE, Chennai (Avadi), develops armoured fighting vehicles, including MBT Arjun.",
+     "basis": "ISTI Portal, CVRDE, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/combat-vehicles-research-development-establishment-cvrde; PIB, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+    },
+    {
+     "claim": "GTRE, Bengaluru, designs and develops gas-turbine engines for military use (Kaveri); NPOL, Kochi, develops SONAR systems.",
+     "basis": "ISTI Portal, GTRE, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/gas-turbine-research-establishment-gtre; ISTI Portal, NPOL, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/naval-physical-oceanographic-laboratory-npol"
+    },
+    {
+     "claim": "DRDL, Hyderabad, designs and develops missile systems.",
+     "basis": "ISTI Portal, DRDL, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/defence-research-development-laboratory-drdl"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2026-gs-086-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-086-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2026-gs-086-3-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": false,
+  "problems": "The closing line said 'some writers call a consortium chain hybrid'. That muddles the very point UPSC 2026 Q86 statement 3 tested: a consortium chain is not a public/private blend, which is called hybrid. It is replaced with the standard distinction.",
+  "fixed": {
+   "explanation": "Blockchains differ mainly in **who may join** and **who controls** the network.\n\n- **1 is correct.** A consortium (federated) blockchain is shared and run by a fixed group of organisations, such as several banks, which together decide who may take part.\n- **2 is correct.** Public, \"permissionless\" chains like Bitcoin and Ethereum are open: anyone can read, transact and take part in validation.\n- **3 is not correct.** A private blockchain is **permissioned** and usually controlled by a single organisation, which decides who can join and validate.\n\nA blend of public and private features is usually called a **hybrid** blockchain, a type separate from a consortium chain.\n\n*Made from statement 3 of UPSC 2026 GS Q86.*"
+  }
+ },
+ {
+  "id": "op-2026-gs-086-4-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": false,
+  "problems": "The explanation said 'impossible to change' overstates immutability. That contradicts UPSC 2026 Q86, which keyed statement 4 ('impossible to change') as correct, and would confuse a student revising that PYQ. The wording is softened to 'practically immutable'. The 51% attack facts are unchanged.",
+  "fixed": {
+   "explanation": "Accepted blockchain records are, in practice, extremely hard to change. In proof of work, the network accepts the chain with the most accumulated work. A party that controls **more than half of the network's mining (hashing) power** can build a competing chain faster than everyone else, rewrite recent blocks, and spend the same coins twice (\"double-spending\"). On large networks like Bitcoin this is so costly that accepted records are treated as practically immutable; smaller networks are more exposed.\n\n- **(a)** is key theft, a separate security problem.\n- **(c)** concerns ownership of coins, not control of consensus.\n- **(d)** Data spread across many nodes is not lost when some copies fail.\n\n*Made from statement 4 of UPSC 2026 GS Q86.*"
+  }
+ }
+]

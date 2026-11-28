@@ -1,0 +1,377 @@
+[
+ {
+  "id": "op-2025-gs-041-I-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-041-II-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-041-III-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-042-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-042-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-042-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-043-I-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-043-II-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-043-III-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Statement 1's clause that the Lithium Triangle 'holds more than half of the world's lithium resources' rests on one PIB line; on current USGS resource figures (Bolivia about 23 Mt, Argentina about 23 Mt, Chile about 11 Mt of about 115 Mt world) the share is about half, so 'more than half' is not certain enough to sit inside a statement the key calls true. Clause dropped from the stem and softened in the explanation. Key unchanged (1 and 2 true; 3 false: KABIL is a joint venture set up by the Ministry of Mines, PIB 15 Jan 2024 and PRID 2114467 re-opened November 2026).",
+  "fixed": {
+   "stem": "With reference to lithium, a metal needed for electric vehicle batteries, consider the following statements:\n\n1. The 'Lithium Triangle', a region rich in lithium brines, is made up of Argentina, Bolivia and Chile.\n\n2. Khanij Bidesh India Limited (KABIL) has signed an agreement to explore and develop lithium brine blocks in the Catamarca province of Argentina.\n\n3. Khanij Bidesh India Limited (KABIL) works under the Ministry of External Affairs.\n\nWhich of the statements given above is/are correct?",
+   "explanation": "India has little lithium of its own, so it is securing supplies abroad through KABIL.\n\n- **1 is correct.** Argentina, Bolivia and Chile form the 'Lithium Triangle', which holds a large share of the world's lithium resources. Much of it lies in brines under salt flats.\n- **2 is correct.** On 15 January 2024, KABIL signed an agreement with CAMYEN, a state-owned enterprise of Catamarca province, for five lithium brine blocks. It was the first lithium exploration and mining project of an Indian government company.\n- **3 is not correct.** KABIL is a joint venture company set up by the Ministry of Mines to acquire mineral assets abroad. It does not come under the Ministry of External Affairs.\n\n*Made from item III of UPSC 2025 GS Q43.*",
+   "facts": [
+    {
+     "claim": "Argentina is part of the 'Lithium Triangle' along with Chile and Bolivia; Argentina has the 2nd largest lithium resources in the world.",
+     "basis": "PIB (Ministry of Mines), 15 January 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1996380"
+    },
+    {
+     "claim": "KABIL signed an agreement with CAMYEN SE, the state-owned enterprise of Catamarca province, Argentina, on 15 January 2024 for exploration and development of 5 lithium brine blocks; first lithium exploration and mining project by a Government company of India.",
+     "basis": "PIB (Ministry of Mines), 15 January 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1996380"
+    },
+    {
+     "claim": "For acquisition of overseas mineral assets, the Ministry of Mines has established a joint venture company, Khanij Bidesh India Ltd. (KABIL), which signed the agreement with CAMYEN, a state-owned enterprise of Catamarca province of Argentina, for five lithium brine blocks.",
+     "basis": "PIB (Ministry of Mines), 'Strategic Supply Chain Management for Critical Minerals', March 2025, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2114467"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-043-IV-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-045-I-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-045-II-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-045-III-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "'India's first coal gasification based urea plant' is a minister's phrase (PIB 7 Jan 2023), but the original FCI units at Talcher and Ramagundam (commissioned 1980) were coal-based urea plants, so 'first' is not safe, and the explanation's line that Ramagundam is 'not a coal gasification plant' misleads a student who knows that history (Ramagundam is option c). The TFL plant is also not yet running (RCF: commissioning expected December 2027), so 'is located at' becomes 'is being set up at'. Stem, explanation and facts rewritten; the promoter list (GAIL, RCF, CIL, FCIL = Talcher Fertilizers Ltd) still gives exactly one answer, key (a) unchanged.",
+  "fixed": {
+   "stem": "A coal gasification based urea plant promoted by GAIL, Rashtriya Chemicals and Fertilizers, Coal India and the Fertilizer Corporation of India is being set up at",
+   "explanation": "The plant is being built at **Talcher** in Odisha, close to the Talcher coalfield.\n\nTalcher Fertilizers Limited (TFL), a joint venture of GAIL, RCF, Coal India and FCIL, is reviving the closed Talcher unit of the Fertilizer Corporation of India. Coal is turned into syngas; hydrogen from the syngas is used to make ammonia, and ammonia is made into urea. This uses domestic coal in place of imported natural gas. The plant is designed for about 12.7 lakh tonnes of urea a year and is expected to be commissioned by December 2027.\n\nSindri, Ramagundam and Barauni are also old fertiliser units revived as urea plants, but by other joint ventures (HURL for Sindri and Barauni, RFCL for Ramagundam), and they run on natural gas. (The old FCI units at Talcher and Ramagundam, set up around 1980, had been coal based.)\n\n*Made from item III of UPSC 2025 GS Q45.*",
+   "facts": [
+    {
+     "claim": "Talcher Fertilizers Ltd. is a joint venture of GAIL, RCF, CIL and FCIL for revival of FCIL's Talcher plant as a coal gasification based urea complex using coal instead of natural gas; the project is expected to be commissioned by December 2027.",
+     "basis": "Rashtriya Chemicals and Fertilizers Ltd, project page, https://rcfltd.com/newpages/coal-gasification-based-fertilizer-plant-at-talcher-1 (opened November 2026)"
+    },
+    {
+     "claim": "Revival of FCIL Talcher unit is being undertaken by TFL, promoted by GAIL, RCF, Coal India and FCIL.",
+     "basis": "PIB (Ministry of Chemicals and Fertilizers), 7 January 2023, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1889360"
+    },
+    {
+     "claim": "Ramagundam was revived by a JV of EIL, NFL and FCIL (RFCL) as a gas-based urea plant; Ramagundam, Gorakhpur, Barauni and Sindri units started urea production on 22.03.2021, 07.12.2021, 18.10.2022 and 05.11.2022; the original FCI Talcher and Ramagundam plants (1980) were coal-based units set up to use local coal.",
+     "basis": "Parliament answers of the Ministry of Chemicals and Fertilizers on revival of closed FCIL units (eparlib.nic.in), seen through web search November 2026; HURL (CIL, NTPC, IOCL) runs Gorakhpur, Barauni and Sindri on natural gas"
+    }
+   ],
+   "asOf": "November 2026"
+  }
+ },
+ {
+  "id": "op-2025-gs-045-III-2",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-046-a-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-046-b-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-046-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-046-d-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-046-d-2",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-047-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-047-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-047-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-048-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-048-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-048-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-049-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-049-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-049-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-081-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-081-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-083-I-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-083-II-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-083-II-2",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-083-III-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-084-I-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-084-II-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-084-III-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Format: a pairs-code question whose options include '1 only' should ask 'Which of the pairs given above is/are correctly matched?' (UPSC layout). Wording fixed; facts verified (C-295 by Airbus Defence and Space, PIB 28 Oct 2024); key unchanged.",
+  "fixed": {
+   "stem": "With reference to the transport aircraft of the Indian Air Force, consider the following pairs:\n\n|  | Aircraft | Maker |\n|---|---|---|\n| 1. | C-17 Globemaster III | Boeing |\n| 2. | C-130J Super Hercules | Lockheed Martin |\n| 3. | C-295 | Ilyushin |\n\nWhich of the pairs given above is/are correctly matched?"
+  }
+ },
+ {
+  "id": "op-2025-gs-085-a-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-085-a-2",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-085-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-085-c-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Fact true, but the saltpetre/gunpowder claim had no source (writer flagged it). Sources added: PubChem maps 'saltpeter' to KNO3 (potassium nitrate); the US National Park Service gunpowder page gives black powder as charcoal (fuel), saltpetre (oxidiser) and sulphur, about 75:15:10. Facts replaced; question unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Potassium nitrate is used in explosive manufacture; it is also one of the potassium salts used as fertiliser; potassium chloride is the principal potash fertiliser.",
+     "basis": "Indian Bureau of Mines, Indian Minerals Yearbook 2020, Potash chapter, https://www.ibm.gov.in/writereaddata/files/11182021152952Potash_2020.pdf"
+    },
+    {
+     "claim": "Saltpetre (saltpeter) is potassium nitrate, KNO3.",
+     "basis": "US NIH PubChem, name lookup 'saltpeter' gives CID 24434, potassium nitrate, https://pubchem.ncbi.nlm.nih.gov/compound/24434"
+    },
+    {
+     "claim": "Black powder (gunpowder) consists of a fuel (charcoal), an oxidiser (saltpetre or nitre) and a stabiliser (sulphur); the saltpetre provides the oxygen; modern ratio about 75% nitrate, 15% charcoal, 10% sulphur.",
+     "basis": "US National Park Service, Castillo de San Marcos, 'Gunpowder', https://www.nps.gov/casa/historyculture/gunpowder.htm"
+    },
+    {
+     "claim": "The indelible voters' ink contains silver nitrate.",
+     "basis": "CSIR news bulletin, 25 October 2016, https://www.csir.res.in/sites/default/files/2023-05/daily_bul_251016_0.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2025-gs-085-d-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-094-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-094-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": ""
+ },
+ {
+  "id": "op-2025-gs-094-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": ""
+ }
+]
