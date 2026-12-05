@@ -14,6 +14,7 @@ import { withTwins } from '../lib/insights'
 import { usePractice } from '../lib/usePractice'
 import { coverage, daysSincePractised, FINAL_WEEKS_DAYS, nextMock, whenText } from '../lib/plan'
 import { nextConcept } from '../lib/concepts'
+import StorageWarning from '../components/StorageWarning'
 import type { PaperKind } from '../types'
 
 export default function Home() {
@@ -140,6 +141,7 @@ export default function Home() {
         </Link>
       </header>
 
+      <StorageWarning />
       {summary.size === 0 && !welcomeDone && (
         <section className="card welcome" aria-label="How this works">
           <h2>How this works</h2>
