@@ -1,19 +1,58 @@
-import { chunks, changedRows, emptyPushed, notePulled, type Pulled, type Pushed, type Rows, type Source } from './rows'
+import { chunks, changedRows, cleanPulled, emptyPushed, notePulled, type Pulled, type Pushed, type Rows, type Source } from './rows'
+
+/** Why the server would not take a write. */
+export interface Refusal {
+  ok: false
+  /**
+   * - 'epoch': the device's copy belongs to an older epoch (another device reset or replaced the progress)
+   * - 'consent': the person has not agreed to the privacy notice, or deleted their data since
+   * - 'approval': no mentor has approved the person yet
+   */
+  reason: 'epoch' | 'consent' | 'approval'
+  epoch?: number
+}
+export type PushResult = { ok: true } | Refusal
+export type ResetResult = { ok: true; epoch: number } | Refusal
 
 /** The three server calls sync needs. The real one talks to Supabase; tests use an in-memory one. */
 export interface SyncApi {
   pull(source: Source, since: number): Promise<Pulled>
-  push(source: Source, epoch: number, rows: Rows, summary?: unknown): Promise<{ ok: true } | { ok: false; reason: 'epoch'; epoch: number }>
-  reset(source: Source, epoch: number): Promise<void>
+  push(source: Source, epoch: number, rows: Rows, summary?: unknown): Promise<PushResult>
+  /** clear the server copy and start a new epoch, which the server picks; `expect` is the epoch last agreed with */
+  reset(source: Source, expect: number): Promise<ResetResult>
+}
+
+/**
+ * The server will not take this person's progress right now. Nothing on the device is changed when this is
+ * thrown: the caller stops syncing and keeps the local copy.
+ */
+export class SyncRefused extends Error {
+  constructor(public reason: 'consent' | 'approval') {
+    super(reason === 'consent' ? 'Recording is off until you agree to the notice.' : 'Waiting for a mentor to approve you.')
+    this.name = 'SyncRefused'
+  }
 }
 
 /** What a device remembers between syncs, per signed-in person and source. */
 export interface SyncMeta {
   /** the server epoch this device last agreed with */
   epochSeen: number
+  /**
+   * The device's own epoch at that time. The two are separate numbers: the server picks its epochs, the
+   * device stamps its own on a reset or a replacing import. A different device epoch now means "a reset or
+   * replacing import happened here since the last sync". (Absent in memory saved by the first version, where
+   * the two were the same number.)
+   */
+  localEpoch?: number
+  /** the server's count of "delete my data" when this device last synced */
+  gen?: number
   /** the server's running number up to which this device has pulled */
   cursor: number
   pushed: Pushed
+  /** fingerprint of the digest for mentors last sent */
+  digest?: string
+  /** which link between this device and an account this memory belongs to (see account.ts) */
+  link?: string
 }
 
 /** How to read and write one kind of local progress. */
@@ -22,7 +61,10 @@ export interface Local<T> {
   withEpoch(p: T, epoch: number): T
   empty(): T
   rows(p: T): Rows
+  /** fold pulled rows into `p`, keeping p's epoch */
   apply(p: T, pulled: Rows): T
+  /** the device's clock (tests replace it) */
+  now?: () => number
 }
 
 export interface SyncResult<T> {
@@ -37,69 +79,107 @@ export interface SyncResult<T> {
   meta: SyncMeta
   pushed: number
   pulled: number
+  /** records too large to send: they stay on the device */
+  held: number
 }
+
+/** The digest for the mentors' list, with a fingerprint so an unchanged one is not sent again. */
+export type Summary<T> = (p: T) => { hash: string; data: unknown } | undefined
 
 const pulledCount = (p: Rows) =>
   p.attempts.length + p.qstate.length + p.notes.length + (p.mocks?.length ?? 0) + (p.drill?.length ?? 0) + (p.meta ? 1 : 0)
 
-/**
- * One sync of one source. The rules follow the local "epoch" rules: a reset or a replacing import starts a
- * new epoch, and between epochs the later one wins outright instead of being merged.
- *
- * - First link of this device to this person (no meta): everything on the device and on the server is
- *   joined, nothing is thrown away, and the device takes the server's epoch.
- * - This device reset or replaced since it last synced: the server copy is cleared and replaced by this one.
- * - Another device did: this device's copy is replaced by the server's.
- * - Otherwise: pull what is new, fold it in, push what the server lacks.
- */
-export async function syncSource<T>(api: SyncApi, source: Source, local: T, meta: SyncMeta | null, io: Local<T>, summary?: (p: T) => unknown): Promise<SyncResult<T>> {
-  const localEpoch = io.epoch(local)
+/** A pull, checked: if the server says it may not take this person's progress, stop before anything else. */
+async function pull(api: SyncApi, source: Source, since: number): Promise<Pulled> {
+  const p = cleanPulled(await api.pull(source, since))
+  if (!p.consent) throw new SyncRefused('consent')
+  if (!p.approved) throw new SyncRefused('approval')
+  return p
+}
 
-  if (meta && localEpoch > meta.epochSeen) {
-    // a reset or replacing import happened here since the last sync
-    const server = await api.pull(source, meta.cursor)
-    if (server.epoch <= localEpoch) {
-      await api.reset(source, localEpoch)
-      const fresh: SyncMeta = { epochSeen: localEpoch, cursor: 0, pushed: emptyPushed() }
-      const n = await pushAll(api, source, localEpoch, io.rows(local), fresh, summary?.(local))
-      return { local, adopt: 'none', meta: n.meta, pushed: n.count, pulled: 0 }
+/**
+ * One sync of one source.
+ *
+ * - The server says the person has not agreed to the notice (or deleted their data), or is not approved:
+ *   stop (SyncRefused). The device's copy is left exactly as it is.
+ * - First link of this device to this person (no memory), or the server copy was deleted since this device
+ *   last synced: everything on the device and on the server is joined and nothing is thrown away.
+ * - This device reset or replaced its progress since it last synced: the server copy is cleared and replaced
+ *   by this one, under a new epoch the server picks.
+ * - Another device did: this device's copy is replaced by the server's.
+ * - Both did: the two copies are joined (neither side's work since its reset is lost).
+ * - Otherwise: pull what is new, fold it in, push what the server lacks.
+ *
+ * The device's own epoch never goes backwards here, so a tab that was left open cannot win over the result.
+ */
+export async function syncSource<T>(
+  api: SyncApi,
+  source: Source,
+  local: T,
+  meta0: SyncMeta | null,
+  io: Local<T>,
+  summary?: Summary<T>,
+  attempt = 0,
+): Promise<SyncResult<T>> {
+  const retry = () => {
+    // the server's epoch moved while this sync ran (another device reset just now): look again, twice at most
+    if (attempt >= 2) throw new Error('Your progress changed on another device during the sync. It will be tried again.')
+    return syncSource(api, source, local, meta0, io, summary, attempt + 1)
+  }
+  const mine = io.epoch(local)
+  let meta = meta0
+  const since = meta ? meta.cursor : 0
+  let pulled = await pull(api, source, since)
+
+  // "delete my data" was used since this device last synced: what it remembers having sent is gone
+  if (meta && (meta.gen ?? 0) !== pulled.gen) meta = null
+
+  if (meta) {
+    const hereChanged = mine !== (meta.localEpoch ?? meta.epochSeen)
+    const thereChanged = pulled.epoch !== meta.epochSeen
+    if (thereChanged && !hereChanged) return takeServer(api, source, mine, io, summary, retry)
+    if (hereChanged && !thereChanged) {
+      const r = await api.reset(source, meta.epochSeen)
+      if (r.ok) {
+        const fresh: SyncMeta = { epochSeen: r.epoch, localEpoch: mine, gen: pulled.gen, cursor: pulled.cursor, pushed: emptyPushed() }
+        const n = await pushAll(api, source, r.epoch, io.rows(local), fresh, summary?.(local))
+        if (n.moved) return retry()
+        return { local, adopt: 'none', meta: n.meta, pushed: n.count, pulled: 0, held: n.held }
+      }
+      if (r.reason !== 'epoch') throw new SyncRefused(r.reason)
+      // another device moved the epoch at this very moment: join, as below
+      meta = null
+    } else if (hereChanged && thereChanged) {
+      meta = null
     }
-    // ...but another device has started an even newer epoch: that one wins
-    return takeServer(api, source, io, summary)
   }
 
-  const since = meta ? meta.cursor : 0
-  let pulled = await api.pull(source, since)
-
-  if (meta && pulled.epoch > meta.epochSeen) return takeServer(api, source, io, summary)
-
   let merged: T
-  let adopt: SyncResult<T>['adopt']
   let base: SyncMeta
   if (!meta) {
-    // first link: join everything, whatever the epochs, and adopt the server's epoch
-    if (since !== 0) pulled = await api.pull(source, 0)
-    merged = io.withEpoch(io.apply(io.withEpoch(local, pulled.epoch), pulled), pulled.epoch)
-    adopt = 'merge'
-    base = { epochSeen: pulled.epoch, cursor: pulled.cursor, pushed: notePulled(pulled, emptyPushed()) }
+    if (since !== 0) pulled = await pull(api, source, 0)
+    merged = pulledCount(pulled) ? io.apply(local, pulled) : local
+    base = { epochSeen: pulled.epoch, localEpoch: mine, gen: pulled.gen, cursor: pulled.cursor, pushed: notePulled(pulled, emptyPushed()) }
   } else {
     merged = pulledCount(pulled) ? io.apply(local, pulled) : local
-    adopt = pulledCount(pulled) ? 'merge' : 'none'
-    base = { ...meta, cursor: pulled.cursor, pushed: notePulled(pulled, meta.pushed) }
+    base = { ...meta, localEpoch: mine, gen: pulled.gen, cursor: pulled.cursor, pushed: notePulled(pulled, meta.pushed) }
   }
 
   const n = await pushAll(api, source, base.epochSeen, io.rows(merged), base, summary?.(merged))
-  if (n.epochMoved) return takeServer(api, source, io, summary)
-  return { local: merged, adopt, meta: n.meta, pushed: n.count, pulled: pulledCount(pulled) }
+  if (n.moved) return retry()
+  return { local: merged, adopt: pulledCount(pulled) ? 'merge' : 'none', meta: n.meta, pushed: n.count, pulled: pulledCount(pulled), held: n.held }
 }
 
 /** Another device reset or replaced this person's progress: start again from the server's copy. */
-async function takeServer<T>(api: SyncApi, source: Source, io: Local<T>, summary?: (p: T) => unknown): Promise<SyncResult<T>> {
-  const all = await api.pull(source, 0)
-  const local = io.apply(io.withEpoch(io.empty(), all.epoch), all)
-  const meta: SyncMeta = { epochSeen: all.epoch, cursor: all.cursor, pushed: notePulled(all, emptyPushed()) }
+async function takeServer<T>(api: SyncApi, source: Source, mine: number, io: Local<T>, summary: Summary<T> | undefined, retry: () => Promise<SyncResult<T>>): Promise<SyncResult<T>> {
+  const all = await pull(api, source, 0)
+  // a new epoch of the device's own, later than the old one, so every other tab's copy gives way to this one
+  const fresh = Math.max(mine + 1, (io.now ?? Date.now)())
+  const local = io.apply(io.withEpoch(io.empty(), fresh), all)
+  const meta: SyncMeta = { epochSeen: all.epoch, localEpoch: fresh, gen: all.gen, cursor: all.cursor, pushed: notePulled(all, emptyPushed()) }
   const n = await pushAll(api, source, all.epoch, io.rows(local), meta, summary?.(local))
-  return { local, adopt: 'replace', meta: n.meta, pushed: n.count, pulled: pulledCount(all) }
+  if (n.moved) return retry()
+  return { local, adopt: 'replace', meta: n.meta, pushed: n.count, pulled: pulledCount(all), held: n.held }
 }
 
 async function pushAll(
@@ -108,15 +188,27 @@ async function pushAll(
   epoch: number,
   rows: Rows,
   meta: SyncMeta,
-  summary: unknown,
-): Promise<{ meta: SyncMeta; count: number; epochMoved?: boolean }> {
-  const { changes, after, count } = changedRows(rows, meta.pushed)
+  digest: { hash: string; data: unknown } | undefined,
+): Promise<{ meta: SyncMeta; count: number; held: number; moved?: boolean }> {
+  const { changes, after, count, held } = changedRows(rows, meta.pushed)
+  const sendDigest = !!digest && digest.hash !== meta.digest
   const parts = count ? chunks(changes) : []
-  if (!parts.length && summary === undefined) return { meta, count: 0 }
+  if (!parts.length && !sendDigest) return { meta, count: 0, held }
   if (!parts.length) parts.push({ attempts: [], qstate: [], notes: [] })
   for (let i = 0; i < parts.length; i++) {
-    const res = await api.push(source, epoch, parts[i], i === parts.length - 1 ? summary : undefined)
-    if (!res.ok) return { meta, count: 0, epochMoved: true }
+    const res = await api.push(source, epoch, parts[i], sendDigest && i === parts.length - 1 ? digest!.data : undefined)
+    if (!res.ok) {
+      if (res.reason === 'epoch') return { meta, count: 0, held, moved: true }
+      throw new SyncRefused(res.reason)
+    }
   }
-  return { meta: { ...meta, pushed: after }, count }
+  return { meta: { ...meta, pushed: after, ...(sendDigest ? { digest: digest!.hash } : {}) }, count, held }
+}
+
+/** How many records on the device the server does not have yet, as far as this device knows. */
+export function unsentCount<T>(local: T, meta: SyncMeta | null, io: Local<T>): number {
+  // a reset or replacing import since the last sync: the whole copy still has to go up
+  const pushed = meta && io.epoch(local) === (meta.localEpoch ?? meta.epochSeen) ? meta.pushed : emptyPushed()
+  const { count, held } = changedRows(io.rows(local), pushed)
+  return count + held
 }

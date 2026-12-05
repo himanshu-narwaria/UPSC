@@ -5,7 +5,7 @@ import { SubjectChip } from '../components/Visuals'
 import { paperLabel, useBank } from '../lib/bank'
 import { useAccount, cloud } from '../lib/cloud/account'
 import { isStaff, type Role } from '../lib/cloud/backend'
-import { daysQuiet, displayName, usePeople, type Row } from '../lib/cloud/mentor'
+import { approvedAspirants as aspirants, daysQuiet, displayName, usePeople, waitingAspirants, type Row } from '../lib/cloud/mentor'
 import { accuracy, pct } from '../lib/stats'
 import { usePractice } from '../lib/usePractice'
 
@@ -81,8 +81,6 @@ function Locked({ text }: { text: string }) {
   )
 }
 
-const aspirants = (rows: Row[]) => rows.filter((r) => r.profile.role === 'aspirant' && r.profile.approved)
-
 function Aspirants({ rows }: { rows: Row[] }) {
   const [show, setShow] = useState<Show>('all')
   const [query, setQuery] = useState('')
@@ -102,7 +100,7 @@ function Aspirants({ rows }: { rows: Row[] }) {
       .sort((a, b) => (daysQuiet(a) ?? 9999) - (daysQuiet(b) ?? 9999) || displayName(a.profile).localeCompare(displayName(b.profile)))
   }, [rows, show, query])
   const all = aspirants(rows)
-  const pending = rows.filter((r) => r.profile.role === 'aspirant' && !r.profile.approved).length
+  const pending = waitingAspirants(rows).length
 
   return (
     <>
@@ -285,7 +283,9 @@ function Group({ rows }: { rows: Row[] }) {
 function Flags({ rows }: { rows: Row[] }) {
   const bank = useBank()
   const practise = usePractice()
+  // only from approved aspirants (the database shows mentors nobody else's), and your own
   const flags = rows
+    .filter((r) => r.profile.approved)
     .flatMap((r) => (r.digest?.flags ?? []).map((f) => ({ ...f, who: displayName(r.profile) })))
     .sort((a, b) => b.t - a.t)
   const byQ = new Map<string, typeof flags>()
@@ -294,8 +294,9 @@ function Flags({ rows }: { rows: Row[] }) {
     <section className="card section">
       <h2>Errors aspirants reported</h2>
       <p className="muted small">
-        From "Report an error" under a question. Questions starting "op-" are From the options (AI-written); the rest are
-        UPSC questions. Fix them in the data and rebuild (see the README).
+        From "Report an error" under a question, by approved aspirants and by you (the newest 200 from each person).
+        Questions starting "op-" are From the options (AI-written); the rest are UPSC questions. Fix them in the data
+        and rebuild (see the README).
       </p>
       {byQ.size === 0 ? (
         <p className="muted">None reported.</p>
@@ -345,15 +346,16 @@ function People({ rows, invites, reload }: { rows: Row[]; invites: { email: stri
       setMsg(e instanceof Error ? e.message : String(e))
     }
   }
-  const pending = rows.filter((r) => r.profile.role === 'aspirant' && !r.profile.approved)
+  const pending = waitingAspirants(rows)
   const staff = rows.filter((r) => r.profile.role !== 'aspirant')
   return (
     <>
       <section className="card section">
         <h2>Waiting for approval</h2>
         <p className="muted small">
-          People who signed in without an invite. Their progress is recorded but they appear in the lists only once
-          approved, so strangers do not clutter them.
+          People who signed in without an invite and agreed to the notice. Nothing of theirs is recorded on the server
+          until you approve them: their progress stays on their own device, and they are told so. Approve only people
+          you know.
         </p>
         {pending.length === 0 ? (
           <p className="muted">Nobody waiting.</p>

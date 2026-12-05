@@ -19,6 +19,7 @@ import { coverage, newPerDay } from '../lib/plan'
 import { usePractice } from '../lib/usePractice'
 import type { AnswerStatus, PaperKind, Progress } from '../types'
 import { AccountCard } from '../components/AccountCard'
+import { canSync } from '../lib/cloud/account'
 
 function download(name: string, data: unknown) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }))
@@ -614,7 +615,9 @@ export default function Me() {
             const ask = canUndo
               ? 'Delete all answers, notes, bookmarks and mock scores on this device? You can undo this from the backup section for a day, as long as you do nothing new first (no answer, note, bookmark or mock).'
               : 'Delete all answers, notes, bookmarks and mock scores on this device? This browser cannot keep a copy, so it CANNOT be undone. Export a backup first if you may want them back.'
-            if (window.confirm(ask)) {
+            // signed in and recording: the reset is sent on, so "on this device" alone would not be true
+            const everywhere = canSync() ? ' You are signed in, so this also deletes them from the server and, at their next sync, from your other devices.' : ''
+            if (window.confirm(ask + everywhere)) {
               void actions.resetAll().then((kept) => {
                 refreshUndo()
                 setMessage(

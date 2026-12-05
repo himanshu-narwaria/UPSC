@@ -336,9 +336,18 @@ export const optActions = {
     mutate((p) => (how === 'replace' ? { ...remote } : { ...mergeOptProgress(p, remote, { ignoreEpoch: true }), epoch: remote.epoch }))
     saveIdb()
   },
-  /** Empty this device's copy before someone else signs in here. */
-  clearDevice() {
-    mutate(() => emptyOptProgress())
+  /**
+   * Empty this device's copy before someone else uses it (see the main store's clearDevice, which also
+   * removes the one Undo copy both stores share): a new epoch of the device's own so other tabs give way,
+   * and `onlyIf` asked about the latest copy.
+   */
+  async clearDevice(onlyIf?: (p: OptProgress) => boolean): Promise<boolean> {
+    disk.sync()
+    const now = disk.get()
+    if (onlyIf && !onlyIf(now)) return false
+    const epoch = Math.max(Date.now(), (now.epoch ?? 0) + 1)
+    mutate(() => ({ ...emptyOptProgress(), epoch }))
     saveIdb()
+    return true
   },
 }

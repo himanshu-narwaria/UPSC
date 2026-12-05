@@ -1,1 +1,33 @@
 /* Styles added by the "sync" stream of the third-review fixes (5 Dec 2026). */
+
+/* account card: what just happened, and the sign-out choices */
+.account-notice {
+  max-width: 70ch;
+}
+.account-card .status-note {
+  max-width: 70ch;
+}
+.signout-panel {
+  display: grid;
+  gap: 8px;
+  max-width: 70ch;
+}
+.signout-panel p {
+  margin: 0;
+}
+.account-more .btn {
+  margin-bottom: 10px;
+}
+.human-check {
+  min-height: 66px;
+}
+.consent a,
+.account-card a {
+  overflow-wrap: anywhere;
+}
+/* long button labels wrap inside the card on a phone instead of running past its edge */
+.account-card .btn {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+}
