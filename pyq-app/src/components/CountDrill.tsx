@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { announce, QUESTION_HEADING, QUESTION_HEADING_SELECTOR, useFocusAfterRender } from '../lib/a11y'
 import { useBank } from '../lib/bank'
 import { shortcutBlocked } from '../lib/keys'
 import type { CountCard } from '../lib/statements'
@@ -14,6 +15,12 @@ const OPTIONS: { n: number; label: string; key: string }[] = [
   { n: 0, label: 'None', key: 'd' },
 ]
 
+/** The verdict on one card: shown under it and spoken to screen readers. */
+function verdictLine(card: CountCard, picked: number | null): string {
+  const count = card.answer === 0 ? 'none is' : card.answer === 3 ? 'all three are' : `only ${card.answer === 1 ? 'one is' : 'two are'}`
+  return `${picked === card.answer ? 'Right' : 'Not quite'}: ${count} correct.`
+}
+
 /**
  * "How many of the above statements are correct?" made from real statements. Nothing is saved: it is
  * practice in judging every statement, which is what this format demands.
@@ -25,17 +32,21 @@ export function CountDrill({ round, onAgain }: { round: CountCard[]; onAgain: ()
   const [pick, setPick] = useState<number | null>(null)
   const [results, setResults] = useState<boolean[]>([])
   const card = round[index]
+  const focusNext = useFocusAfterRender()
 
   const answer = (n: number) => {
     if (pick !== null || !card) return
     setPick(n)
     setResults((r) => [...r, n === card.answer])
+    announce(verdictLine(card, n))
+    focusNext('.count-card .verdict')
   }
   const next = () => {
     if (pick === null) return
     setPick(null)
     setIndex((i) => i + 1)
     window.scrollTo(0, 0)
+    focusNext(index + 1 < round.length ? `.count-card ${QUESTION_HEADING_SELECTOR}` : '.summary h2')
   }
 
   useEffect(() => {
@@ -100,6 +111,9 @@ export function CountDrill({ round, onAgain }: { round: CountCard[]; onAgain: ()
         </span>
       </div>
       <article className={'card drill-card count-card' + (ok === true ? ' flash-right' : ok === false ? ' flash-wrong' : '')}>
+        <h2 className="sr-only" tabIndex={-1} {...QUESTION_HEADING}>
+          Card {index + 1} of {round.length}
+        </h2>
         <div className="q-meta">
           <SubjectChip id={card.cards[0].q.subject} />
           <span className="q-topic">{bank.topicName(card.cards[0].q.subject, card.cards[0].q.topic)}</span>
@@ -131,10 +145,7 @@ export function CountDrill({ round, onAgain }: { round: CountCard[]; onAgain: ()
           </div>
         ) : (
           <div className="drill-reveal">
-            <p className={'verdict ' + (ok ? 'verdict-good' : 'verdict-bad')} role="status">
-              {ok ? 'Right' : 'Not quite'}: {card.answer === 0 ? 'none is' : card.answer === 3 ? 'all three are' : `only ${card.answer === 1 ? 'one is' : 'two are'}`}{' '}
-              correct.
-            </p>
+            <p className={'verdict ' + (ok ? 'verdict-good' : 'verdict-bad')}>{verdictLine(card, pick)}</p>
             <button className="btn btn-big" onClick={next}>
               Next →
             </button>

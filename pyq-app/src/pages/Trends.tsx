@@ -85,6 +85,7 @@ export default function Trends() {
         <h2>Subjects by year</h2>
         <HeatGrid
           caption={`${paperLabel(paper)}: questions per subject, ${years[0]} to ${years[years.length - 1]}`}
+          rowsLabel="Subject"
           rows={subjects.map((s) => ({ id: s.id, label: s.name }))}
           cols={years}
           value={(s, y) => counts.get(`s/${s}/${y}`) ?? 0}
@@ -108,6 +109,7 @@ export default function Trends() {
         </div>
         <HeatGrid
           caption={`${subject.name}: questions per topic`}
+          rowsLabel="Topic"
           rows={subject.topics.map((t) => ({ id: t.id, label: t.name }))}
           cols={years}
           value={(t, y) => counts.get(`t/${subjectId}/${t}/${y}`) ?? 0}
@@ -123,6 +125,7 @@ export default function Trends() {
         </p>
         <HeatGrid
           caption={`${paperLabel(paper)}: questions per format`}
+          rowsLabel="Format"
           rows={bank.formats.map((f) => ({ id: f.id, label: f.name }))}
           cols={years}
           value={(f, y) => counts.get(`f/${f}/${y}`) ?? 0}

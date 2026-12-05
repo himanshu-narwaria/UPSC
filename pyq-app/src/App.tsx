@@ -1,6 +1,7 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { HashRouter, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { ErrorBoundary } from './components/ErrorBoundary'
+import { focusOn, LIVE_REGION_ID } from './lib/a11y'
 import { useBank } from './lib/bank'
 import { dueQuestions } from './lib/filters'
 import { useProgress } from './lib/store'
@@ -53,23 +54,50 @@ function screenName(pathname: string, subjectName: (id: string) => string | unde
   return names[pathname] ?? 'Today'
 }
 
+/**
+ * Screens that show no main heading of their own: App adds one that is read out but not shown, so every
+ * screen has exactly one. Take a screen off this list when it gets its own h1.
+ */
+const NO_HEADING = new Set(['/options/practice'])
+
 function Shell() {
   const { pathname } = useLocation()
   const bank = useBank()
   const progress = useProgress()
   const due = dueQuestions(bank.questions, progress).length
+  const main = useRef<HTMLElement>(null)
 
   // a new screen starts at its top, and the browser tab says which screen it is
   useEffect(() => {
     window.scrollTo(0, 0)
     document.title = `${screenName(pathname, (id) => bank.subjectById.get(id)?.name)} · Prelims PYQ`
   }, [pathname, bank])
+  // ...and keyboard and screen-reader focus go to its heading, so the new screen is announced and Tab starts
+  // inside it instead of back at the link that was followed. Not on the first load: nothing was followed.
+  const toHeading = () => focusOn('h1', main.current ?? undefined) || focusOn(main.current)
+  const shown = useRef(pathname)
+  useEffect(() => {
+    if (shown.current === pathname) return
+    shown.current = pathname
+    toHeading()
+  }, [pathname])
   // a question on screen gets the whole phone: no tab bar
   const focused =
     pathname === '/practice' || pathname === '/drill' || pathname === '/options/practice' || /^\/mock\/[^/]+$/.test(pathname)
 
   return (
-    <div className={'app' + (focused ? ' is-focused' : '')}>
+    <div className={'app' + (focused ? ' is-focused' : '') + (progress.settings?.shortcuts === false ? ' no-shortcuts' : '')}>
+      <a
+        className="skip-link"
+        href="#main"
+        onClick={(e) => {
+          // the address after # is the screen, so the link must not change it: just move focus
+          e.preventDefault()
+          toHeading()
+        }}
+      >
+        Skip to the main content
+      </a>
       <nav className="nav" aria-label="Main">
         <span className="brand">Prelims PYQ</span>
         <div className="nav-tabs">
@@ -85,7 +113,8 @@ function Shell() {
           ))}
         </div>
       </nav>
-      <main>
+      <main id="main" ref={main}>
+        {NO_HEADING.has(pathname) && <h1 className="sr-only">{screenName(pathname, () => undefined)}</h1>}
         <ErrorBoundary resetKey={pathname}>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -108,6 +137,8 @@ function Shell() {
         </Routes>
         </ErrorBoundary>
       </main>
+      {/* always in the page, filled by announce(): short messages for screen readers (the verdict, time left) */}
+      <div id={LIVE_REGION_ID} className="sr-only" aria-live="polite" aria-atomic="true" />
     </div>
   )
 }

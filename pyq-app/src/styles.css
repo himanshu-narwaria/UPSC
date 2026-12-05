@@ -60,7 +60,7 @@
   --s5: #6da7ec;
   --s6: #5598e7;
   --s7: #3987e5;
-  --s8: #2a78d6;
+  --s8: #2672d0;
   --s9: #256abf;
   --s10: #1c5cab;
   --s11: #184f95;
@@ -108,7 +108,7 @@
     --s2: #184f95;
     --s3: #1c5cab;
     --s4: #256abf;
-    --s5: #2a78d6;
+    --s5: #2672d0;
     --s6: #3987e5;
     --s7: #5598e7;
     --s8: #6da7ec;
@@ -155,7 +155,7 @@
   --s2: #184f95;
   --s3: #1c5cab;
   --s4: #256abf;
-  --s5: #2a78d6;
+  --s5: #2672d0;
   --s6: #3987e5;
   --s7: #5598e7;
   --s8: #6da7ec;
@@ -1402,7 +1402,8 @@ table.data tbody th {
 .heat-4 { background: var(--s4); }
 .heat-5 { background: var(--s5); }
 .heat-6 { background: var(--s6); }
-.heat-7 { background: var(--s7); color: #fff !important; }
+/* white on --s7 is 3.6:1; the dark text is 5.4:1. From --s8 on, white is 4.7:1 or more */
+.heat-7 { background: var(--s7); }
 .heat-8 { background: var(--s8); color: #fff !important; }
 .heat-9 { background: var(--s9); color: #fff !important; }
 .heat-10 { background: var(--s10); color: #fff !important; }
@@ -1558,6 +1559,8 @@ table.data tbody th {
 .practice .q-layout.has-passage,
 .mock-layout {
   display: grid;
+  /* minmax(0, …): the column may be narrower than its widest content, so a small phone never scrolls sideways */
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
 }
 @media (min-width: 1100px) {
@@ -1566,7 +1569,7 @@ table.data tbody th {
     max-width: 1240px;
   }
   .practice .q-layout.has-passage {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: start;
   }
   .practice .q-layout.has-passage .passage {
@@ -1578,7 +1581,7 @@ table.data tbody th {
 }
 @media (min-width: 900px) {
   .mock-layout {
-    grid-template-columns: 1fr 290px;
+    grid-template-columns: minmax(0, 1fr) 290px;
     align-items: start;
   }
 }
@@ -2547,7 +2550,8 @@ span.md {
   font-weight: 600;
 }
 .option.is-out {
-  opacity: 0.55;
+  /* faded, but its text still 4.5:1 or more against the option */
+  opacity: 0.7;
 }
 .option.is-out .md {
   text-decoration: line-through;

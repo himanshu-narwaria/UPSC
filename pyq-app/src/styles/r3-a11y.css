@@ -1,1 +1,243 @@
 /* Styles added by the "a11y" stream of the third-review fixes (5 Dec 2026). */
+
+/* ---------- skip link: the first Tab stop on every screen, shown only while it has focus ---------- */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 11px 16px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--bg);
+  font: 600 0.9rem/1.2 var(--head);
+  text-decoration: none;
+  transform: translateY(-300%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* ---------- headings that screens did not have ---------- */
+/* text that receives focus by script (a heading on a new screen or question, the verdict after answering)
+   is not a control, so it gets no focus ring: the ring stays the mark of things you can press */
+h1[tabindex='-1']:focus,
+h2[tabindex='-1']:focus,
+main[tabindex='-1']:focus,
+.verdict[tabindex='-1']:focus {
+  outline: none;
+}
+/* the title in the bar above a question is now the screen's main heading; it looks as it did */
+.session-title h1 {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+h2.q-meta-strong {
+  margin: 0;
+  letter-spacing: normal;
+}
+/* headings that moved up a level keep their size */
+.summary h1 {
+  font-size: 1.6rem;
+}
+.empty h1 {
+  font-size: 1.15rem;
+}
+
+/* ---------- the mock on a small phone ---------- */
+/* Previous, All questions and Next need 364px side by side; a 360px phone has 328px and a 320px one 288px */
+@media (max-width: 400px) {
+  .mock-run .pager {
+    gap: 6px;
+  }
+  .mock-run .pager .btn {
+    min-width: 44px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+@media (max-width: 350px) {
+  /* the arrow alone; the word stays for screen readers */
+  .mock-run .pager-word {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+/* a long word or web address in a question wraps instead of widening the page (tables keep their own
+   sideways scroll: break-word, unlike anywhere, leaves their column widths alone) */
+.q-stem,
+.option > .md,
+.judge-text,
+.drill-statement {
+  overflow-wrap: break-word;
+}
+/* lists laid out as a grid: the one column may be narrower than a long word in it */
+.options,
+.judge-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+/* Sure / Fairly sure / Guess: three across even at 320px. There the key hints go (a phone has no keys)
+   and "Fairly sure" may take two lines */
+@media (max-width: 350px) {
+  .commit-buttons {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .commit-buttons .btn {
+    white-space: normal;
+    padding: 8px 4px;
+    font-size: 0.9rem;
+  }
+  .commit-buttons kbd {
+    display: none;
+  }
+}
+/* Me, "Answer key sources by paper": file names such as AnsKey-CSP-18-Paper-I.pdf wrap */
+.sources li {
+  overflow-wrap: anywhere;
+}
+/* "Abandon without scoring": a link in small type, given the height of a finger */
+.abandon-link {
+  display: inline-block;
+  padding: 8px 0;
+}
+
+/* ---------- keyboard shortcuts turned off on Me: no key hints ---------- */
+.no-shortcuts kbd,
+.no-shortcuts .options-practice .keys-hint {
+  display: none;
+}
+
+/* ---------- contrast ---------- */
+/* "Not UPSC questions" in the dark: was 2.95:1 */
+:root[data-theme='dark'] .options-badge {
+  color: color-mix(in srgb, var(--opt) 50%, var(--ink));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .options-badge {
+    color: color-mix(in srgb, var(--opt) 50%, var(--ink));
+  }
+}
+
+/* ---------- Windows High Contrast and other forced colours ----------
+   The system replaces every background and text colour, so "filled in" no longer shows. Each state gets a
+   mark that survives: the system's highlight colours, a thicker or dashed edge, or an outline.
+   forced-color-adjust: none on the filled marks stops the system painting its own background behind
+   their text, which would hide it; their colours are all system colours, so they follow the user's theme. */
+@media (forced-colors: active) {
+  /* the mock's list of questions: answered = filled, marked for review = dashed edge, current = outline */
+  .pal.is-answered {
+    forced-color-adjust: none;
+    background: Highlight;
+    border-color: Highlight;
+    color: HighlightText;
+  }
+  .pal.is-marked {
+    border: 3px dashed ButtonText;
+  }
+  .pal.is-answered.is-marked {
+    border-color: HighlightText;
+  }
+  .pal.is-marked::after {
+    background: ButtonText;
+    box-shadow: none;
+  }
+  .pal.is-answered.is-marked::after {
+    background: HighlightText;
+  }
+  .pal.is-current {
+    outline: 3px solid CanvasText;
+    outline-offset: 2px;
+  }
+  /* ✓ / ✗ on a statement, and every other button that stays pressed */
+  .jb.is-on,
+  .chip.is-on,
+  .seg button.is-on,
+  .btn-quiet.is-on {
+    forced-color-adjust: none;
+    background: Highlight;
+    border-color: Highlight;
+    color: HighlightText;
+  }
+  /* options: chosen = highlight edge, correct = thick solid edge, your wrong answer = thick dashed edge */
+  .option.is-selected {
+    border: 3px solid Highlight;
+  }
+  .option.is-selected .option-key {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+  }
+  .option.is-correct {
+    border: 3px solid CanvasText;
+  }
+  .option.is-correct .option-key {
+    forced-color-adjust: none;
+    background: CanvasText;
+    color: Canvas;
+  }
+  .option.is-wrong {
+    border: 3px dashed CanvasText;
+  }
+  .option.is-out {
+    opacity: 1;
+  }
+  .option.is-out .md {
+    text-decoration-thickness: 2px;
+  }
+  .verdict {
+    border: 2px solid CanvasText;
+  }
+  .verdict-bad {
+    border-style: dashed;
+  }
+  /* statement rows after the answer: judged right = solid bar, judged wrong = dashed bar */
+  .judge-row.is-right {
+    border-left: 4px solid CanvasText;
+  }
+  .judge-row.is-wrong {
+    border-left: 4px dashed CanvasText;
+  }
+  /* progress rings: a thin track and a thick arc in the highlight colour */
+  .ring-track {
+    stroke: GrayText;
+    stroke-width: 2px;
+  }
+  .ring-fill,
+  .ring.is-done .ring-fill {
+    stroke: Highlight;
+  }
+  .progress-track {
+    border: 1px solid CanvasText;
+  }
+  .progress-track div {
+    background: Highlight;
+  }
+  /* "Asked 41×" chips: the hotter the topic, the heavier the edge */
+  .heat-chip {
+    border: 1px solid CanvasText;
+  }
+  .heat-chip.heat-l2 {
+    border-width: 2px;
+  }
+  .heat-chip.heat-l3 {
+    border-width: 3px;
+  }
+  /* the Trends grid: every count keeps a box, and the busiest third a heavier one */
+  .heat-cell a {
+    border: 1px solid LinkText;
+  }
+  .heat-cell a.heat-9,
+  .heat-cell a.heat-10,
+  .heat-cell a.heat-11,
+  .heat-cell a.heat-12 {
+    border-width: 3px;
+  }
+  .timer.is-low {
+    border: 2px dashed CanvasText;
+  }
+}

@@ -1,3 +1,4 @@
+import { announce, focusOn, QUESTION_HEADING, QUESTION_HEADING_SELECTOR } from '../lib/a11y'
 import { shortcutBlocked } from '../lib/keys'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
@@ -66,6 +67,24 @@ export default function MockRun() {
   const cursor = mock ? Math.min(mock.cursor, questions.length - 1) : 0
   const q = questions[cursor]
 
+  // the clock is not read out as it ticks; a screen reader hears it at 10, 5 and 1 minutes to go
+  const minutesLeft = left <= 60_000 ? 1 : left <= 5 * 60_000 ? 5 : left <= 10 * 60_000 ? 10 : 0
+  const warned = useRef(minutesLeft)
+  useEffect(() => {
+    if (live && minutesLeft && minutesLeft !== warned.current) announce(minutesLeft === 1 ? '1 minute left' : `${minutesLeft} minutes left`)
+    warned.current = minutesLeft
+  }, [live, minutesLeft])
+
+  // the list of all questions closed without choosing one: its button gets focus back (Modal does that).
+  // After choosing one, focus belongs on the new question's heading.
+  const picked = useRef(false)
+  const paletteOpen = useRef(false)
+  paletteOpen.current = palette
+  useEffect(() => {
+    if (!palette && picked.current) focusOn(QUESTION_HEADING_SELECTOR)
+    picked.current = false
+  }, [palette])
+
   useEffect(() => {
     if (!q || !live) return
     visit.current = { qid: q.id, at: Date.now() }
@@ -86,6 +105,7 @@ export default function MockRun() {
     (i: number) => {
       if (i < 0 || i >= questions.length) return
       actions.updateMock(id, (m) => ({ ...m, cursor: i }))
+      picked.current = paletteOpen.current
       setPalette(false)
       window.scrollTo(0, 0)
     },
@@ -144,6 +164,7 @@ export default function MockRun() {
       return { ...m, confidence }
     })
 
+  // every state is in the button's name, not only in its colour: "Question 4, answered, marked for review"
   const paletteGrid = (
     <div className="palette-grid">
       {questions.map((x, i) => {
@@ -153,20 +174,31 @@ export default function MockRun() {
           mock.answers[x.id] ? 'is-answered' : '',
           mock.review[x.id] ? 'is-marked' : '',
         ].join(' ')
+        const state = (mock.answers[x.id] ? 'answered' : 'not answered') + (mock.review[x.id] ? ', marked for review' : '')
         return (
-          <button key={x.id} className={cls} onClick={() => goto(i)} aria-label={`Question ${numberOf(x, i)}`}>
+          <button
+            key={x.id}
+            className={cls}
+            onClick={() => goto(i)}
+            aria-label={`Question ${numberOf(x, i)}, ${state}`}
+            aria-current={i === cursor ? 'true' : undefined}
+          >
             {numberOf(x, i)}
           </button>
         )
       })}
     </div>
   )
+  const toggleReview = () => {
+    announce(mock.review[q.id] ? `Question ${numberOf(q, cursor)} is no longer marked for review` : `Question ${numberOf(q, cursor)} marked for review`)
+    actions.updateMock(id, (m) => ({ ...m, review: { ...m.review, [q.id]: !m.review[q.id] } }))
+  }
 
   return (
     <div className="page mock-run">
       <header className="session-bar mock-bar">
         <div className="session-title">
-          <span className="truncate">{mockTitle(bank, mock)}</span>
+          <h1 className="truncate">{mockTitle(bank, mock)}</h1>
           <span className="muted">
             {answered} / {questions.length} answered
           </span>
@@ -184,16 +216,18 @@ export default function MockRun() {
           {q.passageId && <PassageBlock id={q.passageId} />}
           <article className="card q-card">
             <div className="q-meta">
-              <span className="q-meta-strong">
+              <h2 className="q-meta-strong" tabIndex={-1} {...QUESTION_HEADING}>
                 Question {numberOf(q, cursor)}
                 {isTest && <span className="muted"> · {q.year} paper</span>}
-              </span>
+                <span className="sr-only">{isTest ? `, ${cursor + 1} of ${questions.length}` : ` of ${questions.length}`}</span>
+              </h2>
               {mock.review[q.id] && <span className="tag tag-warn">Marked for review</span>}
             </div>
             <QuestionBody
               q={q}
               selected={chosen}
               onSelect={choose}
+              heading={null}
               ruledOut={new Set(CHOICES.filter((c) => !optionsLeft.includes(c)))}
               between={
                 q.statements && (
@@ -219,7 +253,7 @@ export default function MockRun() {
               <div className="row gap wrap">
                 <button
                   className={'btn btn-quiet btn-small' + (mock.review[q.id] ? ' is-warn' : '')}
-                  onClick={() => actions.updateMock(id, (m) => ({ ...m, review: { ...m.review, [q.id]: !m.review[q.id] } }))}
+                  onClick={toggleReview}
                 >
                   {mock.review[q.id] ? 'Unmark review' : 'Mark for review'}
                 </button>
@@ -246,8 +280,8 @@ export default function MockRun() {
           </article>
 
           <footer className="pager">
-            <button className="btn btn-quiet" disabled={cursor === 0} onClick={() => goto(cursor - 1)}>
-              ← Previous
+            <button className="btn btn-quiet pager-prev" disabled={cursor === 0} onClick={() => goto(cursor - 1)}>
+              ← <span className="pager-word">Previous</span>
             </button>
             <button className="btn btn-quiet palette-toggle" onClick={() => setPalette(true)}>
               All questions
@@ -303,6 +337,7 @@ export default function MockRun() {
               </div>
               <p className="small muted">
                 <Link
+                  className="abandon-link"
                   to="/mock"
                   onClick={(e) => {
                     if (window.confirm(`Abandon this ${isTest ? 'test' : 'mock'}? Its answers will be deleted and nothing is scored.`)) actions.deleteMock(id)
