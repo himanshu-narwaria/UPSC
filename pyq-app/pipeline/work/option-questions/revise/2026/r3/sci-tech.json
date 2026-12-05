@@ -1,0 +1,46 @@
+{
+ "year": 2026,
+ "group": "sci-tech",
+ "round": "r3",
+ "revised": [
+  {
+   "id": "op-2026-gs-048-1-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-048",
+   "item": "1",
+   "itemText": "It is a part of the Human Genome Project.",
+   "role": "false-statement",
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about the Human Genome Project (HGP):\n\n1. It was an international effort, completed in 2003.\n\n2. It found that the human genome contains about 3 million base pairs.\n\n3. It found that more than half of the human genome codes for proteins.\n\n4. It found that the DNA of any two persons differs in more than 1 per cent of its bases.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "The HGP was an international project (1990–2003), coordinated by the US Department of Energy and National Institutes of Health with partners such as the UK's Wellcome Trust, Japan, France, Germany and China. India's GenomeIndia Project (2020) is a separate national project, not a part of it.\n\n- **1 is correct.** It ran for 13 years and was completed in 2003.\n- **2 is not correct.** The genome has about 3164.7 million base pairs, that is, about **3 billion**.\n- **3 is not correct.** **Less than 2 per cent** codes for proteins; much of the rest is repeated sequences.\n- **4 is not correct.** About 99.9 per cent of the bases are exactly the same in all people, so differences are only about 0.1 per cent.\n\nSo only one statement is correct.\n\n*Made from statement 1 of UPSC 2026 GS Q48.*",
+   "facts": [
+    {
+     "claim": "HGP launched 1990, completed 2003 (13-year project), coordinated by US DoE and NIH with Wellcome Trust (UK) and contributions from Japan, France, Germany, China.",
+     "basis": "NCERT Biology Class XII, chapter 'Molecular Basis of Inheritance', section 'Human Genome Project'"
+    },
+    {
+     "claim": "Human genome has 3164.7 million bp; less than 2 per cent codes for proteins; 99.9 per cent of nucleotide bases are the same in all people.",
+     "basis": "NCERT Biology Class XII, chapter 'Molecular Basis of Inheritance', section 'Human Genome Project'"
+    },
+    {
+     "claim": "GenomeIndia is a DBT-funded Indian national project initiated in 2020.",
+     "basis": "PMO, 'PM's remarks at the start of Genome India Project', https://www.pmindia.gov.in/en/news_updates/pms-remarks-at-the-start-of-genome-india-project/; DBT GenomeIndia Digest, https://dbtindia.gov.in/sites/default/files/GenomeIndia-Digest-27-02-2024_1%20%281%29.pdf"
+    }
+   ],
+   "asOf": null,
+   "status": "checked",
+   "revisionNote": "Rebalance: Only three -> Only one. Statements 2 (3 billion, not 3 million) and 3 (under 2 per cent, not over half) are now false."
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

@@ -1,0 +1,50 @@
+{
+ "year": 2025,
+ "group": "current-ir",
+ "round": "r3",
+ "revised": [
+  {
+   "id": "op-2025-gs-021-I-2",
+   "year": 2025,
+   "sourceQid": "2025-gs-021",
+   "item": "I",
+   "itemText": "Austria",
+   "role": "false-statement",
+   "subject": "current-ir",
+   "topic": "international-organisations",
+   "format": "statements-how-many",
+   "stem": "Consider the following countries:\n\n1. Austria\n\n2. Croatia\n\n3. Finland\n\n4. Sweden\n\nHow many of the above are members of the European Union?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "d",
+   "explanation": "Membership of the EU and of NATO do not go together: a country can be in one and not the other.\n\n- **1. Austria: member.** It joined the EU in 1995, but is neutral and outside NATO.\n- **2. Croatia: member.** It joined in 2013, and is also in NATO (2009).\n- **3. Finland: member.** It joined the EU in 1995, and NATO only in April 2023.\n- **4. Sweden: member.** It joined the EU in 1995 along with Austria and Finland, and NATO only in March 2024.\n\nSo all four are EU members. The EU has 27 member states. Serbia, by contrast, is still only a candidate country (since March 2012).\n\n*Made from item I (Austria) of UPSC 2025 GS Q21.*",
+   "facts": [
+    {
+     "claim": "Austria (1995) and Croatia (2013) are EU member states; the EU has 27 members; Sweden joined in 1995.",
+     "basis": "European Union, EU countries, https://european-union.europa.eu/principles-countries-history/eu-countries_en"
+    },
+    {
+     "claim": "Serbia is a candidate country (status granted March 2012; accession negotiations opened 21 January 2014), not a member.",
+     "basis": "European Commission, Enlargement: Serbia, https://enlargement.ec.europa.eu/countries/serbia_en"
+    },
+    {
+     "claim": "Croatia joined NATO on 1 April 2009 and Sweden on 7 March 2024.",
+     "basis": "NATO, NATO member countries, https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    },
+    {
+     "claim": "Finland joined the EU in 1995 and NATO on 4 April 2023.",
+     "basis": "European Union, EU countries, https://european-union.europa.eu/principles-countries-history/eu-countries_en ; NATO, NATO member countries, https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    }
+   ],
+   "asOf": "December 2026",
+   "status": "checked-web",
+   "revisionNote": "Rebalance: Only three -> All four. Serbia (a candidate) is replaced by Finland (a member since 1995)."
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

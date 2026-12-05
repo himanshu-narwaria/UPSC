@@ -51,19 +51,19 @@
     "d": "None"
    },
    "answer": "a",
-   "explanation": "SEBI's AIF Regulations, 2012 sort privately pooled funds into three categories.\n\n- **Pair 1 is not correctly matched.** Hedge funds, which use diverse or complex trading strategies and may use leverage, including through derivatives, are **Category III** AIFs.\n- **Pair 2 is not correctly matched.** Private equity funds and debt funds are **Category II** AIFs, the category for funds that are in neither Category I nor Category III.\n- **Pair 3 is correctly matched.** Angel funds are a sub-category of venture capital funds, which belong to Category I along with SME, social and infrastructure funds.\n\nSo only one pair is correctly matched.\n\n*Made from item II (Hedge Funds) of UPSC 2025 GS Q1.*",
+   "explanation": "SEBI's AIF Regulations, 2012 sort privately pooled funds into three categories.\n\n- **Pair 1 is not correctly matched.** Hedge funds, which use diverse or complex trading strategies and may use leverage, including through derivatives, are **Category III** AIFs.\n- **Pair 2 is not correctly matched.** Private equity funds and debt funds are **Category II** AIFs, the category for funds that are in neither Category I nor Category III.\n- **Pair 3 is correctly matched.** Angel funds are Category I AIFs, the category that also has venture capital, SME, social and infrastructure funds. They were earlier registered as a sub-category of venture capital funds; since SEBI's revised framework of September 2025 they are a class of their own, 'Category I AIF – Angel Funds'.\n\nSo only one pair is correctly matched.\n\n*Made from item II (Hedge Funds) of UPSC 2025 GS Q1.*",
    "facts": [
     {
      "claim": "Category I AIFs include venture capital, SME, social venture and infrastructure funds; Category II includes private equity and debt funds; Category III includes hedge funds that use diverse or complex trading strategies and may use leverage, including through derivatives.",
      "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
     },
     {
-     "claim": "Angel funds are registered as a sub-category of venture capital funds under Category I ('Category I AIF - VCF - Angel Fund').",
-     "basis": "SEBI FAQs for registration as an AIF (January 2025), fee table, https://www.sebi.gov.in/sebi_data/faqfiles/jan-2025/1737459880769.pdf"
+     "claim": "All existing angel funds are treated as registered as 'Category I AIF – Angel Funds' instead of being a sub-category under 'Category I AIF – Venture Capital Funds'.",
+     "basis": "SEBI circular SEBI/HO/AFD/AFD-POD-1/P/CIR/2025/128 of 10 September 2025, 'Revised regulatory framework for Angel Funds under AIF Regulations', paragraph 10, https://www.sebi.gov.in/legal/circulars/sep-2025/revised-regulatory-framework-for-angel-funds-under-aif-regulations_96553.html"
     }
    ],
-   "asOf": null,
-   "status": "checked"
+   "asOf": "December 2026",
+   "status": "checked-web"
   },
   {
    "id": "op-2025-gs-001-III-1",
@@ -119,19 +119,27 @@
     "d": "Infrastructure funds"
    },
    "answer": "d",
-   "explanation": "Category I AIFs are funds that invest in areas the Government and regulators see as socially or economically desirable, with positive spillover effects on the economy. They include venture capital funds (including angel funds), SME funds, social funds and **infrastructure funds**.\n\n- Private equity funds and debt funds are **Category II** AIFs, the residual category that gets no specific incentives.\n- Hedge funds are **Category III** AIFs, which use complex trading strategies and may use leverage.\n\nCategory I and II funds are closed-ended with a minimum tenure of three years; Category III funds may be open-ended or closed-ended.\n\n*Made from item IV (Venture Capital) of UPSC 2025 GS Q1.*",
+   "explanation": "Category I AIFs are funds that invest in areas the Government and regulators see as socially or economically desirable, with positive spillover effects on the economy. They include venture capital funds, angel funds (a class of their own since September 2025, earlier a sub-category of venture capital funds), SME funds, social impact funds (called social venture funds until 2022), **infrastructure funds** and special situation funds.\n\n- Private equity funds and debt funds are **Category II** AIFs, the residual category that gets no specific incentives.\n- Hedge funds are **Category III** AIFs, which use complex trading strategies and may use leverage.\n\nCategory I and II funds are closed-ended with a minimum tenure of three years; Category III funds may be open-ended or closed-ended.\n\n*Made from item IV (Venture Capital) of UPSC 2025 GS Q1.*",
    "facts": [
     {
-     "claim": "Category I AIFs include venture capital funds, SME funds, social venture funds and infrastructure funds; Category II includes private equity and debt funds; Category III includes hedge funds.",
+     "claim": "As notified in 2012, Category I AIFs included venture capital funds, SME funds, social venture funds and infrastructure funds; Category II includes private equity and debt funds; Category III includes hedge funds.",
      "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
     },
     {
      "claim": "Category I and II AIFs are closed-ended with a minimum tenure of 3 years; Category III AIFs may be open-ended or closed-ended.",
      "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+    },
+    {
+     "claim": "All existing angel funds are treated as registered as 'Category I AIF – Angel Funds' instead of being a sub-category under 'Category I AIF – Venture Capital Funds'.",
+     "basis": "SEBI circular SEBI/HO/AFD/AFD-POD-1/P/CIR/2025/128 of 10 September 2025, 'Revised regulatory framework for Angel Funds under AIF Regulations', paragraph 10, https://www.sebi.gov.in/legal/circulars/sep-2025/revised-regulatory-framework-for-angel-funds-under-aif-regulations_96553.html"
+    },
+    {
+     "claim": "Regulation 3(4)(a), as amended up to 14 July 2026: Category I AIFs 'shall include venture capital funds, SME Funds, angel funds, social impact funds, infrastructure funds, special situation funds'. 'Social impact funds' replaced 'social venture funds' from 25 July 2022; special situation funds were added from 24 January 2022; angel funds were added from 9 September 2025. Regulation 13: Category I and II AIFs are close ended with a minimum tenure of three years; schemes of Category III may be open ended or close ended.",
+     "basis": "SEBI (Alternative Investment Funds) Regulations, 2012, amended up to July 14, 2026, https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1785301664601.pdf (listed at https://www.sebi.gov.in/legal/regulations/jul-2026/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-july-14-2026-_102975.html)"
     }
    ],
-   "asOf": null,
-   "status": "checked"
+   "asOf": "December 2026",
+   "status": "checked-web"
   },
   {
    "id": "op-2025-gs-002-1-1",
@@ -334,7 +342,7 @@
      "basis": "Directorate of Enforcement, 'History of ED', https://enforcementdirectorate.gov.in/about-us/history-of-ed/ (opened 28 Nov 2026)"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -627,7 +635,7 @@
     "d": "None"
    },
    "answer": "c",
-   "explanation": "The 2023 amendment, in force from 17 August 2023, was aimed at speeding up the exploration and mining of critical minerals.\n\n- **1 is correct.** Six of the twelve atomic minerals were delisted: minerals bearing lithium, titanium, beryllium, niobium, tantalum and zirconium. This opened them to the private sector through auctions.\n- **2 is correct.** A new exploration licence, granted through auction, allows reconnaissance and prospecting for 29 deep-seated and critical minerals listed in a new Seventh Schedule.\n- **3 is correct.** The Centre conducts the auction for the 24 minerals in Part D of the First Schedule, but the State Government grants the lease and receives the revenue.\n\nSo all three.\n\n*Made from statement III of UPSC 2025 GS Q6.*",
+   "explanation": "The 2023 amendment, in force from 17 August 2023, was aimed at speeding up the exploration and mining of critical minerals.\n\n- **1 is correct.** Six of the twelve atomic minerals were delisted: minerals bearing lithium, titanium, beryllium, niobium, tantalum and zirconium. This opened them to the private sector through auctions.\n- **2 is correct.** A new exploration licence, granted through auction, allows reconnaissance and prospecting for 29 deep-seated and critical minerals listed in a new Seventh Schedule.\n- **3 is correct.** The Centre conducts the auction for the critical minerals listed in Part D of the First Schedule (24 when the amendment was made), but the State Government grants the lease and receives the revenue.\n\nSo all three.\n\n*Made from statement III of UPSC 2025 GS Q6.*",
    "facts": [
     {
      "claim": "The amendment omitted six minerals (lithium, titanium, beryllium, niobium, tantalum and zirconium bearing minerals) from the list of twelve atomic minerals, empowered the Centre to exclusively auction critical minerals in Part D of the First Schedule with revenue accruing to the State Government, and introduced an exploration licence.",
@@ -638,11 +646,11 @@
      "basis": "PIB, Ministry of Mines, 13 December 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1985837"
     }
    ],
-   "asOf": null,
-   "status": "checked"
+   "asOf": "December 2026",
+   "status": "checked-web"
   },
   {
-   "id": "op-2025-gs-007-I-1",
+   "id": "op-2025-gs-007-I-2",
    "year": 2025,
    "sourceQid": "2025-gs-007",
    "item": "I",
@@ -651,15 +659,15 @@
    "subject": "economy",
    "topic": "financial-markets",
    "format": "statement-reason",
-   "stem": "Consider the following statements:\n\n**Statement I:**  \nA company has to pay interest on its bonds and debentures even in a year in which it earns no profit, whereas dividend on its equity shares is paid only out of profits.\n\n**Statement II:**  \nInterest on borrowed funds is a charge against the profits of a company, whereas dividend is an appropriation of its profits.\n\nWhich one of the following is correct in respect of the above statements?",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nA company has to pay interest on its bonds and debentures even in a year in which it earns no profit, whereas dividend on its equity shares is paid only out of profits.\n\n**Statement II:**  \nInterest on debentures, like dividend on shares, is an appropriation of the profits of a company and not a charge against them.\n\nWhich one of the following is correct in respect of the above statements?",
    "options": {
     "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
     "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
     "c": "Statement I is correct but Statement II is not correct",
     "d": "Statement I is not correct but Statement II is correct"
    },
-   "answer": "a",
-   "explanation": "This difference in how the two returns are treated is one reason why the return of a bondholder is more certain than that of a stockholder.\n\n- **Statement I is correct.** Interest is a contractual obligation. It has to be paid at the agreed rate whether the company makes a profit or a loss. Dividend can be declared only out of profits (of the current year or accumulated from earlier years), and only if the company decides to declare it.\n- **Statement II is correct.** Interest is an expense deducted before profit is arrived at. Dividend is a distribution out of the profit that remains after all expenses and taxes.\n\nBecause interest is a charge and not a share in profit, it must be paid regardless of profit. Statement II explains Statement I. Hence (a).\n\n*Made from Statement I of UPSC 2025 GS Q7.*",
+   "answer": "c",
+   "explanation": "This difference in how the two returns are treated is one reason why the return of a bondholder is more certain than that of a stockholder.\n\n- **Statement I is correct.** Interest is a contractual obligation. It has to be paid at the agreed rate whether the company makes a profit or a loss. Dividend can be declared only out of profits (of the current year or accumulated from earlier years), and only if the company decides to declare it.\n- **Statement II is not correct.** Interest is a **charge** against profits: an expense deducted before profit is arrived at. Only dividend is an **appropriation**, a distribution out of the profit that remains after all expenses and taxes.\n\nHence (c).\n\n*Made from Statement I of UPSC 2025 GS Q7.*",
    "facts": [
     {
      "claim": "Debenture holders get a fixed rate of interest that the company must pay whether or not it earns a profit; equity shareholders get a dividend only out of profits and are the residual owners.",
@@ -668,6 +676,10 @@
     {
      "claim": "Dividend can be declared or paid only out of the profits of the company for the year or of earlier years.",
      "basis": "Companies Act, 2013, Section 123"
+    },
+    {
+     "claim": "The payment of dividend is an appropriation of profits, whereas the payment of interest on debentures is a charge on profits and is to be paid even if there is no profit.",
+     "basis": "NCERT Class 12 Accountancy, Company Accounts and Analysis of Financial Statements, chapter 2 'Issue and Redemption of Debentures' (distinction between shares and debentures; interest on debentures), https://ncert.nic.in/textbook/pdf/leac202.pdf"
     }
    ],
    "asOf": null,
@@ -730,7 +742,7 @@
      "basis": "Insolvency and Bankruptcy Code, 2016, Section 53(1)"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -790,7 +802,7 @@
      "basis": "NISM / SEBI investor education material on equity derivatives; standard finance texts"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -886,7 +898,7 @@
    "status": "checked"
   },
   {
-   "id": "op-2025-gs-010-2-1",
+   "id": "op-2025-gs-010-2-2",
    "year": 2025,
    "sourceQid": "2025-gs-010",
    "item": "2",
@@ -895,15 +907,15 @@
    "subject": "economy",
    "topic": "public-finance",
    "format": "statements-how-many",
-   "stem": "Borrowings and disinvestment are both capital receipts of the Government. Consider the following capital receipts of the Central Government:\n\n1. Market borrowings through dated Government securities\n\n2. Proceeds of disinvestment in public sector enterprises\n\n3. Recoveries of loans and advances\n\n4. Borrowings against small savings\n\nHow many of the above are non-debt creating capital receipts?",
+   "stem": "Borrowings and disinvestment are both capital receipts of the Government. Consider the following capital receipts of the Central Government:\n\n1. Market borrowings through dated Government securities\n\n2. Proceeds of disinvestment in public sector enterprises\n\n3. Loans received from foreign governments and international organisations\n\n4. Borrowings against small savings\n\nHow many of the above are non-debt creating capital receipts?",
    "options": {
     "a": "Only one",
     "b": "Only two",
     "c": "Only three",
     "d": "All four"
    },
-   "answer": "b",
-   "explanation": "Capital receipts are of two kinds. Debt creating receipts add to what the Government owes. Non-debt creating receipts bring in money by reducing the Government's assets, without any obligation to repay.\n\n- **1 is debt creating.** Dated securities must be repaid with interest.\n- **2 is non-debt creating.** Selling shares in a public sector enterprise reduces an asset.\n- **3 is non-debt creating.** A loan given earlier is an asset, and its recovery reduces that asset.\n- **4 is debt creating.** Money raised against small savings is a liability of the Government.\n\nSo only two. This matters because the fiscal deficit is total expenditure minus revenue receipts and non-debt capital receipts.\n\n*Made from statement II of UPSC 2025 GS Q10.*",
+   "answer": "a",
+   "explanation": "Capital receipts are of two kinds. Debt creating receipts add to what the Government owes. Non-debt creating receipts bring in money by reducing the Government's assets, without any obligation to repay.\n\n- **1 is debt creating.** Dated securities must be repaid with interest.\n- **2 is non-debt creating.** Selling shares in a public sector enterprise reduces an asset.\n- **3 is debt creating.** A loan from a foreign government or an international organisation has to be repaid.\n- **4 is debt creating.** Money raised against small savings is a liability of the Government.\n\nSo only one. The other non-debt creating capital receipt is the recovery of loans that the Government gave earlier. This matters because the fiscal deficit is total expenditure minus revenue receipts and non-debt capital receipts.\n\n*Made from statement II of UPSC 2025 GS Q10.*",
    "facts": [
     {
      "claim": "Non-debt creating capital receipts are recoveries of loans and proceeds from the sale of PSU shares (disinvestment); borrowings are debt creating capital receipts.",
@@ -912,6 +924,10 @@
     {
      "claim": "Fiscal deficit is the difference between total expenditure and total receipts excluding debt capital receipts.",
      "basis": "Union Budget 2026-27, Budget at a Glance, https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag1.pdf"
+    },
+    {
+     "claim": "Capital receipts include market borrowings, loans received from foreign governments and international organisations, recoveries of loans, small savings and receipts from the sale of shares in PSUs; borrowings create debt, while recoveries of loans and disinvestment do not.",
+     "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 5 (Government Budget and the Economy), 'Capital Receipts'"
     }
    ],
    "asOf": null,
@@ -1526,7 +1542,7 @@
    "status": "checked"
   },
   {
-   "id": "op-2025-gs-016-c-1",
+   "id": "op-2025-gs-016-c-2",
    "year": 2025,
    "sourceQid": "2025-gs-016",
    "item": "c",
@@ -1535,15 +1551,15 @@
    "subject": "history-medieval",
    "topic": "early-medieval",
    "format": "statements-how-many",
-   "stem": "With reference to the Chola ruler Rajendra I, consider the following statements:\n\n1. He was the son of Rajaraja I.\n\n2. He built a new capital, Gangaikondacholapuram, after his expedition to the Ganga valley.\n\n3. He built the Rajarajeshvara (Brihadishvara) temple at Thanjavur.\n\n4. His forces raided Sri Lanka.\n\nHow many of the above statements are correct?",
+   "stem": "With reference to the Chola ruler Rajendra I, consider the following statements:\n\n1. He founded the Chola kingdom by capturing the Kaveri delta from the Muttaraiyar.\n\n2. He built a new capital, Gangaikondacholapuram, after his expedition to the Ganga valley.\n\n3. He built the Rajarajeshvara (Brihadishvara) temple at Thanjavur.\n\n4. His military campaigns were confined to the Indian mainland.\n\nHow many of the above statements are correct?",
    "options": {
     "a": "Only one",
     "b": "Only two",
     "c": "Only three",
     "d": "All four"
    },
-   "answer": "c",
-   "explanation": "Rajendra I continued the expansion begun by his father and is best known for his northern and overseas expeditions.\n\n- **1 is correct.** He was the son and successor of Rajaraja I.\n- **2 is correct.** After his armies reached the Ganga he took the title *Gangaikondachola* and built Gangaikondacholapuram, with a great Shiva temple.\n- **3 is incorrect.** The Rajarajeshvara temple at Thanjavur was built by his father, **Rajaraja I**.\n- **4 is correct.** He raided the Ganga valley, Sri Lanka and countries of South-East Asia, developing a navy for these expeditions.\n\nSo only three statements are correct.\n\n*Made from option (c) of UPSC 2025 GS Q16.*",
+   "answer": "a",
+   "explanation": "Rajendra I continued the expansion begun by his father, Rajaraja I, and is best known for his northern and overseas expeditions.\n\n- **1 is incorrect.** It was **Vijayalaya** who captured the Kaveri delta from the Muttaraiyar in the middle of the ninth century and built Thanjavur. Rajendra I came much later, as the son and successor of Rajaraja I.\n- **2 is correct.** After his armies reached the Ganga he took the title *Gangaikondachola* and built Gangaikondacholapuram, with a great Shiva temple.\n- **3 is incorrect.** The Rajarajeshvara temple at Thanjavur was built by his father, **Rajaraja I**.\n- **4 is incorrect.** He raided Sri Lanka and countries of South-East Asia as well as the Ganga valley, developing a navy for these expeditions.\n\nSo only one statement is correct.\n\n*Made from option (c) of UPSC 2025 GS Q16.*",
    "facts": [
     {
      "claim": "Rajaraja I's son Rajendra I continued his policies and raided the Ganga valley, Sri Lanka and countries of Southeast Asia, developing a navy; the temples of Thanjavur and Gangaikondacholapuram were built by Rajaraja and Rajendra.",
@@ -1556,6 +1572,10 @@
     {
      "claim": "Rajendra I assumed the title Gangaikondachola and built Gangaikondacholapuram after the northern expedition.",
      "basis": "Satish Chandra, History of Medieval India, chapter on the Chola empire"
+    },
+    {
+     "claim": "Vijayalaya, of the ancient chiefly family of the Cholas from Uraiyur, captured the Kaveri delta from the Muttaraiyar in the middle of the ninth century and built the town of Thanjavur.",
+     "basis": "NCERT Class 7, Our Pasts II, chapter 'New Kings and Kingdoms' (section on the Cholas)"
     }
    ],
    "asOf": null,
@@ -2134,7 +2154,7 @@
    "status": "checked-web"
   },
   {
-   "id": "op-2025-gs-021-I-2",
+   "id": "op-2025-gs-021-I-3",
    "year": 2025,
    "sourceQid": "2025-gs-021",
    "item": "I",
@@ -2143,15 +2163,15 @@
    "subject": "current-ir",
    "topic": "international-organisations",
    "format": "statements-how-many",
-   "stem": "Consider the following countries:\n\n1. Austria\n\n2. Croatia\n\n3. Serbia\n\n4. Sweden\n\nHow many of the above are members of the European Union?",
+   "stem": "Consider the following countries:\n\n1. Austria\n\n2. Croatia\n\n3. Finland\n\n4. Sweden\n\nHow many of the above are members of the European Union?",
    "options": {
     "a": "Only one",
     "b": "Only two",
     "c": "Only three",
     "d": "All four"
    },
-   "answer": "c",
-   "explanation": "Membership of the EU and of NATO do not go together: a country can be in one and not the other.\n\n- **1. Austria: member.** It joined the EU in 1995, but is neutral and outside NATO.\n- **2. Croatia: member.** It joined in 2013, and is also in NATO (2009).\n- **3. Serbia: not a member.** It has been a candidate country since March 2012, and accession talks opened in January 2014. It is outside NATO too.\n- **4. Sweden: member.** It joined the EU in 1995 along with Austria and Finland, and NATO only in March 2024.\n\nSo three of the four are EU members. The EU has 27 member states.\n\n*Made from item I (Austria) of UPSC 2025 GS Q21.*",
+   "answer": "d",
+   "explanation": "Membership of the EU and of NATO do not go together: a country can be in one and not the other.\n\n- **1. Austria: member.** It joined the EU in 1995, but is neutral and outside NATO.\n- **2. Croatia: member.** It joined in 2013, and is also in NATO (2009).\n- **3. Finland: member.** It joined the EU in 1995, and NATO only in April 2023.\n- **4. Sweden: member.** It joined the EU in 1995 along with Austria and Finland, and NATO only in March 2024.\n\nSo all four are EU members. The EU has 27 member states. Serbia, by contrast, is still only a candidate country (since March 2012).\n\n*Made from item I (Austria) of UPSC 2025 GS Q21.*",
    "facts": [
     {
      "claim": "Austria (1995) and Croatia (2013) are EU member states; the EU has 27 members; Sweden joined in 1995.",
@@ -2164,9 +2184,13 @@
     {
      "claim": "Croatia joined NATO on 1 April 2009 and Sweden on 7 March 2024.",
      "basis": "NATO, NATO member countries, https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    },
+    {
+     "claim": "Finland joined the EU in 1995 and NATO on 4 April 2023.",
+     "basis": "European Union, EU countries, https://european-union.europa.eu/principles-countries-history/eu-countries_en ; NATO, NATO member countries, https://www.nato.int/cps/en/natohq/topics_52044.htm"
     }
    ],
-   "asOf": "November 2026",
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -2534,7 +2558,7 @@
      "basis": "Standard atlas fact (Encyclopaedia Britannica, Paraná River); not opened in this run"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -3434,7 +3458,7 @@
    "status": "checked"
   },
   {
-   "id": "op-2025-gs-037-1-1",
+   "id": "op-2025-gs-037-1-2",
    "year": 2025,
    "sourceQid": "2025-gs-037",
    "item": "1",
@@ -3443,15 +3467,15 @@
    "subject": "environment",
    "topic": "species",
    "format": "statements-how-many",
-   "stem": "The Peacock tarantula is a spider and therefore an arachnid, not a crustacean. Consider the following animals:\n\n1. Scorpions\n\n2. Ticks\n\n3. Mites\n\n4. Prawns\n\nHow many of the above are also arachnids?",
+   "stem": "The Peacock tarantula is a spider and therefore an arachnid, not a crustacean. Consider the following animals:\n\n1. Scorpions\n\n2. Crabs\n\n3. Centipedes\n\n4. Prawns\n\nHow many of the above are also arachnids?",
    "options": {
     "a": "Only one",
     "b": "Only two",
     "c": "Only three",
     "d": "All four"
    },
-   "answer": "c",
-   "explanation": "Arachnids and crustaceans are separate classes of the phylum Arthropoda. Arachnids have four pairs of walking legs, a body in two main parts and no antennae; crustaceans have two pairs of antennae and are mostly aquatic.\n\n- **Scorpions** are arachnids.\n- **Ticks** are arachnids.\n- **Mites** are arachnids.\n- **Prawns** are crustaceans, like crabs, lobsters and shrimps.\n\nSo three of the four are arachnids. The IUCN Red List classifies the Peacock tarantula under class Arachnida, order Araneae (spiders). Like other spiders it is a predator feeding mainly on insects, so it is carnivorous, not omnivorous.\n\n*Made from statement I of UPSC 2025 GS Q37.*",
+   "answer": "a",
+   "explanation": "Arachnids and crustaceans are separate groups within the phylum Arthropoda. Arachnids have four pairs of walking legs, a body in two main parts and no antennae; crustaceans have two pairs of antennae and are mostly aquatic.\n\n- **Scorpions** are arachnids, like spiders, ticks and mites.\n- **Crabs** are crustaceans.\n- **Centipedes** are neither: they are myriapods, with one pair of legs on each of their many body segments.\n- **Prawns** are crustaceans, like lobsters and shrimps.\n\nSo only one of the four is an arachnid. The IUCN Red List classifies the Peacock tarantula under class Arachnida, order Araneae (spiders). Like other spiders it is a predator feeding mainly on insects, so it is carnivorous, not omnivorous.\n\n*Made from statement I of UPSC 2025 GS Q37.*",
    "facts": [
     {
      "claim": "Poecilotheria metallica: phylum Arthropoda, class Arachnida, order Araneae.",
@@ -3460,6 +3484,10 @@
     {
      "claim": "Class Arachnida includes spiders, scorpions, ticks and mites; prawns belong to Crustacea.",
      "basis": "NCERT Class XI Biology, chapter 'Animal Kingdom' (phylum Arthropoda); standard zoology classification"
+    },
+    {
+     "claim": "Centipedes belong to class Chilopoda (subphylum Myriapoda) and have one pair of legs on each body segment; crabs are crustaceans.",
+     "basis": "Standard zoology classification; Britannica, 'centipede', https://www.britannica.com/animal/centipede"
     }
    ],
    "asOf": null,
@@ -4118,7 +4146,7 @@
      "basis": "Indian Bureau of Mines, Indian Minerals Yearbook 2021, Nickel chapter, same URL"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -4186,7 +4214,7 @@
      "basis": "CPCB FAQ, https://cpcb.nic.in/uploads/Projects/Waste-Tyre/FAQ_Waste_Tyre.pdf"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -4390,7 +4418,7 @@
      "basis": "PIB, 18 April 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2018171 (GTRE); TBRL and DMRL locations and roles from writer's standard knowledge"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -5054,7 +5082,7 @@
      "basis": "Tripura Forest Department, protected areas page, https://forest.tripura.gov.in/node/75"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -5326,7 +5354,7 @@
      "basis": "Constitution of India, Article 201 and its proviso"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -6243,7 +6271,7 @@
     "d": "Statement I is not correct but Statement II is correct"
    },
    "answer": "a",
-   "explanation": "The 41 per cent applies to the divisible pool, not to everything the Union collects as tax.\n\n- **Statement I is correct.** The Fifteenth Finance Commission itself estimated gross tax revenue of ₹135.2 lakh crore for 2021-26, a divisible pool of ₹103 lakh crore and States' share of ₹42.2 lakh crore. That is about 31 per cent of gross tax revenue.\n- **Statement II is correct.** Under Article 270, cesses levied for specific purposes and surcharges (Article 271) are kept out of the divisible pool. The cost of collection is also deducted.\n\nBecause cesses and surcharges are excluded, the pool is smaller than gross tax revenue, and so the States' effective share is lower. Statement II explains Statement I. Hence (a).\n\n*Made from statement II of UPSC 2025 GS Q66.*",
+   "explanation": "The 41 per cent applies to the divisible pool, not to everything the Union collects as tax.\n\n- **Statement I is correct.** The Fifteenth Finance Commission itself estimated gross tax revenue of ₹135.2 lakh crore for 2021-26, a divisible pool of ₹103 lakh crore and States' share of ₹42.2 lakh crore. That is about 31 per cent of gross tax revenue.\n- **Statement II is correct.** Under Article 270, cesses levied for specific purposes and surcharges (Article 271) are kept out of the divisible pool. The cost of collection is also deducted.\n\nBecause cesses and surcharges are excluded, the pool is smaller than gross tax revenue, and so the States' effective share is lower. Statement II explains Statement I. Hence (a).\n\nThe Sixteenth Finance Commission (2026-31) has kept the States' share at 41 per cent of the divisible pool.\n\n*Made from statement II of UPSC 2025 GS Q66.*",
    "facts": [
     {
      "claim": "Gross tax revenue for 2021-26 was estimated at ₹135.2 lakh crore, the divisible pool (after deducting cesses, surcharges and cost of collection) at ₹103 lakh crore, and the States' share at 41 per cent at ₹42.2 lakh crore.",
@@ -6252,10 +6280,14 @@
     {
      "claim": "Taxes shared with States exclude surcharges under Article 271 and cesses levied for specific purposes under a law made by Parliament.",
      "basis": "Constitution of India, Articles 270 and 271"
+    },
+    {
+     "claim": "The Sixteenth Finance Commission (award period 2026-27 to 2030-31; report tabled on 1 February 2026) kept the States' share in the divisible pool at 41 per cent.",
+     "basis": "Explanatory Memorandum on the action taken on the recommendations of the Sixteenth Finance Commission, https://www.indiabudget.gov.in/doc/16fc.pdf ; PRS Legislative Research summary (non-official), https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
     }
    ],
-   "asOf": null,
-   "status": "checked"
+   "asOf": "December 2026",
+   "status": "checked-web"
   },
   {
    "id": "op-2025-gs-066-3-1",
@@ -6730,7 +6762,7 @@
    "status": "checked-web"
   },
   {
-   "id": "op-2025-gs-070-3-1",
+   "id": "op-2025-gs-070-3-2",
    "year": 2025,
    "sourceQid": "2025-gs-070",
    "item": "3",
@@ -6739,26 +6771,34 @@
    "subject": "economy",
    "topic": "industry-infrastructure",
    "format": "statements-how-many",
-   "stem": "With reference to the subsidy (central financial assistance) given to households under the 'PM Surya Ghar: Muft Bijli Yojana', consider the following statements:\n\n1. At the benchmark prices fixed when the scheme was approved, the maximum subsidy a household can get is ₹78,000.\n\n2. No additional subsidy is given for rooftop solar capacity beyond 3 kW.\n\n3. A household applies through the National Portal and can itself select the vendor to install the system.\n\n4. The subsidy is given only to households that are below the poverty line.\n\nHow many of the above statements are correct?",
+   "stem": "With reference to the subsidy (central financial assistance) given to households under the 'PM Surya Ghar: Muft Bijli Yojana', consider the following statements:\n\n1. The subsidy per kW is higher in special category States and Union Territories, such as those of the North-East, than in the rest of the country.\n\n2. No additional subsidy is given for rooftop solar capacity beyond 3 kW.\n\n3. A household applies through the National Portal and can itself select the vendor to install the system.\n\n4. The subsidy is given only for systems whose solar modules are made in India from cells made in India.\n\nHow many of the above statements are correct?",
    "options": {
     "a": "Only one",
     "b": "Only two",
     "c": "Only three",
     "d": "All four"
    },
-   "answer": "c",
-   "explanation": "The central financial assistance is 60 per cent of the system cost for capacity up to 2 kW and 40 per cent of the additional cost between 2 kW and 3 kW.\n\n- **1 is correct.** At the benchmark prices this works out to ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or more.\n- **2 is correct.** The assistance is capped at 3 kW, so a larger system gets the same ₹78,000.\n- **3 is correct.** Households apply on the National Portal, which also helps them choose the system size and a vendor.\n- **4 is incorrect.** There is no income test; any household with a suitable roof and a valid electricity connection can apply.\n\nSo only three. The scheme also plans to skill more than three lakh people.\n\n*Made from statement III of UPSC 2025 GS Q70.*",
+   "answer": "d",
+   "explanation": "The central financial assistance is 60 per cent of the benchmark cost for the first 2 kW and 40 per cent for the third kW.\n\n- **1 is correct.** In most States it is ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, so at most ₹78,000. In special category States and Union Territories (the North-East including Sikkim, Uttarakhand, Himachal Pradesh, Jammu and Kashmir, Ladakh, Andaman and Nicobar, Lakshadweep) it is ₹33,000 and ₹19,800, so at most ₹85,800.\n- **2 is correct.** The assistance stops at 3 kW; a larger system gets no more.\n- **3 is correct.** Households apply on the National Portal, which also helps them choose the system size and a vendor.\n- **4 is correct.** This domestic content requirement is an essential condition: a system that uses any other modules gets no assistance.\n\nSo all four. The scheme also plans to skill more than three lakh people.\n\n*Made from statement III of UPSC 2025 GS Q70.*",
    "facts": [
     {
      "claim": "Central financial assistance of 60% of system cost for 2 kW systems and 40% of additional system cost between 2 and 3 kW, capped at 3 kW; at current benchmark prices ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or higher; households apply through the National Portal and select a vendor.",
      "basis": "Cabinet release of 29 February 2024 on PM-Surya Ghar: Muft Bijli Yojana, https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pm-surya-ghar-muft-bijli-yojana/"
     },
     {
-     "claim": "Eligibility: the household must be Indian, own a house with a roof suitable for solar panels, have a valid electricity connection and not have availed any other solar subsidy; there is no income criterion. Households apply on the National Portal and select a vendor there.",
-     "basis": "PIB backgrounder on PM Surya Ghar: Muft Bijli Yojana, March 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf (opened November 2026)"
+     "claim": "Households apply for the subsidy through the National Portal, where they can also select a vendor to install the rooftop solar system; the scheme mandates the use of solar modules and cells produced in India.",
+     "basis": "PIB backgrounder on PM Surya Ghar: Muft Bijli Yojana, 13 March 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf (opened December 2026)"
+    },
+    {
+     "claim": "CFA is ₹30,000 per kWp for the first 2 kWp and ₹18,000 for the additional kWp (maximum ₹78,000); in special category States/UTs (Uttarakhand, Himachal Pradesh, J&K, Ladakh, the North-East including Sikkim, Andaman and Nicobar, Lakshadweep) it is ₹33,000 and ₹19,800 (maximum ₹85,800); no additional CFA beyond 3 kWp.",
+     "basis": "MNRE, Guidelines for PM-Surya Ghar: Muft Bijli Yojana, Central Financial Assistance to Residential Consumers (7 June 2024), paragraphs on benchmark cost and effective CFA; copy at https://jbvnl.co.in/SOLAR/Operational%20Guidelines%20to%20PM%20Suryaghar%207%20June%2024.pdf ; rates unchanged as reported on 1 September 2026, https://solarquarter.com/2026/09/01/pm-surya-ghar-scheme-mnre-details-rooftop-solar-subsidy-guidelines-for-residential-consumers/"
+    },
+    {
+     "claim": "Domestic Content Requirement: the solar modules must be domestically manufactured modules made from domestically manufactured cells; this is an essential condition for CFA, and the use of non-DCR modules in any form makes the installation ineligible for CFA.",
+     "basis": "MNRE, Guidelines for PM-Surya Ghar: Muft Bijli Yojana, Central Financial Assistance to Residential Consumers (7 June 2024), paragraph 5(m); copy at https://jbvnl.co.in/SOLAR/Operational%20Guidelines%20to%20PM%20Suryaghar%207%20June%2024.pdf ; still a condition as reported on 1 September 2026, https://solarquarter.com/2026/09/01/pm-surya-ghar-scheme-mnre-details-rooftop-solar-subsidy-guidelines-for-residential-consumers/"
     }
    ],
-   "asOf": "November 2026",
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -7486,7 +7526,7 @@
      "basis": "NCERT Class IX, Contemporary India I, chapter 1 'India: Size and Location'"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -7546,7 +7586,7 @@
      "basis": "Standard time-zone data; no official source opened in this run. Direction (Anadyr a day ahead) is confirmed by the official key of UPSC 2025 GS Q77"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -7690,7 +7730,7 @@
      "basis": "Standard atlas fact (Encyclopaedia Britannica, Botswana); not opened in this run"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -7935,10 +7975,10 @@
     "d": "Neither 1 nor 2"
    },
    "answer": "c",
-   "explanation": "The name 'rare earth' is misleading: these elements are not very rare, but workable deposits of them are.\n\n- **1 is correct.** A phosphor is a substance that gives off light when excited. Colour cathode-ray tubes and liquid-crystal displays use europium as the red phosphor, and no substitute for it is known.\n- **2 is correct.** The more abundant rare earths are about as common in the crust as copper, nickel or zinc. Even the two least abundant ones (thulium and lutetium) are nearly 200 times more common than gold. But they rarely collect into rich ore bodies, so most of the world's supply comes from only a handful of sources.\n\n*Made from Statement II of UPSC 2025 GS Q81.*",
+   "explanation": "The name 'rare earth' is misleading: these elements are not very rare, but workable deposits of them are.\n\n- **1 is correct.** A phosphor is a substance that gives off light when excited. Colour cathode-ray tubes and liquid-crystal displays have used europium as the red phosphor.\n- **2 is correct.** The more abundant rare earths are about as common in the crust as copper, nickel or zinc. Even the two least abundant ones (thulium and lutetium) are nearly 200 times more common than gold. But they rarely collect into rich ore bodies, so most of the world's supply comes from only a handful of sources.\n\n*Made from Statement II of UPSC 2025 GS Q81.*",
    "facts": [
     {
-     "claim": "Colour cathode-ray tubes and liquid-crystal displays used in computer monitors and televisions employ europium as the red phosphor; no substitute is known.",
+     "claim": "Colour cathode-ray tubes and liquid-crystal displays used in computer monitors and televisions employ europium as the red phosphor.",
      "basis": "USGS Fact Sheet 087-02, https://pubs.usgs.gov/fs/2002/fs087-02/"
     },
     {
@@ -7947,7 +7987,7 @@
     }
    ],
    "asOf": null,
-   "status": "checked"
+   "status": "checked-web"
   },
   {
    "id": "op-2025-gs-082-1-1",
@@ -7974,7 +8014,7 @@
      "basis": "PIB, Ministry of Railways, Indian Railways issues draft National Rail Plan, 18 December 2020, https://pib.gov.in/PressReleasePage.aspx?PRID=1681727"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -8102,7 +8142,7 @@
      "basis": "PIB, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2329355; ISRO, https://www.isro.gov.in/spadex_undocking_successful.html; PIB, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2088569"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -8758,7 +8798,7 @@
      "basis": "Mines and Minerals (Development and Regulation) Act, 1957, Section 3(e)"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -9306,7 +9346,7 @@
      "basis": "PIB, 'President presents Gandhi Peace Prize 2014 to ISRO' (jury list), https://archive.pib.gov.in/newsite/PrintRelease.aspx?relid=126777"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -9395,15 +9435,15 @@
     "d": "None"
    },
    "answer": "a",
-   "explanation": "An SBAS corrects satellite navigation signals over a region so that aircraft can use them safely. Because these systems follow common standards, an aircraft equipped for one can use the others, which makes air traffic management more uniform.\n\n- **Pair 1 is correctly matched.** WAAS (Wide Area Augmentation System) is the system of the USA.\n- **Pair 2 is not correctly matched.** EGNOS is Europe's system (European Geostationary Navigation Overlay Service).\n- **Pair 3 is not correctly matched.** MSAS is Japan's system, based on its MTSAT satellites.\n\nSo only one pair is correct; the regions in pairs 2 and 3 have been interchanged. GAGAN, developed by ISRO and AAI, is India's counterpart to these.\n\n*Made from statement II of UPSC 2025 GS Q94.*",
+   "explanation": "An SBAS corrects satellite navigation signals over a region so that aircraft can use them safely. Because these systems follow common standards, an aircraft equipped for one can use the others, which makes air traffic management more uniform.\n\n- **Pair 1 is correctly matched.** WAAS (Wide Area Augmentation System) is the system of the USA.\n- **Pair 2 is not correctly matched.** EGNOS is Europe's system (European Geostationary Navigation Overlay Service).\n- **Pair 3 is not correctly matched.** MSAS is Japan's system.\n\nSo only one pair is correct; the regions in pairs 2 and 3 have been interchanged. GAGAN, developed by ISRO and AAI, is India's counterpart to these.\n\n*Made from statement II of UPSC 2025 GS Q94.*",
    "facts": [
     {
-     "claim": "Other SBAS systems are the U.S. WAAS (Wide Area Augmentation System), Europe's EGNOS and Japan's MSAS (MTSAT); GAGAN is interoperable with other international SBAS systems.",
+     "claim": "Other SBAS systems are the U.S. WAAS (Wide Area Augmentation System), Europe's EGNOS and Japan's MSAS; GAGAN is interoperable with other international SBAS systems.",
      "basis": "Airports Authority of India, GAGAN website, https://gagan.aai.aero/gagan/"
     }
    ],
    "asOf": null,
-   "status": "checked"
+   "status": "checked-web"
   },
   {
    "id": "op-2025-gs-094-3-1",
@@ -9423,14 +9463,18 @@
     "d": "collect toll from vehicles on national highways without their stopping at plazas"
    },
    "answer": "a",
-   "explanation": "GEMINI stands for GAGAN Enabled Mariner's Instrument for Navigation and Information. It shows that GAGAN is useful outside aviation too.\n\nFishermen who go more than 10 to 12 km from the coast are out of reach of mobile phones and VHF radio; this gap cost lives during Cyclone Ockhi in 2017. GEMINI receives messages sent through the GAGAN satellites (GSAT-8, GSAT-10 and GSAT-15) and passes them by Bluetooth to a mobile phone app. The messages carry disaster warnings, Ocean State Forecasts and Potential Fishing Zone advisories. So **(a)** is right.\n\nThe device was developed by INCOIS (Ministry of Earth Sciences) with the Airports Authority of India. The other options describe uses that are not what GEMINI is for.\n\n*Made from statement III of UPSC 2025 GS Q94.*",
+   "explanation": "GEMINI stands for GAGAN Enabled Mariner's Instrument for Navigation and Information. It shows that GAGAN is useful outside aviation too.\n\nFishermen who go more than 10 to 12 km from the coast are out of reach of mobile phones and VHF radio; this gap cost lives during Cyclone Ockhi in 2017. GEMINI receives messages sent through the GAGAN satellites and passes them by Bluetooth to a mobile phone app. The messages carry disaster warnings, Ocean State Forecasts and Potential Fishing Zone advisories. So **(a)** is right.\n\nThe device was developed by INCOIS (Ministry of Earth Sciences) with the Airports Authority of India. The other options describe uses that are not what GEMINI is for.\n\n*Made from statement III of UPSC 2025 GS Q94.*",
    "facts": [
     {
      "claim": "On 9 October 2019 the Government launched the GAGAN Enabled Mariner's Instrument for Navigation and Information (GEMINI) device for dissemination of disaster warnings, Potential Fishing Zone advisories and Ocean State Forecasts to fishermen; mobile and VHF reach only 10-12 km from the coast, a gap felt during Cyclone Ockhi (2017); INCOIS with AAI developed it; it uses GAGAN's three satellites (GSAT-8, GSAT-10, GSAT-15) and passes data to a mobile through Bluetooth.",
      "basis": "PIB (Ministry of Earth Sciences), 9 October 2019, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1587564"
+    },
+    {
+     "claim": "ISRO's list of satellites launched so far (10 April 2025) shows GSAT-8 as not operational and GSAT-10 and GSAT-15 as operational, so the three GAGAN satellites named in 2019 are not all in service.",
+     "basis": "ISRO, https://www.isro.gov.in/media_isro/pdf/Satellites_launched_so_far_10th_April_2025.pdf"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked-web"
   },
   {
@@ -9818,7 +9862,7 @@
      "basis": "Lokpal and Lokayuktas Act, 2013, section 3(4)(i) and (iv) (text of the Act as published in the Gazette, https://prsindia.org/files/bills_acts/acts_parliament/2013/the-lokpal-and-lokayuktas-act,-2013.pdf)"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -9854,7 +9898,7 @@
      "basis": "Lokpal and Lokayuktas Act, 2013, section 37(2) (text of the Act as published in the Gazette, https://prsindia.org/files/bills_acts/acts_parliament/2013/the-lokpal-and-lokayuktas-act,-2013.pdf)"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {
@@ -9886,7 +9930,7 @@
      "basis": "Lokpal and Lokayuktas Act, 2013, section 4(3) (text of the Act as published in the Gazette, https://prsindia.org/files/bills_acts/acts_parliament/2013/the-lokpal-and-lokayuktas-act,-2013.pdf)"
     }
    ],
-   "asOf": null,
+   "asOf": "December 2026",
    "status": "checked"
   },
   {

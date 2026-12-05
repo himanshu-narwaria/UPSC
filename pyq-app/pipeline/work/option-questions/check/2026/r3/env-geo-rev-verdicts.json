@@ -1,0 +1,41 @@
+[
+ {
+  "id": "op-2026-gs-022-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Stem, key and explanation are right. Only the grounding of the new false statement is weak: facts cites 'NCERT Class XI Biology, Animal Kingdom (Primates)' for apes having no tail, but that chapter has no such passage. The factsheet already cited says it in terms ('tailless like all other apes'); basis replaced with it.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Hoolock gibbons are almost entirely arboreal, move mainly by brachiation, live in small groups of a mated pair with their offspring, and feed mainly on fruit.",
+     "basis": "Primate Info Net factsheet (Wisconsin National Primate Research Center), https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-hoolock-gibbon/"
+    },
+    {
+     "claim": "The hoolock gibbon is tailless, like all other apes.",
+     "basis": "Primate Info Net factsheet (Wisconsin National Primate Research Center), https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-hoolock-gibbon/"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2026-gs-026-2-2",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2026-gs-030-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "year": 2026,
+ "group": "economy",
+ "round": "r3",
+ "revised": [
+  {
+   "id": "op-2026-gs-088-c-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-088",
+   "item": "c",
+   "itemText": "Access, Usage, and Quality",
+   "role": "correct-option",
+   "subject": "economy",
+   "topic": "money-banking",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about the Financial Inclusion Index (FI-Index) of the Reserve Bank of India:\n\n1. It has been constructed without any base year.\n\n2. Of its three sub-indices, 'Usage' carries the highest weight.\n\n3. Besides banking, it covers the investment, insurance, postal and pension sectors.\n\n4. It is published annually.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "d",
+   "explanation": "The RBI introduced the FI-Index in August 2021 to measure financial inclusion on a single scale from 0 (complete exclusion) to 100 (full inclusion).\n\n- **1 is correct.** The RBI stated that the index was constructed without any base year.\n- **2 is correct.** The weights are Access 35%, **Usage 45%** and Quality 20%.\n- **3 is correct.** It covers banking, investments, insurance, postal and pension sectors, using 97 indicators.\n- **4 is correct.** It is published every July for the year ending March. It stood at 53.9 for March 2021 and 67.0 for March 2025.\n\nSo all four statements are correct.\n\n*Made from option (c) of UPSC 2026 GS Q88.*",
+   "facts": [
+    {
+     "claim": "FI-Index introduced 17 August 2021; covers banking, investments, insurance, postal and pension sectors; sub-indices Access 35%, Usage 45%, Quality 20%; 97 indicators; no base year; 0-100 scale; published annually in July; value 53.9 for March 2021.",
+     "basis": "RBI press release 2021-2022/703, https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52068"
+    },
+    {
+     "claim": "FI-Index for March 2025 was 67.0 against 64.2 in March 2024.",
+     "basis": "RBI press release, Financial Inclusion Index for March 2025, https://website.rbi.org.in/web/rbi/-/press-releases/financial-inclusion-index-for-march-2025"
+    }
+   ],
+   "asOf": "December 2026",
+   "status": "checked-web",
+   "revisionNote": "Rebalance: Only three -> All four. Statement 2 now names 'Usage', which does carry the highest weight."
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

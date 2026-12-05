@@ -1,0 +1,2097 @@
+[
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-001-a-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-001",
+  "item": "a",
+  "itemText": "Nat Bhairavi",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "music-dance-theatre",
+  "format": "direct",
+  "stem": "The Carnatic *melakarta* raga *Natabhairavi* uses the same set of notes as which one of the following Hindustani *thaats*?",
+  "options": {
+   "a": "Kafi",
+   "b": "Asavari",
+   "c": "Bhairavi",
+   "d": "Todi"
+  },
+  "answer": "b",
+  "explanation": "**Natabhairavi** has shuddha (natural) *re* with komal *ga*, *dha* and *ni*: the natural minor scale. The Hindustani thaat with exactly these notes is **Asavari**.\n\n- **Kafi** has only *ga* and *ni* komal; its Carnatic counterpart is Kharaharapriya.\n- **Bhairavi** thaat has all four of *re*, *ga*, *dha*, *ni* komal; its Carnatic counterpart is Hanumatodi.\n- Hindustani **Todi** thaat has komal *re*, *ga*, *dha* with tivra *ma*; it matches Shubhapantuvarali, not the Carnatic raga called Todi, which is a common trap.\n\nThese are equivalences of scale; the ragas performed in each system can still sound different.\n\n*Made from option (a) of UPSC 2026 GS Q1.*",
+  "facts": [
+   {
+    "claim": "Natabhairavi has the same scale as Asavari thaat.",
+    "basis": "Melakarta-thaat correspondence, https://en.wikipedia.org/wiki/Natabhairavi"
+   },
+   {
+    "claim": "Kafi = Kharaharapriya; Bhairavi = Hanumatodi; Hindustani Todi = Shubhapantuvarali.",
+    "basis": "https://en.wikipedia.org/wiki/Melakarta (thaat equivalents table); https://en.wikipedia.org/wiki/Hanumatodi"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "how-many: Only two",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-001-c-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-001",
+  "item": "c",
+  "itemText": "Hanumatodi",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "music-dance-theatre",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Carnatic *melakarta* | Hindustani *thaat* with the same notes |\n|---|---|---|\n| 1. | Hanumatodi | Bhairavi |\n| 2. | Kamavardhini | Purvi |\n| 3. | Kharaharapriya | Kalyan |\n| 4. | Mayamalavagowla | Bhairav |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "Bhatkhande's ten thaats each have a Carnatic *melakarta* with the same seven notes.\n\n- **1 is correct.** Hanumatodi has komal *re*, *ga*, *dha*, *ni*, the notes of Bhairavi thaat.\n- **2 is correct.** Kamavardhini (popularly Pantuvarali) matches Purvi: komal *re* and *dha*, tivra *ma*.\n- **3 is incorrect.** Kharaharapriya matches **Kafi**. Kalyan (Yaman) matches Mechakalyani.\n- **4 is correct.** Mayamalavagowla, the raga beginners learn first in Carnatic music, matches Bhairav: komal *re* and *dha*.\n\nSo three pairs are correctly matched.\n\n*Made from option (c) of UPSC 2026 GS Q1.*",
+  "facts": [
+   {
+    "claim": "Hanumatodi = Bhairavi thaat; Kamavardhini = Purvi; Kharaharapriya = Kafi; Mechakalyani = Kalyan; Mayamalavagowla = Bhairav.",
+    "basis": "Thaat-melakarta equivalents, https://en.wikipedia.org/wiki/Melakarta ; https://en.wikipedia.org/wiki/Hanumatodi"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-001-d-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-001",
+  "item": "d",
+  "itemText": "Dheera Shankarabharanam",
+  "role": "correct-option",
+  "subject": "art-culture",
+  "topic": "music-dance-theatre",
+  "format": "statements-code",
+  "stem": "With reference to the Carnatic raga *Dheera Shankarabharanam* and the classification of ragas, consider the following statements:\n\n1. Being a *melakarta* raga, it need not use all seven notes in its ascent and descent.\n\n2. Bilawal, the Hindustani scale to which it corresponds, is one of the ten *thaats* of the system put forward by Vishnu Narayan Bhatkhande.\n\n3. It is one of the 72 *melakartas*, a scheme that goes back to Venkatamakhin's *Chaturdandi Prakashika*.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Dheera Shankarabharanam, usually just called Shankarabharanam, is a parent scale of Carnatic music whose notes match the Bilawal thaat.\n\n- **1 is incorrect.** A melakarta is by definition *sampurna*: it uses all seven notes, in regular order, in both ascent and descent. Ragas that drop notes are *janya* (derived) ragas.\n- **2 is correct.** V.N. Bhatkhande (early 20th century) grouped Hindustani ragas under ten thaats: Bilawal, Kalyan, Khamaj, Kafi, Asavari, Bhairavi, Bhairav, Purvi, Marwa and Todi.\n- **3 is correct.** It is the 29th melakarta. Venkatamakhin's 17th-century *Chaturdandi Prakashika* worked out the 72 possible parent scales; the names used today were standardised later.\n\n*Made from option (d) of UPSC 2026 GS Q1.*",
+  "facts": [
+   {
+    "claim": "Dheera Shankarabharanam is the 29th melakarta; its notes match the Bilawal thaat.",
+    "basis": "https://en.wikipedia.org/wiki/Shankarabharanam_(raga) ; source note of UPSC 2026 GS Q1"
+   },
+   {
+    "claim": "Bhatkhande classified Hindustani ragas into ten thaats (Bilawal, Kalyan, Khamaj, Kafi, Asavari, Bhairavi, Bhairav, Purvi, Marwa, Todi).",
+    "basis": "https://en.wikipedia.org/wiki/Thaat"
+   },
+   {
+    "claim": "The 72-melakarta scheme derives from Venkatamakhin's Chaturdandi Prakashika; melakartas are sampurna in both arohana and avarohana.",
+    "basis": "https://en.wikipedia.org/wiki/Melakarta"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-002-a-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-002",
+  "item": "a",
+  "itemText": "Aiding the flow of remittances from India and maintaining India’s creditworthiness",
+  "role": "correct-option",
+  "subject": "history-modern",
+  "topic": "british-policies",
+  "format": "statements-code",
+  "stem": "With reference to the Hilton-Young Commission (1926) and what followed from it, consider the following statements:\n\n1. It recommended the setting up of a central bank for India.\n\n2. The Central Office of the Reserve Bank of India was located in Bombay from the very start.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "The Hilton-Young Commission (Royal Commission on Indian Currency and Finance) is remembered for the 1s 6d ratio and for proposing India's central bank.\n\n- **1 is correct.** The RBI's own history says the bank was set up on the basis of this Commission's recommendations; the idea was revived by the Central Banking Enquiry Committee (1931).\n- **2 is incorrect.** The Central Office was first in **Calcutta** and moved permanently to Bombay only in 1937.\n\nThe Reserve Bank of India Act, 1934 is the bank's statutory basis; it began operations on 1 April 1935 and was nationalised in 1949.\n\n*Made from option (a) of UPSC 2026 GS Q2.*",
+  "facts": [
+   {
+    "claim": "RBI was set up on the basis of the recommendations of the Hilton Young Commission.",
+    "basis": "RBI, Brief History, https://rbi.org.in/History/Brief_HiltonYoung.html ; RBI chronology 1926-35, https://rbi.org.in/scripts/chro_1926.aspx"
+   },
+   {
+    "claim": "RBI Act 1934; operations began 1 April 1935; Central Office first in Calcutta, moved permanently to Bombay in 1937.",
+    "basis": "RBI, About Us, https://www.rbi.org.in/scripts/AboutusDisplay.aspx"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-002-c-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-002",
+  "item": "c",
+  "itemText": "Encouraging export of cotton produce from India",
+  "role": "wrong-option",
+  "subject": "history-modern",
+  "topic": "british-policies",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIndian business opinion opposed the rupee-sterling ratio of 1 shilling 6 pence recommended by the Hilton-Young Commission and wanted a ratio of 1 shilling 4 pence.\n\n**Statement II:**  \nA higher exchange value of the rupee made Indian exports dearer abroad and imported goods cheaper in India.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "**Both statements are correct, and II explains I.**\n\n- **Statement I is correct.** Indian industrialists, exporters and nationalist opinion wanted the pre-war rate of 1s 4d. Purshotamdas Thakurdas, one of the Commission's Indian members, wrote a minute of dissent in favour of the lower rate.\n- **Statement II is correct and is the reason.** At 1s 6d a foreign buyer needed more sterling to buy the same rupee-priced goods, so Indian exports such as cotton and jute became dearer, while British manufactures became cheaper in India and competed harder with Indian industry.\n\nThis is why the ratio did not encourage exports of cotton produce: its effect ran the other way. Its real purpose was easing India's sterling payments in London.\n\n*Made from option (c) of UPSC 2026 GS Q2.*",
+  "facts": [
+   {
+    "claim": "Indian commercial opinion wanted 1s 4d; Purshotamdas Thakurdas wrote a minute of dissent to the Commission's report.",
+    "basis": "Royal Commission on Indian Currency and Finance (1926) report; summary in Bipan Chandra et al., India's Struggle for Independence; https://api.parliament.uk/historic-hansard/lords/1926/nov/18/indian-currency-and-finance"
+   },
+   {
+    "claim": "A higher external value of a currency makes exports dearer and imports cheaper.",
+    "basis": "NCERT Class 12 Macroeconomics, ch. 6 'Open Economy Macroeconomics' (exchange rate)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-002-d-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-002",
+  "item": "d",
+  "itemText": "Preventing depreciation of the Rupee in terms of gold",
+  "role": "wrong-option",
+  "subject": "history-modern",
+  "topic": "british-policies",
+  "format": "direct",
+  "stem": "Besides a rupee-sterling ratio, which monetary standard did the Hilton-Young Commission (1926) recommend for India?",
+  "options": {
+   "a": "Gold Exchange Standard",
+   "b": "Silver Standard",
+   "c": "Gold Bullion Standard",
+   "d": "Sterling Exchange Standard"
+  },
+  "answer": "c",
+  "explanation": "The Commission recommended a **Gold Bullion Standard**: the rupee would be convertible into gold bars at a fixed rate, but only in large minimum quantities, and no gold coins would circulate in India.\n\n- **(a)** The gold exchange standard was the existing arrangement, which the Commission wanted to replace.\n- **(b)** India's silver standard effectively ended when the mints were closed to the free coinage of silver in 1893.\n- **(d)** The rupee was linked to sterling after Britain left the gold standard in 1931, a later development.\n\n*Made from option (d) of UPSC 2026 GS Q2.*",
+  "facts": [
+   {
+    "claim": "The Hilton-Young Commission recommended a gold bullion standard for India, replacing the gold exchange standard.",
+    "basis": "Report of the Royal Commission on Indian Currency and Finance (1926); RBI, History of the Reserve Bank of India, Vol. 1; https://api.parliament.uk/historic-hansard/lords/1926/nov/18/indian-currency-and-finance"
+   },
+   {
+    "claim": "Indian mints closed to free coinage of silver in 1893; rupee linked to sterling after 1931.",
+    "basis": "RBI, History of the Reserve Bank of India, Vol. 1"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-003-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-003",
+  "item": "1",
+  "itemText": "The statements are associated with the emergence of urban life.",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "ancient-society-economy",
+  "format": "statements-how-many",
+  "stem": "With reference to towns of north India in the early historical period (from about the sixth century BCE), consider the following statements:\n\n1. Ring wells, made of pottery rings set one above another, seem to have been used in some cases as toilets and as drains and garbage dumps.\n\n2. A fine, glossy pottery known as Northern Black Polished Ware has been found at many of these sites.\n\n3. Associations of crafts persons and merchants, known as *shrenis*, were formed in this period.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "The \"second urbanisation\" of the Ganga valley left distinctive archaeological and literary traces.\n\n- **1 is correct.** Rows of pots or ceramic rings set one above another, called ring wells, are found in many towns; they seem to have served as toilets in some cases and as drains and garbage dumps.\n- **2 is correct.** Northern Black Polished Ware, a very fine pottery with a glossy finish, is found mostly in the northern part of the subcontinent at sites of this period.\n- **3 is correct.** Crafts persons and merchants formed associations called *shrenis*, which trained craftsmen, bought raw material and distributed finished goods.\n\nAll three point to towns, crafts and trade, the setting in which coins appear.\n\n*Made from item 1 of UPSC 2026 GS Q3.*",
+  "facts": [
+   {
+    "claim": "Ring wells were used as toilets in some cases and as drains and garbage dumps; NBPW is a fine glossy pottery found mostly in the north; shrenis were associations of crafts persons and merchants.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'Vital Villages, Thriving Towns'"
+   },
+   {
+    "claim": "NBPW is found at early historic urban sites.",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 2 'Kings, Farmers and Towns'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-003-I-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-003",
+  "item": "I",
+  "itemText": "Pali texts contain the first definite references to coins, e.g., kahapana, nikkha, kamsa, and kakanika.",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "buddhism-jainism",
+  "format": "statements-code",
+  "stem": "With reference to the *Tipitaka*, the Buddhist canon preserved in Pali, consider the following statements:\n\n1. The *Vinaya Pitaka* contains the rules and regulations for those who joined the *sangha*.\n\n2. The *Abhidhamma Pitaka* is a collection of stories of the Buddha's previous births.\n\n3. The *Sutta Pitaka* contains the teachings of the Buddha.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "explanation": "*Tipitaka* means \"three baskets\", the three collections into which the Buddha's teachings were compiled after his death.\n\n- **1 is correct.** The Vinaya Pitaka holds the rules for monks and nuns of the sangha.\n- **2 is incorrect.** The Abhidhamma Pitaka deals with **philosophical matters**. Stories of the Buddha's previous births are the **Jatakas**.\n- **3 is correct.** The Sutta Pitaka holds the Buddha's teachings (discourses).\n\nThese Pali texts are also a key source for economic history: they give the first definite references to coins such as the *kahapana*.\n\n*Made from statement I of UPSC 2026 GS Q3.*",
+  "facts": [
+   {
+    "claim": "Vinaya Pitaka: rules for those in the sangha; Sutta Pitaka: the Buddha's teachings; Abhidhamma Pitaka: philosophical matters.",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 4 'Thinkers, Beliefs and Buildings', section on how Buddhist texts were preserved"
+   },
+   {
+    "claim": "Jatakas are stories of the Buddha's previous lives.",
+    "basis": "NCERT Themes in Indian History Part I, ch. 4"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-004-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-004",
+  "item": "1",
+  "itemText": "Malegitti Shivalaya, Badami",
+  "role": "false-statement",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "direct",
+  "stem": "The Malegitti Shivalaya, a temple with a Dravida-style superstructure at Badami, was built under which dynasty?",
+  "options": {
+   "a": "Rashtrakutas",
+   "b": "Chalukyas of Badami",
+   "c": "Hoysalas",
+   "d": "Kakatiyas"
+  },
+  "answer": "b",
+  "explanation": "**(b) is correct.** Badami (ancient Vatapi) was the capital of the early Chalukyas, and the Malegitti Shivalaya is one of their structural temples, of the seventh to early eighth century. Its superstructure is Dravida, not Nagara.\n\n- **(a)** The Rashtrakutas overthrew the Chalukyas of Badami in the mid-eighth century; their great work is the Kailasa temple at Ellora.\n- **(c)** The Hoysalas (Belur, Halebidu) came several centuries later.\n- **(d)** The Kakatiyas ruled from Warangal in the Telugu country.\n\nAihole, Badami and Pattadakal together show the Chalukyas building in both northern and southern styles.\n\n*Made from statement 1 of UPSC 2026 GS Q4.*",
+  "facts": [
+   {
+    "claim": "Malegitti Shivalaya at Badami is an early Chalukya structural temple with a Dravida vimana.",
+    "basis": "Incredible India (Ministry of Tourism), https://www.incredibleindia.gov.in/en/karnataka/badami/malegitti-shivalaya-fort ; UNESCO Tentative List, Evolution of Temple Architecture: Aihole-Badami-Pattadakal, https://whc.unesco.org/en/tentativelists/5972/"
+   },
+   {
+    "claim": "Rashtrakutas replaced the Chalukyas of Badami in the 8th century.",
+    "basis": "NCERT Our Pasts II (Class 7), ch. 2 'New Kings and Kingdoms'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-004-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-004",
+  "item": "2",
+  "itemText": "Huchimalligudi Temple, Aihole",
+  "role": "true-statement",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "statements-code",
+  "stem": "With reference to Aihole in Karnataka, the site of the Huchimalligudi temple, consider the following statements:\n\n1. The Durga temple at Aihole has an apsidal (rounded-end) plan.\n\n2. The Aihole inscription of Pulakeshin II was composed by Harishena.\n\n3. Aihole lies on the banks of the Tungabhadra river.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Aihole, with dozens of early Chalukya temples, is often called a cradle of Indian temple architecture; its Huchimalligudi carries a curvilinear Nagara-style tower.\n\n- **1 is correct.** The Durga temple is apsidal in plan, rounded at the back like a Buddhist chaitya hall, and is surrounded by a pillared verandah.\n- **2 is incorrect.** The Aihole *prashasti* of Pulakeshin II, which records his victory over Harshavardhana, was composed by his court poet **Ravikirti**. Harishena composed the Prayaga (Allahabad pillar) *prashasti* of Samudragupta.\n- **3 is incorrect.** Aihole, like Pattadakal, lies on the **Malaprabha** river. Hampi is the famous site on the Tungabhadra.\n\n*Made from statement 2 of UPSC 2026 GS Q4.*",
+  "facts": [
+   {
+    "claim": "The Durga temple at Aihole is apsidal in plan.",
+    "basis": "UNESCO Tentative List, Evolution of Temple Architecture: Aihole-Badami-Pattadakal, https://whc.unesco.org/en/tentativelists/5972/ ; Encyclopaedia Britannica, 'Aihole'"
+   },
+   {
+    "claim": "Ravikirti, court poet of Pulakeshin II, composed his prashasti (Aihole inscription), which records the defeat of Harsha.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'New Empires and Kingdoms'"
+   },
+   {
+    "claim": "Aihole and Pattadakal are on the Malaprabha river.",
+    "basis": "ASI, Group of Monuments at Pattadakal, https://asi.nic.in/pages/WorldHeritagePattadakal"
+   },
+   {
+    "claim": "Harishena composed the prashasti of Samudragupta inscribed on the Allahabad pillar.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'New Empires and Kingdoms'"
+   },
+   {
+    "claim": "The Huchimalligudi temple at Aihole has a Nagara (rekha-prasada) shikhara.",
+    "basis": "Source note and key of UPSC 2026 GS Q4"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-004-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-004",
+  "item": "3",
+  "itemText": "Dashavatara Temple, Deogarh",
+  "role": "true-statement",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "statements-how-many",
+  "stem": "With reference to the Dashavatara temple at Deogarh, consider the following statements:\n\n1. It is located in the Lalitpur district of Uttar Pradesh.\n\n2. It is built in the *panchayatana* style, with a main shrine and smaller shrines at the four corners.\n\n3. It is dedicated to Vishnu, and its wall panels include a relief of Vishnu reclining on the serpent Ananta (*Sheshashayana*).\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "Deogarh's temple, of about the early sixth century CE, is one of the best surviving temples of the Gupta age.\n\n- **1 is correct.** It stands in Lalitpur district, Uttar Pradesh, in the Betwa valley.\n- **2 is correct.** It is an early example of the panchayatana plan: a main shrine on a rectangular plinth with four smaller corner shrines.\n- **3 is correct.** It is a Vishnu temple. Its three famous wall panels show Sheshashayana (Vishnu reclining on Ananta), Nara-Narayana, and Gajendramoksha (the rescue of the elephant).\n\nSo all three statements are correct. Its tower, now partly lost, was in the Nagara style.\n\n*Made from statement 3 of UPSC 2026 GS Q4.*",
+  "facts": [
+   {
+    "claim": "The Dashavatara temple at Deogarh (Lalitpur district, UP) is in panchayatana style, dedicated to Vishnu, with panels of Sheshashayana, Nara-Narayana and Gajendramoksha.",
+    "basis": "NCERT An Introduction to Indian Art Part I (Class 11), ch. 6 'Temple Architecture and Sculpture' (Deogarh)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-004-4-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-004",
+  "item": "4",
+  "itemText": "Virupaksha Temple, Pattadakal",
+  "role": "false-statement",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "direct",
+  "stem": "The Virupaksha temple at Pattadakal was built by Queen Lokamahadevi to commemorate her husband Vikramaditya II's victory over which one of the following?",
+  "options": {
+   "a": "The Cholas",
+   "b": "The Rashtrakutas",
+   "c": "The Pandyas",
+   "d": "The Pallavas"
+  },
+  "answer": "d",
+  "explanation": "**(d) is correct.** Around 740 CE Queen Lokamahadevi built the Virupaksha temple to celebrate Vikramaditya II's victory over the **Pallavas** of Kanchi. A second queen built the nearby Mallikarjuna temple for the same victory.\n\n- **(b)** The Rashtrakutas were the power that soon displaced the Chalukyas, not the defeated enemy.\n- **(a)** and **(c)** The imperial Cholas rose only in the ninth century; the Pandyas were not the target of this campaign.\n\nThe Virupaksha is the largest Dravida-style temple at Pattadakal. Pattadakal was inscribed as a UNESCO World Heritage Site in 1987.\n\n*Made from statement 4 of UPSC 2026 GS Q4.*",
+  "facts": [
+   {
+    "claim": "Virupaksha temple was built c. 740 by Queen Lokamahadevi to commemorate Vikramaditya II's victory over the Pallavas; Mallikarjuna temple built by another queen for the same victory.",
+    "basis": "ASI, Group of Monuments at Pattadakal, https://asi.nic.in/pages/WorldHeritagePattadakal ; UNESCO, https://whc.unesco.org/en/list/239"
+   },
+   {
+    "claim": "Pattadakal inscribed on the World Heritage List in 1987.",
+    "basis": "UNESCO, https://whc.unesco.org/en/list/239"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-005-b-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-005",
+  "item": "b",
+  "itemText": "Yaksha (demi-gods)",
+  "role": "correct-option",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "statements-code",
+  "stem": "With reference to *yaksha* and *yakshi* images of early India, consider the following statements:\n\n1. The famous chauri-bearing yakshi from Didarganj, Patna, is a bronze image.\n\n2. Yaksha worship was popular both before and after the coming of Buddhism.\n\n3. Large stone statues of yakshas have been found at places such as Patna, Vidisha and Mathura.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Yakshas, popular nature and guardian spirits, gave Indian sculpture some of its earliest large stone figures.\n\n- **1 is incorrect.** The Didarganj chauri-bearer is carved in **sandstone** and is famous for its mirror-like polish, a feature linked with Mauryan-period stonework.\n- **2 is correct.** Yaksha worship was popular before and after Buddhism and was absorbed into both Buddhism and Jainism; in Jain art each Tirthankara has an attendant yaksha and yakshi.\n- **3 is correct.** Large free-standing yaksha and yakshi statues come from Patna, Vidisha, Mathura and other places.\n\n*Made from option (b) of UPSC 2026 GS Q5.*",
+  "facts": [
+   {
+    "claim": "Yaksha worship was popular before and after Buddhism and was assimilated in Buddhism and Jainism; large yaksha statues found at Patna, Vidisha, Mathura; Didarganj chauri bearer is polished sandstone.",
+    "basis": "NCERT An Introduction to Indian Art Part I (Class 11), ch. 3 'Arts of the Mauryan Period'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   0
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-006-a-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-006",
+  "item": "a",
+  "itemText": "A joyous folk dance",
+  "role": "correct-option",
+  "subject": "art-culture",
+  "topic": "painting",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Site of mural painting | State |\n|---|---|---|\n| 1. | Bagh caves | Maharashtra |\n| 2. | Sittanavasal | Kerala |\n| 3. | Lepakshi | Karnataka |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "None of the three sites is paired with its own state.\n\n- **1 is incorrect.** The Bagh caves, Buddhist viharas with paintings close to the Ajanta style, are in Dhar district, **Madhya Pradesh**; the *hallisaka* dance scene is one of their well-known panels. Ajanta is the mural site in Maharashtra.\n- **2 is incorrect.** Sittanavasal, a Jain cave with paintings of the Pandya period, is in **Tamil Nadu** (Pudukkottai district).\n- **3 is incorrect.** Lepakshi, with Vijayanagara-period paintings in the Virabhadra temple, is in **Andhra Pradesh**.\n\nSo none of the pairs is correctly matched.\n\n*Made from option (a) of UPSC 2026 GS Q6.*",
+  "facts": [
+   {
+    "claim": "Bagh caves are in Dhar district, MP.",
+    "basis": "MP Tourism / ASI Bhopal Circle (Bagh caves, Dhar district); source note of UPSC 2026 GS Q6"
+   },
+   {
+    "claim": "Sittanavasal (Tamil Nadu) and Lepakshi (Virabhadra temple, Andhra Pradesh) are mural sites; the Ajanta caves are in Maharashtra.",
+    "basis": "NCERT An Introduction to Indian Art Part I (Class 11), ch. 5 'Later Mural Traditions'; UNESCO, Ajanta Caves, https://whc.unesco.org/en/list/242"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-006-c-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-006",
+  "item": "c",
+  "itemText": "The depiction of Shiva and Parvati on Kailasha",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "direct",
+  "stem": "The Kailasa temple at Ellora (Cave 16), well known for its sculpted panel of Ravana shaking Mount Kailasa, was carved under the patronage of which dynasty?",
+  "options": {
+   "a": "Chalukyas of Badami",
+   "b": "Pallavas",
+   "c": "Rashtrakutas",
+   "d": "Yadavas of Devagiri"
+  },
+  "answer": "c",
+  "explanation": "**(c) is correct.** The Kailasa (Kailashnath) temple, Cave 16 at Ellora, was cut out of a single rock in the eighth century under the **Rashtrakutas**, traditionally credited to Krishna I. It is a complete Dravida-style temple carved from the top down. Its panel of Ravana shaking Kailasa, with Shiva and Parvati seated above, is one of the best-known images of Indian sculpture.\n\n- **(a)** The Chalukyas of Badami were overthrown by the Rashtrakutas, though their temples influenced Ellora.\n- **(b)** The Pallavas built at Mamallapuram and Kanchipuram.\n- **(d)** The Yadavas ruled from Devagiri much later.\n\n*Made from option (c) of UPSC 2026 GS Q6.*",
+  "facts": [
+   {
+    "claim": "Kailasa temple (Cave 16) at Ellora is a Rashtrakuta monolithic temple of the 8th century, associated with Krishna I, with a panel of Ravana shaking Mount Kailasa.",
+    "basis": "NCERT An Introduction to Indian Art Part I (Class 11), ch. 4 'Post-Mauryan Trends' (Ellora caves) and ch. 6 'Temple Architecture and Sculpture'; ASI, Ellora Caves, https://asi.nic.in/pages/WorldHeritageEllora"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-006-d-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-006",
+  "item": "d",
+  "itemText": "Samudramanthan (Churning of the Ocean)",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "direct",
+  "stem": "A celebrated long bas-relief of the churning of the ocean of milk (*samudra manthan*) is found in which one of the following monuments?",
+  "options": {
+   "a": "Borobudur",
+   "b": "Shwedagon Pagoda",
+   "c": "Ananda Temple, Bagan",
+   "d": "Angkor Wat"
+  },
+  "answer": "d",
+  "explanation": "**(d) is correct.** Angkor Wat in Cambodia, built in the 12th century by the Khmer king Suryavarman II and dedicated to Vishnu, has long galleries of bas-reliefs. One of the most famous shows the gods and the asuras pulling the serpent Vasuki wound round Mount Mandara to churn the ocean, with Vishnu at the centre.\n\n- **(a) Borobudur** (Java), **(b) Shwedagon** (Yangon) and **(c) Ananda Temple** (Bagan) are all Buddhist monuments; their art is about the Buddha's life and teaching, not this Puranic myth.\n\nThe churning myth is linked with Vishnu's Kurma (tortoise) avatar, who held up the mountain.\n\n*Made from option (d) of UPSC 2026 GS Q6.*",
+  "facts": [
+   {
+    "claim": "Angkor Wat was built by Suryavarman II in the 12th century, dedicated to Vishnu, and has a bas-relief of the churning of the ocean of milk.",
+    "basis": "Encyclopaedia Britannica, 'Angkor Wat', https://www.britannica.com/topic/Angkor-Wat"
+   },
+   {
+    "claim": "Borobudur, Shwedagon and Ananda Temple are Buddhist monuments.",
+    "basis": "UNESCO, Borobudur Temple Compounds, https://whc.unesco.org/en/list/592 ; Britannica entries on Shwedagon Pagoda and Ananda Temple"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   3
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-007-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-007",
+  "item": "2",
+  "itemText": "In the ninth century, place-values become general in inscriptions all over India.",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "gupta-post-gupta",
+  "format": "statements-code",
+  "stem": "With reference to mathematics and astronomy in early India, consider the following statements:\n\n1. Aryabhata, in the *Aryabhatiya*, stated that day and night are caused by the rotation of the earth on its axis.\n\n2. *Lilavati*, a well-known work on arithmetic, was written by Brahmagupta.\n\n3. An inscription of 876 CE at Gwalior contains one of the earliest known inscriptional uses of a symbol for zero in India.\n\n4. The Indian system of counting with a special symbol for zero was adapted by the Arabs and then spread to Europe.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1, 3 and 4 only",
+   "c": "2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "explanation": "The decimal place-value system with zero is one of early India's best-known contributions.\n\n- **1 is correct.** Aryabhata (late fifth century) wrote the *Aryabhatiya* in Sanskrit and said that day and night are caused by the earth turning on its axis.\n- **2 is incorrect.** *Lilavati* was written by **Bhaskara II (Bhaskaracharya)** in the 12th century. Brahmagupta (7th century) wrote the *Brahmasphutasiddhanta*, which gave rules for working with zero.\n- **3 is correct.** The inscription at the Chaturbhuj temple, Gwalior, dated 876 CE, writes numbers such as 270 with a round zero; by the ninth century place-value numerals were general in inscriptions.\n- **4 is correct.** The system of counting with a symbol for zero was adapted by the Arabs and then spread to Europe.\n\n*Made from statement 2 of UPSC 2026 GS Q7.*",
+  "facts": [
+   {
+    "claim": "Aryabhata wrote the Aryabhatiyam and stated that day and night are caused by the rotation of the earth on its axis.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'Buildings, Paintings and Books'"
+   },
+   {
+    "claim": "Lilavati is by Bhaskara II; Brahmasphutasiddhanta by Brahmagupta.",
+    "basis": "Encyclopaedia Britannica, 'Bhaskara II' and 'Brahmagupta'"
+   },
+   {
+    "claim": "The Chaturbhuj temple inscription at Gwalior (876 CE) contains an early inscriptional zero.",
+    "basis": "https://en.wikipedia.org/wiki/Chaturbhuj_Temple,_Gwalior"
+   },
+   {
+    "claim": "Mathematicians in India invented a special symbol for zero; this system of counting was adapted by the Arabs and then spread to Europe.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'Buildings, Paintings and Books' (box on zero)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-008-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-008",
+  "item": "3",
+  "itemText": "Statement III suggests the emergence of a common property system.",
+  "role": "false-statement",
+  "subject": "history-ancient",
+  "topic": "prehistory-indus",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe large baked-brick houses of Harappan towns, with their own wells and bathing platforms, show that property there was held in common.\n\n**Statement II:**  \nBurials with ornaments and copper mirrors, and luxury goods such as faience vessels found mostly in the large cities, point to social and economic differences among the Harappans.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "explanation": "**Statement I is incorrect; Statement II is correct.**\n\n- **Statement I is incorrect.** Spacious houses with private wells, bathrooms and courtyards point to private household property and differences of wealth, not common ownership.\n- **Statement II is correct.** Archaeologists use two strands of evidence. Some burials contain pottery and ornaments, and a few have copper mirrors or jewellery. Rare objects made from costly non-local materials or by difficult technologies, such as little faience pots, are found mostly at large settlements like Mohenjodaro and Harappa and are rare in small ones like Kalibangan.\n\nTogether these suggest social differentiation within Harappan society.\n\n*Made from item 3 of UPSC 2026 GS Q8.*",
+  "facts": [
+   {
+    "claim": "Burial goods (pottery, ornaments, some copper mirrors) and the distribution of luxury items such as faience pots, concentrated in Mohenjodaro and Harappa and rare in Kalibangan, are used to track social differences.",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 1 'Bricks, Beads and Bones', section 'Tracking social differences'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "how-many: Only two",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-008-I-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-008",
+  "item": "I",
+  "itemText": "There is wide occurrence of spindle-whorls in the houses but absence of spinning wheels.",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "prehistory-indus",
+  "format": "statements-how-many",
+  "stem": "With reference to spinning and cloth in the Harappan civilisation, consider the following statements:\n\n1. Spindle whorls, used to spin thread, have been found made of terracotta and faience.\n\n2. Pieces of cloth were found at Mohenjodaro attached to the lid of a silver vase and to some copper objects.\n\n3. Cotton was probably grown at Mehrgarh long before the Harappan cities came up.\n\n4. Cotton was unknown to the Harappans, whose cloth was woven only from wool.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "Thread in Harappan towns was spun by hand at home: spindle whorls turn up in many houses, and there were no spinning wheels.\n\n- **1 is correct.** Spindle whorls of terracotta and faience have been found; they were used to spin thread.\n- **2 is correct.** Actual pieces of cloth were found at Mohenjodaro, attached to the lid of a silver vase and to some copper objects.\n- **3 is correct.** Cotton was probably grown at Mehrgarh from about 7,000 years ago, well before the cities.\n- **4 is incorrect.** The Harappans **did use cotton**; the Indus people are regarded as the earliest to produce it.\n\nSo three statements are correct.\n\n*Made from statement I of UPSC 2026 GS Q8.*",
+  "facts": [
+   {
+    "claim": "Cotton was probably grown at Mehrgarh from about 7000 years ago; pieces of cloth were found attached to the lid of a silver vase and some copper objects at Mohenjodaro; spindle whorls of terracotta and faience were used to spin thread.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'In the Earliest Cities'"
+   },
+   {
+    "claim": "The Indus people were the earliest to produce cotton; a piece of woven cotton was recovered from Mohenjodaro.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Harappan civilisation"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-008-II-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-008",
+  "item": "II",
+  "itemText": "Weights and measurement scales, complete with graduations have been discovered.",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "prehistory-indus",
+  "format": "statements-code",
+  "stem": "With reference to the weights used in the Harappan civilisation, consider the following statements:\n\n1. They were usually made of a stone called chert.\n\n2. They were generally cubical and had no markings.\n\n3. Both the lower and the higher denominations followed a decimal system.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "explanation": "Harappan exchange was regulated by a precise system of weights.\n\n- **1 is correct.** The weights were usually made of chert.\n- **2 is correct.** They were generally cubical, with no markings.\n- **3 is incorrect.** Only the higher denominations followed the decimal system. The **lower denominations were binary**: 1, 2, 4, 8, 16, 32 and so on, up to 12,800. The smaller weights were probably used for jewellery and beads.\n\nGraduated measuring scales have also been found, such as the shell scale from Mohenjodaro.\n\n*Made from statement II of UPSC 2026 GS Q8.*",
+  "facts": [
+   {
+    "claim": "Harappan weights were usually of chert, generally cubical, with no markings; lower denominations binary, higher decimal.",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 1 'Bricks, Beads and Bones', section 'Seals, script, weights'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-008-III-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-008",
+  "item": "III",
+  "itemText": "There are houses built in large part with baked bricks, around relatively spacious courtyards, with their own wells, bathing platforms, and large rooms.",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "prehistory-indus",
+  "format": "statements-how-many",
+  "stem": "With reference to the houses of the Lower Town at Mohenjodaro, consider the following statements:\n\n1. There were no windows in the walls along the ground level.\n\n2. The main entrance usually gave a direct view of the interior or the courtyard.\n\n3. Wells were rare, so most households depended on the Great Bath for their water.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "NCERT's account of the Lower Town shows a concern for privacy and water supply.\n\n- **1 is correct.** Houses had no windows in the walls along the ground level.\n- **2 is incorrect.** The main entrance did **not** give a direct view of the interior or the courtyard, again for privacy.\n- **3 is incorrect.** Many houses had their own wells, reached through a room often entered from the street; Mohenjodaro is estimated to have had about 700 wells. The Great Bath, on the Citadel, was probably used for a special ritual bath, not for daily supply.\n\nEvery house also had its own bathroom paved with bricks, drained into the street drains. So only one statement is correct.\n\n*Made from statement III of UPSC 2026 GS Q8.*",
+  "facts": [
+   {
+    "claim": "No windows in walls along ground level; main entrance did not give a direct view of interior or courtyard; many houses had wells; about 700 wells at Mohenjodaro; Great Bath on the Citadel probably for a special ritual bath.",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 1 'Bricks, Beads and Bones', sections 'Domestic architecture' and 'The Citadel'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-009-a-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-009",
+  "item": "a",
+  "itemText": "The Eka Movement was throughout supported and organized by the Congress while Bardoli Satyagraha was initially independent of Congress influence and was only in the last stages supported by the Congress.",
+  "role": "wrong-option",
+  "subject": "history-modern",
+  "topic": "revolts-movements",
+  "format": "direct",
+  "stem": "In its later phase, the Eka Movement in Awadh (1921–22) passed under the leadership of which one of the following?",
+  "options": {
+   "a": "Madari Pasi",
+   "b": "Baba Ramchandra",
+   "c": "Swami Sahajanand Saraswati",
+   "d": "Alluri Sitarama Raju"
+  },
+  "answer": "a",
+  "explanation": "**(a) is correct.** The Eka (unity) Movement began late in 1921 in north Awadh (Hardoi, Bahraich, Sitapur) with an initial push from Congress and Khilafat workers. It soon came under grassroots leaders such as **Madari Pasi**, who were not willing to accept the discipline of non-violence, and it was put down by March 1922. So it was not Congress-led throughout.\n\n- **(b)** Baba Ramchandra led the earlier Awadh Kisan Sabha agitation of 1920–21 (Pratapgarh, Rae Bareli).\n- **(c)** Swami Sahajanand Saraswati led the kisan sabha movement in Bihar in the 1930s.\n- **(d)** Alluri Sitarama Raju led the Rampa tribal rising in Andhra (1922–24).\n\n*Made from option (a) of UPSC 2026 GS Q9.*",
+  "facts": [
+   {
+    "claim": "Eka Movement (end 1921) in Hardoi, Bahraich, Sitapur; initial thrust from Congress and Khilafat; later led by Madari Pasi and other low-caste leaders not accepting non-violence; suppressed by March 1922.",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence, chapter 'Peasant Movements and Nationalism in the 1920s'"
+   },
+   {
+    "claim": "Baba Ramchandra led the Awadh peasant movement of 1920-21; Sahajanand led the Bihar Kisan Sabha; Alluri Sitarama Raju led the Rampa rebellion.",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence (chapters on peasant movements); Spectrum, A Brief History of Modern India, peasant and tribal movements"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-009-b-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-009",
+  "item": "b",
+  "itemText": "The Eka Movement was provided leadership by the taluqdars of Awadh, whereas the Bardoli Satyagraha was a movement of the landless labourers.",
+  "role": "wrong-option",
+  "subject": "history-modern",
+  "topic": "revolts-movements",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nSome small zamindars joined the Eka Movement in Awadh.\n\n**Statement II:**  \nMany small zamindars were themselves discontented with the heavy land revenue demand of the British.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "**Both statements are correct, and II explains I.**\n\n- **Statement I is correct.** The Eka Movement was a peasant protest against high rents (often well above the recorded rent), oppression by *thekedars* and share-rents, so it was directed against the taluqdars, not led by them. Yet it drew in not only tenants but also some small zamindars.\n- **Statement II is correct and is the reason.** These small zamindars were themselves unhappy with the government's heavy land revenue demand, which gave them common cause with the protest.\n\nEka meetings bound peasants by a vow to pay only the recorded rent, and on time, and to refuse forced labour.\n\n*Made from option (b) of UPSC 2026 GS Q9.*",
+  "facts": [
+   {
+    "claim": "The Eka Movement involved not only peasants but also some small zamindars disenchanted with the government's heavy land revenue demand; grievances were high rents, thekedars' oppression and share-rents.",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence, chapter 'Peasant Movements and Nationalism in the 1920s'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-009-c-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-009",
+  "item": "c",
+  "itemText": "The Bardoli Satyagraha was a campaign against the enhancement of land revenue, while the Eka Movement was a protest against excessive extraction of rents.",
+  "role": "correct-option",
+  "subject": "history-modern",
+  "topic": "gandhian-phase",
+  "format": "statements-code",
+  "stem": "With reference to the Bardoli Satyagraha (1928), consider the following statements:\n\n1. It was led by Vallabhbhai Patel.\n\n2. The Maxwell–Broomfield inquiry that followed found the increase in land revenue unjustified and reduced it.\n\n3. During this movement the women of Bardoli gave Patel the title of \"Sardar\".\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "Bardoli, in Surat district, Gujarat, was the best-organised Gandhian peasant campaign of the late 1920s.\n\n- **1 is correct.** Vallabhbhai Patel led the campaign against the enhancement of land revenue, with a network of Gandhian workers and camps across the taluka.\n- **2 is correct.** The inquiry by Broomfield, a judicial officer, and Maxwell, a revenue officer, concluded that the increase had been unjustified and cut the enhancement sharply; confiscated lands were restored.\n- **3 is correct.** It was the women of Bardoli who gave him the title \"Sardar\".\n\nSo all three statements are correct.\n\n*Made from option (c) of UPSC 2026 GS Q9.*",
+  "facts": [
+   {
+    "claim": "Bardoli Satyagraha (1928) led by Vallabhbhai Patel; the women of Bardoli gave him the title 'Sardar'; the Maxwell-Broomfield inquiry found the increase unjustified and reduced it.",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence, chapter 'Peasant Movements and Nationalism in the 1920s'; Spectrum, A Brief History of Modern India"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   4,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-009-d-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-009",
+  "item": "d",
+  "itemText": "The Eka Movement was located in the Varanasi and Mirzapur districts of the present-day U.P., while the Bardoli Satyagraha took place in Saurashtra.",
+  "role": "wrong-option",
+  "subject": "history-modern",
+  "topic": "revolts-movements",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Movement | Region |\n|---|---|---|\n| 1. | Eka Movement | Hardoi and Bahraich, Awadh |\n| 2. | Bardoli Satyagraha | Surat district, Gujarat |\n| 3. | Kheda Satyagraha | Saurashtra |\n| 4. | Tebhaga Movement | Malabar |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "explanation": "Peasant movements of the national period are often tested by their location.\n\n- **1 is correct.** The Eka Movement was centred in north Awadh: Hardoi, Bahraich and Sitapur.\n- **2 is correct.** Bardoli is a taluka of Surat district in mainland Gujarat.\n- **3 is incorrect.** Kheda (1918), Gandhi's satyagraha for remission of revenue after crop failure, was in Kheda district of central Gujarat, not Saurashtra.\n- **4 is incorrect.** Tebhaga (1946–47) was a sharecroppers' movement in **Bengal**, demanding two-thirds of the crop. Malabar is linked with the Mappila (Moplah) rising of 1921.\n\nSo two pairs are correctly matched.\n\n*Made from option (d) of UPSC 2026 GS Q9.*",
+  "facts": [
+   {
+    "claim": "Eka in Hardoi, Bahraich, Sitapur; Bardoli in Surat district; Kheda Satyagraha 1918 in Kheda district, Gujarat; Tebhaga 1946 in Bengal for two-thirds share of crop.",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence (chapters on peasant movements); NCERT Themes in Indian History Part III (Class 12), chapter 'Mahatma Gandhi and the Nationalist Movement' (Kheda); Spectrum, A Brief History of Modern India"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-010-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-010",
+  "item": "2",
+  "itemText": "Mention has been made in the Rigveda of the use of implements like parashu/kulisha (axe) and datra/sreni (sickle).",
+  "role": "false-statement",
+  "subject": "history-ancient",
+  "topic": "vedic-mahajanapadas",
+  "format": "statements-how-many",
+  "stem": "With reference to the tools and implements known from the *Rigveda*, consider the following statements:\n\n1. The *parashu* and the *datra* mentioned in it were an axe and a sickle respectively.\n\n2. *Ayas*, the metal named in it, is generally taken to mean iron.\n\n3. It has no word for the plough, as its people lived by cattle-rearing alone.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "The Rigveda names several farm and forest tools, though its people still worked without iron.\n\n- **1 is correct.** *Parashu* is the axe and *datra* the sickle, tools of clearing and harvesting.\n- **2 is incorrect.** Rigvedic *ayas* is taken to mean **copper or bronze**. Iron appears in the later Vedic texts as *shyama* or *krishna ayas*, the dark metal.\n- **3 is incorrect.** The Rigveda does know the plough: it mentions the ploughshare, and its people were acquainted with sowing, harvesting and threshing, though cattle-rearing was their chief occupation.\n\nSo only one statement is correct.\n\n*Made from information 2 of UPSC 2026 GS Q10.*",
+  "facts": [
+   {
+    "claim": "The Rigveda mentions parashu (axe) and datra (sickle).",
+    "basis": "Rigveda 10.53.9 (parashu) and 8.78.10 (datra, sickle: 'taking a sickle in hand'), https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc836950.html ; Monier-Williams, s.v. paraśu, dātra"
+   },
+   {
+    "claim": "Rigvedic ayas = copper or bronze; iron (shyama/krishna ayas) appears in later Vedic texts.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), chs. on the Rig Vedic age and the later Vedic phase"
+   },
+   {
+    "claim": "The ploughshare is mentioned in the Rigveda; its people knew sowing, harvesting and threshing, though pastoralism was their main occupation.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Rig Vedic age"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-011-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-011",
+  "item": "1",
+  "itemText": "The Nadi-Sukta of the Rigveda",
+  "role": "false-statement",
+  "subject": "history-ancient",
+  "topic": "vedic-mahajanapadas",
+  "format": "direct",
+  "stem": "Which river is praised in the *Rigveda* as *naditama*, 'the best of rivers'?",
+  "options": {
+   "a": "Sindhu",
+   "b": "Ganga",
+   "c": "Yamuna",
+   "d": "Saraswati"
+  },
+  "answer": "d",
+  "explanation": "**(d) is correct.** A Rigvedic hymn to the **Saraswati** calls it *ambitame, naditame, devitame*: best of mothers, best of rivers, best of goddesses. It is often identified with the Ghaggar-Hakra.\n\n- **(a)** The Sindhu (Indus) is the river most often mentioned in the Rigveda, but the title *naditama* belongs to the Saraswati.\n- **(b)** and **(c)** The Ganga and Yamuna are mentioned only a few times; the Rigvedic world centred on the Indus and its tributaries.\n\nThe Nadistuti hymn of the tenth Mandala lists rivers from the Ganga in the east to the Indus and its western tributaries, a key source for Rigvedic geography but, being a hymn, no evidence for events of the geological past.\n\n*Made from statement 1 of UPSC 2026 GS Q11.*",
+  "facts": [
+   {
+    "claim": "The Rigveda (2.41.16) calls the Saraswati naditama (best of rivers); the Sindhu is the river most mentioned.",
+    "basis": "Rigveda 2.41.16; R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Rig Vedic age"
+   },
+   {
+    "claim": "The Nadistuti sukta (RV 10.75) lists rivers from the Ganga westward.",
+    "basis": "Rigveda 10.75; https://en.wikipedia.org/wiki/Nadistuti_sukta"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-011-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-011",
+  "item": "2",
+  "itemText": "The explorations of the Sutlej and the Yamuna by Robert Bruce Foote",
+  "role": "false-statement",
+  "subject": "history-ancient",
+  "topic": "prehistory-indus",
+  "format": "statements-code",
+  "stem": "With reference to Robert Bruce Foote, consider the following statements:\n\n1. He was the first to excavate the Harappan site of Harappa.\n\n2. He was a geologist with the Geological Survey of India.\n\n3. In 1863 he found a Palaeolithic stone tool at Pallavaram near Madras.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Foote is often called the father of Indian prehistory.\n\n- **1 is incorrect.** Harappa was excavated by **Daya Ram Sahni** of the Archaeological Survey in 1921, and Mohenjodaro by R.D. Banerji in 1922. Foote did not explore the Sutlej and Yamuna either.\n- **2 is correct.** He was a British geologist of the Geological Survey of India, working mainly in south India.\n- **3 is correct.** In 1863 he found a Palaeolithic handaxe at Pallavaram near Madras (Chennai), the first recognised Palaeolithic tool from India, and went on to find many more prehistoric sites in the south.\n\n*Made from statement 2 of UPSC 2026 GS Q11.*",
+  "facts": [
+   {
+    "claim": "Robert Bruce Foote, geologist of the Geological Survey of India, found a Palaeolithic tool at Pallavaram in 1863.",
+    "basis": "Encyclopaedia Britannica / https://en.wikipedia.org/wiki/Robert_Bruce_Foote ; source note of UPSC 2026 GS Q11"
+   },
+   {
+    "claim": "Harappa was excavated by Daya Ram Sahni (1921); Mohenjodaro by R.D. Banerji (1922).",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 1 'Bricks, Beads and Bones', section on the discovery of the civilisation"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-012-a-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-012",
+  "item": "a",
+  "itemText": "The meditation of the Buddha",
+  "role": "correct-option",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "statements-code",
+  "stem": "With reference to the Mahabodhi Temple at Bodh Gaya, consider the following statements:\n\n1. The first temple at the site is attributed to the emperor Ashoka in the third century BCE.\n\n2. The present temple is built entirely of stone and dates from the Mauryan period.\n\n3. The *Vajrasana* (diamond throne) at the site marks the place of the Buddha's first sermon.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Bodh Gaya is where the Buddha, meditating under the Bodhi tree, attained enlightenment, the event early art showed by an empty seat.\n\n- **1 is correct.** The first temple there is attributed to Ashoka in the third century BCE.\n- **2 is incorrect.** The present temple dates from the **fifth or sixth century CE** (late Gupta period) and is built of **brick**; it is one of the earliest brick Buddhist temples still standing in India.\n- **3 is incorrect.** The Vajrasana marks the spot of the **enlightenment**, under the Bodhi tree. The first sermon was given at Sarnath, near Varanasi.\n\nThe temple complex was inscribed as a UNESCO World Heritage Site in 2002.\n\n*Made from option (a) of UPSC 2026 GS Q12.*",
+  "facts": [
+   {
+    "claim": "First temple built by Ashoka (3rd century BCE); present temple 5th-6th century, one of the earliest Buddhist temples built entirely in brick still standing in India, from the late Gupta period; Vajrasana marks the seat of enlightenment; inscribed 2002.",
+    "basis": "UNESCO, Mahabodhi Temple Complex at Bodh Gaya, https://whc.unesco.org/en/list/1056"
+   },
+   {
+    "claim": "The first sermon was given at Sarnath.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'New Questions and Ideas'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-012-b-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-012",
+  "item": "b",
+  "itemText": "The Buddha’s First Sermon",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "statements-how-many",
+  "stem": "With reference to the Lion Capital of Sarnath, consider the following statements:\n\n1. It commemorates the Buddha's first sermon, the *dhammachakrapravartana*.\n\n2. Its abacus carries figures of an elephant, a galloping horse, a bull and a lion, separated by wheels.\n\n3. It was originally crowned by a large stone *dharmachakra*.\n\n4. It was discovered at Rampurva in Bihar.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "The Sarnath capital is the finest of the Mauryan pillar capitals and the source of the national emblem.\n\n- **1 is correct.** It was set up to commemorate the first sermon, the turning of the wheel of the law, at Sarnath.\n- **2 is correct.** Below the four addorsed lions, the round abacus shows an elephant, a galloping horse, a bull and a lion, with *chakras* between them.\n- **3 is correct.** The capital was originally crowned by a large *dharmachakra*, now broken.\n- **4 is incorrect.** It was found at **Sarnath**, near Varanasi. Rampurva in Bihar gave a bull capital, now in Rashtrapati Bhavan.\n\nSo three statements are correct. In early art, the first sermon is shown by the wheel.\n\n*Made from option (b) of UPSC 2026 GS Q12.*",
+  "facts": [
+   {
+    "claim": "The Sarnath Lion Capital commemorates the dhammachakrapravartana; abacus has elephant, galloping horse, bull and lion separated by chakras; originally crowned by a dharmachakra.",
+    "basis": "NCERT An Introduction to Indian Art Part I (Class 11), ch. 3 'Arts of the Mauryan Period'"
+   },
+   {
+    "claim": "The Rampurva bull capital is displayed at Rashtrapati Bhavan.",
+    "basis": "Rashtrapati Bhavan, https://rashtrapatibhavan.gov.in (Rampurva bull capital)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-012-c-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-012",
+  "item": "c",
+  "itemText": "The Buddha’s Mahaparinibbana",
+  "role": "wrong-option",
+  "subject": "history-ancient",
+  "topic": "vedic-mahajanapadas",
+  "format": "direct",
+  "stem": "Kusinara (Kushinagar), where the Buddha attained *mahaparinibbana*, was a chief town of which one of the following peoples?",
+  "options": {
+   "a": "Vajjis",
+   "b": "Mallas",
+   "c": "Shakyas",
+   "d": "Koliyas"
+  },
+  "answer": "b",
+  "explanation": "**(b) is correct.** Kusinara was a chief town of the **Mallas**, a *gana-sangha* (republican) people and one of the sixteen *mahajanapadas*; their other main centre was Pava. The Buddha died at Kusinara, and the Mallas cremated him and kept a share of the relics.\n\n- **(a)** The Vajji confederacy, which included the Licchavis, had its capital at Vaishali.\n- **(c)** The Shakyas, the Buddha's own clan, were centred on Kapilavastu.\n- **(d)** The Koliyas were the Shakyas' neighbours across the Rohini river.\n\nIn early art the mahaparinibbana is shown by a stupa.\n\n*Made from option (c) of UPSC 2026 GS Q12.*",
+  "facts": [
+   {
+    "claim": "The Mallas, one of the sixteen mahajanapadas and a gana, had Kusinara and Pava as centres; the Buddha died at Kusinara.",
+    "basis": "Anguttara Nikaya list of sixteen mahajanapadas; R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the mahajanapadas; Mahaparinibbana Sutta (Digha Nikaya 16)"
+   },
+   {
+    "claim": "Vajji capital Vaishali; Shakyas at Kapilavastu.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'Kingdoms, Kings and an Early Republic'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-013-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-013",
+  "item": "1",
+  "itemText": "Vitasta – Chenab",
+  "role": "false-statement",
+  "subject": "history-ancient",
+  "topic": "mauryan-post-mauryan",
+  "format": "direct",
+  "stem": "The battle between Alexander and Porus (326 BCE) was fought on the banks of the river known in the *Rigveda* as",
+  "options": {
+   "a": "Asikni",
+   "b": "Parushni",
+   "c": "Shutudri",
+   "d": "Vitasta"
+  },
+  "answer": "d",
+  "explanation": "**(d) is correct.** Alexander defeated Porus in 326 BCE at the river the Greeks called the **Hydaspes**, the modern **Jhelum**, whose Rigvedic name is **Vitasta**.\n\n- **(a) Asikni** is the Chenab (Greek Akesines).\n- **(b) Parushni** is the Ravi (Greek Hydraotes).\n- **(c) Shutudri** is the Sutlej.\n\nPorus ruled the country between the Jhelum and the Chenab.\n\n*Made from pair 1 of UPSC 2026 GS Q13.*",
+  "facts": [
+   {
+    "claim": "Alexander fought Porus on the Hydaspes (Jhelum) in 326 BCE.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on Iranian and Macedonian invasions"
+   },
+   {
+    "claim": "Vitasta = Jhelum; Asikni = Chenab; Parushni = Ravi; Shutudri = Sutlej.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Rig Vedic age; source note of UPSC 2026 GS Q13"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-013-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-013",
+  "item": "3",
+  "itemText": "Parushni – Ravi",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "vedic-mahajanapadas",
+  "format": "statements-code",
+  "stem": "With reference to the Battle of Ten Kings (*dasarajna*), consider the following statements:\n\n1. It was won by Sudas, a king of the Bharata tribe.\n\n2. Vasishtha was the priest associated with Sudas in this period.\n\n3. The battle is described in the *Atharvaveda*.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "The Battle of Ten Kings, fought on the Parushni (Ravi), is the best-known battle of the Rigvedic age.\n\n- **1 is correct.** Sudas of the Bharata tribe, ruled by the Tritsu family, defeated a coalition of ten chiefs, five of them Aryan and five non-Aryan. The name Bharatavarsha comes from the Bharata tribe.\n- **2 is correct.** The Bharatas under Sudas were supported by the priest Vasishtha.\n- **3 is incorrect.** The battle is described in the **Rigveda**, in hymns of the seventh Mandala, the family book of the Vasishthas.\n\nThe Purus, one of the defeated tribes, later joined the Bharatas, and the Kurus emerged from them.\n\n*Made from pair 3 of UPSC 2026 GS Q13.*",
+  "facts": [
+   {
+    "claim": "The Bharatas, ruled by the Tritsu family and supported by Vasishtha, defeated ten chiefs (five Aryan, five non-Aryan) in the Battle of Ten Kings on the Parushni; Bharatavarsha named after the Bharata tribe; Bharatas and Purus later formed the Kurus.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Rig Vedic age"
+   },
+   {
+    "claim": "The dasarajna is described in Rigveda Mandala 7 (e.g. 7.18).",
+    "basis": "Rigveda 7.18, 7.33, 7.83"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-013-4-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-013",
+  "item": "4",
+  "itemText": "Yavyavati – Beas",
+  "role": "false-statement",
+  "subject": "history-ancient",
+  "topic": "mauryan-post-mauryan",
+  "format": "direct",
+  "stem": "On reaching the banks of which river did Alexander's army refuse to advance further east?",
+  "options": {
+   "a": "Beas",
+   "b": "Ravi",
+   "c": "Sutlej",
+   "d": "Chenab"
+  },
+  "answer": "a",
+  "explanation": "**(a) is correct.** In 326 BCE Alexander's army reached the **Beas** (Greek **Hyphasis**), the easternmost point of his advance, where his tired soldiers refused to go on. He turned back and left India by the lower Indus.\n\n- **(b)** and **(d)** The Ravi (Hydraotes) and the Chenab (Akesines) were crossed on the way.\n- **(c)** The Sutlej was never reached; it lay beyond the Beas.\n\nThe Rigvedic name of the Beas is **Vipash** (Vipasha), not Yavyavati.\n\n*Made from pair 4 of UPSC 2026 GS Q13.*",
+  "facts": [
+   {
+    "claim": "Alexander's army refused to proceed beyond the Beas (Hyphasis) in 326 BCE.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on Iranian and Macedonian invasions"
+   },
+   {
+    "claim": "The Rigvedic name of the Beas is Vipash.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Rig Vedic age"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   2
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-014-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-014",
+  "item": "1",
+  "itemText": "It was located in the lower Krishna valley.",
+  "role": "true-statement",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "statements-code",
+  "stem": "With reference to the discovery and fate of the stupas at Amaravati and Sanchi, consider the following statements:\n\n1. Colin Mackenzie visited the Amaravati site and made detailed drawings of its sculpture.\n\n2. H.H. Cole favoured shifting original sculptures from such sites to museums abroad.\n\n3. The rulers of Bhopal provided money for the preservation of the Sanchi stupa.\n\n4. Unlike the stupa at Sanchi, the stupa at Amaravati still stands with its railings and gateways largely in place.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "a",
+  "explanation": "NCERT contrasts the two stupas: Amaravati was dismantled, Sanchi survived.\n\n- **1 is correct.** After a local raja stumbled on the Amaravati ruins in 1796, Colin Mackenzie visited the site, found many sculptures and drew them, though his reports were never published.\n- **2 is incorrect.** H.H. Cole **opposed** carrying away originals, calling it suicidal; he wanted museums to have plaster casts while the originals stayed at the site.\n- **3 is correct.** Shahjehan Begum and her successor Sultan Jehan Begum of Bhopal funded Sanchi's preservation.\n- **4 is incorrect.** It is the other way round: Sanchi survived largely in place, while Amaravati, in the lower Krishna valley, lost its slabs to Calcutta, Madras and London and is now only a small mound.\n\n*Made from statement 1 of UPSC 2026 GS Q14.*",
+  "facts": [
+   {
+    "claim": "Colin Mackenzie visited Amaravati and made detailed drawings (unpublished); H.H. Cole considered removal of originals suicidal and preferred plaster casts; the Begums of Bhopal (Shahjehan Begum, Sultan Jehan Begum) provided money for Sanchi.",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 4 'Thinkers, Beliefs and Buildings', section 'Discovering stupas: the fate of Amaravati and Sanchi'"
+   },
+   {
+    "claim": "Slabs from Amaravati were taken to Calcutta, Madras and London; the mahachaitya at Amaravati is now an insignificant little mound, while at Sanchi three of the four gateways were still standing in 1818 and the mound was in good condition.",
+    "basis": "NCERT Themes in Indian History Part I (Class 12), ch. 4 'Thinkers, Beliefs and Buildings', section 'Discovering stupas: the fate of Amaravati and Sanchi'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-014-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-014",
+  "item": "3",
+  "itemText": "The Amaravati school of sculpture made a lasting impact on the later South Indian sculpture, and its products were carried to Sri Lanka and South-east Asia.",
+  "role": "true-statement",
+  "subject": "art-culture",
+  "topic": "architecture-sculpture",
+  "format": "direct",
+  "stem": "Sculptures of the Amaravati school were mostly carved in",
+  "options": {
+   "a": "spotted red sandstone",
+   "b": "greenish-white limestone",
+   "c": "grey schist",
+   "d": "polished black basalt"
+  },
+  "answer": "b",
+  "explanation": "**(b) is correct.** Amaravati reliefs are carved in a **greenish-white limestone** (often loosely called marble), and are known for slender, lively figures in crowded narrative panels.\n\n- **(a)** Spotted red sandstone from the Sikri area is the typical stone of the **Mathura** school.\n- **(c)** Grey (blue-grey) schist, along with stucco, is typical of the **Gandhara** school of the north-west.\n- **(d)** Basalt is the rock of the Deccan cave sites such as Ajanta and Ellora, not of Amaravati reliefs.\n\nThe three schools flourished around the same broad period, Amaravati flourishing in the Satavahana-ruled lower Krishna valley.\n\n*Made from statement 3 of UPSC 2026 GS Q14.*",
+  "facts": [
+   {
+    "claim": "Amaravati sculptures are in greenish-white (Palnad) limestone; Mathura in spotted red sandstone; Gandhara in grey schist and stucco.",
+    "basis": "NCERT An Introduction to Indian Art Part I (Class 11), ch. 4 'Post-Mauryan Trends in Indian Art and Architecture'; British Museum, Amaravati collection, https://www.britishmuseum.org"
+   },
+   {
+    "claim": "Ajanta and Ellora are cut into Deccan basalt.",
+    "basis": "UNESCO, Ajanta Caves, https://whc.unesco.org/en/list/242"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-015-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-015",
+  "item": "1",
+  "itemText": "Senguttuvan – Chera",
+  "role": "true-statement",
+  "subject": "art-culture",
+  "topic": "literature-languages",
+  "format": "statements-code",
+  "stem": "With reference to the Chera king Senguttuvan and the Tamil epics, consider the following statements:\n\n1. Kannagi, whom Senguttuvan is said to have honoured as the goddess Pattini, is the heroine of *Manimekalai*.\n\n2. Ilango Adigal, to whom *Silappadikaram* is attributed, is traditionally regarded as a brother of Senguttuvan.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Senguttuvan, the best-known Chera king of the Sangam age, is tied by tradition to the epic *Silappadikaram*.\n\n- **1 is incorrect.** Kannagi is the heroine of ***Silappadikaram***, the story of the merchant Kovalan and his wife Kannagi. *Manimekalai*, composed by Sattanar, is about Manimekalai, the daughter of Kovalan and Madhavi, who becomes a Buddhist nun. Senguttuvan is said to have installed the image of Kannagi as the goddess Pattini.\n- **2 is correct.** *Silappadikaram* is attributed to Ilango Adigal, whom tradition makes a brother of Senguttuvan.\n\n*Made from pair 1 of UPSC 2026 GS Q15.*",
+  "facts": [
+   {
+    "claim": "Silappadikaram composed by Ilango, the story of Kovalan and Kannagi; Manimekalai composed by Sattanar, the story of the daughter of Kovalan and Madhavi.",
+    "basis": "NCERT Our Pasts I (Class 6), ch. 'Buildings, Paintings and Books'"
+   },
+   {
+    "claim": "Senguttuvan's association with the Pattini cult and Ilango as his brother is traditional.",
+    "basis": "Silappadikaram (Vanji kandam); source note of UPSC 2026 GS Q15"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-015-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-015",
+  "item": "2",
+  "itemText": "Udiyanjeral – Chola",
+  "role": "false-statement",
+  "subject": "history-ancient",
+  "topic": "early-south-india",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Sangam-age dynasty | Associated with |\n|---|---|---|\n| 1. | Chera | Bow as royal emblem |\n| 2. | Chola | Madurai as capital |\n| 3. | Pandya | Tiger as royal emblem |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "The three crowned dynasties (*muvendar*) of Tamilakam each had a capital, a port and an emblem.\n\n- **1 is correct.** The Cheras, rulers of the Kerala coast, had the **bow** as their emblem. Udiyanjeral was an early Chera ruler.\n- **2 is incorrect.** Madurai was the **Pandya** capital. The early Chola capital was Uraiyur, near Tiruchirappalli; Puhar was their port.\n- **3 is incorrect.** The **tiger** was the Chola emblem. The Pandyas had the **fish** (carp).\n\nSo only one pair is correctly matched.\n\n*Made from pair 2 of UPSC 2026 GS Q15.*",
+  "facts": [
+   {
+    "claim": "Chera emblem bow; Chola emblem tiger, capital Uraiyur, port Puhar; Pandya emblem fish, capital Madurai.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. 'Beginning of Historical Period in the South' (Sangam kingdoms); Tamil Nadu State Board Class 11 History, Sangam age"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-015-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-015",
+  "item": "3",
+  "itemText": "Nedunjeliyan – Pandya",
+  "role": "true-statement",
+  "subject": "history-ancient",
+  "topic": "early-south-india",
+  "format": "statements-code",
+  "stem": "With reference to the ports of early historical Tamilakam, consider the following statements:\n\n1. Muziris (Muchiri) was a port of the Cheras.\n\n2. Puhar (Kaveripattinam) was the chief port of the Pandyas.\n\n3. Korkai, known for its pearl fishery, was a port of the Pandyas.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Each of the three Tamil kingdoms had its own outlet to the sea.\n\n- **1 is correct.** Muziris, on the Kerala coast, was the great Chera port of the Roman trade in pepper.\n- **2 is incorrect.** Puhar (Kaveripattinam), at the mouth of the Kaveri, was the port of the **Cholas**; it is the setting of much of *Silappadikaram*.\n- **3 is correct.** Korkai, near the mouth of the Tamraparni, was the Pandya port famous for pearls.\n\nThe Pandyas had their capital at Madurai; Nedunjeliyan, victor of Talaiyalanganam, was among their greatest Sangam-age kings.\n\n*Made from pair 3 of UPSC 2026 GS Q15.*",
+  "facts": [
+   {
+    "claim": "Muziris was the Chera port; Puhar (Kaveripattinam) the Chola port; Korkai the Pandya port known for pearl fishery.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Sangam age; NCERT Our Pasts I (Class 6), ch. 'Traders, Kings and Pilgrims' (Puhar as the Chola port)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-016-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-016",
+  "item": "1",
+  "itemText": "Bose failed to win the confidence of Mahatma Gandhi.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "revolutionaries-others",
+  "format": "statements-code",
+  "stem": "With reference to Subhas Chandra Bose's presidency of the Indian National Congress, consider the following statements:\n\n1. He presided over the Haripura session of the Congress in 1938.\n\n2. As Congress president he set up a National Planning Committee with Jawaharlal Nehru as its chairman.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "Bose was elected Congress president twice, in 1938 unopposed and in 1939 against Gandhi's candidate.\n\n- **1 is correct.** He presided over the Haripura session (Gujarat) in February 1938.\n- **2 is correct.** In 1938, under his presidency, the Congress set up the National Planning Committee, chaired by Nehru.\n\nSo both statements are correct. In 1939 Bose defeated Pattabhi Sitaramayya, whom Gandhi had backed, and Gandhi called that defeat his own. The gap of confidence led to Bose's resignation in April 1939, after which Rajendra Prasad became Congress president, and to the Forward Bloc.\n\n*Made from statement 1 of UPSC 2026 GS Q16.*",
+  "facts": [
+   {
+    "claim": "Bose presided at Haripura (1938); the National Planning Committee was set up in 1938 under Nehru's chairmanship; Rajendra Prasad succeeded Bose in 1939; Azad presided at Ramgarh (1940).",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence, chs. on the Tripuri crisis and the Congress in 1937-39; Spectrum, A Brief History of Modern India; INC list of presidents, https://www.inc.in"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-016-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-016",
+  "item": "2",
+  "itemText": "The Congress Left was disunited and failed to support Bose.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "revolutionaries-others",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nSubhas Chandra Bose resigned as Congress president in April 1939, soon after the Tripuri session.\n\n**Statement II:**  \nA resolution moved by Govind Ballabh Pant at Tripuri asked the president to nominate the Working Committee in accordance with Gandhi's wishes.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "**Both statements are correct, and II explains I.**\n\n- **Statement I is correct.** Bose resigned in April 1939 and in May formed the Forward Bloc within the Congress.\n- **Statement II is correct and is the reason.** At Tripuri (March 1939), the Pant resolution reaffirmed faith in Gandhi's leadership and asked Bose to appoint the Working Committee according to Gandhi's wishes. The Congress Socialists stayed neutral rather than oppose it, so the resolution passed. Gandhi would not nominate a committee for Bose, and Bose found he could not work without one.\n\nThis shows how the divided Left failed Bose at the decisive moment.\n\n*Made from statement 2 of UPSC 2026 GS Q16.*",
+  "facts": [
+   {
+    "claim": "The Pant resolution at Tripuri (1939) asked Bose to nominate the Working Committee in accordance with Gandhi's wishes; the CSP remained neutral; Bose resigned in April 1939 and formed the Forward Bloc.",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence, ch. on the Tripuri crisis (1939); Spectrum, A Brief History of Modern India"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-016-4-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-016",
+  "item": "4",
+  "itemText": "The supporters of M.N. Roy and socialist leaders like Jayaprakash Narayan preferred Congress unity to supporting Bose.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "revolutionaries-others",
+  "format": "statements-how-many",
+  "stem": "Consider the following statements:\n\n1. The Congress Socialist Party was formed in 1934 as a group working within the Indian National Congress.\n\n2. Jayaprakash Narayan, Acharya Narendra Dev and Minoo Masani were among the founders of the Congress Socialist Party.\n\n3. M.N. Roy founded the Radical Democratic Party in 1940.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "The left wing of the 1930s included the Congress Socialists and M.N. Roy's group, both of which put Congress unity first in 1939.\n\n- **1 is correct.** The CSP was formed in 1934 inside the Congress, its members remaining Congress members.\n- **2 is correct.** Its founders included Jayaprakash Narayan, Acharya Narendra Dev and Minoo Masani.\n- **3 is correct.** M.N. Roy, a founder of the Communist Party of India at Tashkent in 1920, later broke with the Comintern; in 1940 he formed the Radical Democratic Party, which backed the British war effort against fascism.\n\nSo all three statements are correct.\n\n*Made from statement 4 of UPSC 2026 GS Q16.*",
+  "facts": [
+   {
+    "claim": "CSP formed in 1934 within the Congress by JP, Acharya Narendra Dev, Minoo Masani and others.",
+    "basis": "Bipan Chandra et al., India's Struggle for Independence, ch. on the rise of the Left; Spectrum, A Brief History of Modern India"
+   },
+   {
+    "claim": "M.N. Roy formed the Radical Democratic Party in 1940; he was among the founders of the CPI at Tashkent (1920).",
+    "basis": "Encyclopaedia Britannica, 'M.N. Roy', https://www.britannica.com/biography/M-N-Roy"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-017-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-017",
+  "item": "1",
+  "itemText": "The taluqdars were dispossessed of their estates but allowed to retain their arms and forts.",
+  "role": "false-statement",
+  "subject": "history-modern",
+  "topic": "revolts-movements",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAfter annexing Awadh in 1856, the British disarmed the taluqdars, disbanded their armed retainers and destroyed their forts.\n\n**Statement II:**  \nThe Summary Settlement of 1856 confirmed the taluqdars in possession of all their estates.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "explanation": "**Statement I is correct; Statement II is incorrect.**\n\n- **Statement I is correct.** Soon after annexation the taluqdars were disarmed: their armies of retainers were disbanded and their forts destroyed. They were not allowed to keep their arms and forts.\n- **Statement II is incorrect.** The Summary Settlement did the opposite. It treated the taluqdars as interlopers with no permanent stake in the land and tried to settle revenue directly with those it saw as the real owners, so many taluqdars lost large parts of their estates.\n\nLosing both power and land, the taluqdars of Awadh, often with their peasants, became some of the most determined rebels of 1857.\n\n*Made from statement 1 of UPSC 2026 GS Q17.*",
+  "facts": [
+   {
+    "claim": "After annexation the taluqdars of Awadh were disarmed, their armies disbanded and forts destroyed; the Summary Settlement of 1856 dispossessed many of them, treating them as outsiders without a permanent stake in the land.",
+    "basis": "NCERT Themes in Indian History Part III (Class 12), chapter 'Rebels and the Raj' (ch. 10 in the rationalised edition), section on Awadh"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-017-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-017",
+  "item": "2",
+  "itemText": "A Summary Revenue Settlement was made in 1856 assuming that the taluqdars were outsiders.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "british-policies",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAfter the revolt of 1857, the British restored their estates to many taluqdars of Awadh.\n\n**Statement II:**  \nUnder the Government of India Act, 1858, the power to govern India passed from the East India Company to the British Crown.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "explanation": "**Both statements are correct, but II does not explain I.**\n\n- **Statement I is correct.** The policy of the Summary Settlement was reversed after 1857: the taluqdars of Awadh were given back their lands, provided they stayed loyal.\n- **Statement II is correct but is not the reason.** The 1858 Act ended Company rule and created the office of Secretary of State for India, but a change in who governed does not by itself explain the new land policy. The reason was that the revolt convinced the British that princes and big landlords could be useful allies, \"bulwarks\" of the Raj, against popular discontent.\n\nSo the 1856 attempt to settle revenue with the peasants in place of the taluqdars was short-lived.\n\n*Made from statement 2 of UPSC 2026 GS Q17.*",
+  "facts": [
+   {
+    "claim": "After 1858 the taluqdars of Avadh were given back their lands, and princes and landlords were treated as allies or bulwarks of British rule.",
+    "basis": "Bipan Chandra, Modern India (old NCERT Class 12), chapter 'Administrative Changes after 1858'"
+   },
+   {
+    "claim": "The Government of India Act, 1858 transferred the government of India from the East India Company to the Crown and created the Secretary of State for India.",
+    "basis": "M. Laxmikanth, Indian Polity, ch. 1 'Historical Background' (Government of India Act 1858)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-017-3-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-017",
+  "item": "3",
+  "itemText": "The British believed in taking revenue directly from the peasants by removing the taluqdars.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "british-expansion",
+  "format": "statements-code",
+  "stem": "With reference to the annexation of Awadh and the revenue policy that followed, consider the following statements:\n\n1. Awadh was annexed in 1856 under the Doctrine of Lapse.\n\n2. The Summary Settlement of 1856 reduced the proportion of Awadh's villages held by the taluqdars.\n\n3. Once the taluqdars were removed, the revenue demand on the peasants of Awadh came down.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "explanation": "After 1856 the British tried to push the taluqdars aside and collect revenue from those they saw as the real owners of the soil.\n\n- **1 is incorrect.** Awadh was not taken under the Doctrine of Lapse; the Nawab had heirs. It was annexed on the plea of **misgovernment**.\n- **2 is correct.** Before annexation the taluqdars held 67 per cent of Awadh's villages; under the Summary Settlement of 1856 this fell to 38 per cent.\n- **3 is incorrect.** Revenue flows to the state rose, but the burden on the peasants **did not decline**: large areas were over-assessed, with the demand rising by 30 to 70 per cent in places.\n\nSo neither taluqdars nor peasants had reason to welcome the annexation.\n\n*Made from statement 3 of UPSC 2026 GS Q17.*",
+  "facts": [
+   {
+    "claim": "Awadh was annexed in 1856 on grounds of misgovernment, not under the Doctrine of Lapse.",
+    "basis": "NCERT Themes in Indian History Part III (Class 12), chapter 'Rebels and the Raj' (ch. 10 in the rationalised edition), section 'Awadh in revolt'"
+   },
+   {
+    "claim": "Taluqdars held 67 per cent of the villages of Awadh before annexation and 38 per cent after the Summary Settlement of 1856; revenue flows to the state rose but the burden on peasants did not decline, with the demand in some places up by 30 to 70 per cent.",
+    "basis": "NCERT Themes in Indian History Part III (Class 12), chapter 'Rebels and the Raj', section 'Awadh in revolt' (Firangi raj and the end of a world)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "how-many: Only one",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-018-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-018",
+  "item": "1",
+  "itemText": "Reforms retained and extended the principle of separate electorates.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "constitutional-development",
+  "format": "statements-how-many",
+  "stem": "With reference to the Government of India Act, 1919, consider the following statements:\n\n1. It separated provincial budgets from the Central budget for the first time.\n\n2. It provided for a statutory commission to report on its working after ten years.\n\n3. It introduced provincial autonomy in place of dyarchy.\n\n4. It created the office of a High Commissioner for India in London.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "The 1919 Act (Montagu-Chelmsford Reforms) kept and extended separate electorates and made several other changes.\n\n- **1 is correct.** It separated provincial budgets from the Central budget and let provincial legislatures enact their own budgets.\n- **2 is correct.** It provided for a statutory commission after ten years; this became the Simon Commission (appointed 1927).\n- **3 is incorrect.** It **introduced** dyarchy in the provinces. Provincial autonomy, replacing dyarchy, came with the Government of India Act, 1935.\n- **4 is correct.** It created a High Commissioner for India in London and transferred to him some functions of the Secretary of State.\n\nSo three statements are correct.\n\n*Made from statement 1 of UPSC 2026 GS Q18.*",
+  "facts": [
+   {
+    "claim": "The 1919 Act separated provincial budgets from the Central budget, provided for a statutory commission after 10 years, created a High Commissioner for India in London, and introduced dyarchy; the 1935 Act introduced provincial autonomy.",
+    "basis": "M. Laxmikanth, Indian Polity, ch. 1 'Historical Background' (Government of India Acts 1919 and 1935)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-018-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-018",
+  "item": "2",
+  "itemText": "Separate electorates were supposed to counter Indian nationalism, which was growing stronger.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "early-nationalism",
+  "format": "direct",
+  "stem": "The Muslim deputation that met Lord Minto at Simla in 1906 and asked for separate electorates was led by",
+  "options": {
+   "a": "Nawab Salimullah of Dacca",
+   "b": "Syed Ahmad Khan",
+   "c": "Muhammad Ali Jinnah",
+   "d": "the Aga Khan"
+  },
+  "answer": "d",
+  "explanation": "**(d) is correct.** In October 1906 a deputation of Muslim leaders led by the **Aga Khan** met the Viceroy, Lord Minto, at Simla and asked for separate electorates. Minto received it favourably, and the Indian Councils Act, 1909 (Morley-Minto Reforms) granted separate electorates for Muslims; Minto is therefore called the father of communal electorate.\n\n- **(a)** Nawab Salimullah hosted the founding of the All India Muslim League at Dacca in December 1906, after the deputation.\n- **(b)** Syed Ahmad Khan had died in 1898.\n- **(c)** Jinnah was then a Congressman; he joined the League only in 1913.\n\n*Made from statement 2 of UPSC 2026 GS Q18.*",
+  "facts": [
+   {
+    "claim": "The Simla Deputation (1 October 1906) led by the Aga Khan met Lord Minto demanding separate electorates; the 1909 Act granted them and Minto is called the father of communal electorate.",
+    "basis": "Spectrum, A Brief History of Modern India (Muslim League); M. Laxmikanth, Indian Polity, ch. 1 'Historical Background' (Indian Councils Act 1909)"
+   },
+   {
+    "claim": "Muslim League founded at Dacca, December 1906 (Salimullah); Syed Ahmad Khan died 1898; Jinnah joined the League in 1913.",
+    "basis": "Encyclopaedia Britannica, 'Muslim League', 'Sayyid Ahmad Khan', 'Mohammed Ali Jinnah'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-018-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-018",
+  "item": "3",
+  "itemText": "Deprived classes rallied around the favours inherent in separate electorates.",
+  "role": "true-statement",
+  "subject": "history-modern",
+  "topic": "gandhian-phase",
+  "format": "statements-code",
+  "stem": "With reference to the Communal Award and the Poona Pact, consider the following statements:\n\n1. The Communal Award (1932) was announced by the British Prime Minister Ramsay MacDonald.\n\n2. Gandhi began a fast unto death in Yeravda jail against separate electorates for the depressed classes.\n\n3. Under the Poona Pact, the depressed classes got more reserved seats in the provincial legislatures than the Award had given them, but within a joint electorate.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 3",
+   "c": "2 and 3 only",
+   "d": "1 only"
+  },
+  "answer": "b",
+  "explanation": "The Communal Award extended separate electorates to the depressed classes, the most far-reaching extension of the principle begun in 1909 and widened in 1919.\n\n- **1 is correct.** It was announced in August 1932 by Ramsay MacDonald.\n- **2 is correct.** Gandhi, then in Yeravda jail in Poona, began a fast unto death in September 1932, seeing separate electorates as a way to divide Hindu society.\n- **3 is correct.** The Poona Pact between Gandhi and B.R. Ambedkar kept a joint electorate but reserved seats for the depressed classes, raising them in the provincial legislatures from 71 under the Award to 147.\n\n*Made from statement 3 of UPSC 2026 GS Q18.*",
+  "facts": [
+   {
+    "claim": "Communal Award announced by Ramsay MacDonald (1932) extended separate electorates to depressed classes; Gandhi fasted in Yeravda jail; Poona Pact retained joint electorate with reserved seats for depressed classes.",
+    "basis": "M. Laxmikanth, Indian Polity, ch. 1 'Historical Background' (Communal Award); Bipan Chandra et al., India's Struggle for Independence, ch. on Gandhi and the depressed classes"
+   },
+   {
+    "claim": "Reserved seats for depressed classes in provincial legislatures rose from 71 (Award) to 147 (Poona Pact).",
+    "basis": "Spectrum, A Brief History of Modern India, section 'Poona Pact'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-019-b-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-019",
+  "item": "b",
+  "itemText": "Gwalior Gharana",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "music-dance-theatre",
+  "format": "statements-code",
+  "stem": "With reference to Hindustani music, consider the following statements:\n\n1. The Gwalior gharana is generally regarded as the oldest gharana of *khayal* singing.\n\n2. The Tansen Samaroh, a festival of Hindustani music, is held every year at Gwalior.\n\n3. The Gwalior gharana was founded by Ustad Abdul Karim Khan.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Gwalior has been a centre of Hindustani music since the days of Raja Man Singh Tomar and Tansen.\n\n- **1 is correct.** The Gwalior gharana is generally considered the oldest *khayal* gharana; many later gharanas drew on it.\n- **2 is correct.** The Tansen Samaroh is held every year at Gwalior, near the tomb of Tansen, who is buried there.\n- **3 is incorrect.** Ustad **Abdul Karim Khan** is the founder figure of the **Kirana** gharana, the school of Sawai Gandharva, Gangubai Hangal and Bhimsen Joshi. The Gwalior gharana traces itself to the brothers Haddu Khan and Hassu Khan.\n\nMallikarjun Mansur first trained in the Gwalior style under Nilkanthbuwa Alurmath but is identified with the Jaipur-Atrauli gharana.\n\n*Made from option (b) of UPSC 2026 GS Q19.*",
+  "facts": [
+   {
+    "claim": "Gwalior gharana is considered the oldest khayal gharana, associated with Haddu and Hassu Khan.",
+    "basis": "https://en.wikipedia.org/wiki/Gwalior_gharana ; CCRT, Hindustani music material, https://ccrtindia.gov.in"
+   },
+   {
+    "claim": "Tansen Samaroh is held annually at Gwalior near Tansen's tomb.",
+    "basis": "MP Tourism / Ustad Alauddin Khan Sangeet Evam Kala Academy (organiser), https://www.mptourism.com"
+   },
+   {
+    "claim": "Abdul Karim Khan founded the Kirana gharana.",
+    "basis": "https://en.wikipedia.org/wiki/Kirana_gharana"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   0
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-019-c-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-019",
+  "item": "c",
+  "itemText": "Patiala Gharana",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "music-dance-theatre",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Vocalist | Gharana |\n|---|---|---|\n| 1. | Bade Ghulam Ali Khan | Gwalior |\n| 2. | Bhimsen Joshi | Patiala |\n| 3. | Ustad Faiyaz Khan | Kirana |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "Each khayal gharana is known through its great exponents, and here every singer is placed in the wrong one.\n\n- **1 is incorrect.** Ustad Bade Ghulam Ali Khan is the best-known singer of the **Patiala** (Kasur-Patiala) gharana, famous for his khayal and thumri.\n- **2 is incorrect.** Pandit Bhimsen Joshi, from Gadag in north Karnataka, belonged to the **Kirana** gharana, a disciple of Sawai Gandharva.\n- **3 is incorrect.** Ustad Faiyaz Khan, honoured with the title *Aftab-e-Mausiqui*, was the leading singer of the **Agra** gharana.\n\nSo none of the pairs is correctly matched.\n\n*Made from option (c) of UPSC 2026 GS Q19.*",
+  "facts": [
+   {
+    "claim": "Bade Ghulam Ali Khan: Patiala gharana; Bhimsen Joshi: Kirana gharana (disciple of Sawai Gandharva); Faiyaz Khan: Agra gharana, title Aftab-e-Mausiqui.",
+    "basis": "Sangeet Natak Akademi profiles, https://www.sangeetnatak.gov.in ; https://en.wikipedia.org/wiki/Patiala_gharana ; https://en.wikipedia.org/wiki/Agra_gharana"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-019-d-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-019",
+  "item": "d",
+  "itemText": "Jaipur-Atrauli Gharana",
+  "role": "correct-option",
+  "subject": "art-culture",
+  "topic": "music-dance-theatre",
+  "format": "statements-how-many",
+  "stem": "Consider the following vocalists:\n\n1. Kishori Amonkar\n\n2. Kesarbai Kerkar\n\n3. Gangubai Hangal\n\n4. Mogubai Kurdikar\n\nHow many of the above belong to the Jaipur-Atrauli gharana?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "The Jaipur-Atrauli gharana was founded by Ustad Alladiya Khan and is known for intricate *khayal* and rare, complex ragas.\n\n- **1. Kishori Amonkar: yes.** She was the daughter and disciple of Mogubai Kurdikar.\n- **2. Kesarbai Kerkar: yes.** She was a direct disciple of Alladiya Khan.\n- **3. Gangubai Hangal: no.** She belonged to the **Kirana** gharana, a disciple of Sawai Gandharva, like Bhimsen Joshi.\n- **4. Mogubai Kurdikar: yes.** She trained under Alladiya Khan.\n\nSo three belong to Jaipur-Atrauli. Mallikarjun Mansur of Dharwad learnt this style from Alladiya Khan's sons.\n\n*Made from option (d) of UPSC 2026 GS Q19.*",
+  "facts": [
+   {
+    "claim": "Jaipur-Atrauli gharana founded by Alladiya Khan; Kesarbai Kerkar and Mogubai Kurdikar were his disciples; Kishori Amonkar was Mogubai's daughter and disciple; Gangubai Hangal belonged to Kirana gharana.",
+    "basis": "https://en.wikipedia.org/wiki/Jaipur-Atrauli_gharana ; Sangeet Natak Akademi profiles, https://www.sangeetnatak.gov.in"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-020-a-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-020",
+  "item": "a",
+  "itemText": "Rigveda",
+  "role": "wrong-option",
+  "subject": "history-ancient",
+  "topic": "vedic-mahajanapadas",
+  "format": "statements-code",
+  "stem": "With reference to the *Rigveda*, consider the following statements:\n\n1. It is divided into ten *Mandalas* (books).\n\n2. The *Gayatri* mantra, addressed to Savitri, is found in it.\n\n3. The *Purusha Sukta*, which describes the origin of the four *varnas*, is found in its tenth *Mandala*.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The Rigveda, the oldest Vedic text, is a collection of over a thousand hymns (*suktas*).\n\n- **1 is correct.** It has ten Mandalas. Books 2 to 7, the family books, are generally taken as the oldest; books 1 and 10 are later.\n- **2 is correct.** The Gayatri mantra, in the third Mandala, is addressed to Savitri, a solar deity.\n- **3 is correct.** The Purusha Sukta of the tenth Mandala describes the four varnas as arising from the body of the primeval being, Purusha; it is the earliest statement of the varna order.\n\nSo all three statements are correct.\n\n*Made from option (a) of UPSC 2026 GS Q20.*",
+  "facts": [
+   {
+    "claim": "The Rigveda has ten mandalas; the Gayatri mantra (RV 3.62.10) is addressed to Savitri; the Purusha Sukta (RV 10.90) gives the origin of the four varnas.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), chs. on the Vedic age; NCERT Themes in Indian History Part I (Class 12), ch. 3 'Kinship, Caste and Class' (Purusha sukta)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-020-b-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-020",
+  "item": "b",
+  "itemText": "Atharvaveda",
+  "role": "correct-option",
+  "subject": "history-ancient",
+  "topic": "vedic-mahajanapadas",
+  "format": "statements-how-many",
+  "stem": "With reference to the *Atharvaveda*, consider the following statements:\n\n1. It describes the *sabha* and the *samiti* as the two daughters of Prajapati.\n\n2. It contains many charms and spells to ward off evils and diseases.\n\n3. It is the oldest of the four Vedas.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "The Atharvaveda is the Veda closest to the everyday life and beliefs of ordinary people.\n\n- **1 is correct.** It calls the sabha and the samiti, the two popular assemblies, the two daughters of Prajapati.\n- **2 is correct.** It is full of charms and spells to ward off evils and diseases, and of prayers for cattle, crops and long life.\n- **3 is incorrect.** The **Rigveda** is the oldest Veda; the Atharvaveda belongs to the later Vedic period.\n\nSo two statements are correct.\n\n*Made from option (b) of UPSC 2026 GS Q20.*",
+  "facts": [
+   {
+    "claim": "The Atharvaveda describes the sabha and samiti as two daughters of Prajapati and contains charms and spells to ward off evils and diseases; the Rigveda is the oldest Veda.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), chs. on the Rig Vedic age and the later Vedic phase (Atharvaveda 7.12)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   4
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-020-c-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-020",
+  "item": "c",
+  "itemText": "Ashtadhyayi",
+  "role": "wrong-option",
+  "subject": "art-culture",
+  "topic": "literature-languages",
+  "format": "statements-code",
+  "stem": "With reference to Panini's *Ashtadhyayi*, consider the following statements:\n\n1. Tradition links its author, Panini, with the Gandhara region of the north-west.\n\n2. Patanjali wrote the *Mahabhashya*, a commentary on Panini's grammar.\n\n3. As its name indicates, the *Ashtadhyayi* is arranged in eight chapters.\n\n4. It sets out the grammar of Sanskrit in about 4,000 short rules (*sutras*).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "The *Ashtadhyayi* is the foundational grammar of Sanskrit, a work on language, not on agriculture or statecraft.\n\n- **1 is correct.** Panini, generally dated to around the fifth or fourth century BCE, is linked by tradition with the Gandhara region of the north-west.\n- **2 is correct.** Patanjali, generally placed in the second century BCE, wrote the *Mahabhashya* on Panini's rules (together with Katyayana's *vartikas*).\n- **3 is correct.** *Ashta-adhyayi* means \"eight chapters\".\n- **4 is correct.** The work packs the grammar into about 4,000 short rules (*sutras*).\n\nSo all four statements are correct. Historians also use it as a source for the geography and society of pre-Mauryan north India.\n\n*Made from option (c) of UPSC 2026 GS Q20.*",
+  "facts": [
+   {
+    "claim": "Panini (c. 5th-4th century BCE, associated with Gandhara) wrote the Ashtadhyayi in eight chapters of about 4,000 sutras; Patanjali (c. 2nd century BCE) wrote the Mahabhashya.",
+    "basis": "Encyclopaedia Britannica, 'Panini' and 'Patanjali'; R.S. Sharma, Ancient India (old NCERT Class 11), ch. on sources"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-020-d-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-020",
+  "item": "d",
+  "itemText": "Arthashastra",
+  "role": "wrong-option",
+  "subject": "history-ancient",
+  "topic": "mauryan-post-mauryan",
+  "format": "statements-code",
+  "stem": "With reference to the *Arthashastra*, consider the following statements:\n\n1. It describes the *saptanga* (seven limbs) theory of the state.\n\n2. Its manuscript was found and first published by R. Shamasastry in the early twentieth century.\n\n3. It is divided into fifteen books (*adhikaranas*).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The *Arthashastra*, attributed to Kautilya (Chanakya), is the classic Sanskrit treatise on statecraft.\n\n- **1 is correct.** It describes the state as having seven limbs (*saptanga*): the king (*swami*), ministers (*amatya*), territory and people (*janapada*), fort (*durga*), treasury (*kosha*), army (*danda*) and ally (*mitra*).\n- **2 is correct.** R. Shamasastry of the Mysore Oriental Library identified a manuscript in 1905 and published the text in 1909, followed by an English translation.\n- **3 is correct.** It has fifteen books (*adhikaranas*).\n\nIts date is debated: parts may go back to the Mauryan age, but the text as we have it was probably revised in later centuries.\n\n*Made from option (d) of UPSC 2026 GS Q20.*",
+  "facts": [
+   {
+    "claim": "The Arthashastra gives the saptanga theory (swami, amatya, janapada, durga, kosha, danda, mitra) and has fifteen adhikaranas.",
+    "basis": "R.S. Sharma, Ancient India (old NCERT Class 11), ch. on the Mauryan state; R.P. Kangle, The Kautiliya Arthasastra"
+   },
+   {
+    "claim": "R. Shamasastry discovered the manuscript (1905) and published it (1909).",
+    "basis": "Oriental Research Institute, University of Mysore; Encyclopaedia Britannica, 'Arthashastra', https://www.britannica.com/topic/Artha-shastra"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-037-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-037",
+  "item": "1",
+  "itemText": "They acted as army fortresses.",
+  "role": "false-statement",
+  "subject": "history-medieval",
+  "topic": "vijayanagara-regional",
+  "format": "statements-code",
+  "stem": "With reference to the Ahoms, whose royal burial mounds (Moidams) stand at Charaideo in Assam, consider the following statements:\n\n1. They migrated to the Brahmaputra valley from present-day Myanmar in the thirteenth century.\n\n2. The Mughals under Mir Jumla attacked the Ahom kingdom in 1662 and defeated it, but direct Mughal control over the region did not last long.\n\n3. The Ahom state depended on forced labour; those forced to work for the state were called *paiks*.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "explanation": "The Ahoms ruled the Brahmaputra valley for about six centuries; their Moidams at Charaideo are burial mounds of royals and nobles, not forts or army camps.\n\n- **1 is correct.** They came from present-day Myanmar in the thirteenth century and built a new state by suppressing the older political system of the *bhuiyans* (landlords).\n- **2 is correct.** In 1662 the Mughals under Mir Jumla attacked the Ahom kingdom and, despite a brave defence, defeated the Ahoms, though direct Mughal control did not last long.\n- **3 is correct.** The state depended on forced labour; those who worked for it were called *paiks*.\n\nSo all three statements are correct.\n\n*Made from statement 1 of UPSC 2026 GS Q37.*",
+  "facts": [
+   {
+    "claim": "The Ahoms migrated from present-day Myanmar in the 13th century, suppressed the bhuiyans, depended on forced labour by paiks, and were defeated by the Mughals under Mir Jumla in 1662, though Mughal control did not last.",
+    "basis": "NCERT Our Pasts II (Class 7), ch. 'Tribes, Nomads and Settled Communities', section 'The Ahoms'"
+   },
+   {
+    "claim": "The Moidams at Charaideo, Assam, are the mound burials of Ahom royals and nobles.",
+    "basis": "Key and source note of UPSC 2026 GS Q37; Government of Assam, Charaideo Moidam report, https://charaideomoidamarch.assam.gov.in/reports/worldHeritage08aug24.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-037-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-037",
+  "item": "3",
+  "itemText": "They were burial grounds of the Royals and Nobles.",
+  "role": "true-statement",
+  "subject": "art-culture",
+  "topic": "festivals-crafts-heritage",
+  "format": "statements-how-many",
+  "stem": "With reference to the Moidams, the mound-burial system of the Ahom dynasty, consider the following statements:\n\n1. They are located in the Charaideo district of Assam.\n\n2. They were inscribed on the UNESCO World Heritage List in 2024 as the first cultural property from North-east India.\n\n3. Before the Moidams, both of Assam's World Heritage Sites, Kaziranga and Manas, were natural sites.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "The Moidams are the royal and noble burial mounds of the Ahoms at Charaideo, their early capital.\n\n- **1 is correct.** They are in Charaideo district, eastern Assam.\n- **2 is correct.** They were inscribed on 26 July 2024 at the 46th World Heritage Committee session in New Delhi, becoming India's 43rd World Heritage property and the first in the cultural category from the North-east.\n- **3 is correct.** Kaziranga and Manas National Parks, both inscribed in 1985, are natural sites, so the Moidams became Assam's third World Heritage property and its first cultural one.\n\nSo all three statements are correct.\n\n*Made from statement 3 of UPSC 2026 GS Q37.*",
+  "facts": [
+   {
+    "claim": "Moidams (Charaideo, Assam) inscribed 26 July 2024 at the 46th session in New Delhi; India's 43rd World Heritage property; Assam's third; first cultural property from North-east India.",
+    "basis": "Government of Assam, Charaideo Moidam report, https://charaideomoidamarch.assam.gov.in/reports/worldHeritage08aug24.pdf ; PIB, https://pib.gov.in/PressReleasePage.aspx?PRID=2075583"
+   },
+   {
+    "claim": "Kaziranga and Manas National Parks are natural World Heritage Sites inscribed in 1985.",
+    "basis": "UNESCO, https://whc.unesco.org/en/list/337 and https://whc.unesco.org/en/list/338"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ }
+]

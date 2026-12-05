@@ -1,0 +1,14 @@
+[
+ {
+  "id": "op-2025-gs-037-1-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": false,
+  "problems": "Explanation only: 'separate classes of the phylum Arthropoda' gives the wrong rank for crustaceans (Crustacea is a subphylum in current classification, and the question's own facts place centipedes in a subphylum). Reworded to 'separate groups within the phylum Arthropoda'. Stem, options and key are unchanged.",
+  "fixed": {
+   "explanation": "Arachnids and crustaceans are separate groups within the phylum Arthropoda. Arachnids have four pairs of walking legs, a body in two main parts and no antennae; crustaceans have two pairs of antennae and are mostly aquatic.\n\n- **Scorpions** are arachnids, like spiders, ticks and mites.\n- **Crabs** are crustaceans.\n- **Centipedes** are neither: they are myriapods, with one pair of legs on each of their many body segments.\n- **Prawns** are crustaceans, like lobsters and shrimps.\n\nSo only one of the four is an arachnid. The IUCN Red List classifies the Peacock tarantula under class Arachnida, order Araneae (spiders). Like other spiders it is a predator feeding mainly on insects, so it is carnivorous, not omnivorous.\n\n*Made from statement I of UPSC 2025 GS Q37.*"
+  },
+  "leak": "partial",
+  "why": "The stem states that the Peacock tarantula is an arachnid, not a crustacean, so statement I of the source is false and its options (a) and (b) are ruled out."
+ }
+]

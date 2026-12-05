@@ -1,0 +1,38 @@
+{
+ "year": 2026,
+ "group": "sci-tech",
+ "round": "r3b",
+ "revised": [
+  {
+   "id": "op-2026-gs-043-3-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-043",
+   "item": "3",
+   "itemText": "Stealth objects are coated with metamaterials to increase the scattering of electromagnetic radiation.",
+   "role": "false-statement",
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "direct",
+   "stem": "Metamaterials, studied for radar stealth and 'invisibility cloaks', are best described as",
+   "options": {
+    "a": "artificial structures whose unusual wave behaviour comes from their designed structure",
+    "b": "naturally occurring minerals that absorb every kind of electromagnetic radiation",
+    "c": "rare-earth alloys that become superconducting at room temperature",
+    "d": "radioactive coatings that ionise the air surrounding an aircraft"
+   },
+   "answer": "a",
+   "explanation": "Metamaterials are engineered materials made of repeating units smaller than the wavelength they act on. Their behaviour comes from this **designed structure** rather than from their chemistry, giving properties not found in natural materials, such as a negative refractive index. They can bend, absorb or steer electromagnetic waves; for stealth the aim is to *reduce* or redirect the reflection going back to the radar, not to increase scattering.\n\n- **(b)** Metamaterials are artificial, and no material absorbs all radiation.\n- **(c)** No material has been confirmed to be superconducting at room temperature and ordinary pressure.\n- **(d)** This is not how any stealth coating works.\n\n*Made from statement 3 of UPSC 2026 GS Q43.*",
+   "facts": [
+    {
+     "claim": "Metamaterials are artificially structured materials whose electromagnetic properties (e.g. negative refraction) derive from sub-wavelength structure, and can be designed to control and redirect electromagnetic fields, including cloaking.",
+     "basis": "J. B. Pendry, D. Schurig, D. R. Smith, 'Controlling Electromagnetic Fields', Science 312 (2006) 1780, https://doi.org/10.1126/science.1125907"
+    }
+   ],
+   "asOf": "December 2026",
+   "status": "checked",
+   "revisionNote": "Scan: 'No known material is superconducting at room temperature' is too flat while unconfirmed claims keep appearing; it now says none has been confirmed at room temperature and ordinary pressure."
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

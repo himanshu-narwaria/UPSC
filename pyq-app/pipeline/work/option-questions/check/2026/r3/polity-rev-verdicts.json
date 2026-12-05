@@ -1,0 +1,41 @@
+[
+ {
+  "id": "op-2026-gs-063-1-2",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2026-gs-059-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key, pairs and count are right. Two small points. (1) The opening line of the explanation says 'most standing committees' have a 2:1 ratio: many standing committees sit in one House only, and the joint ones are about 2:1, not exactly (PAC and COPU 15:7, departmental committees 21:10). Reworded. (2) In facts, the composition of the Committee on Public Undertakings is in Rule 312B of the Lok Sabha Rules (312A gives its functions).",
+  "fixed": {
+   "explanation": "Committees that draw members from both Houses usually take about two from the Lok Sabha for every one from the Rajya Sabha, but the Estimates Committee is a Lok Sabha-only body.\n\n- **1 is correctly matched.** The PAC has 22 members, 15 from the Lok Sabha and 7 from the Rajya Sabha.\n- **2 is not.** The Estimates Committee has 30 members, **all from the Lok Sabha**; the Rajya Sabha has no representation.\n- **3 is correctly matched.** The SC/ST Welfare Committee has 20 Lok Sabha and 10 Rajya Sabha members.\n- **4 is not.** The Committee on Public Undertakings has **22** members (15 + 7) since 1974, the same as the PAC.\n\nSo two pairs are correctly matched.\n\n*Made from statement 2 of UPSC 2026 GS Q59.*",
+   "facts": [
+    {
+     "claim": "The PAC has 22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha.",
+     "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, Rule 309; M. Laxmikanth, Indian Polity, chapter 'Parliamentary Committees'"
+    },
+    {
+     "claim": "The Estimates Committee has 30 members, all from the Lok Sabha.",
+     "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, Rule 311; M. Laxmikanth, Indian Polity, chapter 'Parliamentary Committees'"
+    },
+    {
+     "claim": "The Committee on the Welfare of SCs and STs has 20 Lok Sabha and 10 Rajya Sabha members.",
+     "basis": "Lok Sabha records of election of 20 members and motion for 10 Rajya Sabha members, https://eparlib.nic.in/bitstream/123456789/1932833/1/08-02-2023_Election__Scheduled_Tribes.pdf"
+    },
+    {
+     "claim": "The Committee on Public Undertakings has 22 members (15 Lok Sabha, 7 Rajya Sabha) since 1974.",
+     "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, Rule 312B; M. Laxmikanth, Indian Polity, chapter 'Parliamentary Committees'"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ }
+]
