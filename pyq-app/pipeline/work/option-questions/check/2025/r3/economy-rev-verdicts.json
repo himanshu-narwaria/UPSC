@@ -1,0 +1,60 @@
+[
+ {
+  "id": "op-2025-gs-070-3-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Statement 4 ('a household that has already availed any other subsidy for solar panels is not eligible') is not clearly true. The PIB backgrounder of March 2025 does list it, but the MNRE guidelines of 7 June 2024, which the question itself cites, say otherwise: paragraph 5(n) lets a household that took CFA under an earlier MNRE rooftop scheme claim under this scheme for the balance capacity up to 3 kW (its example: Rs 14,588 under Phase II, then Rs 48,000 here), and paragraph 5(i) lets a State or UT add its own subsidy on top. A candidate who knows the guidelines would mark 4 false and answer 'Only three'. Fix: statement 4 replaced by the domestic content requirement (paragraph 5(m) of the same guidelines, also in the PIB backgrounder, still in force in 2026), which is clearly true; its explanation line and the facts are rewritten to match. Statements 1 to 3 are verified against the MNRE guidelines (Rs 33,000 and Rs 19,800 per kWp in special category States/UTs against Rs 30,000 and Rs 18,000; no additional CFA beyond 3 kWp; National Portal and choice of vendor). Key unchanged (d). Not opened: the pmindia.gov.in Cabinet release (HTTP 403); its figures agree with the MNRE guidelines.",
+  "fixed": {
+   "stem": "With reference to the subsidy (central financial assistance) given to households under the 'PM Surya Ghar: Muft Bijli Yojana', consider the following statements:\n\n1. The subsidy per kW is higher in special category States and Union Territories, such as those of the North-East, than in the rest of the country.\n\n2. No additional subsidy is given for rooftop solar capacity beyond 3 kW.\n\n3. A household applies through the National Portal and can itself select the vendor to install the system.\n\n4. The subsidy is given only for systems whose solar modules are made in India from cells made in India.\n\nHow many of the above statements are correct?",
+   "explanation": "The central financial assistance is 60 per cent of the benchmark cost for the first 2 kW and 40 per cent for the third kW.\n\n- **1 is correct.** In most States it is ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, so at most ₹78,000. In special category States and Union Territories (the North-East including Sikkim, Uttarakhand, Himachal Pradesh, Jammu and Kashmir, Ladakh, Andaman and Nicobar, Lakshadweep) it is ₹33,000 and ₹19,800, so at most ₹85,800.\n- **2 is correct.** The assistance stops at 3 kW; a larger system gets no more.\n- **3 is correct.** Households apply on the National Portal, which also helps them choose the system size and a vendor.\n- **4 is correct.** This domestic content requirement is an essential condition: a system that uses any other modules gets no assistance.\n\nSo all four. The scheme also plans to skill more than three lakh people.\n\n*Made from statement III of UPSC 2025 GS Q70.*",
+   "facts": [
+    {
+     "claim": "Central financial assistance of 60% of system cost for 2 kW systems and 40% of additional system cost between 2 and 3 kW, capped at 3 kW; at current benchmark prices ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or higher; households apply through the National Portal and select a vendor.",
+     "basis": "Cabinet release of 29 February 2024 on PM-Surya Ghar: Muft Bijli Yojana, https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pm-surya-ghar-muft-bijli-yojana/"
+    },
+    {
+     "claim": "Households apply for the subsidy through the National Portal, where they can also select a vendor to install the rooftop solar system; the scheme mandates the use of solar modules and cells produced in India.",
+     "basis": "PIB backgrounder on PM Surya Ghar: Muft Bijli Yojana, 13 March 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf (opened December 2026)"
+    },
+    {
+     "claim": "CFA is ₹30,000 per kWp for the first 2 kWp and ₹18,000 for the additional kWp (maximum ₹78,000); in special category States/UTs (Uttarakhand, Himachal Pradesh, J&K, Ladakh, the North-East including Sikkim, Andaman and Nicobar, Lakshadweep) it is ₹33,000 and ₹19,800 (maximum ₹85,800); no additional CFA beyond 3 kWp.",
+     "basis": "MNRE, Guidelines for PM-Surya Ghar: Muft Bijli Yojana, Central Financial Assistance to Residential Consumers (7 June 2024), paragraphs on benchmark cost and effective CFA; copy at https://jbvnl.co.in/SOLAR/Operational%20Guidelines%20to%20PM%20Suryaghar%207%20June%2024.pdf ; rates unchanged as reported on 1 September 2026, https://solarquarter.com/2026/09/01/pm-surya-ghar-scheme-mnre-details-rooftop-solar-subsidy-guidelines-for-residential-consumers/"
+    },
+    {
+     "claim": "Domestic Content Requirement: the solar modules must be domestically manufactured modules made from domestically manufactured cells; this is an essential condition for CFA, and the use of non-DCR modules in any form makes the installation ineligible for CFA.",
+     "basis": "MNRE, Guidelines for PM-Surya Ghar: Muft Bijli Yojana, Central Financial Assistance to Residential Consumers (7 June 2024), paragraph 5(m); copy at https://jbvnl.co.in/SOLAR/Operational%20Guidelines%20to%20PM%20Suryaghar%207%20June%2024.pdf ; still a condition as reported on 1 September 2026, https://solarquarter.com/2026/09/01/pm-surya-ghar-scheme-mnre-details-rooftop-solar-subsidy-guidelines-for-residential-consumers/"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2025-gs-007-I-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2025-gs-001-II-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in and the column headings treat hedge funds as a kind of AIF with a category, which settles item II of the source; no source option is ruled out."
+ },
+ {
+  "id": "op-2025-gs-010-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem states that borrowings and disinvestment are capital receipts, which is statement II of the source and rules out its option (c)."
+ }
+]

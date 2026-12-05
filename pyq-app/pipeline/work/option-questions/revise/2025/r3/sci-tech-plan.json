@@ -1,0 +1,1534 @@
+[
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-041-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-041",
+  "item": "I",
+  "itemText": "Full battery electric vehicles (an alternative powertrain vehicle)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "statements-code",
+  "stem": "With reference to battery electric and hybrid vehicles, consider the following statements:\n\n1. A full battery electric vehicle has no internal combustion engine and gives out no exhaust from a tailpipe.\n\n2. A plug-in hybrid electric vehicle can charge its battery from an external source of electricity.\n\n3. A hybrid electric vehicle that is not of the plug-in type has to be connected to a charging point to charge its battery.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Electric-drive vehicles differ in where their electricity comes from.\n\n- **1 is correct.** A full battery electric vehicle has an electric motor instead of an engine. A large battery pack powers the motor, the car must be plugged in to charge, and there is no tailpipe exhaust.\n- **2 is correct.** A plug-in hybrid has both an engine and a battery. Its battery can be charged from a wall outlet or charger, by the engine, or by regenerative braking.\n- **3 is not correct.** An ordinary hybrid cannot be plugged in at all. Its battery is charged only by regenerative braking and by the engine.\n\n*Made from item I of UPSC 2025 GS Q41.*",
+  "facts": [
+   {
+    "claim": "All-electric vehicles have an electric motor instead of an internal combustion engine, use a large traction battery pack, must be plugged in, and emit no exhaust from a tailpipe.",
+    "basis": "US Department of Energy, Alternative Fuels Data Center, https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
+   },
+   {
+    "claim": "PHEV batteries can be charged using a wall outlet or charging equipment, by the engine, or through regenerative braking.",
+    "basis": "US DOE AFDC, https://afdc.energy.gov/vehicles/how-do-plug-in-hybrid-electric-cars-work"
+   },
+   {
+    "claim": "A hybrid electric vehicle cannot be plugged in to charge the battery; the battery is charged through regenerative braking and by the internal combustion engine.",
+    "basis": "US DOE AFDC, https://afdc.energy.gov/vehicles/how-do-hybrid-electric-cars-work"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-041-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-041",
+  "item": "II",
+  "itemText": "Hydrogen fuel cell vehicles (an alternative powertrain vehicle)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA hydrogen fuel cell vehicle is driven by an electric motor.\n\n**Statement II:**  \nIn a hydrogen fuel cell vehicle, hydrogen is burnt inside the fuel cell to spin a turbine, which turns a generator.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "explanation": "A fuel cell makes electricity by an electrochemical reaction, not by burning fuel.\n\n- **Statement I is correct.** A fuel cell vehicle is a kind of electric vehicle. An electric motor drives the wheels, using power from the fuel cell stack and a battery pack.\n- **Statement II is not correct.** Nothing is burnt and there is no turbine. Hydrogen is fed to the anode, where a catalyst splits it into protons and electrons. The electrons flow through an outside circuit as electric current, and at the cathode they combine with the protons and oxygen from air to form water.\n\n*Made from item II of UPSC 2025 GS Q41.*",
+  "facts": [
+   {
+    "claim": "In a fuel cell electric vehicle, the electric traction motor drives the wheels using power from the fuel cell and the traction battery pack; the fuel cell stack uses hydrogen and oxygen to produce electricity.",
+    "basis": "US DOE AFDC, https://afdc.energy.gov/vehicles/how-do-fuel-cell-electric-cars-work"
+   },
+   {
+    "claim": "In a hydrogen fuel cell, hydrogen is fed to the anode and air to the cathode; a catalyst at the anode separates hydrogen molecules into protons and electrons, which take different paths to the cathode (an electrochemical process, with no combustion or turbine).",
+    "basis": "US DOE, Hydrogen and Fuel Cell Technologies Office, 'Fuel Cells', https://www.energy.gov/eere/fuelcells/fuel-cells"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-041-III-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-041",
+  "item": "III",
+  "itemText": "Fuel cell-electric hybrid vehicles (an alternative powertrain vehicle)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "direct",
+  "stem": "A fuel cell-electric hybrid vehicle carries a battery pack in addition to its hydrogen fuel cell. In such a vehicle, the battery pack mainly",
+  "options": {
+   "a": "supplies the hydrogen that the fuel cell uses to make electricity",
+   "b": "takes the place of the electric motor when the vehicle runs at high speed",
+   "c": "turns the water formed in the fuel cell back into hydrogen",
+   "d": "stores energy from regenerative braking and gives extra power to the motor"
+  },
+  "answer": "d",
+  "explanation": "In a fuel cell-electric hybrid, the fuel cell is the main source of electricity and the battery is its helper.\n\nThe battery pack stores the energy recovered during braking (regenerative braking) and supplies extra power to the electric motor when needed, for example while accelerating. So **(d)** is right.\n\nWhy the others are wrong: hydrogen is stored as a gas in a separate high-pressure tank, not in the battery **(a)**. The motor always drives the wheels; the battery only feeds it **(b)**. The water formed in the fuel cell leaves the vehicle; it is not turned back into hydrogen on board **(c)**.\n\n*Made from item III of UPSC 2025 GS Q41.*",
+  "facts": [
+   {
+    "claim": "In a fuel cell electric vehicle, the battery pack stores energy generated from regenerative braking and provides supplemental power to the electric traction motor; hydrogen is stored in a fuel tank on board.",
+    "basis": "US DOE AFDC, https://afdc.energy.gov/vehicles/how-do-fuel-cell-electric-cars-work"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-042-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-042",
+  "item": "1",
+  "itemText": "All types of UAVs can do vertical landing.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "format": "statements-code",
+  "stem": "With reference to unmanned aircraft systems under India's Drone Rules, 2021, consider the following statements:\n\n1. They are categorised as aeroplane, rotorcraft and hybrid unmanned aircraft systems.\n\n2. A rotorcraft is supported in flight by power-driven rotors on substantially vertical axes.\n\n3. A hybrid unmanned aircraft can take off and land vertically, but relies on a non-rotating wing for lift in horizontal flight.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1, 2 and 3",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "explanation": "Whether a drone can land vertically depends on its design, and the Drone Rules, 2021 sort drones by design into three categories.\n\n- **1 is correct.** Rule 4 lists the three categories: aeroplane, rotorcraft and hybrid.\n- **2 is correct.** This is how the Rules define a rotorcraft. Rotors give it lift, so it can take off and land vertically.\n- **3 is correct.** A hybrid is defined as capable of vertical take-off and landing, while using a non-rotating airfoil for lift in forward flight.\n\nThe aeroplane type gets its lift from fixed surfaces, so it normally needs a runway, a launcher or a parachute recovery. That is why not all UAVs can land vertically.\n\n*Made from statement I of UPSC 2025 GS Q42.*",
+  "facts": [
+   {
+    "claim": "Rule 4 of the Drone Rules, 2021: unmanned aircraft systems are categorised into aeroplane, rotorcraft and hybrid unmanned aircraft system.",
+    "basis": "Drone Rules, 2021 (Gazette of India, 25 August 2021), rule 4, https://egazette.gov.in/WriteReadData/2021/229221.pdf"
+   },
+   {
+    "claim": "Rule 2 definitions: 'rotorcraft' is a heavier-than-air aircraft supported in flight by the reactions of the air on one or more power-driven rotors on substantially vertical axes; 'hybrid unmanned aircraft' is capable of vertical take-off and landing and depends on a non-rotating airfoil for lift during horizontal flight; 'aeroplane' derives its lift chiefly from aerodynamic reactions on surfaces which remain fixed.",
+    "basis": "Drone Rules, 2021, rule 2, https://egazette.gov.in/WriteReadData/2021/229221.pdf"
+   },
+   {
+    "claim": "The Drone Rules, 2021 remain the rules in force; the Civil Drone (Promotion and Regulation) Bill, 2025, meant to replace them, was still a draft as far as could be found.",
+    "basis": "PIB, 26 August 2021, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1749154; web search, November 2026 (no notification of a replacement found)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2025-gs-042-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-042",
+  "item": "2",
+  "itemText": "All types of UAVs can do automated hovering.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA conventional fixed-wing (aeroplane-type) unmanned aerial vehicle can hover over one spot for as long as its engine keeps running.\n\n**Statement II:**  \nA fixed wing produces lift only when air is moving over it.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "explanation": "Hovering needs lift without forward movement, and a fixed wing cannot give that.\n\n- **Statement I is not correct.** A fixed-wing UAV must keep moving forward to stay in the air. If it stops, its wings stop lifting. Hovering is a feature of rotorcraft (such as multirotor drones) and of hybrid vertical take-off designs.\n- **Statement II is correct.** Lift comes from the motion between the wing and the air: no motion, no lift. A rotor gets this motion by spinning its blades, so a rotorcraft can hover; a fixed wing gets it only from forward flight.\n\nSo Statement II is true, and it is in fact the reason Statement I is false.\n\n*Made from statement II of UPSC 2025 GS Q42.*",
+  "facts": [
+   {
+    "claim": "Lift is generated by the difference in velocity between the solid object and the fluid; there must be motion between the object and the fluid: no motion, no lift.",
+    "basis": "NASA Glenn Research Center, 'What is Lift?', https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
+   },
+   {
+    "claim": "An aeroplane derives its lift chiefly from aerodynamic reactions on surfaces which remain fixed; a rotorcraft is supported by power-driven rotors; a hybrid unmanned aircraft is capable of vertical take-off and landing.",
+    "basis": "Drone Rules, 2021, rule 2 (definitions), https://egazette.gov.in/WriteReadData/2021/229221.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-042-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-042",
+  "item": "3",
+  "itemText": "All types of UAVs can use battery only as a source of power supply.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "format": "statements-how-many",
+  "stem": "With reference to the sources of power used by unmanned aerial vehicles (UAVs) in India, consider the following statements:\n\n1. The High-Altitude Pseudo Satellite (HAPS) of CSIR-National Aerospace Laboratories is a UAV meant to run entirely on solar power.\n\n2. The Autonomous Flying Wing Technology Demonstrator of DRDO is a UAV powered by a small turbofan engine.\n\n3. The crop-spraying drones given to women's self-help groups under the Namo Drone Didi scheme run on rechargeable batteries.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "UAVs are not all battery-powered; the power source depends on size and task.\n\n- **1 is correct.** The HAPS prototype flown by CSIR-NAL is designed to fly about 20 km high, run entirely on solar power and stay up for months.\n- **2 is correct.** DRDO's flying-wing UAV, developed by the Aeronautical Development Establishment, Bengaluru, is powered by a small turbofan (jet) engine that burns fuel.\n- **3 is correct.** The Namo Drone Didi package includes a standard battery set, four spare battery sets and a fast battery charger.\n\nSo all three are correct. Large long-endurance military drones also use fuel-burning engines.\n\n*Made from statement III of UPSC 2025 GS Q42.*",
+  "facts": [
+   {
+    "claim": "CSIR-NAL successfully flew a prototype High-Altitude Pseudo Satellite (HAPS), a UAV that can fly about 20 km from the ground, runs entirely on solar power and can remain in the air for months.",
+    "basis": "PIB, CSIR Year End Review 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2088289"
+   },
+   {
+    "claim": "DRDO's Autonomous Flying Wing Technology Demonstrator, an unmanned aerial vehicle designed by ADE Bengaluru, is powered by a small turbofan engine.",
+    "basis": "PIB, 1 July 2022, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1838507"
+   },
+   {
+    "claim": "The Namo Drone Didi drone package includes a standard battery set, 4 spare battery sets, a dual-channel fast battery charger and a battery charger hub, with a spray assembly for liquid fertilisers and pesticides.",
+    "basis": "PIB, Operational Guidelines of Namo Drone Didi, 1 November 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2070029"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-043-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-043",
+  "item": "I",
+  "itemText": "Cobalt (usually makes up EV battery cathodes)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "direct",
+  "stem": "Among the following cathode chemistries used in lithium-ion batteries, which one contains neither cobalt nor nickel?",
+  "options": {
+   "a": "NMC",
+   "b": "LFP",
+   "c": "NCA",
+   "d": "LCO"
+  },
+  "answer": "b",
+  "explanation": "Lithium-ion cathodes are named after the metals in them.\n\n**LFP** is lithium iron phosphate. It uses iron, which is cheap and plentiful, and has no cobalt or nickel. So **(b)** is right.\n\nWhy the others are wrong:\n\n- **NMC** is lithium nickel manganese cobalt oxide: it has both nickel and cobalt.\n- **NCA** is lithium nickel cobalt aluminium oxide: again both.\n- **LCO** is lithium cobalt oxide, common in phones and laptops: it has cobalt.\n\nCobalt and nickel raise the energy a cell can store, but both are costly and come from few countries. This is why LFP batteries have become popular in electric vehicles.\n\n*Made from item I of UPSC 2025 GS Q43.*",
+  "facts": [
+   {
+    "claim": "Classes of lithium-ion cathode materials include lithium iron phosphate (LFP), lithium cobalt oxide (LCO), lithium nickel manganese cobalt oxide (NMC), lithium manganese oxide (LMO) and lithium nickel cobalt aluminium oxide (NCA).",
+    "basis": "US DOE, Technology Strategy Assessment: Lithium-ion Batteries (July 2023), https://www.energy.gov/sites/default/files/2023-07/Technology%20Strategy%20Assessment%20-%20Lithium-ion.pdf"
+   },
+   {
+    "claim": "Cobalt and nickel are key cathode components that help increase the energy of cells; iron for LFP cathodes can be sourced domestically (earth-abundant).",
+    "basis": "US DOE, Technology Strategy Assessment: Lithium-ion Batteries (July 2023), same URL, 'Supply Chain Considerations'"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-043-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-043",
+  "item": "II",
+  "itemText": "Graphite (does not usually make up EV battery cathodes; it is the anode material)",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "statements-code",
+  "stem": "With reference to the lithium-ion batteries used in electric vehicles, consider the following statements:\n\n1. Graphite is the most commonly used material for the anode.\n\n2. While the battery is being charged, lithium ions move from the anode to the cathode.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "In a lithium-ion cell, graphite sits on the anode side and holds lithium when the cell is charged.\n\n- **1 is correct.** For most uses the predominant anode material is graphite or some other form of carbon. The cathode is a lithium metal oxide or phosphate.\n- **2 is not correct.** The direction is the other way round. During charging, lithium ions move from the cathode to the anode and are stored in the graphite. During discharge (when the car is running) they move back from the anode to the cathode. This to-and-fro movement is called the 'rocking chair' design.\n\n*Made from item II of UPSC 2025 GS Q43.*",
+  "facts": [
+   {
+    "claim": "Lithium-ion batteries rely on a 'rocking chair' design where Li+ ions are transferred from the cathode to the anode during charging and then back to the cathode during discharging; for most applications the predominant anode material is graphite or some form of carbon.",
+    "basis": "US DOE, Technology Strategy Assessment: Lithium-ion Batteries (July 2023), https://www.energy.gov/sites/default/files/2023-07/Technology%20Strategy%20Assessment%20-%20Lithium-ion.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-045-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-045",
+  "item": "I",
+  "itemText": "Ethanol (coal gasification technology can be used in its production)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "statements-code",
+  "stem": "With reference to ethanol as a motor fuel in India, consider the following statements:\n\n1. The National Policy on Biofuels, 2018, as amended in 2022, advanced the target of 20% blending of ethanol in petrol from 2030 to Ethanol Supply Year 2025-26.\n\n2. A litre of ethanol contains less energy than a litre of petrol.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "Ethanol is blended with petrol under the Ethanol Blended Petrol (EBP) Programme.\n\n- **1 is correct.** The 2018 policy first aimed at 20% blending by 2030. The 2022 amendment brought this forward to Ethanol Supply Year 2025-26. By July 2025 blending had already reached about 19.9% in the month.\n- **2 is correct.** Ethanol has about 30% less energy than petrol for the same volume, so mileage falls slightly as the blend rises. Its octane number, however, is higher than that of petrol.\n\nSo both are correct. In India ethanol is made mainly from sugarcane and grains; coal gasification (through syngas) is one more possible route.\n\n*Made from item I of UPSC 2025 GS Q45.*",
+  "facts": [
+   {
+    "claim": "The National Policy on Biofuels 2018, as amended in 2022, advanced the target of 20% blending of ethanol in petrol from 2030 to Ethanol Supply Year (ESY) 2025-26; in July 2025 ethanol blending of 19.93% was achieved.",
+    "basis": "PIB (Ministry of Petroleum and Natural Gas), 11 August 2025, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2155110"
+   },
+   {
+    "claim": "Denatured ethanol (98% ethanol) contains about 30% less energy than gasoline per gallon; ethanol has a higher octane number than gasoline.",
+    "basis": "US DOE AFDC, Ethanol Fuel Basics, https://afdc.energy.gov/fuels/ethanol-fuel-basics"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-045-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-045",
+  "item": "II",
+  "itemText": "Nitroglycerine (not a product of coal gasification technology)",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "format": "statements-how-many",
+  "stem": "With reference to nitroglycerine, consider the following statements:\n\n1. Alfred Nobel made dynamite by mixing nitroglycerine with kieselguhr, a fine sand-like earth.\n\n2. It is used as a medicine to relieve angina (chest pain) because it relaxes the blood vessels.\n\n3. It was first prepared by Alfred Nobel in his laboratory in Sweden.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "Nitroglycerine is an explosive liquid that also has a medical use. It is not a product of coal gasification.\n\n- **1 is correct.** Liquid nitroglycerine was too dangerous to handle. Nobel found that mixing it with kieselguhr turned it into a paste that could be shaped into rods. He patented this as dynamite in 1867.\n- **2 is correct.** Nitroglycerin tablets kept under the tongue treat episodes of angina. It is a vasodilator: it relaxes blood vessels so the heart needs less oxygen.\n- **3 is not correct.** Nitroglycerine was invented by the Italian chemist Ascanio Sobrero. Nobel met him in Paris and later made the substance safe enough to use.\n\n*Made from item II of UPSC 2025 GS Q45.*",
+  "facts": [
+   {
+    "claim": "Ascanio Sobrero, an Italian chemist, invented nitroglycerine; Alfred Nobel found that mixing nitroglycerine with a fine sand called kieselguhr turned the liquid into a paste that could be shaped into rods; the invention was made in 1866 and patented the next year as dynamite.",
+    "basis": "Nobel Prize Outreach, 'Alfred Nobel's life and work', https://www.nobelprize.org/alfred-nobel/alfred-nobels-life-and-work/"
+   },
+   {
+    "claim": "Nitroglycerin sublingual tablets are used to treat episodes of angina (chest pain); nitroglycerin is a vasodilator and works by relaxing the blood vessels so the heart does not need as much oxygen.",
+    "basis": "US National Library of Medicine, MedlinePlus, https://medlineplus.gov/druginfo/meds/a601086.html"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-045-III-2",
+  "year": 2025,
+  "sourceQid": "2025-gs-045",
+  "item": "III",
+  "itemText": "Urea (coal gasification technology can be used in its production)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "statements-code",
+  "stem": "Coal gasification can supply the gas needed to make chemicals such as methanol, ammonia and urea. With reference to coal gasification in India, consider the following statements:\n\n1. It converts coal into synthesis gas (syngas), which consists mainly of carbon monoxide and hydrogen.\n\n2. The Coal Gasification Mission aims to gasify 100 million tonnes of coal by 2030.\n\n3. In January 2024, the Union Cabinet approved a scheme with an outlay of ₹8,500 crore to give financial incentives to coal and lignite gasification projects.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "Coal gasification is a way of using coal as a chemical raw material instead of burning it.\n\n- **1 is correct.** It is a thermo-chemical process that turns coal into syngas, mainly carbon monoxide and hydrogen. Syngas is the starting point for methanol, ammonia, urea and other chemicals.\n- **2 is correct.** The Coal Gasification Mission, launched in 2020, targets 100 million tonnes of coal gasified by 2030.\n- **3 is correct.** On 24 January 2024 the Cabinet approved ₹8,500 crore in three categories: for government PSUs, for private companies and PSUs, and for demonstration or small-scale projects.\n\nIndia imports most of its methanol and part of its ammonia, so gasification can cut imports.\n\n*Made from item III of UPSC 2025 GS Q45.*",
+  "facts": [
+   {
+    "claim": "In 2020, the Coal Gasification Mission was launched, aiming to gasify 100 million tonnes of coal by 2030; coal gasification is a thermo-chemical process that converts coal into synthesis gas or syngas, primarily consisting of carbon monoxide and hydrogen; India imports over 90% of its methanol and 13-15% of its ammonia.",
+    "basis": "PIB (Ministry of Coal), 26 July 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2037489"
+   },
+   {
+    "claim": "On 24 January 2024 the Cabinet approved the scheme for promotion of coal/lignite gasification projects of Government PSUs and the private sector with an outlay of ₹8,500 crore under three categories.",
+    "basis": "PIB (Cabinet), 24 January 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1999219"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-046-b-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-046",
+  "item": "b",
+  "itemText": "These are explosives in military weapons",
+  "role": "correct-option",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "direct",
+  "stem": "CL-20, one of the most powerful non-nuclear explosives known, has been synthesised in India by which one of the following DRDO laboratories?",
+  "options": {
+   "a": "Terminal Ballistics Research Laboratory, Chandigarh",
+   "b": "Defence Metallurgical Research Laboratory, Hyderabad",
+   "c": "High Energy Materials Research Laboratory, Pune",
+   "d": "Gas Turbine Research Establishment, Bengaluru"
+  },
+  "answer": "c",
+  "explanation": "The **High Energy Materials Research Laboratory (HEMRL), Pune** is DRDO's laboratory for explosives, propellants and pyrotechnics. Its scientists synthesised CL-20 in India; the Indian product is called ICL-20.\n\nCL-20 is named after the China Lake facility of the US Navy, where it was first made. It packs more energy than RDX or HMX, so a warhead can be made smaller and lighter for the same effect.\n\nWhy the others are wrong: TBRL tests the effects of explosives and weapons on targets, DMRL works on metals and alloys, and GTRE develops gas turbine engines. None of them makes new explosive compounds.\n\n*Made from option (b) of UPSC 2025 GS Q46.*",
+  "facts": [
+   {
+    "claim": "Scientists at the Pune-based High Energy Materials Research Laboratory (HEMRL) synthesised CL-20 ('Indian CL-20' or ICL-20), described as the most powerful non-nuclear explosive yet known; CL-20 is named after the China Lake facility of the US Navy; warheads are mostly packed with HMX.",
+    "basis": "PIB (Ministry of Defence), 30 November 2010, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=67872"
+   },
+   {
+    "claim": "HEMRL's research covers propellants, high explosives and pyrotechnics.",
+    "basis": "India Science, Technology and Innovation portal, HEMRL page (seen in search results; the page itself refused connection), https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/high-energy-materials-research-laboratory-hemrl"
+   },
+   {
+    "claim": "GTRE, Bengaluru develops gas turbine propulsion (it developed the indigenous engine of the ITCM cruise missile). TBRL is at Chandigarh and DMRL at Hyderabad.",
+    "basis": "PIB, 18 April 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2018171 (GTRE); TBRL and DMRL locations and roles from writer's standard knowledge"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-046-c-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-046",
+  "item": "c",
+  "itemText": "These are high-energy fuels for cruise missiles",
+  "role": "wrong-option",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-code",
+  "stem": "With reference to the cruise missiles of India and how they are propelled, consider the following statements:\n\n1. BrahMos is a two-stage missile with a solid propellant booster as its first stage and a liquid-fuelled ramjet as its second stage.\n\n2. BrahMos flies at supersonic speed, close to Mach 2.8, in its cruise phase.\n\n3. Nirbhay is a long-range subsonic cruise missile designed and developed by DRDO.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "a",
+  "explanation": "A cruise missile flies inside the atmosphere for its whole flight and is pushed by an air-breathing engine, usually after a rocket booster launches it.\n\n- **1 is correct.** In BrahMos, the solid booster takes the missile to supersonic speed and then separates. The liquid ramjet takes over for the cruise.\n- **2 is correct.** The ramjet stage takes BrahMos close to Mach 2.8, and it stays supersonic throughout.\n- **3 is correct.** Nirbhay is India's first indigenously designed long-range subsonic cruise missile. It cruises at about Mach 0.7, as low as 100 m, on a turbofan engine.\n\nCL-20, HMX and LLM-105 are explosives for warheads, not fuels for such engines.\n\n*Made from option (c) of UPSC 2025 GS Q46.*",
+  "facts": [
+   {
+    "claim": "BRAHMOS is a two-stage missile with a solid propellant booster engine as its first stage which brings it to supersonic speed and then gets separated; the liquid ramjet or second stage then takes the missile closer to Mach 2.8 in cruise phase; range up to 290 km with supersonic speed all through the flight.",
+    "basis": "BrahMos Aerospace (India-Russia joint venture), official site, https://www.brahmos.com/page/brahmos-missile"
+   },
+   {
+    "claim": "NIRBHAY is India's first indigenously designed and developed long-range sub-sonic cruise missile; it can loiter and cruise at 0.7 Mach at altitudes as low as 100 m.",
+    "basis": "PIB (Ministry of Defence), 7 November 2017, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=173291; PIB, 15 April 2019, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1570660"
+   },
+   {
+    "claim": "In Nirbhay, after the booster motor separates, the turbofan engine switches on and takes over the further propulsion.",
+    "basis": "PIB (Ministry of Defence), 17 October 2014, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=110656"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-046-d-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-046",
+  "item": "d",
+  "itemText": "These are fuels for rocket propulsion",
+  "role": "wrong-option",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "pairs-how-many",
+  "stem": "With reference to the propellants used for rocket propulsion in ISRO's LVM3 launch vehicle, consider the following pairs:\n\n|  | Stage of LVM3 | Propellant |\n|---|---|---|\n| 1. | S200 strap-on boosters | Solid propellant (HTPB based) |\n| 2. | L110 core stage | Kerosene and liquid oxygen |\n| 3. | C25 upper stage | Liquid hydrogen and liquid oxygen |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "LVM3 has three kinds of propulsion: solid, liquid and cryogenic.\n\n- **Pair 1 is correctly matched.** Each of the two S200 strap-on boosters carries about 205 tonnes of HTPB based solid propellant.\n- **Pair 2 is not correctly matched.** The L110 core stage burns storable liquid propellants in two Vikas engines. Kerosene with liquid oxygen is the 'semi-cryogenic' combination, which ISRO is still developing for a future stage.\n- **Pair 3 is correctly matched.** The C25 is a cryogenic stage loaded with about 28 tonnes of liquid oxygen and liquid hydrogen.\n\nSo only two pairs are correct. The compounds CL-20, HMX and LLM-105 are explosives; they are not used as fuels in these stages.\n\n*Made from option (d) of UPSC 2025 GS Q46.*",
+  "facts": [
+   {
+    "claim": "LVM3 is a three-stage vehicle with two solid strap-on motors (S200), one liquid core stage (L110) and a cryogenic upper stage (C25); the S200 is loaded with 205 tonnes of HTPB based propellant; the L110 is powered by two Vikas engines with 115 tonnes of liquid propellant; the C25 carries 28 tonnes of LOX/LH2.",
+    "basis": "ISRO, LVM3 page, https://www.isro.gov.in/GSLVmk3_CON.html"
+   },
+   {
+    "claim": "ISRO's semi-cryogenic engine uses liquid oxygen and kerosene and is under development for the SC120 stage, which will replace the L110.",
+    "basis": "ISRO, March 2025, https://www.isro.gov.in/ISRO_achieves_breakthrough_in_Semicryo_engine_development_Mar_2025_Final.html"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-046-d-2",
+  "year": 2025,
+  "sourceQid": "2025-gs-046",
+  "item": "d",
+  "itemText": "These are fuels for rocket propulsion",
+  "role": "wrong-option",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "direct",
+  "stem": "ISRO is developing a semi-cryogenic engine (SE2000) for a new stage, SC120, which is to replace the liquid core stage of the LVM3 rocket. Which propellant combination does this engine use?",
+  "options": {
+   "a": "Liquid oxygen and liquid hydrogen",
+   "b": "Nitrogen tetroxide and a hydrazine-based fuel",
+   "c": "Liquid oxygen and liquid methane",
+   "d": "Liquid oxygen and kerosene"
+  },
+  "answer": "d",
+  "explanation": "A semi-cryogenic engine uses one very cold propellant and one that stays liquid at ordinary temperature. ISRO's SE2000 burns **liquid oxygen** (cryogenic) with **kerosene** (not cryogenic). ISRO calls them non-toxic and non-hazardous propellants.\n\nThe engine gives a thrust of 2,000 kN. It will power the SC120 stage, which is to replace the L110 core stage and raise LVM3's payload to geosynchronous transfer orbit from 4 tonnes to 5 tonnes. It is being developed by the Liquid Propulsion Systems Centre and tested at Mahendragiri, Tamil Nadu.\n\nWhy the others are wrong: liquid oxygen with liquid hydrogen **(a)** is fully cryogenic, as in the C25 stage. Option **(b)** describes storable propellants, as in the Vikas engine. Methane engines **(c)** are a separate technology.\n\n*Made from option (d) of UPSC 2025 GS Q46.*",
+  "facts": [
+   {
+    "claim": "ISRO's semi-cryogenic engine SE2000 uses non-toxic and non-hazardous propellants (liquid oxygen and kerosene), delivers a thrust of 2000 kN, and will power the SC120 stage that will replace the present core liquid stage (L110) of LVM3, enhancing payload capability from 4 tonne to 5 tonne in GTO; LPSC is developing it; hot tests at ISRO Propulsion Complex, Mahendragiri, Tamil Nadu.",
+    "basis": "ISRO, 'ISRO achieves major breakthrough in Semicryogenic Engine development', March 2025, https://www.isro.gov.in/ISRO_achieves_breakthrough_in_Semicryo_engine_development_Mar_2025_Final.html"
+   },
+   {
+    "claim": "The C25 cryogenic stage uses LOX/LH2; the L110 uses Vikas engines.",
+    "basis": "ISRO, LVM3 page, https://www.isro.gov.in/GSLVmk3_CON.html"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-047-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-047",
+  "item": "1",
+  "itemText": "It is expected that Majorana 1 chip will enable quantum computing.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "direct",
+  "stem": "The Majorana 1 quantum chip, unveiled in February 2025, is built around which one of the following types of qubit?",
+  "options": {
+   "a": "Trapped-ion qubits",
+   "b": "Photonic qubits",
+   "c": "Topological qubits",
+   "d": "Neutral-atom qubits"
+  },
+  "answer": "c",
+  "explanation": "Majorana 1 is Microsoft's quantum chip based on **topological qubits**.\n\nIt uses a new kind of material that Microsoft calls a 'topoconductor' (topological superconductor), made of indium arsenide and aluminium. Information is stored in a way that is meant to be naturally protected from disturbance, so the qubits should make fewer errors. The chip holds eight topological qubits and is designed to scale up to a million on a single chip.\n\nThe other options are real approaches used by other groups: charged atoms held in traps (trapped-ion), particles of light (photonic) and uncharged atoms held by lasers (neutral-atom). Google's Willow chip uses yet another type, superconducting qubits.\n\n*Made from statement I of UPSC 2025 GS Q47.*",
+  "facts": [
+   {
+    "claim": "Microsoft's Majorana 1 (announced 19 February 2025) uses topological qubits; the 'topoconductor', or topological superconductor, is made of indium arsenide and aluminium; eight topological qubits are on a chip designed to scale to one million.",
+    "basis": "Microsoft, 19 February 2025, https://news.microsoft.com/source/features/innovation/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/"
+   },
+   {
+    "claim": "Google's Willow chip (105 qubits) is a superconducting quantum system.",
+    "basis": "Google, 9 December 2024, https://blog.google/technology/research/google-willow-quantum-chip/"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   0
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-047-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-047",
+  "item": "2",
+  "itemText": "Majorana 1 chip has been introduced by Amazon Web Services (AWS).",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Quantum computing chip | Introduced by |\n|---|---|---|\n| 1. | Majorana 1 | Google |\n| 2. | Willow | Amazon Web Services |\n| 3. | Ocelot | Microsoft |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "All three chips are real, but each is paired here with the wrong company.\n\n- **Pair 1 is not correctly matched.** Majorana 1 was introduced by Microsoft in February 2025. It uses topological qubits.\n- **Pair 2 is not correctly matched.** Willow is Google's chip, announced in December 2024. It has 105 superconducting qubits and showed that errors fall as more qubits are added.\n- **Pair 3 is not correctly matched.** Ocelot was announced by Amazon Web Services in February 2025. It uses 'cat qubits' to cut the cost of error correction.\n\nSo none of the pairs is correct. The right matches are Majorana 1 with Microsoft, Willow with Google and Ocelot with AWS.\n\n*Made from statement II of UPSC 2025 GS Q47.*",
+  "facts": [
+   {
+    "claim": "Majorana 1 was introduced by Microsoft on 19 February 2025.",
+    "basis": "Microsoft, https://news.microsoft.com/source/features/innovation/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/"
+   },
+   {
+    "claim": "Willow is Google's quantum chip (9 December 2024), with 105 qubits; the more qubits used, the more errors are reduced.",
+    "basis": "Google, https://blog.google/technology/research/google-willow-quantum-chip/"
+   },
+   {
+    "claim": "Ocelot was announced by Amazon Web Services on 27 February 2025; it uses cat qubits for resource-efficient quantum error correction.",
+    "basis": "Amazon Science, https://www.amazon.science/blog/amazon-announces-ocelot-quantum-chip"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-047-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-047",
+  "item": "3",
+  "itemText": "Deep learning is a subset of machine learning.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statements-code",
+  "stem": "With reference to deep learning and other kinds of machine learning, consider the following statements:\n\n1. A deep learning model is a neural network that has more than one hidden layer.\n\n2. In supervised learning, a model is trained on data that carry no labels.\n\n3. In reinforcement learning, a model learns only from a fixed set of labelled examples and receives no rewards.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Machine learning has several methods; deep learning is the one built on many-layered neural networks.\n\n- **1 is correct.** A 'deep' model is a neural network with more than one hidden layer between its input and output. The many layers let it learn complex patterns, as in image and speech recognition.\n- **2 is not correct.** Supervised learning trains a model on examples that come with labels (the right answers). Training on unlabelled data to find patterns, such as clusters, is unsupervised learning.\n- **3 is not correct.** Reinforcement learning works through rewards. The model acts in an environment and learns the policy that earns the highest total reward, as in game-playing programs.\n\n*Made from statement III of UPSC 2025 GS Q47.*",
+  "facts": [
+   {
+    "claim": "Deep model: a neural network containing more than one hidden layer (also called a deep neural network).",
+    "basis": "Google for Developers, Machine Learning Glossary, https://developers.google.com/machine-learning/glossary"
+   },
+   {
+    "claim": "Supervised machine learning: training a model from features and their corresponding labels. Unsupervised machine learning: training a model to find patterns in a dataset, typically an unlabelled dataset, most commonly to cluster data.",
+    "basis": "Google for Developers, Machine Learning Glossary, same URL"
+   },
+   {
+    "claim": "Reinforcement learning: a family of algorithms that learn an optimal policy, whose goal is to maximise return when interacting with an environment (e.g. games).",
+    "basis": "Google for Developers, Machine Learning Glossary, same URL"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-048-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-048",
+  "item": "1",
+  "itemText": "They are man-made proteins. (monoclonal antibodies)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "format": "direct",
+  "stem": "In the hybridoma technique, by which monoclonal antibodies were first produced in the laboratory, antibody-producing cells are fused with",
+  "options": {
+   "a": "red blood cells",
+   "b": "bacterial cells",
+   "c": "embryonic stem cells",
+   "d": "tumour (myeloma) cells"
+  },
+  "answer": "d",
+  "explanation": "Monoclonal antibodies are man-made because of the hybridoma technique, described by Georges Köhler and César Milstein in 1975.\n\nA normal antibody-producing cell makes one kind of antibody but soon dies in culture. A myeloma cell is a tumour cell that can divide without limit. By fusing the two, Köhler and Milstein got hybrid cells ('hybridomas') that live on indefinitely and keep making one identical antibody of a chosen specificity. So **(d)** is right. They shared the 1984 Nobel Prize in Physiology or Medicine for this work.\n\nRed blood cells, bacterial cells and embryonic stem cells are not used for this fusion; none of them gives the mix of antibody production and endless growth.\n\n*Made from statement I of UPSC 2025 GS Q48.*",
+  "facts": [
+   {
+    "claim": "In 1975 Georges J.F. Köhler and César Milstein described the hybridoma technique for production of monoclonal antibodies; they immortalised antibody-producing cells by fusing them with tumour (myeloma) cells, allowing unlimited production of monoclonal antibodies with predetermined specificity; Nobel Prize in Physiology or Medicine 1984.",
+    "basis": "Nobel Assembly press release, 1984, https://www.nobelprize.org/prizes/medicine/1984/press-release/"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-048-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-048",
+  "item": "2",
+  "itemText": "They stimulate immunological function due to their ability to bind to specific antigens. (monoclonal antibodies)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "format": "statements-code",
+  "stem": "Monoclonal antibodies are laboratory-made copies of the antibodies of the human body. With reference to antibodies, consider the following statements:\n\n1. In the human body, antibodies are produced by B-lymphocytes.\n\n2. Each antibody molecule has four peptide chains: two light chains and two heavy chains.\n\n3. The immune response carried out by antibodies present in the blood is called the cell-mediated immune response.\n\n4. Injecting a person with ready-made antibodies, as is done with anti-venom after a snakebite, is called passive immunisation.\n\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 4 only",
+   "c": "3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "explanation": "Antibodies are proteins that bind to specific antigens; monoclonal antibody medicines copy this action.\n\n- **1 is correct.** B-lymphocytes produce antibodies in response to pathogens. T-cells do not secrete antibodies but help B-cells produce them.\n- **2 is correct.** An antibody has two small light chains and two longer heavy chains, so it is written H₂L₂.\n- **3 is not correct.** Because antibodies are found in the blood, this is the humoral immune response. The cell-mediated response is carried out by T-lymphocytes.\n- **4 is correct.** When ready-made antibodies are given directly, it is passive immunisation. It acts quickly, which is why it is used for snakebite. Monoclonal antibody treatment works in the same ready-made way.\n\n*Made from statement II of UPSC 2025 GS Q48.*",
+  "facts": [
+   {
+    "claim": "B-lymphocytes produce antibodies; T-cells do not secrete antibodies but help B-cells produce them; each antibody molecule has four peptide chains, two small light chains and two longer heavy chains (H2L2); as antibodies are found in the blood, the response is called the humoral immune response; the cell-mediated immune response is mediated by T-lymphocytes.",
+    "basis": "NCERT Biology Class XII, chapter 'Human Health and Disease', section on acquired immunity"
+   },
+   {
+    "claim": "When ready-made antibodies are directly given to protect the body against foreign agents, it is called passive immunity; in snakebites, the injection given contains preformed antibodies against the venom (passive immunisation).",
+    "basis": "NCERT Biology Class XII, chapter 'Human Health and Disease', sections on active and passive immunity and on vaccination and immunisation"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-048-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-048",
+  "item": "3",
+  "itemText": "They are used in treating viral infections like that of Nipah virus. (monoclonal antibodies)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "format": "statements-how-many",
+  "stem": "With reference to Nipah virus infection, consider the following statements:\n\n1. Fruit bats of the family Pteropodidae are the natural hosts of the virus.\n\n2. The virus was first identified during an outbreak in Kerala in 2018.\n\n3. The virus cannot pass directly from one person to another.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "Nipah is a zoonotic virus, that is, it passes from animals to humans, and it has a high death rate (estimated at 40% to 75%).\n\n- **1 is correct.** Fruit bats of the family Pteropodidae are its natural reservoir. Humans can be infected through bats, pigs or food such as raw date palm juice contaminated by bats.\n- **2 is not correct.** It was first identified in 1998, during an outbreak among pig farmers in Malaysia. Kerala had its first outbreak in 2018.\n- **3 is not correct.** It can also spread directly between people, including in hospitals and among family members and caregivers.\n\nThe WHO says there are no approved drugs or vaccines for it yet, which is why monoclonal antibodies have been tried.\n\n*Made from statement III of UPSC 2025 GS Q48.*",
+  "facts": [
+   {
+    "claim": "Fruit bats of the family Pteropodidae are the natural reservoir of Nipah virus; it was first identified in 1998 during an outbreak among pig farmers in Malaysia; it can be transmitted from animals, through contaminated food such as raw date palm juice, and directly between people; case fatality rate is estimated at 40% to 75%; there are currently no approved drugs or vaccines; outbreaks have occurred in Bangladesh, India, Malaysia, the Philippines and Singapore.",
+    "basis": "WHO fact sheet 'Nipah virus' (29 January 2026), https://www.who.int/news-room/fact-sheets/detail/nipah-virus"
+   },
+   {
+    "claim": "Kerala's first Nipah outbreak was in 2018 (Kozhikode).",
+    "basis": "Writer's standard knowledge; consistent with the source question's note on Kerala outbreaks. Not separately opened on an official page."
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-049-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-049",
+  "item": "1",
+  "itemText": "No virus can survive in ocean waters.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "format": "statements-code",
+  "stem": "With reference to the viruses found in ocean waters, consider the following statements:\n\n1. They can multiply in seawater on their own, without entering a host cell.\n\n2. Most of them infect bacteria and other microscopic organisms rather than animals.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Ocean water is full of viruses; they are the most abundant biological entities in the sea, usually about ten times as many as bacteria.\n\n- **1 is not correct.** No virus can multiply by itself. Viruses are obligate parasites: outside a host cell they are inert particles, and they reproduce only by taking over the machinery of a living cell.\n- **2 is correct.** The majority of marine viruses infect bacteria and protists (single-celled organisms such as algae). Viruses that cause disease in animals are a very small fraction.\n\nBy killing huge numbers of microbes every day, marine viruses release nutrients back into the water and so affect the ocean's food chains and nutrient cycles.\n\n*Made from statement I of UPSC 2025 GS Q49.*",
+  "facts": [
+   {
+    "claim": "Viruses are the most abundant biological entities in oceanic marine environments, typically 10-fold more abundant than bacteria in marine surface water (up to 10^8 per mL); the majority of viruses infect bacteria and protists; they influence global biogeochemical cycles and ocean productivity.",
+    "basis": "Peer-reviewed review, 'Marine Viruses: Key Players in Marine Ecosystems', Viruses (2017), on the US NIH PubMed Central archive, https://pmc.ncbi.nlm.nih.gov/articles/PMC5691653/ (journal article, not a government statement)"
+   },
+   {
+    "claim": "Viruses are obligate parasites; they have an inert crystalline structure outside the living cell and take over the machinery of the host cell to replicate.",
+    "basis": "NCERT Biology Class XI, chapter 'Biological Classification', section on viruses"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-049-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-049",
+  "item": "2",
+  "itemText": "No virus can infect bacteria.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "format": "statements-how-many",
+  "stem": "With reference to bacteriophages, the viruses that infect bacteria, consider the following statements:\n\n1. They usually have double-stranded DNA as their genetic material.\n\n2. Hershey and Chase used them in the experiment that proved DNA to be the genetic material.\n\n3. They are used as cloning vectors in genetic engineering.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "Bacteriophages ('bacteria eaters') are viruses that infect bacteria, and they have been very useful to biology.\n\n- **1 is correct.** Bacterial viruses are usually double-stranded DNA viruses. Plant viruses, by contrast, mostly have single-stranded RNA.\n- **2 is correct.** In 1952, Hershey and Chase labelled phage DNA with radioactive phosphorus and phage protein with radioactive sulphur. Only the DNA entered the bacteria, which proved that DNA is the genetic material.\n- **3 is correct.** Like plasmids, bacteriophages can replicate inside bacterial cells independently of the chromosomal DNA, so they are used as vectors to carry foreign DNA.\n\nSo all three are correct.\n\n*Made from statement II of UPSC 2025 GS Q49.*",
+  "facts": [
+   {
+    "claim": "Bacterial viruses or bacteriophages (viruses that infect bacteria) are usually double-stranded DNA viruses; viruses that infect plants generally have single-stranded RNA.",
+    "basis": "NCERT Biology Class XI, chapter 'Biological Classification', section on viruses"
+   },
+   {
+    "claim": "Hershey and Chase (1952) worked with bacteriophages, using radioactive phosphorus to label DNA and radioactive sulphur to label protein, and showed that DNA is the genetic material.",
+    "basis": "NCERT Biology Class XII, chapter 'Molecular Basis of Inheritance', section 'The Genetic Material is DNA'"
+   },
+   {
+    "claim": "Plasmids and bacteriophages can replicate within bacterial cells independent of the control of chromosomal DNA and are used as cloning vectors.",
+    "basis": "NCERT Biology Class XII, chapter 'Biotechnology: Principles and Processes', section on cloning vectors"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-049-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-049",
+  "item": "3",
+  "itemText": "No virus can change the cellular transcriptional activity in host cells.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA human macrophage infected by HIV goes on producing new virus particles, acting like an 'HIV factory'.\n\n**Statement II:**  \nViral DNA, made from the RNA genome of HIV by the enzyme reverse transcriptase, gets incorporated into the DNA of the host cell and directs the cell to produce virus particles.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "HIV is a clear example of a virus that changes what the host cell's genes do.\n\n- **Statement I is correct.** After entering the body, HIV enters macrophages. These cells continue to produce the virus and so act like an HIV factory.\n- **Statement II is correct.** HIV is a retrovirus with an RNA genome. Inside the cell, reverse transcriptase copies this RNA into viral DNA. The viral DNA is inserted into the host cell's DNA and directs the cell to make virus particles.\n\nStatement II explains Statement I: the cell keeps making virus because the viral DNA has become part of its own DNA and is transcribed along with it. HIV later attacks helper T-lymphocytes in the same way.\n\n*Made from statement III of UPSC 2025 GS Q49.*",
+  "facts": [
+   {
+    "claim": "After getting into the body, HIV enters macrophages, where its RNA genome replicates to form viral DNA with the help of reverse transcriptase; the viral DNA gets incorporated into the host cell's DNA and directs the infected cells to produce virus particles; the macrophages continue to produce virus and act like an HIV factory; HIV also enters helper T-lymphocytes.",
+    "basis": "NCERT Biology Class XII, chapter 'Human Health and Disease', section on AIDS"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-081-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-081",
+  "item": "1",
+  "itemText": "Some rare earth elements are used in the manufacture of flat television screens and computer monitors.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "format": "pairs-code",
+  "stem": "Besides their use in television screens and computer monitors, rare earth elements have many other uses. Consider the following pairs:\n\n|  | Rare earth element | Typical use |\n|---|---|---|\n| 1. | Neodymium | High-strength permanent magnets |\n| 2. | Cerium | Signal amplifiers in optical-fibre cables |\n| 3. | Erbium | Polishing of glass |\n\nWhich of the pairs given above is/are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 only"
+  },
+  "answer": "d",
+  "explanation": "Many uses of rare earth elements are highly specific to one element.\n\n- **Pair 1 is correctly matched.** Alloys containing neodymium make small, light and very strong permanent magnets. These are used in electric motors, wind turbines and electronic devices.\n- **Pair 2 is not correctly matched.** The amplifiers in optical-fibre cables use erbium-doped fibre, not cerium.\n- **Pair 3 is not correctly matched.** Glass is polished with cerium oxide, not erbium. Nearly all polished glass, from mirrors to precision lenses, is finished with it.\n\nSo the uses in pairs 2 and 3 have been interchanged, and only pair 1 is correct. In display screens, the red colour comes from europium.\n\n*Made from Statement I of UPSC 2025 GS Q81.*",
+  "facts": [
+   {
+    "claim": "Permanent magnet technology has been revolutionised by alloys containing Nd, Sm, Gd, Dy or Pr; small, lightweight, high-strength REE magnets have allowed miniaturisation of many electrical and electronic components.",
+    "basis": "US Geological Survey Fact Sheet 087-02, 'Rare Earth Elements: Critical Resources for High Technology', https://pubs.usgs.gov/fs/2002/fs087-02/"
+   },
+   {
+    "claim": "Fibre-optic cables incorporate periodically spaced lengths of erbium-doped fibre that function as laser amplifiers; cerium oxide is uniquely suited as a polishing agent for glass and virtually all polished glass products are finished with it; colour cathode-ray tubes and liquid-crystal displays employ europium as the red phosphor.",
+    "basis": "USGS Fact Sheet 087-02, same URL"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-081-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-081",
+  "item": "2",
+  "itemText": "Some rare earth elements have phosphorescent properties.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "format": "statements-code",
+  "stem": "With reference to rare earth elements, consider the following statements:\n\n1. Europium is used as the red phosphor in the colour screens of televisions and computer monitors.\n\n2. Although rare earth elements are more abundant in the Earth's crust than many familiar industrial metals, they are seldom found concentrated in ore deposits that can be mined.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "The name 'rare earth' is misleading: these elements are not very rare, but workable deposits of them are.\n\n- **1 is correct.** A phosphor is a substance that gives off light when excited. Colour cathode-ray tubes and liquid-crystal displays use europium as the red phosphor, and no substitute for it is known.\n- **2 is correct.** The more abundant rare earths are about as common in the crust as copper, nickel or zinc. Even the two least abundant ones (thulium and lutetium) are nearly 200 times more common than gold. But they rarely collect into rich ore bodies, so most of the world's supply comes from only a handful of sources.\n\n*Made from Statement II of UPSC 2025 GS Q81.*",
+  "facts": [
+   {
+    "claim": "Colour cathode-ray tubes and liquid-crystal displays used in computer monitors and televisions employ europium as the red phosphor; no substitute is known.",
+    "basis": "USGS Fact Sheet 087-02, https://pubs.usgs.gov/fs/2002/fs087-02/"
+   },
+   {
+    "claim": "Although actually more abundant than many familiar industrial metals, the REE have much less tendency to become concentrated in exploitable ore deposits; the more abundant REE are each similar in crustal concentration to chromium, nickel, copper, zinc etc.; even the two least abundant REE (Tm, Lu) are nearly 200 times more common than gold; most of the world's supply comes from only a handful of sources.",
+    "basis": "USGS Fact Sheet 087-02, same URL"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   4
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-083-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-083",
+  "item": "I",
+  "itemText": "Axiom-4 (encourages and supports microgravity research)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "statements-code",
+  "stem": "With reference to the Axiom-4 (Ax-4) space mission, consider the following statements:\n\n1. It was launched in June 2025 from the Kennedy Space Center in Florida on a SpaceX Falcon 9 rocket.\n\n2. Shubhanshu Shukla of India was the pilot of the mission.\n\n3. Its crew included astronauts from Poland and Hungary.\n\n4. The crew returned with a splashdown in the Pacific Ocean, off the coast of California.\n\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 3 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "Axiom-4 was a private mission to the International Space Station, flown by Axiom Space with SpaceX and NASA.\n\n- **1 is correct.** It lifted off on 25 June 2025 from Launch Complex 39A at the Kennedy Space Center on a Falcon 9, with the crew in a Dragon spacecraft.\n- **2 is correct.** The commander was Peggy Whitson (USA) and the pilot was Shubhanshu Shukla.\n- **3 is correct.** The mission specialists were Sławosz Uznański (Poland) and Tibor Kapu (Hungary).\n- **4 is correct.** After an 18-day stay on the station, the Dragon splashed down in the Pacific off California on 15 July 2025.\n\nShukla completed seven microgravity experiments for ISRO. Rakesh Sharma had flown on a Soviet Soyuz in 1984.\n\n*Made from item I of UPSC 2025 GS Q83.*",
+  "facts": [
+   {
+    "claim": "Axiom Mission 4 was launched on 25 June 2025 from Launch Complex 39A at the Kennedy Space Centre, Florida, aboard a SpaceX Falcon 9; crew: Commander Peggy Whitson, Pilot Shubhanshu Shukla (India), Mission Specialists Sławosz Uznański (Poland) and Tibor Kapu (Hungary); carried out with Axiom Space, SpaceX and NASA; Rakesh Sharma flew in 1984 aboard the Soviet Soyuz.",
+    "basis": "ISRO, 'Successful Launch of Axiom Mission 4', https://www.isro.gov.in/Successful_Launch_of_Axiom_Mission.html"
+   },
+   {
+    "claim": "The mission was an 18-day scientific mission aboard the ISS; Shukla completed a suite of seven microgravity experiments; Dragon splashed down on 15 July 2025 in the Pacific Ocean off the coast of California.",
+    "basis": "ISRO, 'Axiom-4 Mission: A saga of ~12 million kilometers and ~282 orbits aboard ISS', https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-083-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-083",
+  "item": "II",
+  "itemText": "SpaDeX (not counted by the official key as a mission supporting microgravity research)",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "statements-how-many",
+  "stem": "With reference to ISRO's Space Docking Experiment (SpaDeX), consider the following statements:\n\n1. Its two satellites, SDX01 (Chaser) and SDX02 (Target), were launched together on a PSLV rocket.\n\n2. The docking was carried out in geostationary orbit, about 36,000 km above the Earth.\n\n3. With it, India became the fourth country to demonstrate docking in space, after the United States of America, Russia and China.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "SpaDeX was a technology demonstration: joining two spacecraft in orbit and separating them again.\n\n- **1 is correct.** PSLV-C60 launched the two satellites, each of about 220 kg, on 30 December 2024.\n- **2 is not correct.** The satellites were placed in a low Earth orbit, a circular orbit about 470 km high, not in geostationary orbit.\n- **3 is correct.** They docked on 16 January 2025, making India the fourth country to demonstrate space docking after the USA, Russia and China. They undocked on 13 March 2025; a second docking and a transfer of electric power between the satellites followed in April 2025.\n\nDocking is needed for Chandrayaan-4 and for the planned Bharatiya Antariksh Station.\n\n*Made from item II of UPSC 2025 GS Q83.*",
+  "facts": [
+   {
+    "claim": "The SpaDeX mission consists of two small spacecraft (about 220 kg each), SDX01 (Chaser) and SDX02 (Target), launched by PSLV-C60 into a 470 km circular orbit at 55° inclination; objectives include rendezvous, docking, undocking and transfer of electric power between the docked spacecraft.",
+    "basis": "ISRO, SpaDeX Mission page, https://www.isro.gov.in/mission_SpaDeX.html"
+   },
+   {
+    "claim": "PSLV-C60 launched the SpaDeX satellites on 30 December 2024; the two spacecraft docked on 16 January 2025.",
+    "basis": "PIB, Department of Space Year End Review 2025 (17 December 2025), https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2205387"
+   },
+   {
+    "claim": "Undocking was done on 13 March 2025; a second docking on 20 April 2025 and power transfer on 21 April 2025; India thereby became the fourth country to demonstrate space docking, after the United States, Russia and China; docking is key for Chandrayaan-4 and the planned Indian space station.",
+    "basis": "PIB, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2329355; ISRO, https://www.isro.gov.in/spadex_undocking_successful.html; PIB, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2088569"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-083-II-2",
+  "year": 2025,
+  "sourceQid": "2025-gs-083",
+  "item": "II",
+  "itemText": "SpaDeX (not counted by the official key as a mission supporting microgravity research)",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "direct",
+  "stem": "The PSLV-C60 rocket that launched the SpaDeX satellites also carried 'POEM-4'. In ISRO's missions, POEM refers to",
+  "options": {
+   "a": "a platform for experiments in orbit that uses the spent fourth stage of the PSLV",
+   "b": "a small satellite released to photograph a docking from close range",
+   "c": "a capsule that brings samples from experiments in orbit back to the Earth",
+   "d": "a network of ground stations that tracks satellites during a docking"
+  },
+  "answer": "a",
+  "explanation": "POEM stands for PS4-Orbital Experiment Module. It means using the **spent fourth stage (PS4) of the PSLV** as a platform for experiments in orbit, instead of letting the stage become space debris right after it releases the satellites. So **(a)** is right.\n\nPOEM-4, on the SpaDeX launch, carried 24 payloads: 14 from ISRO and Department of Space centres and 10 from universities and start-ups. One of them, CROPS, was designed to germinate cowpea seeds in microgravity. This is why some people counted the SpaDeX launch as supporting microgravity research, though SpaDeX itself was a docking experiment.\n\nThe other options describe things POEM is not: it is neither a separate satellite, nor a return capsule, nor a ground network.\n\n*Made from item II of UPSC 2025 GS Q83.*",
+  "facts": [
+   {
+    "claim": "PS4-Orbital Experiment Module (POEM) refers to the usage of the spent fourth stage of the PSLV; it lets the scientific community carry out in-orbit microgravity experiments for up to three months on a stage that would otherwise end up as space debris; POEM-4 on PSLV-C60/SpaDeX carried 24 payloads, 14 from ISRO/DOS centres and 10 from non-government entities (academia and start-ups).",
+    "basis": "ISRO, 'POEM-4 in PSLV-C60 / SpaDeX Mission', https://www.isro.gov.in/POEM_4_Payloads_spadex.html"
+   },
+   {
+    "claim": "The CROPS payload (Compact Research Module for Orbital Plant Studies), developed by VSSC, planned to grow eight cowpea seeds in a closed box to demonstrate seed germination in microgravity.",
+    "basis": "ISRO, same URL"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-083-III-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-083",
+  "item": "III",
+  "itemText": "Gaganyaan (encourages and supports microgravity research)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "statements-code",
+  "stem": "With reference to the Gaganyaan programme of ISRO, consider the following statements:\n\n1. It aims to carry a crew of three to an orbit of about 400 km for a three-day mission and bring them back with a landing in Indian sea waters.\n\n2. Its launch vehicle, HLVM3, is a human-rated version of the LVM3 rocket.\n\n3. Its Crew Module and Service Module together make up the Crew Escape System.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Gaganyaan is meant to show that India can send humans to low Earth orbit and bring them back safely.\n\n- **1 is correct.** ISRO describes the project as launching a crew of three to a 400 km orbit for three days and landing them in Indian sea waters.\n- **2 is correct.** LVM3, with its solid, liquid and cryogenic stages, has been reconfigured to meet human-rating requirements and named Human Rated LVM3 (HLVM3).\n- **3 is not correct.** The Crew Module (where the crew lives) and the Service Module (which supports it in orbit) together make up the Orbital Module. The Crew Escape System is separate: in an emergency it pulls the Crew Module with the crew to a safe distance.\n\n*Made from item III of UPSC 2025 GS Q83.*",
+  "facts": [
+   {
+    "claim": "Gaganyaan envisages launching a crew of 3 members to an orbit of 400 km for a 3-day mission and bringing them back safely by landing in Indian sea waters; LVM3 is reconfigured to meet human-rating requirements and christened Human Rated LVM3 (HLVM3), with solid, liquid and cryogenic stages; the Orbital Module comprises the Crew Module and Service Module; the Crew Escape System takes the Crew Module with crew to a safe distance in an emergency.",
+    "basis": "ISRO, Gaganyaan page, https://www.isro.gov.in/Gaganyaan.html"
+   },
+   {
+    "claim": "As of August 2026 the first uncrewed Gaganyaan mission (with the half-humanoid Vyommitra) was targeted for the fourth quarter of 2026 and HLVM3 ground testing was complete; the programme design facts above were unchanged.",
+    "basis": "PIB (Department of Space), 6 August 2026, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2295557"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   0
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-084-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-084",
+  "item": "I",
+  "itemText": "Dornier-228: Maritime patrol aircraft",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-code",
+  "stem": "With reference to the Dornier-228 aircraft in India, consider the following statements:\n\n1. It is imported in fully built condition, as it is not manufactured in India.\n\n2. Among the armed forces and the Coast Guard of India, only the Indian Air Force operates it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "explanation": "The Dornier-228 is a small multi-role aircraft that India builds itself and uses mainly to watch the seas.\n\n- **1 is not correct.** It is manufactured in India by Hindustan Aeronautics Limited (HAL) at its Transport Aircraft Division, Kanpur. The Navy's Dorniers are described officially as 'indigenous HAL built'.\n- **2 is not correct.** The Indian Navy flies the HAL-built maritime surveillance version in its Dornier squadrons, and the Indian Coast Guard also operates it. In February 2026 the Ministry of Defence ordered eight more for the Coast Guard at a cost of ₹2,312 crore.\n\nSo neither statement is correct.\n\n*Made from pair I of UPSC 2025 GS Q84.*",
+  "facts": [
+   {
+    "claim": "On 12 February 2026 the Ministry of Defence signed a contract with HAL, Transport Aircraft Division, Kanpur for eight Dornier 228 aircraft for the Indian Coast Guard at a cost of ₹2,312 crore under Buy (Indian) category.",
+    "basis": "PIB (Ministry of Defence), 12 February 2026, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2227031"
+   },
+   {
+    "claim": "A contract for 12 Dornier aircraft for the Indian Navy was signed with HAL (Kanpur) on 29 December 2016 for the indigenous HAL-built maritime surveillance version of the Dornier 228, operated by the Navy's Dornier surveillance squadrons.",
+    "basis": "PIB (Ministry of Defence), 2019, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1560520"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-084-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-084",
+  "item": "II",
+  "itemText": "IL-76: Supersonic combat aircraft",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-how-many",
+  "stem": "With reference to the IL-76 aircraft and the aircraft related to it in the Indian Air Force (IAF), consider the following statements:\n\n1. The IL-76 is a transport aircraft that has been in service with the IAF since 1985.\n\n2. The IL-78 aircraft of the IAF are used to refuel other aircraft in mid-air.\n\n3. The indigenous 'Netra' airborne early warning and control system of the IAF is mounted on IL-76 aircraft.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "The IL-76 is a heavy transport aircraft, not a combat aircraft.\n\n- **1 is correct.** No. 44 Squadron brought the IL-76 to India in March 1985 and it was formally inducted on 16 June 1985. It gave the IAF its strategic airlift capability and is known as 'Gajraj'.\n- **2 is correct.** The IL-78 is the IAF's air-to-air refueller. In 2024, IL-78s refuelled Rafale fighters on their flight across the Atlantic for Exercise Red Flag.\n- **3 is not correct.** DRDO's Netra system is carried on the smaller Embraer-145 jet. It is the Israeli AWACS of the IAF that are based on the IL-76.\n\nSo only two statements are correct.\n\n*Made from pair II of UPSC 2025 GS Q84.*",
+  "facts": [
+   {
+    "claim": "No. 44 Squadron, the harbinger of strategic airlift in the IAF, brought the IL-76 aircraft into India in March 1985; it was formally inducted into the IAF on 16 June 1985 and continues in service.",
+    "basis": "PIB (Ministry of Defence), 2023 (44 Squadron diamond jubilee), https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1918759"
+   },
+   {
+    "claim": "The transatlantic ferry of Rafale aircraft for Exercise Red Flag 2024 was enabled by the IL-78 air-to-air refuellers; the IAF's relief fleet has included the 'IL-76 Gajraj'.",
+    "basis": "PIB, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2025644; PIB note 'Beyond Battlefield', https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157371&ModuleId=3"
+   },
+   {
+    "claim": "The first indigenous Airborne Early Warning and Control (AEW&C) system on board the Embraer-145 was inducted into the IAF on 14 February 2017; the IAF's AWACS bought from ELTA Systems, Israel are IL-76 based.",
+    "basis": "PIB, 2017, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1484823; PIB, 7 December 2011, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=78226"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-084-III-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-084",
+  "item": "III",
+  "itemText": "C-17 Globemaster III: Military transport aircraft",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "pairs-code",
+  "stem": "With reference to the transport aircraft of the Indian Air Force, consider the following pairs:\n\n|  | Aircraft | Maker |\n|---|---|---|\n| 1. | C-17 Globemaster III | Boeing |\n| 2. | C-130J Super Hercules | Lockheed Martin |\n| 3. | C-295 | Ilyushin |\n\nWhich of the pairs given above is/are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "The Indian Air Force flies transport aircraft from American, European and Russian makers.\n\n- **Pair 1 is correctly matched.** The C-17 Globemaster III is a four-engine heavy transport made by Boeing of the USA. India is one of its operators.\n- **Pair 2 is correctly matched.** The C-130J Super Hercules is made by Lockheed Martin of the USA. The IAF has a fleet of 12.\n- **Pair 3 is not correctly matched.** The C-295 is made by Airbus Defence and Space of Spain. Of the 56 ordered, 16 come from Spain and 40 are being built at Vadodara by Tata Advanced Systems, in India's first private sector final assembly line for military aircraft. Ilyushin is the Russian maker of the IL-76.\n\n*Made from pair III of UPSC 2025 GS Q84.*",
+  "facts": [
+   {
+    "claim": "The C-17 Globemaster III is a high-wing, four-engine transport built by Boeing; India is among its operators.",
+    "basis": "Boeing, https://www.boeing.com/defense/c-17-globemaster-iii"
+   },
+   {
+    "claim": "The Indian Air Force operates a fleet of 12 C-130J-30 Super Hercules made by Lockheed Martin.",
+    "basis": "Lockheed Martin, https://www.lockheedmartin.com/en-us/who-we-are/international/india.html"
+   },
+   {
+    "claim": "In September 2021 the Ministry of Defence signed a ₹21,935 crore contract with Airbus Defence and Space SA, Spain for 56 C-295 aircraft: 16 in fly-away condition from Spain and 40 to be built in India by TASL at Vadodara, the first private sector final assembly line for military aircraft in the country.",
+    "basis": "PIB, 28 October 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2068818"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-085-a-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-085",
+  "item": "a",
+  "itemText": "silver iodide and potassium iodide",
+  "role": "correct-option",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn cloud seeding, silver iodide is used to seed cold clouds that contain supercooled water.\n\n**Statement II:**  \nCloud seeding can add to rainfall only when suitable clouds are already present.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "explanation": "Both statements are true facts about cloud seeding, but they are about different things.\n\n- **Statement I is correct.** This is called glaciogenic seeding. Silver iodide particles act as nuclei on which ice forms, so they are released in cold clouds where water drops exist below 0°C (supercooled water).\n- **Statement II is correct.** Seeding does not create clouds. A place with seedable clouds must first be found; the IITM's experiment showed that seeding raises rainfall only under suitable conditions.\n\nStatement II tells us when seeding can work. It does not explain why silver iodide is the material chosen for cold clouds; that is explained by its ice-forming property.\n\n*Made from option (a) of UPSC 2025 GS Q85.*",
+  "facts": [
+   {
+    "claim": "Glaciogenic seeding is carried out in cold clouds by seeding near the cloud top using silver iodide particles, which are ice-nucleating; it is suitable where water drops are present below 0°C (supercooled liquid water).",
+    "basis": "Indian Institute of Tropical Meteorology (Ministry of Earth Sciences), CAIPEEX Phase IV report, July 2023, https://www.tropmet.res.in/~lip/Publication/Technical-Reports/CAIPEEX-Report-July2023.pdf"
+   },
+   {
+    "claim": "Cloud seeding is an effective strategy for enhancing rainfall in a region under suitable conditions; a suitable location with seedable clouds is chosen for a cloud seeding project.",
+    "basis": "IITM, CAIPEEX Phase IV report, same URL"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   0
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-085-a-2",
+  "year": 2025,
+  "sourceQid": "2025-gs-085",
+  "item": "a",
+  "itemText": "silver iodide and potassium iodide",
+  "role": "correct-option",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "format": "statements-how-many",
+  "stem": "With reference to the artificial way of causing rainfall (cloud seeding) and the CAIPEEX experiment of the Indian Institute of Tropical Meteorology, consider the following statements:\n\n1. Hygroscopic seeding is done in cold clouds by releasing silver iodide near the cloud top.\n\n2. In CAIPEEX, the seeding material was released only from generators on the ground, and no aircraft was used.\n\n3. The cloud seeding trials of CAIPEEX Phase IV were carried out over the Thar Desert in western Rajasthan.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "There are two kinds of cloud seeding, and CAIPEEX tested them from aircraft over Maharashtra.\n\n- **1 is not correct.** That describes glaciogenic seeding. Hygroscopic seeding is done at the base of warm clouds, using particles that attract water, such as calcium chloride.\n- **2 is not correct.** A seeder aircraft carried the flares. Calcium chloride flares were burnt at the cloud base, and silver iodide flares were dropped at the cloud top.\n- **3 is not correct.** The trials of 2018 and 2019 were done over the rain-shadow region of Solapur in Maharashtra.\n\nSo none of the statements is correct. The experiment reported about 18% more rainfall from seeded clouds under suitable conditions.\n\n*Made from option (a) of UPSC 2025 GS Q85.*",
+  "facts": [
+   {
+    "claim": "Hygroscopic seeding is done at the base of warm clouds using seed particles with an affinity for water (e.g. calcium chloride flares); glaciogenic seeding is done in cold clouds near the cloud top using silver iodide particles; a seeder aircraft equipped with flares is flown to the target area; CAIPEEX Phase IV was conducted at Solapur, Maharashtra and yielded 18% enhancement of rainfall.",
+    "basis": "IITM (Ministry of Earth Sciences), CAIPEEX Phase IV report, July 2023, https://www.tropmet.res.in/~lip/Publication/Technical-Reports/CAIPEEX-Report-July2023.pdf"
+   },
+   {
+    "claim": "Cloud seeding tests during CAIPEEX were conducted as a research experiment in 2018 and 2019 over the rain-shadow region of Solapur, Maharashtra.",
+    "basis": "PIB (Ministry of Earth Sciences), July 2025, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2147269"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-085-b-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-085",
+  "item": "b",
+  "itemText": "silver nitrate and potassium iodide",
+  "role": "wrong-option",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "format": "direct",
+  "stem": "The indelible ink applied to a voter's finger during elections in India leaves a mark that does not wash off for many days. This is because the ink contains",
+  "options": {
+   "a": "silver nitrate",
+   "b": "silver iodide",
+   "c": "potassium iodide",
+   "d": "potassium nitrate"
+  },
+  "answer": "a",
+  "explanation": "The voter's ink contains **silver nitrate**. It reacts with the nail and skin, and on exposure to light the mark turns dark. Because it soaks into the skin, it cannot be washed off and stays for days or even weeks.\n\nThe formula was worked out in the 1950s by scientists of the National Physical Laboratory (CSIR-NPL), New Delhi. Mysore Paints and Varnish Limited, a Karnataka Government undertaking, has been making the ink since 1962.\n\nWhy the others are wrong: silver iodide is the compound used for seeding clouds, not for marking skin. Potassium iodide and potassium nitrate are colourless salts that dissolve in water and leave no lasting stain.\n\n*Made from option (b) of UPSC 2025 GS Q85.*",
+  "facts": [
+   {
+    "claim": "The indelible ink contains silver nitrate, which on reaction with the nail and on exposure to light gets darker; the mark stays from two days up to a month; the formula was devised by CSIR-NPL scientists (work initiated in the 1950s); Mysore Paints & Varnish Ltd., a Karnataka Government undertaking, is licensed to manufacture the ink and entered this business in 1962.",
+    "basis": "CSIR news bulletin, 25 October 2016 ('CSIR's Memorable Mark with Indelible Ink'), https://www.csir.res.in/sites/default/files/2023-05/daily_bul_251016_0.pdf; Mysore Paints and Varnish Ltd, https://mysorepaints.karnataka.gov.in/info-1/About+Us/en"
+   },
+   {
+    "claim": "Silver iodide is the ice-nucleating material used in glaciogenic cloud seeding.",
+    "basis": "IITM, CAIPEEX Phase IV report, https://www.tropmet.res.in/~lip/Publication/Technical-Reports/CAIPEEX-Report-July2023.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-085-c-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-085",
+  "item": "c",
+  "itemText": "silver iodide and potassium nitrate",
+  "role": "wrong-option",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "format": "direct",
+  "stem": "Which one of the following compounds, commonly called saltpetre, is mixed with charcoal and sulphur to make gunpowder?",
+  "options": {
+   "a": "Silver nitrate",
+   "b": "Potassium nitrate",
+   "c": "Potassium chloride",
+   "d": "Potassium iodide"
+  },
+  "answer": "b",
+  "explanation": "Saltpetre is **potassium nitrate** (KNO₃). In gunpowder it is the oxidiser: it supplies the oxygen that lets the charcoal and sulphur burn very fast, even in a closed space. This is why potassium nitrate is used in making explosives and fireworks. It is also a fertiliser, giving plants both potassium and nitrogen.\n\nWhy the others are wrong:\n\n- **Silver nitrate** is used in the indelible ink for voters.\n- **Potassium chloride** is the common potash fertiliser (muriate of potash).\n- **Potassium iodide**, with silver iodide, is linked with cloud seeding.\n\nPotassium nitrate is not a cloud-seeding agent, which is why the option pairing it with silver iodide was wrong in the UPSC question.\n\n*Made from option (c) of UPSC 2025 GS Q85.*",
+  "facts": [
+   {
+    "claim": "Potassium nitrate is used in explosive manufacture; it is also one of the potassium salts used as fertiliser; potassium chloride is the principal potash fertiliser.",
+    "basis": "Indian Bureau of Mines, Indian Minerals Yearbook 2020, Potash chapter, https://www.ibm.gov.in/writereaddata/files/11182021152952Potash_2020.pdf"
+   },
+   {
+    "claim": "Saltpetre (saltpeter) is potassium nitrate, KNO3.",
+    "basis": "US NIH PubChem, name lookup 'saltpeter' gives CID 24434, potassium nitrate, https://pubchem.ncbi.nlm.nih.gov/compound/24434"
+   },
+   {
+    "claim": "Black powder (gunpowder) consists of a fuel (charcoal), an oxidiser (saltpetre or nitre) and a stabiliser (sulphur); the saltpetre provides the oxygen; modern ratio about 75% nitrate, 15% charcoal, 10% sulphur.",
+    "basis": "US National Park Service, Castillo de San Marcos, 'Gunpowder', https://www.nps.gov/casa/historyculture/gunpowder.htm"
+   },
+   {
+    "claim": "The indelible voters' ink contains silver nitrate.",
+    "basis": "CSIR news bulletin, 25 October 2016, https://www.csir.res.in/sites/default/files/2023-05/daily_bul_251016_0.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-094-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-094",
+  "item": "1",
+  "itemText": "It is designed to provide additional accuracy and integrity. (GAGAN)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "statements-code",
+  "stem": "With reference to GAGAN (GPS Aided GEO Augmented Navigation), consider the following statements:\n\n1. It has been developed jointly by ISRO and the Airports Authority of India.\n\n2. Its signals are broadcast through payloads on geostationary satellites such as GSAT-8, GSAT-10 and GSAT-15.\n\n3. It is an independent constellation of navigation satellites that works without using GPS signals.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "GAGAN is a satellite-based augmentation system: it improves GPS, it does not replace it.\n\n- **1 is correct.** ISRO and the Airports Authority of India (AAI) developed it together, mainly for civil aviation.\n- **2 is correct.** Ground reference stations measure the errors in GPS signals. A master control centre works out corrections, which are uplinked and then broadcast to users through GAGAN payloads on GSAT-8, GSAT-10 and GSAT-15.\n- **3 is not correct.** As its name says, GAGAN is 'GPS aided'; it only adds accuracy and integrity to GPS signals. India's independent navigation system with its own satellites is NavIC.\n\n*Made from statement I of UPSC 2025 GS Q94.*",
+  "facts": [
+   {
+    "claim": "GAGAN stands for GPS Aided GEO Augmented Navigation; it is jointly developed by ISRO and AAI; three geostationary satellites, GSAT-8, GSAT-10 and GSAT-15, carry the signal; the system has ground reference stations, an Indian Master Control Centre (INMCC) and an Indian uplink station (INLUS); it is interoperable with other SBAS such as WAAS.",
+    "basis": "Airports Authority of India, GAGAN website, https://gagan.aai.aero/gagan/"
+   },
+   {
+    "claim": "GAGAN is different from NavIC, which is India's own independent regional navigation satellite system.",
+    "basis": "Source question's study note (UPSC 2025 GS Q94); ISRO NavIC description (standard knowledge, not separately opened)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-094-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-094",
+  "item": "2",
+  "itemText": "It will allow more uniform and high quality air traffic management. (GAGAN)",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "pairs-how-many",
+  "stem": "GAGAN is India's Satellite-Based Augmentation System (SBAS) for air navigation, and it is interoperable with similar systems elsewhere. Consider the following pairs:\n\n|  | SBAS | Country or region |\n|---|---|---|\n| 1. | WAAS | United States of America |\n| 2. | EGNOS | Japan |\n| 3. | MSAS | Europe |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "An SBAS corrects satellite navigation signals over a region so that aircraft can use them safely. Because these systems follow common standards, an aircraft equipped for one can use the others, which makes air traffic management more uniform.\n\n- **Pair 1 is correctly matched.** WAAS (Wide Area Augmentation System) is the system of the USA.\n- **Pair 2 is not correctly matched.** EGNOS is Europe's system (European Geostationary Navigation Overlay Service).\n- **Pair 3 is not correctly matched.** MSAS is Japan's system, based on its MTSAT satellites.\n\nSo only one pair is correct; the regions in pairs 2 and 3 have been interchanged. GAGAN, developed by ISRO and AAI, is India's counterpart to these.\n\n*Made from statement II of UPSC 2025 GS Q94.*",
+  "facts": [
+   {
+    "claim": "Other SBAS systems are the U.S. WAAS (Wide Area Augmentation System), Europe's EGNOS and Japan's MSAS (MTSAT); GAGAN is interoperable with other international SBAS systems.",
+    "basis": "Airports Authority of India, GAGAN website, https://gagan.aai.aero/gagan/"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-094-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-094",
+  "item": "3",
+  "itemText": "It will provide benefits only in aviation but not in other modes of transportation. (GAGAN)",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "direct",
+  "stem": "The GEMINI device, launched by the Government of India in 2019, makes use of the GAGAN satellite system to",
+  "options": {
+   "a": "send disaster warnings, ocean forecasts and fishing zone advisories to fishermen at sea",
+   "b": "guide aircraft automatically during take-off and landing at small airports in fog",
+   "c": "track the movement of trains in real time on busy railway routes of the country",
+   "d": "collect toll from vehicles on national highways without their stopping at plazas"
+  },
+  "answer": "a",
+  "explanation": "GEMINI stands for GAGAN Enabled Mariner's Instrument for Navigation and Information. It shows that GAGAN is useful outside aviation too.\n\nFishermen who go more than 10 to 12 km from the coast are out of reach of mobile phones and VHF radio; this gap cost lives during Cyclone Ockhi in 2017. GEMINI receives messages sent through the GAGAN satellites (GSAT-8, GSAT-10 and GSAT-15) and passes them by Bluetooth to a mobile phone app. The messages carry disaster warnings, Ocean State Forecasts and Potential Fishing Zone advisories. So **(a)** is right.\n\nThe device was developed by INCOIS (Ministry of Earth Sciences) with the Airports Authority of India. The other options describe uses that are not what GEMINI is for.\n\n*Made from statement III of UPSC 2025 GS Q94.*",
+  "facts": [
+   {
+    "claim": "On 9 October 2019 the Government launched the GAGAN Enabled Mariner's Instrument for Navigation and Information (GEMINI) device for dissemination of disaster warnings, Potential Fishing Zone advisories and Ocean State Forecasts to fishermen; mobile and VHF reach only 10-12 km from the coast, a gap felt during Cyclone Ockhi (2017); INCOIS with AAI developed it; it uses GAGAN's three satellites (GSAT-8, GSAT-10, GSAT-15) and passes data to a mobile through Bluetooth.",
+    "basis": "PIB (Ministry of Earth Sciences), 9 October 2019, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1587564"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ }
+]

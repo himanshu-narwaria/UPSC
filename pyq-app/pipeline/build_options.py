@@ -2,8 +2,9 @@
 
 Checks every question in data/option-questions/<year>-gs.json: id prefix and uniqueness (and no clash with a UPSC
 id), four non-empty options, an answer a-d, a source that is a real UPSC GS question, a valid subject/topic/format,
-a shipping status, the fixed option wording of how-many and Statement-I/II formats, and reports the answer-letter
-balance per year.
+a shipping status, the fixed option wording of how-many and Statement-I/II formats, a readable "as of" date, and
+the answer-pattern balance (option_balance.py): in "how many" questions of every size (3, 4, 5 rows) no answer may
+be right in more than 40% of a set, per year and overall; code shapes and answer letters have their limits too.
 
 Writes  public/data/options-bank.json and options-bank.js (window.__PYQ_OPTIONS__), kept apart from bank.js
 Usage:  python build_options.py [--strict]     (--strict: stop on any problem)
@@ -16,6 +17,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))  # so sibling scripts import under `python -I` too
+from option_balance import check as balance_check, shape  # noqa: E402
+
 APP = ROOT.parent
 DATA = APP / "data"
 PUBLIC = APP / "public" / "data"
@@ -71,6 +75,13 @@ def main():
                 got = {re.sub(r"[^a-z ]", "", str(v).lower()).strip() for v in opts.values()}
                 if not got <= HOW_MANY:
                     bad(f"how-many options not standard: {sorted(got)}")
+                sh = shape(q) if q.get("answer") in opts and q.get("stem") else None
+                if not sh or not 2 <= sh[1] <= 6 or sh[2] > sh[1]:
+                    bad(f"how-many question whose rows and answer do not fit: {sh}")
+            if q.get("asOf") is not None and not re.fullmatch(
+                    r"(January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d",
+                    str(q["asOf"])):
+                bad(f"asOf {q.get('asOf')!r} is not '<Month> <year>' (option_sources.py could not age it)")
             letters[q.get("answer")] += 1
             questions.append(q)
         if d["questions"]:
@@ -78,6 +89,15 @@ def main():
             spread = ", ".join(f"{k} {letters[k]}" for k in "abcd")
             lop = max(letters[k] for k in "abcd") / n
             print(f"{path.stem}: {n} questions; answers {spread}" + ("  (unbalanced)" if lop > 0.35 else ""))
+
+    # the answer pattern must not give answers away (every how-many set size, code shapes, letters)
+    lines, unbalanced, watch = balance_check(questions)
+    print("answer patterns:")
+    for line in lines:
+        print("   ", line)
+    for w in watch:
+        print("    watch:", w)
+    problems += ["answer pattern: " + u for u in unbalanced]
 
     out = {"builtAt": datetime.now(timezone.utc).isoformat(timespec="seconds"), "questions": questions}
     text = json.dumps(out, ensure_ascii=False, separators=(",", ":"))

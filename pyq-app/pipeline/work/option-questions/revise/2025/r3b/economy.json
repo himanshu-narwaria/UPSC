@@ -1,0 +1,116 @@
+{
+ "year": 2025,
+ "group": "economy",
+ "round": "r3b",
+ "revised": [
+  {
+   "id": "op-2025-gs-001-IV-1",
+   "year": 2025,
+   "sourceQid": "2025-gs-001",
+   "item": "IV",
+   "itemText": "Venture Capital (treated as Alternative Investment Funds)",
+   "role": "true-statement",
+   "subject": "economy",
+   "topic": "financial-markets",
+   "format": "direct",
+   "stem": "Under the SEBI (Alternative Investment Funds) Regulations, 2012, venture capital funds are placed in Category I. Which one of the following is also a Category I Alternative Investment Fund?",
+   "options": {
+    "a": "Hedge funds",
+    "b": "Private equity funds",
+    "c": "Debt funds",
+    "d": "Infrastructure funds"
+   },
+   "answer": "d",
+   "explanation": "Category I AIFs are funds that invest in areas the Government and regulators see as socially or economically desirable, with positive spillover effects on the economy. They include venture capital funds, angel funds (a class of their own since September 2025, earlier a sub-category of venture capital funds), SME funds, social funds and **infrastructure funds**.\n\n- Private equity funds and debt funds are **Category II** AIFs, the residual category that gets no specific incentives.\n- Hedge funds are **Category III** AIFs, which use complex trading strategies and may use leverage.\n\nCategory I and II funds are closed-ended with a minimum tenure of three years; Category III funds may be open-ended or closed-ended.\n\n*Made from item IV (Venture Capital) of UPSC 2025 GS Q1.*",
+   "facts": [
+    {
+     "claim": "Category I AIFs include venture capital funds, SME funds, social venture funds and infrastructure funds; Category II includes private equity and debt funds; Category III includes hedge funds.",
+     "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+    },
+    {
+     "claim": "Category I and II AIFs are closed-ended with a minimum tenure of 3 years; Category III AIFs may be open-ended or closed-ended.",
+     "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+    },
+    {
+     "claim": "All existing angel funds are treated as registered as 'Category I AIF – Angel Funds' instead of being a sub-category under 'Category I AIF – Venture Capital Funds'.",
+     "basis": "SEBI circular SEBI/HO/AFD/AFD-POD-1/P/CIR/2025/128 of 10 September 2025, 'Revised regulatory framework for Angel Funds under AIF Regulations', paragraph 10, https://www.sebi.gov.in/legal/circulars/sep-2025/revised-regulatory-framework-for-angel-funds-under-aif-regulations_96553.html"
+    }
+   ],
+   "asOf": "December 2026",
+   "status": "checked",
+   "revisionNote": "Scan: 'venture capital funds (including angel funds)' is out of date since SEBI's circular of 10 September 2025."
+  },
+  {
+   "id": "op-2025-gs-006-3-1",
+   "year": 2025,
+   "sourceQid": "2025-gs-006",
+   "item": "3",
+   "itemText": "The Parliament in 2023 has amended the Mines and Minerals (Development and Regulation) Act, 1957 empowering the Central Government to exclusively auction mining lease and composite license for certain critical minerals.",
+   "role": "true-statement",
+   "subject": "economy",
+   "topic": "industry-infrastructure",
+   "format": "statements-how-many",
+   "stem": "With reference to the Mines and Minerals (Development and Regulation) Amendment Act, 2023, consider the following statements:\n\n1. It removed six minerals, including lithium-bearing minerals, from the list of atomic minerals.\n\n2. It introduced an exploration licence for deep-seated and critical minerals.\n\n3. Where the Central Government auctions a block of a critical mineral, the auction premium and other statutory payments still go to the State Government concerned.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "c",
+   "explanation": "The 2023 amendment, in force from 17 August 2023, was aimed at speeding up the exploration and mining of critical minerals.\n\n- **1 is correct.** Six of the twelve atomic minerals were delisted: minerals bearing lithium, titanium, beryllium, niobium, tantalum and zirconium. This opened them to the private sector through auctions.\n- **2 is correct.** A new exploration licence, granted through auction, allows reconnaissance and prospecting for 29 deep-seated and critical minerals listed in a new Seventh Schedule.\n- **3 is correct.** The Centre conducts the auction for the critical minerals listed in Part D of the First Schedule (24 when the amendment was made), but the State Government grants the lease and receives the revenue.\n\nSo all three.\n\n*Made from statement III of UPSC 2025 GS Q6.*",
+   "facts": [
+    {
+     "claim": "The amendment omitted six minerals (lithium, titanium, beryllium, niobium, tantalum and zirconium bearing minerals) from the list of twelve atomic minerals, empowered the Centre to exclusively auction critical minerals in Part D of the First Schedule with revenue accruing to the State Government, and introduced an exploration licence.",
+     "basis": "PIB, Ministry of Mines, 2 August 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1945102"
+    },
+    {
+     "claim": "The amendment took effect on 17 August 2023; the Centre auctions 24 critical minerals in Part D; the exploration licence covers 29 critical and deep-seated minerals in the Seventh Schedule.",
+     "basis": "PIB, Ministry of Mines, 13 December 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1985837"
+    }
+   ],
+   "asOf": "December 2026",
+   "status": "checked",
+   "revisionNote": "Scan: 'the 24 minerals in Part D' was the count when the 2023 amendment was made; the list has since been added to. The line now says so without fixing a current count."
+  },
+  {
+   "id": "op-2025-gs-066-2-2",
+   "year": 2025,
+   "sourceQid": "2025-gs-066",
+   "item": "2",
+   "itemText": "45% of the net proceeds of Union taxes are to be shared with States.",
+   "role": "false-statement",
+   "subject": "economy",
+   "topic": "public-finance",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nThe share of States in the gross tax revenue of the Union works out to be less than the 41 per cent recommended by the Fifteenth Finance Commission.\n\n**Statement II:**  \nCesses and surcharges levied by the Union are not part of the divisible pool of taxes that is shared with States.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "a",
+   "explanation": "The 41 per cent applies to the divisible pool, not to everything the Union collects as tax.\n\n- **Statement I is correct.** The Fifteenth Finance Commission itself estimated gross tax revenue of ₹135.2 lakh crore for 2021-26, a divisible pool of ₹103 lakh crore and States' share of ₹42.2 lakh crore. That is about 31 per cent of gross tax revenue.\n- **Statement II is correct.** Under Article 270, cesses levied for specific purposes and surcharges (Article 271) are kept out of the divisible pool. The cost of collection is also deducted.\n\nBecause cesses and surcharges are excluded, the pool is smaller than gross tax revenue, and so the States' effective share is lower. Statement II explains Statement I. Hence (a).\n\nThe Sixteenth Finance Commission (2026-31) has kept the States' share at 41 per cent of the divisible pool.\n\n*Made from statement II of UPSC 2025 GS Q66.*",
+   "facts": [
+    {
+     "claim": "Gross tax revenue for 2021-26 was estimated at ₹135.2 lakh crore, the divisible pool (after deducting cesses, surcharges and cost of collection) at ₹103 lakh crore, and the States' share at 41 per cent at ₹42.2 lakh crore.",
+     "basis": "PIB, The Report of the Fifteenth Finance Commission, 1 February 2021, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1693868&reg=48&lang=2"
+    },
+    {
+     "claim": "Taxes shared with States exclude surcharges under Article 271 and cesses levied for specific purposes under a law made by Parliament.",
+     "basis": "Constitution of India, Articles 270 and 271"
+    },
+    {
+     "claim": "The Sixteenth Finance Commission (award period 2026-27 to 2030-31; report tabled on 1 February 2026) kept the States' share in the divisible pool at 41 per cent.",
+     "basis": "Explanatory Memorandum on the action taken on the recommendations of the Sixteenth Finance Commission, https://www.indiabudget.gov.in/doc/16fc.pdf ; PRS Legislative Research summary (non-official), https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+    }
+   ],
+   "asOf": "December 2026",
+   "status": "checked",
+   "revisionNote": "Scan: the Fifteenth Finance Commission's award ended on 31 March 2026. Statement I is still true of it; a line now says the Sixteenth Commission kept the same share."
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "op-2025-gs-001-IV-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "The corrected point is right: SEBI circular SEBI/HO/AFD/AFD-POD-1/P/CIR/2025/128 of 10 September 2025 treats existing angel funds as 'Category I AIF - Angel Funds' instead of a sub-category of venture capital funds, and regulation 3(4)(a) now names angel funds separately. The rest of the list is loose: it says 'social funds', but the regulation's term is 'social impact funds' (it replaced 'social venture funds' from 25 July 2022), and special situation funds (a Category I sub-category since January 2022) are left out. List corrected to the current regulation; the first fact is dated to 2012 and a fact with the current regulation text is added. Key (infrastructure funds), stem and options unaffected.",
+  "fixed": {
+   "explanation": "Category I AIFs are funds that invest in areas the Government and regulators see as socially or economically desirable, with positive spillover effects on the economy. They include venture capital funds, angel funds (a class of their own since September 2025, earlier a sub-category of venture capital funds), SME funds, social impact funds (called social venture funds until 2022), **infrastructure funds** and special situation funds.\n\n- Private equity funds and debt funds are **Category II** AIFs, the residual category that gets no specific incentives.\n- Hedge funds are **Category III** AIFs, which use complex trading strategies and may use leverage.\n\nCategory I and II funds are closed-ended with a minimum tenure of three years; Category III funds may be open-ended or closed-ended.\n\n*Made from item IV (Venture Capital) of UPSC 2025 GS Q1.*",
+   "facts": [
+    {
+     "claim": "As notified in 2012, Category I AIFs included venture capital funds, SME funds, social venture funds and infrastructure funds; Category II includes private equity and debt funds; Category III includes hedge funds.",
+     "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+    },
+    {
+     "claim": "Category I and II AIFs are closed-ended with a minimum tenure of 3 years; Category III AIFs may be open-ended or closed-ended.",
+     "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+    },
+    {
+     "claim": "All existing angel funds are treated as registered as 'Category I AIF – Angel Funds' instead of being a sub-category under 'Category I AIF – Venture Capital Funds'.",
+     "basis": "SEBI circular SEBI/HO/AFD/AFD-POD-1/P/CIR/2025/128 of 10 September 2025, 'Revised regulatory framework for Angel Funds under AIF Regulations', paragraph 10, https://www.sebi.gov.in/legal/circulars/sep-2025/revised-regulatory-framework-for-angel-funds-under-aif-regulations_96553.html"
+    },
+    {
+     "claim": "Regulation 3(4)(a), as amended up to 14 July 2026: Category I AIFs 'shall include venture capital funds, SME Funds, angel funds, social impact funds, infrastructure funds, special situation funds'. 'Social impact funds' replaced 'social venture funds' from 25 July 2022; special situation funds were added from 24 January 2022; angel funds were added from 9 September 2025. Regulation 13: Category I and II AIFs are close ended with a minimum tenure of three years; schemes of Category III may be open ended or close ended.",
+     "basis": "SEBI (Alternative Investment Funds) Regulations, 2012, amended up to July 14, 2026, https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1785301664601.pdf (listed at https://www.sebi.gov.in/legal/regulations/jul-2026/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-july-14-2026-_102975.html)"
+    }
+   ]
+  },
+  "leak": "partial",
+  "why": "The stem states as given that venture capital funds are Category I AIFs, which settles item IV of the source question (how many of four are treated as AIFs); items I to III stay open."
+ },
+ {
+  "id": "op-2025-gs-006-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2025-gs-066-2-2",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ }
+]

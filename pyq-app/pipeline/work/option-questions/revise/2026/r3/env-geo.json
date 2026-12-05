@@ -1,0 +1,104 @@
+{
+ "year": 2026,
+ "group": "env-geo",
+ "round": "r3",
+ "revised": [
+  {
+   "id": "op-2026-gs-022-2-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-022",
+   "item": "2",
+   "itemText": "They have specialized brachiation and can easily swing between trees.",
+   "role": "true-statement",
+   "subject": "environment",
+   "topic": "species",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about hoolock gibbons:\n\n1. Like monkeys, they have a long tail, which helps them balance in the trees.\n\n2. They spend most of their time on the forest floor and climb trees mainly to escape predators.\n\n3. They live in small family groups made up of an adult pair and their young.\n\n4. Fruits form a major part of their diet.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "Hoolock gibbons are small apes built for life in the canopy.\n\n- **1 is not correct.** Gibbons are apes, and apes have **no tail**; this is one way to tell them from monkeys.\n- **2 is not correct.** They are **arboreal**: they live, feed and sleep high in the trees, moving by brachiation (swinging arm over arm), and rarely come to the ground.\n- **3 is correct.** They live in small family groups of a mated pair with their offspring, and pairs defend their territory with loud calls.\n- **4 is correct.** They are mainly fruit-eaters, also taking leaves, flowers and insects.\n\nSo two statements are correct.\n\n*Made from statement 2 of UPSC 2026 GS Q22.*",
+   "facts": [
+    {
+     "claim": "Hoolock gibbons are arboreal, brachiate, live in family groups of a pair and offspring, and feed mainly on fruit.",
+     "basis": "Primate Info Net factsheet (Wisconsin National Primate Research Center), https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-hoolock-gibbon/"
+    },
+    {
+     "claim": "Apes lack a tail.",
+     "basis": "Standard zoology; NCERT Class XI Biology, Animal Kingdom (Primates)"
+    }
+   ],
+   "asOf": null,
+   "status": "checked",
+   "revisionNote": "Rebalance: Only three -> Only two. Statement 1 now gives gibbons a tail."
+  },
+  {
+   "id": "op-2026-gs-026-2-2",
+   "year": 2026,
+   "sourceQid": "2026-gs-026",
+   "item": "2",
+   "itemText": "Rajasthan shares the longest international border among all Indian States.",
+   "role": "false-statement",
+   "subject": "geography",
+   "topic": "india-places",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | State | Countries it borders |\n|---|---|---|\n| 1. | Rajasthan | Pakistan only |\n| 2. | West Bengal | Bangladesh and Nepal only |\n| 3. | Sikkim | Nepal and Bhutan only |\n| 4. | Arunachal Pradesh | Bhutan and China only |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "States differ in how many countries they touch and in how long that border is.\n\n- **1 is correct.** Rajasthan's only international border is with **Pakistan**, a little over 1,000 km long.\n- **2 is not correct.** West Bengal borders **Bangladesh** and **Nepal** and also **Bhutan**. Its border with Bangladesh alone is about 2,217 km, so **West Bengal, not Rajasthan, has the longest international border of any State**.\n- **3 is not correct.** Sikkim borders Nepal and Bhutan **and also China** (Tibet) to the north.\n- **4 is not correct.** Arunachal Pradesh borders Bhutan and China **and also Myanmar** to the east.\n\nSo only one pair is correct.\n\n*Made from statement 2 of UPSC 2026 GS Q26.*",
+   "facts": [
+    {
+     "claim": "Rajasthan borders only Pakistan; West Bengal borders Bangladesh, Nepal and Bhutan; Sikkim borders Nepal, Bhutan and China; Arunachal Pradesh borders Bhutan, China and Myanmar.",
+     "basis": "Survey of India, Political Map of India; NCERT Class IX Contemporary India I, ch. 1 India: Size and Location"
+    },
+    {
+     "claim": "The Indo-Bangladesh border is 4,096.7 km, of which 2,216.7 km lies along West Bengal; Rajasthan's border with Pakistan is 1,037 km.",
+     "basis": "Rajya Sabha written reply of the MoS Home, 20 Aug 2025 (India-Bangladesh border 4,096.7 km, of which 2,216.7 km in West Bengal), as reported by The Statesman, https://www.thestatesman.com/india/mos-home-says-1647-696-km-out-of-2216-7-km-india-bangladesh-border-fenced-1503474308.html ; Rajasthan-Pakistan border 1,037 km (Lok Sabha reply; Free Press Journal, May 2025, https://www.freepressjournal.in/india/1037-km-long-rajasthan-pakistan-border-sealed-as-india-tightens-security-post-operation-sindoor)"
+    }
+   ],
+   "asOf": null,
+   "status": "checked-web",
+   "revisionNote": "Rebalance: Only three -> Only one. West Bengal (also Bhutan) and Arunachal Pradesh (also Myanmar) are now wrong, like Sikkim."
+  },
+  {
+   "id": "op-2026-gs-030-2-1",
+   "year": 2026,
+   "sourceQid": "2026-gs-030",
+   "item": "2",
+   "itemText": "Syria",
+   "role": "false-statement",
+   "subject": "geography",
+   "topic": "world-places",
+   "format": "statements-how-many",
+   "stem": "Consider the following countries:\n\n1. Turkey\n\n2. Iraq\n\n3. Saudi Arabia\n\n4. Iran\n\nHow many of the above share a land border with Syria?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "Syria lies at the eastern end of the Mediterranean, in the Levant.\n\n- **Turkey: yes.** Its long northern border.\n- **Iraq: yes.** To the east; the Euphrates flows from Turkey through Syria into Iraq.\n- **Saudi Arabia: no.** Jordan and Iraq lie between Syria and Saudi Arabia.\n- **Iran: no.** Iraq lies between Syria and Iran.\n\nSo two of the four border Syria. Its other neighbours are **Lebanon** (west), **Jordan** (south) and **Israel** (south-west, across the Golan Heights). Because its coast is on the Mediterranean, Syrian ships reach the Indian Ocean through the Suez Canal and the Red Sea, not Hormuz.\n\n*Made from item 2 (Syria) of UPSC 2026 GS Q30.*",
+   "facts": [
+    {
+     "claim": "Syria borders Turkey, Iraq, Jordan, Israel and Lebanon; it does not border Saudi Arabia.",
+     "basis": "CIA World Factbook, Syria, https://www.cia.gov/the-world-factbook/countries/syria/"
+    }
+   ],
+   "asOf": null,
+   "status": "checked",
+   "revisionNote": "Rebalance: Only three -> Only two. Lebanon (a neighbour) is replaced by Iran (not a neighbour)."
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

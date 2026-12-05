@@ -1,0 +1,104 @@
+{
+ "year": 2025,
+ "group": "sci-tech",
+ "round": "r3b",
+ "revised": [
+  {
+   "id": "op-2025-gs-081-2-1",
+   "year": 2025,
+   "sourceQid": "2025-gs-081",
+   "item": "2",
+   "itemText": "Some rare earth elements have phosphorescent properties.",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "With reference to rare earth elements, consider the following statements:\n\n1. Europium is used as the red phosphor in the colour screens of televisions and computer monitors.\n\n2. Although rare earth elements are more abundant in the Earth's crust than many familiar industrial metals, they are seldom found concentrated in ore deposits that can be mined.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "The name 'rare earth' is misleading: these elements are not very rare, but workable deposits of them are.\n\n- **1 is correct.** A phosphor is a substance that gives off light when excited. Colour cathode-ray tubes and liquid-crystal displays have used europium as the red phosphor.\n- **2 is correct.** The more abundant rare earths are about as common in the crust as copper, nickel or zinc. Even the two least abundant ones (thulium and lutetium) are nearly 200 times more common than gold. But they rarely collect into rich ore bodies, so most of the world's supply comes from only a handful of sources.\n\n*Made from Statement II of UPSC 2025 GS Q81.*",
+   "facts": [
+    {
+     "claim": "Colour cathode-ray tubes and liquid-crystal displays used in computer monitors and televisions employ europium as the red phosphor.",
+     "basis": "USGS Fact Sheet 087-02, https://pubs.usgs.gov/fs/2002/fs087-02/"
+    },
+    {
+     "claim": "Although actually more abundant than many familiar industrial metals, the REE have much less tendency to become concentrated in exploitable ore deposits; the more abundant REE are each similar in crustal concentration to chromium, nickel, copper, zinc etc.; even the two least abundant REE (Tm, Lu) are nearly 200 times more common than gold; most of the world's supply comes from only a handful of sources.",
+     "basis": "USGS Fact Sheet 087-02, same URL"
+    }
+   ],
+   "asOf": null,
+   "status": "checked",
+   "revisionNote": "Scan: 'no substitute for it is known' comes from a 2002 USGS fact sheet; newer screens also get their red from other phosphors. The phrase is dropped; statement 1 and the key stand."
+  },
+  {
+   "id": "op-2025-gs-094-2-1",
+   "year": 2025,
+   "sourceQid": "2025-gs-094",
+   "item": "2",
+   "itemText": "It will allow more uniform and high quality air traffic management. (GAGAN)",
+   "role": "true-statement",
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "pairs-how-many",
+   "stem": "GAGAN is India's Satellite-Based Augmentation System (SBAS) for air navigation, and it is interoperable with similar systems elsewhere. Consider the following pairs:\n\n|  | SBAS | Country or region |\n|---|---|---|\n| 1. | WAAS | United States of America |\n| 2. | EGNOS | Japan |\n| 3. | MSAS | Europe |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "An SBAS corrects satellite navigation signals over a region so that aircraft can use them safely. Because these systems follow common standards, an aircraft equipped for one can use the others, which makes air traffic management more uniform.\n\n- **Pair 1 is correctly matched.** WAAS (Wide Area Augmentation System) is the system of the USA.\n- **Pair 2 is not correctly matched.** EGNOS is Europe's system (European Geostationary Navigation Overlay Service).\n- **Pair 3 is not correctly matched.** MSAS is Japan's system.\n\nSo only one pair is correct; the regions in pairs 2 and 3 have been interchanged. GAGAN, developed by ISRO and AAI, is India's counterpart to these.\n\n*Made from statement II of UPSC 2025 GS Q94.*",
+   "facts": [
+    {
+     "claim": "Other SBAS systems are the U.S. WAAS (Wide Area Augmentation System), Europe's EGNOS and Japan's MSAS; GAGAN is interoperable with other international SBAS systems.",
+     "basis": "Airports Authority of India, GAGAN website, https://gagan.aai.aero/gagan/"
+    }
+   ],
+   "asOf": null,
+   "status": "checked",
+   "revisionNote": "Scan: MSAS is no longer broadcast from Japan's MTSAT satellites (it moved to the QZSS satellites in 2020). The satellite detail is dropped; the pair and the key stand."
+  },
+  {
+   "id": "op-2025-gs-094-3-1",
+   "year": 2025,
+   "sourceQid": "2025-gs-094",
+   "item": "3",
+   "itemText": "It will provide benefits only in aviation but not in other modes of transportation. (GAGAN)",
+   "role": "false-statement",
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "The GEMINI device, launched by the Government of India in 2019, makes use of the GAGAN satellite system to",
+   "options": {
+    "a": "send disaster warnings, ocean forecasts and fishing zone advisories to fishermen at sea",
+    "b": "guide aircraft automatically during take-off and landing at small airports in fog",
+    "c": "track the movement of trains in real time on busy railway routes of the country",
+    "d": "collect toll from vehicles on national highways without their stopping at plazas"
+   },
+   "answer": "a",
+   "explanation": "GEMINI stands for GAGAN Enabled Mariner's Instrument for Navigation and Information. It shows that GAGAN is useful outside aviation too.\n\nFishermen who go more than 10 to 12 km from the coast are out of reach of mobile phones and VHF radio; this gap cost lives during Cyclone Ockhi in 2017. GEMINI receives messages sent through the GAGAN satellites and passes them by Bluetooth to a mobile phone app. The messages carry disaster warnings, Ocean State Forecasts and Potential Fishing Zone advisories. So **(a)** is right.\n\nThe device was developed by INCOIS (Ministry of Earth Sciences) with the Airports Authority of India. The other options describe uses that are not what GEMINI is for.\n\n*Made from statement III of UPSC 2025 GS Q94.*",
+   "facts": [
+    {
+     "claim": "On 9 October 2019 the Government launched the GAGAN Enabled Mariner's Instrument for Navigation and Information (GEMINI) device for dissemination of disaster warnings, Potential Fishing Zone advisories and Ocean State Forecasts to fishermen; mobile and VHF reach only 10-12 km from the coast, a gap felt during Cyclone Ockhi (2017); INCOIS with AAI developed it; it uses GAGAN's three satellites (GSAT-8, GSAT-10, GSAT-15) and passes data to a mobile through Bluetooth.",
+     "basis": "PIB (Ministry of Earth Sciences), 9 October 2019, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1587564"
+    },
+    {
+     "claim": "ISRO's list of satellites launched so far (10 April 2025) shows GSAT-8 as not operational and GSAT-10 and GSAT-15 as operational, so the three GAGAN satellites named in 2019 are not all in service.",
+     "basis": "ISRO, https://www.isro.gov.in/media_isro/pdf/Satellites_launched_so_far_10th_April_2025.pdf"
+    }
+   ],
+   "asOf": "December 2026",
+   "status": "checked-web",
+   "revisionNote": "Review asked to check GSAT-8 / GAGAN. PIB (2019 and July 2026) and AAI name GSAT-8, GSAT-10 and GSAT-15, but ISRO's satellite list of 10 April 2025 marks GSAT-8 'Not Operational'. The explanation no longer names the satellites; the key stands."
+  }
+ ],
+ "unchanged": [],
+ "drift": []
+}

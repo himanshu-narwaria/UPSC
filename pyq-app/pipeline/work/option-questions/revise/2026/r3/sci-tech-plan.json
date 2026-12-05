@@ -1,0 +1,1487 @@
+[
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-041-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-041",
+  "item": "1",
+  "itemText": "Genetic medicines correct/compensate for the faulty genes responsible for disease.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "format": "statements-code",
+  "stem": "With reference to gene therapy, consider the following statements:\n\n1. In somatic gene therapy, the genetic changes stay in the treated patient and are not passed on to the patient's children.\n\n2. In ex vivo gene therapy, the vector carrying the gene is injected directly into the patient's body.\n\n3. In germline gene therapy, the changes are made in eggs, sperm or early embryos and can be inherited by future generations.\n\n4. The first clinical gene therapy, given in 1990, was for a patient with sickle-cell anaemia.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "explanation": "Gene therapy adds, silences or repairs genes. It is classified by which cells are changed and where the change is made.\n\n- **1 is correct.** Somatic cells are body cells other than eggs and sperm, so changes in them affect only the patient.\n- **2 is not correct.** That describes *in vivo* therapy. In *ex vivo* therapy, cells are taken out of the patient, given the gene in the laboratory and put back.\n- **3 is correct.** Eggs, sperm and early embryos pass their DNA to offspring, so edits there are heritable. This is why germline editing is widely restricted.\n- **4 is not correct.** The first clinical gene therapy (1990) was given to a four-year-old girl with **adenosine deaminase (ADA) deficiency**, an immune disorder; her lymphocytes received a working ADA gene through a retroviral vector.\n\n*Made from statement 1 of UPSC 2026 GS Q41.*",
+  "facts": [
+   {
+    "claim": "Somatic gene therapy/editing affects only the treated individual; germline editing (eggs, sperm, embryos) produces heritable changes.",
+    "basis": "NHGRI, 'What is genome editing?', https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing"
+   },
+   {
+    "claim": "The first clinical gene therapy was given in 1990 to a 4-year-old girl with adenosine deaminase (ADA) deficiency (not sickle-cell anaemia); lymphocytes were taken from the patient, given a functional ADA cDNA through a retroviral vector in culture, and returned (ex vivo approach).",
+    "basis": "NCERT Biology Class XII, chapter 'Biotechnology and its Applications', section 'Gene Therapy'"
+   },
+   {
+    "claim": "In vivo gene therapy delivers the vector directly into the body; ex vivo modifies cells outside the body.",
+    "basis": "ASGCT Patient Education, Glossary of terms (Ex Vivo Gene Therapy; In Vivo Gene Therapy; Somatic Gene Therapy; Germline Therapy), https://patienteducation.asgct.org/understanding-cell-gene-therapy/glossary-of-terms"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-041-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-041",
+  "item": "2",
+  "itemText": "Engineered viruses and lipid nanoparticles are used as carriers of the genetic medicine.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "format": "statements-how-many",
+  "stem": "Consider the following statements about carriers used to deliver genetic medicines:\n\n1. Lipid nanoparticles were used to carry the mRNA in the mRNA vaccines against COVID-19.\n\n2. The mRNA delivered by lipid nanoparticles becomes a permanent part of the patient's chromosomes.\n\n3. Lentiviral vectors cannot insert the delivered gene into the DNA of the host cell.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "Genetic material cannot enter cells easily on its own, so it is packed into carriers: fat bubbles called lipid nanoparticles, or engineered viruses.\n\n- **1 is correct.** The mRNA COVID-19 vaccines wrapped their mRNA in lipid nanoparticles, which protect it and help it enter cells.\n- **2 is not correct.** mRNA works in the cytoplasm, does not enter the nucleus and is broken down after the protein is made; it does not change the person's DNA.\n- **3 is not correct.** Lentiviruses are retroviruses, and lentiviral vectors do integrate the delivered gene into the host genome, which gives long-lasting expression in dividing cells.\n\nSo only one statement is correct.\n\n*Made from statement 2 of UPSC 2026 GS Q41.*",
+  "facts": [
+   {
+    "claim": "mRNA COVID-19 vaccines deliver mRNA inside lipid nanoparticles; the mRNA does not enter the nucleus or alter DNA and is broken down by the cell.",
+    "basis": "NHGRI fact sheet 'Understanding COVID-19 mRNA Vaccines', https://www.genome.gov/about-genomics/fact-sheets/Understanding-COVID-19-mRNA-Vaccines"
+   },
+   {
+    "claim": "Lentiviruses belong to the retroviruses; retroviral/lentiviral vectors integrate their genetic cargo into the host cell genome.",
+    "basis": "MedlinePlus (US NLM), How does gene therapy work? (retroviruses integrate their genetic material into a chromosome), https://medlineplus.gov/genetics/understanding/therapy/procedures/; ASGCT glossary (engineered lentiviruses insert new DNA into the target cell genome), https://patienteducation.asgct.org/understanding-cell-gene-therapy/glossary-of-terms; NCERT Biology Class XII, Biotechnology and its Applications (retroviral vector)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-041-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-041",
+  "item": "3",
+  "itemText": "Genetic medicines alter the entire DNA sequence.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "format": "direct",
+  "stem": "In CRISPR-Cas9 genome editing, which component directs the Cas9 enzyme to the exact stretch of DNA that is to be cut?",
+  "options": {
+   "a": "A restriction enzyme such as EcoRI",
+   "b": "A guide RNA matching the target sequence",
+   "c": "A plasmid carrying an antibiotic-resistance gene",
+   "d": "A ribosome attached to the target gene"
+  },
+  "answer": "b",
+  "explanation": "CRISPR-Cas9 edits one chosen site in the genome, not the whole DNA sequence. **Cas9** is the enzyme that cuts DNA, and a short **guide RNA**, whose bases match the target sequence, leads Cas9 to that exact spot. The cell's own repair system then fixes the cut, which lets scientists disable, correct or insert a gene.\n\n- **(a)** Restriction enzymes like EcoRI cut wherever their fixed short recognition sequence occurs; they are tools of older recombinant DNA technology.\n- **(c)** Plasmids are vectors that carry genes into bacteria; they do not guide Cas9.\n- **(d)** Ribosomes make proteins and play no part in targeting.\n\nThe 2020 Nobel Prize in Chemistry went to Emmanuelle Charpentier and Jennifer Doudna for this method.\n\n*Made from statement 3 of UPSC 2026 GS Q41.*",
+  "facts": [
+   {
+    "claim": "In CRISPR-Cas9, a guide RNA complementary to the target DNA directs the Cas9 enzyme to cut at that site.",
+    "basis": "NHGRI, 'What is genome editing?', https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing"
+   },
+   {
+    "claim": "Restriction enzymes (e.g. EcoRI) cut DNA at specific recognition sequences; plasmids act as cloning vectors.",
+    "basis": "NCERT Biology Class XII, chapter 'Biotechnology: Principles and Processes'"
+   },
+   {
+    "claim": "The 2020 Nobel Prize in Chemistry was awarded to Emmanuelle Charpentier and Jennifer A. Doudna for developing a method for genome editing (CRISPR/Cas9).",
+    "basis": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-042-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-042",
+  "item": "1",
+  "itemText": "LLMs assign probabilities to the next possible words and then pick the one with the highest probability.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA large language model always gives exactly the same answer when the same prompt is entered again.\n\n**Statement II:**  \nLarge language models often choose the next word by sampling from a probability distribution over possible words, instead of always picking the single most likely word.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "explanation": "An LLM works out a probability for every possible next word (token). How it then *chooses* the word decides whether its answers vary.\n\n- **Statement I is not correct.** Chat-style LLMs commonly return different wordings, and sometimes different content, for the same prompt.\n- **Statement II is correct.** Instead of always taking the top word (\"greedy\" decoding), systems usually sample from the distribution; a setting called *temperature* controls how random the choice is. This sampling is the reason Statement I fails.\n\nSince Statement I is wrong, option (d) is the answer.\n\n*Made from statement 1 of UPSC 2026 GS Q42.*",
+  "facts": [
+   {
+    "claim": "LLMs predict a probability distribution over the next token; text is generated by selecting tokens from it, and sampling with a temperature setting makes outputs vary for the same prompt.",
+    "basis": "Google for Developers, Machine Learning Crash Course: Introduction to Large Language Models, https://developers.google.com/machine-learning/crash-course/llm"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-042-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-042",
+  "item": "2",
+  "itemText": "LLMs process data through mathematical optimization to minimise prediction errors.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "direct",
+  "stem": "The 'transformer' architecture, on which most large language models are built, is best known for its use of",
+  "options": {
+   "a": "decision trees that split data by fixed rules",
+   "b": "a hand-written grammar of the language",
+   "c": "a central database of verified facts",
+   "d": "an attention mechanism that weighs the words of a text"
+  },
+  "answer": "d",
+  "explanation": "The transformer was introduced in the 2017 paper \"Attention Is All You Need\" by researchers at Google. Its **self-attention** mechanism lets the model weigh how relevant each word (token) is to every other word in the text, and it processes a whole sequence in parallel rather than one word at a time as older recurrent networks did. Its parameters are then tuned by optimisation to reduce prediction error.\n\n- **(a)** Decision trees are a different, older machine-learning method.\n- **(b)** Hand-written grammars belong to rule-based language processing, which LLMs replaced with learning from data.\n- **(c)** An LLM does not look up a fact database while answering, which is one reason it can state falsehoods.\n\n*Made from statement 2 of UPSC 2026 GS Q42.*",
+  "facts": [
+   {
+    "claim": "The transformer architecture, based on attention mechanisms and dispensing with recurrence, was introduced in 2017 in 'Attention Is All You Need' (Vaswani et al., Google).",
+    "basis": "Vaswani et al., 2017, https://arxiv.org/abs/1706.03762"
+   },
+   {
+    "claim": "LLMs are built on transformers that use self-attention to weigh relationships between tokens.",
+    "basis": "Google for Developers, Machine Learning Crash Course: LLMs, https://developers.google.com/machine-learning/crash-course/llm"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-042-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-042",
+  "item": "3",
+  "itemText": "LLMs produce unbiased outputs.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statements-how-many",
+  "stem": "With reference to Large Language Models (LLMs), consider the following statements:\n\n1. Their outputs can reflect social biases present in the text they were trained on.\n\n2. They can produce fluent answers that are factually wrong, often called 'hallucinations'.\n\n3. Their initial training on large collections of text does not need humans to label each sentence.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "LLMs learn patterns from huge amounts of human-written text, which brings both their strengths and their known weaknesses.\n\n- **1 is correct.** Whatever stereotypes or slants exist in the training text can show up in the output, so LLM outputs are not guaranteed to be unbiased.\n- **2 is correct.** The model generates likely-sounding text; it does not check facts, so it can confidently state false things. US NIST calls this *confabulation*.\n- **3 is correct.** Pre-training is *self-supervised*: the text itself supplies the answer, since the model simply learns to predict the next word. Human feedback is used later, in fine-tuning.\n\nSo all three are correct.\n\n*Made from statement 3 of UPSC 2026 GS Q42.*",
+  "facts": [
+   {
+    "claim": "Generative AI risks include confabulation (confidently stated false content, 'hallucination') and harmful bias from training data.",
+    "basis": "NIST AI 600-1, Generative AI Profile (July 2024), https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+   },
+   {
+    "claim": "LLMs are pre-trained on large unlabelled text by predicting tokens (self-supervised), and later fine-tuned, e.g. with human feedback.",
+    "basis": "Google for Developers, Machine Learning Crash Course: LLMs, https://developers.google.com/machine-learning/crash-course/llm; Ouyang et al. 2022 (InstructGPT), https://arxiv.org/abs/2203.02155"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-043-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-043",
+  "item": "1",
+  "itemText": "Stealth objects have a very small radar cross-section and are coated with Radar Absorbing Material.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-code",
+  "stem": "With reference to stealth aircraft, consider the following statements:\n\n1. The radar cross-section of an aircraft depends only on its physical size.\n\n2. Carrying weapons in internal bays rather than under the wings helps lower the radar cross-section.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Radar cross-section (RCS) measures how strongly an object reflects radar back to the radar. Stealth design lowers it mainly by shape and coatings.\n\n- **1 is not correct.** RCS depends on shape, surface material, the viewing angle and the radar's frequency, not just size. A large stealth aircraft can show a smaller RCS than a small conventional one.\n- **2 is correct.** Missiles and bombs hung under the wings form corners and edges that reflect radar strongly; keeping them inside the fuselage avoids this. India's planned AMCA has an internal weapons bay for this reason.\n\n*Made from statement 1 of UPSC 2026 GS Q43.*",
+  "facts": [
+   {
+    "claim": "RCS depends on target shape, material, aspect angle and radar frequency, not only physical size.",
+    "basis": "M. I. Skolnik, Introduction to Radar Systems, chapter on radar cross section of targets"
+   },
+   {
+    "claim": "Internal weapons bays are used to reduce the radar signature of an aircraft; AMCA is designed with an internal weapons bay.",
+    "basis": "Aeronautical Development Agency (DRDO), Advanced Medium Combat Aircraft (AMCA) page, which lists 'Shaping for Low-Observability', 'Internal Weapons' and 'Low Radar Signature' among the aircraft's features, https://www.ada.gov.in/images/amca.htm"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-043-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-043",
+  "item": "2",
+  "itemText": "Stealth objects can be detected using specific frequencies.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nLow-frequency (VHF) radars are generally better at detecting stealth aircraft than high-frequency (X-band) radars.\n\n**Statement II:**  \nLow-frequency radars give a target position precise enough to guide missiles onto the target.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "explanation": "Stealth shaping and radar-absorbing coatings are tuned mainly against the higher-frequency bands used by fire-control and missile radars.\n\n- **Statement I is correct.** VHF waves are metres long, comparable to the size of an aircraft's fins and wings. At such wavelengths the aircraft scatters energy by resonance, and shaping and thin coatings work poorly, so the aircraft shows up more readily.\n- **Statement II is not correct.** A radar's beam width grows with wavelength, so long-wave radars give coarse positions. They can warn that a stealth aircraft is present but generally cannot track it precisely enough to guide a weapon.\n\nThis is why stealth is said to delay and degrade detection, not prevent it entirely.\n\n*Made from statement 2 of UPSC 2026 GS Q43.*",
+  "facts": [
+   {
+    "claim": "When radar wavelength is comparable to target dimensions (resonance region), RCS behaves differently and shaping/absorbers designed for microwave bands are less effective; VHF radars therefore detect stealth targets more readily.",
+    "basis": "M. I. Skolnik, Introduction to Radar Systems, chapters on radar cross section and frequency selection"
+   },
+   {
+    "claim": "Antenna beamwidth is proportional to wavelength divided by antenna size, so low-frequency radars have poorer angular resolution.",
+    "basis": "M. I. Skolnik, Introduction to Radar Systems, chapter on antennas"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-043-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-043",
+  "item": "3",
+  "itemText": "Stealth objects are coated with metamaterials to increase the scattering of electromagnetic radiation.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "format": "direct",
+  "stem": "Metamaterials, studied for radar stealth and 'invisibility cloaks', are best described as",
+  "options": {
+   "a": "artificial structures whose unusual wave behaviour comes from their designed structure",
+   "b": "naturally occurring minerals that absorb every kind of electromagnetic radiation",
+   "c": "rare-earth alloys that become superconducting at room temperature",
+   "d": "radioactive coatings that ionise the air surrounding an aircraft"
+  },
+  "answer": "a",
+  "explanation": "Metamaterials are engineered materials made of repeating units smaller than the wavelength they act on. Their behaviour comes from this **designed structure** rather than from their chemistry, giving properties not found in natural materials, such as a negative refractive index. They can bend, absorb or steer electromagnetic waves; for stealth the aim is to *reduce* or redirect the reflection going back to the radar, not to increase scattering.\n\n- **(b)** Metamaterials are artificial, and no material absorbs all radiation.\n- **(c)** No known material is superconducting at room temperature.\n- **(d)** This is not how any stealth coating works.\n\n*Made from statement 3 of UPSC 2026 GS Q43.*",
+  "facts": [
+   {
+    "claim": "Metamaterials are artificially structured materials whose electromagnetic properties (e.g. negative refraction) derive from sub-wavelength structure, and can be designed to control and redirect electromagnetic fields, including cloaking.",
+    "basis": "J. B. Pendry, D. Schurig, D. R. Smith, 'Controlling Electromagnetic Fields', Science 312 (2006) 1780, https://doi.org/10.1126/science.1125907"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-044-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-044",
+  "item": "1",
+  "itemText": "They carry a beacon emitting red light pulses to facilitate underwater detection.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "format": "direct",
+  "stem": "The underwater locator beacon fitted to an aircraft's flight recorders helps search teams by emitting",
+  "options": {
+   "a": "flashes of red light visible to divers",
+   "b": "radio signals picked up by satellites",
+   "c": "ultrasonic pulses picked up by sonar receivers",
+   "d": "infrared pulses seen by thermal cameras"
+  },
+  "answer": "c",
+  "explanation": "Each flight recorder carries a battery-powered **underwater locator beacon** (\"pinger\"). It switches on when immersed in water and sends acoustic pulses at **37.5 kHz**, above the range of human hearing, which searchers pick up with special underwater receivers. Sound is used because light and radio waves travel only short distances through seawater, while sound travels far.\n\n- **(a)** and **(d)** Light and infrared fade quickly in water and would not help find a recorder on the sea floor.\n- **(b)** Radio does not pass through deep water. Radio distress signals come from a separate device, the emergency locator transmitter.\n\n*Made from statement 1 of UPSC 2026 GS Q44.*",
+  "facts": [
+   {
+    "claim": "Each recorder has an underwater locator beacon activated on immersion in water, transmitting an acoustic signal at 37.5 kHz, detectable with a special receiver.",
+    "basis": "US NTSB, 'Cockpit Voice Recorders (CVR) and Flight Data Recorders (FDR)', https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+   },
+   {
+    "claim": "Sound of frequency above 20 kHz is ultrasound; SONAR uses ultrasonic waves to detect objects under water.",
+    "basis": "NCERT Science Class IX, chapter 'Sound' (range of hearing; SONAR)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-044-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-044",
+  "item": "2",
+  "itemText": "They record both the cockpit voice and flight data.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "format": "statements-how-many",
+  "stem": "With reference to aircraft flight recorders ('black boxes'), consider the following statements:\n\n1. They are painted bright orange so that they can be found easily after a crash.\n\n2. Modern recorders store data on magnetic tape, which has replaced the solid-state memory chips of older recorders.\n\n3. In India, aircraft accidents are investigated by the Directorate General of Civil Aviation (DGCA), the civil aviation regulator.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "The \"black box\" is really two recorders, the cockpit voice recorder and the flight data recorder, built to survive a crash and to be found.\n\n- **1 is correct.** Despite the name, they are painted bright orange to make recovery from wreckage easier.\n- **2 is not correct.** It is the other way round: early analogue units recorded on magnetic tape, while modern digital ones use solid-state memory chips, which survive impact better and hold more data.\n- **3 is not correct.** Accidents are investigated by the **Aircraft Accident Investigation Bureau (AAIB)**, set up in 2012 and now an attached office of the Ministry of Civil Aviation. Keeping the investigator separate from the DGCA, which regulates safety, follows ICAO practice that investigations be independent.\n\n*Made from statement 2 of UPSC 2026 GS Q44.*",
+  "facts": [
+   {
+    "claim": "Flight recorders are painted orange to help their recovery after an accident.",
+    "basis": "SKYbrary (EUROCONTROL aviation safety knowledge base), Flight Data Recorder: recorders required to be painted bright orange (or bright yellow) to make them easier to locate at a crash site, https://skybrary.aero/articles/flight-data-recorder-fdr"
+   },
+   {
+    "claim": "Older recorders used magnetic tape as the storage medium; newer digital units use memory chips (solid state).",
+    "basis": "US NTSB, 'Cockpit Voice Recorders (CVR) and Flight Data Recorders (FDR)', https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+   },
+   {
+    "claim": "The AAIB was set up in the Ministry of Civil Aviation on 30 July 2012 and investigates aircraft accidents and serious incidents; it is an attached office of the Ministry.",
+    "basis": "AAIB, About us, https://aaib.gov.in/aboutaaib.html; Ministry of Civil Aviation, https://civilaviation.gov.in/node/4095"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-044-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-044",
+  "item": "3",
+  "itemText": "Their memory units are made using either stainless steel or titanium.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn most aircraft, the flight recorders are installed in the tail section.\n\n**Statement II:**  \nThe tail section is generally the part of an aircraft most likely to survive a crash.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "Everything about a flight recorder is designed for survival. Its crash-survivable memory unit sits inside a casing of stainless steel or titanium with insulation against fire, and the recorder is placed where damage is least likely.\n\n- **Statement I is correct.** Both the cockpit voice recorder and the flight data recorder are usually fitted in the rear of the aircraft.\n- **Statement II is correct.** In most crashes the front of the aircraft takes the first and heaviest impact, so the tail is generally the most survivable part.\n\nStatement II gives the reason for Statement I, so (a) is the answer.\n\n*Made from statement 3 of UPSC 2026 GS Q44.*",
+  "facts": [
+   {
+    "claim": "Both recorders are installed in the most crash-survivable part of the aircraft, usually the tail section.",
+    "basis": "US NTSB, 'Cockpit Voice Recorders (CVR) and Flight Data Recorders (FDR)', https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   0
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-045-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-045",
+  "item": "1",
+  "itemText": "It is decarbonized hydrogen obtained from natural gas reforming combined with carbon capture and storage (CCS).",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Type of hydrogen | Usual method of production |\n|---|---|---|\n| 1. | Grey hydrogen | Pyrolysis of methane, which leaves carbon behind as a solid |\n| 2. | Blue hydrogen | Steam reforming of natural gas without capturing the carbon dioxide |\n| 3. | Turquoise hydrogen | Reforming of natural gas combined with carbon capture and storage |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "Hydrogen is labelled by \"colour\" according to how it is made and how much carbon dioxide that releases. Here all three methods are real, but each is set against the wrong colour.\n\n- **1 is not correctly matched.** Methane pyrolysis, which leaves solid carbon and gives off no CO₂ gas, makes **turquoise** hydrogen.\n- **2 is not correctly matched.** Reforming natural gas with the CO₂ released into the air makes **grey** hydrogen; most hydrogen today is made this way.\n- **3 is not correctly matched.** Reforming natural gas with the CO₂ **captured and stored** makes **blue** hydrogen.\n\nGreen hydrogen uses renewable energy, chiefly through electrolysis of water.\n\n*Made from statement 1 of UPSC 2026 GS Q45.*",
+  "facts": [
+   {
+    "claim": "Grey hydrogen is produced from fossil fuels (steam methane reforming or coal gasification) without capture; blue hydrogen is fossil-based with carbon capture and storage.",
+    "basis": "IRENA, 'Green hydrogen: A guide to policy making' (2020), section 1.2 and Figure 1.2 'Selected shades of hydrogen', https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Nov/IRENA_Green_hydrogen_policy_2020.pdf"
+   },
+   {
+    "claim": "Turquoise hydrogen is produced from methane by pyrolysis, with the carbon left as a solid product.",
+    "basis": "IRENA, 'Green hydrogen: A guide to policy making' (2020), section 1.2 and Figure 1.2 'Selected shades of hydrogen', https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Nov/IRENA_Green_hydrogen_policy_2020.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-045-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-045",
+  "item": "2",
+  "itemText": "It is produced using electrolysis of water with electricity generated by renewable energy.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "statements-code",
+  "stem": "With reference to the Green Hydrogen Standard for India, consider the following statements:\n\n1. Hydrogen qualifies as 'green' only if its well-to-gate emissions do not exceed 2 kg of carbon dioxide equivalent per kg of hydrogen.\n\n2. It was notified by the Ministry of Petroleum and Natural Gas.\n\n3. Hydrogen produced from biomass can also qualify as green if it stays within the emission limit.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "India defined green hydrogen in August 2023 by an emissions ceiling rather than by a single technology.\n\n- **1 is correct.** Well-to-gate emissions (from water treatment and electrolysis to purification and compression) must not exceed **2 kg CO₂ equivalent per kg of hydrogen**, averaged over the previous 12 months.\n- **2 is not correct.** The standard was notified by the **Ministry of New and Renewable Energy**, the nodal ministry of the National Green Hydrogen Mission. The Bureau of Energy Efficiency accredits the agencies that verify and certify projects.\n- **3 is correct.** Besides electrolysis using renewable energy, hydrogen made by converting biomass qualifies if it meets the same limit.\n\n*Made from statement 2 of UPSC 2026 GS Q45.*",
+  "facts": [
+   {
+    "claim": "MNRE notified the Green Hydrogen Standard for India in August 2023: well-to-gate emissions not more than 2 kg CO2e/kg H2 (12-month average); covers electrolysis-based and biomass-based production; BEE is nodal authority for accreditation of verification agencies.",
+    "basis": "PIB, MNRE, 'India announces definition of Green Hydrogen' (Aug 2023), https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1950421"
+   },
+   {
+    "claim": "Green hydrogen: not more than 2 kg CO2 equivalent per kg of hydrogen; biomass conversion also allowed within the same limit.",
+    "basis": "PIB backgrounder on green hydrogen (November 2025), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251112690301.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-045-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-045",
+  "item": "3",
+  "itemText": "National Green Hydrogen Mission of India aims for abatement of nearly 50 MMT of annual greenhouse gas emissions by 2030.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "format": "statements-code",
+  "stem": "With reference to India's National Green Hydrogen Mission, consider the following statements:\n\n1. The Ministry of New and Renewable Energy is its nodal ministry.\n\n2. Its SIGHT programme gives financial incentives for manufacturing electrolysers in India and for producing green hydrogen.\n\n3. It targets a green hydrogen production capacity of at least 5 million metric tonnes a year by 2030.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The Union Cabinet approved the National Green Hydrogen Mission on 4 January 2023 with an initial outlay of ₹19,744 crore up to 2029-30.\n\n- **1 is correct.** The Ministry of New and Renewable Energy is the nodal ministry.\n- **2 is correct.** The **Strategic Interventions for Green Hydrogen Transition (SIGHT)** programme, the largest component at ₹17,490 crore, has two incentive schemes: one for domestic electrolyser manufacturing and one for green hydrogen production.\n- **3 is correct.** The target is at least **5 MMT** of green hydrogen a year by 2030, with about 125 GW of added renewable capacity.\n\nThe Mission also funds pilot projects (₹1,466 crore) and R&D (₹400 crore).\n\n*Made from statement 3 of UPSC 2026 GS Q45.*",
+  "facts": [
+   {
+    "claim": "NGHM approved 4 January 2023, outlay Rs 19,744 crore (SIGHT Rs 17,490 crore, pilots Rs 1,466 crore, R&D Rs 400 crore); MNRE nodal; at least 5 MMT per annum green hydrogen capacity with about 125 GW RE addition by 2030; SIGHT has two financial incentive mechanisms targeting domestic electrolyser manufacturing and green hydrogen production.",
+    "basis": "PIB/PMO, 'Cabinet approves National Green Hydrogen Mission' (4 Jan 2023), https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-green-hydrogen-mission/; MNRE, https://mnre.gov.in/en/national-green-hydrogen-mission/"
+   },
+   {
+    "claim": "Outlay till FY 2029-30; SIGHT Rs 17,490 crore; 125 GW of new renewable capacity by 2030.",
+    "basis": "PIB backgrounder on green hydrogen (November 2025), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251112690301.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-046-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-046",
+  "item": "1",
+  "itemText": "The Indian National Space Promotion and Authorisation Centre (IN-SPACe) is an autonomous agency formed to facilitate participation of private entities.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "statements-how-many",
+  "stem": "Consider the following statements about India's space sector:\n\n1. IN-SPACe has its headquarters at Ahmedabad.\n\n2. Under the Indian Space Policy 2023, NewSpace India Limited (NSIL), a public sector undertaking under the Department of Space, is responsible for commercialising space technologies created through public expenditure.\n\n3. Under the Indian Space Policy 2023, ISRO is to move out of manufacturing operational space systems and concentrate on research and development of advanced technologies.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "The Indian Space Policy 2023 divides work among four bodies: the Department of Space, IN-SPACe, ISRO and NSIL.\n\n- **1 is correct.** IN-SPACe, the single-window agency that promotes and authorises space activities, is headquartered at Bopal, Ahmedabad.\n- **2 is correct.** NSIL, the PSU under the Department of Space, commercialises technologies and platforms built with public money and serves users on commercial terms.\n- **3 is correct.** The policy says ISRO shall transition out of manufacturing operational space systems, hand mature systems to industry, and focus on R&D in advanced technology and new systems.\n\nSo all three are correct.\n\n*Made from statement 1 of UPSC 2026 GS Q46.*",
+  "facts": [
+   {
+    "claim": "IN-SPACe headquarters is at Bopal, Ahmedabad.",
+    "basis": "ISRO, IN-SPACe page, https://www.isro.gov.in/IN-SPACe.html"
+   },
+   {
+    "claim": "NSIL, as the Public Sector Undertaking under DOS, shall be responsible for commercialising space technologies and platforms created through public expenditure.",
+    "basis": "Indian Space Policy 2023 (Department of Space), https://www.isro.gov.in/media_isro/pdf/IndianSpacePolicy2023.pdf"
+   },
+   {
+    "claim": "ISRO shall transition out from the existing practice of being present in the manufacturing of operational space systems; mature systems shall be transferred to industries; ISRO shall focus on R&D in advanced technology.",
+    "basis": "Indian Space Policy 2023 (Department of Space), https://www.isro.gov.in/media_isro/pdf/IndianSpacePolicy2023.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-046-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-046",
+  "item": "2",
+  "itemText": "Agnikul Cosmos launched the world’s first flight using 3D-printed rocket engine.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "statements-code",
+  "stem": "With reference to Agnikul Cosmos's Agnibaan SOrTeD mission of May 2024, consider the following statements:\n\n1. It was launched from 'Dhanush', India's first privately developed launchpad, at Sriharikota.\n\n2. Its engine, Agnilet, is a semi-cryogenic engine.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "Agnibaan SOrTeD (Sub-Orbital Technological Demonstrator), by the Chennai start-up Agnikul Cosmos, flew a short suborbital test flight on 30 May 2024.\n\n- **1 is correct.** It lifted off from Agnikul's own launchpad, Dhanush, at Sriharikota, the first launchpad in India developed by a private company.\n- **2 is correct.** Agnilet, 3D-printed as a single piece, is **semi-cryogenic**: it burns cryogenic liquid oxygen with a kerosene-type fuel kept at ordinary temperature. It was the first flight of a semi-cryogenic engine in India.\n\nAgnibaan was the second privately built Indian rocket to fly; the first was Skyroot Aerospace's Vikram-S (Mission Prarambh, November 2022).\n\n*Made from statement 2 of UPSC 2026 GS Q46.*",
+  "facts": [
+   {
+    "claim": "Agnibaan SOrTeD launched on 30 May 2024 from Agnikul's private launchpad (Dhanush/ALP-01) at Sriharikota, powered by the single-piece 3D-printed semi-cryogenic Agnilet engine; it was India's second privately built rocket after Vikram-S.",
+    "basis": "All India Radio News (Prasar Bharati), 30 May 2024: Agnibaan SOrTeD is India's first semi-cryogenic engine-powered rocket launch, launched from 'Dhanush', India's first privately developed launchpad, at Sriharikota, https://www.newsonair.gov.in/indias-iit-madras-startup-agnikul-cosmos-makes-history-with-the-worlds-first-3d-printed-engine-rocket-launch; IIT Madras Shaastra, https://shaastramag.iitm.ac.in/news-brief/space-start-takes-history"
+   },
+   {
+    "claim": "Agnilet burns liquid oxygen with kerosene-type fuel (ATF).",
+    "basis": "IIT Madras Shaastra, 'Space start-up makes history' (liquid oxygen with aircraft-grade kerosene, ATF), https://shaastramag.iitm.ac.in/news-brief/space-start-takes-history"
+   },
+   {
+    "claim": "Vikram-S (Mission Prarambh, 18 November 2022) was the first rocket built by an Indian private company to be launched.",
+    "basis": "PIB, Department of Space, 18 Nov 2022, https://pib.gov.in/PressReleasePage.aspx?PRID=1877015; ISRO, https://www.isro.gov.in/mission_prarambh.html"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-046-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-046",
+  "item": "3",
+  "itemText": "Skyroot Aerospace has developed liquid fuel for GSLV.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "direct",
+  "stem": "'Mission Prarambh', carried out from Sriharikota in November 2022, is associated with",
+  "options": {
+   "a": "the launch of Vikram-S, India's first privately developed rocket",
+   "b": "the first flight of an Indian semi-cryogenic rocket engine",
+   "c": "the first launch from a privately developed launchpad in India",
+   "d": "India's first test of an anti-satellite missile"
+  },
+  "answer": "a",
+  "explanation": "Mission Prarambh (18 November 2022) was the maiden mission of **Skyroot Aerospace**, a Hyderabad start-up. Its rocket **Vikram-S**, named after Vikram Sarabhai, was the first privately built Indian rocket to fly. It flew from ISRO's Sounding Rocket Complex at Sriharikota, reached about 89.5 km on a suborbital path and carried three payloads. Skyroot builds its own Vikram rockets; it has not made fuel for ISRO's GSLV.\n\n- **(b)** and **(c)** belong to Agnikul Cosmos's Agnibaan SOrTeD flight of May 2024.\n- **(d)** India's anti-satellite test was Mission Shakti, conducted by DRDO in March 2019.\n\n*Made from statement 3 of UPSC 2026 GS Q46.*",
+  "facts": [
+   {
+    "claim": "Mission Prarambh, Skyroot Aerospace's maiden mission, launched Vikram-S on 18 November 2022 from the Sounding Rocket Complex, Sriharikota; suborbital, apogee about 89.5 km, three payloads; India's first private rocket launch.",
+    "basis": "PIB, Department of Space, https://pib.gov.in/PressReleasePage.aspx?PRID=1877015; ISRO, Mission Prarambh, https://www.isro.gov.in/mission_prarambh.html"
+   },
+   {
+    "claim": "Agnibaan SOrTeD (30 May 2024) was the first launch from a private launchpad and first flight of a semi-cryogenic engine in India.",
+    "basis": "ThePrint, https://theprint.in/science/why-launch-of-indias-1st-semi-cryogenic-rocket-agnibaan-by-chennai-startup-is-a-major-milestone/2108779"
+   },
+   {
+    "claim": "Mission Shakti, India's anti-satellite missile test by DRDO, was conducted on 27 March 2019.",
+    "basis": "Government of India FAQ on Mission Shakti (27 March 2019), reposted by Consulate General of India Shanghai, https://cgishanghai.gov.in/Event?id=559"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   4,
+   4
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-046-3-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-046",
+  "item": "3",
+  "itemText": "Skyroot Aerospace has developed liquid fuel for GSLV.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "space",
+  "format": "statements-how-many",
+  "stem": "Consider the following statements about cryogenic stages of Indian launch vehicles:\n\n1. A cryogenic stage uses liquid hydrogen as fuel and liquid oxygen as oxidiser.\n\n2. Cryogenic propellants give a higher specific impulse (efficiency) than the earth-storable liquid propellants used in the Vikas engine.\n\n3. GSLV-D5, launched in January 2014, was the first successful GSLV flight with an indigenous cryogenic upper stage.\n\n4. The LVM3 rocket has a cryogenic upper stage.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "d",
+  "explanation": "GSLV's top stage, the part UPSC's false statement hinted at, is a cryogenic stage built by ISRO itself.\n\n- **1 is correct.** Cryogenic stages burn liquid hydrogen (stored at about −253 °C) with liquid oxygen (about −183 °C).\n- **2 is correct.** This pair gives the highest specific impulse of practical rocket propellants, better than the UDMH-based fuel and nitrogen tetroxide burned by the Vikas engine, so a cryogenic upper stage can lift heavier satellites to high orbits.\n- **3 is correct.** On 5 January 2014 GSLV-D5 put GSAT-14 into orbit, the first success of the indigenous cryogenic stage after a failure in 2010.\n- **4 is correct.** LVM3 uses the C25 cryogenic upper stage, powered by the CE-20 engine.\n\n*Made from statement 3 of UPSC 2026 GS Q46.*",
+  "facts": [
+   {
+    "claim": "GSLV-D5 launched GSAT-14 on 5 January 2014 from the Second Launch Pad, Sriharikota, with the indigenous cryogenic upper stage performing as predicted.",
+    "basis": "ISRO, GSLV-D5/GSAT-14, https://www.isro.gov.in/mission_GSLV_D5GSAT_14.html"
+   },
+   {
+    "claim": "Cryogenic stage uses liquid hydrogen and liquid oxygen and is more efficient (higher specific impulse) than earth-storable liquid stages; Vikas burns UDMH-based fuel (UH25) with N2O4; LVM3 has the C25 cryogenic stage with the CE-20 engine.",
+    "basis": "ISRO, GSLV page, https://www.isro.gov.in/GSLV_CON.html; ISRO, 'Cryogenic Upper Stage (C25) for LVM3 flagged off to Sriharikota', https://www.isro.gov.in/CryoFlagOff.html; ISRO, CE20 acceptance test (LOX-LH2), https://www.isro.gov.in/LVM3CE20cryogenicengine.html"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-047-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-047",
+  "item": "1",
+  "itemText": "They use Terahertz band of frequency to communicate with the command centre.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "direct",
+  "stem": "The terahertz (THz) band of the electromagnetic spectrum lies between",
+  "options": {
+   "a": "visible light and ultraviolet",
+   "b": "ultraviolet and X-rays",
+   "c": "X-rays and gamma rays",
+   "d": "microwaves and infrared"
+  },
+  "answer": "d",
+  "explanation": "Terahertz radiation covers roughly **0.1 to 10 THz**, wavelengths from about 3 mm down to 30 µm, so it sits between **microwaves and infrared**; its upper end is also called far-infrared. Sources and detectors for it were long hard to build (the \"terahertz gap\"), and it is strongly absorbed by water vapour in air, so its range is short. It is being explored for very-high-capacity short links (a 6G candidate), security scanning and imaging, but drones and drone swarms normally communicate over ordinary radio and microwave bands or satellite links, not terahertz.\n\nOptions (a), (b) and (c) lie at far higher frequencies than the terahertz band.\n\n*Made from statement 1 of UPSC 2026 GS Q47.*",
+  "facts": [
+   {
+    "claim": "Terahertz radiation is typically 0.1-10 THz (wavelengths 3 mm to 30 µm), between microwaves and infrared, and is strongly absorbed by atmospheric water vapour.",
+    "basis": "RP Photonics Encyclopedia, 'Terahertz radiation', https://rp-photonics.com/terahertz_radiation.html; Wikipedia, 'Terahertz radiation', https://en.wikipedia.org/wiki/Terahertz_radiation"
+   },
+   {
+    "claim": "Order of the electromagnetic spectrum: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma rays.",
+    "basis": "NCERT Physics Class XII, chapter 'Electromagnetic Waves' (electromagnetic spectrum)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-047-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-047",
+  "item": "2",
+  "itemText": "Individual drones in the swarm can communicate with other drones in the swarm.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA drone swarm can often continue its mission even after several of its drones have been shot down.\n\n**Statement II:**  \nDrones in a swarm share information with one another and can redistribute tasks among themselves without a separate command for each drone.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "A swarm is not many drones flown separately; it is a group that coordinates itself, often with no single controlling aircraft.\n\n- **Statement I is correct.** Losing some members usually does not end the mission, which is why swarms of cheap drones can overwhelm air defences built to shoot down a few costly targets.\n- **Statement II is correct.** Drones exchange position and task data with each other, often over a mesh network, and adjust as a group, so the remaining drones take over the work of lost ones.\n\nThis decentralised, drone-to-drone coordination is what removes a single point of failure, so Statement II explains Statement I.\n\n*Made from statement 2 of UPSC 2026 GS Q47.*",
+  "facts": [
+   {
+    "claim": "Aerial swarms coordinate through inter-agent communication and decentralised control, giving robustness to the loss of individual members.",
+    "basis": "S.-J. Chung et al., 'A Survey on Aerial Swarm Robotics', IEEE Transactions on Robotics 34(4), 2018, https://doi.org/10.1109/TRO.2018.2857475"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-047-3-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-047",
+  "item": "3",
+  "itemText": "GPS Spoofing is a commonly used technique to counter drone swarm attack.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-code",
+  "stem": "With reference to electronic techniques used against drones, consider the following statements:\n\n1. GPS jamming works by sending fake satellite signals that make the drone calculate a wrong position.\n\n2. GPS spoofing can make a drone believe it is somewhere else, steering it off course.\n\n3. Military GPS signals are easier to spoof than civilian ones because, unlike civilian signals, they are not encrypted.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "explanation": "Satellite navigation signals reach the ground very weak, so they can be drowned out or imitated.\n\n- **1 is not correct.** That describes spoofing. **Jamming** broadcasts strong noise on GPS frequencies so the receiver loses the signal altogether; the drone may then hover, land or return home.\n- **2 is correct.** **Spoofing** transmits counterfeit GPS-like signals, so the receiver computes a false position, and a drone can be led off course or into a chosen landing.\n- **3 is not correct.** It is the reverse. The structure of civilian signals is public and unencrypted, so they can be imitated. Military signals, such as the M-code, are encrypted, which protects them against spoofing, though not against jamming.\n\n*Made from statement 3 of UPSC 2026 GS Q47.*",
+  "facts": [
+   {
+    "claim": "Jamming is the broadcasting of radio signals on the same or nearby frequencies to drown out the satellite signals; spoofing is the deliberate creation of false signals that give users wrong information.",
+    "basis": "B. Weeden, 'A History of GPS Policy', Center for Space Policy and Strategy, The Aerospace Corporation (September 2025), https://csps.aerospace.org/sites/default/files/2025-09/Weeden_HistoryOfGPSpolicy_20250911.pdf"
+   },
+   {
+    "claim": "Civil GNSS signals are freely available for anyone to receive; military (protected) signals, such as the GPS M-code, are encrypted and available only to users with the decryption codes.",
+    "basis": "B. Weeden, 'A History of GPS Policy', Center for Space Policy and Strategy, The Aerospace Corporation (September 2025), https://csps.aerospace.org/sites/default/files/2025-09/Weeden_HistoryOfGPSpolicy_20250911.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "how-many: Only one",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-048-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-048",
+  "item": "1",
+  "itemText": "It is a part of the Human Genome Project.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "format": "statements-how-many",
+  "stem": "Consider the following statements about the Human Genome Project (HGP):\n\n1. It was an international effort, completed in 2003.\n\n2. It found that the human genome contains about 3 billion base pairs.\n\n3. It found that less than 2 per cent of the human genome codes for proteins.\n\n4. It found that the DNA of any two persons differs in more than 1 per cent of its bases.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "The HGP was an international project (1990–2003), coordinated by the US Department of Energy and National Institutes of Health with partners such as the UK's Wellcome Trust, Japan, France, Germany and China. India's GenomeIndia Project (2020) is a separate national project, not a part of it.\n\n- **1 is correct.** It ran for 13 years and was completed in 2003.\n- **2 is correct.** The genome has about 3164.7 million base pairs.\n- **3 is correct.** Less than 2 per cent codes for proteins; much of the rest is repeated sequences.\n- **4 is not correct.** About 99.9 per cent of the bases are exactly the same in all people, so differences are only about 0.1 per cent.\n\n*Made from statement 1 of UPSC 2026 GS Q48.*",
+  "facts": [
+   {
+    "claim": "HGP launched 1990, completed 2003 (13-year project), coordinated by US DoE and NIH with Wellcome Trust (UK) and contributions from Japan, France, Germany, China.",
+    "basis": "NCERT Biology Class XII, chapter 'Molecular Basis of Inheritance', section 'Human Genome Project'"
+   },
+   {
+    "claim": "Human genome has 3164.7 million bp; less than 2 per cent codes for proteins; 99.9 per cent of nucleotide bases are the same in all people.",
+    "basis": "NCERT Biology Class XII, chapter 'Molecular Basis of Inheritance', section 'Human Genome Project'"
+   },
+   {
+    "claim": "GenomeIndia is a DBT-funded Indian national project initiated in 2020.",
+    "basis": "PMO, 'PM's remarks at the start of Genome India Project', https://www.pmindia.gov.in/en/news_updates/pms-remarks-at-the-start-of-genome-india-project/; DBT GenomeIndia Digest, https://dbtindia.gov.in/sites/default/files/GenomeIndia-Digest-27-02-2024_1%20%281%29.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-048-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-048",
+  "item": "2",
+  "itemText": "The project is funded by the Department of Biotechnology (DBT), Government of India.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "format": "statements-code",
+  "stem": "With reference to the GenomeIndia Project, consider the following statements:\n\n1. Under it, the whole genomes of about 10,000 individuals from different population groups of India were sequenced.\n\n2. It sequenced only patients suffering from rare genetic disorders.\n\n3. Its data are made available to researchers through a controlled-access process rather than as an open public download.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "GenomeIndia, funded by the Department of Biotechnology and run by a consortium of over 20 Indian institutions, was declared complete in January 2025.\n\n- **1 is correct.** About 10,000 whole genomes were sequenced from dozens of communities across India.\n- **2 is not correct.** The samples came from **healthy** individuals, because the aim is a reference catalogue of normal genetic variation in Indians. That baseline later helps identify disease-linked variants.\n- **3 is correct.** Data released at the Genome India Data Conclave (January 2025) is held at the Indian Biological Data Centre; researchers apply for managed access under the FeED protocols that implement the Biotech-PRIDE Guidelines.\n\n*Made from statement 2 of UPSC 2026 GS Q48.*",
+  "facts": [
+   {
+    "claim": "Whole genome sequencing of about 10,000 healthy individuals from many Indian communities was completed by the GenomeIndia consortium (10,074 by January 2024).",
+    "basis": "DBT GenomeIndia Digest (27 Feb 2024), https://dbtindia.gov.in/sites/default/files/GenomeIndia-Digest-27-02-2024_1%20%281%29.pdf; DBT/PIB release, https://dbtindia.gov.in/sites/default/files/Press%20Information%20Bureau_0.pdf"
+   },
+   {
+    "claim": "In January 2025 the GenomeIndia data was released, archived at IBDC, with access to researchers through FeED Protocols implementing the Biotech-PRIDE Guidelines and the IBDC data access portal.",
+    "basis": "DBT, FeED Protocols for implementation of Biotech-PRIDE Guidelines, https://dbtindia.gov.in/sites/default/files/FeED%20Protocols%20for%20implementation%20of%20Biotech-PRIDE%20Guidelines%20Print-2%20%281%29.pdf; IBDC data access FAQ, https://ibdc.dbtindia.gov.in/iada/faq"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-048-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-048",
+  "item": "3",
+  "itemText": "Its primary aim is to build a catalogue of genetic diversity of the Indian population.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "format": "direct",
+  "stem": "The Indian Biological Data Centre (IBDC), where the GenomeIndia data is archived, is located at",
+  "options": {
+   "a": "Hyderabad",
+   "b": "Faridabad",
+   "c": "Pune",
+   "d": "Bengaluru"
+  },
+  "answer": "b",
+  "explanation": "The **Indian Biological Data Centre**, India's first national repository for life-science data, is supported by the Department of Biotechnology and housed at the **Regional Centre for Biotechnology, Faridabad** (Haryana). It stores the GenomeIndia dataset, the catalogue of genetic variation among Indians built from about 10,000 genomes, and gives researchers controlled access to it. Such a catalogue helps find disease-linked variants, design diagnostic tests and develop medicines suited to Indian populations.\n\nHyderabad, Pune and Bengaluru host other major biology institutes (such as CCMB in Hyderabad), which makes them tempting choices, but IBDC is not in any of them.\n\n*Made from statement 3 of UPSC 2026 GS Q48.*",
+  "facts": [
+   {
+    "claim": "IBDC, India's first national repository for life-science data, supported by DBT, is located at Faridabad, Haryana (Regional Centre for Biotechnology), and archives the GenomeIndia data set released in January 2025.",
+    "basis": "PIB, Ministry of Science & Technology, IBDC dedicated to the nation at Faridabad (Nov 2022), https://pib.gov.in/PressReleasePage.aspx?PRID=1874984; PIB, 'Launch of Indian Genomic Data Set & IBDC Portals' (9 Jan 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2091577"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-049-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-049",
+  "item": "1",
+  "itemText": "It aims at developing intermediate-scale quantum computers with 50 – 1000 physical qubits.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statements-how-many",
+  "stem": "Consider the following statements about qubits used in quantum computers:\n\n1. A qubit can exist in a superposition of the states 0 and 1.\n\n2. Two qubits can be entangled, so that measuring one tells us about the state of the other.\n\n3. Superconducting qubits can work at room temperature without any special cooling.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "A qubit is the basic unit of quantum information. A classical bit is either 0 or 1; a qubit follows quantum rules.\n\n- **1 is correct.** Until measured, a qubit can be in a combination (superposition) of 0 and 1.\n- **2 is correct.** Entangled qubits are linked, so their measurement results are correlated however far apart they are. Superposition and entanglement together let quantum computers tackle some problems far faster.\n- **3 is not correct.** Superconducting qubits must be cooled close to absolute zero in special refrigerators, because heat and noise destroy their fragile quantum states.\n\nThat fragility is why many error-prone *physical* qubits, like the 50–1000 targeted by the National Quantum Mission, are needed to build one reliable *logical* qubit.\n\n*Made from statement 1 of UPSC 2026 GS Q49.*",
+  "facts": [
+   {
+    "claim": "Qubits can be in superposition; qubits can be entangled with correlated measurement outcomes; superconducting qubits are cooled to near absolute zero; many physical qubits with error correction form logical qubits.",
+    "basis": "IBM, 'What is quantum computing?', https://www.ibm.com/think/topics/quantum-computing"
+   },
+   {
+    "claim": "NQM aims to develop intermediate-scale quantum computers with 50-1000 physical qubits.",
+    "basis": "DST, National Quantum Mission, https://dst.gov.in/national-quantum-mission-nqm; DST, 'Cabinet approves National Quantum Mission' (19 April 2023), https://dst.gov.in/cabinet-approves-national-quantum-mission-scale-scientific-industrial-rd-quantum-technologies"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-049-1-3",
+  "year": 2026,
+  "sourceQid": "2026-gs-049",
+  "item": "1",
+  "itemText": "It aims at developing intermediate-scale quantum computers with 50 – 1000 physical qubits.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statements-code",
+  "stem": "With reference to India's National Quantum Mission, consider the following statements:\n\n1. It is being implemented by the Department of Science and Technology.\n\n2. It was approved in 2023 for the period 2023-24 to 2030-31.\n\n3. One of its goals is satellite-based secure quantum communication between ground stations about 2,000 km apart within India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The Union Cabinet approved the National Quantum Mission on 19 April 2023 at a cost of ₹6,003.65 crore.\n\n- **1 is correct.** The Mission is implemented by the **Department of Science and Technology** (Ministry of Science and Technology), not by the Ministry of Electronics and Information Technology.\n- **2 is correct.** It runs for eight years, from 2023-24 to 2030-31.\n- **3 is correct.** Its communication goals include satellite-based secure quantum communication between ground stations about 2,000 km apart in India, inter-city quantum key distribution over 2,000 km, and multi-node quantum networks.\n\nIts other goals include quantum computers of 50–1000 physical qubits and high-sensitivity magnetometers and atomic clocks.\n\n*Made from statement 1 of UPSC 2026 GS Q49.*",
+  "facts": [
+   {
+    "claim": "NQM approved by the Union Cabinet on 19 April 2023 at a total cost of Rs 6,003.65 crore, from 2023-24 to 2030-31; deliverables include satellite-based secure quantum communications between ground stations over a range of 2000 km within India, inter-city QKD over 2000 km and multi-node quantum networks, intermediate-scale quantum computers with 50-1000 physical qubits, magnetometers and atomic clocks.",
+    "basis": "PIB, Cabinet, 'Cabinet approves National Quantum Mission' (19 April 2023), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1917888"
+   },
+   {
+    "claim": "The Department of Science & Technology (DST) is implementing the National Quantum Mission at an outlay of Rs 6,003.65 crore for a period of eight years.",
+    "basis": "PIB, Ministry of Science & Technology, 'Parliament Question: Promotion of Quantum Technologies' (18 Dec 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205926"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   4,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-049-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-049",
+  "item": "2",
+  "itemText": "Its implementation includes setting up of four Thematic Hubs (T-Hubs) in academic and national R&D institutes across India.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Thematic Hub (T-Hub) under the National Quantum Mission | Host institution |\n|---|---|---|\n| 1. | Quantum Computing | IISc Bengaluru |\n| 2. | Quantum Communication | IIT Bombay |\n| 3. | Quantum Sensing and Metrology | IIT Delhi |\n| 4. | Quantum Materials and Devices | IIT Madras |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "a",
+  "explanation": "The four T-Hubs of the National Quantum Mission were announced on 30 September 2024. Each hub is based at its host institute and works with partner institutions across the country.\n\n- **1 is correctly matched.** Quantum Computing: IISc Bengaluru.\n- **2 is not correctly matched.** Quantum Communication is hosted by **IIT Madras**, together with the Centre for Development of Telematics (C-DOT), New Delhi.\n- **3 is not correctly matched.** Quantum Sensing and Metrology is hosted by **IIT Bombay**.\n- **4 is not correctly matched.** Quantum Materials and Devices is hosted by **IIT Delhi**.\n\nThe three IITs have been rotated among the last three hubs, so only the first pair is correct.\n\n*Made from statement 2 of UPSC 2026 GS Q49.*",
+  "facts": [
+   {
+    "claim": "The establishment of the four Thematic Hubs (T-Hubs) of the National Quantum Mission was announced on 30 September 2024; they bring together researchers from 43 institutions.",
+    "basis": "PIB, Ministry of Science & Technology, 30 Sep 2024, https://pib.gov.in/PressReleasePage.aspx?PRID=2060435"
+   },
+   {
+    "claim": "Under the Mission, four T-Hubs are established at IISc Bengaluru (Quantum Computing), IIT Madras in association with C-DoT (Quantum Communication), IIT Bombay (Quantum Sensing & Metrology) and IIT Delhi (Quantum Materials & Devices).",
+    "basis": "PIB, Ministry of Science & Technology, 'Parliament Question: Promotion of Quantum Technologies' (18 Dec 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205926"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-068-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-068",
+  "item": "1",
+  "itemText": "Su-30 MKI Fighter Jets",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "direct",
+  "stem": "In India, Su-30 MKI fighter aircraft are built under licence by Hindustan Aeronautics Limited (HAL) at its division in",
+  "options": {
+   "a": "Bengaluru",
+   "b": "Kanpur",
+   "c": "Nashik",
+   "d": "Lucknow"
+  },
+  "answer": "c",
+  "explanation": "The Su-30 MKI is a twin-engine, two-seat multirole fighter of Russian (Sukhoi) design and the mainstay of the Indian Air Force. HAL assembles it under licence at its **Nashik** (Maharashtra) division. In December 2024 the Ministry of Defence signed a contract with HAL for 12 more, to be built at the Nashik division with 62.6% indigenous content.\n\nHAL's Bengaluru complex is best known for the indigenous Tejas fighter and helicopters, its Kanpur division for transport aircraft such as the Dornier 228, and Lucknow for aircraft accessories, so none of them is the Su-30 MKI line.\n\n*Made from item 1 of UPSC 2026 GS Q68.*",
+  "facts": [
+   {
+    "claim": "MoD signed a contract with HAL on 12 December 2024 for 12 Su-30MKI aircraft, to be manufactured by HAL Nasik division, with 62.6% indigenous content.",
+    "basis": "PIB, Ministry of Defence, 'Ministry of Defence signs contract with HAL for procurement of 12 Su-30MKI aircraft' (12 Dec 2024), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083948"
+   },
+   {
+    "claim": "HAL divisions: Nashik (aircraft manufacture incl. Su-30MKI), Kanpur (Transport Aircraft Division, Dornier 228), Lucknow (Accessories), Bengaluru complex.",
+    "basis": "HAL, https://hal-india.co.in/"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-068-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-068",
+  "item": "2",
+  "itemText": "T-90 MK-III Tanks",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-code",
+  "stem": "With reference to the T-90 tanks of the Indian Army, consider the following statements:\n\n1. The T-90 is a tank of Russian origin, known as 'Bhishma' in Indian service.\n\n2. In India it is built at the Heavy Vehicles Factory, Avadi, which also builds the Arjun tank.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "India's tank fleet combines a Russian design built under licence with an indigenous one, both made in the same factory near Chennai.\n\n- **1 is correct.** India signed the contract for the T-90 with Russia in 2001; in the Indian Army the tank is called **Bhishma**.\n- **2 is correct.** The **Heavy Vehicles Factory, Avadi** (now under the defence PSU Armoured Vehicles Nigam Limited) builds the T-90 under licence from Russia. The same factory builds the **Arjun**, designed by DRDO's Combat Vehicles Research and Development Establishment (CVRDE); in 2021 the factory received an order for 118 Arjun Mk-1A tanks.\n\nThe Arjun, unlike the T-90, is an Indian design.\n\n*Made from item 2 of UPSC 2026 GS Q68.*",
+  "facts": [
+   {
+    "claim": "India signed a contract with Russia in 2001 for licence production of T-90 tanks; the tanks are produced at the Heavy Vehicles Factory (HVF), Avadi.",
+    "basis": "PIB, Ministry of Defence, 'Procurement of T-90 main battle tanks' (Lok Sabha reply, 30 Nov 2006), https://www.pib.gov.in/newsite/erelcontent.aspx?relid=22583"
+   },
+   {
+    "claim": "The T-90S is called Bhishma in India and is produced in India under licence; Bhishma T-90 tanks are manufactured by HVF/AVNL, Avadi.",
+    "basis": "PIB backgrounder 'India-Russia Relations at a Glance' (December 2025): 'Licensed production of the T-90S Bhishma main battle tanks in India', https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025124716801.pdf; Department of Defence Production, 'Bhishma T90 Tank', https://www.ddpmod.gov.in/en/resources/products/bhishma-t90-tank"
+   },
+   {
+    "claim": "MBT Arjun Mk-1A was designed and developed by the Combat Vehicles Research and Development Establishment (CVRDE) along with other DRDO laboratories.",
+    "basis": "PIB, MoD, 'MoD places supply order for 118 Main Battle Tanks Arjun Mk-1A' (23 Sep 2021), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+   },
+   {
+    "claim": "MoD placed a supply order for 118 Arjun Mk-1A on HVF Avadi on 23 September 2021.",
+    "basis": "PIB, MoD, 'MoD places supply order for 118 Main Battle Tanks Arjun Mk-1A' (23 Sep 2021), https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-068-3-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-068",
+  "item": "3",
+  "itemText": "Akula Class Submarine",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-code",
+  "stem": "With reference to submarines of the Indian Navy, consider the following statements:\n\n1. India has operated a Russian Akula-class nuclear-powered submarine on lease, as INS Chakra.\n\n2. INS Arihant is a nuclear-powered attack submarine meant mainly to hunt enemy ships and submarines.\n\n3. The Kalvari-class submarines, built at Mazagon Dock, Mumbai, under Project-75, are of a Russian design.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "3 only",
+   "b": "1 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "explanation": "India builds some submarines at home and has leased others; the type of submarine decides its role.\n\n- **1 is correct.** The Akula-class attack submarine Nerpa was commissioned as **INS Chakra** at Visakhapatnam in April 2012, on lease from Russia. India did not build Akula-class boats.\n- **2 is not correct.** INS Arihant, India's first indigenously built nuclear-powered submarine, is a **ballistic missile submarine (SSBN)**, built to carry nuclear-armed missiles. Its first deterrence patrol, in 2018, completed India's nuclear triad.\n- **3 is not correct.** The six Kalvari-class boats are diesel-electric submarines of the **French Scorpène** design, built by Mazagon Dock in collaboration with Naval Group, France.\n\n*Made from item 3 of UPSC 2026 GS Q68.*",
+  "facts": [
+   {
+    "claim": "INS Chakra, the Russian-built Akula II-class nuclear-powered submarine (K-152 Nerpa) taken on a ten-year lease from Russia, was commissioned at Visakhapatnam on 4 April 2012.",
+    "basis": "PIB, MoD, 'Antony Commissions Nuclear Submarine INS Chakra into Indian Navy' (4 Apr 2012), https://www.pib.gov.in/newsite/erelcontent.aspx?relid=82089; BBC News, 4 April 2012 ('The 8,140-tonne Akula II-class submarine, built by the Russians as the K-152 Nerpa'), https://www.bbc.com/news/world-asia-india-17606829"
+   },
+   {
+    "claim": "INS Arihant, India's SSBN, completed its first deterrence patrol in November 2018, completing the nuclear triad.",
+    "basis": "PMO, 'PM felicitates crew of INS Arihant on completion of Nuclear Triad' (5 Nov 2018), https://www.pmindia.gov.in/en/news_updates/pm-felicitates-crew-of-ins-arihant-on-completion-of-nuclear-triad/"
+   },
+   {
+    "claim": "Kalvari-class (Project-75) boats are Scorpene-class submarines (a French design, not Russian), built in India by Mazagon Dock Shipbuilders Limited, Mumbai, in collaboration with Naval Group, France.",
+    "basis": "PIB, Ministry of Defence, 'INS Karanj - third Kalvari class Submarine commissioned' (10 March 2021), https://pib.gov.in/PressReleasePage.aspx?PRID=1703732"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2026-gs-079-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-079",
+  "item": "1",
+  "itemText": "It is the third chip fabricated under the DIR-V Programme with an overall aim to enable the creation of microprocessors for India.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "direct",
+  "stem": "RISC-V, on which chips made under India's Digital India RISC-V (DIR-V) programme are based, is",
+  "options": {
+   "a": "an open instruction set architecture that can be used without licence fees",
+   "b": "a proprietary processor architecture licensed by a single foreign company",
+   "c": "a semiconductor fabrication plant set up at Mohali in Punjab",
+   "d": "a programming language for writing artificial intelligence software"
+  },
+  "answer": "a",
+  "explanation": "An **instruction set architecture** is the basic set of commands a processor understands; chip designers build processors that carry out those commands. **RISC-V** (a \"reduced instruction set computer\" design) is an **open** standard that anyone may use with no licence costs, unlike proprietary architectures such as x86 or ARM. That makes it suited to building indigenous chips, which is why DIR-V uses it for THEJAS32, THEJAS64 and DHRUV64.\n\n- **(b)** describes ARM-type licensing, the opposite of RISC-V.\n- **(c)** is tempting because THEJAS64 was made at the Semiconductor Laboratory (SCL), Mohali, but that is a fab, not RISC-V.\n- **(d)** RISC-V is a hardware standard, not a language.\n\n*Made from statement 1 of UPSC 2026 GS Q79.*",
+  "facts": [
+   {
+    "claim": "RISC-V is an open architecture providing a set of instructions for chip design with no licence costs; DIR-V develops a portfolio of RISC-V-based microprocessors.",
+    "basis": "PIB backgrounder 'DHRUV64: India's First 1.0 GHz, 64-bit dual-core Microprocessor' (15 Dec 2025), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251215731801.pdf"
+   },
+   {
+    "claim": "THEJAS64, the second DIR-V chip, was manufactured at Semiconductor Lab (SCL) Mohali.",
+    "basis": "PIB backgrounder 'DHRUV64: India's First 1.0 GHz, 64-bit dual-core Microprocessor' (15 Dec 2025), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251215731801.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-079-2-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-079",
+  "item": "2",
+  "itemText": "It is India’s first homegrown 1.0 GHz, 64-bit dual-core microprocessor.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statements-code",
+  "stem": "With reference to India's indigenous microprocessors, consider the following statements:\n\n1. THEJAS32, the first chip under the Digital India RISC-V (DIR-V) programme, was fabricated at the Semiconductor Laboratory (SCL), Mohali.\n\n2. DHRUV64 was developed by the Centre for Development of Advanced Computing (C-DAC) under the Microprocessor Development Programme.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "DHRUV64, launched on 15 December 2025, is the third chip fabricated under the Digital India RISC-V programme of the Ministry of Electronics and IT.\n\n- **1 is not correct.** THEJAS32 was fabricated abroad, at the **Silterra** facility in **Malaysia**. It was the second chip, THEJAS64, that was manufactured at the Semiconductor Laboratory, Mohali.\n- **2 is correct.** C-DAC developed DHRUV64 under the Microprocessor Development Programme.\n\nIts successors, DHANUSH64 and DHANUSH64+ system-on-chip variants, are under development. Earlier Indian processors include SHAKTI (IIT Madras, 2018) and AJIT (IIT Bombay, 2018), and the VIKRAM processor for space use (ISRO–SCL, 2025).\n\n*Made from statement 2 of UPSC 2026 GS Q79.*",
+  "facts": [
+   {
+    "claim": "DHRUV64 developed by C-DAC under the Microprocessor Development Programme, launched 15 December 2025; third chip fabricated under DIR-V; THEJAS32 fabricated at Silterra, Malaysia; THEJAS64 manufactured at SCL Mohali; DHANUSH64/DHANUSH64+ under development; SHAKTI (2018, IIT Madras), AJIT (2018, IIT Bombay), VIKRAM (2025, ISRO-SCL).",
+    "basis": "PIB backgrounder 'DHRUV64: India's First 1.0 GHz, 64-bit dual-core Microprocessor' (15 Dec 2025), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251215731801.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-080-1-2",
+  "year": 2026,
+  "sourceQid": "2026-gs-080",
+  "item": "1",
+  "itemText": "The new standard is known as IS 19445 : 2025.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "statements-how-many",
+  "stem": "With reference to IS 19445 : 2025, the Indian Standard on bomb disposal systems released in December 2025, consider the following statements:\n\n1. It covers the testing of bomb blankets, bomb baskets and bomb inhibitors.\n\n2. The Bureau of Indian Standards, which issued it, functions under the Ministry of Home Affairs.\n\n3. Its adoption is compulsory for all manufacturers of such equipment.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "IS 19445:2025, *Bomb Disposal Systems — Performance Evaluation and Requirements*, lays down how such equipment is to be tested against blast and splinters.\n\n- **1 is correct.** It covers bomb blankets, bomb baskets and bomb inhibitors.\n- **2 is not correct.** BIS, the national standards body under the Bureau of Indian Standards Act, 2016, comes under the **Ministry of Consumer Affairs, Food and Public Distribution**. The Ministry of Home Affairs, with DRDO's Terminal Ballistics Research Laboratory, only asked for the standard to be framed.\n- **3 is not correct.** It is meant for **voluntary** adoption by procurement agencies, manufacturers and testing bodies. Indian Standards are voluntary unless the government makes one compulsory, for instance through a Quality Control Order.\n\n*Made from statement 1 of UPSC 2026 GS Q80.*",
+  "facts": [
+   {
+    "claim": "IS 19445:2025, 'Bomb Disposal Systems - Performance Evaluation and Requirements', was released by the Union Minister for Consumer Affairs, Food & Public Distribution on the occasion of National Consumer Day 2025 (release dated 28 December 2025). It covers bomb disposal systems such as bomb blankets, bomb baskets and bomb inhibitors, evaluated for blast loads and splinter effects. Its formulation was initiated at the request of the Ministry of Home Affairs and TBRL, DRDO. It is intended for voluntary adoption by procurement agencies, manufacturers and testing bodies.",
+    "basis": "PIB, Ministry of Consumer Affairs, Food & Public Distribution, 'Pralhad Joshi ... releases Indian Standard on Bomb Disposal Systems on National Consumer Day 2025' (28 Dec 2025), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209191; BIS, Standards of the Month, https://www.bis.gov.in/wp-content/uploads/2026/03/SOM_Feb_1_2026.pdf"
+   },
+   {
+    "claim": "BIS is the National Standards Body of India under the BIS Act 2016, under the Department of Consumer Affairs, Ministry of Consumer Affairs, Food and Public Distribution (not the Ministry of Home Affairs).",
+    "basis": "BIS, https://www.bis.gov.in/"
+   },
+   {
+    "claim": "Indian Standards are voluntary unless the Central Government directs compulsory use of the Standard Mark for notified goods (done through Quality Control Orders).",
+    "basis": "Bureau of Indian Standards Act, 2016, section 16"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-080-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-080",
+  "item": "3",
+  "itemText": "It was developed by TBRL, DRDO in collaboration with the 30th Central Scientific Research Institute, Russia.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | DRDO laboratory | Main area of work |\n|---|---|---|\n| 1. | Terminal Ballistics Research Laboratory (TBRL) | Explosives and the effects of weapons on targets |\n| 2. | Defence Research and Development Laboratory (DRDL) | Missiles |\n| 3. | Combat Vehicles Research and Development Establishment (CVRDE) | Tanks and armoured vehicles |\n| 4. | Gas Turbine Research Establishment (GTRE) | Sonar systems for submarines |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "DRDO works through specialised laboratories, each with its own area of work.\n\n- **1 is correctly matched.** TBRL, Chandigarh, studies terminal ballistics (what happens when a weapon hits its target) and develops high explosives.\n- **2 is correctly matched.** DRDL, Hyderabad, is DRDO's main missile laboratory.\n- **3 is correctly matched.** CVRDE, Avadi (Chennai), designs armoured fighting vehicles, including the Arjun tank.\n- **4 is not correctly matched.** GTRE, Bengaluru, develops aero gas-turbine engines such as the **Kaveri**. Naval sonars come from the **Naval Physical and Oceanographic Laboratory (NPOL), Kochi**.\n\n*Made from statement 3 of UPSC 2026 GS Q80.*",
+  "facts": [
+   {
+    "claim": "TBRL, Chandigarh, works on high explosive compositions and on blast, lethality and fragmentation of warheads and shells (terminal ballistics).",
+    "basis": "ISTI Portal (Office of PSA), TBRL, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/terminal-ballistics-research-laboratory-tbrl"
+   },
+   {
+    "claim": "CVRDE, Chennai (Avadi), develops armoured fighting vehicles, including MBT Arjun.",
+    "basis": "ISTI Portal, CVRDE, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/combat-vehicles-research-development-establishment-cvrde; PIB, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757320"
+   },
+   {
+    "claim": "GTRE, Bengaluru, designs and develops gas-turbine engines for military use (Kaveri); NPOL, Kochi, develops SONAR systems.",
+    "basis": "ISTI Portal, GTRE, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/gas-turbine-research-establishment-gtre; ISTI Portal, NPOL, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/naval-physical-oceanographic-laboratory-npol"
+   },
+   {
+    "claim": "DRDL, Hyderabad, designs and develops missile systems.",
+    "basis": "ISTI Portal, DRDL, https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo-govt-india/defence-research-development-laboratory-drdl"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-086-1-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-086",
+  "item": "1",
+  "itemText": "Records stored in the database may be made visible to relevant stakeholders without risk of alteration.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "direct",
+  "stem": "In a blockchain, each new block is linked to the block before it by",
+  "options": {
+   "a": "a serial number issued by a central server",
+   "b": "storing a copy of every user's password",
+   "c": "keeping all the blocks on a single hard disk",
+   "d": "including the cryptographic hash of the previous block"
+  },
+  "answer": "d",
+  "explanation": "A **hash** is a short digital fingerprint calculated from data; changing even one character of the data gives a completely different hash. Each block stores the hash of the block before it, forming a chain. If someone alters an old record, that block's hash changes and no longer matches the one stored in the next block, so tampering is immediately visible. This is how records can be shared with stakeholders without risk of undetected alteration.\n\n- **(a)** and **(c)** Blockchains have no central server or single disk; copies are spread across many nodes.\n- **(b)** Users keep private keys to sign transactions; passwords are not stored in blocks.\n\n*Made from statement 1 of UPSC 2026 GS Q86.*",
+  "facts": [
+   {
+    "claim": "Each block header contains the hash of the previous block, chaining blocks; changing a block changes its hash and breaks the chain, making tampering evident; ledgers are distributed across nodes; users sign transactions with private keys.",
+    "basis": "NIST IR 8202, Blockchain Technology Overview (2018), https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": true,
+  "id": "op-2026-gs-086-2-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-086",
+  "item": "2",
+  "itemText": "Copies of the entire database are stored on multiple computers on a network, syncing within seconds.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statements-code",
+  "stem": "With reference to consensus mechanisms used in blockchains, consider the following statements:\n\n1. In proof of work, participants compete to solve a hard computational puzzle to add the next block.\n\n2. Proof of stake uses more electricity than proof of work.\n\n3. Bitcoin uses proof of stake.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Because every node keeps its own copy of the ledger, the network needs a **consensus mechanism** to agree which new block all copies will add.\n\n- **1 is correct.** In proof of work, \"miners\" repeatedly compute hashes until one finds a value meeting a difficulty target; the winner adds the block and earns a reward.\n- **2 is not correct.** Proof of stake chooses validators according to the coins they lock up (\"stake\"), with no puzzle race, so it uses far **less** energy. Ethereum's switch to it in September 2022 cut its energy use by about 99.95 per cent.\n- **3 is not correct.** Bitcoin uses **proof of work**.\n\n*Made from statement 2 of UPSC 2026 GS Q86.*",
+  "facts": [
+   {
+    "claim": "Proof of work requires publishing nodes to solve a computationally intensive puzzle; proof of stake selects publishers based on stake; Bitcoin uses proof of work.",
+    "basis": "NIST IR 8202, Blockchain Technology Overview (2018), https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+   },
+   {
+    "claim": "Ethereum moved from proof of work to proof of stake in 'The Merge' (15 September 2022), reducing its energy consumption by about 99.95%.",
+    "basis": "ethereum.org, The Merge, https://ethereum.org/en/roadmap/merge/"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2026-gs-086-3-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-086",
+  "item": "3",
+  "itemText": "Consortium blockchain is a blend of public and private blockchains allowing selective data access.",
+  "role": "false-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "statements-code",
+  "stem": "With reference to types of blockchain networks, consider the following statements:\n\n1. A consortium blockchain is governed by a group of organisations rather than by a single organisation.\n\n2. A public blockchain such as Bitcoin can be joined by anyone without anybody's permission.\n\n3. A private blockchain lets anyone join and validate transactions without permission.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Blockchains differ mainly in **who may join** and **who controls** the network.\n\n- **1 is correct.** A consortium (federated) blockchain is shared and run by a fixed group of organisations, such as several banks, which together decide who may take part.\n- **2 is correct.** Public, \"permissionless\" chains like Bitcoin and Ethereum are open: anyone can read, transact and take part in validation.\n- **3 is not correct.** A private blockchain is **permissioned** and usually controlled by a single organisation, which decides who can join and validate.\n\nA blend of public and private features is usually called a **hybrid** blockchain, a type separate from a consortium chain.\n\n*Made from statement 3 of UPSC 2026 GS Q86.*",
+  "facts": [
+   {
+    "claim": "Permissionless (public) blockchains allow anyone to publish blocks without permission; permissioned blockchains restrict publishing to authorised users, controlled by an organisation or a group (consortium).",
+    "basis": "NIST IR 8202, Blockchain Technology Overview (2018), https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+   },
+   {
+    "claim": "Consortium blockchains are shared among a predefined group of organisations; private blockchains operate under control of a single entity.",
+    "basis": "TechTarget, 'What are the 4 different types of blockchain technology?', https://www.techtarget.com/it-strategy/feature/What-are-the-4-different-types-of-blockchain-technology; IBM, 'What is blockchain?', https://www.ibm.com/think/topics/blockchain"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2026-gs-086-4-1",
+  "year": 2026,
+  "sourceQid": "2026-gs-086",
+  "item": "4",
+  "itemText": "Mathematical algorithms make it impossible to change or delete any data once recorded and accepted.",
+  "role": "true-statement",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "format": "direct",
+  "stem": "A '51% attack' on a proof-of-work blockchain refers to",
+  "options": {
+   "a": "hackers stealing the private keys of most of its users",
+   "b": "a party controlling most of the mining power and rewriting recent blocks",
+   "c": "a government seizing most of a cryptocurrency's total supply",
+   "d": "a software bug that deletes most copies of the ledger"
+  },
+  "answer": "b",
+  "explanation": "Accepted blockchain records are, in practice, extremely hard to change. In proof of work, the network accepts the chain with the most accumulated work. A party that controls **more than half of the network's mining (hashing) power** can build a competing chain faster than everyone else, rewrite recent blocks, and spend the same coins twice (\"double-spending\"). On large networks like Bitcoin this is so costly that accepted records are treated as practically immutable; smaller networks are more exposed.\n\n- **(a)** is key theft, a separate security problem.\n- **(c)** concerns ownership of coins, not control of consensus.\n- **(d)** Data spread across many nodes is not lost when some copies fail.\n\n*Made from statement 4 of UPSC 2026 GS Q86.*",
+  "facts": [
+   {
+    "claim": "In proof-of-work blockchains, a user or group controlling a majority of computing power (a '51% attack') could out-pace the network and alter recent blocks / double-spend; immutability is therefore probabilistic (tamper-evident and tamper-resistant), not absolute.",
+    "basis": "NIST IR 8202, Blockchain Technology Overview (2018), https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+   },
+   {
+    "claim": "A 51% attack lets an attacker reorganise the chain and double-spend; it is costly on large networks.",
+    "basis": "ethereum.org, Proof-of-work (security section), https://ethereum.org/en/developers/docs/consensus-mechanisms/pow/"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ }
+]

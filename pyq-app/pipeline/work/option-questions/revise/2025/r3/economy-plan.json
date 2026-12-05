@@ -1,0 +1,2392 @@
+[
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-001-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-001",
+  "item": "I",
+  "itemText": "Bonds (treated as Alternative Investment Funds)",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen market interest rates rise, the market prices of existing fixed-coupon bonds generally fall.\n\n**Statement II:**  \nThe coupon rate of a fixed-coupon bond is revised upward by its issuer whenever market interest rates rise.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "explanation": "A bond is a debt instrument that pays a coupon fixed at the time of issue; it is not a pooled fund, which is why it is not an Alternative Investment Fund. Its price moves in the opposite direction to interest rates.\n\n- **Statement I is correct.** When new bonds offer higher rates, buyers will pay less for an old bond with a lower coupon, so its price falls until its yield matches the market.\n- **Statement II is not correct.** The coupon of a fixed-coupon bond does not change during its life; it is the price that adjusts. Only floating-rate bonds have coupons that are reset with a benchmark rate.\n\nHence (c).\n\n*Made from item I (Bonds) of UPSC 2025 GS Q1.*",
+  "facts": [
+   {
+    "claim": "If market interest rates rise, the price of a bond falls, and the reverse; yield and price are inversely related.",
+    "basis": "RBI, Government Securities Market in India: A Primer (FAQ), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "A fixed-coupon bond pays the coupon fixed at issue for its whole life; floating-rate bonds have a variable coupon reset at intervals.",
+    "basis": "RBI, Government Securities Market in India: A Primer (FAQ), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-001-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-001",
+  "item": "II",
+  "itemText": "Hedge Funds (treated as Alternative Investment Funds)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "pairs-how-many",
+  "stem": "With reference to Alternative Investment Funds (AIFs) regulated by SEBI, consider the following pairs:\n\n|  | Kind of fund | Category of AIF |\n|---|---|---|\n| 1. | Hedge funds | Category II |\n| 2. | Private equity funds | Category III |\n| 3. | Angel funds | Category I |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "SEBI's AIF Regulations, 2012 sort privately pooled funds into three categories.\n\n- **Pair 1 is not correctly matched.** Hedge funds, which use diverse or complex trading strategies and may use leverage, including through derivatives, are **Category III** AIFs.\n- **Pair 2 is not correctly matched.** Private equity funds and debt funds are **Category II** AIFs, the category for funds that are in neither Category I nor Category III.\n- **Pair 3 is correctly matched.** Angel funds are a sub-category of venture capital funds, which belong to Category I along with SME, social and infrastructure funds.\n\nSo only one pair is correctly matched.\n\n*Made from item II (Hedge Funds) of UPSC 2025 GS Q1.*",
+  "facts": [
+   {
+    "claim": "Category I AIFs include venture capital, SME, social venture and infrastructure funds; Category II includes private equity and debt funds; Category III includes hedge funds that use diverse or complex trading strategies and may use leverage, including through derivatives.",
+    "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+   },
+   {
+    "claim": "Angel funds are registered as a sub-category of venture capital funds under Category I ('Category I AIF - VCF - Angel Fund').",
+    "basis": "SEBI FAQs for registration as an AIF (January 2025), fee table, https://www.sebi.gov.in/sebi_data/faqfiles/jan-2025/1737459880769.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-001-III-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-001",
+  "item": "III",
+  "itemText": "Stocks (treated as Alternative Investment Funds)",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statements-code",
+  "stem": "With reference to the equity shares (stocks) of a company listed in India, consider the following statements:\n\n1. In a stock split, the face value of each share is reduced and the number of shares rises in the same proportion.\n\n2. In a bonus issue, existing shareholders pay the company the issue price for the additional shares they receive.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "Stocks are a conventional investment and not an Alternative Investment Fund. A stock split and a bonus issue both raise the number of shares without bringing new money into the company.\n\n- **1 is correct.** In a split (sub-division), one share of, say, ₹10 face value becomes two shares of ₹5 each. The share capital stays the same.\n- **2 is incorrect.** Bonus shares are fully paid-up shares issued free to existing shareholders by capitalising the company's free reserves or securities premium. Shareholders pay nothing. It is in a **rights issue** that existing shareholders pay for additional shares.\n\nHence 1 only.\n\n*Made from item III (Stocks) of UPSC 2025 GS Q1.*",
+  "facts": [
+   {
+    "claim": "A company may sub-divide its shares into shares of a smaller amount than that fixed by its memorandum.",
+    "basis": "Companies Act, 2013, Section 61(1)(d)"
+   },
+   {
+    "claim": "A company may issue fully paid-up bonus shares to its members out of its free reserves, securities premium account or capital redemption reserve account.",
+    "basis": "Companies Act, 2013, Section 63"
+   },
+   {
+    "claim": "In a rights issue, new shares are offered to existing equity shareholders in proportion to their holding, for subscription.",
+    "basis": "Companies Act, 2013, Section 62(1)(a)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-001-IV-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-001",
+  "item": "IV",
+  "itemText": "Venture Capital (treated as Alternative Investment Funds)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "direct",
+  "stem": "Under the SEBI (Alternative Investment Funds) Regulations, 2012, venture capital funds are placed in Category I. Which one of the following is also a Category I Alternative Investment Fund?",
+  "options": {
+   "a": "Hedge funds",
+   "b": "Private equity funds",
+   "c": "Debt funds",
+   "d": "Infrastructure funds"
+  },
+  "answer": "d",
+  "explanation": "Category I AIFs are funds that invest in areas the Government and regulators see as socially or economically desirable, with positive spillover effects on the economy. They include venture capital funds (including angel funds), SME funds, social funds and **infrastructure funds**.\n\n- Private equity funds and debt funds are **Category II** AIFs, the residual category that gets no specific incentives.\n- Hedge funds are **Category III** AIFs, which use complex trading strategies and may use leverage.\n\nCategory I and II funds are closed-ended with a minimum tenure of three years; Category III funds may be open-ended or closed-ended.\n\n*Made from item IV (Venture Capital) of UPSC 2025 GS Q1.*",
+  "facts": [
+   {
+    "claim": "Category I AIFs include venture capital funds, SME funds, social venture funds and infrastructure funds; Category II includes private equity and debt funds; Category III includes hedge funds.",
+    "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+   },
+   {
+    "claim": "Category I and II AIFs are closed-ended with a minimum tenure of 3 years; Category III AIFs may be open-ended or closed-ended.",
+    "basis": "SEBI press release on the SEBI (Alternative Investment Funds) Regulations, 2012, https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": true,
+  "id": "op-2025-gs-002-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-002",
+  "item": "1",
+  "itemText": "Buying and selling Government bonds",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "statements-code",
+  "stem": "With reference to the Reserve Bank of India's dealings in Government securities, consider the following statements:\n\n1. When the Reserve Bank of India buys Government securities in the open market, liquidity in the banking system increases.\n\n2. The Reserve Bank of India manages the public debt of the Central Government and issues new loans on its behalf.\n\n3. Under the Fiscal Responsibility and Budget Management Act, 2003, the Reserve Bank of India does not subscribe to primary issues of Central Government securities, except in specified exceptional circumstances.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The RBI deals in Government securities as monetary authority and as the Government's debt manager, and earns interest on the securities it holds.\n\n- **1 is correct.** In an open market purchase the RBI pays banks for the securities, which adds rupee liquidity; a sale drains it.\n- **2 is correct.** Under the RBI Act, 1934 the RBI manages the public debt of the Union and issues its new loans.\n- **3 is correct.** Since 1 April 2006 the RBI has not subscribed to primary issues of Central Government securities. Since a 2018 amendment, the FRBM Act allows it to do so only on the exceptional grounds listed in Section 4(2), such as national security or national calamity. It can still buy and sell them in the secondary market.\n\nHence all three.\n\n*Made from item I of UPSC 2025 GS Q2.*",
+  "facts": [
+   {
+    "claim": "Open market operations are sale or purchase of G-Secs by the RBI to adjust rupee liquidity; purchases release liquidity and sales absorb it.",
+    "basis": "RBI, Government Securities Market in India: A Primer (FAQ), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "The RBI manages the public debt of the Union and issues its new loans.",
+    "basis": "Reserve Bank of India Act, 1934, Section 21(2)"
+   },
+   {
+    "claim": "Section 5(1): the Central Government shall not borrow from the Reserve Bank; the original Section 5(3) let the RBI subscribe to primary issues only in 2003-04 to 2005-06; Section 5(3) as substituted by the Finance Act, 2018 (s.214) lets the RBI subscribe to primary issues only on the grounds specified in Section 4(2); Section 5(4) lets it buy and sell Central Government securities in the secondary market.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003, Section 5, as amended by the Finance Act, 2018, Section 214 (enacted text checked November 2026 via the RBI Legal News and Views reproduction and the Finance Act 2018 text); RBI reports: RBI prohibited from primary issuance from 1 April 2006"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-002-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-002",
+  "item": "2",
+  "itemText": "Buying and selling foreign currency",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the Reserve Bank of India sells US dollars from its foreign exchange reserves in the market, rupee liquidity in the banking system rises, other things remaining the same.\n\n**Statement II:**  \nThe Reserve Bank of India sells foreign currency in the market to curb excessive volatility or a sharp fall in the value of the rupee.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "explanation": "The RBI's purchases and sales of foreign currency change both its reserves and the amount of rupees in the system.\n\n- **Statement I is not correct.** Banks that buy dollars from the RBI pay for them in rupees, so rupees leave the banking system and liquidity **falls**. The opposite happens when the RBI buys dollars: rupees are released.\n- **Statement II is correct.** India follows a managed float. The RBI does not target a level of the exchange rate but sells dollars to contain excessive volatility or disorderly depreciation, and buys them when inflows are large.\n\nHence (d). India's foreign exchange reserves fall when the RBI sells dollars and rise when it buys them.\n\n*Made from item II of UPSC 2025 GS Q2.*",
+  "facts": [
+   {
+    "claim": "Under managed floating, central banks intervene to buy and sell foreign currencies in an attempt to moderate exchange rate movements.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 6 (Open Economy Macroeconomics)"
+   },
+   {
+    "claim": "A sale of foreign exchange by the central bank withdraws domestic currency from the system, and a purchase releases it; the central bank may sterilise the effect through open market operations.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 3 (Money and Banking)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-002-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-002",
+  "item": "3",
+  "itemText": "Pension fund management",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "statements-code",
+  "stem": "With reference to the management of pension funds in India, consider the following statements:\n\n1. The Reserve Bank of India manages the pension funds of National Pension System subscribers and earns fee income from it.\n\n2. The National Pension System is regulated by the Pension Fund Regulatory and Development Authority, a statutory body.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Managing pension money is not a function of the RBI, and so it is not a source of the RBI's income.\n\n- **1 is incorrect.** The contributions of National Pension System (NPS) subscribers are invested by pension funds registered with the PFRDA, and the assets are held by the NPS Trust for the benefit of subscribers. The RBI plays no part in this.\n- **2 is correct.** The Pension Fund Regulatory and Development Authority (PFRDA) began as an interim body in 2003 and became a statutory regulator under the PFRDA Act, 2013. It regulates the NPS and also administers the Atal Pension Yojana.\n\nHence 2 only.\n\n*Made from item III of UPSC 2025 GS Q2.*",
+  "facts": [
+   {
+    "claim": "PFRDA regulates the NPS ecosystem; an interim PFRDA was set up by a Government resolution on 23 August 2003.",
+    "basis": "NPS Trust, Functions of PFRDA, https://npstrust.org.in/index.php/functions-of-pfrda"
+   },
+   {
+    "claim": "PFRDA is a statutory authority under the PFRDA Act, 2013; pension funds, the NPS Trust and other intermediaries are registered with it.",
+    "basis": "PFRDA, https://pfrda.org.in/about-us/authority/about-authority; Pension Fund Regulatory and Development Authority Act, 2013"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-002-5-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-002",
+  "item": "5",
+  "itemText": "Printing and distributing currency notes",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "pairs-how-many",
+  "stem": "With reference to the currency of India, consider the following pairs:\n\n|  | Activity | Carried out by |\n|---|---|---|\n| 1. | Printing of bank notes at the Mysuru and Salboni presses | Bharatiya Reserve Bank Note Mudran Private Limited, a subsidiary of the Reserve Bank of India |\n| 2. | Minting of coins | Security Printing and Minting Corporation of India Limited |\n| 3. | Issue of one-rupee notes | Reserve Bank of India |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "Printing and distributing notes is a cost for the RBI, not a source of income. The work is shared between the RBI and the Government.\n\n- **Pair 1 is correctly matched.** BRBNMPL, a wholly owned subsidiary of the RBI, runs the presses at Mysuru and Salboni. The other two note presses, at Nashik and Dewas, belong to SPMCIL.\n- **Pair 2 is correctly matched.** Coins are minted at the four SPMCIL mints (Mumbai, Hyderabad, Kolkata and Noida). SPMCIL is a Government of India corporation.\n- **Pair 3 is not correctly matched.** One-rupee notes are issued by the **Government of India** and are its liability. The RBI has the sole right to issue all other bank notes (Section 22 of the RBI Act).\n\nSo only two.\n\n*Made from item V of UPSC 2025 GS Q2.*",
+  "facts": [
+   {
+    "claim": "Bank notes are printed at four presses: Nashik and Dewas (SPMCIL) and Mysuru and Salboni (BRBNMPL, a wholly owned subsidiary of the RBI). Coins are minted in four SPMCIL mints at Mumbai, Hyderabad, Kolkata and Noida.",
+    "basis": "RBI FAQ on Indian Currency (updated 15 April 2025), https://www.rbi.org.in/scripts/BS_CurrencyFAQView.aspx?Id=136"
+   },
+   {
+    "claim": "One-rupee notes are issued by the Government of India and are a liability of the Government; the RBI has the sole right to issue bank notes under Section 22 of the RBI Act.",
+    "basis": "RBI FAQ on Indian Currency (updated 15 April 2025), https://www.rbi.org.in/scripts/BS_CurrencyFAQView.aspx?Id=136"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-004-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-004",
+  "item": "1",
+  "itemText": "The Reserve Bank of India mandates all the listed companies in India to submit a Business Responsibility and Sustainability Report (BRSR).",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statements-code",
+  "stem": "With reference to the Business Responsibility and Sustainability Report (BRSR) in India, consider the following statements:\n\n1. The requirement to submit it has been laid down by the Securities and Exchange Board of India.\n\n2. Submitting it is mandatory for the top 1,000 listed entities by market capitalisation.\n\n3. It replaced the earlier Business Responsibility Report.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The BRSR is the ESG (environmental, social and governance) disclosure that large listed companies make in their annual reports.\n\n- **1 is correct.** It is a requirement of SEBI under its listing regulations. The RBI has no role in it.\n- **2 is correct.** It applies on a mandatory basis to the top 1,000 listed entities by market capitalisation, from 2022-23, and not to all listed companies. Others may file it voluntarily.\n- **3 is correct.** SEBI had required a Business Responsibility Report (BRR) from the top 100 listed companies in 2012 and later widened it; the BRSR, prescribed in 2021, replaced the BRR.\n\nHence all three.\n\n*Made from statement I of UPSC 2025 GS Q4.*",
+  "facts": [
+   {
+    "claim": "SEBI introduced mandatory Business Responsibility Reporting for the top 100 companies in 2012 and prescribed the BRSR in 2021; the BRSR applies to the top 1,000 listed entities by market capitalisation on a mandatory basis.",
+    "basis": "SEBI, speaking notes of Whole Time Member Shri Amarjeet Singh, 3 July 2025, https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752724472552.pdf"
+   },
+   {
+    "claim": "The BRSR was voluntary for 2021-22 and mandatory from 2022-23; the business responsibility report was discontinued after 2021-22.",
+    "basis": "SEBI circular SEBI/HO/CFD/CMD-2/P/CIR/2021/562 of 10 May 2021 and Regulation 34(2)(f) of the SEBI (LODR) Regulations, 2015 (sebi.gov.in; text seen in search results, circular itself not opened)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-004-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-004",
+  "item": "2",
+  "itemText": "In India, a company submitting a BRSR makes disclosures in the report that are largely non-financial in nature.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nSEBI has specified a sub-set of key indicators of the Business Responsibility and Sustainability Report, called 'BRSR Core', which has to be assessed or assured by an independent third party.\n\n**Statement II:**  \nThe disclosures in the Business Responsibility and Sustainability Report are organised around the nine principles of the National Guidelines on Responsible Business Conduct.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "explanation": "Both statements are true facts about the BRSR, but they are about different things.\n\n- **Statement I is correct.** To make sustainability disclosures credible and to check green-washing, SEBI introduced the BRSR Core in July 2023. It is a select set of critical metrics that need independent third-party verification, phased in from the largest listed entities.\n- **Statement II is correct.** The report asks companies to disclose their performance against the nine principles of the National Guidelines on Responsible Business Conduct (NGRBC) issued by the Ministry of Corporate Affairs, through essential (mandatory) and leadership (voluntary) indicators.\n\nStatement II describes the structure of the report; it does not explain why some indicators need independent assurance. Hence (b).\n\n*Made from statement II of UPSC 2025 GS Q4.*",
+  "facts": [
+   {
+    "claim": "In July 2023 SEBI introduced the BRSR Core, a select set of critical metrics to be assured by an independent third party, with a glide path extending to the top 1,000 listed entities by 2026-27.",
+    "basis": "SEBI, speaking notes of Whole Time Member Shri Amarjeet Singh, 3 July 2025, https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752724472552.pdf"
+   },
+   {
+    "claim": "The BRSR seeks disclosures on performance against the nine principles of the National Guidelines on Responsible Business Conduct, with essential indicators mandatory and leadership indicators voluntary.",
+    "basis": "SEBI circular SEBI/HO/CFD/CMD-2/P/CIR/2021/562 of 10 May 2021 and Regulation 34(2)(f) of the SEBI (LODR) Regulations, 2015 (sebi.gov.in; text seen in search results, circular itself not opened)"
+   },
+   {
+    "claim": "From the SEBI circular of 28 March 2025, listed entities may obtain either an assessment or an assurance of the BRSR Core.",
+    "basis": "SEBI circular SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/42 of 28 March 2025, https://www.sebi.gov.in/legal/circulars/mar-2025/measures-to-facilitate-ease-of-doing-business-with-respect-to-framework-for-assurance-or-assessment-esg-disclosures-for-value-chain-and-introduction-of-voluntary-disclosure-on-green-credits_93102.html (checked November 2026)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-005-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-005",
+  "item": "1",
+  "itemText": "In India, income from allied agricultural activities like poultry farming and wool rearing in rural areas is exempted from any tax.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-code",
+  "stem": "With reference to the taxation of farm-related income in India, consider the following statements:\n\n1. Under the Seventh Schedule to the Constitution, taxes on agricultural income fall in the State List.\n\n2. Income from poultry farming is not 'agricultural income' under the income-tax law and is taxable like other business income.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "The exemption from central income tax is for 'agricultural income', which has a narrow legal meaning.\n\n- **1 is correct.** Entry 46 of the State List is 'Taxes on agricultural income', while Entry 82 of the Union List gives Parliament 'Taxes on income other than agricultural income'. So Parliament cannot tax agricultural income.\n- **2 is correct.** Agricultural income means rent or revenue from land in India used for agricultural purposes, and income from cultivating such land. Poultry farming, dairy farming and wool rearing do not involve cultivating land, so their income is not agricultural income and is taxed as business income, even when earned in a rural area.\n\nHence both.\n\n*Made from Statement I of UPSC 2025 GS Q5.*",
+  "facts": [
+   {
+    "claim": "Taxes on agricultural income are in the State List; taxes on income other than agricultural income are in the Union List.",
+    "basis": "Constitution of India, Seventh Schedule, List II Entry 46 and List I Entry 82"
+   },
+   {
+    "claim": "'Agricultural income' means rent or revenue derived from land in India used for agricultural purposes, and income derived from such land by agriculture, by processing the produce to make it fit for market, or by selling such produce; plus income from certain farm buildings and from saplings or seedlings grown in a nursery.",
+    "basis": "Income-tax Act, 2025 (Act 30 of 2025, in force 1 April 2026), Gazette of India, 21 August 2025, https://egazette.gov.in/WriteReadData/2025/265620.pdf, Section 2(5) (checked November 2026); same scheme as Income-tax Act, 1961, Section 2(1A)"
+   },
+   {
+    "claim": "Poultry farming is not agriculture, because agriculture requires basic operations on the land; so its income is not agricultural income and is taxable as business income.",
+    "basis": "Supreme Court, CIT v. Raja Benoy Kumar Sahas Roy (1957) on the meaning of 'agriculture'; definition unchanged in substance in Section 2(5) of the Income-tax Act, 2025"
+   }
+  ],
+  "asOf": null,
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-005-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-005",
+  "item": "2",
+  "itemText": "In India, rural agricultural land is not considered a capital asset under the provisions of the Income-tax Act, 1961.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-code",
+  "stem": "Which of the following are excluded from the definition of 'capital asset' under India's income-tax law?\n\nI. Stock-in-trade held for the purposes of a business\n\nII. Jewellery held for personal use\n\nIII. Agricultural land situated in a rural area\n\nIV. Shares of a listed company held as an investment\n\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "I and III only",
+   "b": "II and III only",
+   "c": "I, II and III",
+   "d": "I, III and IV"
+  },
+  "answer": "a",
+  "explanation": "A capital gain arises only when a 'capital asset' is transferred, so what the term leaves out matters.\n\n- **I is excluded.** Stock-in-trade, consumable stores and raw materials of a business are not capital assets; profit on their sale is business income.\n- **II is not excluded.** Personal effects such as furniture and clothes are left out, but jewellery, drawings, paintings, sculptures and archaeological collections are capital assets even when held for personal use.\n- **III is excluded.** Agricultural land in India outside the specified municipal limits (rural agricultural land) is not a capital asset.\n- **IV is not excluded.** Shares held as an investment are a capital asset.\n\nHence I and III only.\n\n*Made from Statement II of UPSC 2025 GS Q5.*",
+  "facts": [
+   {
+    "claim": "'Capital asset' does not include stock-in-trade, consumable stores or raw materials held for business or profession (other than certain securities held by FIIs and specified investment funds); personal effects, defined to exclude jewellery, archaeological collections, drawings, paintings, sculptures and any work of art; agricultural land in India outside municipalities of 10,000+ population and outside the specified aerial distance (2, 6 or 8 km by population) from them; and gold deposit bonds / gold monetisation deposit certificates.",
+    "basis": "Income-tax Act, 2025 (Act 30 of 2025, in force 1 April 2026), Gazette of India, 21 August 2025, https://egazette.gov.in/WriteReadData/2025/265620.pdf, Section 2(22) (checked November 2026); corresponds to Income-tax Act, 1961, Section 2(14)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-006-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-006",
+  "item": "1",
+  "itemText": "India has joined the Minerals Security Partnership as a member.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to the Minerals Security Partnership (MSP), consider the following statements:\n\n1. It was set up under the United Nations Conference on Trade and Development.\n\n2. The European Union was among its partners.\n\n3. India was one of its founding partners.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "explanation": "The MSP is a grouping of countries, led by the United States, that aims to build secure and diverse supply chains of critical minerals.\n\n- **1 is incorrect.** It is not a United Nations body. It was formed at the initiative of the United States.\n- **2 is correct.** Besides the United States, the partners named by the Ministry of Mines in July 2023 were Australia, Canada, Finland, France, Germany, Italy, Japan, Norway, the Republic of Korea, Sweden, the United Kingdom and the European Union.\n- **3 is incorrect.** India joined later, in June 2023, as the 14th member.\n\nHence 2 only. In February 2026 the United States announced the Forum on Resource Geostrategic Engagement (FORGE) as a successor to the MSP.\n\n*Made from statement I of UPSC 2025 GS Q6.*",
+  "facts": [
+   {
+    "claim": "India became a member of the Minerals Security Partnership formed by the United States; the other members are Australia, Canada, Finland, France, Germany, Italy, Japan, Norway, the Republic of Korea, Sweden, the United Kingdom and the European Union.",
+    "basis": "PIB, Ministry of Mines, 31 July 2023, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1944303"
+   },
+   {
+    "claim": "The MSP is a US-led multilateral partnership; in June 2023 India became its newest partner (14th member).",
+    "basis": "PIB, Ministry of Mines Year End Review 2023, https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1991445&reg=48&lang=2"
+   },
+   {
+    "claim": "On 4 February 2026, at the Critical Minerals Ministerial in Washington, the US announced the Forum on Resource Geostrategic Engagement (FORGE) as a successor to the Minerals Security Partnership.",
+    "basis": "CSIS, 'Critical Minerals Ministerial Introduces New International Cooperation Strategy' (2026), https://www.csis.org/analysis/critical-minerals-ministerial-introduces-new-international-cooperation-strategy; Atlantic Council, https://www.atlanticcouncil.org/dispatches/us-critical-minerals-policy-goes-collaborative-with-forge/ (checked November 2026)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-006-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-006",
+  "item": "2",
+  "itemText": "India is a resource-rich country in all the 30 critical minerals that it has identified.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-how-many",
+  "stem": "India has identified 30 critical minerals, but depends on imports for several of them. In this context, consider the following statements:\n\n1. Khanij Bidesh India Limited (KABIL) has been set up to identify and acquire critical mineral assets abroad.\n\n2. KABIL is a joint venture of three Central Public Sector Enterprises: National Aluminium Company Limited, Hindustan Copper Limited and Mineral Exploration and Consultancy Limited.\n\n3. KABIL's agreement to explore and mine five lithium blocks in Catamarca province is with a state-owned enterprise of Chile.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "India is not rich in all the critical minerals it has listed; it relies mostly on imports for minerals such as lithium and cobalt. One response is to acquire assets overseas.\n\n- **1 is correct.** KABIL was created to identify and acquire overseas mineral assets of critical and strategic nature, such as lithium and cobalt.\n- **2 is correct.** It is a joint venture with equity from NALCO, HCL and MECL, all under the Ministry of Mines.\n- **3 is incorrect.** Catamarca is a province of **Argentina**. KABIL signed an exploration and development agreement with CAMYEN, a state-owned enterprise of Catamarca, for five lithium blocks covering about 15,703 hectares.\n\nSo only two.\n\n*Made from statement II of UPSC 2025 GS Q6.*",
+  "facts": [
+   {
+    "claim": "KABIL is a joint venture with equity from NALCO, HCL and MECL, with the objective of acquiring critical mineral assets abroad; India is mostly dependent on imports for minerals such as lithium and cobalt.",
+    "basis": "PIB, Ministry of Mines, 13 December 2023, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1985839&reg=48&lang=2"
+   },
+   {
+    "claim": "KABIL signed an Exploration and Development Agreement with CAMYEN, a state-owned enterprise of Catamarca province of Argentina, for five lithium blocks; it has acquired 15,703 hectares there.",
+    "basis": "PIB, Ministry of Mines, Parliament Question: Rare Earth Minerals (2025), https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2147282&reg=48&lang=2"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-006-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-006",
+  "item": "3",
+  "itemText": "The Parliament in 2023 has amended the Mines and Minerals (Development and Regulation) Act, 1957 empowering the Central Government to exclusively auction mining lease and composite license for certain critical minerals.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-how-many",
+  "stem": "With reference to the Mines and Minerals (Development and Regulation) Amendment Act, 2023, consider the following statements:\n\n1. It removed six minerals, including lithium-bearing minerals, from the list of atomic minerals.\n\n2. It introduced an exploration licence for deep-seated and critical minerals.\n\n3. Where the Central Government auctions a block of a critical mineral, the auction premium and other statutory payments still go to the State Government concerned.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "The 2023 amendment, in force from 17 August 2023, was aimed at speeding up the exploration and mining of critical minerals.\n\n- **1 is correct.** Six of the twelve atomic minerals were delisted: minerals bearing lithium, titanium, beryllium, niobium, tantalum and zirconium. This opened them to the private sector through auctions.\n- **2 is correct.** A new exploration licence, granted through auction, allows reconnaissance and prospecting for 29 deep-seated and critical minerals listed in a new Seventh Schedule.\n- **3 is correct.** The Centre conducts the auction for the 24 minerals in Part D of the First Schedule, but the State Government grants the lease and receives the revenue.\n\nSo all three.\n\n*Made from statement III of UPSC 2025 GS Q6.*",
+  "facts": [
+   {
+    "claim": "The amendment omitted six minerals (lithium, titanium, beryllium, niobium, tantalum and zirconium bearing minerals) from the list of twelve atomic minerals, empowered the Centre to exclusively auction critical minerals in Part D of the First Schedule with revenue accruing to the State Government, and introduced an exploration licence.",
+    "basis": "PIB, Ministry of Mines, 2 August 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1945102"
+   },
+   {
+    "claim": "The amendment took effect on 17 August 2023; the Centre auctions 24 critical minerals in Part D; the exploration licence covers 29 critical and deep-seated minerals in the Seventh Schedule.",
+    "basis": "PIB, Ministry of Mines, 13 December 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1985837"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-007-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-007",
+  "item": "I",
+  "itemText": "As regards returns from an investment in a company, generally, bondholders are considered to be relatively at lower risk than stockholders.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA company has to pay interest on its bonds and debentures even in a year in which it earns no profit, whereas dividend on its equity shares is paid only out of profits.\n\n**Statement II:**  \nInterest on borrowed funds is a charge against the profits of a company, whereas dividend is an appropriation of its profits.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "This difference in how the two returns are treated is one reason why the return of a bondholder is more certain than that of a stockholder.\n\n- **Statement I is correct.** Interest is a contractual obligation. It has to be paid at the agreed rate whether the company makes a profit or a loss. Dividend can be declared only out of profits (of the current year or accumulated from earlier years), and only if the company decides to declare it.\n- **Statement II is correct.** Interest is an expense deducted before profit is arrived at. Dividend is a distribution out of the profit that remains after all expenses and taxes.\n\nBecause interest is a charge and not a share in profit, it must be paid regardless of profit. Statement II explains Statement I. Hence (a).\n\n*Made from Statement I of UPSC 2025 GS Q7.*",
+  "facts": [
+   {
+    "claim": "Debenture holders get a fixed rate of interest that the company must pay whether or not it earns a profit; equity shareholders get a dividend only out of profits and are the residual owners.",
+    "basis": "NCERT Class 11, Business Studies, chapter on Sources of Business Finance"
+   },
+   {
+    "claim": "Dividend can be declared or paid only out of the profits of the company for the year or of earlier years.",
+    "basis": "Companies Act, 2013, Section 123"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-007-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-007",
+  "item": "II",
+  "itemText": "Bondholders are lenders to a company whereas stockholders are its owners.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "direct",
+  "stem": "Bondholders are lenders to a company, whereas equity shareholders are its owners. Which one of the following is, accordingly, available to an equity shareholder but not to a bondholder?",
+  "options": {
+   "a": "A rate of return that is fixed at the time of issue",
+   "b": "The right to vote on resolutions at general meetings of the company",
+   "c": "Repayment of the amount invested on a fixed maturity date",
+   "d": "Priority over other investors when the company is wound up"
+  },
+  "answer": "b",
+  "explanation": "Equity shareholders own the company and so control it: each share carries the **right to vote** in general meetings, for example on the appointment of directors. Bondholders and debenture holders are creditors. They have no say in management.\n\nThe other three options describe the bondholder, not the shareholder:\n\n- a fixed rate of interest (the coupon) is promised to bondholders, while the dividend on equity varies with profits;\n- the principal of a bond is repaid at maturity, while equity capital is not repaid during the life of the company;\n- in winding up, creditors are paid before shareholders, who get only what is left.\n\n*Made from Statement II of UPSC 2025 GS Q7.*",
+  "facts": [
+   {
+    "claim": "Equity shareholders are the owners of the company and have voting rights; debenture holders are creditors, get fixed interest, are repaid, and do not have voting rights.",
+    "basis": "NCERT Class 11, Business Studies, chapter on Sources of Business Finance"
+   },
+   {
+    "claim": "Every member of a company limited by shares holding equity share capital has a right to vote on every resolution placed before the company.",
+    "basis": "Companies Act, 2013, Section 47"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-007-III-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-007",
+  "item": "III",
+  "itemText": "For repayment purpose, bondholders are prioritized over stockholders by a company.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statements-code",
+  "stem": "Bondholders are paid before shareholders when a company is wound up. With reference to the order of priority laid down in Section 53 of the Insolvency and Bankruptcy Code, 2016 for distributing the proceeds of liquidation, consider the following statements:\n\n1. Workmen's dues for the twenty-four months before liquidation rank equally with the debts owed to secured creditors who have given up their security.\n\n2. Dues owed to the Central and State Governments are paid before the financial debts owed to unsecured creditors.\n\n3. Preference shareholders are paid before equity shareholders.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Section 53 of the Code sets a 'waterfall': each class is paid in full before the next gets anything.\n\nThe order is: insolvency resolution and liquidation costs; then workmen's dues for 24 months **and** secured creditors who have relinquished their security, ranking equally; then dues of other employees for 12 months; then financial debts of unsecured creditors; then Government dues and any unpaid balance of secured creditors; then remaining debts; then preference shareholders; and last, equity shareholders.\n\n- **1 is correct.**\n- **2 is incorrect.** Government dues rank below unsecured financial creditors.\n- **3 is correct.**\n\nHence 1 and 3 only.\n\n*Made from Statement III of UPSC 2025 GS Q7.*",
+  "facts": [
+   {
+    "claim": "Order of distribution of liquidation proceeds: (a) insolvency resolution and liquidation costs; (b) workmen's dues for 24 months and debts of secured creditors who relinquished security, ranking equally; (c) other employees' dues for 12 months; (d) financial debts owed to unsecured creditors; (e) Government dues for two years and unpaid secured debts; (f) remaining debts; (g) preference shareholders; (h) equity shareholders or partners.",
+    "basis": "Insolvency and Bankruptcy Code, 2016, Section 53(1)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-008-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-008",
+  "item": "1",
+  "itemText": "India accounts for a very large portion of all equity option contracts traded globally thus exhibiting a great boom.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statements-how-many",
+  "stem": "With reference to the measures announced by SEBI in October 2024 to strengthen the framework for equity index derivatives, consider the following statements:\n\n1. The minimum contract size of index derivatives was increased.\n\n2. Each stock exchange was allowed to offer weekly-expiry derivatives on only one of its benchmark indices.\n\n3. Individual investors were barred from buying index options.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "The boom in options trading in India came mostly from index options bought and sold by individuals, most of whom lost money. SEBI responded with a circular of 1 October 2024.\n\n- **1 is correct.** The minimum contract size of index derivatives was raised (to ₹15 lakh at the time of introduction), so that small traders take fewer speculative bets.\n- **2 is correct.** Weekly index products were rationalised: an exchange can have weekly expiry on only one benchmark index.\n- **3 is incorrect.** There is no ban on individuals. Instead, the option premium is now collected upfront from buyers, and risk cover on expiry day was increased.\n\nSo only two.\n\n*Made from statement I of UPSC 2025 GS Q8.*",
+  "facts": [
+   {
+    "claim": "By its circular of 1 October 2024 SEBI introduced: rationalisation of weekly index derivatives products, increased tail risk coverage on expiry day, increased contract size for index derivatives, upfront collection of option premium from buyers, removal of calendar spread treatment on expiry day and intraday monitoring of position limits.",
+    "basis": "SEBI, Comparative study of growth in Equity Derivatives Segment (July 2025), https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1751900271726.pdf"
+   },
+   {
+    "claim": "An index derivative contract shall have a value of not less than Rs 15 lakh at the time of its introduction; each exchange may provide derivatives contracts for only one of its benchmark indices with weekly expiry; option premium is to be collected upfront from option buyers.",
+    "basis": "SEBI circular SEBI/HO/MRD/TPD-1/P/CIR/2024/132 of 1 October 2024, https://www.sebi.gov.in/sebi_data/attachdocs/oct-2024/1727786261636.pdf (opened November 2026)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-008-1-2",
+  "year": 2025,
+  "sourceQid": "2025-gs-008",
+  "item": "1",
+  "itemText": "India accounts for a very large portion of all equity option contracts traded globally thus exhibiting a great boom.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "direct",
+  "stem": "India accounts for a very large share of the equity option contracts traded in the world. In such a contract, the maximum loss that the buyer of a call option can suffer is",
+  "options": {
+   "a": "the premium paid for the option",
+   "b": "the strike price of the option",
+   "c": "the price of the underlying share on the day of expiry",
+   "d": "unlimited, since the price of a share can rise without limit"
+  },
+  "answer": "a",
+  "explanation": "An option gives its buyer a right but not an obligation. The buyer of a **call** option has the right to buy the underlying share or index at the strike price, and pays a price for this right, called the premium, to the seller (writer).\n\nIf the market price stays below the strike price, the buyer simply lets the option lapse. The loss is then the premium already paid, and it cannot be more than that.\n\n- The strike price is what the buyer would pay on exercise; it is not a loss.\n- An unlimited loss is the risk of the **seller** of a call option, who must deliver however high the price goes.\n\n*Made from statement I of UPSC 2025 GS Q8.*",
+  "facts": [
+   {
+    "claim": "An option gives the buyer the right, but not the obligation, to buy (call) or sell (put) the underlying at the strike price; the buyer pays a premium to the seller, and the buyer's loss is limited to the premium while the seller's loss can be unlimited.",
+    "basis": "NISM / SEBI investor education material on equity derivatives; standard finance texts"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-008-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-008",
+  "item": "3",
+  "itemText": "There is no regulatory body either to warn the small investors about the risks of options trading or to act on unregistered financial advisors in this regard.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "financial-markets",
+  "format": "statements-code",
+  "stem": "The Securities and Exchange Board of India (SEBI) regulates the securities market, including those who advise investors. In this context, consider the following statements:\n\n1. A person who gives investment advice for a fee has to be registered with SEBI under its Investment Advisers Regulations.\n\n2. A SEBI study found that about nine out of ten individual traders in the equity futures and options segment incurred net losses over the three years from 2021-22 to 2023-24.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "There is a regulator, and it has both warned small investors and acted on unregistered advisers.\n\n- **1 is correct.** Under the SEBI (Investment Advisers) Regulations, 2013, no person can act as an investment adviser without a certificate of registration from SEBI, subject to a few exemptions. SEBI has acted against unregistered advisers and 'finfluencers' on this basis.\n- **2 is correct.** SEBI's study of September 2024 found that 93 per cent of more than one crore individual F&O traders made losses over FY22 to FY24, with aggregate losses of over ₹1.8 lakh crore. An earlier study had found 89 per cent in loss in FY22.\n\nHence both.\n\n*Made from statement III of UPSC 2025 GS Q8.*",
+  "facts": [
+   {
+    "claim": "93% of over 1 crore individual F&O traders incurred losses during FY22 to FY24; aggregate losses exceeded ₹1.8 lakh crore; an earlier SEBI report found 89% lost money in FY22.",
+    "basis": "SEBI press release PR No. 22/2024 of 23 September 2024, https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1727086965496.pdf"
+   },
+   {
+    "claim": "No person shall act as an investment adviser or hold itself out as one unless it has obtained a certificate of registration from SEBI, subject to specified exemptions.",
+    "basis": "SEBI (Investment Advisers) Regulations, 2013, Regulations 3 and 4"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-010-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-010",
+  "item": "1",
+  "itemText": "Capital receipts create a liability or cause a reduction in the assets of the Government.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nRecovery of loans that the Central Government had earlier given to State Governments is treated as a capital receipt in the Union Budget.\n\n**Statement II:**  \nA receipt that reduces the financial assets of the Government is classified as a capital receipt.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "Capital receipts are receipts that either create a liability for the Government or reduce its assets.\n\n- **Statement I is correct.** Recoveries of loans and advances are shown under capital receipts, as a non-debt capital receipt.\n- **Statement II is correct.** This is one half of the definition of a capital receipt; the other half is a receipt that creates a liability, such as borrowing.\n\nA loan given by the Centre to a State is a financial asset of the Centre. When the State repays it, that asset shrinks. The recovery is therefore a capital receipt for exactly the reason in Statement II. Hence (a).\n\nThe interest received on the same loan, by contrast, is a revenue receipt.\n\n*Made from statement I of UPSC 2025 GS Q10.*",
+  "facts": [
+   {
+    "claim": "Capital receipts are receipts that create a liability or reduce the financial assets of the government; recoveries of loans reduce assets and are non-debt creating capital receipts; interest receipts are non-tax revenue.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 5 (Government Budget and the Economy)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "how-many: Only one",
+  "shape": [
+   "how",
+   4,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-010-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-010",
+  "item": "2",
+  "itemText": "Borrowings and disinvestment are capital receipts.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-how-many",
+  "stem": "Borrowings and disinvestment are both capital receipts of the Government. Consider the following capital receipts of the Central Government:\n\n1. Market borrowings through dated Government securities\n\n2. Proceeds of disinvestment in public sector enterprises\n\n3. Recoveries of loans and advances\n\n4. Borrowings against small savings\n\nHow many of the above are non-debt creating capital receipts?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "explanation": "Capital receipts are of two kinds. Debt creating receipts add to what the Government owes. Non-debt creating receipts bring in money by reducing the Government's assets, without any obligation to repay.\n\n- **1 is debt creating.** Dated securities must be repaid with interest.\n- **2 is non-debt creating.** Selling shares in a public sector enterprise reduces an asset.\n- **3 is non-debt creating.** A loan given earlier is an asset, and its recovery reduces that asset.\n- **4 is debt creating.** Money raised against small savings is a liability of the Government.\n\nSo only two. This matters because the fiscal deficit is total expenditure minus revenue receipts and non-debt capital receipts.\n\n*Made from statement II of UPSC 2025 GS Q10.*",
+  "facts": [
+   {
+    "claim": "Non-debt creating capital receipts are recoveries of loans and proceeds from the sale of PSU shares (disinvestment); borrowings are debt creating capital receipts.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 5 (Government Budget and the Economy)"
+   },
+   {
+    "claim": "Fiscal deficit is the difference between total expenditure and total receipts excluding debt capital receipts.",
+    "basis": "Union Budget 2026-27, Budget at a Glance, https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag1.pdf"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-010-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-010",
+  "item": "3",
+  "itemText": "Interest received on loans creates a liability of the Government.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-code",
+  "stem": "Interest received by the Central Government on loans that it has given is a revenue receipt. Which of the following are also non-tax revenue receipts of the Central Government?\n\nI. Dividends from public sector enterprises\n\nII. The surplus transferred by the Reserve Bank of India\n\nIII. Licence fees and spectrum usage charges paid by telecom operators\n\nIV. Proceeds from the sale of the Government's shares in a public sector enterprise\n\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "I and II only",
+   "b": "III and IV only",
+   "c": "I, II and III",
+   "d": "I, II, III and IV"
+  },
+  "answer": "c",
+  "explanation": "Revenue receipts neither create a liability nor reduce the assets of the Government. They are tax revenue and non-tax revenue.\n\n- **I is non-tax revenue.** Dividends and profits on the Government's investments are a main head of non-tax revenue.\n- **II is non-tax revenue.** The RBI's surplus is shown under dividends and profits.\n- **III is non-tax revenue.** Fees and charges for services and for the use of public resources, such as telecom licence fees and spectrum charges, are non-tax revenue.\n- **IV is not.** Selling shares reduces the Government's assets, so disinvestment proceeds are a capital receipt.\n\nHence I, II and III.\n\n*Made from statement III of UPSC 2025 GS Q10.*",
+  "facts": [
+   {
+    "claim": "Non-tax revenue of the central government consists mainly of interest receipts on its loans, dividends and profits on its investments, and fees and other receipts for services rendered; disinvestment is a capital receipt.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 5 (Government Budget and the Economy)"
+   },
+   {
+    "claim": "The RBI's surplus transfer and dividends of public sector enterprises are shown under 'Dividends and Profits', and telecom licence fees and spectrum usage charges under 'Other Communication Services', within non-tax revenue.",
+    "basis": "Union Budget, Receipt Budget, Non-Tax Revenue statement (indiabudget.gov.in); standard classification, document not opened in this session"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-030-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-030",
+  "item": "2",
+  "itemText": "It was initiated to promote indigenous cattle and buffalo rearing and conservation in a scientific and holistic manner.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "agriculture-food",
+  "format": "direct",
+  "stem": "Under the Rashtriya Gokul Mission, which promotes indigenous cattle and buffalo rearing, 'MAITRIs' are",
+  "options": {
+   "a": "integrated cattle development centres set up to conserve indigenous breeds",
+   "b": "awards given to farmers who maintain the best herds of indigenous cattle",
+   "c": "online marketplaces for the sale of bovine semen, embryos and animals",
+   "d": "technicians trained to deliver artificial insemination services at the farmer's doorstep"
+  },
+  "answer": "d",
+  "explanation": "MAITRI stands for Multi-purpose Artificial Insemination Technician in Rural India. Under the mission's component on extending the artificial insemination network, rural youth are trained and equipped as MAITRIs to provide breeding services at the farmer's doorstep.\n\nThe other options describe other parts of the mission:\n\n- integrated indigenous cattle development centres are called **Gokul Grams**;\n- the **Gopal Ratna** award goes to farmers who maintain the best herds of indigenous breeds;\n- **e-Pashu Haat** is the online portal for trade in bovine germplasm.\n\nThe mission also subsidises sex-sorted semen and IVF pregnancies for farmers.\n\n*Made from statement II of UPSC 2025 GS Q30.*",
+  "facts": [
+   {
+    "claim": "The 'Extension of Artificial Insemination Network' component of the mission includes the establishment of MAITRIs and the Nationwide AI Programme, to deliver artificial insemination services at the farmer's doorstep; subsidy is given on sex-sorted semen and per IVF pregnancy.",
+    "basis": "Department of Animal Husbandry and Dairying, Rashtriya Gokul Mission page, https://monitor.dahd.gov.in/rashtriya-gokul-mission"
+   },
+   {
+    "claim": "MAITRI means Multi-purpose Artificial Insemination Technicians in Rural India; Gokul Grams are integrated indigenous cattle development centres; Gopal Ratna awards and the e-Pashu Haat portal are part of the mission.",
+    "basis": "PIB backgrounder on the Rashtriya Gokul Mission (December 2021), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021121731.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-035-a-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-035",
+  "item": "a",
+  "itemText": "The Asian Development Bank (ADB)",
+  "role": "correct-option",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "statements-how-many",
+  "stem": "With reference to the Asian Development Bank (ADB), consider the following statements:\n\n1. China is its largest shareholder.\n\n2. Only countries of Asia and the Pacific can be its members.\n\n3. It was set up before both the Asian Infrastructure Investment Bank and the New Development Bank.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "The ADB is the oldest of the three Asia-focused multilateral development banks.\n\n- **1 is incorrect.** Japan and the United States are its two largest shareholders, with equal shares of about 15.6 per cent each. Every ADB President so far has been from Japan. China is the largest shareholder of the AIIB, not of the ADB.\n- **2 is incorrect.** The ADB has 69 members, of which 50 are from Asia and the Pacific; the other 19, such as the United States, Germany and the United Kingdom, are from outside the region.\n- **3 is correct.** The ADB was founded in 1966, with its headquarters in Manila. The NDB was established in 2015 and the AIIB began operations in 2016.\n\nSo only one.\n\n*Made from option (a) of UPSC 2025 GS Q35.*",
+  "facts": [
+   {
+    "claim": "The ADB was founded in 1966, is headquartered in Manila and is owned by 69 members, 50 from the region.",
+    "basis": "Asian Development Bank, Who We Are / History pages (adb.org/who-we-are, adb.org/about/history): 'Founded in 1966, ADB is owned by 69 members, 50 from the region'; opened on 19 December 1966 in Manila (seen in search results; the site blocks automated fetching)"
+   },
+   {
+    "claim": "ADB's largest shareholders are Japan and the United States, each with 15.6% of total shares, followed by China (6.4%), India (6.3%) and Australia (5.8%).",
+    "basis": "ADB Information Statement 2026, https://www.adb.org/sites/default/files/institutional-document/417506/information-statement-2026.pdf (checked November 2026)"
+   },
+   {
+    "claim": "The AIIB began operations in Beijing in 2016.",
+    "basis": "AIIB, About AIIB, https://www.aiib.org/en/about-aiib/index.html"
+   },
+   {
+    "claim": "The NDB was established by the BRICS countries, with founding members joining on 3 July 2015.",
+    "basis": "New Development Bank, Members, https://www.ndb.int/about-ndb/members/"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-035-b-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-035",
+  "item": "b",
+  "itemText": "The Asian Infrastructure Investment Bank (AIIB)",
+  "role": "wrong-option",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "pairs-how-many",
+  "stem": "Consider the following pairs:\n\n|  | Multilateral development bank | Headquarters |\n|---|---|---|\n| 1. | Asian Infrastructure Investment Bank | Beijing |\n| 2. | New Development Bank | Shanghai |\n| 3. | Asian Development Bank | Manila |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "The three banks are easy to mix up because two of them are based in China.\n\n- **Pair 1 is correctly matched.** The AIIB, which began operations in 2016, is headquartered in Beijing. Its stated mission is 'Financing Infrastructure for Tomorrow', and it has a capital of USD 100 billion.\n- **Pair 2 is correctly matched.** The NDB, set up by the BRICS countries, has its headquarters in Shanghai; its first regional office is in Johannesburg.\n- **Pair 3 is correctly matched.** The ADB, founded in 1966, is headquartered in Manila, Philippines.\n\nSo all three. The fourth bank in the UPSC question, the IBRD, is based in Washington, D.C.\n\n*Made from option (b) of UPSC 2025 GS Q35.*",
+  "facts": [
+   {
+    "claim": "The AIIB is headquartered in Beijing, began operations in 2016 and is capitalised at USD 100 billion.",
+    "basis": "AIIB, About AIIB, https://www.aiib.org/en/about-aiib/index.html"
+   },
+   {
+    "claim": "The NDB has its headquarters in Shanghai; its first regional office is in Johannesburg.",
+    "basis": "Agreement on the New Development Bank, Fortaleza, 15 July 2014, https://www.ndb.int/wp-content/themes/ndb/pdf/Agreement-on-the-New-Development-Bank.pdf (Articles of Agreement, Article 4)"
+   },
+   {
+    "claim": "The ADB is headquartered in Manila.",
+    "basis": "Asian Development Bank, Who We Are / History pages (adb.org/who-we-are, adb.org/about/history): 'Founded in 1966, ADB is owned by 69 members, 50 from the region'; opened on 19 December 1966 in Manila (seen in search results; the site blocks automated fetching)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-035-c-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-035",
+  "item": "c",
+  "itemText": "The New Development Bank (NDB)",
+  "role": "wrong-option",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "statements-code",
+  "stem": "With reference to the New Development Bank (NDB), consider the following statements:\n\n1. The agreement establishing it was signed at Fortaleza, Brazil, in 2014.\n\n2. Only the BRICS countries can be its members.\n\n3. Its initial subscribed capital was distributed equally among its founding members.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "The NDB was created by Brazil, Russia, India, China and South Africa to fund infrastructure and sustainable development in emerging and developing countries.\n\n- **1 is correct.** The Agreement on the New Development Bank was signed at Fortaleza on 15 July 2014, during the sixth BRICS summit.\n- **2 is incorrect.** Membership is open to all members of the United Nations. Bangladesh and the United Arab Emirates (2021), Egypt (2023), Algeria (2025) and Uzbekistan (2026) have joined.\n- **3 is correct.** The initial subscribed capital of USD 50 billion was shared equally by the five founders, so no single country dominates, unlike in the AIIB.\n\nHence 1 and 3 only.\n\n*Made from option (c) of UPSC 2025 GS Q35.*",
+  "facts": [
+   {
+    "claim": "The Agreement was done at Fortaleza on 15 July 2014; membership is open to members of the United Nations; the initial subscribed capital of USD 50 billion is equally distributed among the founding members.",
+    "basis": "Agreement on the New Development Bank, Fortaleza, 15 July 2014, https://www.ndb.int/wp-content/themes/ndb/pdf/Agreement-on-the-New-Development-Bank.pdf"
+   },
+   {
+    "claim": "Members besides the five founders: Bangladesh (16 September 2021), UAE (4 October 2021), Egypt (20 February 2023), Algeria (19 May 2025), Uzbekistan (5 June 2026).",
+    "basis": "New Development Bank, Members, https://www.ndb.int/about-ndb/members/"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-035-d-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-035",
+  "item": "d",
+  "itemText": "The International Bank for Reconstruction and Development (IBRD)",
+  "role": "wrong-option",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "direct",
+  "stem": "The International Bank for Reconstruction and Development (IBRD) raises most of the funds that it lends by",
+  "options": {
+   "a": "issuing bonds in the international capital markets",
+   "b": "collecting contributions from donor countries every three years",
+   "c": "borrowing from the International Monetary Fund",
+   "d": "accepting deposits from the central banks of its member countries"
+  },
+  "answer": "a",
+  "explanation": "The IBRD is owned by its 189 member countries, but their paid-in capital is small. It raises most of its money by borrowing in the world's financial markets through **World Bank bonds**. Because it has had a triple-A credit rating since 1959, it borrows cheaply and passes the low cost on to its borrowers, which are middle-income and creditworthy low-income countries.\n\n- (b) describes the **IDA**, the World Bank's concessional arm for the poorest countries, which is funded mainly by periodic replenishments from donor governments.\n- (c) and (d) are wrong: the IMF and the World Bank are separate institutions, and the IBRD does not take deposits.\n\n*Made from option (d) of UPSC 2025 GS Q35.*",
+  "facts": [
+   {
+    "claim": "The IBRD is owned by 189 member countries, lends to middle-income and creditworthy low-income countries, raises most of its funds in the world's financial markets and has had a triple-A rating since 1959.",
+    "basis": "World Bank, IBRD, https://www.worldbank.org/en/who-we-are/ibrd"
+   },
+   {
+    "claim": "IDA is funded largely by replenishments from donor governments, normally every three years.",
+    "basis": "World Bank, IDA, https://ida.worldbank.org/en/about (standard fact; page not opened in this session)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-045-III-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-045",
+  "item": "III",
+  "itemText": "Urea (coal gasification technology can be used in its production)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "direct",
+  "stem": "A coal gasification based urea plant promoted by GAIL, Rashtriya Chemicals and Fertilizers, Coal India and the Fertilizer Corporation of India is being set up at",
+  "options": {
+   "a": "Talcher, Odisha",
+   "b": "Sindri, Jharkhand",
+   "c": "Ramagundam, Telangana",
+   "d": "Barauni, Bihar"
+  },
+  "answer": "a",
+  "explanation": "The plant is being built at **Talcher** in Odisha, close to the Talcher coalfield.\n\nTalcher Fertilizers Limited (TFL), a joint venture of GAIL, RCF, Coal India and FCIL, is reviving the closed Talcher unit of the Fertilizer Corporation of India. Coal is turned into syngas; hydrogen from the syngas is used to make ammonia, and ammonia is made into urea. This uses domestic coal in place of imported natural gas. The plant is designed for about 12.7 lakh tonnes of urea a year and is expected to be commissioned by December 2027.\n\nSindri, Ramagundam and Barauni are also old fertiliser units revived as urea plants, but by other joint ventures (HURL for Sindri and Barauni, RFCL for Ramagundam), and they run on natural gas. (The old FCI units at Talcher and Ramagundam, set up around 1980, had been coal based.)\n\n*Made from item III of UPSC 2025 GS Q45.*",
+  "facts": [
+   {
+    "claim": "Talcher Fertilizers Ltd. is a joint venture of GAIL, RCF, CIL and FCIL for revival of FCIL's Talcher plant as a coal gasification based urea complex using coal instead of natural gas; the project is expected to be commissioned by December 2027.",
+    "basis": "Rashtriya Chemicals and Fertilizers Ltd, project page, https://rcfltd.com/newpages/coal-gasification-based-fertilizer-plant-at-talcher-1 (opened November 2026)"
+   },
+   {
+    "claim": "Revival of FCIL Talcher unit is being undertaken by TFL, promoted by GAIL, RCF, Coal India and FCIL.",
+    "basis": "PIB (Ministry of Chemicals and Fertilizers), 7 January 2023, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1889360"
+   },
+   {
+    "claim": "Ramagundam was revived by a JV of EIL, NFL and FCIL (RFCL) as a gas-based urea plant; Ramagundam, Gorakhpur, Barauni and Sindri units started urea production on 22.03.2021, 07.12.2021, 18.10.2022 and 05.11.2022; the original FCI Talcher and Ramagundam plants (1980) were coal-based units set up to use local coal.",
+    "basis": "Parliament answers of the Ministry of Chemicals and Fertilizers on revival of closed FCIL units (eparlib.nic.in), seen through web search November 2026; HURL (CIL, NTPC, IOCL) runs Gorakhpur, Barauni and Sindri on natural gas"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-057-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-057",
+  "item": "I",
+  "itemText": "The National Automotive Board : Ministry of Commerce and Industry",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "direct",
+  "stem": "The National Automotive Board, a registered society that oversees automotive testing centres such as ICAT at Manesar and NATRAX at Pithampur, functions under which Union Ministry?",
+  "options": {
+   "a": "Ministry of Road Transport and Highways",
+   "b": "Ministry of Commerce and Industry",
+   "c": "Ministry of Micro, Small and Medium Enterprises",
+   "d": "Ministry of Heavy Industries"
+  },
+  "answer": "d",
+  "explanation": "The National Automotive Board (NAB) is an autonomous body, registered as a society, under the **Ministry of Heavy Industries**, the ministry that looks after the automobile industry and its promotion schemes.\n\nThe NAB grew out of the National Automotive Testing and R&D Infrastructure Project. Its testing centres are the International Centre for Automotive Technology (ICAT) at Manesar in Haryana, the Global Automotive Research Centre (GARC) at Oragadam in Tamil Nadu and the National Automotive Test Tracks (NATRAX) at Pithampur in Madhya Pradesh.\n\n- The Ministry of Road Transport and Highways frames vehicle rules under the Motor Vehicles Act, but the NAB is not under it.\n- UPSC paired the NAB wrongly with the Ministry of Commerce and Industry.\n\n*Made from pair I of UPSC 2025 GS Q57.*",
+  "facts": [
+   {
+    "claim": "The National Automotive Board is an autonomous body, a registered society under the Ministry of Heavy Industries; its centres are ICAT (Manesar, Haryana), GARC (Oragadam, Tamil Nadu) and NATRAX (Pithampur, Madhya Pradesh), with NIAIMT at Silchar.",
+    "basis": "National Automotive Board, About NAB, https://english.nabindia.in/about-nab/"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-057-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-057",
+  "item": "II",
+  "itemText": "The Coir Board : Ministry of Heavy Industries",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to the Coir Board, consider the following statements:\n\n1. It is a statutory body set up under the Coir Industry Act, 1953.\n\n2. It functions under the Ministry of Micro, Small and Medium Enterprises.\n\n3. Its headquarters is at Coimbatore in Tamil Nadu.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Coir is the fibre obtained from coconut husk, and the industry is concentrated in Kerala and the other coconut-growing States.\n\n- **1 is correct.** The Coir Board was established under the Coir Industry Act, 1953 to promote the overall development of the coir industry and improve the living conditions of its workers.\n- **2 is correct.** It is under the Ministry of MSME, along with the Khadi and Village Industries Commission. UPSC paired it wrongly with the Ministry of Heavy Industries.\n- **3 is incorrect.** Its headquarters is at Coir House, **Kochi**, Kerala.\n\nHence 1 and 2 only.\n\n*Made from pair II of UPSC 2025 GS Q57.*",
+  "facts": [
+   {
+    "claim": "The Coir Board is a statutory body set up under the Coir Industry Act, 1953, under the Ministry of MSME, with its headquarters at Coir House, M.G. Road, Kochi, Kerala.",
+    "basis": "Coir Industry Act, 1953 (Act 45 of 1953), https://www.indiacode.nic.in/bitstream/123456789/2179/1/A195345.pdf; PIB, Ministry of MSME, https://pib.gov.in/PressReleasePage.aspx?PRID=1822635 (checked November 2026)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-060-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-060",
+  "item": "I",
+  "itemText": "Production of crude oil (regulated by the Petroleum and Natural Gas Regulatory Board)",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "direct",
+  "stem": "The Petroleum and Natural Gas Regulatory Board does not regulate the production of crude oil and natural gas. Which body, set up in 1993 under the Ministry of Petroleum and Natural Gas, oversees these upstream exploration and production activities?",
+  "options": {
+   "a": "Oil Industry Development Board",
+   "b": "Petroleum Planning and Analysis Cell",
+   "c": "Directorate General of Hydrocarbons",
+   "d": "Oil Industry Safety Directorate"
+  },
+  "answer": "c",
+  "explanation": "The oil and gas chain is divided into upstream (exploration and production) and downstream (refining, transport, distribution and marketing). The PNGRB Act, 2006 gives the Board the downstream activities and expressly excludes the production of crude oil and natural gas.\n\nUpstream activities are overseen by the **Directorate General of Hydrocarbons (DGH)**, created by a Government resolution of 1993 as the technical arm of the Ministry. It monitors exploration blocks, production sharing and revenue sharing contracts, and reservoir management.\n\n- The Oil Industry Development Board gives financial assistance to the oil industry.\n- The Petroleum Planning and Analysis Cell compiles data and analysis on prices and consumption.\n- The Oil Industry Safety Directorate sets safety standards.\n\n*Made from item I of UPSC 2025 GS Q60.*",
+  "facts": [
+   {
+    "claim": "The PNGRB Act provides for a Board to regulate the refining, processing, storage, transportation, distribution, marketing and sale of petroleum, petroleum products and natural gas, excluding production of crude oil and natural gas.",
+    "basis": "Petroleum and Natural Gas Regulatory Board Act, 2006, long title, https://pngrb.gov.in/eng-web/the_act.html"
+   },
+   {
+    "claim": "The Directorate General of Hydrocarbons was set up by a Government of India resolution dated 8 April 1993 under the administrative control of the Ministry of Petroleum and Natural Gas, as its technical arm for upstream activities.",
+    "basis": "DGH website and annual reports, https://dghindia.gov.in/index.php/page?pageId=12 (text seen in search results; page did not load when fetched)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-060-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-060",
+  "item": "II",
+  "itemText": "Refining, storage and distribution of petroleum (regulated by the Petroleum and Natural Gas Regulatory Board)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to the Petroleum and Natural Gas Regulatory Board (PNGRB), which regulates the refining, storage, transportation and distribution of petroleum products and natural gas, consider the following statements:\n\n1. It authorises entities to lay, build and operate city gas distribution networks.\n\n2. It introduced a unified tariff for the natural gas pipelines of the national gas grid in 2023.\n\n3. It also determines the tariff for the inter-State transmission of electricity.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "The PNGRB is the downstream regulator for oil and gas.\n\n- **1 is correct.** No entity can lay, build or operate a city or local natural gas distribution network, or a common-carrier pipeline, without the Board's authorisation. The Board awards geographical areas for city gas through bidding.\n- **2 is correct.** Under the mission of 'One Nation, One Grid and One Tariff', it notified a unified tariff for the interconnected national gas grid, effective 1 April 2023, so that consumers far from gas sources do not pay tariffs added up over several pipelines.\n- **3 is incorrect.** Electricity tariffs are a matter for the Central Electricity Regulatory Commission, not for the PNGRB.\n\nHence 1 and 2 only.\n\n*Made from item II of UPSC 2025 GS Q60.*",
+  "facts": [
+   {
+    "claim": "No entity shall lay, build, operate or expand a common-carrier or contract-carrier pipeline or a city or local natural gas distribution network without authorisation from the Board.",
+    "basis": "Petroleum and Natural Gas Regulatory Board Act, 2006, Section 16"
+   },
+   {
+    "claim": "PNGRB amended its tariff regulations to bring in a unified tariff for natural gas pipelines with the mission 'One Nation, One Grid and One Tariff'; zonal unified tariffs took effect from 1 April 2023.",
+    "basis": "PNGRB press release of 29 March 2023 on the unified tariff, https://pngrb.gov.in/pdf/press-note/PressRelease29032023.pdf"
+   },
+   {
+    "claim": "The Central Electricity Regulatory Commission regulates the tariff for inter-State transmission of electricity.",
+    "basis": "Electricity Act, 2003, Section 79(1)(d)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-060-III-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-060",
+  "item": "III",
+  "itemText": "Marketing and sale of petroleum products (regulated by the Petroleum and Natural Gas Regulatory Board)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to the marketing and sale of petroleum products in India, consider the following statements:\n\n1. The retail prices of petrol and diesel are fixed every fortnight by the Petroleum and Natural Gas Regulatory Board.\n\n2. The Petroleum and Natural Gas Regulatory Board was constituted under an Act of Parliament enacted in 2006.\n\n3. The Petroleum and Natural Gas Regulatory Board allots oil and gas blocks to companies for exploration.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "explanation": "The PNGRB regulates downstream activities, including the marketing and sale of petroleum products, mainly to protect consumers and promote fair competition. It is not a price-fixing or block-allotting body.\n\n- **1 is incorrect.** The prices of petrol and diesel are market-determined. The oil marketing companies revise them themselves; the Board does not fix them.\n- **2 is correct.** The Board was set up under the Petroleum and Natural Gas Regulatory Board Act, 2006.\n- **3 is incorrect.** Exploration blocks are awarded by the Government (Ministry of Petroleum and Natural Gas) through bidding rounds, with the Directorate General of Hydrocarbons as its technical arm. Production of crude oil and natural gas is outside the Board's remit.\n\nHence 2 only.\n\n*Made from item III of UPSC 2025 GS Q60.*",
+  "facts": [
+   {
+    "claim": "The PNGRB Act, 2006 provides for a Board to regulate the refining, processing, storage, transportation, distribution, marketing and sale of petroleum, petroleum products and natural gas, excluding production of crude oil and natural gas, to protect consumers and promote competitive markets.",
+    "basis": "Petroleum and Natural Gas Regulatory Board Act, 2006, long title, https://pngrb.gov.in/eng-web/the_act.html"
+   },
+   {
+    "claim": "Prices of petrol and diesel were made market-determined with effect from 26 June 2010 and 19 October 2014 respectively; public sector oil marketing companies decide them.",
+    "basis": "Ministry of Petroleum and Natural Gas replies in Parliament (PIB); Petroleum Planning and Analysis Cell, ppac.gov.in (standard fact; pages not opened in this session)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-061-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-061",
+  "item": "1",
+  "itemText": "Revenue deficit is ₹20,000 crores.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "direct",
+  "stem": "Suppose the revenue deficit of the Government is ₹20,000 crores, and its revenue expenditure includes grants-in-aid of ₹8,000 crores given for the creation of capital assets. What is the effective revenue deficit?",
+  "options": {
+   "a": "₹8,000 crores",
+   "b": "₹12,000 crores",
+   "c": "₹20,000 crores",
+   "d": "₹28,000 crores"
+  },
+  "answer": "b",
+  "explanation": "Effective revenue deficit = revenue deficit − grants-in-aid for the creation of capital assets.\n\n- Effective revenue deficit = 20,000 − 8,000 = **₹12,000 crores**.\n\nGrants given by the Centre to States and other bodies are booked as revenue expenditure of the Centre, even when the receiver uses them to build assets such as roads or school buildings. The revenue deficit therefore overstates how much the Centre is borrowing for consumption. The effective revenue deficit, shown in the Budget since 2011-12, corrects for this.\n\nWhy the others are wrong: ₹28,000 crores adds the grants instead of subtracting them; ₹20,000 crores is the revenue deficit itself; ₹8,000 crores is only the grants.\n\n*Made from statement I of UPSC 2025 GS Q61.*",
+  "facts": [
+   {
+    "claim": "Effective Revenue Deficit is the difference between Revenue Deficit and Grants-in-Aid for Creation of Capital Assets (shown as line 16 = 15 − 12 in Budget at a Glance).",
+    "basis": "Union Budget 2026-27, Budget at a Glance, https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag1.pdf"
+   },
+   {
+    "claim": "The effective revenue deficit was introduced in the Union Budget 2011-12.",
+    "basis": "Union Budget 2011-12 documents; FRBM Act, 2003, Section 2(aa) inserted in 2012 (not re-opened in this session)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-061-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-061",
+  "item": "2",
+  "itemText": "Fiscal deficit is ₹10,000 crores.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-how-many",
+  "stem": "With reference to the fiscal deficit of the Central Government, consider the following statements:\n\n1. It reflects the total borrowing requirement of the Government.\n\n2. There can be a fiscal deficit in a year in which there is no revenue deficit.\n\n3. In working out the fiscal deficit, proceeds of disinvestment are treated as borrowing.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "Fiscal deficit = total expenditure − total receipts excluding borrowings (that is, revenue receipts plus non-debt capital receipts).\n\n- **1 is correct.** The gap has to be met by borrowing, so the fiscal deficit shows the Government's total borrowing requirement.\n- **2 is correct.** Even if revenue receipts fully cover revenue expenditure, capital expenditure that is larger than non-debt capital receipts has to be met by borrowing. Borrowing only for capital spending is what the 'golden rule' of public finance favours.\n- **3 is incorrect.** Disinvestment is a **non-debt** capital receipt, not borrowing. It is added to receipts before the deficit is worked out and so **reduces** the fiscal deficit. The deficit itself is met by borrowing: market loans, small savings, external loans and the like.\n\nSo only two.\n\n*Made from statement II of UPSC 2025 GS Q61.*",
+  "facts": [
+   {
+    "claim": "Fiscal Deficit is the difference between total expenditure and total receipts excluding debt capital receipts, and reflects the total borrowing requirement of the Government.",
+    "basis": "Union Budget 2026-27, Budget at a Glance, https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag1.pdf"
+   },
+   {
+    "claim": "Gross fiscal deficit = total expenditure − (revenue receipts + non-debt creating capital receipts); it is financed through borrowing; disinvestment proceeds are non-debt creating capital receipts.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 5 (Government Budget and the Economy)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-061-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-061",
+  "item": "3",
+  "itemText": "Primary deficit is ₹4,000 crores.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "direct",
+  "stem": "A primary deficit of zero in the Budget of the Government implies that",
+  "options": {
+   "a": "the Government has not borrowed at all during the year",
+   "b": "the revenue receipts of the Government are equal to its revenue expenditure",
+   "c": "the Government has made no interest payments during the year",
+   "d": "the Government is borrowing only to meet its interest payments"
+  },
+  "answer": "d",
+  "explanation": "Primary deficit = fiscal deficit − interest payments.\n\nIf the primary deficit is zero, the fiscal deficit (the year's borrowing) is exactly equal to interest payments. So the whole of the new borrowing goes to pay interest on debt taken in the past, and the current year's other spending is fully covered by non-borrowed receipts.\n\n- (a) would mean a zero **fiscal** deficit.\n- (b) would mean a zero **revenue** deficit.\n- (c) is not implied: interest payments can be large while the primary deficit is zero.\n\nThe primary deficit thus shows how far present policies, as distinct from the burden of old debt, are adding to borrowing.\n\n*Made from statement III of UPSC 2025 GS Q61.*",
+  "facts": [
+   {
+    "claim": "Primary deficit is fiscal deficit less interest payments (line 18 = 17 − 11 in Budget at a Glance).",
+    "basis": "Union Budget 2026-27, Budget at a Glance, https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag1.pdf"
+   },
+   {
+    "claim": "Gross primary deficit = gross fiscal deficit − net interest liabilities; it shows the borrowing needed to meet expenditure other than interest.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 5 (Government Budget and the Economy)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-066-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-066",
+  "item": "1",
+  "itemText": "It has recommended grants of ₹4,800 crores from the year 2022–23 to the year 2025–26 for incentivizing States to enhance educational outcomes.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-how-many",
+  "stem": "The Fifteenth Finance Commission recommended several kinds of grants to States, including a sector-specific grant to incentivise them to improve educational outcomes. Consider the following kinds of grants recommended by it:\n\n1. Revenue deficit grants\n\n2. Sector-specific grants\n\n3. State-specific grants\n\n4. Grants for disaster management\n\nHow many of the above were discontinued by the Sixteenth Finance Commission in its report for 2026-31?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "The Fifteenth Finance Commission (2021-26) recommended grants of about ₹10.33 lakh crore under five heads: revenue deficit grants, grants to local governments, disaster management grants, sector-specific grants (which included ₹4,800 crore for school education outcomes) and State-specific grants.\n\nThe Sixteenth Finance Commission (Chairman: Arvind Panagariya), whose report for 2026-31 was tabled on 1 February 2026, kept only two of these.\n\n- **1, 2 and 3 were discontinued.** It did not recommend revenue deficit grants, nor any sector-specific or State-specific grants.\n- **4 continues.** It recommended grants for disaster management, and for rural and urban local bodies.\n\nSo only three.\n\n*Made from statement I of UPSC 2025 GS Q66.*",
+  "facts": [
+   {
+    "claim": "The Fifteenth Finance Commission's grants for 2021-26: revenue deficit grants, local government grants, disaster management grants, sector-specific grants (including ₹4,800 crore for school education) and State-specific grants, totalling ₹10,33,062 crore.",
+    "basis": "PIB, The Report of the Fifteenth Finance Commission, 1 February 2021, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1693868&reg=48&lang=2"
+   },
+   {
+    "claim": "The Sixteenth Finance Commission has not recommended revenue deficit grants, nor any sector-specific or State-specific grants; it recommended grants to local bodies and for disaster management.",
+    "basis": "Explanatory Memorandum on the action taken on the recommendations of the Sixteenth Finance Commission (tabled 1 February 2026), https://www.indiabudget.gov.in/doc/16fc.pdf"
+   },
+   {
+    "claim": "The Sixteenth Finance Commission was chaired by Dr Arvind Panagariya and its report was tabled on 1 February 2026; grants of ₹9.47 lakh crore for local bodies and disaster management.",
+    "basis": "PRS Legislative Research summary of the Report of the 16th Finance Commission for 2026-31 (non-official), https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-066-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-066",
+  "item": "2",
+  "itemText": "45% of the net proceeds of Union taxes are to be shared with States.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-code",
+  "stem": "With reference to the share of States in the divisible pool of Union taxes, consider the following statements:\n\n1. The Fourteenth Finance Commission recommended a share of 42 per cent.\n\n2. The Fifteenth Finance Commission recommended a share of 41 per cent for 2021-26.\n\n3. The Sixteenth Finance Commission raised the share to 50 per cent for 2026-31.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "explanation": "The share of States in the divisible pool (vertical devolution) has stayed close to 41-42 per cent for three successive commissions. It has never been 45 per cent.\n\n- **1 is correct.** The Fourteenth Finance Commission (2015-20) raised the share from 32 to 42 per cent.\n- **2 is correct.** The Fifteenth Finance Commission kept the same level but adjusted it to 41 per cent, since about 1 per cent was needed for the new Union Territories of Jammu and Kashmir and Ladakh.\n- **3 is incorrect.** The Sixteenth Finance Commission did not raise the share; it retained it at 41 per cent, and the Government accepted this.\n\nHence 1 and 2 only.\n\n*Made from statement II of UPSC 2025 GS Q66.*",
+  "facts": [
+   {
+    "claim": "The Fifteenth Finance Commission maintained vertical devolution at 41 per cent, the same level as the 42 per cent recommended by the Fourteenth Finance Commission after an adjustment of about 1 per cent for the changed status of Jammu and Kashmir.",
+    "basis": "PIB, The Report of the Fifteenth Finance Commission, 1 February 2021, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1693868&reg=48&lang=2"
+   },
+   {
+    "claim": "The Sixteenth Finance Commission recommended retaining the States' share at 41 per cent of the divisible pool; the Government accepted it.",
+    "basis": "Explanatory Memorandum on the action taken on the recommendations of the Sixteenth Finance Commission (tabled 1 February 2026), https://www.indiabudget.gov.in/doc/16fc.pdf"
+   },
+   {
+    "claim": "The Fourteenth Finance Commission raised the States' share from 32 per cent (Thirteenth Finance Commission) to 42 per cent.",
+    "basis": "Report of the Fourteenth Finance Commission (fincomindia.nic.in), chapter on sharing of Union tax revenues; not opened in this session"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-066-2-2",
+  "year": 2025,
+  "sourceQid": "2025-gs-066",
+  "item": "2",
+  "itemText": "45% of the net proceeds of Union taxes are to be shared with States.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statement-reason",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe share of States in the gross tax revenue of the Union works out to be less than the 41 per cent recommended by the Fifteenth Finance Commission.\n\n**Statement II:**  \nCesses and surcharges levied by the Union are not part of the divisible pool of taxes that is shared with States.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "explanation": "The 41 per cent applies to the divisible pool, not to everything the Union collects as tax.\n\n- **Statement I is correct.** The Fifteenth Finance Commission itself estimated gross tax revenue of ₹135.2 lakh crore for 2021-26, a divisible pool of ₹103 lakh crore and States' share of ₹42.2 lakh crore. That is about 31 per cent of gross tax revenue.\n- **Statement II is correct.** Under Article 270, cesses levied for specific purposes and surcharges (Article 271) are kept out of the divisible pool. The cost of collection is also deducted.\n\nBecause cesses and surcharges are excluded, the pool is smaller than gross tax revenue, and so the States' effective share is lower. Statement II explains Statement I. Hence (a).\n\n*Made from statement II of UPSC 2025 GS Q66.*",
+  "facts": [
+   {
+    "claim": "Gross tax revenue for 2021-26 was estimated at ₹135.2 lakh crore, the divisible pool (after deducting cesses, surcharges and cost of collection) at ₹103 lakh crore, and the States' share at 41 per cent at ₹42.2 lakh crore.",
+    "basis": "PIB, The Report of the Fifteenth Finance Commission, 1 February 2021, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1693868&reg=48&lang=2"
+   },
+   {
+    "claim": "Taxes shared with States exclude surcharges under Article 271 and cesses levied for specific purposes under a law made by Parliament.",
+    "basis": "Constitution of India, Articles 270 and 271"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-066-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-066",
+  "item": "3",
+  "itemText": "₹45,000 crores are to be kept as performance-based incentive for all States for carrying out agricultural reforms.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-how-many",
+  "stem": "The Fifteenth Finance Commission recommended that ₹45,000 crores be kept as a performance-based incentive for States for carrying out agricultural reforms. Consider the following:\n\n1. Amending land-related laws on the lines of the model law of NITI Aayog\n\n2. Maintaining and augmenting groundwater stock\n\n3. Growth in agricultural exports\n\nHow many of the above were among the areas of performance for which this incentive was recommended?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "explanation": "The agricultural reforms incentive was one of the Fifteenth Finance Commission's sector-specific grants. It was to be given to States on the basis of performance in four areas:\n\n- **1 is correct.** Amending their land-related laws on the lines of NITI Aayog's model law (on agricultural land leasing).\n- **2 is correct.** Maintaining and augmenting groundwater stock.\n- **3 is correct.** Growth in agricultural exports.\n\nThe fourth area was the production of oilseeds, pulses and wood and wood-based products, items in which India depends on imports.\n\nSo all three. The Sixteenth Finance Commission has not recommended any sector-specific grants for 2026-31.\n\n*Made from statement III of UPSC 2025 GS Q66.*",
+  "facts": [
+   {
+    "claim": "The Fifteenth Finance Commission recommended ₹45,000 crore as performance-based incentive for all States for carrying out agricultural reforms: amending land-related laws on the lines of NITI Aayog's model law, maintaining and augmenting groundwater stock, growth in agricultural exports, and production of oilseeds, pulses and wood and wood-based products.",
+    "basis": "PIB, The Report of the Fifteenth Finance Commission, 1 February 2021, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1693868&reg=48&lang=2"
+   },
+   {
+    "claim": "The Sixteenth Finance Commission has not recommended any sector-specific grants.",
+    "basis": "Explanatory Memorandum on the action taken on the recommendations of the Sixteenth Finance Commission (tabled 1 February 2026), https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   4
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-066-4-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-066",
+  "item": "4",
+  "itemText": "It reintroduced tax effort criteria to reward fiscal performance.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "public-finance",
+  "format": "statements-code",
+  "stem": "With reference to the criteria used for distributing the States' share of Union taxes among the States, consider the following statements:\n\n1. In the formula of the Fifteenth Finance Commission, 'income distance' carried the highest weight.\n\n2. In the formula of the Fifteenth Finance Commission, 'tax and fiscal efforts' carried the lowest weight.\n\n3. The Sixteenth Finance Commission dropped the 'tax and fiscal efforts' criterion.\n\n4. The Sixteenth Finance Commission introduced 'contribution to GDP' as a new criterion.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 2 and 3",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "Horizontal devolution is decided by a weighted formula.\n\n- **1 and 2 are correct.** The Fifteenth Finance Commission's weights were: income distance 45, population (2011) 15, area 15, demographic performance 12.5, forest and ecology 10, and tax and fiscal efforts 2.5 per cent. So the tax effort criterion it brought back had the smallest weight.\n- **3 and 4 are correct.** The Sixteenth Finance Commission removed tax and fiscal efforts and added a State's contribution to GDP with a weight of 10 per cent. Its other weights are income distance 42.5, population 17.5, demographic performance 10, area 10 and forest 10 per cent.\n\nHence all four.\n\n*Made from statement IV of UPSC 2025 GS Q66.*",
+  "facts": [
+   {
+    "claim": "Fifteenth Finance Commission weights: population 15, area 15, forest and ecology 10, income distance 45, tax and fiscal efforts 2.5, demographic performance 12.5 per cent; it re-introduced the tax effort criterion.",
+    "basis": "PIB, The Report of the Fifteenth Finance Commission, 1 February 2021, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1693868&reg=48&lang=2"
+   },
+   {
+    "claim": "The Sixteenth Finance Commission used the contribution of the State to GDP as a criterion for horizontal devolution.",
+    "basis": "Explanatory Memorandum on the action taken on the recommendations of the Sixteenth Finance Commission (tabled 1 February 2026), https://www.indiabudget.gov.in/doc/16fc.pdf"
+   },
+   {
+    "claim": "Sixteenth Finance Commission formula for horizontal devolution: population (2011) 17.5, demographic performance 10, area 10, forest 10, per capita GSDP distance 42.5, contribution to GDP 10 per cent; no tax and fiscal efforts criterion.",
+    "basis": "Report of the Sixteenth Finance Commission, Vol I, Table 8.8, https://www.indiabudget.gov.in/doc/16fcvol1.pdf; Explanatory Memorandum on Action Taken, para 5, https://www.indiabudget.gov.in/doc/16fc.pdf (opened November 2026)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-067-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-067",
+  "item": "1",
+  "itemText": "It provides loans and guarantees to middle income countries.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "statements-code",
+  "stem": "With reference to the International Bank for Reconstruction and Development (IBRD), consider the following statements:\n\n1. A country has to be a member of the International Monetary Fund before it can become a member of the IBRD.\n\n2. Every member country has an equal number of votes in it.\n\n3. Besides middle-income countries, it also lends to creditworthy low-income countries.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "The IBRD is a cooperative owned by its 189 member countries.\n\n- **1 is correct.** Under the IBRD Articles of Agreement, a country must first join the IMF. Membership of the IDA, IFC and MIGA in turn requires membership of the IBRD.\n- **2 is incorrect.** Votes are weighted. Each member has share votes, one for each share of the Bank's capital it holds, plus a small number of basic votes. The United States therefore has the largest voting power.\n- **3 is correct.** The IBRD lends to middle-income countries and to creditworthy low-income countries. The poorest countries, which are not creditworthy for IBRD loans, borrow from the IDA on concessional terms.\n\nHence 1 and 3 only.\n\n*Made from statement I of UPSC 2025 GS Q67.*",
+  "facts": [
+   {
+    "claim": "To become a member of the Bank, under the IBRD Articles of Agreement, a country must first join the IMF; membership in IDA, IFC and MIGA is conditional on membership in IBRD; IBRD has 189 members.",
+    "basis": "World Bank, Member Countries (lists by institution), https://www.worldbank.org/en/about/leadership/members"
+   },
+   {
+    "claim": "Each IBRD member receives share votes (one vote for each share of capital stock held) plus basic votes.",
+    "basis": "World Bank, Boards of Directors: Voting Powers, https://www.worldbank.org/en/about/leadership/votingpowers"
+   },
+   {
+    "claim": "The IBRD lends to middle-income and creditworthy low-income countries.",
+    "basis": "World Bank, IBRD, https://www.worldbank.org/en/who-we-are/ibrd"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   0
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-067-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-067",
+  "item": "2",
+  "itemText": "It works single-handedly to help developing countries to reduce poverty.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "pairs-how-many",
+  "stem": "The International Bank for Reconstruction and Development does not work alone; it is one of the five institutions of the World Bank Group. Consider the following pairs:\n\n|  | Institution | Main role |\n|---|---|---|\n| 1. | International Development Association | Lending to and investing in private sector firms in developing countries |\n| 2. | International Finance Corporation | Insuring foreign investors against political risk |\n| 3. | Multilateral Investment Guarantee Agency | Interest-free or low-interest credits and grants to the poorest countries |\n\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "The roles have been rotated among the three institutions, so no pair is right.\n\n- **Pair 1 is not correctly matched.** The International Development Association (IDA) gives interest-free or low-interest credits and grants to the governments of the poorest countries. With the IBRD it forms the 'World Bank'.\n- **Pair 2 is not correctly matched.** The International Finance Corporation (IFC) lends to and invests in the private sector in developing countries.\n- **Pair 3 is not correctly matched.** The Multilateral Investment Guarantee Agency (MIGA) offers political risk insurance and credit enhancement to investors and lenders.\n\nSo none. The fifth institution, ICSID, provides conciliation and arbitration of investment disputes.\n\n*Made from statement II of UPSC 2025 GS Q67.*",
+  "facts": [
+   {
+    "claim": "The World Bank Group has five institutions: IBRD, IDA (concessional credits and grants to the poorest countries), IFC (private sector), MIGA (political risk insurance/guarantees) and ICSID (settlement of investment disputes).",
+    "basis": "World Bank Group, Who We Are, https://www.worldbank.org/en/who-we-are (roles as described in the source note of UPSC 2025 GS Q67 and on the institution pages)"
+   },
+   {
+    "claim": "IBRD joins with IDA, the fund for the poorest countries, to form the World Bank.",
+    "basis": "World Bank, IBRD, https://www.worldbank.org/en/who-we-are/ibrd"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": true,
+  "id": "op-2025-gs-067-2-2",
+  "year": 2025,
+  "sourceQid": "2025-gs-067",
+  "item": "2",
+  "itemText": "It works single-handedly to help developing countries to reduce poverty.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "direct",
+  "stem": "The International Bank for Reconstruction and Development is one of the five institutions of the World Bank Group. India is a member of all of them except the",
+  "options": {
+   "a": "International Development Association",
+   "b": "International Finance Corporation",
+   "c": "Multilateral Investment Guarantee Agency",
+   "d": "International Centre for Settlement of Investment Disputes"
+  },
+  "answer": "d",
+  "explanation": "India is a founding member of the IBRD (1945) and joined the IFC in 1956, the IDA in 1960 and MIGA in 1994. It has not signed the convention of the **International Centre for Settlement of Investment Disputes (ICSID)** and is not among its member States.\n\nICSID, set up in 1966, provides conciliation and arbitration for disputes between foreign investors and host States. Its work is separate from the lending of the other four institutions.\n\nMembership of the IDA, IFC and MIGA is open only to members of the IBRD, and the IBRD only to members of the IMF.\n\n*Made from statement II of UPSC 2025 GS Q67.*",
+  "facts": [
+   {
+    "claim": "India's dates of membership: IBRD 27 December 1945, IDA 24 September 1960, IFC 20 July 1956, MIGA 6 January 1994; India does not appear in the ICSID member list (list updated 17 August 2026).",
+    "basis": "World Bank, Member Countries (lists by institution), https://www.worldbank.org/en/about/leadership/members"
+   },
+   {
+    "claim": "ICSID was established in 1966 by the ICSID Convention for conciliation and arbitration of investment disputes.",
+    "basis": "ICSID, About ICSID, https://icsid.worldbank.org/about (standard fact; page not opened in this session)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   2
+  ],
+  "checkFidelity": true,
+  "id": "op-2025-gs-067-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-067",
+  "item": "3",
+  "itemText": "It was established to help Europe rebuild after the World War II.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "international-economic-bodies",
+  "format": "statements-code",
+  "stem": "With reference to the origins of the International Bank for Reconstruction and Development (IBRD), consider the following statements:\n\n1. It was conceived at the Bretton Woods Conference of 1944.\n\n2. Its first loan was given to France.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "The 'reconstruction' in the Bank's name refers to post-war Europe.\n\n- **1 is correct.** In July 1944 delegates of 44 countries met at Bretton Woods, New Hampshire, for the United Nations Monetary and Financial Conference. It produced the articles of agreement of both the IMF and the IBRD, which is why the two are called the Bretton Woods twins.\n- **2 is correct.** The Bank's first loan went to France, and loans to other European countries followed. When the Marshall Plan of 1947 took over European reconstruction, the Bank turned to financing infrastructure such as power, irrigation and transport in other parts of the world; its first loan outside Europe was to Chile in 1948.\n\nHence both.\n\n*Made from statement III of UPSC 2025 GS Q67.*",
+  "facts": [
+   {
+    "claim": "In July 1944 delegates from 44 countries met at the United Nations Monetary and Financial Conference at Bretton Woods; the Bank's first loan was to France, and loans to other European countries followed; after the 1947 Marshall Plan the Bank shifted to infrastructure projects; the first loan to a non-European country was to Chile in 1948.",
+    "basis": "World Bank Group Archives, History, https://www.worldbank.org/en/archive/history"
+   },
+   {
+    "claim": "The Bretton Woods Conference set up the International Monetary Fund and the World Bank.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 6 (Open Economy Macroeconomics), section on the Bretton Woods system"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-068-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-068",
+  "item": "1",
+  "itemText": "In RTGS, the settlement time is instantaneous while in case of NEFT, it takes some time to settle payments.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "statements-code",
+  "stem": "With reference to RTGS and NEFT, consider the following statements:\n\n1. The minimum amount that can be remitted through RTGS is ₹2 lakh, and there is no upper ceiling.\n\n2. NEFT cannot be used to transfer an amount of more than ₹2 lakh.\n\n3. Both systems are owned and operated by the National Payments Corporation of India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "explanation": "RTGS and NEFT are the two centralised payment systems of the Reserve Bank of India.\n\n- **1 is correct.** RTGS is meant primarily for large-value transactions. The minimum amount is ₹2,00,000, with no maximum.\n- **2 is incorrect.** The RBI has set no limit, minimum or maximum, on the amount that can be sent through NEFT, though a bank may set its own limits. The ₹2 lakh figure is the floor for RTGS, not a ceiling for NEFT.\n- **3 is incorrect.** Both are owned and operated by the **RBI**. The National Payments Corporation of India runs retail systems such as UPI, IMPS and RuPay.\n\nHence 1 only.\n\n*Made from statement I of UPSC 2025 GS Q68.*",
+  "facts": [
+   {
+    "claim": "RTGS is primarily meant for large value transactions; the minimum amount is ₹2,00,000 with no upper or maximum ceiling.",
+    "basis": "RBI FAQ on the RTGS System (updated 14 October 2026), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=65"
+   },
+   {
+    "claim": "NEFT is a centralised payment system owned and operated by the RBI; the RBI has set no limit on the amount, though banks may place their own limits with Board approval.",
+    "basis": "RBI FAQ on the NEFT System (updated 20 November 2026), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=60"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   0
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-068-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-068",
+  "item": "2",
+  "itemText": "In RTGS, the customer is charged for inward transactions while that is not the case for NEFT.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "statements-how-many",
+  "stem": "With reference to the charges on fund transfers through RTGS and NEFT, consider the following statements:\n\n1. The beneficiary's bank can levy a charge on its customer for crediting an inward RTGS transaction.\n\n2. The Reserve Bank of India levies a processing charge on banks for every RTGS transaction.\n\n3. Banks can charge their savings bank account holders for NEFT transfers initiated online.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "Over the years the RBI has removed most charges on these two systems to promote digital payments.\n\n- **1 is incorrect.** Inward transactions are free in RTGS, as they are in NEFT; no charge can be levied for crediting the beneficiary's account.\n- **2 is incorrect.** The RBI waived the processing charges it levied on banks for RTGS and NEFT transactions with effect from 1 July 2019, so that banks could pass on the benefit.\n- **3 is incorrect.** Since 1 January 2020 banks cannot levy charges on savings bank account holders for NEFT transfers initiated online.\n\nSo none is correct. What remains is a cap on outward RTGS charges: up to ₹25 for ₹2 lakh to ₹5 lakh, and up to ₹50 above ₹5 lakh.\n\n*Made from statement II of UPSC 2025 GS Q68.*",
+  "facts": [
+   {
+    "claim": "RTGS charges: inward transactions free; outward ₹2 lakh to ₹5 lakh not exceeding ₹25, above ₹5 lakh not exceeding ₹50; the RBI waived its own processing charges for RTGS from 1 July 2019.",
+    "basis": "RBI FAQ on the RTGS System (updated 14 October 2026), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=65"
+   },
+   {
+    "claim": "NEFT: no charges for inward credit at destination branches; banks not to levy charges from savings bank account holders for online NEFT transfers with effect from 1 January 2020.",
+    "basis": "RBI FAQ on the NEFT System (updated 20 November 2026), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=60"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   2,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-068-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-068",
+  "item": "3",
+  "itemText": "Operating hours for RTGS are restricted on certain days while this is not true for NEFT.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "statements-code",
+  "stem": "With reference to the operating hours of RTGS and NEFT, consider the following statements:\n\n1. RTGS is not available on Sundays and bank holidays.\n\n2. NEFT settles transactions in half-hourly batches round the clock on all days of the year.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Both systems now work round the clock, every day of the year.\n\n- **1 is incorrect.** RTGS has been available on a 24x7x365 basis since 14 December 2020. Before that it worked only during fixed hours on working days.\n- **2 is correct.** NEFT has been available round the clock on all days since December 2019. It still settles in batches at half-hourly intervals, which is why a NEFT transfer can take a little time, while RTGS settles each transaction individually and at once.\n\nHence 2 only. India is among the few countries whose large-value payment system runs round the clock.\n\n*Made from statement III of UPSC 2025 GS Q68.*",
+  "facts": [
+   {
+    "claim": "RTGS is available on a 24x7x365 basis with effect from 14 December 2020, and transactions are settled continuously, one by one.",
+    "basis": "RBI FAQ on the RTGS System (updated 14 October 2026), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=65"
+   },
+   {
+    "claim": "NEFT is available round the clock throughout the year on all days and operates in batches at half-hourly intervals.",
+    "basis": "RBI FAQ on the NEFT System (updated 20 November 2026), https://www.rbi.org.in/Scripts/FAQView.aspx?Id=60"
+   },
+   {
+    "claim": "NEFT was made available 24x7 from 16 December 2019.",
+    "basis": "RBI press release of 6 December 2019 on 24x7 NEFT (rbi.org.in; not opened in this session); source note of UPSC 2025 GS Q68"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-069-I-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-069",
+  "item": "I",
+  "itemText": "United Arab Emirates (international merchant payments accepted under UPI)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "direct",
+  "stem": "UPI payments are accepted at merchant outlets in the United Arab Emirates. 'JAYWAN', launched in 2024 during the visit of the Prime Minister of India to that country, is",
+  "options": {
+   "a": "the instant payment platform of the United Arab Emirates that is being linked with UPI",
+   "b": "a rupee-dirham mechanism for settling bilateral trade in local currencies",
+   "c": "a digital currency issued jointly by the central banks of the two countries",
+   "d": "the domestic card scheme of the United Arab Emirates, built on India's RuPay card stack"
+  },
+  "answer": "d",
+  "explanation": "JAYWAN is the **domestic card scheme of the UAE**. It was created through a collaboration between NPCI International Payments Limited and Al Etihad Payments, the national payments entity set up by the Central Bank of the UAE, and it is based on the RuPay card stack developed by the NPCI. The idea is to give the UAE its own sovereign card network, as RuPay did for India.\n\n- The instant payment platform of the UAE is **AANI**; the two governments are working on linking it with UPI for cross-border remittances.\n- A Local Currency Settlement System for rupee-dirham trade was agreed separately by the two central banks in 2023.\n- There is no jointly issued digital currency.\n\n*Made from item I (United Arab Emirates) of UPSC 2025 GS Q69.*",
+  "facts": [
+   {
+    "claim": "NIPL collaborated with Al Etihad Payments, the national payments entity created by the Central Bank of the UAE, to create the domestic card scheme JAYWAN, based on the RuPay card stack; the two governments are working on interlinking UPI and AANI.",
+    "basis": "PIB, Enabling infrastructure build and interoperability of payment systems between India-UAE, 7 October 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2062864&reg=48&lang=2"
+   },
+   {
+    "claim": "JAYWAN was launched on 13 February 2024 in Abu Dhabi by the Prime Minister of India and the President of the UAE during the Prime Minister's visit.",
+    "basis": "Khaleej Times, 13 February 2024, https://www.khaleejtimes.com/uae/watch-sheikh-mohamed-pm-modi-launch-new-uae-domestic-payment-card-powered-by-rupay; Gulf Today, 13 February 2024 (checked November 2026); RuPay-stack basis per PIB, 7 October 2024 (fact 1)"
+   },
+   {
+    "claim": "The RBI and the Central Bank of the UAE signed an MoU in July 2023 on a Local Currency Settlement System for the rupee and the dirham.",
+    "basis": "RBI press release of 15 July 2023 (rbi.org.in; not opened in this session)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-069-II-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-069",
+  "item": "II",
+  "itemText": "France (international merchant payments accepted under UPI)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "statements-code",
+  "stem": "UPI payments are accepted in France. With reference to the use of UPI outside India, consider the following statements:\n\n1. NPCI International Payments Limited, which takes UPI abroad, is a wholly owned subsidiary of the National Payments Corporation of India.\n\n2. Bhutan was the first country outside India where UPI was deployed.\n\n3. France was the first country in Europe to accept UPI, beginning at the Eiffel Tower.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "UPI has moved abroad through tie-ups made by the international arm of the NPCI.\n\n- **1 is correct.** NPCI International Payments Limited (NIPL) is a wholly owned subsidiary of the NPCI.\n- **2 is correct.** The launch in Bhutan, in 2021, was UPI's first cross-border deployment.\n- **3 is correct.** France was UPI's first step into Europe; Indian visitors can pay at the Eiffel Tower by scanning a QR code and settling in rupees.\n\nHence all three. As of August 2026 the Government lists UPI as live in 11 foreign countries: Bhutan, Nepal, Singapore, the UAE, France, Sri Lanka, Mauritius, Qatar, Cambodia, Greece and the Maldives.\n\n*Made from item II (France) of UPSC 2025 GS Q69.*",
+  "facts": [
+   {
+    "claim": "NIPL is a wholly owned subsidiary of the NPCI that enables cross-border acceptance of BHIM UPI QR at merchant establishments.",
+    "basis": "PIB, Cross Border Real-Time Money Transfers, 28 March 2023, https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1911736&reg=3&lang=2"
+   },
+   {
+    "claim": "UPI expanded internationally with its launch in Bhutan, its first cross-border deployment; UPI is operational in Bhutan, Nepal, Singapore, the UAE, France, Sri Lanka, Mauritius and Qatar, and in 2026 went live in Cambodia, Greece and the Maldives; live in 11 foreign countries.",
+    "basis": "PIB, UPI: Transforming India's Payment Landscape, 24 August 2026, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026824968201.pdf"
+   },
+   {
+    "claim": "In France, Indian tourists can pay at the Eiffel Tower by scanning a QR code and settling the bill in rupees.",
+    "basis": "PIB, UPI: India's Digital Revolution Goes Global, September 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025917639601.pdf"
+   },
+   {
+    "claim": "UPI went live in France, starting with the Eiffel Tower, in February 2024, France being the first European country to accept UPI.",
+    "basis": "NPCI press release, 'UPI is Now Accepted in France', 2 February 2024, https://www.npci.org.in/PDF/npci/press-releases/2024/Press-Release-UPI-is-Now-Accepted-in-France.pdf (checked November 2026)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-069-IV-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-069",
+  "item": "IV",
+  "itemText": "Singapore (international merchant payments accepted under UPI)",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "money-banking",
+  "format": "direct",
+  "stem": "In February 2023, India's Unified Payments Interface (UPI) was linked for real-time cross-border transfers with 'PayNow', which is the fast payment system of",
+  "options": {
+   "a": "Singapore",
+   "b": "Thailand",
+   "c": "Malaysia",
+   "d": "the United Arab Emirates"
+  },
+  "answer": "a",
+  "explanation": "PayNow is the fast payment system of **Singapore**. The UPI-PayNow linkage connects the fast payment systems of the two countries. It lets users in either country send money to the other instantly and at low cost, using only a mobile number, UPI ID or Virtual Payment Address. It is a project of the Reserve Bank of India and the Monetary Authority of Singapore.\n\nApart from this remittance link, UPI QR payments are accepted at merchants in Singapore.\n\n- Thailand's fast payment system is PromptPay and Malaysia's is DuitNow.\n- The instant payment platform of the UAE is AANI, with which a UPI link is being worked on.\n\n*Made from item IV (Singapore) of UPSC 2025 GS Q69.*",
+  "facts": [
+   {
+    "claim": "India and Singapore launched a cross-border linkage of their fast payment systems, UPI and PayNow; funds can be transferred using just the UPI ID, mobile number or VPA; BHIM UPI QR is accepted in Singapore.",
+    "basis": "PIB, Cross Border Real-Time Money Transfers, 28 March 2023, https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1911736&reg=3&lang=2"
+   },
+   {
+    "claim": "UPI and PayNow have been bilaterally linked since February 2023.",
+    "basis": "RBI publication cited in search results (rbi.org.in/Scripts/PublicationsView.aspx?id=23813); RBI press release of 21 February 2023 (not opened in this session)"
+   },
+   {
+    "claim": "The instant payment platform of the UAE is AANI.",
+    "basis": "PIB, Enabling infrastructure build and interoperability of payment systems between India-UAE, 7 October 2024, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2062864&reg=48&lang=2"
+   },
+   {
+    "claim": "PromptPay is Thailand's and DuitNow is Malaysia's fast payment system.",
+    "basis": "Bank of Thailand and PayNet Malaysia (standard facts; not opened in this session)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-070-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-070",
+  "item": "1",
+  "itemText": "It targets installation of one crore solar rooftop panels in the residential sector.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to the 'PM Surya Ghar: Muft Bijli Yojana', consider the following statements:\n\n1. It aims to provide up to 300 units of free electricity every month to the households it covers.\n\n2. Factories and commercial establishments can also claim the central subsidy under it for their rooftop solar plants.\n\n3. Households can sell their surplus solar power to the electricity distribution companies.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "The scheme, launched on 13 February 2024 and approved by the Cabinet with an outlay of ₹75,021 crore, is for rooftop solar on one crore **households**.\n\n- **1 is correct.** The aim is free electricity of up to 300 units a month for these households; a 3 kW system can generate more than 300 units a month on average.\n- **2 is incorrect.** The central financial assistance is for residential rooftop solar only. Commercial and industrial consumers are not eligible for it.\n- **3 is correct.** Households save on their bills and can earn additional income by selling surplus power to the DISCOMs.\n\nHence 1 and 3 only. The scheme is expected to add 30 GW of rooftop solar capacity in the residential sector.\n\n*Made from statement I of UPSC 2025 GS Q70.*",
+  "facts": [
+   {
+    "claim": "The Cabinet approved PM-Surya Ghar: Muft Bijli Yojana with an outlay of ₹75,021 crore for rooftop solar and free electricity up to 300 units every month for one crore households; launched by the Prime Minister on 13 February 2024; central financial assistance is for residential rooftop solar; households can earn income by selling surplus power to DISCOMs; 30 GW addition in the residential sector.",
+    "basis": "Cabinet release of 29 February 2024 on PM-Surya Ghar: Muft Bijli Yojana, https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pm-surya-ghar-muft-bijli-yojana/"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-070-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-070",
+  "item": "2",
+  "itemText": "The Ministry of New and Renewable Energy aims to impart training on installation, operation, maintenance and repairs of solar rooftop systems at grassroot levels.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to the 'PM Surya Ghar: Muft Bijli Yojana' of the Ministry of New and Renewable Energy, consider the following statements:\n\n1. A Model Solar Village is to be developed in every district of the country.\n\n2. Urban Local Bodies and Panchayati Raj Institutions are given incentives for promoting rooftop solar installations in their areas.\n\n3. Households can take collateral-free loans at low interest for installing rooftop solar systems of up to 3 kW.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "Besides the subsidy and the training of people at the grassroots, the scheme has several features meant to spread rooftop solar quickly.\n\n- **1 is correct.** One Model Solar Village is to be developed in each district to act as a role model for the adoption of rooftop solar in rural areas.\n- **2 is correct.** Urban Local Bodies and Panchayati Raj Institutions get incentives for promoting installations in their areas.\n- **3 is correct.** Households can get collateral-free, low-interest loans (around 7 per cent at the time of approval) for systems of up to 3 kW.\n\nHence all three. The scheme also has a payment security component for renewable energy service company (RESCO) models and a fund for innovative projects.\n\n*Made from statement II of UPSC 2025 GS Q70.*",
+  "facts": [
+   {
+    "claim": "A Model Solar Village will be developed in each district; Urban Local Bodies and Panchayati Raj Institutions shall benefit from incentives for promoting rooftop solar installations; households can access collateral-free low-interest loans of around 7% for systems up to 3 kW; payment security for RESCO-based models and a fund for innovative projects.",
+    "basis": "Cabinet release of 29 February 2024 on PM-Surya Ghar: Muft Bijli Yojana, https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pm-surya-ghar-muft-bijli-yojana/"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "how-many: All four",
+  "shape": [
+   "how",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-070-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-070",
+  "item": "3",
+  "itemText": "It aims to create more than three lakhs skilled manpower through fresh skilling, and upskilling, under scheme component of capacity building.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-how-many",
+  "stem": "With reference to the subsidy (central financial assistance) given to households under the 'PM Surya Ghar: Muft Bijli Yojana', consider the following statements:\n\n1. At the benchmark prices fixed when the scheme was approved, the maximum subsidy a household can get is ₹78,000.\n\n2. No additional subsidy is given for rooftop solar capacity beyond 3 kW.\n\n3. A household applies through the National Portal and can itself select the vendor to install the system.\n\n4. The subsidy is given only to households that are below the poverty line.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "explanation": "The central financial assistance is 60 per cent of the system cost for capacity up to 2 kW and 40 per cent of the additional cost between 2 kW and 3 kW.\n\n- **1 is correct.** At the benchmark prices this works out to ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or more.\n- **2 is correct.** The assistance is capped at 3 kW, so a larger system gets the same ₹78,000.\n- **3 is correct.** Households apply on the National Portal, which also helps them choose the system size and a vendor.\n- **4 is incorrect.** There is no income test; any household with a suitable roof and a valid electricity connection can apply.\n\nSo only three. The scheme also plans to skill more than three lakh people.\n\n*Made from statement III of UPSC 2025 GS Q70.*",
+  "facts": [
+   {
+    "claim": "Central financial assistance of 60% of system cost for 2 kW systems and 40% of additional system cost between 2 and 3 kW, capped at 3 kW; at current benchmark prices ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or higher; households apply through the National Portal and select a vendor.",
+    "basis": "Cabinet release of 29 February 2024 on PM-Surya Ghar: Muft Bijli Yojana, https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pm-surya-ghar-muft-bijli-yojana/"
+   },
+   {
+    "claim": "Eligibility: the household must be Indian, own a house with a roof suitable for solar panels, have a valid electricity connection and not have availed any other solar subsidy; there is no income criterion. Households apply on the National Portal and select a vendor there.",
+    "basis": "PIB backgrounder on PM Surya Ghar: Muft Bijli Yojana, March 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025313520001.pdf (opened November 2026)"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   4,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-082-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-082",
+  "item": "1",
+  "itemText": "Indian Railways have prepared a National Rail Plan (NRP) to create a ‘future ready’ railway system by 2028.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to the National Rail Plan (NRP) for India – 2030, consider the following statements:\n\n1. It was prepared by NITI Aayog.\n\n2. It aims to raise the share of the Railways in freight traffic to 45 per cent.\n\n3. It aims to create capacity ahead of demand by 2030, which would cater to the growth in demand up to 2050.\n\n4. 'Vision 2024' was launched as part of it to speed up critical projects such as 100 per cent electrification.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4",
+   "c": "1, 3 and 4",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "explanation": "The National Rail Plan is a long-term plan to make the railway system 'future ready' by **2030**, not 2028.\n\n- **1 is incorrect.** It was prepared by Indian Railways (Ministry of Railways), not by NITI Aayog.\n- **2 is correct.** It seeks to raise the modal share of the Railways in freight from about 27 per cent to 45 per cent.\n- **3 is correct.** The objective is capacity ahead of demand by 2030 that can serve growth in demand right up to 2050.\n- **4 is correct.** Vision 2024 fast-tracks projects such as 100 per cent electrification, multi-tracking of congested routes and higher speeds on the Delhi-Howrah and Delhi-Mumbai routes.\n\nHence 2, 3 and 4. The plan also aims to raise the average speed of freight trains to 50 kmph.\n\n*Made from statement I of UPSC 2025 GS Q82.*",
+  "facts": [
+   {
+    "claim": "Indian Railways came up with the National Rail Plan; its objectives are to create capacity ahead of demand by 2030 that would cater to growth in demand up to 2050, to increase the modal share of Railways in freight from 27% to 45% by 2030, and to raise the average speed of freight trains from 22 kmph to 50 kmph; Vision 2024 was launched as part of it for accelerated implementation of critical projects such as 100% electrification, multi-tracking of congested routes and speed upgradation on the Delhi-Howrah and Delhi-Mumbai routes.",
+    "basis": "PIB, Ministry of Railways, Indian Railways issues draft National Rail Plan, 18 December 2020, https://pib.gov.in/PressReleasePage.aspx?PRID=1681727"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-082-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-082",
+  "item": "2",
+  "itemText": "‘Kavach’ is an Automatic Train Protection system developed in collaboration with Germany.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to 'Kavach', consider the following statements:\n\n1. It is an indigenously developed Automatic Train Protection system.\n\n2. It was adopted as the National Automatic Train Protection system of Indian Railways in 2020.\n\n3. It is meant only for trains running on dedicated high-speed rail corridors.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Kavach was not developed with Germany or any other country.\n\n- **1 is correct.** It is an indigenously developed Automatic Train Protection (ATP) system of Indian Railways.\n- **2 is correct.** After field trials on passenger trains from 2016, it was adopted as the National ATP system in July 2020. Version 4.0 was approved by RDSO in July 2024.\n- **3 is incorrect.** It is being installed on the existing network, starting with the high-density routes such as Delhi-Mumbai and Delhi-Howrah, and is to be provided on every locomotive of Indian Railways.\n\nHence 1 and 2 only.\n\n*Made from statement II of UPSC 2025 GS Q82.*",
+  "facts": [
+   {
+    "claim": "Kavach is an indigenously developed Automatic Train Protection system; first field trials on passenger trains started in February 2016; it was adopted as the National ATP system in July 2020; Kavach version 4.0 was approved by RDSO on 16 July 2024; it involves provision of Loco Kavach on each and every locomotive and track-side works on Golden Quadrilateral, Golden Diagonal and high-density routes.",
+    "basis": "PIB, Ministry of Railways, Kavach reaches new milestone with Version 4.0, 19 March 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2112824"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "how",
+   3,
+   1
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-082-3-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-082",
+  "item": "3",
+  "itemText": "‘Kavach’ system consists of RFID tags fitted on track in station section.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-how-many",
+  "stem": "With reference to the working of the 'Kavach' system on Indian Railways, consider the following statements:\n\n1. It automatically applies the brakes if the loco pilot fails to do so.\n\n2. It needs no equipment on the locomotive, since it works entirely from equipment fixed on the track.\n\n3. It is certified to Safety Integrity Level 2, which is the highest level of safety certification.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "Kavach helps the loco pilot keep the train within the permitted speed and prevents collisions and the passing of signals at danger.\n\n- **1 is correct.** If the loco pilot does not act in time, Kavach applies the brakes automatically. It also helps trains run safely in bad weather such as fog.\n- **2 is incorrect.** The system has several parts that talk to one another: RFID tags along the track, Station Kavach at stations and block sections, telecom towers, optical fibre cable, and **Loco Kavach on every locomotive**.\n- **3 is incorrect.** Kavach needs certification at Safety Integrity Level **4** (SIL-4), which is the highest level; levels run up to 4.\n\nSo only one.\n\n*Made from statement III of UPSC 2025 GS Q82.*",
+  "facts": [
+   {
+    "claim": "Kavach requires safety certification of the highest order (SIL-4); it applies the brakes automatically if the loco pilot fails to do so and helps trains run safely in inclement weather; its implementation involves Station Kavach at every station and block section, RFID tags along the track, telecom towers, optical fibre cable and Loco Kavach on every locomotive.",
+    "basis": "PIB, Ministry of Railways, Kavach reaches new milestone with Version 4.0, 19 March 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2112824"
+   },
+   {
+    "claim": "Safety integrity is categorised in levels, with Level 4 the highest.",
+    "basis": "PIB backgrounder on Kavach, December 2024, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/dec/doc20241210468801.pdf"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   2
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-085-d-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-085",
+  "item": "d",
+  "itemText": "silver nitrate and potassium chloride",
+  "role": "wrong-option",
+  "subject": "economy",
+  "topic": "agriculture-food",
+  "format": "statements-code",
+  "stem": "With reference to potassium chloride as a fertiliser in India, consider the following statements:\n\n1. Muriate of Potash (MOP) is, chemically, potassium chloride.\n\n2. India meets its requirement of Muriate of Potash entirely through imports.\n\n3. Muriate of Potash contains only about 20% potash (K₂O).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "explanation": "Potassium chloride is best known not as a cloud-seeding agent but as India's main potash fertiliser.\n\n- **1 is correct.** Muriate of Potash is potassium chloride (KCl). It is the principal potash fertiliser. Sulphate of Potash, the other common form, is free of chloride.\n- **2 is correct.** India does not mine potash commercially. In the case of MOP, 100% is imported, from countries such as Canada, Russia, Belarus, Israel and Jordan.\n- **3 is not correct.** MOP is a concentrated fertiliser with about 60% potash (K₂O). A low figure of about 14.5% applies to Potash Derived from Molasses, a by-product of the sugar industry promoted as a partial substitute.\n\n*Made from option (d) of UPSC 2025 GS Q85.*",
+  "facts": [
+   {
+    "claim": "Potassium chloride (KCl) is the principal fertiliser product with 60-62% K2O equivalent; the two most common forms are Muriate of Potash (MOP) and Sulphate of Potash (SOP), and SOP is free of chloride unlike MOP; the entire requirement of potash for fertiliser is met through imports (from Canada, Lithuania, Russia, Israel, Jordan, Belarus, Germany in 2019-20).",
+    "basis": "Indian Bureau of Mines, Indian Minerals Yearbook 2020, Potash chapter, https://www.ibm.gov.in/writereaddata/files/11182021152952Potash_2020.pdf"
+   },
+   {
+    "claim": "In the case of Muriate of Potash (MOP), 100% is still imported.",
+    "basis": "PIB backgrounder, 'Amrit Kaal: Empowering India's Farmers Through Strategic Fertilizer Policy', August 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202583598601.pdf"
+   },
+   {
+    "claim": "Potash Derived from Molasses (PDM) has minimum 14.5% potash and can be used as an alternative to MOP (Muriate of Potash with 60% potash content).",
+    "basis": "PIB (Ministry of Chemicals and Fertilizers), 4 February 2025, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2099748"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ },
+ {
+  "todo": "keep",
+  "shape": [
+   "code",
+   3,
+   3
+  ],
+  "checkFidelity": false,
+  "id": "op-2025-gs-089-1-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-089",
+  "item": "1",
+  "itemText": "In India, State Governments have no power for making rules for grant of concessions in respect of extraction of minor minerals even though such minerals are located in their territories.",
+  "role": "false-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "statements-code",
+  "stem": "With reference to minor minerals in India, consider the following statements:\n\n1. State Governments make the rules for granting quarry leases and mining leases for minor minerals.\n\n2. The rates of royalty on minor minerals are fixed by the State Governments.\n\n3. For minor minerals, the amount to be paid to the District Mineral Foundation is prescribed by the State Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "For minor minerals such as building stone, gravel and ordinary sand, the Mines and Minerals (Development and Regulation) Act, 1957 hands almost all regulation to the States.\n\n- **1 is correct.** Section 15 empowers State Governments to make rules for quarry leases, mining leases and other mineral concessions for minor minerals.\n- **2 is correct.** Royalty and dead rent on minor minerals are payable at the rates prescribed in the State's rules, not at the rates in the Second Schedule, which apply to major minerals.\n- **3 is correct.** Under Section 15A the State Government prescribes the payments that holders of minor mineral concessions make to the District Mineral Foundation.\n\nHence all three. What the Centre decides is which minerals are notified as minor.\n\n*Made from Statement I of UPSC 2025 GS Q89.*",
+  "facts": [
+   {
+    "claim": "The State Government may make rules for regulating the grant of quarry leases, mining leases or other mineral concessions in respect of minor minerals; royalty or dead rent on minor minerals is payable at the rate prescribed in the rules framed by the State Government.",
+    "basis": "Mines and Minerals (Development and Regulation) Act, 1957, Section 15(1) and 15(3)"
+   },
+   {
+    "claim": "The State Government may prescribe the payment by holders of concessions for minor minerals of amounts to the District Mineral Foundation.",
+    "basis": "Mines and Minerals (Development and Regulation) Act, 1957, Section 15A"
+   },
+   {
+    "claim": "'Minor minerals' means building stones, gravel, ordinary clay, ordinary sand other than sand used for prescribed purposes, and any other mineral which the Central Government may notify as a minor mineral.",
+    "basis": "Mines and Minerals (Development and Regulation) Act, 1957, Section 3(e)"
+   }
+  ],
+  "asOf": null,
+  "status": "checked"
+ },
+ {
+  "todo": "keep",
+  "shape": null,
+  "checkFidelity": false,
+  "id": "op-2025-gs-089-2-1",
+  "year": 2025,
+  "sourceQid": "2025-gs-089",
+  "item": "2",
+  "itemText": "In India, the Central Government has the power to notify minor minerals under the relevant law.",
+  "role": "true-statement",
+  "subject": "economy",
+  "topic": "industry-infrastructure",
+  "format": "direct",
+  "stem": "The Central Government has the power to notify a mineral as a minor mineral and to change that status. In February 2025, which one of the following sets of minerals did it shift from the list of minor minerals to the category of major minerals?",
+  "options": {
+   "a": "Barytes, felspar, mica and quartz",
+   "b": "Dolomite, gypsum, laterite and kaolin",
+   "c": "Lithium, niobium, tantalum and beryllium",
+   "d": "Building stone, gravel, ordinary clay and ordinary sand"
+  },
+  "answer": "a",
+  "explanation": "By a notification of 20 February 2025 the Ministry of Mines moved **barytes, felspar, mica and quartz** from the list of minor minerals to the category of major minerals.\n\nThe reason is their link with critical minerals. Quartz, felspar and mica occur in pegmatite rocks, which are a source of lithium, beryl, niobium, tantalum and other critical minerals; as minor mineral leases, these associated minerals were neither extracted nor reported. The move followed the approval of the National Critical Mineral Mission. Revenue from these mines continues to go to the States.\n\n- Option (c) lists minerals removed from the list of **atomic** minerals in 2023.\n- Option (d) lists the minor minerals named in the Act itself.\n\n*Made from Statement II of UPSC 2025 GS Q89.*",
+  "facts": [
+   {
+    "claim": "By gazette notification dated 20 February 2025 the Ministry of Mines shifted barytes, felspar, mica and quartz from the list of minor minerals to the category of major minerals; quartz, felspar and mica are found in pegmatite rocks, a source of critical minerals such as beryl, lithium, niobium and tantalum; revenue continues to accrue to the State Government; the move followed the approval of the National Critical Mineral Mission on 29 January 2025.",
+    "basis": "PIB, Ministry of Mines classifies Barytes, Felspar, Mica and Quartz as Major Minerals, 21 February 2025, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2105215&reg=3&lang=2"
+   },
+   {
+    "claim": "Dolomite, gypsum, laterite and kaolin are among the 31 minerals notified as minor minerals in February 2015 and were not part of the 2025 reclassification.",
+    "basis": "Indian Bureau of Mines, List of 31 notified non-metallic or industrial minerals, https://ibm.gov.in/IBMPortal/pages/List_of_31_notified_non_metallic_or_industrial_minerals"
+   },
+   {
+    "claim": "Lithium, niobium, tantalum and beryllium bearing minerals were omitted from the list of atomic minerals in 2023.",
+    "basis": "PIB, Ministry of Mines, 2 August 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1945102"
+   }
+  ],
+  "asOf": "November 2026",
+  "status": "checked-web"
+ }
+]

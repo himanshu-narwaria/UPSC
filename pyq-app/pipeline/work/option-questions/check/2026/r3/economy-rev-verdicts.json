@@ -1,0 +1,28 @@
+[
+ {
+  "id": "op-2026-gs-088-c-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key and all four statements are right (RBI release of 17 August 2021 re-read). The explanation stops at 67.0 for March 2025 although asOf is December 2026: the RBI published 70.0 for March 2026 on 16 July 2026. Latest value added to the explanation and to facts; nothing else changed.",
+  "fixed": {
+   "explanation": "The RBI introduced the FI-Index in August 2021 to measure financial inclusion on a single scale from 0 (complete exclusion) to 100 (full inclusion).\n\n- **1 is correct.** The RBI stated that the index was constructed without any base year.\n- **2 is correct.** The weights are Access 35%, **Usage 45%** and Quality 20%.\n- **3 is correct.** It covers banking, investments, insurance, postal and pension sectors, using 97 indicators.\n- **4 is correct.** It is published every July for the year ending March. It stood at 53.9 for March 2021, 67.0 for March 2025 and 70.0 for March 2026.\n\nSo all four statements are correct.\n\n*Made from option (c) of UPSC 2026 GS Q88.*",
+   "facts": [
+    {
+     "claim": "FI-Index introduced 17 August 2021; covers banking, investments, insurance, postal and pension sectors; sub-indices Access 35%, Usage 45%, Quality 20%; 97 indicators; no base year; 0-100 scale; published annually in July; value 53.9 for March 2021.",
+     "basis": "RBI press release 2021-2022/703, https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52068"
+    },
+    {
+     "claim": "FI-Index for March 2025 was 67.0 against 64.2 in March 2024.",
+     "basis": "RBI press release, Financial Inclusion Index for March 2025, https://website.rbi.org.in/web/rbi/-/press-releases/financial-inclusion-index-for-march-2025"
+    },
+    {
+     "claim": "FI-Index for March 2026 was 70.0 against 67.0 in March 2025 (published 16 July 2026).",
+     "basis": "RBI press release 2026-2027/686, Financial Inclusion Index for March 2026, https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63164"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ }
+]

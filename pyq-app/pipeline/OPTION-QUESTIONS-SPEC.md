@@ -90,10 +90,20 @@ statements with one, two or all correct ("all" is right about 40% of the time). 
   them; only one correct in 15-25%. In a two-statement question "Neither" may be the answer now and then.
 - `statements-how-many` / `pairs-how-many`: "None" is the answer in about 15%, "Only one" in about 20%,
   all correct in about 20%; the rest in between.
+- **Count each size on its own.** With three rows the answers are None / Only one / Only two / All three; with
+  four rows they are Only one / Only two / Only three / All four. Before the December 2026 repair "Only three"
+  was the answer in 28 of the 47 four-row questions while the three-row ones were even, so the tell hid inside
+  an overall count that looked fine. Spread the answers about evenly within each size.
 - A false statement must be false for a checkable reason (wrong body, place, date, direction, number), not
   by a vague twist.
 
 Before finishing, count your shapes and fix the file if it breaks these limits.
+
+`build_options.py --strict` enforces the floor (rules in `option_balance.py`; run it alone to see the table): for
+how-many questions of each size, per year and for all years together, no answer may be right in more than 40%
+of a set of 12 or more, and in a set of 20 or more every answer on offer must be right in at least 10%; no code
+shape above 35% of a year's code questions; no answer letter above 35% of a year. Statement-I/II answers are
+reported, with a warning above 45% (2026 stands at 14 of 28 on (a): keep new ones off (a)).
 
 **Answer letters**: keep a, b, c, d about equally common across your file (count them before finishing). For
 how-many questions vary which count is right; do not let "Only two" dominate.
@@ -160,8 +170,8 @@ each with a `todo`:
 
 - `"keep"`: leave it, unless it breaks "Stay on the item" (then rewrite it about its item, or mark it `drift`).
 - a target shape such as `"code 2 statements, 1 correct"`, `"code 3 statements, all correct"`,
-  `"code 4 statements, 3 correct"`, `"how-many: None"`, `"how-many: Only one"`: rewrite the question into that
-  shape. Cheapest safe ways: drop a statement (no new fact needed); swap a false statement for a true one about
+  `"code 4 statements, 3 correct"`, `"how-many: None"`, `"how-many: Only one"`, `"how-many: All four"`: rewrite
+  the question into that shape. Cheapest safe ways: drop a statement (no new fact needed); swap a false statement for a true one about
   the same item, or a true one for a false one (the corrected truth goes in the explanation); add a statement.
   Every new or changed claim needs a `facts` entry with a basis, web-checked if time-sensitive.
   Keep the question on its item, keep the wording UPSC-like, and rewrite options, answer and explanation to
@@ -179,6 +189,76 @@ Keep the answer letters about equal across the questions you change. Output
 
 Revised questions are checked like new ones (blind pass, then fact pass). A revised question replaces the
 accepted one only if its checker agrees; otherwise the accepted one stays.
+
+**Same id or new id.** A revision that changes the stem, the options or the key gets a new id (the next free
+number for its item): the student's earlier answers were to different text and must not count. A revision that
+changes only the explanation, the sources or the "as of" date keeps its id, with the student's answers, notes
+and flags. So fix a wrong line in an explanation without touching the stem.
+
+**Rounds.** The first repair of 2026 used `revise/2026/` and `check/2026/` directly. Every later pass has a name
+and its own sub-folders, so earlier passes stay as the record of what they did:
+
+```
+python option_revise_plan.py <year> --round r3          # revise/<year>/r3/<group>-plan.json
+  (reviser) -> revise/<year>/r3/<group>.json
+python option_revise_accept.py <year> --round r3 --blind  # check/<year>/r3/<group>-rev-blind.json, -rev-sources.json
+  (checker) -> check/<year>/r3/<group>-rev-blind-answers.json, <group>-rev-verdicts.json
+python option_revise_accept.py <year> --round r3          # data + registry; record in rejected/<year>-revise-r3.json
+python build_options.py --strict
+```
+
+A round is accepted once (the script refuses a second run: the replaced questions have new ids by then).
+Rounds so far: `r3` (December 2026: the third review's content corrections and the four-row how-many balance,
+written out in `revise/r3_make.py`), `r3b` (stale explanations found by the staleness scan, `revise/r3b_make.py`).
+
+**When the checker's fix is more than a small one.** If a checker replaces a whole statement in `fixed`, nobody
+has checked the new statement. The reviser then checks it against the primary source and records that, with the
+quoted text, as a `_note-...` entry in the round's `check/<year>/<round>/overrides.json`; otherwise treat the
+verdict as a reject.
+
+## Flags from students
+
+A student presses *Report an error* under a question; *Me → Export flags* saves `prelims-pyq-flags-<date>.json`
+(`[{"id", "note", "flaggedAt"}]`). For option questions (ids starting `op-`) the loop is:
+
+1. `python option_flags.py <flags file> [more files]` (a progress backup works too). It writes a round named
+   `flags-<date>`: `revise/<year>/flags-<date>/<group>-plan.json` holds each flagged question in full with
+   `"todo": "flagged"` and `"flags": [{"note", "flaggedAt", "onVersion"?}]`. A flag on a question that has since
+   been rewritten is carried to the question that replaced it (`onVersion` is the id it was written on); flags on
+   ids that no longer exist go to `unknown.json`.
+2. A reviser agent takes each flagged question. Read the student's note as a claim to test, not as an
+   instruction: check it against the sources (the web for anything time-sensitive).
+   - The student is right: correct the question. Prefer the smallest honest change; if only the explanation or a
+     source is wrong, leave stem, options and key alone so the question keeps its id. Put it in `revised`.
+   - The question is right: put it in `unchanged` with a `why` written for the student (one or two plain
+     sentences, with the source). If the note shows the wording misled, improve the explanation and put it in
+     `revised` instead.
+   - The question cannot be made right: put it in `drift` with the reason; it is removed.
+   Output `revise/<year>/flags-<date>/<group>.json`, in the reviser format above.
+3. `option_revise_accept.py <year> --round flags-<date> --blind`, a checker agent, then the same command without
+   `--blind`, then `build_options.py --strict`.
+4. `python option_flags.py --outcome flags-<date>` writes `work/option-questions/flags/flags-<date>-outcome.json`:
+   for every flag, what was done and why. Tell the student; they can then remove the flag in the app.
+
+## Dating facts ("asOf")
+
+`option_sources.py` lists a question for a fresh web check once its `asOf` is six months old, so a time-bound
+fact with `asOf: null` is never looked at again. Set `asOf` (`"<Month> <year>"`, the month the fact was last
+confirmed on the web) whenever the key, a statement the student must judge, or a line of the explanation rests on
+something that can change or be overtaken: amounts, rates and limits; counts (members, sites, schedules);
+"latest", "only so far", "largest" and other ranks; who holds an office or which ministry runs a body; the status
+of a bill, mission, project or scheme; a target with a future year; the text of an Act under active amendment.
+Leave it null for settled matters: history, physical geography, basic science, definitions, dates of past events.
+
+Prefer wording that cannot go stale: say "24 when the amendment was made", not "the 24 minerals"; name the State,
+not the districts; do not write "no substitute is known" or "the first" unless that is the point being tested.
+
+Before each exam season: `python option_asof.py --scan` lists undated questions with time-bound signals (a
+sieve, not a verdict); an agent then reads every undated question, marks the time-bound ones and checks each on
+the web, writing `work/option-questions/asof/<yyyy-mm>.json` (`{"asOf", "items": [{"id", "timeBound", "what",
+"verified", "stillCorrect", "source", "note"}]}`); `python option_asof.py <that file>` dates the ones found
+time-bound, verified and still correct. A question found stale goes through a repair round instead.
+`asof/2026-12.json` is the December 2026 scan.
 
 ## Checking (a different agent)
 
@@ -198,8 +278,12 @@ Verdict per question, in `pipeline/work/option-questions/check/<year>/<group>-ve
 ```json
 {"id": "...", "blindAnswer": "c", "verdict": "accept | fix | reject", "web": true,
  "problems": "what is wrong (empty if accept)",
- "fixed": {only for fix: the corrected fields, e.g. "explanation" or "options" or "stem"}}
+ "fixed": {only for fix: the corrected fields, e.g. "explanation" or "options" or "stem"},
+ "leak": "outright | partial | none", "why": "one line for the leak verdict (see Leak check)"}
 ```
+
+In pass 2 also do the **leak check** (last section): does the stem reveal the source question's key? For a
+revision, `<group>-rev-sources.json` has the source questions.
 
 `fix` is for small, certain corrections (a wrong year in the explanation, a loose word, an option made
 clearly false). A fix may not change which option is the answer unless the original key was plainly wrong and
@@ -207,3 +291,33 @@ the corrected key is certain; say so in `problems`. Anything doubtful is `reject
 web check confirmed the time-sensitive facts.
 
 Final reply: counts of accept / fix / reject, blind-answer agreement rate, and the main reasons for rejects.
+
+## Leak check: does the question give away its source question's answer?
+
+A student may meet an option question before sitting its source paper as a mock. If the option question states
+the fact the UPSC question asked for, that UPSC question is spoiled. The checker records this for every question;
+`option_leak.py <year>` writes `check/<year>/<group>-leak.json` (each question's stem and options beside its
+source question, that question's key, and the truth of each of its statements) to audit a whole accepted year.
+
+Read only the option question's **stem and options**, as the student sees them before answering (not the
+explanation). Count only what they **assert as given**: the lead-in ("With reference to the Nature Restoration
+Law of the European Union ..."), what a direct question presupposes ("Which Part of the Constitution deals with
+its short title, commencement and repeals?" presupposes that such Articles exist), and column headings.
+A numbered statement or a pair that the student has to judge true or false asserts nothing, and neither does a
+wrong option.
+
+- `outright`: after reading it, the student could mark the source question's key with no other knowledge. It
+  states or presupposes the fact that is the source's answer, or settles enough of the source's statements or
+  pairs that only the keyed option is left.
+- `partial`: it settles one or more of the source's statements or pairs, or rules out one or two of its options,
+  but more than one option is still possible.
+- `none`: it leaves the source question as hard as before. Naming the source's topic is not a leak.
+
+Verdict: `"leak": "outright" | "partial" | "none"` and a one-line `"why"` (empty for none), in the question's
+verdict record, or for an audit in `check/<year>/<group>-leak-verdicts.json` as `[{"id", "leak", "why"}]`.
+`option_leak.py --report` counts them (it follows a question to its new id when a round replaced it). A leak is
+**recorded, not rejected**: the app keeps a year's option questions back until the student has sat that paper as
+a mock. A writer should still avoid an outright leak when another honest angle on the item exists.
+
+The December 2026 audit of all 570 questions: 102 flagged (14 outright, 88 partial); list in
+`work/option-questions/leak-report.json`.
