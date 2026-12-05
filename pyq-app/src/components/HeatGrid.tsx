@@ -15,6 +15,8 @@ interface Props {
   /** link for a cell */
   cellTo: (rowId: string, col: number) => string
   unit?: string
+  /** what the rows are ("Subject", "Topic"): the heading of the first column, read out but not shown */
+  rowsLabel?: string
 }
 
 const STEPS = 12
@@ -23,7 +25,7 @@ const STEPS = 12
  * Year-by-category grid of counts. One hue, light to dark, with the number printed in
  * every cell so the colour is never the only carrier of the value.
  */
-export function HeatGrid({ caption, rows, cols, value, cellTo, unit = 'questions' }: Props) {
+export function HeatGrid({ caption, rows, cols, value, cellTo, unit = 'questions', rowsLabel = 'Row' }: Props) {
   let max = 0
   for (const r of rows) for (const c of cols) max = Math.max(max, value(r.id, c))
   const colTotals = cols.map((c) => rows.reduce((s, r) => s + value(r.id, c), 0))
@@ -34,7 +36,9 @@ export function HeatGrid({ caption, rows, cols, value, cellTo, unit = 'questions
         <caption>{caption}</caption>
         <thead>
           <tr>
-            <th />
+            <th scope="col">
+              <span className="sr-only">{rowsLabel}</span>
+            </th>
             {cols.map((c) => (
               <th key={c} scope="col">
                 {String(c).slice(2)}

@@ -256,6 +256,8 @@ export interface Settings {
   reserveYears?: number
   /** revision questions hide their options until you have recalled the answer; on unless turned off */
   recallRevision?: boolean
+  /** letter and number shortcut keys (A–D, 1–3, T, F) while answering; on unless turned off */
+  shortcuts?: boolean
 }
 
 export type QStatus = 'unattempted' | 'correct' | 'wrong'
