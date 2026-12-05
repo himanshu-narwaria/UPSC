@@ -141,6 +141,8 @@ export interface Srs {
 
 export interface QState {
   note?: string
+  /** when the note was last written or cleared (sync needs it apart from `u`, which every answer moves) */
+  nu?: number
   bookmarked?: boolean
   flag?: { text: string; t: number }
   srs?: Srs

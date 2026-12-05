@@ -26,6 +26,8 @@ export interface OptAttempt {
 export interface OptQState {
   bookmarked?: boolean
   note?: string
+  /** when the note was last written or cleared */
+  nu?: number
   /** "I think this question or its answer is wrong" */
   flag?: { text: string; t: number }
   /** place on the 1, 3, 7, 21, 60-day revision ladder (same rules as the main app) */
@@ -41,6 +43,11 @@ export interface OptProgress {
   settings: { recall?: boolean }
   settingsAt?: number
   savedAt?: number
+  /**
+   * Set when this section's progress is reset or replaced by an import. Copies from different epochs are
+   * never merged: the later epoch wins, so a reset on one device is not undone by another (as in the main store).
+   */
+  epoch?: number
 }
 
 export interface OptSummary {
@@ -88,6 +95,7 @@ export function cleanOptProgress(data: unknown): OptProgress | null {
       const s: OptQState = { u: typeof raw.u === 'number' ? raw.u : 0 }
       if (raw.bookmarked === true) s.bookmarked = true
       if (typeof raw.note === 'string' && raw.note.trim()) s.note = raw.note
+      if (typeof raw.nu === 'number') s.nu = raw.nu
       if (isObj(raw.flag) && typeof raw.flag.text === 'string' && typeof raw.flag.t === 'number') {
         s.flag = { text: raw.flag.text, t: raw.flag.t }
       }
@@ -116,11 +124,13 @@ export function cleanOptProgress(data: unknown): OptProgress | null {
     settings,
     settingsAt: typeof data.settingsAt === 'number' ? data.settingsAt : undefined,
     savedAt: typeof data.savedAt === 'number' ? data.savedAt : undefined,
+    ...(typeof data.epoch === 'number' && data.epoch > 0 ? { epoch: data.epoch } : {}),
   }
 }
 
 /** Everything on both sides kept: attempts joined (one per question and moment), the later per-question record and settings win. */
-export function mergeOptProgress(a: OptProgress, b: OptProgress): OptProgress {
+export function mergeOptProgress(a: OptProgress, b: OptProgress, opts: { ignoreEpoch?: boolean } = {}): OptProgress {
+  if (!opts.ignoreEpoch && (a.epoch ?? 0) !== (b.epoch ?? 0)) return (a.epoch ?? 0) > (b.epoch ?? 0) ? a : b
   const byKey = new Map<string, OptAttempt>()
   for (const x of [...a.attempts, ...b.attempts]) {
     const k = `${x.qid}|${x.t}`
@@ -139,6 +149,7 @@ export function mergeOptProgress(a: OptProgress, b: OptProgress): OptProgress {
     settings: bNewer ? b.settings : a.settings,
     settingsAt: Math.max(a.settingsAt ?? 0, b.settingsAt ?? 0) || undefined,
     savedAt: Math.max(a.savedAt ?? 0, b.savedAt ?? 0) || undefined,
+    ...(Math.max(a.epoch ?? 0, b.epoch ?? 0) ? { epoch: Math.max(a.epoch ?? 0, b.epoch ?? 0) } : {}),
   }
 }
 
@@ -273,6 +284,12 @@ export function loadOptProgress(): Promise<void> {
   return loaded
 }
 
+/** Be told of every change (used by cloud sync). */
+export function subscribeOptProgress(cb: () => void): () => void {
+  listeners.add(cb)
+  return () => listeners.delete(cb)
+}
+
 export function getOptProgress(): OptProgress {
   return state
 }
@@ -317,7 +334,7 @@ export const optActions = {
     mutate((p) => ({ ...p, q: patchQ(p.q, qid, { bookmarked: !p.q[qid]?.bookmarked }) }))
   },
   setNote(qid: string, note: string) {
-    mutate((p) => ({ ...p, q: patchQ(p.q, qid, { note: note.trim() ? note : undefined }) }))
+    mutate((p) => ({ ...p, q: patchQ(p.q, qid, { note: note.trim() ? note : undefined, nu: Date.now() }) }))
   },
   setFlag(qid: string, text: string | null) {
     mutate((p) => ({ ...p, q: patchQ(p.q, qid, { flag: text === null ? undefined : { text, t: Date.now() } }) }))
@@ -334,7 +351,9 @@ export const optActions = {
     } catch {
       /* no undo without IndexedDB */
     }
-    mutate((p) => (how === 'merge' ? mergeOptProgress(p, incoming) : { ...incoming }))
+    mutate((p) =>
+      how === 'merge' ? { ...mergeOptProgress(p, incoming, { ignoreEpoch: true }), epoch: p.epoch } : { ...incoming, epoch: Date.now() },
+    )
     saveIdb()
   },
   /** An import that brought no answers for this section: nothing here to undo, so drop any older snapshot. */
@@ -355,9 +374,19 @@ export const optActions = {
     }
     if (!before) return
     const restored = before
-    mutate(() => restored)
+    mutate(() => ({ ...restored, epoch: Date.now() }))
     saveIdb()
     await optActions.forgetUndo()
+  },
+  /** Take in progress from cloud sync (see the main store's adoptSynced). */
+  adoptSynced(remote: OptProgress, how: 'merge' | 'replace') {
+    mutate((p) => (how === 'replace' ? { ...remote } : { ...mergeOptProgress(p, remote, { ignoreEpoch: true }), epoch: remote.epoch }))
+    saveIdb()
+  },
+  /** Empty this device's copy before someone else signs in here. */
+  clearDevice() {
+    mutate(() => emptyOptProgress())
+    saveIdb()
   },
   /** Clear answers and per-question records (called alongside "Delete all my progress"); kept for one undo. */
   async reset() {
@@ -368,7 +397,7 @@ export const optActions = {
     } catch {
       /* ignore */
     }
-    mutate((p) => ({ ...emptyOptProgress(), settings: p.settings, settingsAt: p.settingsAt }))
+    mutate((p) => ({ ...emptyOptProgress(), settings: p.settings, settingsAt: p.settingsAt, epoch: Date.now() }))
     saveIdb()
   },
 }

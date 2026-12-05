@@ -12,6 +12,8 @@ import MockResult from './pages/MockResult'
 import MockRun from './pages/MockRun'
 import Mocks from './pages/Mocks'
 import Practice from './pages/Practice'
+import Mentor from './pages/Mentor'
+import MentorAspirant from './pages/MentorAspirant'
 import OptionPractice from './pages/OptionPractice'
 import OptionsHome from './pages/OptionsHome'
 import Repeats from './pages/Repeats'
@@ -44,6 +46,7 @@ function screenName(pathname: string, subjectName: (id: string) => string | unde
     '/trends': 'Trends',
     '/repeats': 'What UPSC repeats',
     '/options': 'From the options',
+    '/mentor': "Aspirants' progress",
     '/options/practice': 'From the options · practice',
     '/me': 'My numbers',
   }
@@ -97,6 +100,8 @@ function Shell() {
           <Route path="/trends" element={<Trends />} />
           <Route path="/repeats" element={<Repeats />} />
           <Route path="/options" element={<OptionsHome />} />
+          <Route path="/mentor" element={<Mentor />} />
+          <Route path="/mentor/:id" element={<MentorAspirant />} />
           <Route path="/options/practice" element={<OptionPractice />} />
           <Route path="/me" element={<Me />} />
           <Route path="*" element={<Home />} />

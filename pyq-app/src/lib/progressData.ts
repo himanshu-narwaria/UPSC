@@ -53,6 +53,7 @@ function cleanQState(v: unknown): QState | null {
   if (!isObj(v)) return null
   const s: QState = {}
   if (str(v.note)?.trim()) s.note = v.note as string
+  if (num(v.nu) !== undefined) s.nu = v.nu as number
   if (v.bookmarked === true) s.bookmarked = true
   if (isObj(v.flag) && str(v.flag.text) !== undefined) s.flag = { text: v.flag.text as string, t: num(v.flag.t) ?? 0 }
   if (isObj(v.srs) && num(v.srs.box) !== undefined && num(v.srs.due) !== undefined) {

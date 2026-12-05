@@ -1,5 +1,5 @@
 import { del, get, set } from 'idb-keyval'
-import { useSyncExternalStore } from 'react'
+import { createContext, useContext, useSyncExternalStore } from 'react'
 import type {
   Attempt,
   Choice,
@@ -149,14 +149,28 @@ export function getProgress(): Progress {
   return state
 }
 
+/**
+ * Set by the mentors' dashboard around one aspirant's page: every screen inside then shows that aspirant's
+ * progress instead of the person using the app. Read-only by design: actions still act on your own progress.
+ */
+export const ViewProgressContext = createContext<Progress | null>(null)
+
 export function useProgress(): Progress {
-  return useSyncExternalStore(
+  const viewing = useContext(ViewProgressContext)
+  const live = useSyncExternalStore(
     (cb) => {
       listeners.add(cb)
       return () => listeners.delete(cb)
     },
     () => state,
   )
+  return viewing ?? live
+}
+
+/** Be told of every change (used by cloud sync to know when there is something to send). */
+export function subscribeProgress(cb: () => void): () => void {
+  listeners.add(cb)
+  return () => listeners.delete(cb)
 }
 
 function patchQ(q: Progress['q'], qid: string, patch: Partial<QState>, u: number = Date.now()): Progress['q'] {
@@ -295,7 +309,7 @@ export const actions = {
     })
   },
   setNote(qid: string, note: string) {
-    mutate((p) => ({ ...p, q: patchQ(p.q, qid, { note: note.trim() ? note : undefined }) }))
+    mutate((p) => ({ ...p, q: patchQ(p.q, qid, { note: note.trim() ? note : undefined, nu: Date.now() }) }))
   },
   toggleBookmark(qid: string) {
     mutate((p) => ({ ...p, q: patchQ(p.q, qid, { bookmarked: !p.q[qid]?.bookmarked }) }))
@@ -401,6 +415,21 @@ export const actions = {
     syncFromDisk()
     await stashForUndo('reset')
     mutate((p) => ({ ...emptyProgress(), settings: p.settings, settingsAt: p.settingsAt, epoch: Date.now() }))
+    saveIdb()
+  },
+
+  /**
+   * Take in progress from cloud sync. 'merge' joins it with anything answered while the sync ran (and takes
+   * the server's epoch); 'replace' is for when another device reset or replaced this person's progress.
+   */
+  adoptSynced(remote: Progress, how: 'merge' | 'replace') {
+    mutate((p) => (how === 'replace' ? { ...remote } : { ...mergeProgress(p, remote, { ignoreEpoch: true }), epoch: remote.epoch }))
+    saveIdb()
+  },
+
+  /** Empty this device's copy without the undo or a new epoch: used before someone else signs in here. */
+  clearDevice() {
+    mutate(() => emptyProgress())
     saveIdb()
   },
 }

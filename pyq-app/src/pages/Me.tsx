@@ -15,6 +15,7 @@ import { activityByDay, daysUntil, DEFAULT_GOAL, GOAL_CHOICES, RESERVE_CHOICES, 
 import { coverage, newPerDay } from '../lib/plan'
 import { usePractice } from '../lib/usePractice'
 import type { AnswerStatus, PaperKind, Progress } from '../types'
+import { AccountCard } from '../components/AccountCard'
 
 function download(name: string, data: unknown) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }))
@@ -39,7 +40,7 @@ const STATUS_LABEL: Record<AnswerStatus, string> = {
   missing: 'No answer yet',
 }
 
-function ConfidenceTable({ paper }: { paper: PaperKind }) {
+export function ConfidenceTable({ paper }: { paper: PaperKind }) {
   const bank = useBank()
   const progress = useProgress()
   const rows = confidenceStats(bank, progress, paper)
@@ -359,6 +360,8 @@ export default function Me() {
       <h1 className="h1-second" id="backup-settings">
         Backup and settings
       </h1>
+
+      <AccountCard />
 
       <section className="card section">
         <h2>Back up my progress</h2>

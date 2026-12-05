@@ -12,6 +12,13 @@ to the same place.)
 **On your phone:** double-click **`Use on phone.bat`**, keep its window open, and on a phone that is
 on the same Wi-Fi open the "Network" address it prints (for example `http://192.168.1.20:4173`).
 
+**Recording everyone's progress** (optional): with a Supabase project set up as in `supabase/SETUP.md`,
+aspirants sign in on *Me → Account and sync* with an emailed 6-digit code, agree to a short notice, and from
+then on their progress syncs by itself and is the same on every device they sign in on. Mentors and the owner
+get *Mentor dashboard*: every aspirant's progress, the whole group's weak topics, reported errors, and
+people and invites. Aspirants see only their own; mentors see everyone's progress but not notes; only the
+owner sees notes and changes roles (enforced in the database). Until it is set up nothing changes.
+
 **On the hosted site** (if you have put it online): it can be installed like an app and works with no
 connection. Open it once while connected, then choose "Add to Home screen" or "Install" in the browser's menu.
 The app and every question are kept on the device; a scanned page is kept once you have opened it. *Me* shows
@@ -203,6 +210,9 @@ The source data lives in `data/`, one file per paper:
   agents → `option_revise_accept.py <year>` repairs an accepted year (a revision replaces a question only if its
   checker agrees); `option_sources.py` opens every source link and lists dated facts older than six months, which
   should be web-checked again before each exam season.
+- `supabase/schema.sql`: the database for recording progress (tables, access rules, sync functions);
+  `supabase/access-test.sql` checks the access rules on the real database; `supabase/SETUP.md` has the steps.
+  The app side is `src/lib/cloud/` (sync rules in `rows.ts` and `engine.ts`, unit-tested in `sync.test.ts`).
 - `data/figures/`: figure and passage crops
 
 After editing any of these, rebuild the bank the app loads, then the app:
@@ -233,7 +243,9 @@ the fix set, the "how many" drill, recall-first revision, the final weeks, the r
 "leave this set?" question, pop-ups, tables, 200% text, contrast, the drill exit);
 `node scripts/concepts-check.mjs` (the repeated-concepts screens); `node scripts/options-check.mjs` (From the
 options: practice, separation from UPSC progress, backup round trip); `node scripts/offline-check.mjs` (the
-hosted app opens with no connection; each bank ships once). The instructions used to produce each data stage are in
+hosted app opens with no connection; each bank ships once); `node scripts/cloud-check.mjs` (recording
+progress end to end against an in-browser demo server: sign-in, consent, sync, sign-out and back, a second
+person on one device, the owner's and a mentor's dashboard and what each may see). The instructions used to produce each data stage are in
 `pipeline/*-SPEC.md`.
 
 To fix a question someone flagged in the app: *Me → Export flags* gives the question ids; edit the
