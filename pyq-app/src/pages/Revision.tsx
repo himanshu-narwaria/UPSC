@@ -1,17 +1,22 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { Stat } from '../components/Bars'
-import { useBank } from '../lib/bank'
+import { paperLabel, useBank } from '../lib/bank'
 import { bankLink, dueQuestions } from '../lib/filters'
 import { okToReplace, startSession } from '../lib/session'
 import { dayNumber, dayToDate, INTERVALS } from '../lib/srs'
 import { useProgress } from '../lib/store'
-import { daysUntil, reservedPapers } from '../lib/today'
+import { daysUntil, DEFAULT_GOAL, reservedPapers } from '../lib/today'
 import { withTwins } from '../lib/insights'
+import { OPT_REVISION_A_DAY, optShareToday } from '../lib/optionPlan'
+import { saveOptSession } from '../lib/optionSession'
+import { useOptProgress } from '../lib/optionStore'
+import { nextMock, outlookText, plannedMock, revisionOutlook } from '../lib/plan'
 import type { PaperKind } from '../types'
 
 export default function Revision() {
   const bank = useBank()
   const progress = useProgress()
+  const optProgress = useOptProgress()
   const navigate = useNavigate()
   const today = dayNumber()
   const due = dueQuestions(bank.questions, progress, today)
@@ -64,6 +69,19 @@ export default function Revision() {
 
   const dueGs = due.filter((q) => q.paper === 'gs').length
   const dueCsat = due.length - dueGs
+  // where each paper's revision is heading at the pace kept (the same words as on Today)
+  const goal = progress.settings?.dailyGoal ?? DEFAULT_GOAL
+  const outlooks = (['gs', 'csat'] as const).map((p) => ({
+    paper: p,
+    o: revisionOutlook(bank, progress, p, goal, today, left, plannedMock(bank, progress, p, nextMock(bank, progress, p, left, today, optProgress), today)),
+  }))
+  // From the options keeps its own queue; a day's share of it is offered here so it is not forgotten
+  const optShare = optShareToday(optProgress, today)
+  const startOptions = () => {
+    if (!optShare.share.length) return
+    saveOptSession({ title: 'From the options · due for revision', ids: optShare.share, index: 0, answered: {}, back: '/revision' })
+    navigate('/options/practice')
+  }
 
   return (
     <div className="page">
@@ -108,6 +126,33 @@ export default function Revision() {
           </p>
         )}
       </div>
+
+      {outlooks.map(({ paper, o }) =>
+        o.behind ? (
+          <p key={paper} className="behind-note">
+            <strong>
+              {paperLabel(paper)}: {o.backlog} due.
+            </strong>{' '}
+            {outlookText(o)}
+          </p>
+        ) : null,
+      )}
+
+      {optShare.due.length > 0 && (
+        <section className="card section options-due">
+          <div>
+            <span className="options-badge">Not UPSC questions</span>
+            <h2>From the options: {optShare.due.length} due</h2>
+            <p className="muted small">
+              Its own queue, not counted above. It comes {OPT_REVISION_A_DAY} a day, most urgent first, so it does not crowd out your UPSC
+              revision.
+            </p>
+          </div>
+          <button className="btn btn-quiet" disabled={!optShare.share.length} onClick={startOptions}>
+            {optShare.share.length ? `Revise today's ${optShare.share.length}` : "Today's share is done"}
+          </button>
+        </section>
+      )}
 
       {sweep.length > 0 && (
         <section className={'card section sweep' + (left !== null && left >= 0 && left <= 45 ? ' is-near' : '')}>

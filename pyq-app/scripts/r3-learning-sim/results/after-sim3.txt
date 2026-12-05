@@ -1,0 +1,185 @@
+
+## D1 DEFAULT user: goal 20, GS tab only, CSAT block when nudged (70%), GS mocks when due (60%/day), concept card 1 day in 4, From the options 10/day without its revision
+d30: GS due 31 (plan: only just holding (about 56 waiting then); add 5 a day -> 3 days), CSAT due 14; tried GS 19% CSAT 4% (of non-reserved); plan says: will reach 86% of GS, all of it needs about 25 a day; still wrong GS 13 CSAT 7; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 244 (plan: will not catch up in the next two weeks (about 289 waiting then); add 30 a day -> more than 42 days), CSAT due 30; tried GS 46% CSAT 9% (of non-reserved); plan says: will reach 58% of GS, all of it needs about 75 a day; still wrong GS 19 CSAT 9; options done 180, options due 109; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d120: GS due 325 (plan: will not catch up in the next two weeks (about 441 waiting then); add 30 a day -> more than 42 days), CSAT due 36; tried GS 56% CSAT 12% (of non-reserved); plan says: will reach 63% of GS, all of it needs about 110 a day; still wrong GS 30 CSAT 14; options done 440, options due 287; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 437 (plan: will not catch up in the next two weeks (about 490 waiting then); add 30 a day -> more than 42 days), CSAT due 44; tried GS 67% CSAT 14% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 350 a day; still wrong GS 43 CSAT 14; options done 570, options due 400; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 420 (plan: will not catch up in the next two weeks (about 467 waiting then); add 30 a day -> more than 42 days), CSAT due 48; tried GS 68% CSAT 15% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 2915 a day; still wrong GS 34 CSAT 18; options done 570, options due 400; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 446 (plan: will not catch up in the next two weeks (about 480 waiting then); add 30 a day -> more than 42 days), CSAT due 56; tried GS 70% CSAT 16% (of non-reserved); still wrong GS 6 CSAT 23; options done 570, options due 400; reserved now 2024-csat,2025-csat,2026-csat
+attended 151 days; minutes/attended day mean 48 median 49 p90 69
+revision lateness GS median 5 p90 23 (second half of run: median 9 p90 32); CSAT revisions served 153, median late 11
+mocks and suggested tests sat 5: 2024-gs@d34 2025-gs@d69 2026-gs@d104 2016-gs@d140 gs-mixed@d168; GS days from "due now" to sat: 8,0,0,0,1; days the GS mock was held for revision: 51
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options); 2016: 19 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 234
+timed tests: {"csat-block":38,"gs-mixed":1}; CSAT card shown on 55 days
+behind on 130 attended days; plan said "back on schedule in about N days" 9 times, true within 1.5N+1 days 9 (100%); said "will not catch up in the next two weeks" 103 times, still behind 2 weeks later 103 (100%)
+From the options: first 2026 item on d104, first 2025 item on d69; option items answered while their paper was still kept for a mock: 0 of 570
+concept card answers 51, of which answered again within a day of a previous answer: 0
+
+## D1-dump (same seed as D1)
+d30: GS due 31 (plan: only just holding (about 56 waiting then); add 5 a day -> 3 days), CSAT due 14; tried GS 19% CSAT 4% (of non-reserved); plan says: will reach 86% of GS, all of it needs about 25 a day; still wrong GS 13 CSAT 7; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 244 (plan: will not catch up in the next two weeks (about 289 waiting then); add 30 a day -> more than 42 days), CSAT due 30; tried GS 46% CSAT 9% (of non-reserved); plan says: will reach 58% of GS, all of it needs about 75 a day; still wrong GS 19 CSAT 9; options done 180, options due 109; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d120: GS due 325 (plan: will not catch up in the next two weeks (about 441 waiting then); add 30 a day -> more than 42 days), CSAT due 36; tried GS 56% CSAT 12% (of non-reserved); plan says: will reach 63% of GS, all of it needs about 110 a day; still wrong GS 30 CSAT 14; options done 440, options due 287; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 437 (plan: will not catch up in the next two weeks (about 490 waiting then); add 30 a day -> more than 42 days), CSAT due 44; tried GS 67% CSAT 14% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 350 a day; still wrong GS 43 CSAT 14; options done 570, options due 400; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 420 (plan: will not catch up in the next two weeks (about 467 waiting then); add 30 a day -> more than 42 days), CSAT due 48; tried GS 68% CSAT 15% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 2915 a day; still wrong GS 34 CSAT 18; options done 570, options due 400; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 446 (plan: will not catch up in the next two weeks (about 480 waiting then); add 30 a day -> more than 42 days), CSAT due 56; tried GS 70% CSAT 16% (of non-reserved); still wrong GS 6 CSAT 23; options done 570, options due 400; reserved now 2024-csat,2025-csat,2026-csat
+attended 151 days; minutes/attended day mean 48 median 49 p90 69
+revision lateness GS median 5 p90 23 (second half of run: median 9 p90 32); CSAT revisions served 153, median late 11
+mocks and suggested tests sat 5: 2024-gs@d34 2025-gs@d69 2026-gs@d104 2016-gs@d140 gs-mixed@d168; GS days from "due now" to sat: 8,0,0,0,1; days the GS mock was held for revision: 51
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options); 2016: 19 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 234
+timed tests: {"csat-block":38,"gs-mixed":1}; CSAT card shown on 55 days
+behind on 130 attended days; plan said "back on schedule in about N days" 9 times, true within 1.5N+1 days 9 (100%); said "will not catch up in the next two weeks" 103 times, still behind 2 weeks later 103 (100%)
+From the options: first 2026 item on d104, first 2025 item on d69; option items answered while their paper was still kept for a mock: 0 of 570
+concept card answers 51, of which answered again within a day of a previous answer: 0
+
+## D2 same, but From the options revision done too
+d30: GS due 31 (plan: only just holding (about 56 waiting then); add 5 a day -> 3 days), CSAT due 14; tried GS 19% CSAT 4% (of non-reserved); plan says: will reach 86% of GS, all of it needs about 25 a day; still wrong GS 13 CSAT 7; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 223 (plan: will not catch up in the next two weeks (about 273 waiting then); add 30 a day -> more than 42 days), CSAT due 31; tried GS 46% CSAT 9% (of non-reserved); plan says: will reach 58% of GS, all of it needs about 75 a day; still wrong GS 19 CSAT 8; options done 190, options due 94; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d120: GS due 337 (plan: will not catch up in the next two weeks (about 459 waiting then); add 30 a day -> more than 42 days), CSAT due 37; tried GS 55% CSAT 12% (of non-reserved); plan says: will reach 61% of GS, all of it needs about 110 a day; still wrong GS 24 CSAT 8; options done 430, options due 263; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 404 (plan: will not catch up in the next two weeks (about 462 waiting then); add 30 a day -> more than 42 days), CSAT due 52; tried GS 67% CSAT 14% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 350 a day; still wrong GS 36 CSAT 17; options done 570, options due 389; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 428 (plan: will not catch up in the next two weeks (about 469 waiting then); add 30 a day -> more than 42 days), CSAT due 51; tried GS 68% CSAT 15% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 2955 a day; still wrong GS 31 CSAT 16; options done 570, options due 379; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 450 (plan: will not catch up in the next two weeks (about 466 waiting then); add 30 a day -> more than 42 days), CSAT due 59; tried GS 70% CSAT 17% (of non-reserved); still wrong GS 4 CSAT 18; options done 570, options due 381; reserved now 2024-csat,2025-csat,2026-csat
+attended 150 days; minutes/attended day mean 57 median 52 p90 84
+revision lateness GS median 5 p90 23 (second half of run: median 7 p90 36); CSAT revisions served 155, median late 9
+mocks and suggested tests sat 5: 2024-gs@d34 2025-gs@d69 2026-gs@d105 2016-gs@d140 gs-mixed@d166; GS days from "due now" to sat: 8,0,0,0,0; days the GS mock was held for revision: 49
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options); 2016: 19 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 231
+timed tests: {"csat-block":39,"gs-mixed":1}; CSAT card shown on 55 days
+behind on 129 attended days; plan said "back on schedule in about N days" 9 times, true within 1.5N+1 days 9 (100%); said "will not catch up in the next two weeks" 104 times, still behind 2 weeks later 104 (100%)
+From the options: first 2026 item on d105, first 2025 item on d69; option items answered while their paper was still kept for a mock: 0 of 570
+concept card answers 43, of which answered again within a day of a previous answer: 0
+
+## S1 SERIOUS: goal 40 GS + CSAT tab goal 15, 95% days, all mocks when due (90%), GS mixed weekly, options 15/day + revision
+d30: GS due 154 (plan: will not catch up in the next two weeks (about 206 waiting then); add 25 a day -> 13 days), CSAT due 95; tried GS 48% CSAT 31% (of non-reserved); plan says: will reach 92% of GS, all of it needs about 45 a day; still wrong GS 32 CSAT 14; options done 75, options due 1; reserved now 2026-csat,2026-gs
+d60: GS due 194 (plan: will not catch up in the next two weeks (about 355 waiting then); add 30 a day -> 26 days), CSAT due 161; tried GS 66% CSAT 44% (of non-reserved); plan says: will reach 86% of GS, all of it needs about 55 a day; still wrong GS 21 CSAT 19; options done 304, options due 171; reserved now 2026-gs
+d90: GS due 346 (plan: will not catch up in the next two weeks (about 419 waiting then); add 30 a day -> 34 days), CSAT due 241; tried GS 83% CSAT 58% (of non-reserved); plan says: will reach 95% of GS, all of it needs about 50 a day; still wrong GS 22 CSAT 28; options done 570, options due 373; reserved now none
+d120: GS due 441 (plan: will not catch up in the next two weeks (about 516 waiting then); add 30 a day -> 42 days), CSAT due 315; tried GS 98% CSAT 74% (of non-reserved); plan says: will reach 100% of GS; still wrong GS 37 CSAT 43; options done 570, options due 349; reserved now none
+d150: GS due 416 (plan: will not catch up in the next two weeks (about 499 waiting then); add 30 a day -> more than 42 days), CSAT due 376; tried GS 100% CSAT 83% (of non-reserved); plan says: will reach 100% of GS; still wrong GS 26 CSAT 44; options done 570, options due 341; reserved now none
+d158: GS due 407 (plan: will not catch up in the next two weeks (about 471 waiting then); add 30 a day -> more than 42 days), CSAT due 389; tried GS 100% CSAT 84% (of non-reserved); plan says: will reach 100% of GS; still wrong GS 26 CSAT 39; options done 570, options due 330; reserved now none
+d179: GS due 416 (plan: will not catch up in the next two weeks (about 454 waiting then); add 30 a day -> more than 42 days), CSAT due 381; tried GS 100% CSAT 86% (of non-reserved); still wrong GS 15 CSAT 6; options done 570, options due 351; reserved now none
+attended 178 days; minutes/attended day mean 134 median 122 p90 162
+revision lateness GS median 4 p90 16 (second half of run: median 6 p90 41); CSAT revisions served 2195, median late 7
+mocks and suggested tests sat 10: 2024-gs@d5 2024-csat@d6 2025-csat@d23 2025-gs@d26 2026-csat@d44 2026-gs@d61 2018-csat@d79 2016-csat@d114 csat-maths@d142 csat-rc@d167; GS days from "due now" to sat: 0,0,0; days the GS mock was held for revision: 15
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 382
+timed tests: {"gs-mixed":25,"csat-maths":1,"csat-rc":1}; CSAT card shown on 0 days
+behind on 163 attended days; plan said "back on schedule in about N days" 9 times, true within 1.5N+1 days 0 (0%); said "will not catch up in the next two weeks" 133 times, still behind 2 weeks later 133 (100%)
+From the options: first 2026 item on d61, first 2025 item on d26; option items answered while their paper was still kept for a mock: 0 of 570
+concept card answers 73, of which answered again within a day of a previous answer: 0
+
+## B1 BUSY: goal 20, 65% days, CSAT block 50%, mocks 40%, no options
+d30: GS due 19 (plan: up to date), CSAT due 7; tried GS 13% CSAT 3% (of non-reserved); plan says: will reach 39% of GS, all of it needs about 40 a day; still wrong GS 4 CSAT 3; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d120: GS due 284 (plan: will not catch up in the next two weeks (about 379 waiting then); add 30 a day -> more than 42 days), CSAT due 21; tried GS 48% CSAT 8% (of non-reserved); plan says: will reach 54% of GS, all of it needs about 130 a day; still wrong GS 33 CSAT 6; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 346 (plan: will not catch up in the next two weeks (about 355 waiting then); add 30 a day -> more than 42 days), CSAT due 33; tried GS 54% CSAT 10% (of non-reserved); plan says: will reach 54% of GS, all of it needs about 4075 a day; still wrong GS 40 CSAT 8; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 403 (plan: will not catch up in the next two weeks (about 430 waiting then); add 30 a day -> more than 42 days), CSAT due 38; tried GS 61% CSAT 12% (of non-reserved); still wrong GS 6 CSAT 10; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 116 days; minutes/attended day mean 41 median 32 p90 49
+revision lateness GS median 6 p90 23 (second half of run: median 8 p90 38); CSAT revisions served 97, median late 12
+mocks and suggested tests sat 4: 2024-gs@d44 2025-gs@d76 2026-gs@d111 2016-gs@d162; GS days from "due now" to sat: 1,0,0,16; days the GS mock was held for revision: 31
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options); 2016: 15 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 236
+timed tests: {"csat-block":27}; CSAT card shown on 54 days
+behind on 99 attended days; plan said "back on schedule in about N days" 4 times, true within 1.5N+1 days 4 (100%); said "will not catch up in the next two weeks" 73 times, still behind 2 weeks later 72 (99%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 26, of which answered again within a day of a previous answer: 0
+
+## D0 Today only (goal 20), no mocks, no options, no concept card, CSAT block when nudged
+d30: GS due 13 (plan: up to date), CSAT due 8; tried GS 16% CSAT 4% (of non-reserved); plan says: will reach 42% of GS, all of it needs about 40 a day; still wrong GS 6 CSAT 2; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 14 (plan: up to date), CSAT due 24; tried GS 32% CSAT 8% (of non-reserved); plan says: will reach 54% of GS, all of it needs about 60 a day; still wrong GS 7 CSAT 4; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d120: GS due 52 (plan: will not catch up in the next two weeks (about 116 waiting then); add 30 a day -> 20 days), CSAT due 36; tried GS 39% CSAT 12% (of non-reserved); plan says: will reach 45% of GS, all of it needs about 105 a day; still wrong GS 6 CSAT 8; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d150: GS due 103 (plan: will not catch up in the next two weeks (about 131 waiting then); add 20 a day -> 13 days), CSAT due 45; tried GS 45% CSAT 14% (of non-reserved); plan says: will reach 47% of GS, all of it needs about 430 a day; still wrong GS 8 CSAT 12; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d179: GS due 38 (plan: only just holding (about 47 waiting then); add 30 a day -> more than 42 days), CSAT due 50; tried GS 46% CSAT 17% (of non-reserved); still wrong GS 5 CSAT 10; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+attended 144 days; minutes/attended day mean 37 median 32 p90 49
+revision lateness GS median 1 p90 9 (second half of run: median 1 p90 13); CSAT revisions served 140, median late 13
+mocks and suggested tests sat 0: ; GS days from "due now" to sat: ; days the GS mock was held for revision: 0
+GS papers at the moment they were sat: -
+revision items created by full mocks (due next day after the mock): 0
+timed tests: {"csat-block":38}; CSAT card shown on 51 days
+behind on 114 attended days; plan said "back on schedule in about N days" 27 times, true within 1.5N+1 days 24 (89%); said "will not catch up in the next two weeks" 53 times, still behind 2 weeks later 47 (89%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 0, of which answered again within a day of a previous answer: 0
+
+## D0m Today only (goal 20) + GS mocks when due, no options, no concept
+d30: GS due 13 (plan: up to date), CSAT due 8; tried GS 16% CSAT 4% (of non-reserved); plan says: will reach 42% of GS, all of it needs about 40 a day; still wrong GS 6 CSAT 2; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 121 (plan: will not catch up in the next two weeks (about 241 waiting then); add 30 a day -> more than 42 days), CSAT due 15; tried GS 30% CSAT 6% (of non-reserved); plan says: will reach 44% of GS, all of it needs about 65 a day; still wrong GS 12 CSAT 5; options done 0, options due 0; reserved now 2024-csat,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 194 (plan: will not catch up in the next two weeks (about 292 waiting then); add 30 a day -> more than 42 days), CSAT due 23; tried GS 41% CSAT 9% (of non-reserved); plan says: will reach 51% of GS, all of it needs about 80 a day; still wrong GS 16 CSAT 7; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d120: GS due 265 (plan: will not catch up in the next two weeks (about 377 waiting then); add 30 a day -> more than 42 days), CSAT due 37; tried GS 52% CSAT 11% (of non-reserved); plan says: will reach 58% of GS, all of it needs about 125 a day; still wrong GS 20 CSAT 5; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 361 (plan: will not catch up in the next two weeks (about 413 waiting then); add 30 a day -> more than 42 days), CSAT due 44; tried GS 64% CSAT 14% (of non-reserved); plan says: will reach 66% of GS, all of it needs about 385 a day; still wrong GS 25 CSAT 6; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 152 days; minutes/attended day mean 40 median 32 p90 49
+revision lateness GS median 4 p90 23 (second half of run: median 5 p90 30); CSAT revisions served 147, median late 12
+mocks and suggested tests sat 5: 2024-gs@d32 2025-gs@d68 2026-gs@d103 2016-gs@d138 gs-mixed@d166; GS days from "due now" to sat: 0,1,0,0,1; days the GS mock was held for revision: 55
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options); 2016: 15 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 227
+timed tests: {"csat-block":38,"gs-mixed":1}; CSAT card shown on 52 days
+behind on 131 attended days; plan said "back on schedule in about N days" 11 times, true within 1.5N+1 days 8 (73%); said "will not catch up in the next two weeks" 103 times, still behind 2 weeks later 103 (100%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 0, of which answered again within a day of a previous answer: 0
+
+## D3 default + Revise 15 more on half of days
+d30: GS due 72 (plan: will not catch up in the next two weeks (about 136 waiting then); add 30 a day -> more than 42 days), CSAT due 5; tried GS 27% CSAT 3% (of non-reserved); plan says: will reach 73% of GS, all of it needs about 30 a day; still wrong GS 44 CSAT 0; options done 0, options due 0; reserved now 2024-csat,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 190 (plan: will not catch up in the next two weeks (about 321 waiting then); add 30 a day -> more than 42 days), CSAT due 22; tried GS 46% CSAT 9% (of non-reserved); plan says: will reach 61% of GS, all of it needs about 75 a day; still wrong GS 17 CSAT 10; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d120: GS due 268 (plan: will not catch up in the next two weeks (about 439 waiting then); add 30 a day -> more than 42 days), CSAT due 33; tried GS 55% CSAT 11% (of non-reserved); plan says: will reach 60% of GS, all of it needs about 125 a day; still wrong GS 30 CSAT 9; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 358 (plan: will not catch up in the next two weeks (about 418 waiting then); add 30 a day -> more than 42 days), CSAT due 41; tried GS 67% CSAT 14% (of non-reserved); plan says: will reach 69% of GS, all of it needs about 365 a day; still wrong GS 41 CSAT 10; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 365 (plan: will not catch up in the next two weeks (about 443 waiting then); add 30 a day -> more than 42 days), CSAT due 39; tried GS 69% CSAT 15% (of non-reserved); plan says: will reach 69% of GS, all of it needs about 3095 a day; still wrong GS 18 CSAT 16; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 342 (plan: will not catch up in the next two weeks (about 418 waiting then); add 30 a day -> more than 42 days), CSAT due 43; tried GS 71% CSAT 17% (of non-reserved); still wrong GS 6 CSAT 14; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 149 days; minutes/attended day mean 49 median 49 p90 72
+revision lateness GS median 3 p90 23 (second half of run: median 8 p90 25); CSAT revisions served 150, median late 9
+mocks and suggested tests sat 5: 2024-gs@d28 2025-gs@d65 2026-gs@d100 2016-gs@d135 gs-mixed@d163; GS days from "due now" to sat: 1,0,0,0,0; days the GS mock was held for revision: 54
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options); 2016: 16 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 242
+timed tests: {"csat-block":39,"gs-mixed":1}; CSAT card shown on 51 days
+behind on 129 attended days; plan said "back on schedule in about N days" 1 times, true within 1.5N+1 days 1 (100%); said "will not catch up in the next two weeks" 106 times, still behind 2 weeks later 106 (100%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 49, of which answered again within a day of a previous answer: 0
+
+## G30: goal 30, GS tab only, CSAT block when nudged, GS mocks 60%
+d30: GS due 63 (plan: will not catch up in the next two weeks (about 162 waiting then); add 10 a day -> 3 days), CSAT due 4; tried GS 28% CSAT 4% (of non-reserved); plan says: will reach 82% of GS, all of it needs about 40 a day; still wrong GS 16 CSAT 2; options done 0, options due 0; reserved now 2024-csat,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 125 (plan: will not catch up in the next two weeks (about 204 waiting then); add 30 a day -> 14 days), CSAT due 20; tried GS 41% CSAT 6% (of non-reserved); plan says: will reach 62% of GS, all of it needs about 65 a day; still wrong GS 21 CSAT 7; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d90: GS due 133 (plan: will not catch up in the next two weeks (about 252 waiting then); add 30 a day -> 24 days), CSAT due 22; tried GS 47% CSAT 8% (of non-reserved); plan says: will reach 61% of GS, all of it needs about 85 a day; still wrong GS 11 CSAT 6; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d120: GS due 209 (plan: will not catch up in the next two weeks (about 249 waiting then); add 30 a day -> 16 days), CSAT due 35; tried GS 57% CSAT 11% (of non-reserved); plan says: will reach 64% of GS, all of it needs about 125 a day; still wrong GS 16 CSAT 11; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 245 (plan: will not catch up in the next two weeks (about 314 waiting then); add 30 a day -> 30 days), CSAT due 48; tried GS 65% CSAT 13% (of non-reserved); plan says: will reach 66% of GS, all of it needs about 405 a day; still wrong GS 19 CSAT 13; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 268 (plan: will not catch up in the next two weeks (about 333 waiting then); add 30 a day -> 20 days), CSAT due 52; tried GS 68% CSAT 14% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 3155 a day; still wrong GS 15 CSAT 15; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 146 days; minutes/attended day mean 55 median 47 p90 67
+revision lateness GS median 4 p90 14 (second half of run: median 5 p90 33); CSAT revisions served 143, median late 9
+mocks and suggested tests sat 6: 2024-gs@d21 2025-gs@d56 2026-gs@d92 gs-mixed@d124 gs-mixed@d154 gs-mixed@d177; GS days from "due now" to sat: 0,1,1,4,1,1; days the GS mock was held for revision: 55
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 171
+timed tests: {"csat-block":37,"gs-mixed":3}; CSAT card shown on 55 days
+behind on 128 attended days; plan said "back on schedule in about N days" 3 times, true within 1.5N+1 days 3 (100%); said "will not catch up in the next two weeks" 107 times, still behind 2 weeks later 107 (100%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 55, of which answered again within a day of a previous answer: 0
+
+## C1 NEW: the default user who also presses "Revise N more" on 7 days in 10 it shows
+d30: GS due 29 (plan: up to date), CSAT due 14; tried GS 20% CSAT 4% (of non-reserved); plan says: will reach 89% of GS, all of it needs about 25 a day; still wrong GS 15 CSAT 7; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 125 (plan: will not catch up in the next two weeks (about 249 waiting then); add 30 a day -> more than 42 days), CSAT due 36; tried GS 53% CSAT 9% (of non-reserved); plan says: will reach 69% of GS, all of it needs about 65 a day; still wrong GS 45 CSAT 14; options done 260, options due 159; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 148 (plan: will not catch up in the next two weeks (about 249 waiting then); add 30 a day -> more than 42 days), CSAT due 54; tried GS 67% CSAT 15% (of non-reserved); plan says: will reach 68% of GS, all of it needs about 365 a day; still wrong GS 8 CSAT 21; options done 570, options due 409; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 91 (plan: will not catch up in the next two weeks (about 233 waiting then); add 30 a day -> more than 42 days), CSAT due 56; tried GS 69% CSAT 15% (of non-reserved); plan says: will reach 69% of GS, all of it needs about 3095 a day; still wrong GS 7 CSAT 21; options done 570, options due 409; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 48 (plan: will not catch up in the next two weeks (about 147 waiting then); add 30 a day -> more than 42 days), CSAT due 61; tried GS 73% CSAT 17% (of non-reserved); still wrong GS 12 CSAT 19; options done 570, options due 409; reserved now 2024-csat,2025-csat,2026-csat
+attended 152 days; minutes/attended day mean 70 median 75 p90 107
+revision lateness GS median 1 p90 7 (second half of run: median 1 p90 9); CSAT revisions served 162, median late 15
+mocks and suggested tests sat 7: 2024-gs@d37 2025-gs@d64 2026-gs@d88 gs-mixed@d116 gs-mixed@d146 gs-mixed@d169 gs-mixed@d178; GS days from "due now" to sat: 11,0,1,0,2,0,1; days the GS mock was held for revision: 39
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 185
+timed tests: {"csat-block":39,"gs-mixed":4}; CSAT card shown on 51 days
+behind on 129 attended days; plan said "back on schedule in about N days" 9 times, true within 1.5N+1 days 9 (100%); said "will not catch up in the next two weeks" 103 times, still behind 2 weeks later 103 (100%)
+"Revise N more" pressed on 81 days, 2278 extra revision answers
+From the options: first 2026 item on d88, first 2025 item on d64; option items answered while their paper was still kept for a mock: 0 of 570
+concept card answers 69, of which answered again within a day of a previous answer: 0
+
+## C2 NEW: goal 30, presses "Revise N more" on 7 days in 10 it shows
+d30: GS due 20 (plan: up to date), CSAT due 5; tried GS 29% CSAT 4% (of non-reserved); plan says: will reach 92% of GS, all of it needs about 35 a day; still wrong GS 10 CSAT 3; options done 0, options due 0; reserved now 2024-csat,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 19 (plan: up to date), CSAT due 20; tried GS 43% CSAT 7% (of non-reserved); plan says: will reach 66% of GS, all of it needs about 65 a day; still wrong GS 15 CSAT 5; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d90: GS due 40 (plan: up to date), CSAT due 29; tried GS 56% CSAT 10% (of non-reserved); plan says: will reach 70% of GS, all of it needs about 75 a day; still wrong GS 10 CSAT 4; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d120: GS due 54 (plan: will not catch up in the next two weeks (about 127 waiting then); add 10 a day -> 2 days), CSAT due 36; tried GS 66% CSAT 11% (of non-reserved); plan says: will reach 73% of GS, all of it needs about 100 a day; still wrong GS 6 CSAT 5; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 71 (plan: will not catch up in the next two weeks (about 158 waiting then); add 20 a day -> 11 days), CSAT due 47; tried GS 81% CSAT 15% (of non-reserved); plan says: will reach 81% of GS, all of it needs about 1890 a day; still wrong GS 9 CSAT 14; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 23 (plan: up to date), CSAT due 48; tried GS 85% CSAT 17% (of non-reserved); still wrong GS 10 CSAT 11; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 146 days; minutes/attended day mean 72 median 70 p90 97
+revision lateness GS median 1 p90 5 (second half of run: median 1 p90 5); CSAT revisions served 134, median late 12
+mocks and suggested tests sat 11: 2024-gs@d21 2025-gs@d42 2026-gs@d65 gs-mixed@d80 gs-mixed@d94 gs-mixed@d109 gs-mixed@d123 gs-mixed@d137 gs-mixed@d156 gs-mixed@d167 gs-mixed@d174; GS days from "due now" to sat: 0,0,2,1,0,1,0,0,0,0,0; days the GS mock was held for revision: 4
+GS papers at the moment they were sat: 2024: 0 seen (0 through options); 2025: 0 seen (0 through options); 2026: 0 seen (0 through options)
+revision items created by full mocks (due next day after the mock): 164
+timed tests: {"csat-block":38,"gs-mixed":8}; CSAT card shown on 51 days
+behind on 114 attended days; plan said "back on schedule in about N days" 7 times, true within 1.5N+1 days 7 (100%); said "will not catch up in the next two weeks" 93 times, still behind 2 weeks later 14 (15%)
+"Revise N more" pressed on 80 days, 1654 extra revision answers
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 64, of which answered again within a day of a previous answer: 0

@@ -1,5 +1,6 @@
 import type { PaperKind, Progress, Question } from '../types'
 import type { BankIndex } from './bank'
+import { nextConcept, type Tried } from './concepts'
 import { dueQuestions } from './filters'
 import { isScorable } from './scoring'
 import { dayNumber } from './srs'
@@ -16,6 +17,31 @@ const MIN_FRESH = 5
 const MIN_FRESH_BEHIND = 2
 /** revision counts as "behind" once more than this many days of it are waiting */
 const BEHIND_DAYS = 2
+/**
+ * Share of the final-weeks set kept for past mistakes not yet put right, however much revision is due.
+ * Without it a student with a large backlog never met the sweep at all: revision took every place.
+ */
+const SWEEP_SHARE = 1 / 3
+
+export interface SetShape {
+  /** revision answers a day the set is built round (the goal less a few places for new questions) */
+  pace: number
+  /** more than two days of revision are waiting, so new questions are slowed to two a day */
+  behind: boolean
+  /** revision places in today's set for this backlog, and the places left for new questions */
+  revision: number
+  fresh: number
+}
+
+/** How a day's set of `goal` questions divides between revision and new questions when `due` are waiting. */
+export function setShape(goal: number, due: number): SetShape {
+  const floor = Math.min(MIN_FRESH, Math.ceil(goal / 2))
+  const pace = Math.max(1, goal - floor)
+  const behind = due > pace * BEHIND_DAYS
+  const minFresh = behind ? Math.min(MIN_FRESH_BEHIND, floor) : floor
+  const revision = Math.min(due, Math.max(0, goal - minFresh))
+  return { pace, behind, revision, fresh: goal - revision }
+}
 
 /** Answers given on each local day (every answer counts, including revision and mocks). */
 export function activityByDay(progress: Progress): Map<number, number> {
@@ -68,7 +94,7 @@ export interface Mission {
   backlog: number
   /** days of revision waiting at the set's pace, when revision is behind; 0 when it is not */
   behindDays: number
-  /** final weeks: past mistakes not yet put right, after the revision that is due */
+  /** final weeks: past mistakes not yet put right; they get a third of the set even when revision would fill it */
   sweep: Question[]
   /** how many of `fresh` are mixed in from other topics already started (the rest are from `focus`) */
   mixed: number
@@ -116,8 +142,9 @@ const FOCUS_SHARE = 2 / 3
  * third mixed from other topics you have started, so the set is not one topic for days on end. Mixing
  * trains telling topics apart, as the exam paper demands.
  *
- * In the final weeks (`final`), no new questions: revision first, then past mistakes not yet put right,
- * confident mistakes first, then the newest papers first.
+ * In the final weeks (`final`), no new questions: revision, and past mistakes not yet put right (confident
+ * mistakes first, then the newest papers first). The mistakes get a third of the set even when the revision
+ * that is due could fill all of it, and more when little revision is due.
  */
 export function buildMission(
   bank: BankIndex,
@@ -130,24 +157,28 @@ export function buildMission(
 ): Mission {
   // revision first, up to all but a few places; new questions fill the rest
   const dueAll = dueQuestions(bank.questions, progress, today).filter((q) => q.paper === paper)
-  const floor = Math.min(MIN_FRESH, Math.ceil(goal / 2))
-  const pace = Math.max(1, goal - floor)
-  const behindDays = dueAll.length > pace * BEHIND_DAYS ? Math.ceil(dueAll.length / pace) : 0
+  const shape = setShape(goal, dueAll.length)
+  const behindDays = shape.behind ? Math.ceil(dueAll.length / shape.pace) : 0
   const summary = summarize(progress)
 
   if (final) {
-    const due = dueAll.slice(0, goal)
-    const inSet = new Set(due.map((q) => q.id))
     const sure = (id: string) => summary.get(id)?.first.confidence === 'sure' || !!progress.q[id]?.srs?.hot
-    const sweep = bank.questions
-      .filter((q) => q.paper === paper && !inSet.has(q.id) && summary.get(q.id)?.status === 'wrong')
+    const mistakes = bank.questions
+      .filter((q) => q.paper === paper && summary.get(q.id)?.status === 'wrong')
       .sort((a, b) => Number(sure(b.id)) - Number(sure(a.id)) || b.year - a.year || a.number - b.number)
-      .slice(0, goal - due.length)
+    // revision takes two thirds of the places at most; the sweep takes the rest, and any place revision leaves
+    let due = dueAll.slice(0, Math.max(0, goal - Math.ceil(goal * SWEEP_SHARE)))
+    const inDue = new Set(due.map((q) => q.id))
+    const sweep = mistakes.filter((q) => !inDue.has(q.id)).slice(0, goal - due.length)
+    if (due.length + sweep.length < goal) {
+      // few past mistakes left: revision has the places they do not need
+      const inSweep = new Set(sweep.map((q) => q.id))
+      due = dueAll.filter((q) => !inSweep.has(q.id)).slice(0, goal - sweep.length)
+    }
     return { due, fresh: [], sweep, mixed: 0, backlog: dueAll.length, behindDays, focus: null, reason: '', final: true }
   }
 
-  const minFresh = behindDays ? Math.min(MIN_FRESH_BEHIND, floor) : floor
-  let due = dueAll.slice(0, Math.max(0, goal - minFresh))
+  let due = dueAll.slice(0, shape.revision)
   const want = goal - due.length
 
   interface Bucket {
@@ -243,6 +274,34 @@ export function buildMission(
     reason,
     final: false,
   }
+}
+
+/** A question answered today or yesterday is left out of the repeated-concept set. */
+export const CONCEPT_REST_DAYS = 2
+
+/**
+ * The repeated concept to practise next, with its set: questions last answered wrong, then untried ones.
+ * A question answered in the last two days is left out and does not make its concept "one to fix": it
+ * is due again tomorrow at the earliest, answering it sooner does not move it up the revision ladder,
+ * and getting it right a day after reading the explanation shows little. One answer in three on this
+ * card was such a repeat in the 180-day simulation.
+ */
+export function restedConcept(
+  bank: BankIndex,
+  progress: Progress,
+  paper: PaperKind,
+  reserved: Set<string> = reservedPapers(bank, progress),
+  today: number = dayNumber(),
+) {
+  const view = new Map<string, Tried>()
+  for (const [id, s] of summarize(progress)) {
+    const rested = today - dayNumber(s.last.t) >= CONCEPT_REST_DAYS
+    view.set(id, rested ? s : { firstCorrect: s.firstCorrect, status: 'correct' })
+  }
+  const next = nextConcept(bank, paper, view, reserved)
+  if (!next) return null
+  const set = [...next.state.playable.filter((q) => view.get(q.id)?.status === 'wrong'), ...next.state.untried]
+  return set.length ? { ...next, set } : null
 }
 
 /** Questions first answered before today: their statements may go into the drill. */

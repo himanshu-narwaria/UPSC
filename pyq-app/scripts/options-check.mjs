@@ -50,6 +50,11 @@ for (const [label, viewport] of [['phone', { width: 390, height: 844 }], ['lapto
   await page.locator('.option').first().click()
   await page.locator('.conf-sure').click()
   await page.waitForSelector('.answer-panel')
+  // a year's option questions stay locked while its paper is kept for a mock (see r3-learning-check.mjs);
+  // this student keeps no papers back, so the section is open
+  await page.goto(base + '#/me')
+  await page.waitForSelector('h1')
+  await page.locator('select').filter({ has: page.locator('option', { hasText: '5 years for mocks' }) }).selectOption('0')
   await page.goto(base + '#/')
   await page.waitForSelector('.mission')
   const before = await mainStore(page)

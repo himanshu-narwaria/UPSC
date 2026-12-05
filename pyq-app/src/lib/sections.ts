@@ -2,7 +2,9 @@ import type { MockSession, PaperKind, Progress, Question } from '../types'
 import type { BankIndex } from './bank'
 import { paperLabel } from './bank'
 import { GS_CUTOFF } from './cutoffs'
+import { dueQuestions } from './filters'
 import { CSAT_QUALIFYING, isScorable } from './scoring'
+import { dayNumber } from './srs'
 import { summarize } from './store'
 
 /**
@@ -26,12 +28,15 @@ export const SECONDS_PER_QUESTION: Record<PaperKind, number> = { gs: 72, csat: 9
 
 export const SECTIONS: SectionPlan[] = [
   { kind: 'gs-mixed', paper: 'gs', title: 'GS mixed test', blurb: '25 questions across subjects in the exam’s mix, 30 minutes', size: 25 },
-  { kind: 'csat-block', paper: 'csat', title: 'CSAT daily block', blurb: 'One passage and five maths or reasoning questions, about 12 minutes', size: 8 },
+  { kind: 'csat-block', paper: 'csat', title: 'CSAT daily block', blurb: 'One passage and five maths or reasoning questions, about 12 minutes; half of it is CSAT revision when some is due', size: 8 },
   { kind: 'csat-rc', paper: 'csat', title: 'Comprehension test', blurb: 'About 20 questions on whole passages, 30 minutes', size: 20 },
   { kind: 'csat-maths', paper: 'csat', title: 'Maths and data test', blurb: '20 numeracy and data questions, 30 minutes', size: 20 },
   { kind: 'csat-reasoning', paper: 'csat', title: 'Reasoning test', blurb: '20 reasoning and decision questions, 30 minutes', size: 20 },
 ]
 export const sectionPlan = (kind: SectionKind) => SECTIONS.find((s) => s.kind === kind)!
+
+/** Of the daily block's five maths and reasoning places, how many may go to revision that is due. */
+const BLOCK_DUE_SINGLES = 3
 
 const MATHS = new Set(['numeracy', 'data-interpretation'])
 const REASONING = new Set(['reasoning', 'decision-making'])
@@ -51,6 +56,12 @@ function shuffled<T>(list: T[], seed: number): T[] {
 /**
  * The questions for a timed test: questions not tried yet come first, and papers kept for full mocks
  * are left out. When too few untried ones are left, the ones tried longest ago fill up.
+ *
+ * The CSAT daily block is the exception: CSAT revision that is due goes into it first, for about half
+ * of it (up to three of the five maths and reasoning places, most urgent first; and on every other block
+ * the passage with the most due questions). A student who only ever opens the GS tab met no CSAT revision
+ * at all otherwise: 170 questions were waiting after six months. Only half, because a block made wholly
+ * of revision stopped bringing new CSAT questions: 6% of CSAT tried in six months instead of 39%.
  */
 export function buildSection(
   bank: BankIndex,
@@ -58,6 +69,7 @@ export function buildSection(
   kind: SectionKind,
   reserved: Set<string>,
   seed: number = Date.now(),
+  today: number = dayNumber(),
 ): Question[] {
   const plan = sectionPlan(kind)
   const summary = summarize(progress)
@@ -88,9 +100,22 @@ export function buildSection(
   if (kind === 'csat-maths') return singles(MATHS, plan.size)
   if (kind === 'csat-reasoning') return singles(REASONING, plan.size)
   if (kind === 'csat-block') {
-    const p = passages(1)
-    const mixed = ordered(bank.questions.filter((q) => open(q) && (MATHS.has(q.subject) || REASONING.has(q.subject)) && !q.passageId)).slice(0, 5)
-    return [...p, ...mixed]
+    const due = dueQuestions(bank.questions.filter((q) => q.paper === 'csat' && isScorable(q)), progress, today)
+    // the passage with the most questions due, if any; otherwise the least-tried one
+    const dueByPassage = new Map<string, number>()
+    for (const q of due) if (q.subject === 'comprehension' && q.passageId) dueByPassage.set(q.passageId, (dueByPassage.get(q.passageId) ?? 0) + 1)
+    const top = [...dueByPassage.entries()].sort((a, b) => b[1] - a[1])[0]
+    // a due passage on every other block (the first, third, ... sat), a new one in between
+    const blocksSat = progress.mocks.filter((m) => m.section === 'csat-block' && m.submittedAt).length
+    const p =
+      top && blocksSat % 2 === 0
+        ? bank.questions.filter((q) => q.passageId === top[0] && q.paper === 'csat' && isScorable(q)).sort((a, b) => a.number - b.number)
+        : passages(1)
+    const single = (q: Question) => (MATHS.has(q.subject) || REASONING.has(q.subject)) && !q.passageId
+    const dueSingles = due.filter(single).slice(0, BLOCK_DUE_SINGLES)
+    const have = new Set(dueSingles.map((q) => q.id))
+    const mixed = ordered(bank.questions.filter((q) => open(q) && single(q) && !have.has(q.id))).slice(0, 5 - dueSingles.length)
+    return [...p, ...dueSingles, ...mixed]
   }
   // GS: subjects in the shares of the last five papers
   const recentYears = new Set(bank.years.slice(0, 5))

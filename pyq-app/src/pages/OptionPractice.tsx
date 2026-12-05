@@ -9,7 +9,9 @@ import { shortcutBlocked } from '../lib/keys'
 import { asQuestion, itemLabel, sourceLabel, useOptionBank, type OptionQuestion } from '../lib/optionBank'
 import { clearOptSession, saveOptSession, validOptSession, type OptSession } from '../lib/optionSession'
 import { WHY_LABEL } from '../lib/insights'
-import { loadOptProgress, optActions, useOptProgress } from '../lib/optionStore'
+import { lockedOptYears, optPlayable } from '../lib/optionPlan'
+import { getOptProgress, loadOptProgress, optActions, summarizeOpt, useOptProgress } from '../lib/optionStore'
+import { useProgress } from '../lib/store'
 import { dayNumber, dayToDate } from '../lib/srs'
 import { CONFIDENCE_LABEL } from '../lib/stats'
 import { subjectStyle } from '../lib/subjects'
@@ -19,6 +21,10 @@ const LEVELS: Confidence[] = ['sure', 'fair', 'guess']
 
 export default function OptionPractice() {
   const loaded = useOptionBank()
+  const bank = useBank()
+  const main = useProgress()
+  // years whose GS paper is still kept for a mock: their questions are not shown (see optionPlan.ts)
+  const locked = useMemo(() => lockedOptYears(bank, main), [bank, main])
   useEffect(() => {
     void loadOptProgress()
   }, [])
@@ -33,13 +39,17 @@ export default function OptionPractice() {
     )
   }
   if (!loaded) return <p className="boot">Loading the practice questions…</p>
-  return <Runner byId={loaded.byId} />
+  return <Runner byId={loaded.byId} locked={locked} />
 }
 
-function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
+function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: Set<number> }) {
   const navigate = useNavigate()
   const progress = useOptProgress()
-  const [session, setSession] = useState<OptSession | null>(() => validOptSession((id) => byId.has(id)))
+  // a saved set, or a link, cannot bring in questions of a locked year (only ones answered before the lock)
+  const [session, setSession] = useState<OptSession | null>(() => {
+    const answered = summarizeOpt(getOptProgress())
+    return validOptSession((id) => byId.has(id) && optPlayable(id, locked, answered))
+  })
   const [selected, setSelected] = useState<Choice | null>(null)
   const [peeked, setPeeked] = useState(false)
   const [optionsShown, setOptionsShown] = useState(false)
@@ -120,7 +130,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
       <div className="page">
         <div className="empty">
           <h2>No set is open</h2>
-          <p>Pick a paper in From the options.</p>
+          <p>Pick a paper in From the options. A year opens once you have sat that GS paper as a mock.</p>
           <Link className="btn" to="/options">
             From the options
           </Link>
@@ -285,7 +295,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
             </div>
           )}
 
-          {revealed && <OptionAnswer key={oq.id} oq={oq} choice={shownChoice} />}
+          {revealed && <OptionAnswer key={oq.id} oq={oq} choice={shownChoice} sourceHidden={locked.has(oq.year)} />}
         </article>
       </div>
 
@@ -302,7 +312,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
   )
 }
 
-function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | null }) {
+function OptionAnswer({ oq, choice, sourceHidden }: { oq: OptionQuestion; choice: Choice | null; sourceHidden: boolean }) {
   const bank = useBank()
   const [scan, setScan] = useState(false)
   const source = bank.byId.get(oq.sourceQid)
@@ -375,7 +385,12 @@ function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | nul
           {links.length > 0 && <p className="muted small">Links open in your browser and need the internet.</p>}
         </details>
       )}
-      {source && (
+      {source && sourceHidden && (
+        <p className="muted small source-hidden">
+          The UPSC question it comes from ({sourceLabel(oq.sourceQid)}) stays hidden until you have sat the {oq.year} GS paper as a mock.
+        </p>
+      )}
+      {source && !sourceHidden && (
         <details className="source-q">
           <summary>
             The UPSC question it comes from: <strong>{sourceLabel(oq.sourceQid)}</strong>, {itemLabel(oq)}

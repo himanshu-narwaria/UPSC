@@ -8,6 +8,10 @@ import { okToReplace, startSession, type Session } from '../lib/session'
 import { CONFIDENCE_LABEL, pct } from '../lib/stats'
 import { useProgress } from '../lib/store'
 import { freshScore } from '../lib/seen'
+import { useOptProgress } from '../lib/optionStore'
+import { backlogOf, CATCH_UP_DAYS, mockRevision } from '../lib/plan'
+import { dayNumber } from '../lib/srs'
+import { DEFAULT_GOAL, setShape } from '../lib/today'
 import { mockPaper, mockQuestions, mockTitle, sectionMark } from '../lib/sections'
 import { usePractice } from '../lib/usePractice'
 import type { Question } from '../types'
@@ -38,6 +42,7 @@ export default function MockResult() {
   const { id = '' } = useParams()
   const bank = useBank()
   const progress = useProgress()
+  const opt = useOptProgress()
   const navigate = useNavigate()
   const practise = usePractice()
   const mock = progress.mocks.find((m) => m.id === id)
@@ -75,8 +80,19 @@ export default function MockResult() {
     (q) => judge(q, mock.answers[q.id]) === false || (judge(q, mock.answers[q.id]) === true && mock.confidence[q.id] === 'guess'),
   )
   const cleared = mark !== null && s.score >= mark
-  const fresh = freshScore(questions, progress, mock)
+  const fresh = freshScore(questions, progress, mock, opt)
   const seenShare = fresh.total ? fresh.seen / fresh.total : 0
+  // "You had already met 40 of these 100 questions before this mock (38 of them through From the options)."
+  const met = `You had already met ${fresh.seen} of these ${fresh.total} questions before this mock${
+    fresh.viaOptions > 0 ? ` (${fresh.viaOptions === fresh.seen ? 'all' : fresh.viaOptions} of them through From the options)` : ''
+  }.`
+  // the revision this mock brings, and the catch-up that keeps it from piling up (shown for five days)
+  const added = mockRevision(questions, mock)
+  const daysSince = dayNumber() - dayNumber(mock.submittedAt)
+  const goal = progress.settings?.dailyGoal ?? DEFAULT_GOAL
+  const backlog = backlogOf(bank, progress, paper)
+  const waiting = backlog + (daysSince === 0 ? added : 0)
+  const extraADay = Math.ceil(Math.max(0, waiting - setShape(goal, waiting).revision) / CATCH_UP_DAYS)
   // with a fifth or more of the paper already practised, the raw score mostly measures memory
   const overstated = seenShare >= 0.2
   const confRows = (['sure', 'fair', 'guess', 'unmarked'] as const).filter((l) => s.byConfidence[l].counted > 0)
@@ -98,7 +114,7 @@ export default function MockResult() {
               ? 'Paper submitted'
               : cleared
                 ? overstated
-                  ? `Above the mark, but you had seen ${Math.round(seenShare * 100)}% of this paper`
+                  ? `Above the mark, but you had met ${Math.round(seenShare * 100)}% of this ${isTest ? 'test' : 'paper'} before`
                   : paper === 'csat'
                     ? isTest
                       ? 'At the qualifying share'
@@ -141,14 +157,14 @@ export default function MockResult() {
                   <strong>
                     {fresh.seen} of these {fresh.total} questions were ones you had practised
                   </strong>{' '}
-                  (the test takes untried questions first and had run short), so the score flatters you a little.
+                  {mock.section === 'csat-block'
+                    ? '(the daily block brings back CSAT revision that is due), so part of this score is revision.'
+                    : '(the test takes untried questions first and had run short), so the score flatters you a little.'}
                 </div>
               )}
               {fresh.seen > 0 && !isTest && (
                 <div className={'fresh-note' + (overstated ? ' is-warn' : '')}>
-                  <strong>
-                    You had practised {fresh.seen} of these {fresh.total} questions before this mock.
-                  </strong>{' '}
+                  <strong>{met}</strong>{' '}
                   {fresh.per200 === null
                     ? 'Every question was one you had seen, so this score measures memory, not readiness.'
                     : `On the ${fresh.total - fresh.seen} that were new to you, you scored ${fmtMarks(fresh.score)} of ${fmtMarks(fresh.max)}: a rate of ${fmtMarks(fresh.per200)} out of 200, which is ${
@@ -168,9 +184,7 @@ export default function MockResult() {
               <p className="muted">UPSC has not announced the cut-off for this paper yet.</p>
               {fresh.seen > 0 && (
                 <div className={'fresh-note' + (overstated ? ' is-warn' : '')}>
-                  <strong>
-                    You had practised {fresh.seen} of these {fresh.total} questions before this mock.
-                  </strong>{' '}
+                  <strong>{met}</strong>{' '}
                   {fresh.per200 === null
                     ? 'Every question was one you had seen, so this score measures memory, not readiness.'
                     : `On the ${fresh.total - fresh.seen} that were new to you, you scored at a rate of ${fmtMarks(fresh.per200)} out of 200. That is the better guide to the real exam.`}
@@ -202,13 +216,35 @@ export default function MockResult() {
       {/* the "cut-off + 10" target is for full papers; a short test is measured against its scaled mark above */}
       <MockAnalysis questions={questions} mock={mock} mark={isTest ? null : mark} />
 
+      {added >= 3 && daysSince <= CATCH_UP_DAYS && (
+        <section className="card section mock-catch-up" aria-label="What this adds to revision">
+          <h2>What this adds to revision</h2>
+          <p>
+            <strong>
+              {added} question{added === 1 ? '' : 's'} from this {isTest ? 'test' : 'mock'}
+            </strong>{' '}
+            (wrong answers and guesses) {daysSince === 0 ? 'start coming back tomorrow' : 'are in your revision queue'}
+            {waiting > added ? `, with ${waiting - added} already waiting` : ''}.{' '}
+            {extraADay > 0 ? (
+              <>
+                That is about <strong>{extraADay * CATCH_UP_DAYS} revision answers over the next {CATCH_UP_DAYS} days</strong> beyond today's
+                set: about {extraADay} a day. Today will show a "Revise {extraADay} more" button each day; press it and the queue stays in
+                hand.
+              </>
+            ) : (
+              <>Today's set will absorb them over the next few days: nothing extra to plan.</>
+            )}
+          </p>
+        </section>
+      )}
+
       {toFix.length > 0 && (
         <section className="card section fix-set">
           <div>
             <h2>Fix set</h2>
             <p className="muted small">
               The {toFix.length} question{toFix.length === 1 ? '' : 's'} you got wrong or only guessed right, to answer again now with the
-              explanation after each. They are in your revision queue as well.
+              explanation after each. They come back in revision as well, from tomorrow.
             </p>
           </div>
           <button className="btn btn-big" onClick={() => practise(toFix, `${name} · fix set`, { kind: 'revision', back: `/mock/${id}/result` })}>

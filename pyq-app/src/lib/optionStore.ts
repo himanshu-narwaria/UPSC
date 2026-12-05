@@ -1,7 +1,7 @@
 import { del, get, set } from 'idb-keyval'
 import { useSyncExternalStore } from 'react'
 import type { Choice, Confidence, Srs, WhyWrong } from '../types'
-import { dayNumber, nextSrs } from './srs'
+import { dayNumber, INTERVALS, nextSrs } from './srs'
 
 /**
  * Progress on the "From the options" practice questions. Kept apart from the main progress on purpose:
@@ -199,11 +199,22 @@ export function applyOptAnswer(
   }
 }
 
-/** Ids due for revision today or earlier; mistakes made while "Sure" first, then the longest overdue. */
+/**
+ * Ids due for revision today or earlier, most urgent first: mistakes made while "Sure", then by how late each
+ * is RELATIVE to its gap, as `dueQuestions` orders the UPSC queue. Sorting by plain due date made a fresh
+ * mistake one day late wait behind every older question a few days late.
+ */
 export function dueOptIds(p: OptProgress, today: number = dayNumber()): string[] {
+  const urgency = (s: Srs) => (today - s.due + 1) / INTERVALS[Math.min(Math.max(s.box, 0), INTERVALS.length - 1)]
   return Object.entries(p.q)
     .filter(([, s]) => s.srs && s.srs.due <= today)
-    .sort((a, b) => Number(!!b[1].srs!.hot) - Number(!!a[1].srs!.hot) || a[1].srs!.due - b[1].srs!.due)
+    .sort(
+      (a, b) =>
+        Number(!!b[1].srs!.hot) - Number(!!a[1].srs!.hot) ||
+        urgency(b[1].srs!) - urgency(a[1].srs!) ||
+        a[1].srs!.due - b[1].srs!.due ||
+        a[0].localeCompare(b[0]),
+    )
     .map(([id]) => id)
 }
 
