@@ -1,5 +1,6 @@
 import { createContext, useContext } from 'react'
 import type { Bank, Concept, Format, PaperInfo, PaperKind, Passage, Question, Subject, Theme } from '../types'
+import { blankMore } from './bankMore'
 import type { Heat } from './subjects'
 
 export interface BankIndex {
@@ -42,13 +43,15 @@ export function assetUrl(path: string): string {
   return import.meta.env.BASE_URL + path
 }
 
+/**
+ * index.html loads data/bank.js with a script tag before the app's own script, which works even when the app
+ * is opened straight from a folder. There is nothing else to fall back on: the build ships the bank only as
+ * scripts. bank.js is the first part of the bank; the rest follows once the first screen is up (lib/bankMore.ts).
+ */
 export async function loadBank(): Promise<BankIndex> {
-  // index.html loads data/bank.js, which works even when the app is opened straight from a folder
   const preloaded = (window as { __PYQ_BANK__?: Bank }).__PYQ_BANK__
-  if (preloaded) return indexBank(preloaded)
-  const res = await fetch(assetUrl('data/bank.json'))
-  if (!res.ok) throw new Error(`Could not load the question bank (${res.status})`)
-  return indexBank((await res.json()) as Bank)
+  if (!preloaded) throw new Error('The question bank file (data/bank.js) did not load.')
+  return indexBank(blankMore(preloaded))
 }
 
 export function indexBank(bank: Bank): BankIndex {

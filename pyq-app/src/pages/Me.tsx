@@ -8,7 +8,8 @@ import { bankLink } from '../lib/filters'
 import { fmtMarks, MARKS } from '../lib/scoring'
 import { accuracy, BREAK_EVEN, CONFIDENCE_LABEL, confidenceStats, pct, tallyBy } from '../lib/stats'
 import { exportProgress } from '../lib/backup'
-import { canWorkOffline, offlineReady } from '../lib/offline'
+import { bootTheme } from '../lib/boot'
+import { canWorkOffline, iosInBrowser, offlineReady } from '../lib/offline'
 import { cleanOptProgress, useOptProgress, type OptProgress } from '../lib/optionStore'
 import { countNew } from '../lib/progressData'
 import { actions, parseProgress, undoInfo, useProgress, useStorageHealth } from '../lib/store'
@@ -164,6 +165,8 @@ export default function Me() {
     } catch {
       /* theme then applies to this visit only */
     }
+    // the browser bar's colour follows the choice
+    bootTheme(t)
   }
 
   const onImport = async (file: File | undefined) => {
@@ -377,6 +380,12 @@ export default function Me() {
               ? ' Saving on this device is failing (its storage is full or blocked), so new answers will be lost when this page closes: export a backup now.'
               : ' Saving to the quick store failed (it is probably full); your work is still kept in the browser database, but export a backup now.')}
         </p>
+        {iosInBrowser() && (
+          <p className="small ios-advice">
+            On an iPhone or iPad, Safari clears a site’s saved answers if you do not open it for 7 days. Add this app to your Home Screen
+            (Share, then “Add to Home Screen”) and they stay.
+          </p>
+        )}
         <div className="row gap wrap">
           <button className="btn" onClick={exportNow}>
             Export progress

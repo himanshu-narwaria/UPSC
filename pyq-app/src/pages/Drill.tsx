@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Markdown } from '../components/Markdown'
+import { MorePending } from '../components/MorePending'
 import { Confetti, Flame, Ring, SubjectChip } from '../components/Visuals'
 import { announce, QUESTION_HEADING, QUESTION_HEADING_SELECTOR, useFocusAfterRender } from '../lib/a11y'
 import { paperLabel, useBank } from '../lib/bank'
@@ -349,6 +350,7 @@ export default function Drill() {
           <div className="drill-reveal">
             <p className={'verdict ' + (ok ? 'verdict-good' : 'verdict-bad')}>{verdictLine(card, pick)}</p>
             {card.item.why && <Markdown className="drill-why" text={card.item.why} />}
+            {!card.item.why && <MorePending />}
             <p className="muted small">
               From {card.q.year} {paperLabel(card.q.paper)}, Q{card.q.number}
               {card.q.answerStatus === 'provisional' && ' (UPSC provisional key)'}.{' '}

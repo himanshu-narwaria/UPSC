@@ -75,7 +75,9 @@ export function searchable(s: string): string {
     .trim()
 }
 
-const textCache = new WeakMap<Question, { own: string; ownTight: string; more: string; moreTight: string }>()
+// `exp` is the explanation the entry was made from: explanations arrive after the first screen
+// (lib/bankMore.ts), and an entry made before then must not hide them from the search
+const textCache = new WeakMap<Question, { own: string; ownTight: string; more: string; moreTight: string; exp: string | undefined }>()
 
 /** Words of a search, normalised; a year typed in the box ("2019 tiger") also matches the paper's year. */
 export function searchWords(text: string): string[] {
@@ -92,10 +94,10 @@ export function searchWords(text: string): string[] {
 export function textMatch(q: Question, words: string[], passageText: (id: string) => string = () => ''): 0 | 1 | 2 {
   if (!words.length) return 2
   let t = textCache.get(q)
-  if (!t) {
+  if (!t || t.exp !== q.explanation) {
     const own = searchable(q.stem + ' ' + Object.values(q.options).join(' '))
     const more = searchable((q.passageId ? passageText(q.passageId) : '') + ' ' + (q.explanation ?? ''))
-    t = { own, ownTight: own.replace(/ /g, ''), more, moreTight: more.replace(/ /g, '') }
+    t = { own, ownTight: own.replace(/ /g, ''), more, moreTight: more.replace(/ /g, ''), exp: q.explanation }
     textCache.set(q, t)
   }
   const found = (w: string, hay: string, tight: string) => hay.includes(w) || tight.includes(w)
