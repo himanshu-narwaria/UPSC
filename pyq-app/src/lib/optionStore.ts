@@ -1,13 +1,14 @@
-import { del, get, set } from 'idb-keyval'
 import { useSyncExternalStore } from 'react'
 import type { Choice, Confidence, Srs, WhyWrong } from '../types'
+import { cleanDue, clockLooksRight, printer } from './progressData'
 import { dayNumber, INTERVALS, nextSrs } from './srs'
+import { createTabStore } from './tabStore'
 
 /**
  * Progress on the "From the options" practice questions. Kept apart from the main progress on purpose:
  * these are AI-written questions, so they must never touch UPSC coverage, accuracy, streaks, revision or
- * mock figures. Same safety as the main store: a localStorage copy written at once, an IndexedDB copy
- * shortly after, merged on load, and other tabs' saves folded in before every change.
+ * mock figures. Same safety as the main store (both are built on tabStore.ts): a localStorage copy written at
+ * once, an IndexedDB copy shortly after, merged on load, and other tabs' saves never lost.
  */
 
 export interface OptAttempt {
@@ -57,7 +58,6 @@ export interface OptSummary {
 }
 
 const KEY = 'pyq-options-v1'
-const UNDO_KEY = 'pyq-options-before-import'
 
 export function emptyOptProgress(): OptProgress {
   return { version: 1, attempts: [], q: {}, settings: {} }
@@ -68,8 +68,11 @@ const CONF = new Set(['sure', 'fair', 'guess'])
 const WHY = new Set(['unknown', 'confused', 'misread', 'overthought', 'slip'])
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v)
 
-/** Anything in, a safe OptProgress out (or null when it is not one). Damaged records are dropped. */
-export function cleanOptProgress(data: unknown): OptProgress | null {
+/**
+ * Anything in, a safe OptProgress out (or null when it is not one). Damaged records are dropped. With today's
+ * day number, revision dates set while the device clock was ahead are pulled back too (see cleanDue).
+ */
+export function cleanOptProgress(data: unknown, today?: number): OptProgress | null {
   if (!isObj(data) || !Array.isArray(data.attempts)) return null
   const attempts: OptAttempt[] = []
   for (const a of data.attempts as unknown[]) {
@@ -87,6 +90,7 @@ export function cleanOptProgress(data: unknown): OptProgress | null {
     attempts.push(rec)
   }
   attempts.sort((x, y) => x.t - y.t)
+  const pull = clockLooksRight(attempts, today)
 
   const q: OptProgress['q'] = {}
   if (isObj(data.q)) {
@@ -99,8 +103,9 @@ export function cleanOptProgress(data: unknown): OptProgress | null {
       if (isObj(raw.flag) && typeof raw.flag.text === 'string' && typeof raw.flag.t === 'number') {
         s.flag = { text: raw.flag.text, t: raw.flag.t }
       }
-      if (isObj(raw.srs) && typeof raw.srs.box === 'number' && typeof raw.srs.due === 'number') {
-        s.srs = { box: raw.srs.box, due: raw.srs.due }
+      if (isObj(raw.srs) && Number.isFinite(raw.srs.box) && Number.isFinite(raw.srs.due)) {
+        const box = Math.max(0, Math.min(INTERVALS.length - 1, Math.floor(raw.srs.box as number)))
+        s.srs = { box, due: cleanDue(raw.srs.due as number, box, today, pull) }
         if (raw.srs.hot === true) s.srs.hot = true
       }
       if (raw.mastered === true) s.mastered = true
@@ -151,6 +156,35 @@ export function mergeOptProgress(a: OptProgress, b: OptProgress, opts: { ignoreE
     savedAt: Math.max(a.savedAt ?? 0, b.savedAt ?? 0) || undefined,
     ...(Math.max(a.epoch ?? 0, b.epoch ?? 0) ? { epoch: Math.max(a.epoch ?? 0, b.epoch ?? 0) } : {}),
   }
+}
+
+/** A print of all the work in a copy (answers and per-question records; settings and save stamps left out). */
+export function optWorkPrint(p: OptProgress): string {
+  const out = printer()
+  for (const a of p.attempts) out.add('a', a.qid, a.t, a.choice, a.correct, a.confidence, !!a.skipped, a.why ?? '', a.wu ?? 0)
+  for (const [id, s] of Object.entries(p.q)) {
+    const srs = s.srs ? [s.srs.box, s.srs.due, !!s.srs.hot] : null
+    out.add('q', id, s.u, s.note ?? '', s.nu ?? 0, !!s.bookmarked, s.flag ? [s.flag.text, s.flag.t] : null, srs, !!s.mastered)
+  }
+  return out.done()
+}
+
+/** Whether `mine` holds anything `theirs` lacks: a record missing there or strictly newer here. */
+export function optHasMore(mine: OptProgress, theirs: OptProgress): boolean {
+  const em = mine.epoch ?? 0
+  const et = theirs.epoch ?? 0
+  if (em !== et) return em > et
+  if ((mine.settingsAt ?? 0) > (theirs.settingsAt ?? 0)) return true
+  for (const [id, s] of Object.entries(mine.q)) {
+    const o = theirs.q[id]
+    if (!o || s.u > o.u) return true
+  }
+  const answers = new Map(theirs.attempts.map((a) => [`${a.qid}|${a.t}`, a]))
+  for (const a of mine.attempts) {
+    const o = answers.get(`${a.qid}|${a.t}`)
+    if (!o || (a.wu ?? 0) > (o.wu ?? 0)) return true
+  }
+  return false
 }
 
 /** Per question: how many tries, whether the first was right, and the latest result. Skips are not tries. */
@@ -219,100 +253,44 @@ export function dueOptIds(p: OptProgress, today: number = dayNumber()): string[]
 }
 
 // ---------------------------------------------------------------- live state
-let state: OptProgress = emptyOptProgress()
-let knownSavedAt = 0
-let idbTimer: ReturnType<typeof setTimeout> | undefined
-let loaded: Promise<void> | null = null
-const listeners = new Set<() => void>()
-
-function readLocal(): OptProgress | null {
-  try {
-    const raw = localStorage.getItem(KEY)
-    return raw ? cleanOptProgress(JSON.parse(raw)) : null
-  } catch {
-    return null
-  }
-}
-function saveLocal() {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(state))
-  } catch {
-    /* the IndexedDB copy still holds it */
-  }
-}
-function saveIdb() {
-  clearTimeout(idbTimer)
-  idbTimer = undefined
-  set(KEY, state).catch(() => {
-    /* the localStorage copy still holds it */
-  })
-}
-function syncFromDisk(): boolean {
-  const disk = readLocal()
-  if (!disk || (disk.savedAt ?? 0) <= knownSavedAt) return false
-  state = mergeOptProgress(state, disk)
-  knownSavedAt = disk.savedAt ?? 0
-  return true
-}
-function notify() {
-  listeners.forEach((l) => l())
-}
-function mutate(fn: (p: OptProgress) => OptProgress) {
-  syncFromDisk()
-  state = { ...fn(state), savedAt: Math.max(Date.now(), knownSavedAt + 1) }
-  knownSavedAt = state.savedAt!
-  saveLocal()
-  notify()
-  clearTimeout(idbTimer)
-  idbTimer = setTimeout(saveIdb, 400)
-}
+const disk = createTabStore<OptProgress>({
+  key: KEY,
+  empty: emptyOptProgress,
+  clean: (data) => cleanOptProgress(data, dayNumber()),
+  merge: mergeOptProgress,
+  hasMore: optHasMore,
+})
+const mutate = disk.mutate
+const saveIdb = disk.saveIdb
 
 /** Load once (both copies, merged) and start listening for other tabs. Safe to call many times. */
 export function loadOptProgress(): Promise<void> {
-  if (loaded) return loaded
-  loaded = (async () => {
-    let fromIdb: OptProgress | null = null
-    try {
-      fromIdb = cleanOptProgress(await get(KEY))
-    } catch {
-      /* ignore */
-    }
-    const fromLocal = readLocal()
-    state = fromIdb && fromLocal ? mergeOptProgress(fromIdb, fromLocal) : (fromIdb ?? fromLocal ?? emptyOptProgress())
-    knownSavedAt = state.savedAt ?? 0
-    notify()
-    if (typeof window === 'undefined') return
-    const flush = () => idbTimer && saveIdb()
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'hidden') flush()
-      else if (syncFromDisk()) notify()
-    })
-    window.addEventListener('pagehide', flush)
-    window.addEventListener('storage', (e) => {
-      if (e.key === KEY && syncFromDisk()) notify()
-    })
-  })()
-  return loaded
+  return disk.load()
+}
+
+/**
+ * For store.ts only, which runs an import, a reset and their Undo for both stores as one step (one undo
+ * copy, checked and put back together): fold in other tabs' saves, and swap in a whole new copy.
+ */
+export const optDisk = {
+  sync: disk.sync,
+  replace(next: OptProgress) {
+    mutate(() => next)
+    saveIdb()
+  },
 }
 
 /** Be told of every change (used by cloud sync). */
 export function subscribeOptProgress(cb: () => void): () => void {
-  listeners.add(cb)
-  return () => listeners.delete(cb)
+  return disk.subscribe(cb)
 }
 
 export function getOptProgress(): OptProgress {
-  return state
+  return disk.get()
 }
 
 export function useOptProgress(): OptProgress {
-  return useSyncExternalStore(
-    (cb) => {
-      listeners.add(cb)
-      return () => listeners.delete(cb)
-    },
-    () => state,
-  )
+  return useSyncExternalStore(disk.subscribe, disk.get)
 }
 
 export const optActions = {
@@ -353,42 +331,6 @@ export const optActions = {
   setRecall(on: boolean) {
     mutate((p) => ({ ...p, settings: { ...p.settings, recall: on }, settingsAt: Date.now() }))
   },
-  /** From a backup file: 'merge' keeps both sides, 'replace' takes the file. The current state is kept for undo. */
-  async importFrom(incoming: OptProgress, how: 'merge' | 'replace') {
-    await loadOptProgress()
-    syncFromDisk()
-    try {
-      await set(UNDO_KEY, state)
-    } catch {
-      /* no undo without IndexedDB */
-    }
-    mutate((p) =>
-      how === 'merge' ? { ...mergeOptProgress(p, incoming, { ignoreEpoch: true }), epoch: p.epoch } : { ...incoming, epoch: Date.now() },
-    )
-    saveIdb()
-  },
-  /** An import that brought no answers for this section: nothing here to undo, so drop any older snapshot. */
-  async forgetUndo() {
-    try {
-      await del(UNDO_KEY)
-    } catch {
-      /* ignore */
-    }
-  },
-  /** Put back the state from just before the last import or reset (called alongside the main undo). */
-  async undoImport() {
-    let before: OptProgress | null = null
-    try {
-      before = cleanOptProgress(await get(UNDO_KEY))
-    } catch {
-      /* ignore */
-    }
-    if (!before) return
-    const restored = before
-    mutate(() => ({ ...restored, epoch: Date.now() }))
-    saveIdb()
-    await optActions.forgetUndo()
-  },
   /** Take in progress from cloud sync (see the main store's adoptSynced). */
   adoptSynced(remote: OptProgress, how: 'merge' | 'replace') {
     mutate((p) => (how === 'replace' ? { ...remote } : { ...mergeOptProgress(p, remote, { ignoreEpoch: true }), epoch: remote.epoch }))
@@ -397,18 +339,6 @@ export const optActions = {
   /** Empty this device's copy before someone else signs in here. */
   clearDevice() {
     mutate(() => emptyOptProgress())
-    saveIdb()
-  },
-  /** Clear answers and per-question records (called alongside "Delete all my progress"); kept for one undo. */
-  async reset() {
-    await loadOptProgress()
-    syncFromDisk()
-    try {
-      await set(UNDO_KEY, state)
-    } catch {
-      /* ignore */
-    }
-    mutate((p) => ({ ...emptyOptProgress(), settings: p.settings, settingsAt: p.settingsAt, epoch: Date.now() }))
     saveIdb()
   },
 }

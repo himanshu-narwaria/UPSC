@@ -1,4 +1,3 @@
-import { del, get, set } from 'idb-keyval'
 import { createContext, useContext, useSyncExternalStore } from 'react'
 import type {
   Attempt,
@@ -15,138 +14,59 @@ import type {
   Question,
   Settings,
 } from '../types'
-import { cleanProgress, emptyProgress, mergeProgress, type CleanReport } from './progressData'
+import { del, get, set } from './kv'
+import { cleanOptProgress, emptyOptProgress, getOptProgress, loadOptProgress, mergeOptProgress, optDisk, optWorkPrint, type OptProgress } from './optionStore'
+import { cleanProgress, emptyProgress, hasMore, mergeProgress, workPrint, type CleanReport } from './progressData'
 import { judge, MOCK_DURATION_MS } from './scoring'
 import { recordJudgements } from './statements'
-import { nextSrs } from './srs'
+import { dayNumber, nextSrs } from './srs'
+import { setPersisted, storageHealth } from './storageHealth'
+import { createTabStore } from './tabStore'
+
+export { useStorageHealth, type StorageHealth } from './storageHealth'
 
 const KEY = 'pyq-progress-v1'
-/** the state just before the last import or reset, so it can be undone once */
+/** both stores as they were just before the last import or reset, so it can be undone once */
 const UNDO_KEY = 'pyq-progress-before-import'
+/** where From the options kept its own undo copy before both went into one record; no longer read */
+const OLD_OPT_UNDO_KEY = 'pyq-options-before-import'
 
-let state: Progress = emptyProgress()
-const listeners = new Set<() => void>()
-let idbTimer: ReturnType<typeof setTimeout> | undefined
-/** savedAt of the copy this tab last wrote or read; a newer one in storage means another tab saved */
-let knownSavedAt = 0
-
-/** Storage health, shown as a warning when saving fails. */
-export interface StorageHealth {
-  /** localStorage refused the last save (usually because it is full) */
-  localFailed: boolean
-  /** whether the browser agreed not to clear this site's data on its own */
-  persisted: boolean | null
-}
-let health: StorageHealth = { localFailed: false, persisted: null }
-const healthListeners = new Set<() => void>()
-function setHealth(patch: Partial<StorageHealth>) {
-  health = { ...health, ...patch }
-  healthListeners.forEach((l) => l())
-}
-export function useStorageHealth(): StorageHealth {
-  return useSyncExternalStore(
-    (cb) => {
-      healthListeners.add(cb)
-      return () => healthListeners.delete(cb)
-    },
-    () => health,
-  )
-}
-
-/**
- * Two copies, each stamped with savedAt:
- * - localStorage, written synchronously on every change, so nothing is lost if the tab closes at once;
- * - IndexedDB, written shortly after, which has far more room if localStorage ever fills up.
- * On load the two are merged, so neither can roll the other back.
- */
-function saveLocal() {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(state))
-    if (health.localFailed) setHealth({ localFailed: false })
-  } catch {
-    // full or unavailable: the IndexedDB copy still holds everything, but say so
-    if (!health.localFailed) setHealth({ localFailed: true })
-  }
-}
-
-function saveIdb() {
-  clearTimeout(idbTimer)
-  idbTimer = undefined
-  set(KEY, state).catch(() => {
-    /* unavailable: the localStorage copy still holds it */
-  })
-}
-
-function readLocal(): Progress | null {
-  try {
-    const raw = localStorage.getItem(KEY)
-    return raw ? cleanProgress(JSON.parse(raw)) : null
-  } catch {
-    return null
-  }
-}
-
+/** The saved progress: a localStorage copy and an IndexedDB copy, kept safe across tabs (see tabStore.ts). */
+const disk = createTabStore<Progress>({
+  key: KEY,
+  empty: emptyProgress,
+  clean: (data) => cleanProgress(data, undefined, dayNumber()),
+  merge: mergeProgress,
+  hasMore,
+})
+const mutate = disk.mutate
+const saveIdb = disk.saveIdb
 /** If another tab saved since this tab last looked, fold its work into ours first. */
-function syncFromDisk(): boolean {
-  const disk = readLocal()
-  if (!disk || (disk.savedAt ?? 0) <= knownSavedAt) return false
-  state = mergeProgress(state, disk)
-  knownSavedAt = disk.savedAt ?? 0
-  return true
-}
-
-function notify() {
-  listeners.forEach((l) => l())
-}
-
-/** Every change goes through here: pick up other tabs' work, apply the change, save both copies. */
-function mutate(fn: (p: Progress) => Progress) {
-  syncFromDisk()
-  state = { ...fn(state), savedAt: Math.max(Date.now(), knownSavedAt + 1) }
-  knownSavedAt = state.savedAt!
-  saveLocal()
-  notify()
-  clearTimeout(idbTimer)
-  idbTimer = setTimeout(saveIdb, 400)
-}
+const syncFromDisk = disk.sync
 
 export async function loadProgress(): Promise<void> {
-  let fromIdb: Progress | null = null
-  try {
-    fromIdb = cleanProgress(await get(KEY))
-  } catch {
-    /* ignore */
-  }
-  const fromLocal = readLocal()
-  state = fromIdb && fromLocal ? mergeProgress(fromIdb, fromLocal) : (fromIdb ?? fromLocal ?? emptyProgress())
-  knownSavedAt = state.savedAt ?? 0
-
+  await disk.load()
+  // the options store's separate undo copy from before both were kept together: nothing reads it now
+  void del(OLD_OPT_UNDO_KEY).catch(() => undefined)
   if (typeof window === 'undefined') return
-  const flush = () => idbTimer && saveIdb()
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') flush()
-    // back on a tab that was left open: pick up anything saved elsewhere meanwhile
-    else if (syncFromDisk()) notify()
-  })
-  window.addEventListener('pagehide', flush)
-  // another tab saved: show its work here straight away
-  window.addEventListener('storage', (e) => {
-    if (e.key === KEY && syncFromDisk()) notify()
-  })
   // ask the browser not to clear this site's data when disk space runs low
-  navigator.storage
-    ?.persist?.()
-    .then((granted) => setHealth({ persisted: granted }))
-    .catch(() => setHealth({ persisted: false }))
+  try {
+    void navigator.storage
+      ?.persist?.()
+      .then(setPersisted)
+      .catch(() => setPersisted(false))
+  } catch {
+    setPersisted(false)
+  }
 }
 
 /** Accepts anything and returns a usable, crash-proof Progress, or null if it is not a progress file. */
 export function parseProgress(data: unknown, report?: CleanReport): Progress | null {
-  return cleanProgress(data, report)
+  return cleanProgress(data, report, dayNumber())
 }
 
 export function getProgress(): Progress {
-  return state
+  return disk.get()
 }
 
 /**
@@ -157,20 +77,13 @@ export const ViewProgressContext = createContext<Progress | null>(null)
 
 export function useProgress(): Progress {
   const viewing = useContext(ViewProgressContext)
-  const live = useSyncExternalStore(
-    (cb) => {
-      listeners.add(cb)
-      return () => listeners.delete(cb)
-    },
-    () => state,
-  )
+  const live = useSyncExternalStore(disk.subscribe, disk.get)
   return viewing ?? live
 }
 
 /** Be told of every change (used by cloud sync to know when there is something to send). */
 export function subscribeProgress(cb: () => void): () => void {
-  listeners.add(cb)
-  return () => listeners.delete(cb)
+  return disk.subscribe(cb)
 }
 
 function patchQ(q: Progress['q'], qid: string, patch: Partial<QState>, u: number = Date.now()): Progress['q'] {
@@ -211,46 +124,222 @@ export function applyAnswer(
 /** How long Undo stays on offer after an import or reset. */
 export const UNDO_WINDOW_MS = 24 * 60 * 60 * 1000
 
+/**
+ * What is kept for one Undo: both stores as they were just before an import or reset, and a print of the
+ * work in each just after it. Undo stays on offer only while the prints still match, that is, while nothing
+ * at all has been done since (an answer, a note, a bookmark, a flag, a drill judgement, a mock, in either
+ * store, in any tab). Comparing what is saved, not times, means a wrong or changed device clock cannot keep
+ * an Undo on offer that would throw work away.
+ */
 interface UndoStash {
   at: number
   kind: 'import' | 'reset'
   progress: Progress
+  /** workPrint of the progress just after the import or reset */
+  after: string
+  /** settingsAt just after it: a different value now means a setting was changed since */
+  settingsAt?: number
+  /** From the options, when the import or reset changed it too */
+  options?: { progress: OptProgress; after: string; settingsAt?: number }
 }
 
-async function stashForUndo(kind: UndoStash['kind']) {
-  try {
-    await set(UNDO_KEY, { at: Date.now(), kind, progress: { ...state } } satisfies UndoStash)
-  } catch {
-    /* without IndexedDB there is simply no undo */
-  }
+/** Imports, resets and their Undo take turns, so one never reads the undo copy while another is writing it. */
+let undoTurn: Promise<unknown> = Promise.resolve()
+function inTurn<T>(fn: () => Promise<T>): Promise<T> {
+  const run = undoTurn.then(fn, fn)
+  undoTurn = run.catch(() => undefined)
+  return run
 }
 
 /**
- * The undo on offer, if any. It lapses after a day, and as soon as a new answer is given after the
- * import or reset: undoing then would silently throw that work away.
+ * Drop the undo copy (both stores' progress from before the last import or reset). Also for whoever empties
+ * this device for another person: the copy must not stay behind for them to "undo" into their own account.
  */
-export async function undoInfo(): Promise<{ at: number; kind: UndoStash['kind'] } | null> {
+export async function forgetUndoCopy() {
+  try {
+    await del(UNDO_KEY)
+  } catch {
+    /* ignore */
+  }
+}
+
+async function readUndo(): Promise<UndoStash | null> {
   let raw: unknown
   try {
     raw = await get(UNDO_KEY)
   } catch {
     return null
   }
-  if (!raw) return null
+  if (!raw || typeof raw !== 'object') return null
   const s = raw as Partial<UndoStash>
-  const stale =
-    typeof s.at !== 'number' || // saved by an older version, with no date: cannot tell how old it is
-    Date.now() - s.at > UNDO_WINDOW_MS ||
-    state.attempts.some((a) => a.t > s.at!)
-  if (stale || (s.kind !== 'import' && s.kind !== 'reset')) {
-    try {
-      await del(UNDO_KEY)
-    } catch {
-      /* ignore */
-    }
+  const today = dayNumber()
+  const progress = cleanProgress(s.progress, undefined, today)
+  // a copy without a date or a print was kept by an older version: there is no telling what was done since
+  if (!progress || typeof s.at !== 'number' || typeof s.after !== 'string' || (s.kind !== 'import' && s.kind !== 'reset')) {
+    await forgetUndoCopy()
     return null
   }
-  return { at: s.at!, kind: s.kind }
+  const out: UndoStash = { at: s.at, kind: s.kind, progress, after: s.after, settingsAt: s.settingsAt }
+  if (s.options) {
+    const options = cleanOptProgress(s.options.progress, today)
+    if (!options || typeof s.options.after !== 'string') {
+      await forgetUndoCopy()
+      return null
+    }
+    out.options = { progress: options, after: s.options.after, settingsAt: s.options.settingsAt }
+  }
+  return out
+}
+
+/** Whether an undo copy can no longer be used: a day has passed, or anything has been done since it was kept. */
+function lapsed(s: UndoStash): boolean {
+  if (Date.now() - s.at > UNDO_WINDOW_MS) return true
+  syncFromDisk()
+  if (workPrint(disk.get()) !== s.after) return true
+  if (!s.options) return false
+  optDisk.sync()
+  return optWorkPrint(getOptProgress()) !== s.options.after
+}
+
+/**
+ * The undo on offer, if any. It lapses after a day, and as soon as anything new is done after the import
+ * or reset (in either store, in any tab): undoing then would silently throw that work away.
+ */
+export function undoInfo(): Promise<{ at: number; kind: UndoStash['kind'] } | null> {
+  return inTurn(async () => {
+    await loadOptProgress()
+    const s = await readUndo()
+    if (!s) return null
+    if (lapsed(s)) {
+      await forgetUndoCopy()
+      return null
+    }
+    return { at: s.at, kind: s.kind }
+  })
+}
+
+/**
+ * Replace the progress (and, when `buildOptions` is given, the From the options progress) after keeping
+ * both for one Undo. Returns whether the undo copy could be kept: without IndexedDB there is no undo.
+ */
+function changeWithUndo(
+  kind: UndoStash['kind'],
+  build: (p: Progress) => Progress,
+  buildOptions?: (p: OptProgress) => OptProgress,
+): Promise<boolean> {
+  return inTurn(async () => {
+    await loadOptProgress()
+    for (let tries = 0; ; tries++) {
+      syncFromDisk()
+      optDisk.sync()
+      const before = disk.get()
+      const optBefore = getOptProgress()
+      const next = closeExpiredMocks(build(before))
+      const optNext = buildOptions?.(optBefore)
+      const stash: UndoStash = { at: Date.now(), kind, progress: before, after: workPrint(next), settingsAt: next.settingsAt }
+      if (optNext) stash.options = { progress: optBefore, after: optWorkPrint(optNext), settingsAt: optNext.settingsAt }
+      // the copy is put away first, so that closing the tab mid-way cannot leave a reset without its undo
+      let kept = await set(UNDO_KEY, stash).then(
+        () => true,
+        () => false,
+      )
+      syncFromDisk()
+      optDisk.sync()
+      if (disk.get() !== before || getOptProgress() !== optBefore) {
+        // something was saved while the copy was being put away: take the copy again
+        if (tries < 3) continue
+        // it keeps changing under us: go ahead with what is here now, without an undo
+        await forgetUndoCopy()
+        kept = false
+        mutate((p) => closeExpiredMocks(build(p)))
+        saveIdb()
+        if (buildOptions) optDisk.replace(buildOptions(getOptProgress()))
+        return kept
+      }
+      mutate(() => next)
+      saveIdb()
+      if (optNext) optDisk.replace(optNext)
+      return kept
+    }
+  })
+}
+
+// ---------------------------------------------------------------- mocks that run out of time
+
+/**
+ * Close a mock and log each answered question as an attempt, in a copy. See actions.submitMock.
+ * `byStudent` is false when the store files a mock that ran out of time on its own: the mock then keeps its
+ * own "last changed" stamp, so that a copy of the same mock with later answers (made on another device
+ * before the time ran out, and not yet seen here) still wins when the two are merged.
+ */
+function fileMock(p: Progress, id: string, questions: Question[], at: number, byStudent: boolean): Progress {
+  const mock = p.mocks.find((m) => m.id === id)
+  if (!mock || mock.submittedAt) return p
+  const now = Math.min(at, mock.startedAt + mock.durationMs)
+  const filed = (m: MockSession): MockSession => (byStudent ? { ...m, submittedAt: now, u: at } : { ...m, submittedAt: now })
+  let next: Progress = { ...p, mocks: p.mocks.map((m) => (m.id === id ? filed(m) : m)) }
+  const answeredSince = new Set(p.attempts.filter((a) => a.t > now && a.correct !== null).map((a) => a.qid))
+  for (const q of questions) {
+    const choice = mock.answers[q.id]
+    if (!choice) continue
+    const after = applyAnswer(next, q, choice, mock.confidence[q.id] ?? null, 'mock', now, id, mock.marks?.[q.id])
+    next = answeredSince.has(q.id) ? { ...after, q: next.q } : after
+  }
+  if (answeredSince.size) next = { ...next, attempts: [...next.attempts].sort((x, y) => x.t - y.t) }
+  return next
+}
+
+/** Given by the app once the question bank is loaded: the questions of a mock or timed test. */
+let questionsOfMock: ((m: MockSession) => Question[]) | null = null
+let mockTimer: ReturnType<typeof setTimeout> | undefined
+/** The open mock page files its own mock the moment time is up; this is how long the store waits for it. */
+const MOCK_GRACE_MS = 2000
+
+const ranOut = (m: MockSession, now: number) => !m.submittedAt && now >= m.startedAt + m.durationMs
+
+/** A copy in which every mock whose time is over has been filed, at the moment its time ran out. */
+function closeExpiredMocks(p: Progress, now: number = Date.now()): Progress {
+  const resolve = questionsOfMock
+  if (!resolve) return p
+  let next = p
+  for (const m of p.mocks) if (ranOut(m, now)) next = fileMock(next, m.id, resolve(m), now, false)
+  return next
+}
+
+function fileExpiredMocks() {
+  const now = Date.now()
+  if (questionsOfMock && disk.get().mocks.some((m) => ranOut(m, now))) mutate((p) => closeExpiredMocks(p))
+  armMockTimer()
+}
+
+/** Wake up when the next running mock's time is over, even if its page is not the one open. */
+function armMockTimer() {
+  clearTimeout(mockTimer)
+  mockTimer = undefined
+  let end = Infinity
+  for (const m of disk.get().mocks) if (!m.submittedAt) end = Math.min(end, m.startedAt + m.durationMs)
+  if (end === Infinity) return
+  mockTimer = setTimeout(fileExpiredMocks, Math.min(Math.max(0, end - Date.now()) + MOCK_GRACE_MS, 2 ** 31 - 1))
+  // (under Node, in tests: a waiting timer must not keep the process alive)
+  ;(mockTimer as { unref?: () => void }).unref?.()
+}
+
+/**
+ * Call once the question bank is loaded. From then on a mock or timed test whose time has run out is filed
+ * and scored wherever the student is: when the app opens, when its tab comes back into view, and at the
+ * moment the time is over. Before this, a mock that ran out while the app was closed stayed "in progress",
+ * and its answers were missing from the figures and from revision, until its own page was opened.
+ */
+export function startMockClocks(questionsOf: (m: MockSession) => Question[]) {
+  const first = !questionsOfMock
+  questionsOfMock = questionsOf
+  fileExpiredMocks()
+  if (!first) return
+  disk.subscribe(armMockTimer)
+  if (typeof document === 'undefined') return
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') fileExpiredMocks()
+  })
 }
 
 export const actions = {
@@ -350,21 +439,7 @@ export const actions = {
    * do not have their revision step overwritten by the older mock answer.
    */
   submitMock(id: string, questions: Question[]) {
-    mutate((p) => {
-      const mock = p.mocks.find((m) => m.id === id)
-      if (!mock || mock.submittedAt) return p
-      const now = Math.min(Date.now(), mock.startedAt + mock.durationMs)
-      let next: Progress = { ...p, mocks: p.mocks.map((m) => (m.id === id ? { ...m, submittedAt: now, u: Date.now() } : m)) }
-      const answeredSince = new Set(p.attempts.filter((a) => a.t > now && a.correct !== null).map((a) => a.qid))
-      for (const q of questions) {
-        const choice = mock.answers[q.id]
-        if (!choice) continue
-        const after = applyAnswer(next, q, choice, mock.confidence[q.id] ?? null, 'mock', now, id, mock.marks?.[q.id])
-        next = answeredSince.has(q.id) ? { ...after, q: next.q } : after
-      }
-      if (answeredSince.size) next = { ...next, attempts: [...next.attempts].sort((x, y) => x.t - y.t) }
-      return next
-    })
+    mutate((p) => fileMock(p, id, questions, Date.now(), true))
   },
   deleteMock(id: string) {
     mutate((p) => ({
@@ -381,44 +456,62 @@ export const actions = {
 
   /**
    * Bring in a backup. 'replace' swaps everything for the file; 'merge' adds the file's work to what is
-   * here (the way to combine phone and laptop). Either way the current state is kept for one Undo.
+   * here (the way to combine phone and laptop). `options` is the file's From the options progress, if it
+   * has any; it is brought in the same way. Either way both are first kept for one Undo.
+   * Resolves to whether that undo copy could be kept (not in a browser without IndexedDB).
    */
-  async importProgress(incoming: Progress, how: 'replace' | 'merge') {
-    syncFromDisk()
-    await stashForUndo('import')
-    if (how === 'merge') {
-      mutate((p) => ({ ...mergeProgress(p, incoming, { ignoreEpoch: true }), epoch: p.epoch }))
-    } else {
-      mutate(() => ({ ...incoming, epoch: Date.now(), deletedMocks: undefined }))
-    }
-    saveIdb()
+  importProgress(incoming: Progress, how: 'replace' | 'merge', options?: OptProgress | null): Promise<boolean> {
+    const opt = options ? (cleanOptProgress(options, dayNumber()) ?? options) : null
+    return changeWithUndo(
+      'import',
+      (p) =>
+        how === 'merge'
+          ? // a mock in the file whose time is over is filed first, as its own device would have on opening
+            { ...mergeProgress(p, closeExpiredMocks(incoming), { ignoreEpoch: true }), epoch: p.epoch }
+          : { ...incoming, epoch: Date.now(), deletedMocks: undefined },
+      opt
+        ? (p) => (how === 'merge' ? { ...mergeOptProgress(p, opt, { ignoreEpoch: true }), epoch: p.epoch } : { ...opt, epoch: Date.now() })
+        : undefined,
+    )
   },
-  async undoImport(): Promise<boolean> {
-    syncFromDisk()
-    // re-check: another tab may have answered something since the button was shown
-    if (!(await undoInfo())) return false
-    let before: Progress | null = null
-    try {
-      before = cleanProgress(((await get(UNDO_KEY)) as UndoStash | undefined)?.progress)
-    } catch {
-      /* ignore */
-    }
-    if (!before) return false
-    const restored = before
-    mutate(() => ({ ...restored, epoch: Date.now() }))
-    saveIdb()
-    try {
-      await del(UNDO_KEY)
-    } catch {
-      /* ignore */
-    }
-    return true
+  /**
+   * Put both stores back to how they were just before the last import or reset. Refuses (false) if anything
+   * has been done since, so it can never throw work away. A setting changed since then is kept as it is now.
+   */
+  undoImport(): Promise<boolean> {
+    return inTurn(async () => {
+      await loadOptProgress()
+      const s = await readUndo()
+      if (!s) return false
+      // checked here, with no pause before the restore: another tab may have done something since the
+      // button was shown
+      if (lapsed(s)) {
+        await forgetUndoCopy()
+        return false
+      }
+      const now = disk.get()
+      const settings = now.settingsAt !== s.settingsAt ? { settings: now.settings, settingsAt: now.settingsAt } : {}
+      mutate(() => closeExpiredMocks({ ...s.progress, epoch: Date.now(), ...settings }))
+      saveIdb()
+      if (s.options) {
+        const opt = getOptProgress()
+        const optSettings = opt.settingsAt !== s.options.settingsAt ? { settings: opt.settings, settingsAt: opt.settingsAt } : {}
+        optDisk.replace({ ...s.options.progress, epoch: Date.now(), ...optSettings })
+      }
+      await forgetUndoCopy()
+      return true
+    })
   },
-  async resetAll() {
-    syncFromDisk()
-    await stashForUndo('reset')
-    mutate((p) => ({ ...emptyProgress(), settings: p.settings, settingsAt: p.settingsAt, epoch: Date.now() }))
-    saveIdb()
+  /**
+   * Delete all answers and per-question records in both stores (settings stay), keeping them for one Undo.
+   * Resolves to whether that undo copy could be kept.
+   */
+  resetAll(): Promise<boolean> {
+    return changeWithUndo(
+      'reset',
+      (p) => ({ ...emptyProgress(), settings: p.settings, settingsAt: p.settingsAt, epoch: Date.now() }),
+      (p) => ({ ...emptyOptProgress(), settings: p.settings, settingsAt: p.settingsAt, epoch: Date.now() }),
+    )
   },
 
   /**
@@ -426,7 +519,9 @@ export const actions = {
    * the server's epoch); 'replace' is for when another device reset or replaced this person's progress.
    */
   adoptSynced(remote: Progress, how: 'merge' | 'replace') {
-    mutate((p) => (how === 'replace' ? { ...remote } : { ...mergeProgress(p, remote, { ignoreEpoch: true }), epoch: remote.epoch }))
+    mutate((p) =>
+      closeExpiredMocks(how === 'replace' ? { ...remote } : { ...mergeProgress(p, remote, { ignoreEpoch: true }), epoch: remote.epoch }),
+    )
     saveIdb()
   },
 
@@ -440,11 +535,11 @@ export const actions = {
 /** The raw saved data, for the "download my data" escape hatch when something has gone wrong. */
 export function rawSavedData(): string {
   // when localStorage is full its copy is out of date; what this tab holds is newer
-  if (health.localFailed) return JSON.stringify(state)
+  if (storageHealth().localFailed) return JSON.stringify(disk.get())
   try {
-    return localStorage.getItem(KEY) ?? JSON.stringify(state)
+    return localStorage.getItem(KEY) ?? JSON.stringify(disk.get())
   } catch {
-    return JSON.stringify(state)
+    return JSON.stringify(disk.get())
   }
 }
 

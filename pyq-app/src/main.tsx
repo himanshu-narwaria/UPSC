@@ -5,7 +5,8 @@ import { BankContext, loadBank } from './lib/bank'
 import { initAccount } from './lib/cloud/account'
 import { setUpOffline } from './lib/offline'
 import { loadOptProgress } from './lib/optionStore'
-import { loadProgress } from './lib/store'
+import { mockQuestions } from './lib/sections'
+import { loadProgress, startMockClocks } from './lib/store'
 import './styles.css'
 import './styles/r3-data.css'
 import './styles/r3-sync.css'
@@ -21,6 +22,8 @@ root.render(<p className="boot">Loading the question bank…</p>)
 // the options progress is small; loading it here means a backup always includes it
 Promise.all([loadBank(), loadProgress(), loadOptProgress()])
   .then(([bank]) => {
+    // a mock whose time ran out while the app was closed is scored now, before anything is shown
+    startMockClocks((mock) => mockQuestions(bank, mock))
     // signing in and syncing are optional and run alongside; the app never waits for the network
     void initAccount(bank)
     root.render(

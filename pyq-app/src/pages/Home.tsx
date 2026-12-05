@@ -34,6 +34,7 @@ import { optShareToday } from '../lib/optionPlan'
 import { saveOptSession } from '../lib/optionSession'
 import { useOptProgress } from '../lib/optionStore'
 import { mockTitle, sectionPlan } from '../lib/sections'
+import StorageWarning from '../components/StorageWarning'
 import type { PaperKind } from '../types'
 
 const short = (p: PaperKind) => (p === 'gs' ? 'GS' : 'CSAT')
@@ -267,6 +268,8 @@ export default function Home() {
           <span className="goal-label">answered today</span>
         </Link>
       </header>
+
+      <StorageWarning />
 
       <div className="seg" role="tablist" aria-label="Paper">
         {(['gs', 'csat'] as const).map((p) => (

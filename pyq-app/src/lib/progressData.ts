@@ -49,7 +49,37 @@ function cleanAttempt(v: unknown): Attempt | null {
   return a
 }
 
-function cleanQState(v: unknown): QState | null {
+/** Day numbers outside 1 January 2020 to about the year 2500 are not days this app can have set. */
+const MIN_DAY = 18_262
+const MAX_DAY = 200_000
+
+/**
+ * A revision date made safe. A date that is not a real day (a damaged file) becomes "due now". With `pull`,
+ * a date is also never later than one full step from today: a question cannot be due later than that unless
+ * the device's clock was ahead when it was answered, and it must still come back.
+ */
+export function cleanDue(due: number, box: number, today?: number, pull = false): number {
+  let d = Math.floor(due)
+  if (d < MIN_DAY || d > MAX_DAY) d = today ?? MIN_DAY
+  if (pull && today !== undefined) d = Math.min(d, today + INTERVALS[box])
+  return d
+}
+
+/**
+ * Whether the device's clock can be taken as right for pulling revision dates back to today: only when
+ * most answers are dated before today. If most are dated after it, the clock has more likely been set back
+ * (a laptop whose clock battery died starts in some past year), and pulling every date back to that "today"
+ * would bring the whole revision queue due at once.
+ */
+export function clockLooksRight(attempts: { t: number }[], today?: number): boolean {
+  if (today === undefined) return false
+  const limit = (today + 2) * 86_400_000
+  let after = 0
+  for (const a of attempts) if (a.t > limit) after++
+  return after * 2 < attempts.length
+}
+
+function cleanQState(v: unknown, today?: number, pull = false): QState | null {
   if (!isObj(v)) return null
   const s: QState = {}
   if (str(v.note)?.trim()) s.note = v.note as string
@@ -57,7 +87,8 @@ function cleanQState(v: unknown): QState | null {
   if (v.bookmarked === true) s.bookmarked = true
   if (isObj(v.flag) && str(v.flag.text) !== undefined) s.flag = { text: v.flag.text as string, t: num(v.flag.t) ?? 0 }
   if (isObj(v.srs) && num(v.srs.box) !== undefined && num(v.srs.due) !== undefined) {
-    s.srs = { box: Math.max(0, Math.min(INTERVALS.length - 1, Math.floor(v.srs.box as number))), due: v.srs.due as number }
+    const box = Math.max(0, Math.min(INTERVALS.length - 1, Math.floor(v.srs.box as number)))
+    s.srs = { box, due: cleanDue(v.srs.due as number, box, today, pull) }
     if (v.srs.hot === true) s.srs.hot = true
   }
   if (v.mastered === true) s.mastered = true
@@ -135,9 +166,10 @@ export interface CleanReport {
 /**
  * Accepts anything and returns a fully usable Progress, or null if it is not a progress file at all.
  * Damaged records are dropped one by one instead of rejecting the whole file, and nothing that comes
- * out of here can make a screen crash.
+ * out of here can make a screen crash. Pass today's day number (the stores do) to also pull back revision
+ * dates set while the device's clock was far ahead: see cleanDue and clockLooksRight.
  */
-export function cleanProgress(data: unknown, report: CleanReport = { dropped: 0 }): Progress | null {
+export function cleanProgress(data: unknown, report: CleanReport = { dropped: 0 }, today?: number): Progress | null {
   if (!isObj(data) || data.version !== 1 || !Array.isArray(data.attempts) || !isObj(data.q)) return null
   const attempts: Attempt[] = []
   for (const a of data.attempts) {
@@ -146,9 +178,10 @@ export function cleanProgress(data: unknown, report: CleanReport = { dropped: 0 
     else report.dropped++
   }
   attempts.sort((x, y) => x.t - y.t)
+  const pull = clockLooksRight(attempts, today)
   const q: Record<string, QState> = {}
   for (const [k, v] of Object.entries(data.q)) {
-    const c = cleanQState(v)
+    const c = cleanQState(v, today, pull)
     if (c) q[k] = c
     else report.dropped++
   }
@@ -208,6 +241,13 @@ export function mergeProgress(a: Progress, b: Progress, opts: { ignoreEpoch?: bo
 
   const deleted = new Set([...(a.deletedMocks ?? []), ...(b.deletedMocks ?? [])])
 
+  const mocks = new Map<string, MockSession>()
+  for (const m of [...a.mocks, ...b.mocks]) {
+    if (deleted.has(m.id)) continue
+    const cur = mocks.get(m.id)
+    mocks.set(m.id, cur ? mergeMock(cur, m) : m)
+  }
+
   const byKey = new Map<string, Attempt>()
   for (const x of [...a.attempts, ...b.attempts]) {
     if (x.mockId && deleted.has(x.mockId)) continue
@@ -219,7 +259,12 @@ export function mergeProgress(a: Progress, b: Progress, opts: { ignoreEpoch?: bo
     }
     // the same answer in both copies: keep the marks either one has, and the reason set or cleared last
     const whyFrom = (x.wu ?? 0) > (cur.wu ?? 0) ? x : (cur.wu ?? 0) > (x.wu ?? 0) ? cur : cur.why ? cur : x
-    byKey.set(k, { ...x, ...cur, why: whyFrom.why, wu: whyFrom.wu, marks: cur.marks ?? x.marks })
+    // One mock filed in two places from two copies of it (each device files a mock whose time ran out), with
+    // this answer changed in between: the choice held by the copy of the mock that won above is the one that
+    // counts, so the mock's score and the answer log agree.
+    const held = x.mockId ? mocks.get(x.mockId)?.answers[x.qid] : undefined
+    const [base, other] = held !== undefined && x.choice === held && cur.choice !== held ? [x, cur] : [cur, x]
+    byKey.set(k, { ...other, ...base, why: whyFrom.why, wu: whyFrom.wu, marks: base.marks ?? other.marks })
   }
   const attempts = [...byKey.values()].sort((x, y) => x.t - y.t)
   for (const x of attempts) {
@@ -232,13 +277,6 @@ export function mergeProgress(a: Progress, b: Progress, opts: { ignoreEpoch?: bo
   for (const [k, v] of Object.entries(b.q)) {
     const cur = q[k]
     if (!cur || (v.u ?? 0) >= (cur.u ?? 0)) q[k] = v
-  }
-
-  const mocks = new Map<string, MockSession>()
-  for (const m of [...a.mocks, ...b.mocks]) {
-    if (deleted.has(m.id)) continue
-    const cur = mocks.get(m.id)
-    mocks.set(m.id, cur ? mergeMock(cur, m) : m)
   }
 
   const newerSettings = (b.settingsAt ?? 0) > (a.settingsAt ?? 0) ? b : a
@@ -270,4 +308,117 @@ export function countNew(base: Progress, incoming: Progress): { attempts: number
     attempts: incoming.attempts.filter((x) => !have.has(attemptKey(x))).length,
     mocks: incoming.mocks.filter((m) => !mocks.has(m.id)).length,
   }
+}
+
+// ---------------------------------------------------------------- comparing two copies
+
+/**
+ * Adds up records into a short print that does not depend on their order or on the order of their keys.
+ * Two copies with the same print hold the same records (two 32-bit sums: a chance match is not a concern).
+ */
+export function printer(): { add(...fields: unknown[]): void; done(): string } {
+  let a = 0
+  let b = 0
+  let n = 0
+  return {
+    add(...fields) {
+      const s = JSON.stringify(fields)
+      let x = 0x811c9dc5
+      let y = 0x9747b28c
+      for (let i = 0; i < s.length; i++) {
+        const c = s.charCodeAt(i)
+        x = Math.imul(x ^ c, 0x01000193)
+        y = Math.imul(y ^ c, 0x5bd1e995)
+      }
+      a = (a + (x >>> 0)) >>> 0
+      b = (b + (y >>> 0)) >>> 0
+      n++
+    },
+    done: () => `${n}.${a.toString(36)}.${b.toString(36)}`,
+  }
+}
+
+/** A map as sorted pairs, leaving out what cleaning would drop, so the same content always prints the same. */
+function pairs<T>(o: Record<string, T> | undefined, keep: (v: T) => boolean = () => true): [string, T][] {
+  return Object.keys(o ?? {})
+    .sort()
+    .filter((k) => keep(o![k]))
+    .map((k) => [k, o![k]])
+}
+
+/**
+ * A print of all the work in a copy: answers, question records (notes, bookmarks, flags, revision), mocks and
+ * drill judgements. Settings and the save stamps are left out. Used to tell whether anything at all has been
+ * done since an import or reset, without trusting the device's clock.
+ */
+export function workPrint(p: Progress): string {
+  const out = printer()
+  for (const a of p.attempts) {
+    out.add('a', a.qid, a.t, a.mode, a.mockId ?? '', a.choice, a.correct, a.confidence, !!a.skipped, a.why ?? '', a.wu ?? 0, a.forQid ?? '', pairs(a.marks))
+  }
+  for (const [id, s] of Object.entries(p.q)) {
+    const srs = s.srs ? [s.srs.box, s.srs.due, !!s.srs.hot] : null
+    out.add('q', id, s.u ?? 0, s.note ?? '', s.nu ?? 0, !!s.bookmarked, s.flag ? [s.flag.text, s.flag.t] : null, srs, !!s.mastered)
+  }
+  for (const m of p.mocks) {
+    const marks = pairs(m.marks, (v) => Object.keys(v).length > 0).map(([k, v]) => [k, pairs(v)])
+    out.add(
+      'm',
+      [m.id, m.paperKey, m.ids ?? null, m.section ?? '', m.title ?? '', m.startedAt, m.durationMs, m.cursor, m.u ?? 0, m.submittedAt ?? 0],
+      pairs(m.answers),
+      pairs(m.confidence),
+      pairs(m.review, (v) => v === true).map(([k]) => k),
+      marks,
+      pairs(m.timeOn),
+    )
+  }
+  for (const [id, d] of Object.entries(p.drill ?? {})) out.add('d', id, d.r, d.w, d.t, d.ok)
+  for (const id of new Set(p.deletedMocks ?? [])) out.add('x', id)
+  return out.done()
+}
+
+/**
+ * Whether `mine` holds anything `theirs` lacks: a record that is missing there or strictly newer here.
+ * (Two versions of a record with the same stamp count as the same, so two tabs can never keep answering
+ * each other.) Used to decide whether a tab must save again after folding in another tab's save.
+ */
+export function hasMore(mine: Progress, theirs: Progress): boolean {
+  const em = mine.epoch ?? 0
+  const et = theirs.epoch ?? 0
+  if (em !== et) return em > et
+  if ((mine.settingsAt ?? 0) > (theirs.settingsAt ?? 0)) return true
+
+  const gone = new Set(theirs.deletedMocks ?? [])
+  for (const id of mine.deletedMocks ?? []) if (!gone.has(id)) return true
+
+  for (const [id, s] of Object.entries(mine.q)) {
+    const o = theirs.q[id]
+    if (!o || (s.u ?? 0) > (o.u ?? 0)) return true
+  }
+  for (const [id, d] of Object.entries(mine.drill ?? {})) {
+    const o = theirs.drill?.[id]
+    if (!o || d.t > o.t) return true
+  }
+
+  const mocks = new Map(theirs.mocks.map((m) => [m.id, m]))
+  const size = (m: MockSession) => Object.keys(m.answers).length + Object.keys(m.review).length + m.cursor / 1000
+  for (const m of mine.mocks) {
+    if (gone.has(m.id)) continue
+    const o = mocks.get(m.id)
+    if (!o) return true
+    if (!!m.submittedAt !== !!o.submittedAt) {
+      if (m.submittedAt) return true
+      continue
+    }
+    if (m.u !== undefined || o.u !== undefined ? (m.u ?? 0) > (o.u ?? 0) : size(m) > size(o)) return true
+    for (const [k, v] of Object.entries(m.timeOn ?? {})) if (v > (o.timeOn?.[k] ?? 0)) return true
+  }
+
+  const answers = new Map(theirs.attempts.map((a) => [attemptKey(a), a]))
+  for (const a of mine.attempts) {
+    if (a.mockId && gone.has(a.mockId)) continue
+    const o = answers.get(attemptKey(a))
+    if (!o || (a.wu ?? 0) > (o.wu ?? 0) || (a.marks && !o.marks)) return true
+  }
+  return false
 }
