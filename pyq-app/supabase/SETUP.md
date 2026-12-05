@@ -15,6 +15,12 @@ before inviting anyone.
 2. **Project Settings → API** (or **Connect**): copy the **Project URL** and the **anon / publishable** key.
    These two go into `src/lib/cloud/config.ts` (or send them to whoever builds the app). The anon key is meant to
    be public. Never put the **service_role / secret** key in the app or send it to anyone.
+3. **Allow the app to reach your project.** The hosted app only connects to addresses listed in
+   `vercel.json`. Open `vercel.json`, find the line that starts `"value": "default-src 'self'` and, in it,
+   replace `https://YOUR-PROJECT.supabase.co` with your Project URL (the same one you put in
+   `src/lib/cloud/config.ts`, for example `https://abcdefghijkl.supabase.co`). Leave everything else on
+   that line as it is. If you skip this, sign-in and sync fail on the hosted site with a "Refused to
+   connect" error in the browser console.
 
 ## 2. Email for sign-in codes
 
@@ -40,8 +46,14 @@ a day. Two settings keep that in check (menu names in Supabase move now and then
    - In Cloudflare → **Turnstile** → add a widget for your app's domain. You get a **site key** and a **secret key**.
    - In Supabase → **Authentication → Attack Protection** → turn on **CAPTCHA protection**, choose
      **Turnstile**, paste the **secret key**.
-   - In `src/lib/cloud/config.ts` set `turnstileSiteKey` to the **site key**, rebuild and deploy.
-   Do the last two together: once Supabase asks for the check, an app without the site key cannot sign anyone in.
+   - In `src/lib/cloud/config.ts` set `turnstileSiteKey` to the **site key**.
+   - In `vercel.json`, on the same `default-src 'self'` line as in step 1: after `script-src 'self'` add
+     ` https://challenges.cloudflare.com`, and before `manifest-src` add
+     `frame-src https://challenges.cloudflare.com; `. Without this the hosted site refuses to load the check
+     and nobody can ask for a code. (This line has not been tried on the hosted site; test sign-in right
+     after deploying, and take the two additions out again if the check does not appear.)
+   - Rebuild and deploy.
+   Do these together: once Supabase asks for the check, an app without the site key cannot sign anyone in.
 
 ## 3. Create the database
 
@@ -133,8 +145,10 @@ Do these once, with two email addresses of your own, before inviting anyone:
 - After changing the version of `@supabase/supabase-js`: `node scripts/r3-sync-vendor.mjs` (the app loads
   Supabase's code from `public/vendor/supabase.js` only when someone signs in; a unit test fails while that
   copy and the installed package differ).
-- If the host ever sends a Content-Security-Policy header, it must allow the Supabase project URL
-  (`connect-src`) and, with the human check on, `https://challenges.cloudflare.com` (`script-src`, `frame-src`).
+- The hosted site's Content-Security-Policy (`vercel.json`) lets scripts come only from the site itself.
+  Supabase's code is therefore a file of the app (`vendor/supabase.js`), never a CDN. The app talks to
+  Supabase with ordinary https requests, which `connect-src` covers; if Realtime is ever used, add
+  `wss://YOUR-PROJECT.supabase.co` there as well.
 - The size limits live in two places that a unit test keeps equal: `src/lib/cloud/limits.ts` and `sync_push`
   in `schema.sql`.
 
