@@ -41,6 +41,12 @@ function openFromFolder(): Plugin {
       if (!written || (html.match(/<style>/g) ?? []).length !== 1) throw new Error('open-from-folder: index.html must have exactly one inline <style>, the loading screen’s (and no comment that spells the tag)')
       return html.replace(inline, () => written[0]).replace('<div id="root">', sheet + '\n    <div id="root">')
     },
+    // Vite puts back part of the source page after the step above, so on a checkout with Windows line
+    // endings one "\r" survived. Strip them from the page as it is written.
+    generateBundle(_, bundle) {
+      const page = bundle['index.html']
+      if (page && page.type === 'asset' && typeof page.source === 'string') page.source = page.source.replace(/\r\n/g, '\n')
+    },
   }
 }
 

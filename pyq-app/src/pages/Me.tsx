@@ -10,7 +10,7 @@ import { accuracy, BREAK_EVEN, CONFIDENCE_LABEL, confidenceStats, pct, tallyBy }
 import { exportProgress } from '../lib/backup'
 import { bootTheme } from '../lib/boot'
 import { canWorkOffline, iosInBrowser, offlineReady } from '../lib/offline'
-import { cleanOptProgress, optActions, useOptProgress, type OptProgress } from '../lib/optionStore'
+import { cleanOptProgress, useOptProgress, type OptProgress } from '../lib/optionStore'
 import { countNew } from '../lib/progressData'
 import { actions, parseProgress, undoInfo, useProgress, useStorageHealth } from '../lib/store'
 import { dayNumber, dayToDate } from '../lib/srs'
@@ -108,8 +108,8 @@ export default function Me() {
   const [undo, setUndo] = useState<Awaited<ReturnType<typeof undoInfo>>>(null)
   const refreshUndo = () => void undoInfo().then(setUndo)
   const health = useStorageHealth()
-  // the offer lapses after a day or once anything new is answered, so check again whenever progress changes
-  useEffect(refreshUndo, [progress.attempts.length])
+  // the offer lapses after a day or once anything new is done, so check again whenever progress changes
+  useEffect(refreshUndo, [progress])
   const [paper, setPaper] = useState<PaperKind>('gs')
   const [allTopics, setAllTopics] = useState(false)
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme ?? 'auto')
@@ -191,9 +191,7 @@ export default function Me() {
 
   const finishImport = async (how: 'merge' | 'replace') => {
     if (!pending) return
-    await actions.importProgress(pending.data, how)
-    if (pending.options) await optActions.importFrom(pending.options, how)
-    else await optActions.forgetUndo()
+    await actions.importProgress(pending.data, how, pending.options)
     setMessage(
       how === 'merge'
         ? `Merged: added ${pending.fresh.attempts} answers and ${pending.fresh.mocks} mocks from the file. Nothing here was removed.`
@@ -377,7 +375,10 @@ export default function Me() {
         <p className={'small ' + (backupAge === null || backupAge > 7 ? 'backup-warn' : 'muted')}>
           {backupAge === null ? 'Never backed up.' : backupAge === 0 ? 'Last backup: today.' : `Last backup: ${backupAge} day${backupAge > 1 ? 's' : ''} ago.`}
           {health.persisted === false && ' This browser may clear the data if the disk gets full, so keep backups.'}
-          {health.localFailed && ' Saving to the quick store failed (it is probably full); your work is still kept in the browser database, but export a backup now.'}
+          {health.localFailed &&
+            (health.idbFailed
+              ? ' Saving on this device is failing (its storage is full or blocked), so new answers will be lost when this page closes: export a backup now.'
+              : ' Saving to the quick store failed (it is probably full); your work is still kept in the browser database, but export a backup now.')}
         </p>
         {iosInBrowser() && (
           <p className="small ios-advice">
@@ -400,12 +401,11 @@ export default function Me() {
                 const what = undo.kind === 'import' ? `the import at ${when}` : `the reset at ${when}`
                 if (!window.confirm(`Undo ${what}? Your progress goes back exactly to how it was just before it.`)) return
                 const ok = await actions.undoImport()
-                if (ok) await optActions.undoImport()
                 setUndo(null)
                 setMessage(
                   ok
                     ? 'Undone: your progress is back to how it was before.'
-                    : 'Undo is no longer possible: something new was answered since, so undoing would lose it.',
+                    : 'Undo is no longer possible: something new was done since (an answer, a note, a bookmark or a mock), so undoing would lose it.',
                 )
               }}
             >
@@ -433,7 +433,12 @@ export default function Me() {
                 Cancel
               </button>
             </div>
-            <p className="muted small">Merge keeps everything on both sides. Either way you can undo it until you answer anything new.</p>
+            <p className="muted small">
+              Merge keeps everything on both sides.{' '}
+              {health.idbFailed
+                ? 'This browser cannot keep a copy to undo it, so export your progress first if you may want it back.'
+                : 'Either way you can undo it for a day, as long as you do nothing new first.'}
+            </p>
           </div>
         )}
         {message && <p role="status">{message}</p>}
@@ -605,10 +610,18 @@ export default function Me() {
         <button
           className="btn btn-danger"
           onClick={() => {
-            if (window.confirm('Delete all answers, notes, bookmarks and mock scores on this device? You can undo this from the backup section until you answer anything new.')) {
-              void Promise.all([actions.resetAll(), optActions.reset()]).then(() => {
+            const canUndo = !health.idbFailed
+            const ask = canUndo
+              ? 'Delete all answers, notes, bookmarks and mock scores on this device? You can undo this from the backup section for a day, as long as you do nothing new first (no answer, note, bookmark or mock).'
+              : 'Delete all answers, notes, bookmarks and mock scores on this device? This browser cannot keep a copy, so it CANNOT be undone. Export a backup first if you may want them back.'
+            if (window.confirm(ask)) {
+              void actions.resetAll().then((kept) => {
                 refreshUndo()
-                setMessage('All progress deleted. "Undo the reset" above brings it back, until you answer anything new or for a day.')
+                setMessage(
+                  kept
+                    ? 'All progress deleted. "Undo the reset" above brings it back for a day, as long as you do nothing new first (no answer, note, bookmark or mock).'
+                    : 'All progress deleted. This browser could not keep a copy, so it cannot be undone.',
+                )
               })
             }
           }}

@@ -85,6 +85,15 @@
     background: var(--soft);
     color: var(--ink);
   }
+  /* the dark-theme badge colour (set in r3-a11y.css with color-mix) */
+  :root[data-theme='dark'] .options-badge {
+    color: var(--ink);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .options-badge {
+      color: var(--ink);
+    }
+  }
   .options-entry {
     border-left: 4px dashed var(--opt);
   }
