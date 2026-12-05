@@ -7,6 +7,7 @@ import { subjectStyle, type Heat } from '../lib/subjects'
 import { reservedPapers } from '../lib/today'
 import { usePractice } from '../lib/usePractice'
 import type { Concept, Question, Theme } from '../types'
+import { MorePending } from './MorePending'
 import { Flame, SubjectChip } from './Visuals'
 
 /** Heat for a concept comes from how many different years UPSC asked it. */
@@ -90,12 +91,7 @@ export function ConceptRow({
         </span>
       </summary>
       <div className="concept-body">
-        <p>
-          <strong>What UPSC keeps testing.</strong> {concept.core}
-        </p>
-        <p>
-          <strong>How they changed it.</strong> {concept.twist}
-        </p>
+        <ConceptNotes concept={concept} />
         <div className="concept-qs" aria-label="Questions">
           {qs.map((q) => (
             <span
@@ -179,6 +175,21 @@ export function ThemeBlock({
   )
 }
 
+/** A concept's two notes. They come with the second part of the question bank, so they can be a moment behind. */
+function ConceptNotes({ concept }: { concept: Concept }) {
+  if (!concept.core && !concept.twist) return <MorePending />
+  return (
+    <>
+      <p>
+        <strong>What UPSC keeps testing.</strong> {concept.core}
+      </p>
+      <p>
+        <strong>How they changed it.</strong> {concept.twist}
+      </p>
+    </>
+  )
+}
+
 /** Under an answered question: the repeated concepts it belongs to. */
 export function ConceptNote({ q }: { q: Question }) {
   const bank = useBank()
@@ -195,12 +206,7 @@ export function ConceptNote({ q }: { q: Question }) {
               <span className="tag tag-warn">Repeated concept</span> <strong>{concept.name}</strong>
               <span className="muted small"> · also asked in {others.join(', ')}</span>
             </summary>
-            <p>
-              <strong>What UPSC keeps testing.</strong> {concept.core}
-            </p>
-            <p>
-              <strong>How they changed it.</strong> {concept.twist}
-            </p>
+            <ConceptNotes concept={concept} />
             <Link className="small" to={`/repeats?c=${encodeURIComponent(concept.id)}`}>
               See all {concept.questions.length} questions on this concept
             </Link>

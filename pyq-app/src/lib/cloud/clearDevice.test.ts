@@ -84,13 +84,12 @@ describe('removing progress from a shared device', () => {
     A.main.actions.answer(q('asha-1'), 'a', 'sure', 'practice')
     A.opt.optActions.answer('op-asha', 'a', true, 'sure')
     later(1000)
-    await Promise.all([A.main.actions.resetAll(), A.opt.optActions.reset()]) // "Delete all my progress": kept for one Undo
+    await A.main.actions.resetAll() // "Delete all my progress", both stores: kept for one Undo
     expect(shared.idb.has('pyq-progress-before-import')).toBe(true)
-    expect(shared.idb.has('pyq-options-before-import')).toBe(true)
     await A.main.actions.clearDevice()
     await A.opt.optActions.clearDevice()
     expect(shared.idb.has('pyq-progress-before-import')).toBe(false)
-    expect(shared.idb.has('pyq-options-before-import')).toBe(false)
+    expect(savedOpt().attempts).toEqual([])
     expect(await A.main.undoInfo()).toBeNull()
     expect(await A.main.actions.undoImport()).toBe(false)
     expect(saved().attempts).toEqual([])

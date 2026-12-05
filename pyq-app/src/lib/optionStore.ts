@@ -326,16 +326,17 @@ export const optActions = {
     saveIdb()
   },
   /**
-   * Empty this device's copy before someone else uses it (see the main store's clearDevice): a new epoch of
-   * the device's own so other tabs give way, the Undo copy removed, and `onlyIf` asked about the latest copy.
+   * Empty this device's copy before someone else uses it (see the main store's clearDevice, which also
+   * removes the one Undo copy both stores share): a new epoch of the device's own so other tabs give way,
+   * and `onlyIf` asked about the latest copy.
    */
   async clearDevice(onlyIf?: (p: OptProgress) => boolean): Promise<boolean> {
-    syncFromDisk()
-    if (onlyIf && !onlyIf(state)) return false
-    const epoch = Math.max(Date.now(), (state.epoch ?? 0) + 1)
+    disk.sync()
+    const now = disk.get()
+    if (onlyIf && !onlyIf(now)) return false
+    const epoch = Math.max(Date.now(), (now.epoch ?? 0) + 1)
     mutate(() => ({ ...emptyOptProgress(), epoch }))
     saveIdb()
-    await optActions.forgetUndo()
     return true
   },
 }

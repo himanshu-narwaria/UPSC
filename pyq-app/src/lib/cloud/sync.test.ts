@@ -30,7 +30,7 @@ function answer(p: Progress, qid: string, correct = true): Progress {
   return {
     ...p,
     attempts: [...p.attempts, { qid, t, choice: 'a', correct, confidence: 'sure', mode: 'practice' }],
-    q: { ...p.q, [qid]: { ...p.q[qid], srs: correct ? undefined : { box: 0, due: 1 }, u: t } },
+    q: { ...p.q, [qid]: { ...p.q[qid], srs: correct ? undefined : { box: 0, due: 20500 }, u: t } },
   }
 }
 
@@ -100,7 +100,7 @@ describe('sync between two devices', () => {
     await phone.sync(server, 'upsc')
     expect(phone.data.attempts.map((a) => a.qid).sort()).toEqual(['q1', 'q2'])
     expect(laptop.data.attempts.map((a) => a.qid).sort()).toEqual(['q1', 'q2'])
-    expect(phone.data.q.q2.srs).toEqual({ box: 0, due: 1 })
+    expect(phone.data.q.q2.srs).toEqual({ box: 0, due: 20500 })
   })
 
   it('a second sync with nothing new sends nothing', async () => {
@@ -325,7 +325,7 @@ describe('rows from the server are cleaned before they reach a screen', () => {
       attempts: [{ qid: 'op-1', t: 1, choice: 'zzz', correct: 'yes', confidence: 9 }, { qid: 'op-2', t: 2, choice: 'b', correct: false, confidence: 'sure' }],
       qstate: [
         { qid: 'op-1', rec: { flag: { text: { a: 1 }, t: 'x' }, srs: 'x', note: 'smuggled' }, u: 5 },
-        { qid: 'op-2', rec: { flag: { text: 'wrong key', t: 3 }, srs: { box: 1, due: 9 } }, u: 6 },
+        { qid: 'op-2', rec: { flag: { text: 'wrong key', t: 3 }, srs: { box: 1, due: 20509 } }, u: 6 },
       ],
       notes: [{ qid: 'op-2', note: 'mine', u: 7 }],
       meta: { rec: { settings: { recall: 'yes' }, settingsAt: 'x' }, u: 1 },
@@ -333,7 +333,7 @@ describe('rows from the server are cleaned before they reach a screen', () => {
     const out = applyOptions(emptyOptProgress(), pulled)
     expect(out.attempts[0]).toEqual({ qid: 'op-1', t: 1, choice: null, correct: null, confidence: null })
     expect(out.q['op-1']).toEqual({ u: 5 })
-    expect(out.q['op-2']).toEqual({ flag: { text: 'wrong key', t: 3 }, srs: { box: 1, due: 9 }, note: 'mine', nu: 7, u: 7 })
+    expect(out.q['op-2']).toEqual({ flag: { text: 'wrong key', t: 3 }, srs: { box: 1, due: 20509 }, note: 'mine', nu: 7, u: 7 })
     expect(out.settings).toEqual({})
   })
 })

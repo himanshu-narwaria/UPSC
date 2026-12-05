@@ -6,6 +6,7 @@ import { shortcutBlocked } from '../lib/keys'
 import type { CountCard } from '../lib/statements'
 import { usePractice } from '../lib/usePractice'
 import { Markdown } from './Markdown'
+import { MorePending } from './MorePending'
 import { Ring, SubjectChip } from './Visuals'
 
 const OPTIONS: { n: number; label: string; key: string }[] = [
@@ -134,6 +135,7 @@ export function CountDrill({ round, onAgain }: { round: CountCard[]; onAgain: ()
             </li>
           ))}
         </ol>
+        {pick !== null && card.cards.some((c) => !c.item.why) && <MorePending />}
         <p className="muted small">How many of the above statements are correct?</p>
         {pick === null ? (
           <div className="count-buttons">

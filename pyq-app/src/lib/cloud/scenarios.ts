@@ -46,7 +46,7 @@ export function answer(p: Progress, qid: string, correct = true): Progress {
   return {
     ...p,
     attempts: [...p.attempts, { qid, t, choice: 'a', correct, confidence: 'sure', mode: 'practice' }],
-    q: { ...p.q, [qid]: { ...p.q[qid], srs: correct ? undefined : { box: 0, due: 1 }, u: t } },
+    q: { ...p.q, [qid]: { ...p.q[qid], srs: correct ? undefined : { box: 0, due: 20500 }, u: t } },
   }
 }
 

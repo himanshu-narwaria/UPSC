@@ -1,4 +1,4 @@
-import { del, get, set } from 'idb-keyval'
+import { del, get, set } from '../kv'
 import { useSyncExternalStore } from 'react'
 import type { Progress } from '../../types'
 import type { BankIndex } from '../bank'
@@ -6,7 +6,7 @@ import { clearOptSession } from '../optionSession'
 import { emptyOptProgress, getOptProgress, optActions, subscribeOptProgress, type OptProgress } from '../optionStore'
 import { emptyProgress } from '../progressData'
 import { clearSession } from '../session'
-import { actions, getProgress, subscribeProgress } from '../store'
+import { actions, forgetUndoCopy, getProgress, subscribeProgress } from '../store'
 import type { CloudBackend, Profile, Session } from './backend'
 import { cloudConfigured, demoOn, openedAsFile } from './config'
 import { demoBackend } from './demoBackend'
@@ -497,6 +497,7 @@ async function emptyDevice(linkedUserId: string, okUpsc: ((p: Progress) => boole
   writeLink(null)
   if (!(await actions.clearDevice(okUpsc ?? undefined))) return false
   if (!(await optActions.clearDevice(okOptions ?? undefined))) return false
+  await forgetUndoCopy()
   clearSession()
   clearOptSession()
   await forgetMeta(linkedUserId)
