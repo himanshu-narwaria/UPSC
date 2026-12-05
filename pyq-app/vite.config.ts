@@ -80,10 +80,6 @@ function leanAndOffline(): Plugin {
     apply: 'build',
     closeBundle() {
       for (const f of ['data/bank.json', 'data/options-bank.json']) fs.rmSync(path.join(dist, f), { force: true })
-      // index.html checked out with Windows line endings: Vite puts one of them back after the transform above
-      // (where it takes out the dev script), so the built page differed between checkouts. Same bytes everywhere.
-      const page = path.join(dist, 'index.html')
-      if (fs.existsSync(page)) fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/\r\n/g, '\n'))
       const sw = path.join(dist, 'sw.js')
       if (!fs.existsSync(sw)) return
       const files = ['index.html', 'manifest.webmanifest', ...list('assets'), ...list('data'), ...list('icons')].filter((f) => fs.existsSync(path.join(dist, f)))

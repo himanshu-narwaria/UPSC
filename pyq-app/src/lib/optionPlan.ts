@@ -71,7 +71,13 @@ export interface OptShare {
 }
 
 /** Today's share of the option-question revision queue. */
-export function optShareToday(opt: OptProgress, today: number = dayNumber(), cap: number = OPT_REVISION_A_DAY): OptShare {
+export function optShareToday(
+  opt: OptProgress,
+  today: number = dayNumber(),
+  cap: number = OPT_REVISION_A_DAY,
+  /** when given, questions it rejects (rewritten since, so no longer in the bank) are left out */
+  exists?: (id: string) => boolean,
+): OptShare {
   const firstDay = new Map<string, number>()
   let doneToday = 0
   for (const a of opt.attempts) {
@@ -81,6 +87,7 @@ export function optShareToday(opt: OptProgress, today: number = dayNumber(), cap
     if (first === undefined) firstDay.set(a.qid, d)
     else if (d === today && first < today) doneToday++
   }
-  const due = dueOptIds(opt, today)
+  const all = dueOptIds(opt, today)
+  const due = exists ? all.filter(exists) : all
   return { due, doneToday, share: due.slice(0, Math.max(0, cap - doneToday)) }
 }

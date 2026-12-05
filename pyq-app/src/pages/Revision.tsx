@@ -7,7 +7,8 @@ import { dayNumber, dayToDate, INTERVALS } from '../lib/srs'
 import { useProgress } from '../lib/store'
 import { daysUntil, DEFAULT_GOAL, reservedPapers } from '../lib/today'
 import { withTwins } from '../lib/insights'
-import { OPT_REVISION_A_DAY, optShareToday } from '../lib/optionPlan'
+import { OPT_REVISION_A_DAY } from '../lib/optionPlan'
+import { useOptShare } from '../lib/useOptShare'
 import { saveOptSession } from '../lib/optionSession'
 import { useOptProgress } from '../lib/optionStore'
 import { nextMock, outlookText, plannedMock, revisionOutlook } from '../lib/plan'
@@ -76,7 +77,7 @@ export default function Revision() {
     o: revisionOutlook(bank, progress, p, goal, today, left, plannedMock(bank, progress, p, nextMock(bank, progress, p, left, today, optProgress), today)),
   }))
   // From the options keeps its own queue; a day's share of it is offered here so it is not forgotten
-  const optShare = optShareToday(optProgress, today)
+  const optShare = useOptShare(optProgress, today)
   const startOptions = () => {
     if (!optShare.share.length) return
     saveOptSession({ title: 'From the options · due for revision', ids: optShare.share, index: 0, answered: {}, back: '/revision' })

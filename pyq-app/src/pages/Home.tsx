@@ -31,7 +31,7 @@ import {
   type NextMock,
 } from '../lib/plan'
 import { unseenTimedOut } from '../lib/mockNotice'
-import { optShareToday } from '../lib/optionPlan'
+import { useOptShare } from '../lib/useOptShare'
 import { saveOptSession } from '../lib/optionSession'
 import { useOptProgress } from '../lib/optionStore'
 import { mockTitle, sectionPlan } from '../lib/sections'
@@ -115,7 +115,7 @@ export default function Home() {
   const drillDue = Object.values(progress.drill ?? {}).filter((d) => !d.ok).length
   const reserved = reservedPapers(bank, progress)
   const running = progress.mocks.find((m) => !m.submittedAt)
-  const optShare = optShareToday(optProgress)
+  const optShare = useOptShare(optProgress)
   // a mock whose time ran out while the student was away, scored since: say so until the result is opened
   const timedOut = unseenTimedOut(progress)
 

@@ -213,10 +213,13 @@ for (const [label, viewport] of [['phone', { width: 390, height: 844 }], ['lapto
   // a saved set that still names a question replaced in this round, followed by rewritten ones
   await page.evaluate((ids) => {
     localStorage.setItem('pyq-options-session', JSON.stringify({ title: 'Third-review check', ids, index: 0, answered: {}, back: '/options' }))
+    // From the options stays locked for a year while its paper is kept for a mock: this student keeps none back
+    localStorage.setItem('pyq-progress-v1', JSON.stringify({ version: 1, attempts: [], q: {}, mocks: [], savedAt: Date.now(), settings: { reserveYears: 0, reserveNewest: false } }))
     // an answer and a revision date left over on the replaced id
     localStorage.setItem('pyq-options-v1', JSON.stringify({ version: 1, attempts: [{ qid: 'op-2025-gs-070-3-1', t: Date.now() - 86400000, choice: 'c', correct: true, confidence: 'sure', ms: 9000 }], q: { 'op-2025-gs-070-3-1': { u: 1, srs: { box: 0, due: 0 } } }, settings: {} }))
   }, ['op-2025-gs-070-3-1', ...show])
   await page.goto(base + '#/options/practice')
+  await page.reload() // the app reads saved progress once, when it starts
   await page.waitForSelector('.options-card .option')
   for (let i = 0; i < show.length; i++) {
     const q = byId.get(show[i])
