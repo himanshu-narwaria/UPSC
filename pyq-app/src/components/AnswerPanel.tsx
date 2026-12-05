@@ -226,9 +226,8 @@ export function AnswerPanel({ q, choice }: { q: Question; choice: Choice | null 
 
   return (
     <div className="answer-panel">
-      <div className={'verdict verdict-' + verdict.cls} role="status">
-        {verdict.text}
-      </div>
+      {/* spoken through the page's message area and given focus by useQuestionFocus: no status role here */}
+      <div className={'verdict verdict-' + verdict.cls}>{verdict.text}</div>
       {verdict.cls === 'bad' && <WhyChips q={q} />}
       <AnswerStatusBadge q={q} />
       {revisionLine && <p className="muted small">{revisionLine}</p>}

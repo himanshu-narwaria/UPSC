@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { AccuracyBars } from '../components/Bars'
+import { ScrollArea } from '../components/ScrollArea'
+import { ShortcutsSetting } from '../components/ShortcutsSetting'
 import { FormatTable, WhySection } from '../components/Insights'
 import { paperLabel, useBank } from '../lib/bank'
 import { bankLink } from '../lib/filters'
@@ -60,7 +62,7 @@ export function ConfidenceTable({ paper }: { paper: PaperKind }) {
 
   return (
     <>
-      <div className="table-wrap">
+      <ScrollArea label="Marks by how sure I was">
         <table className="data">
           <thead>
             <tr>
@@ -85,7 +87,7 @@ export function ConfidenceTable({ paper }: { paper: PaperKind }) {
             ))}
           </tbody>
         </table>
-      </div>
+      </ScrollArea>
       <p className="verdict verdict-neutral">{verdict}</p>
       <p className="muted small">
         A right answer is worth {MARKS[paper]} marks and a wrong one costs {fmtMarks(MARKS[paper] / 3)}, so an answer
@@ -509,6 +511,7 @@ export default function Me() {
             the answer. Seeing the same four options again mostly tests whether you remember the letter.
           </span>
         </label>
+        <ShortcutsSetting />
       </section>
 
       <section className="card section">
@@ -532,7 +535,7 @@ export default function Me() {
           Questions were transcribed from the official UPSC scans. UPSC no longer hosts answer keys for these years, so
           each answer is labelled by how well it could be verified.
         </p>
-        <div className="table-wrap">
+        <ScrollArea label="Answers by how well they are verified">
           <table className="data">
             <thead>
               <tr>
@@ -553,7 +556,7 @@ export default function Me() {
                 ))}
             </tbody>
           </table>
-        </div>
+        </ScrollArea>
         <details className="sources">
           <summary>Answer key sources by paper</summary>
           <ul className="plain-list">

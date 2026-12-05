@@ -126,6 +126,8 @@ export default function Repeats() {
         </div>
       </div>
 
+      {/* read out, not shown: each theme below is a third-level heading and needs a second level above it */}
+      <h2 className="sr-only">{view === 'themes' ? 'Repeated concepts, by theme' : 'Repeated concepts, most repeated first'}</h2>
       {view === 'themes' ? (
         <div className="theme-list">
           {themes.map((t) => (

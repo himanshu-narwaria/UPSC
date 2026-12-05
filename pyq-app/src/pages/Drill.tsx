@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Markdown } from '../components/Markdown'
 import { Confetti, Flame, Ring, SubjectChip } from '../components/Visuals'
+import { announce, QUESTION_HEADING, QUESTION_HEADING_SELECTOR, useFocusAfterRender } from '../lib/a11y'
 import { paperLabel, useBank } from '../lib/bank'
 import { shortcutBlocked } from '../lib/keys'
 import { countRound, drillContext, drillPool, drillRound, type DrillCard } from '../lib/statements'
@@ -13,6 +14,21 @@ import { answeredBeforeToday, reservedPapers } from '../lib/today'
 import { usePractice } from '../lib/usePractice'
 
 const ROUND = 20
+
+/** The verdict on one judged card: shown under it and spoken to screen readers. */
+function verdictLine(card: DrillCard, saidTrue: boolean): string {
+  const w = drillWords(drillContext(card.item, card.q.statements!).mode)
+  return `${saidTrue === card.item.truth ? 'Right' : 'Not quite'}: it is ${card.item.truth ? w.isYes : w.isNo}.`
+}
+
+/** The question asked about one card, and the words for its two answers. */
+function drillWords(mode: ReturnType<typeof drillContext>['mode']) {
+  return mode === 'pair'
+    ? { prompt: 'Is this pair correctly matched?', yes: 'Matched', no: 'Not matched', isYes: 'correctly matched', isNo: 'not correctly matched' }
+    : mode === 'fit'
+      ? { prompt: 'Does this one fit?', yes: 'Yes', no: 'No', isYes: 'one that fits', isNo: 'not one that fits' }
+      : { prompt: 'Is this statement correct?', yes: 'True', no: 'False', isYes: 'correct', isNo: 'incorrect' }
+}
 
 export default function Drill() {
   const bank = useBank()
@@ -71,6 +87,7 @@ export default function Drill() {
     [pool, countMode, countKey],
   )
   const card = cards[index]
+  const focusNext = useFocusAfterRender()
   // only the statements in this drill (this subject, papers not kept for mocks)
   const judged = pool.map((c) => progress.drill?.[c.id]).filter((d) => d !== undefined)
   const right = judged.filter((d) => d.ok).length
@@ -82,7 +99,11 @@ export default function Drill() {
       actions.judgeStatement(card.id, ok)
       setPick(sayTrue)
       setResults((r) => [...r, ok])
+      // the verdict is spoken and takes focus; before, focus went to the Next button and it was never read
+      announce(verdictLine(card, sayTrue))
+      focusNext('.drill-card .verdict')
     },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     [card, pick],
   )
   const next = useCallback(() => {
@@ -90,11 +111,15 @@ export default function Drill() {
     setPick(null)
     setIndex((i) => i + 1)
     window.scrollTo(0, 0)
-  }, [pick])
+    // on to the next statement, or to the result after the last one
+    focusNext(index + 1 < cards.length ? `.drill-card ${QUESTION_HEADING_SELECTOR}` : '.summary h2')
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pick, index, cards.length])
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (shortcutBlocked(e)) return
+      // the "how many are correct" cards have their own keys; T, F, 1 and 2 must not judge a card that is not shown
+      if (countMode || shortcutBlocked(e)) return
       const k = e.key.toLowerCase()
       if (pick === null && (k === 't' || k === '1')) answer(true)
       else if (pick === null && (k === 'f' || k === '2')) answer(false)
@@ -104,7 +129,8 @@ export default function Drill() {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [answer, next, pick])
+  }, [answer, next, pick, countMode])
+
 
   const subjects = bank.subjectsFor('gs').filter((s) => bank.questions.some((q) => q.subject === s.id && q.statements))
   const streakNow = (() => {
@@ -178,7 +204,14 @@ export default function Drill() {
         {header}
         {modeSwitch}
         {subjectPicker}
-        <CountDrill key={countKey} round={countCards} onAgain={() => setCountKey((k) => k + 1)} />
+        <CountDrill
+          key={countKey}
+          round={countCards}
+          onAgain={() => {
+            setCountKey((k) => k + 1)
+            focusNext(`.count-card ${QUESTION_HEADING_SELECTOR}`)
+          }}
+        />
       </div>
     )
   }
@@ -233,6 +266,7 @@ export default function Drill() {
                 setCards(newRound())
                 setIndex(0)
                 setResults([])
+                focusNext(`.drill-card ${QUESTION_HEADING_SELECTOR}`)
               }}
             >
               Another {ROUND}
@@ -248,22 +282,21 @@ export default function Drill() {
 
   const st = card.q.statements!
   const ctx = drillContext(card.item, st)
-  const words =
-    ctx.mode === 'pair'
-      ? { prompt: 'Is this pair correctly matched?', yes: 'Matched', no: 'Not matched', isYes: 'correctly matched', isNo: 'not correctly matched' }
-      : ctx.mode === 'fit'
-        ? { prompt: 'Does this one fit?', yes: 'Yes', no: 'No', isYes: 'one that fits', isNo: 'not one that fits' }
-        : { prompt: 'Is this statement correct?', yes: 'True', no: 'False', isYes: 'correct', isNo: 'incorrect' }
+  const words = drillWords(ctx.mode)
   const ok = pick === null ? null : pick === card.item.truth
+  const atStart = index === 0 && results.length === 0
 
   return (
     <div className="page page-narrow drill" style={subjectStyle(card.q.subject)}>
-      {index === 0 && results.length === 0 && (
+      {atStart ? (
         <>
           {header}
           {modeSwitch}
           {subjectPicker}
         </>
+      ) : (
+        // the heading is put away after the first card; screen readers still get the name of the screen
+        <h1 className="sr-only">Statement drill: true or false?</h1>
       )}
       <div className="session-bar">
         <Link to="/" className="btn btn-quiet btn-small">
@@ -286,6 +319,9 @@ export default function Drill() {
       </div>
 
       <article className={'card drill-card' + (ok === true ? ' flash-right' : ok === false ? ' flash-wrong' : '')}>
+        <h2 className="sr-only" tabIndex={-1} {...QUESTION_HEADING}>
+          Statement {index + 1} of {cards.length}
+        </h2>
         <div className="q-meta">
           <SubjectChip id={card.q.subject} />
           <span className="q-topic">{bank.topicName(card.q.subject, card.q.topic)}</span>
@@ -311,9 +347,7 @@ export default function Drill() {
           </div>
         ) : (
           <div className="drill-reveal">
-            <p className={'verdict ' + (ok ? 'verdict-good' : 'verdict-bad')} role="status">
-              {ok ? 'Right' : 'Not quite'}: it is {card.item.truth ? words.isYes : words.isNo}.
-            </p>
+            <p className={'verdict ' + (ok ? 'verdict-good' : 'verdict-bad')}>{verdictLine(card, pick)}</p>
             {card.item.why && <Markdown className="drill-why" text={card.item.why} />}
             <p className="muted small">
               From {card.q.year} {paperLabel(card.q.paper)}, Q{card.q.number}
@@ -322,13 +356,13 @@ export default function Drill() {
                 Open the question
               </button>
             </p>
-            <button className="btn btn-big" onClick={next} autoFocus>
+            <button className="btn btn-big" onClick={next}>
               {index + 1 === cards.length ? 'Finish' : 'Next'}
             </button>
           </div>
         )}
       </article>
-      <p className="muted small keys-hint">T or F to answer · Enter for the next</p>
+      <p className="muted small keys-hint">{progress.settings?.shortcuts === false ? 'Enter for the next' : 'T or F to answer · Enter for the next'}</p>
     </div>
   )
 }

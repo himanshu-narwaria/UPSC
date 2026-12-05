@@ -154,6 +154,7 @@ function cleanSettings(v: unknown): Settings {
   if (typeof v.reserveNewest === 'boolean') s.reserveNewest = v.reserveNewest
   if (num(v.reserveYears) !== undefined) s.reserveYears = Math.max(0, Math.min(6, Math.floor(v.reserveYears as number)))
   if (typeof v.recallRevision === 'boolean') s.recallRevision = v.recallRevision
+  if (typeof v.shortcuts === 'boolean') s.shortcuts = v.shortcuts
   if (num(v.lastBackup) !== undefined) s.lastBackup = v.lastBackup as number
   return s
 }

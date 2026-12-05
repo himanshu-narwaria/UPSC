@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { AnswerPanel } from '../components/AnswerPanel'
 import { PassageBlock, QuestionBody, QuestionMeta } from '../components/QuestionBody'
 import { Confetti, Flame, Ring } from '../components/Visuals'
+import { focusOn } from '../lib/a11y'
 import { useBank } from '../lib/bank'
 import { shortcutBlocked } from '../lib/keys'
 import { judge } from '../lib/scoring'
@@ -108,11 +109,17 @@ export default function Practice() {
     return () => window.removeEventListener('keydown', onKey)
   }, [revealed, selected, hideOptions, commit, go])
 
+  // the set ends without a change of screen: move focus to the result's heading, or it is left on nothing
+  const ended = !!session && session.ids.length > 0 && !q
+  useEffect(() => {
+    if (ended) focusOn('main h1')
+  }, [ended])
+
   if (!session || !session.ids.length) {
     return (
       <div className="page">
         <div className="empty">
-          <h2>No practice set is open</h2>
+          <h1>No practice set is open</h1>
           <p>Start today's set, or pick a subject.</p>
           <div className="row gap center">
             <Link className="btn" to="/">
@@ -156,7 +163,7 @@ export default function Practice() {
         <div className="card summary">
           {session.kind !== 'review' && share >= 0.7 && answered.length >= 5 && <Confetti />}
           <p className="eyebrow">{session.title}</p>
-          <h2>{headline}</h2>
+          <h1>{headline}</h1>
           <div className="summary-score">
             <Ring value={share} size={132} stroke={12} label="Correct" className={share >= 0.6 ? 'is-done' : ''}>
               <strong>{right}</strong>
@@ -240,7 +247,7 @@ export default function Practice() {
           Exit
         </Link>
         <div className="session-title">
-          <span className="truncate">{session.title}</span>
+          <h1 className="truncate">{session.title}</h1>
           <span className="muted">
             {session.index + 1} / {total}
           </span>
@@ -296,6 +303,7 @@ export default function Practice() {
             onShowOptions={() => setOptionsShown(true)}
             onSelect={revealed ? undefined : setSelected}
             ruledOut={ruledOut}
+            heading={`Question ${session.index + 1} of ${total}`}
             between={
               q.statements && (
                 <StatementJudge
@@ -351,7 +359,7 @@ export default function Practice() {
         <button className="btn btn-quiet" disabled={session.index === 0} onClick={() => go(-1)}>
           ← Previous
         </button>
-        <span className="muted small keys-hint">A–D pick · 1–3 lock · ← → move</span>
+        <span className="muted small keys-hint">{progress.settings?.shortcuts === false ? '← → move' : 'A–D pick · 1–3 lock · ← → move'}</span>
         <button className={'btn' + (revealed ? '' : ' btn-quiet')} onClick={() => go(1)}>
           {session.index + 1 === total ? 'Finish' : revealed ? 'Next →' : 'Skip →'}
         </button>

@@ -84,10 +84,9 @@ export function StatementJudge({ q, marks, onMark, left, revealed }: Props) {
           )
         })}
       </ol>
-      {!revealed && markedCount > 0 && (
-        <p className={'judge-advice tone-' + advice.tone} role="status">
-          {advice.text}
-        </p>
+      {/* the status area is there before the first mark, so a screen reader hears the advice when it appears */}
+      {!revealed && (
+        <div role="status">{markedCount > 0 && <p className={'judge-advice tone-' + advice.tone}>{advice.text}</p>}</div>
       )}
       {st.disputed && revealed && <p className="muted small">This answer is disputed; see the explanation.</p>}
     </section>
