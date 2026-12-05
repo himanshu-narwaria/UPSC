@@ -36,15 +36,19 @@ export interface CloudBackend {
   kind: 'supabase' | 'demo'
   session(): Promise<Session | null>
   onSessionChange(cb: (s: Session | null) => void): void
-  /** email a 6-digit sign-in code */
-  sendCode(email: string): Promise<void>
+  /** email a 6-digit sign-in code; `captchaToken` is the human check's answer, when one is configured */
+  sendCode(email: string, captchaToken?: string): Promise<void>
   verifyCode(email: string, code: string): Promise<Session>
   signOut(): Promise<void>
   /** sync calls for the signed-in person */
   api: SyncApi
   myProfile(): Promise<Profile | null>
-  updateMyProfile(patch: { name?: string | null; consented_at?: string | null }): Promise<void>
+  /** "I agree: record my progress": the server stamps the time and keeps the name mentors see */
+  giveConsent(name: string): Promise<void>
+  /** every progress row and the digest; consent is withdrawn with them */
   deleteMyData(): Promise<void>
+  /** the sign-in account, the profile, any invite, and every record */
+  deleteMyAccount(): Promise<void>
   // ---- mentors and the owner (the database refuses these for aspirants)
   people(): Promise<Profile[]>
   summaries(): Promise<SummaryRow[]>

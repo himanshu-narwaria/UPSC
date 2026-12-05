@@ -5,8 +5,13 @@ import { emptyProgress } from '../progressData'
 import { dayNumber } from '../srs'
 import { cloud } from './account'
 import type { Invite, Profile, SummaryRow } from './backend'
-import { applyOptions, applyUpsc } from './rows'
-import type { Digest } from './summary'
+import { applyOptions, applyUpsc, cleanPulled } from './rows'
+import { cleanDigest, type Digest } from './summary'
+
+/** The aspirants whose progress mentors follow: approved ones. People waiting for approval have nothing recorded. */
+export const approvedAspirants = (rows: Row[]) => rows.filter((r) => r.profile.role === 'aspirant' && r.profile.approved)
+/** Signed in and agreed to the notice, but not invited: waiting for a mentor to let them in. */
+export const waitingAspirants = (rows: Row[]) => rows.filter((r) => r.profile.role === 'aspirant' && !r.profile.approved && !!r.profile.consented_at)
 
 /** One aspirant in the mentors' list: their profile and the digest their app last sent. */
 export interface Row {
@@ -37,7 +42,7 @@ export function usePeople() {
       setRows(
         people.map((p) => {
           const s = byId.get(p.id)
-          return { profile: p, digest: (s?.data as Digest) ?? null, updatedAt: s?.updated_at ?? null }
+          return { profile: p, digest: cleanDigest(s?.data), updatedAt: s?.updated_at ?? null }
         }),
       )
       setInvites(inv)
@@ -55,5 +60,6 @@ export function usePeople() {
 /** One aspirant's full progress, rebuilt from the server (notes only if you are the owner). */
 export async function loadPerson(userId: string): Promise<{ progress: Progress; options: OptProgress }> {
   const [u, o] = await Promise.all([cloud().pullPerson(userId, 'upsc'), cloud().pullPerson(userId, 'options')])
-  return { progress: applyUpsc(emptyProgress(), u), options: applyOptions(emptyOptProgress(), o) }
+  // other people's rows: cleaned on the way in, so a damaged one cannot break the page
+  return { progress: applyUpsc(emptyProgress(), cleanPulled(u)), options: applyOptions(emptyOptProgress(), cleanPulled(o)) }
 }

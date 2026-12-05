@@ -427,10 +427,28 @@ export const actions = {
     saveIdb()
   },
 
-  /** Empty this device's copy without the undo or a new epoch: used before someone else signs in here. */
-  clearDevice() {
-    mutate(() => emptyProgress())
+  /**
+   * Empty this device's copy so that the next person to use it finds nothing of the last one: used by
+   * "Sign out and remove my progress from this device" and when a second person removes the first one's
+   * progress (cloud/account.ts, which also unlinks the device first so this is never sent as a reset).
+   * - The empty copy gets a new epoch of the device's own, so a tab left open on the old progress gives way
+   *   to it instead of bringing the old progress back with its next save.
+   * - The Undo copy goes too: otherwise the next person could press "Undo" and get the last one's progress.
+   * - `onlyIf` is asked about the very latest copy (other tabs' saves included) at the moment of clearing;
+   *   if it says no, nothing is touched and false is returned.
+   */
+  async clearDevice(onlyIf?: (p: Progress) => boolean): Promise<boolean> {
+    syncFromDisk()
+    if (onlyIf && !onlyIf(state)) return false
+    const epoch = Math.max(Date.now(), (state.epoch ?? 0) + 1)
+    mutate(() => ({ ...emptyProgress(), epoch }))
     saveIdb()
+    try {
+      await del(UNDO_KEY)
+    } catch {
+      /* without IndexedDB there was no undo copy either */
+    }
+    return true
   },
 }
 

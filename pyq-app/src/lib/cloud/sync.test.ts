@@ -4,7 +4,8 @@ import { applyOptAnswer, emptyOptProgress, type OptProgress } from '../optionSto
 import { emptyProgress, mergeProgress } from '../progressData'
 import { syncSource, type Local, type SyncMeta } from './engine'
 import { MemoryServer } from './memoryServer'
-import { applyOptions, applyUpsc, changedRows, emptyPushed, noteHash, optionRows, upscRows } from './rows'
+import { applyOptions, applyUpsc, changedRows, cleanPulled, emptyPushed, noteHash, optionRows, upscRows } from './rows'
+import { syncScenarios, UpscDevice, type Person } from './scenarios'
 
 const upsc: Local<Progress> = {
   epoch: (p) => p.epoch ?? 0,
@@ -132,7 +133,9 @@ describe('sync between two devices', () => {
     const laptop = upscDevice({ ...answer(emptyProgress(), 'q2'), epoch: 123 })
     await laptop.sync(server, 'upsc')
     expect(laptop.data.attempts.map((a) => a.qid).sort()).toEqual(['q1', 'q2'])
-    expect(laptop.data.epoch).toBeUndefined()
+    // the device keeps its own epoch: it is not sent to the server as a reset, and never goes backwards
+    expect(laptop.data.epoch).toBe(123)
+    expect(server.epochs.upsc).toBe(0)
     await phone.sync(server, 'upsc')
     expect(phone.data.attempts).toHaveLength(2)
   })
@@ -148,7 +151,9 @@ describe('sync between two devices', () => {
     await phone.sync(server, 'upsc')
     await laptop.sync(server, 'upsc')
     expect(laptop.data.attempts.map((a) => a.qid)).toEqual(['q9'])
-    expect(laptop.data.epoch).toBe(phone.data.epoch)
+    // the server picked the new epoch; the laptop's own epoch moved on too, so its other tabs give way
+    expect(server.epochs.upsc).toBeGreaterThan(0)
+    expect(laptop.data.epoch ?? 0).toBeGreaterThan(0)
     expect([...server.attempts.values()].map((a) => a.rec.qid)).toEqual(['q9'])
   })
 
@@ -225,5 +230,150 @@ describe('sync of From the options', () => {
     await optDevice(applyOptAnswer(emptyOptProgress(), 'op-1', 'a', true, 'sure', tick())).sync(server, 'options')
     const pulled = await server.pull('upsc', 0)
     expect(pulled.attempts).toEqual([])
+  })
+})
+
+// ---------------------------------------------------------------- third review (5 December 2026)
+
+/** One person on the in-memory server, with the controls the shared scenarios need. */
+async function memoryPerson(): Promise<Person> {
+  const server = new MemoryServer()
+  return {
+    api: server,
+    deleteMyData: async () => server.deleteAll(),
+    giveConsent: async () => void (server.consented = true),
+    setApproved: async (on) => void (server.approved = on),
+    serverAnswers: async () => [...server.attempts.values()].map((a) => a.rec.qid).sort(),
+    serverDigest: async () => server.summary,
+    serverNotes: async () => [...server.notes.values()].map((n) => n.note),
+  }
+}
+syncScenarios('in-memory server', memoryPerson)
+
+describe('rows from the server are cleaned before they reach a screen', () => {
+  const head = { epoch: 0, cursor: 0, gen: 0, consent: true, approved: true }
+
+  it('an answer that is not a pull at all is an error, never "an empty server at epoch 0"', () => {
+    for (const raw of [null, undefined, 'x', 42, [], {}, { epoch: 0, cursor: 0 }, { ...head, consent: 'yes' }, { ...head, epoch: '0' }]) {
+      expect(() => cleanPulled(raw), JSON.stringify(raw)).toThrow(/does not understand/)
+    }
+  })
+
+  it('an empty answer from the server changes nothing on a device, whatever its history', async () => {
+    // a proxy's blank page, say: the client library hands that on as `null` with no error
+    const server = new MemoryServer()
+    const phone = new UpscDevice(server, answer(emptyProgress(), 'q1'))
+    await phone.sync()
+    phone.data = answer({ ...emptyProgress(), epoch: tick() }, 'q2') // reset once: its epoch on the server is no longer 0
+    await phone.sync()
+    phone.data = answer(phone.data, 'q3')
+    const meta = phone.meta
+    const blank = { ...server, pull: async () => null as never, push: server.push.bind(server), reset: server.reset.bind(server) }
+    await expect(new UpscDevice(blank, phone.data).sync()).rejects.toThrow(/does not understand/)
+    const again = Object.assign(new UpscDevice(blank, phone.data), { meta })
+    await expect(again.sync()).rejects.toThrow(/does not understand/)
+    expect(again.data.attempts.map((a) => a.qid)).toEqual(['q2', 'q3'])
+    expect([...server.attempts.values()].map((a) => a.rec.qid)).toEqual(['q2'])
+  })
+
+  it('a pull whose lists are the wrong shape becomes an empty, usable one', () => {
+    const p = cleanPulled({ ...head, attempts: 'x', qstate: { a: 1 }, notes: null, mocks: 7, meta: 'm' })
+    expect(p).toMatchObject({ epoch: 0, cursor: 0, gen: 0, attempts: [], qstate: [], notes: [], meta: null })
+    expect(() => applyUpsc(emptyProgress(), p)).not.toThrow()
+    expect(() => applyOptions(emptyOptProgress(), p)).not.toThrow()
+  })
+
+  it('bad rows are dropped one by one and good ones kept', () => {
+    const p = cleanPulled({
+      epoch: 5,
+      cursor: 9,
+      gen: 2,
+      consent: false,
+      approved: true,
+      attempts: [{ qid: 'ok', t: 1, choice: 'a', correct: true }, { qid: 7, t: 1 }, { qid: 'no-time' }, null, 'x', { qid: '__proto__', t: 2 }],
+      qstate: [{ qid: 'ok', rec: { bookmarked: true }, u: 3 }, { qid: 'bad', rec: 'nope', u: 1 }, { rec: {}, u: 1 }],
+      notes: [{ qid: 'ok', note: 'fine', u: 4 }, { qid: 'bad', note: { a: 1 }, u: 4 }],
+      mocks: [{ id: 'm', rec: { id: 'm' }, u: 1 }, { id: 'x', rec: null }],
+      drill: [{ sid: 's', rec: { r: 1, w: 0, t: 1, ok: true }, t: 1 }, { sid: 's2' }],
+      meta: { rec: { settings: { dailyGoal: 20 } }, u: 1 },
+    })
+    expect(p.consent).toBe(false)
+    expect(p.gen).toBe(2)
+    expect(p.attempts.map((a) => a.qid)).toEqual(['ok'])
+    expect(p.qstate.map((r) => r.qid)).toEqual(['ok'])
+    expect(p.notes.map((r) => r.qid)).toEqual(['ok'])
+    expect(p.mocks!.map((m) => m.id)).toEqual(['m'])
+    expect(p.drill!.map((d) => d.sid)).toEqual(['s'])
+  })
+
+  it('a malformed UPSC question record cannot put bad fields into progress', () => {
+    const pulled = cleanPulled({
+      ...head,
+      attempts: [{ qid: 'q1', t: 1, choice: 'zzz', correct: 'yes', confidence: 9, mode: 'nope' }],
+      qstate: [{ qid: 'q1', rec: { flag: 'not-an-object', srs: { box: 'x', due: 1 }, bookmarked: 'true', note: 'smuggled', nu: 99 }, u: 5 }],
+      notes: [],
+    })
+    const out = applyUpsc(emptyProgress(), pulled)
+    expect(out.attempts[0]).toEqual({ qid: 'q1', t: 1, choice: null, correct: null, confidence: null, mode: 'practice' })
+    // nothing but the time survives, and a note never comes in through the question record (mentors may read those)
+    expect(out.q.q1).toEqual({ u: 5 })
+  })
+
+  it('a malformed From the options row cannot either', () => {
+    const pulled = cleanPulled({
+      ...head,
+      attempts: [{ qid: 'op-1', t: 1, choice: 'zzz', correct: 'yes', confidence: 9 }, { qid: 'op-2', t: 2, choice: 'b', correct: false, confidence: 'sure' }],
+      qstate: [
+        { qid: 'op-1', rec: { flag: { text: { a: 1 }, t: 'x' }, srs: 'x', note: 'smuggled' }, u: 5 },
+        { qid: 'op-2', rec: { flag: { text: 'wrong key', t: 3 }, srs: { box: 1, due: 9 } }, u: 6 },
+      ],
+      notes: [{ qid: 'op-2', note: 'mine', u: 7 }],
+      meta: { rec: { settings: { recall: 'yes' }, settingsAt: 'x' }, u: 1 },
+    })
+    const out = applyOptions(emptyOptProgress(), pulled)
+    expect(out.attempts[0]).toEqual({ qid: 'op-1', t: 1, choice: null, correct: null, confidence: null })
+    expect(out.q['op-1']).toEqual({ u: 5 })
+    expect(out.q['op-2']).toEqual({ flag: { text: 'wrong key', t: 3 }, srs: { box: 1, due: 9 }, note: 'mine', nu: 7, u: 7 })
+    expect(out.settings).toEqual({})
+  })
+})
+
+describe('records the database could not store', () => {
+  it('an answer with a time that is not a whole number is held back, not sent to fail the whole sync', async () => {
+    const server = new MemoryServer()
+    const p = answer(emptyProgress(), 'q1')
+    const phone = new UpscDevice(server, { ...p, attempts: [...p.attempts, { qid: 'odd', t: 1700000000000.5, choice: 'a', correct: true, confidence: null, mode: 'practice' }] })
+    const r = await phone.sync()
+    expect(r.held).toBe(1)
+    expect([...server.attempts.values()].map((a) => a.rec.qid)).toEqual(['q1'])
+    expect(phone.unsent).toBe(1)
+  })
+})
+
+describe('what is not on the server yet', () => {
+  it('counts every record before the first sync, nothing after it, and new work since', async () => {
+    const server = new MemoryServer()
+    const phone = new UpscDevice(server, answer(answer(emptyProgress(), 'q1'), 'q2'))
+    expect(phone.unsent).toBe(4) // two answers and two question records
+    await phone.sync()
+    expect(phone.unsent).toBe(0)
+    phone.data = answer(phone.data, 'q3')
+    expect(phone.unsent).toBe(2)
+  })
+
+  it('counts the whole copy again after a reset or replacing import here', async () => {
+    const server = new MemoryServer()
+    const phone = new UpscDevice(server, answer(emptyProgress(), 'q1'))
+    await phone.sync()
+    phone.data = { ...phone.data, epoch: tick() } // "Undo" or a replacing import: same answers, new epoch
+    expect(phone.unsent).toBe(2)
+  })
+
+  it('a failed sync leaves the count standing', async () => {
+    const server = new MemoryServer()
+    const phone = new UpscDevice(server, answer(emptyProgress(), 'q1'))
+    server.offline = true
+    await expect(phone.sync()).rejects.toThrow('offline')
+    expect(phone.unsent).toBe(2)
   })
 })

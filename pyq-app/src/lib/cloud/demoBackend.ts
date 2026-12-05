@@ -1,11 +1,13 @@
 import type { CloudBackend, Invite, Profile, Role, Session } from './backend'
+import { LIMITS } from './limits'
 import { MemoryServer } from './memoryServer'
 import type { Pulled, Rows, Source } from './rows'
 
 /**
- * A stand-in server kept in this browser's storage, for the browser checks only (switched on by the
- * `pyq-cloud-demo` flag). Same rules as the real one, including who may read whom; the sign-in code is
- * always 123456 and no email is sent.
+ * A stand-in server kept in this browser's storage, for the browser checks only. It exists only in a build
+ * made with `--mode demo` and is switched on there by the `pyq-cloud-demo` flag. Same rules as the real one
+ * (supabase/schema.sql): who may read whom, consent and approval before anything is recorded, what a mentor
+ * and the owner may change. The sign-in code is always 123456 and no email is sent.
  */
 const DB_KEY = 'pyq-demo-db'
 const SESSION_KEY = 'pyq-demo-session'
@@ -51,15 +53,23 @@ export function demoBackend(): CloudBackend {
     return !!p && (p.role === 'mentor' || p.role === 'owner')
   }
   const owner = (db: DemoDb) => profileOf(db, me().userId)?.role === 'owner'
-  /** run a sync call against one person's server, saving afterwards */
-  async function withServer<T>(userId: string, fn: (s: MemoryServer, p: Profile) => Promise<T>): Promise<T> {
+  /** the database's is_approved(): records shown to mentors are an approved aspirant's, nobody else's */
+  const listed = (db: DemoDb, id: string) => {
+    const p = profileOf(db, id)
+    return !!p && p.approved && p.role === 'aspirant'
+  }
+  /** the database's profiles_read rule */
+  const visible = (db: DemoDb, p: Profile) => p.id === me().userId || (staff(db) && (p.approved || !!p.consented_at || p.role !== 'aspirant'))
+  /** run a sync call against the signed-in person's server, saving afterwards */
+  async function withServer<T>(fn: (s: MemoryServer, p: Profile, db: DemoDb) => Promise<T>): Promise<T> {
     const db = load()
-    const p = profileOf(db, userId)
-    if (!p) throw new Error('no such person, or not allowed')
-    const s = MemoryServer.fromJSON(db.servers[userId])
-    s.epochs = { upsc: s.epochs.upsc, options: s.epochs.options }
-    const out = await fn(s, p)
-    db.servers[userId] = s.toJSON()
+    const p = profileOf(db, me().userId)
+    if (!p) throw new Error('no profile for this account')
+    const s = MemoryServer.fromJSON(db.servers[p.id])
+    s.consented = !!p.consented_at
+    s.approved = p.approved
+    const out = await fn(s, p, db)
+    db.servers[p.id] = s.toJSON()
     save(db)
     return out
   }
@@ -105,84 +115,99 @@ export function demoBackend(): CloudBackend {
       listeners.forEach((l) => l(null))
     },
     api: {
-      pull: (source: Source, since: number) => withServer(me().userId, (s) => s.pull(source, since)),
+      pull: (source: Source, since: number) => withServer((s) => s.pull(source, since)),
       push: (source: Source, epoch: number, rows: Rows, summary?: unknown) =>
-        withServer(me().userId, async (s, p) => {
+        withServer(async (s, p) => {
           const r = await s.push(source, epoch, rows, summary)
-          p.last_sync_at = new Date().toISOString()
-          const db = load()
-          const i = db.profiles.findIndex((x) => x.id === p.id)
-          db.profiles[i] = p
-          save(db)
+          if (r.ok) p.last_sync_at = new Date().toISOString()
           return r
         }),
-      reset: (source: Source, epoch: number) => withServer(me().userId, (s) => s.reset(source, epoch)),
+      reset: (source: Source, expect: number) => withServer((s) => s.reset(source, expect)),
     },
     async myProfile() {
       const s = readSession()
       return s ? profileOf(load(), s.userId) : null
     },
-    async updateMyProfile(patch) {
+    async giveConsent(name) {
       const db = load()
       const p = profileOf(db, me().userId)
-      if (p) Object.assign(p, patch)
+      if (!p) throw new Error('no profile for this account')
+      p.consented_at ??= new Date().toISOString()
+      const n = name.trim().slice(0, LIMITS.nameChars)
+      if (n) p.name = n
       save(db)
     },
     async deleteMyData() {
+      await withServer(async (s, p) => {
+        s.deleteAll()
+        p.consented_at = null
+        p.last_sync_at = null
+      })
+    },
+    async deleteMyAccount() {
       const db = load()
-      delete db.servers[me().userId]
       const p = profileOf(db, me().userId)
-      if (p) p.consented_at = null
+      if (p?.role === 'owner') throw new Error("the owner's account is removed in Supabase, not here")
+      if (p) {
+        db.invites = db.invites.filter((i) => i.email !== p.email)
+        db.profiles = db.profiles.filter((x) => x.id !== p.id)
+        delete db.servers[p.id]
+      }
       save(db)
+      localStorage.removeItem(SESSION_KEY)
+      listeners.forEach((l) => l(null))
     },
     async people() {
       const db = load()
-      return staff(db) ? db.profiles : db.profiles.filter((p) => p.id === me().userId)
+      return db.profiles.filter((p) => visible(db, p))
     },
     async summaries() {
       const db = load()
-      if (!staff(db)) return []
       return Object.entries(db.servers)
-        .filter(([, s]) => s.summary)
+        .filter(([id, s]) => s.summary && (id === me().userId || (staff(db) && listed(db, id))))
         .map(([user_id, s]) => ({ user_id, data: s.summary, updated_at: profileOf(db, user_id)?.last_sync_at ?? '' }))
     },
     async pullPerson(userId, source) {
       const db = load()
-      if (!staff(db) && userId !== me().userId) throw new Error('no such person, or not allowed')
+      const self = userId === me().userId
+      if (!self && !(staff(db) && listed(db, userId))) throw new Error('no such person, or not allowed')
       const out: Pulled = await MemoryServer.fromJSON(db.servers[userId]).pull(source, 0)
       // as in the database: only the person and the owner read notes
-      if (!owner(db) && userId !== me().userId) out.notes = []
+      if (!owner(db) && !self) out.notes = []
       return out
     },
     async setApproved(userId, approved) {
       const db = load()
-      if (!staff(db)) throw new Error('only a mentor can approve')
       const p = profileOf(db, userId)
-      if (p) p.approved = approved
+      if (!p || !visible(db, p)) return
+      if (!(owner(db) || (staff(db) && p.role === 'aspirant' && p.id !== me().userId))) throw new Error('only a mentor can approve an aspirant')
+      p.approved = approved
       save(db)
     },
     async setRole(userId, role: Role) {
       const db = load()
       if (!owner(db)) throw new Error('only the owner can change roles')
+      if (userId === me().userId) throw new Error('the owner cannot change their own role here')
       const p = profileOf(db, userId)
       if (p) p.role = role
       save(db)
     },
     async invites() {
       const db = load()
-      return staff(db) ? db.invites : []
+      return db.invites.filter((i) => owner(db) || (staff(db) && i.role === 'aspirant'))
     },
     async addInvite(email, role) {
       const db = load()
-      if (!staff(db) || (role !== 'aspirant' && !owner(db))) throw new Error('not allowed')
       const e = email.trim().toLowerCase()
+      const existing = db.invites.find((i) => i.email === e)
+      const may = (r: Role) => owner(db) || (staff(db) && r === 'aspirant')
+      if (!may(role) || (existing && !may(existing.role))) throw new Error('not allowed')
       db.invites = [...db.invites.filter((i) => i.email !== e), { email: e, role, created_at: new Date().toISOString() }]
       save(db)
     },
     async removeInvite(email) {
       const db = load()
-      if (!staff(db)) throw new Error('not allowed')
-      db.invites = db.invites.filter((i) => i.email !== email)
+      db.invites = db.invites.filter((i) => !(i.email === email && (owner(db) || (staff(db) && i.role === 'aspirant'))))
       save(db)
     },
   }
