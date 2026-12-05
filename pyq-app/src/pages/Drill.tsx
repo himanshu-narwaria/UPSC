@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Markdown } from '../components/Markdown'
+import { MorePending } from '../components/MorePending'
 import { Confetti, Flame, Ring, SubjectChip } from '../components/Visuals'
 import { paperLabel, useBank } from '../lib/bank'
 import { shortcutBlocked } from '../lib/keys'
@@ -315,6 +316,7 @@ export default function Drill() {
               {ok ? 'Right' : 'Not quite'}: it is {card.item.truth ? words.isYes : words.isNo}.
             </p>
             {card.item.why && <Markdown className="drill-why" text={card.item.why} />}
+            {!card.item.why && <MorePending />}
             <p className="muted small">
               From {card.q.year} {paperLabel(card.q.paper)}, Q{card.q.number}
               {card.q.answerStatus === 'provisional' && ' (UPSC provisional key)'}.{' '}

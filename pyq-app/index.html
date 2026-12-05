@@ -3,19 +3,167 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#ffffff" />
+    <!-- the browser bar matches the page in both themes; the script below pins it when a theme is chosen in the app -->
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121211" />
+    <meta name="apple-mobile-web-app-title" content="Prelims PYQ" />
     <title>Prelims PYQ</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b6b4a'/%3E%3Cpath d='M9 16.5l5 5 9-11' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <!-- installing: here from the start, so "Add to Home screen" works before the question bank has arrived -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <!-- The loading screen's own few rules, so it can show before the app's stylesheet arrives.
+         These rules and the script below them are allowed by hash in vercel.json's Content-Security-Policy:
+         after changing either, run "npm run build", which stops and prints the new value to paste there. -->
+    <style>
+      html { --boot-bg: #ffffff; --boot-ink: #1d1d1b; --boot-muted: #6b6a64; --boot-line: #e6e5e0; --boot-accent: #1b6b4a; --boot-on-accent: #ffffff; color-scheme: light; background: var(--boot-bg); color: var(--boot-ink); }
+      @media (prefers-color-scheme: dark) {
+        html:not([data-theme='light']) { --boot-bg: #121211; --boot-ink: #eeede8; --boot-muted: #96948b; --boot-line: #2f2f2c; --boot-accent: #6fc29f; --boot-on-accent: #0c1a14; color-scheme: dark; }
+      }
+      html[data-theme='dark'] { --boot-bg: #121211; --boot-ink: #eeede8; --boot-muted: #96948b; --boot-line: #2f2f2c; --boot-accent: #6fc29f; --boot-on-accent: #0c1a14; color-scheme: dark; }
+      body { margin: 0; }
+      #boot { box-sizing: border-box; min-height: 72vh; padding: 40px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; color: var(--boot-muted); font: 16.5px/1.55 'Atkinson Hyperlegible Next', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .boot-mark { width: 56px; height: 56px; margin-bottom: 6px; }
+      .boot-name { margin: 0; color: var(--boot-ink); font: 600 1.5rem/1.2 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: -0.015em; }
+      .boot-msg, .boot-detail { margin: 0; max-width: 34em; }
+      .boot-msg strong { display: block; margin-bottom: 6px; color: var(--boot-ink); }
+      .boot-detail { font-size: 0.8rem; overflow-wrap: anywhere; }
+      .boot-bar { width: 132px; height: 4px; margin-top: 8px; border-radius: 4px; background: var(--boot-line); overflow: hidden; }
+      .boot-bar span { display: block; width: 40%; height: 100%; border-radius: 4px; background: var(--boot-accent); animation: boot-slide 1.3s ease-in-out infinite alternate; }
+      .boot-retry { margin-top: 8px; min-height: 44px; padding: 10px 22px; border: 0; border-radius: 12px; background: var(--boot-accent); color: var(--boot-on-accent); font: 600 1rem/1.2 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; }
+      .boot-retry:focus-visible { outline: 2px solid #2a78d6; outline-offset: 2px; }
+      @keyframes boot-slide { from { transform: translateX(0); } to { transform: translateX(150%); } }
+      @media (prefers-reduced-motion: reduce) { .boot-bar span { animation: none; width: 100%; opacity: 0.45; } }
+    </style>
     <script>
-      try {
-        var t = localStorage.getItem('pyq-theme');
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-      } catch (e) {}
+      // Runs before anything is drawn: the chosen theme, and the loading screen's three controls, which the
+      // app calls (src/lib/boot.ts). Plain old JavaScript on purpose: it must run on any phone.
+      ;(function () {
+        var doc = document
+        var hosted = /^https?:$/.test(location.protocol)
+        var finished = false
+        var slow
+
+        // with no argument: the saved choice; the app passes the new choice when the student changes it
+        function theme(t) {
+          if (t === undefined) {
+            try {
+              t = localStorage.getItem('pyq-theme')
+            } catch (e) {}
+          }
+          var chosen = t === 'light' || t === 'dark'
+          if (chosen) doc.documentElement.setAttribute('data-theme', t)
+          else doc.documentElement.removeAttribute('data-theme')
+          var metas = doc.querySelectorAll('meta[name="theme-color"]')
+          for (var i = 0; i < metas.length; i++) {
+            var m = metas[i]
+            if (!m.getAttribute('data-media')) m.setAttribute('data-media', m.getAttribute('media') || '')
+            var forDark = /dark/.test(m.getAttribute('data-media'))
+            if (chosen) {
+              m.removeAttribute('media')
+              m.setAttribute('content', t === 'dark' ? '#121211' : '#ffffff')
+            } else {
+              m.setAttribute('media', m.getAttribute('data-media'))
+              m.setAttribute('content', forDark ? '#121211' : '#ffffff')
+            }
+          }
+        }
+
+        function el(tag, cls, text) {
+          var n = doc.createElement(tag)
+          if (cls) n.className = cls
+          if (text) n.textContent = text
+          return n
+        }
+
+        // the app, or part of it, did not arrive
+        function fail(detail) {
+          var box = doc.getElementById('boot')
+          if (finished || !box || box.getAttribute('data-failed')) return
+          box.setAttribute('data-failed', '1')
+          clearTimeout(slow)
+          var msg = doc.getElementById('boot-msg')
+          var bar = box.querySelector('.boot-bar')
+          if (bar) bar.parentNode.removeChild(bar)
+          msg.textContent = ''
+          var onWifi = hosted && /^(localhost|[\d.]+|\[[\da-f:]+\])$/i.test(location.hostname)
+          if (!hosted) {
+            msg.appendChild(el('strong', '', 'The question bank could not be loaded.'))
+            msg.appendChild(doc.createTextNode('Open the file “Open Prelims PYQ.html” in the app’s folder. If you changed any code or data, run '))
+            msg.appendChild(el('code', '', 'npm run build'))
+            msg.appendChild(doc.createTextNode(' first.'))
+          } else {
+            msg.appendChild(el('strong', '', 'The app could not finish loading.'))
+            msg.appendChild(
+              doc.createTextNode(
+                onWifi
+                  ? 'Check that this device is on the same Wi-Fi as the laptop, and that the “Use on phone” window is still open on it. Then try again.'
+                  : 'Your connection may have dropped. Check it and try again. Your answers are safe: they are kept on this device.',
+              ),
+            )
+          }
+          var retry = el('button', 'boot-retry', 'Try again')
+          retry.type = 'button'
+          retry.onclick = function () {
+            location.reload()
+          }
+          box.appendChild(retry)
+          if (detail) box.appendChild(el('p', 'boot-detail', String(detail)))
+        }
+
+        // the app has drawn its first screen
+        function done() {
+          var box = doc.getElementById('boot')
+          if (box && box.getAttribute('data-failed')) {
+            // it started although a file is missing (its stylesheet, say), so it is not fit to use: this
+            // screen stays, and the bare app stays out of sight
+            doc.getElementById('root').style.display = 'none'
+            return
+          }
+          finished = true
+          clearTimeout(slow)
+          removeEventListener('error', missed, true)
+          if (box) box.parentNode.removeChild(box)
+        }
+
+        // one of the files the page needs did not download: the bank, the app's script or its stylesheet
+        // (the dev page's module script is not one of them)
+        function missed(e) {
+          var t = e.target
+          if (!t || !t.tagName) return
+          var file = t.tagName === 'SCRIPT' && t.type !== 'module' ? t.src : t.tagName === 'LINK' && t.rel === 'stylesheet' ? t.href : ''
+          if (file) fail('Missing file: ' + file.replace(/^.*\//, ''))
+        }
+
+        theme()
+        addEventListener('error', missed, true)
+        // browsers refuse the install file for a page opened straight from a folder, so do not ask for it there
+        if (!hosted) {
+          var link = doc.querySelector('link[rel="manifest"]')
+          if (link) link.parentNode.removeChild(link)
+        }
+        slow = setTimeout(function () {
+          var msg = doc.getElementById('boot-msg')
+          if (msg && !finished) msg.textContent = 'Still loading the question bank… On a slow connection the first visit can take a minute.'
+        }, 8000)
+        window.__pyqBoot = { done: done, fail: fail, theme: theme }
+      })()
     </script>
     <!-- the question bank; must stay above the app script, which the build adds at the end of <head> -->
     <script defer src="./data/bank.js"></script>
   </head>
   <body>
+    <!-- Shown at once, while the question bank and the app download. The app removes it when its first
+         screen is up; if a file fails to arrive it says so here, with a button to try again. -->
+    <div id="boot" class="boot" role="status">
+      <svg class="boot-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="7" fill="#1b6b4a" />
+        <path d="M9 16.5l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <p class="boot-name">Prelims PYQ</p>
+      <p class="boot-msg" id="boot-msg">Loading the question bank…</p>
+      <div class="boot-bar" aria-hidden="true"><span></span></div>
+    </div>
     <div id="root"></div>
     <noscript>Prelims PYQ needs JavaScript to run.</noscript>
     <!-- Opened without the dev server (double-click, or a plain file server), the source below cannot

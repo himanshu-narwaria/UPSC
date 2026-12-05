@@ -2,7 +2,9 @@
 
 Reads   data/taxonomy.json, data/papers/, data/answers/, data/classification/, data/explanations/,
         data/statements.json, data/concepts.json
-Writes  public/data/bank.json and bank.js (same data as a script), public/figures/, public/pages/<key>/pNN.webp
+Writes  public/data/bank.json (everything; tests and the other pipeline scripts read this) and the two scripts
+        the app loads: bank.js (what the first screen needs) and bank-more.js (explanations and the long
+        concept notes, fetched once the first screen is up); public/figures/, public/pages/<key>/pNN.webp
 
 Usage: python build_bank.py [--strict] [--no-pages]
   --strict    fail if any question lacks an answer or a valid classification
@@ -35,6 +37,46 @@ def norm(text):
 
 def load(path, default=None):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def split(bank):
+    """Cut the bank in two so a phone on a weak connection reaches the first screen sooner.
+
+    The first part (bank.js) keeps everything needed to choose, show and mark questions. The second part
+    (bank-more.js) is the reading that only matters once a question is answered or a concept is opened:
+    explanations, the reason given for each statement, each concept's two notes and each theme's summary.
+    The app puts them back onto the same objects when the second file arrives (src/lib/bankMore.ts), and
+    src/lib/bankMore.test.ts checks that the two parts add up to bank.json exactly.
+    """
+    more = {"builtAt": bank["builtAt"], "explanations": {}, "why": {}, "concepts": {}, "themes": {}}
+    questions = []
+    for q in bank["questions"]:
+        q = dict(q)
+        if "explanation" in q:
+            more["explanations"][q["id"]] = q.pop("explanation")
+        st = q.get("statements")
+        if st:
+            more["why"][q["id"]] = [item["why"] for item in st["items"]]
+            q["statements"] = {**st, "items": [{k: v for k, v in item.items() if k != "why"} for item in st["items"]]}
+        questions.append(q)
+    themes = []
+    for t in bank["concepts"]:
+        more["themes"][t["id"]] = t["summary"]
+        concepts = []
+        for c in t["concepts"]:
+            if c["id"] in more["concepts"]:
+                raise SystemExit(f"concepts: the id {c['id']} is used twice, so its notes cannot be split out")
+            more["concepts"][c["id"]] = [c["core"], c["twist"]]
+            concepts.append({k: v for k, v in c.items() if k not in ("core", "twist")})
+        themes.append({**{k: v for k, v in t.items() if k != "summary"}, "concepts": concepts})
+    return {**bank, "lean": True, "questions": questions, "concepts": themes}, more
+
+
+def as_script(name, value):
+    """The value as a script that sets window.<name>: a script tag loads where fetch cannot (file://)."""
+    text = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    # U+2028/2029 are legal in JSON but end a line in older JavaScript engines
+    return f"window.{name}=" + text.replace(chr(0x2028), "\\u2028").replace(chr(0x2029), "\\u2029") + ";\n"
 
 
 def main():
@@ -147,11 +189,13 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(bank, ensure_ascii=False, separators=(",", ":"))
     out.write_text(text, encoding="utf-8")
-    # U+2028/2029 are legal in JSON but end a line in older JavaScript engines
-    script = text.replace(chr(0x2028), "\\u2028").replace(chr(0x2029), "\\u2029")
-    (out.parent / "bank.js").write_text("window.__PYQ_BANK__=" + script + ";\n", encoding="utf-8")
+    first, more = split(bank)
+    first_js, more_js = out.parent / "bank.js", out.parent / "bank-more.js"
+    first_js.write_text(as_script("__PYQ_BANK__", first), encoding="utf-8", newline="\n")
+    more_js.write_text(as_script("__PYQ_BANK_MORE__", more), encoding="utf-8", newline="\n")
     print(f"{len(papers)} papers, {len(questions)} questions, {len(passages)} passages -> {out} "
-          f"({out.stat().st_size / 1e6:.2f} MB)")
+          f"({out.stat().st_size / 1e6:.2f} MB); the app loads {first_js.name} "
+          f"({first_js.stat().st_size / 1e6:.2f} MB) first, then {more_js.name} ({more_js.stat().st_size / 1e6:.2f} MB)")
     if problems:
         print(f"{len(problems)} problems" + ("" if strict else " (not strict, continuing)"))
         for line in problems[: 40 if strict else 5]:

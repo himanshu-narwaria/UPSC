@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { paperLabel, useBank } from '../lib/bank'
+import { useBankMore } from '../lib/bankMore'
 import { applyFilter, filterFromParams, filterToParams, searchWords, textMatch, type Filter, type StatusFilter } from '../lib/filters'
 import { okToReplace, startSession } from '../lib/session'
 import { summarize, useProgress } from '../lib/store'
 import { subjectStyle } from '../lib/subjects'
+import { MorePending } from '../components/MorePending'
 import { HeatChip } from '../components/Visuals'
 import type { Question } from '../types'
 
@@ -73,11 +75,13 @@ export default function Bank() {
   }
   const words = searchWords(filter.text)
   const bothPapers = words.length > 0 && !filter.subject
+  // explanations arrive a moment after the first screen; the search is run again when they do
+  const more = useBankMore()
   const results = useMemo(() => {
     const list = applyFilter(bank.questions, filter, progress, bank.inTopic, passageText)
     return list.sort((a, b) => textMatch(b, words, passageText) - textMatch(a, words, passageText) || b.year - a.year || a.number - b.number)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [bank, filter, progress])
+  }, [bank, filter, progress, more])
 
   const summary = summarize(progress)
   const subjects = bank.subjectsFor(filter.paper)
@@ -230,6 +234,7 @@ export default function Bank() {
         </div>
       </div>
 
+      {words.length > 0 && <MorePending search />}
       {results.length === 0 ? (
         <div className="empty">
           <p>No questions match these filters.</p>
