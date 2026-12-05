@@ -4,6 +4,7 @@ import { PageModal } from '../components/AnswerPanel'
 import { Markdown } from '../components/Markdown'
 import { QuestionBody } from '../components/QuestionBody'
 import { Confetti, Flame, Ring, SubjectChip } from '../components/Visuals'
+import { focusOn } from '../lib/a11y'
 import { useBank } from '../lib/bank'
 import { shortcutBlocked } from '../lib/keys'
 import { asQuestion, itemLabel, sourceLabel, useOptionBank, type OptionQuestion } from '../lib/optionBank'
@@ -31,6 +32,7 @@ export default function OptionPractice() {
   if (loaded instanceof Error) {
     return (
       <div className="page">
+        <h1>From the options</h1>
         <p className="status-note status-unverified">{loaded.message}</p>
         <Link className="btn" to="/options">
           Back
@@ -109,6 +111,12 @@ function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: S
     [session, oq, selected, revealed, update],
   )
 
+  // the set ends without a change of screen: move focus to the result's heading, or it is left on nothing
+  const ended = !!session && session.ids.length > 0 && !oq
+  useEffect(() => {
+    if (ended) focusOn('main h1')
+  }, [ended])
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (shortcutBlocked(e)) return
@@ -129,7 +137,7 @@ function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: S
     return (
       <div className="page">
         <div className="empty">
-          <h2>No set is open</h2>
+          <h1>No set is open</h1>
           <p>Pick a paper in From the options. A year opens once you have sat that GS paper as a mock.</p>
           <Link className="btn" to="/options">
             From the options
@@ -157,7 +165,7 @@ function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: S
         <div className="card summary">
           {share >= 0.7 && answered.length >= 5 && <Confetti />}
           <p className="eyebrow">{session.title}</p>
-          <h2>{answered.length < 3 ? 'Set closed early' : share >= 0.8 ? 'Excellent set' : share >= 0.6 ? 'Solid set' : 'Good effort'}</h2>
+          <h1>{answered.length < 3 ? 'Set closed early' : share >= 0.8 ? 'Excellent set' : share >= 0.6 ? 'Solid set' : 'Good effort'}</h1>
           <div className="summary-score">
             <Ring value={share} size={132} stroke={12} label="Correct" className={share >= 0.6 ? 'is-done' : ''}>
               <strong>{right}</strong>
@@ -220,7 +228,7 @@ function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: S
           Exit
         </Link>
         <div className="session-title">
-          <span className="truncate">{session.title}</span>
+          <h1 className="truncate">{session.title}</h1>
           <span className="muted">
             {session.index + 1} / {total}
           </span>
@@ -268,6 +276,7 @@ function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: S
             hideOptions={hideOptions}
             onShowOptions={() => setOptionsShown(true)}
             onSelect={revealed ? undefined : setSelected}
+            heading={`Question ${session.index + 1} of ${total}`}
           />
 
           {!revealed && !hideOptions && (
@@ -345,7 +354,7 @@ function OptionAnswer({ oq, choice, sourceHidden }: { oq: OptionQuestion; choice
   }
   return (
     <div className="answer-panel">
-      <div className={'verdict verdict-' + verdict.cls} role="status">
+      <div className={'verdict verdict-' + verdict.cls}>
         {verdict.text}
       </div>
       {verdict.cls === 'bad' && (

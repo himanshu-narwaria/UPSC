@@ -30,6 +30,7 @@ import {
   whenText,
   type NextMock,
 } from '../lib/plan'
+import { unseenTimedOut } from '../lib/mockNotice'
 import { optShareToday } from '../lib/optionPlan'
 import { saveOptSession } from '../lib/optionSession'
 import { useOptProgress } from '../lib/optionStore'
@@ -115,6 +116,8 @@ export default function Home() {
   const reserved = reservedPapers(bank, progress)
   const running = progress.mocks.find((m) => !m.submittedAt)
   const optShare = optShareToday(optProgress)
+  // a mock whose time ran out while the student was away, scored since: say so until the result is opened
+  const timedOut = unseenTimedOut(progress)
 
   const inPaper = useMemo(() => bank.questions.filter((q) => q.paper === paper), [bank, paper])
   const bySubject = tallyBy(inPaper, progress, (q) => q.subject)
@@ -278,6 +281,19 @@ export default function Home() {
           </button>
         ))}
       </div>
+
+      {timedOut && (
+        <div className="card notice timed-out-note" role="note">
+          <span>
+            <strong>Your {mockTitle(bank, timedOut)} ran out of time</strong> on{' '}
+            {new Date(timedOut.submittedAt!).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })} and has been scored with the
+            answers you had given.
+          </span>
+          <Link className="btn btn-small" to={`/mock/${timedOut.id}/result`}>
+            See the result
+          </Link>
+        </div>
+      )}
 
       {session && next !== 'resume-mock' && (
         <Link to="/practice" className="continue card">

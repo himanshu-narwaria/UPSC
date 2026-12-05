@@ -1,4 +1,6 @@
+import { useEffect } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { markResultSeen } from '../lib/mockNotice'
 import { Stat } from '../components/Bars'
 import { MockAnalysis } from '../components/Insights'
 import { Confetti, Ring } from '../components/Visuals'
@@ -46,6 +48,11 @@ export default function MockResult() {
   const navigate = useNavigate()
   const practise = usePractice()
   const mock = progress.mocks.find((m) => m.id === id)
+  // opening a result puts away the "ran out of time while you were away" notice on Today and Mocks
+  const submitted = !!mock?.submittedAt
+  useEffect(() => {
+    if (submitted) markResultSeen(id)
+  }, [id, submitted])
   if (!mock) return <Navigate to="/mock" replace />
   if (!mock.submittedAt) return <Navigate to={'/mock/' + id} replace />
 

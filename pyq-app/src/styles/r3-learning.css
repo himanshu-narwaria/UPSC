@@ -204,3 +204,32 @@ details.fold[open] > summary .fold-hint {
 .mock-catch-up p {
   margin: 0;
 }
+
+/* a mock scored while the student was away */
+.timed-out-note > span {
+  flex: 1 1 220px;
+}
+
+/* ---------- older phones ----------
+   Browsers without color-mix() (before 2023) skip a declaration that uses it; these stand in there, one for
+   each mix above (see the same block in r3-phone.css, and scripts/r3-phone-check.mjs, which checks it). */
+@supports not (color: color-mix(in srgb, red, blue)) {
+  .mission.next-revision,
+  .mission.next-catch-up,
+  .mission.next-resume-mock {
+    box-shadow: inset 0 0 0 1.5px var(--warn), var(--shadow);
+  }
+  .options-due {
+    border-left: 4px dashed var(--opt);
+  }
+  /* the a11y stream's dark-theme colour for the "Not UPSC questions" badge (r3-a11y.css), which met the
+     phone stream's rule only when the branches were merged */
+  :root[data-theme='dark'] .options-badge {
+    color: var(--ink);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .options-badge {
+      color: var(--ink);
+    }
+  }
+}

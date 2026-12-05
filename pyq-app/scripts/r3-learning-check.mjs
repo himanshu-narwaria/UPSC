@@ -383,6 +383,30 @@ const startBottom = (page) =>
   await done(s)
 }
 
+{
+  console.log('• a mock whose time ran out while the student was away: scored, and Today says so once')
+  const s = await fresh()
+  const { page } = s
+  const paper = paperOf('2023-gs').filter(scorable)
+  // started three hours ago, never submitted: 30 answers given, 10 of them wrong
+  const answers = Object.fromEntries(paper.slice(0, 30).map((q, i) => [q.id, i < 10 ? wrong(q) : q.answer]))
+  const left = { id: 'm-left', paperKey: '2023-gs', startedAt: Date.now() - 3 * 3600000, durationMs: 7200000, answers, confidence: {}, review: {}, cursor: 0 }
+  await open(page, '/', '.mission', { settings: { lastBackup: Date.now() }, mocks: [left] })
+  const note = await text(page.locator('.timed-out-note'))
+  expect(/Your 2023 GS Paper 1 ran out of time on .+ and has been scored/.test(note), `Today says what happened: "${note}"`)
+  expect(!/still running/.test(await text(page.locator('.mission h2'))), 'and no longer treats it as running')
+  await page.goto(URL_ + '#/mock')
+  await page.waitForSelector('.mock-card')
+  expect(await page.locator('.timed-out-note').isVisible(), 'the Mocks page says it too')
+  await page.locator('.timed-out-note').getByRole('link', { name: 'See the result' }).click()
+  await page.waitForSelector('.result-hero')
+  expect(/10 questions from this mock/.test(await text(page.locator('.mock-catch-up'))), 'its result plans the revision of the 10 wrong answers')
+  await page.goto(URL_ + '#/')
+  await page.waitForSelector('.mission')
+  expect((await page.locator('.timed-out-note').count()) === 0, 'once the result has been opened the notice is gone')
+  await done(s)
+}
+
 await browser.close()
 console.log(failed ? `\n${failed} check(s) failed` : '\nall learning checks passed')
 process.exit(failed ? 1 : 0)

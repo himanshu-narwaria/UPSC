@@ -5,6 +5,7 @@ import { GS_CUTOFF } from '../lib/cutoffs'
 import { CSAT_QUALIFYING, fmtMarks, MARKS, scoreMock } from '../lib/scoring'
 import { freshScore, seenBefore } from '../lib/seen'
 import { MockHistory } from '../components/Insights'
+import { unseenTimedOut } from '../lib/mockNotice'
 import { Modal } from '../components/Modal'
 import { actions, summarize, useProgress } from '../lib/store'
 import { daysUntil, DEFAULT_GOAL, reservedPapers, setShape } from '../lib/today'
@@ -63,6 +64,7 @@ export default function Mocks() {
     navigate('/mock/' + m.id)
   }
   const tests = SECTIONS.filter((t) => t.paper === paper)
+  const timedOut = unseenTimedOut(progress)
   // what the plan on Today says about this paper's next mock, so the two screens agree
   const plan = nextMock(bank, progress, paper, daysUntil(progress.settings?.examDate), undefined, opt)
   const goal = progress.settings?.dailyGoal ?? DEFAULT_GOAL
@@ -99,6 +101,19 @@ export default function Mocks() {
           {sat} of {papers.length} sat · {cleared} cleared
         </span>
       </div>
+
+      {timedOut && (
+        <div className="card notice timed-out-note" role="note">
+          <span>
+            <strong>Your {mockTitle(bank, timedOut)} ran out of time</strong> on{' '}
+            {new Date(timedOut.submittedAt!).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })} and has been scored with the
+            answers you had given.
+          </span>
+          <Link className="btn btn-small" to={`/mock/${timedOut.id}/result`}>
+            See the result
+          </Link>
+        </div>
+      )}
 
       {running.length > 0 && (
         <div className="card notice">

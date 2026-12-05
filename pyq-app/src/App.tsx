@@ -58,7 +58,7 @@ function screenName(pathname: string, subjectName: (id: string) => string | unde
  * Screens that show no main heading of their own: App adds one that is read out but not shown, so every
  * screen has exactly one. Take a screen off this list when it gets its own h1.
  */
-const NO_HEADING = new Set(['/options/practice'])
+const NO_HEADING = new Set<string>()
 
 function Shell() {
   const { pathname } = useLocation()
