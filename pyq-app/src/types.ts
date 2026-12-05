@@ -100,6 +100,11 @@ export interface Bank {
   questions: Question[]
   /** repeated concepts, grouped by theme (absent in banks built before concepts existed) */
   concepts?: Theme[]
+  /**
+   * Set in data/bank.js, the first download: it leaves out explanations, statement reasons and concept
+   * notes, which arrive afterwards in data/bank-more.js (see lib/bankMore.ts). bank.json has everything.
+   */
+  lean?: boolean
 }
 
 export type Confidence = 'sure' | 'fair' | 'guess'

@@ -8,6 +8,7 @@ import type { AnswerStatus, Choice, Question, WhyWrong } from '../types'
 import { WHY_LABEL } from '../lib/insights'
 import { ConceptNote } from './Concepts'
 import { Markdown } from './Markdown'
+import { MorePending } from './MorePending'
 
 const STATUS_TEXT: Partial<Record<AnswerStatus, { label: string; detail: string }>> = {
   provisional: {
@@ -239,6 +240,7 @@ export function AnswerPanel({ q, choice }: { q: Question; choice: Choice | null 
           <Markdown text={q.explanation} />
         </section>
       )}
+      {!q.explanation && <MorePending />}
       {q.needsReview && (
         <div className="status-note status-single-source">
           <strong>Check the scan.</strong> Part of this question was hard to read. {q.reviewNote}

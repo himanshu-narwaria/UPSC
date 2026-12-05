@@ -4,10 +4,18 @@ import path from 'node:path'
 import { defineConfig, type Plugin } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 
+const root = import.meta.dirname
+const dist = path.join(root, 'dist')
+
 /**
  * Browsers refuse module scripts and `crossorigin` assets on pages opened straight from a folder
  * (file://). The build therefore emits one classic script, and this rewrites the tags to match,
  * so double-clicking dist/index.html works as well as serving it.
+ *
+ * It also moves the app's stylesheet from <head> to just after the loading screen in <body>. A stylesheet in
+ * <head> holds back all drawing until it has downloaded; placed after the loading screen, that screen (which
+ * carries its own few rules) is drawn at once, and the scripts, being `defer`, still wait for the stylesheet,
+ * so the app itself never shows unstyled.
  */
 function openFromFolder(): Plugin {
   return {
@@ -15,42 +23,101 @@ function openFromFolder(): Plugin {
     apply: 'build',
     enforce: 'post',
     transformIndexHtml(html) {
-      return html
+      let sheet = ''
+      html = html
+        // the same bytes on Windows and Linux, so the hashes in the Content-Security-Policy match on both
+        .replace(/\r\n/g, '\n')
         .replace(/<script type="module" crossorigin src="([^"]+)"><\/script>/g, '<script defer src="$1"></script>')
-        .replace(/<link rel="stylesheet" crossorigin href="([^"]+)">/g, '<link rel="stylesheet" href="$1">')
+        .replace(/[ \t]*<link rel="stylesheet" crossorigin href="([^"]+)">\n?/g, (_, href: string) => {
+          sheet += `<link rel="stylesheet" href="${href}">`
+          return ''
+        })
+      if (!sheet) throw new Error('open-from-folder: the build did not link a stylesheet from index.html')
+      if (!html.includes('<div id="root">')) throw new Error('open-from-folder: index.html has no <div id="root">')
+      // Vite rewrites the loading screen's <style> with its CSS tools, so its exact text (and with it the hash
+      // the Content-Security-Policy allows) would change with their version. Put back the text as written.
+      const inline = /<style>[\s\S]*?<\/style>/
+      const written = withoutComments(fs.readFileSync(path.join(root, 'index.html'), 'utf8').replace(/\r\n/g, '\n')).match(inline)
+      if (!written || (html.match(/<style>/g) ?? []).length !== 1) throw new Error('open-from-folder: index.html must have exactly one inline <style>, the loading screen’s (and no comment that spells the tag)')
+      return html.replace(inline, () => written[0]).replace('<div id="root">', sheet + '\n    <div id="root">')
     },
   }
+}
+
+/** a comment may mention a tag by name; only real tags count */
+const withoutComments = (html: string) => html.replace(/<!--[\s\S]*?-->/g, '')
+
+const sha1 = (files: string[]) => {
+  const hash = createHash('sha1')
+  for (const f of files) hash.update(f).update(fs.readFileSync(path.join(dist, f)))
+  return hash.digest('hex').slice(0, 12)
+}
+/** every file under dist/<dir>, as paths from dist with forward slashes, in a fixed order */
+const list = (dir: string): string[] => {
+  if (!fs.existsSync(path.join(dist, dir))) return []
+  return fs
+    .readdirSync(path.join(dist, dir), { withFileTypes: true })
+    .flatMap((e) => (e.isDirectory() ? list(dir + '/' + e.name) : [dir + '/' + e.name]))
+    .sort()
 }
 
 /**
  * After the build:
  * - drop the .json twins of the question banks from dist. The app loads the .js files; the .json copies in
  *   public/ are for tests and scripts, and shipping both doubled the download size of the data.
- * - stamp the service worker with this build's version and the list of files to keep for offline use.
+ * - stamp the service worker with this build's version, the list of files to keep for offline use, and a
+ *   version for the scanned pages and figures (which changes only when one of them does).
  */
 function leanAndOffline(): Plugin {
   return {
     name: 'lean-and-offline',
     apply: 'build',
     closeBundle() {
-      const dist = path.resolve(__dirname, 'dist')
       for (const f of ['data/bank.json', 'data/options-bank.json']) fs.rmSync(path.join(dist, f), { force: true })
-      const list = (dir: string) => (fs.existsSync(path.join(dist, dir)) ? fs.readdirSync(path.join(dist, dir)).map((f) => `${dir}/${f}`) : [])
-      const files = ['index.html', 'manifest.webmanifest', ...list('assets'), ...list('data'), ...list('icons')].filter((f) =>
-        fs.existsSync(path.join(dist, f)),
-      )
-      const hash = createHash('sha1')
-      for (const f of files) hash.update(f).update(fs.readFileSync(path.join(dist, f)))
       const sw = path.join(dist, 'sw.js')
       if (!fs.existsSync(sw)) return
-      const precache = ['./', ...files.map((f) => './' + f)]
-      fs.writeFileSync(
-        sw,
-        fs
-          .readFileSync(sw, 'utf8')
-          .replace("'__BUILD__'", JSON.stringify(hash.digest('hex').slice(0, 12)))
-          .replace('self.__PRECACHE__ || []', JSON.stringify(precache)),
-      )
+      const files = ['index.html', 'manifest.webmanifest', ...list('assets'), ...list('data'), ...list('icons')].filter((f) => fs.existsSync(path.join(dist, f)))
+      const stamped = fs
+        .readFileSync(sw, 'utf8')
+        .replace("'__BUILD__'", JSON.stringify(sha1(files)))
+        .replace("'__SCANS__'", JSON.stringify(sha1([...list('pages'), ...list('figures')])))
+        // the page is kept under the address it is opened at, './' (see sw.js)
+        .replace('self.__PRECACHE__ || []', JSON.stringify(files.map((f) => (f === 'index.html' ? './' : './' + f))))
+      if (/__BUILD__|__SCANS__|__PRECACHE__/.test(stamped)) throw new Error('lean-and-offline: public/sw.js is missing a placeholder the build fills in')
+      fs.writeFileSync(sw, stamped)
+    },
+  }
+}
+
+/**
+ * The hosted app runs under the Content-Security-Policy in vercel.json, which allows the one inline <script>
+ * and <style> of index.html by their hashes. If either is edited and the policy is not, the browser would
+ * refuse to run them on the live site only. So the build checks, and stops with the value to paste.
+ */
+function policyMatchesPage(): Plugin {
+  return {
+    name: 'policy-matches-page',
+    apply: 'build',
+    closeBundle() {
+      const html = withoutComments(fs.readFileSync(path.join(dist, 'index.html'), 'utf8'))
+      const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8')) as { headers?: { headers: { key: string; value: string }[] }[] }
+      const policy = (config.headers ?? []).flatMap((h) => h.headers).find((h) => h.key === 'Content-Security-Policy')?.value
+      if (!policy) throw new Error('vercel.json has no Content-Security-Policy header')
+      const missing: string[] = []
+      for (const [tag, directive] of [['script', 'script-src'], ['style', 'style-src']] as const) {
+        const allowed = policy.split(';').find((d) => d.trim().startsWith(directive + ' ')) ?? ''
+        for (const m of html.matchAll(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`, 'g'))) {
+          const hash = `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`
+          if (!allowed.includes(hash)) missing.push(`  ${directive} needs ${hash}  (the inline <${tag}> of index.html changed)`)
+        }
+      }
+      if (missing.length) {
+        throw new Error(
+          'vercel.json: the Content-Security-Policy no longer matches index.html, so the hosted app would not start.\n' +
+            missing.join('\n') +
+            '\nIn vercel.json, replace the old sha256 value in that part of the policy with the one above, then build again.',
+        )
+      }
     },
   }
 }
@@ -58,10 +125,11 @@ function leanAndOffline(): Plugin {
 // base './' so the built site works from any folder or static host
 export default defineConfig({
   base: './',
-  plugins: [react(), openFromFolder(), leanAndOffline()],
+  plugins: [react(), openFromFolder(), leanAndOffline(), policyMatchesPage()],
   server: { port: 5173 },
   // one classic script so the app opens by double-click (file://): it cannot be split into chunks,
-  // so the default 500 kB size warning does not apply
-  build: { rollupOptions: { output: { format: 'iife' } }, chunkSizeWarningLimit: 900 },
+  // so the default 500 kB size warning does not apply. The styles go in a file of their own rather than
+  // inside that script: the browser fetches both at once, and the Content-Security-Policy can stay strict.
+  build: { rollupOptions: { output: { format: 'iife' } }, cssCodeSplit: false, chunkSizeWarningLimit: 900 },
   test: { include: ['src/**/*.test.ts'] },
 })
