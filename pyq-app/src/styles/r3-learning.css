@@ -1,1 +1,235 @@
 /* Styles added by the "learning" stream of the third-review fixes (5 Dec 2026). */
+
+/* ---------- Today: one thing to do next ---------- */
+.home .seg {
+  margin-bottom: 12px;
+}
+.mission .next-why {
+  margin: -0.2em 0 14px;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+.mission .next-lead {
+  align-items: center;
+  margin: 0 0 14px;
+}
+/* a headline about revision, a mock or the clock: the card takes the warning tint, not the subject's */
+.mission.next-revision,
+.mission.next-catch-up,
+.mission.next-resume-mock {
+  background: linear-gradient(135deg, var(--warn-soft), var(--surface) 70%);
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--warn) 30%, var(--surface)), var(--shadow);
+}
+.mission .behind-note {
+  margin-top: 0;
+}
+@media (max-width: 520px) {
+  .mission {
+    padding: 16px;
+  }
+  .mission-head h2 {
+    margin-bottom: 0.45em;
+  }
+  .mission-steps {
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .mission-steps small {
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+}
+
+/* where you stand: under the set, for both papers */
+.standing {
+  margin: 14px 2px 14px;
+}
+.standing .plan-line {
+  margin: 0;
+}
+.plan-pace {
+  margin: 6px 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+.home .welcome {
+  margin-top: 14px;
+}
+.home .backup-nudge {
+  margin-top: 12px;
+}
+.repeat-next strong a {
+  color: inherit;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
+}
+
+/* From the options on Today: a link, and a button when its revision is due */
+div.options-entry {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+.options-entry-main {
+  display: grid;
+  justify-self: stretch;
+  gap: 4px;
+  color: inherit;
+  text-decoration: none;
+}
+.options-entry-main strong {
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
+}
+
+/* three tiles in a row when there are no bookmarks to show */
+.quick.is-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.quick.is-3 .quick-tile {
+  padding: 12px;
+}
+.quick.is-3 .quick-tile strong {
+  font-size: 1.45rem;
+}
+
+/* a section that opens on a tap */
+details.fold > summary {
+  cursor: pointer;
+  list-style: none;
+}
+details.fold > summary::-webkit-details-marker {
+  display: none;
+}
+details.fold > summary h2 {
+  display: inline-block;
+}
+details.fold > summary h2::after {
+  content: '▸';
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 0.8em;
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+details.fold[open] > summary h2::after {
+  transform: rotate(90deg);
+}
+details.fold[open] > summary .fold-hint {
+  display: none;
+}
+
+/* ---------- From the options: years locked until their mock ---------- */
+.lock-note {
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  border-left: 4px solid var(--warn);
+  background: var(--warn-soft);
+}
+.lock-note h2 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+.lock-note p {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+}
+.year-card.is-locked {
+  box-shadow: none;
+  background: var(--soft);
+}
+.lock-chip {
+  flex: none;
+  align-self: flex-start;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--warn-soft);
+  color: var(--warn);
+  font: 600 0.74rem/1.6 var(--head);
+}
+.lock-line {
+  margin: 0;
+  color: var(--ink-2);
+}
+.options-share {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.source-hidden {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--soft);
+}
+
+/* ---------- Revise: the options queue ---------- */
+.options-due {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  border-left: 4px dashed color-mix(in srgb, var(--opt) 60%, var(--surface));
+}
+.options-due > div {
+  flex: 1 1 260px;
+}
+.options-due h2 {
+  margin: 6px 0 2px;
+  font-size: 1.05rem;
+}
+.options-due p {
+  margin: 0;
+}
+
+/* ---------- Mocks: the plan, and what a mock brings ---------- */
+.mock-plan {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  font-size: 0.93rem;
+  color: var(--ink-2);
+}
+.mock-plan.is-held {
+  background: var(--warn-soft);
+}
+.mock-catch-up {
+  border-left: 4px solid var(--accent);
+}
+.mock-catch-up h2 {
+  margin-bottom: 4px;
+}
+.mock-catch-up p {
+  margin: 0;
+}
+
+/* a mock scored while the student was away */
+.timed-out-note > span {
+  flex: 1 1 220px;
+}
+
+/* ---------- older phones ----------
+   Browsers without color-mix() (before 2023) skip a declaration that uses it; these stand in there, one for
+   each mix above (see the same block in r3-phone.css, and scripts/r3-phone-check.mjs, which checks it). */
+@supports not (color: color-mix(in srgb, red, blue)) {
+  .mission.next-revision,
+  .mission.next-catch-up,
+  .mission.next-resume-mock {
+    box-shadow: inset 0 0 0 1.5px var(--warn), var(--shadow);
+  }
+  .options-due {
+    border-left: 4px dashed var(--opt);
+  }
+  /* the a11y stream's dark-theme colour for the "Not UPSC questions" badge (r3-a11y.css), which met the
+     phone stream's rule only when the branches were merged */
+  :root[data-theme='dark'] .options-badge {
+    color: var(--ink);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .options-badge {
+      color: var(--ink);
+    }
+  }
+}

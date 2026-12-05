@@ -52,7 +52,8 @@ const practised = gsOld.slice(0, 200).map((q, i) => ({
   expect(/next GS mock now/.test(plan), 'it says the next GS mock is due now')
   const nudges = await page.locator('.nudge-card').allInnerTexts()
   expect(nudges.some((t) => /not started CSAT/.test(t)), 'a CSAT reminder is shown')
-  expect(nudges.some((t) => /Due now: the 2024 GS Paper 1/.test(t)), 'the next full mock is the 2024 GS paper, due now')
+  // a mock that is due is now the one thing Today puts first, not a card further down
+  expect(/Sit the 2024 GS Paper 1 as a mock/.test(await page.locator('.mission h2').innerText()), 'the next full mock is the 2024 GS paper, due now')
   await page.screenshot({ path: path.join(OUT, 'today.png'), fullPage: true })
   await page.getByRole('tab', { name: 'CSAT' }).click()
   await page.reload()

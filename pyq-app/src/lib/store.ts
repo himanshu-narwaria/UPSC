@@ -112,7 +112,10 @@ export function applyAnswer(
   if (marks && Object.keys(marks).length) attempt.marks = marks
   let qmap = p.q
   if (correct !== null) {
-    const { srs, mastered } = nextSrs(p.q[q.id] ?? {}, correct, confidence)
+    // right but "Fairly sure" in a mock: not queued for the week-later check that practice gives it. A full
+    // paper would add about 15 of them at once, on top of its mistakes (third review, learning item 2).
+    const queueAs = mode === 'mock' && correct && confidence === 'fair' && !p.q[q.id]?.srs ? null : confidence
+    const { srs, mastered } = nextSrs(p.q[q.id] ?? {}, correct, queueAs)
     qmap = patchQ(p.q, q.id, { srs, mastered }, t)
   }
   return { ...p, attempts: [...p.attempts, attempt], q: qmap, drill: recordJudgements(p.drill, q, marks, t) }

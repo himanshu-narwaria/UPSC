@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useMemo, useState, type ReactNode } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
 import { Flame, HeatChip, Ring, SubjectBadge, YearSpark } from '../components/Visuals'
 import { paperLabel, useBank } from '../lib/bank'
 import { applyFilter, bankLink, DEFAULT_FILTER, dueQuestions } from '../lib/filters'
@@ -8,19 +8,52 @@ import { openSession } from '../lib/session'
 import { accuracy, pct, tallyBy } from '../lib/stats'
 import { summarize, useProgress } from '../lib/store'
 import { subjectStyle } from '../lib/subjects'
-import { buildMission, daysUntil, DEFAULT_GOAL, greeting, quickSet, reservedPapers, streak } from '../lib/today'
+import { buildMission, daysUntil, DEFAULT_GOAL, greeting, quickSet, reservedPapers, restedConcept, streak } from '../lib/today'
 import { backupDue, exportProgress } from '../lib/backup'
 import { withTwins } from '../lib/insights'
 import { usePractice } from '../lib/usePractice'
-import { coverage, daysSincePractised, FINAL_WEEKS_DAYS, nextMock, whenText } from '../lib/plan'
-import { nextConcept } from '../lib/concepts'
+import {
+  backlogOf,
+  catchUpPlan,
+  CATCH_UP_DAYS,
+  coverage,
+  daysSincePractised,
+  examPace,
+  FINAL_WEEKS_DAYS,
+  MAX_EXTRA,
+  mockAdds,
+  nextMock,
+  outlookText,
+  plannedMock,
+  rankNext,
+  revisionOutlook,
+  whenText,
+  type NextMock,
+} from '../lib/plan'
+import { unseenTimedOut } from '../lib/mockNotice'
+import { optShareToday } from '../lib/optionPlan'
+import { saveOptSession } from '../lib/optionSession'
+import { useOptProgress } from '../lib/optionStore'
+import { mockTitle, sectionPlan } from '../lib/sections'
 import StorageWarning from '../components/StorageWarning'
 import type { PaperKind } from '../types'
+
+const short = (p: PaperKind) => (p === 'gs' ? 'GS' : 'CSAT')
+
+/** What the plan would have the student sit next: "the 2025 GS Paper 1", or "a GS mixed test". */
+function mockName(plan: NextMock, paper: PaperKind): string {
+  if (plan.paper) return `the ${plan.paper.year} ${paperLabel(paper)}`
+  if (!plan.test) return ''
+  const title = sectionPlan(plan.test).title
+  return `a ${title.startsWith('GS') ? title : title[0].toLowerCase() + title.slice(1)}`
+}
 
 export default function Home() {
   const bank = useBank()
   const progress = useProgress()
+  const optProgress = useOptProgress()
   const practise = usePractice()
+  const navigate = useNavigate()
   // the paper tab is remembered, so a student working on CSAT is not sent back to GS on every visit
   const [paper, setPaperState] = useState<PaperKind>(() => {
     try {
@@ -61,28 +94,35 @@ export default function Home() {
     () => buildMission(bank, progress, paper, goal, undefined, undefined, final),
     [bank, progress, paper, goal, final],
   )
-  const mockPlan = nextMock(bank, progress, paper, left)
+  // the plan for both papers, whichever tab is open: a student who stays on GS still has CSAT mocks and revision
+  const plans = useMemo(
+    () => ({ gs: nextMock(bank, progress, 'gs', left, undefined, optProgress), csat: nextMock(bank, progress, 'csat', left, undefined, optProgress) }),
+    [bank, progress, left, optProgress],
+  )
+  const mockPlan = plans[paper]
+  const outlook = useMemo(
+    () => revisionOutlook(bank, progress, paper, goal, undefined, left, plannedMock(bank, progress, paper, mockPlan)),
+    [bank, progress, paper, goal, left, mockPlan],
+  )
+  const catchUp = catchUpPlan(bank, progress, paper, goal, outlook)
+  const pace = examPace(bank, progress, paper, goal, left)
   const csatGap = daysSincePractised(progress, 'csat')
+  const csatDue = backlogOf(bank, progress, 'csat')
   const cover = coverage(bank, progress, paper)
   const session = openSession((id) => bank.byId.has(id))
   const summary = summarize(progress)
   const backup = backupDue(progress)
   const drillDue = Object.values(progress.drill ?? {}).filter((d) => !d.ok).length
-  // the repeated concept to do next: one with a wrong answer first, else the most repeated one still open
-  const repeat = nextConcept(bank, paper, summary, reservedPapers(bank, progress))
-  const repeatYears = repeat ? bank.conceptYears(repeat.concept) : []
-  const repeatSet = repeat
-    ? [
-        ...repeat.state.playable.filter((q) => summary.get(q.id)?.status === 'wrong'),
-        ...repeat.state.untried,
-      ]
-    : []
+  const reserved = reservedPapers(bank, progress)
+  const running = progress.mocks.find((m) => !m.submittedAt)
+  const optShare = optShareToday(optProgress)
+  // a mock whose time ran out while the student was away, scored since: say so until the result is opened
+  const timedOut = unseenTimedOut(progress)
 
   const inPaper = useMemo(() => bank.questions.filter((q) => q.paper === paper), [bank, paper])
   const bySubject = tallyBy(inPaper, progress, (q) => q.subject)
   const overall = tallyBy(inPaper, progress, () => 'all').get('all') ?? { total: 0, attempted: 0, correct: 0 }
   const mistakes = applyFilter(bank.questions, { ...DEFAULT_FILTER, paper, status: 'wrong' }, progress)
-  const dueCount = dueQuestions(inPaper, progress).length
   const bookmarks = applyFilter(bank.questions, { ...DEFAULT_FILTER, paper, status: 'bookmarked' }, progress)
 
   const hot = useMemo(() => {
@@ -95,19 +135,110 @@ export default function Home() {
     return out.sort((a, b) => b.count - a.count).slice(0, 6)
   }, [bank, paper])
 
+  // ---- the one thing to do next
+  const csatStale = paper === 'gs' && (csatGap === null ? summary.size >= 40 : csatGap >= 4)
+  const mockDue = mockPlan.dueIn === 0 && (!!mockPlan.paper || !!mockPlan.test)
+  const wellBehind = outlook.behind && mockPlan.behind
+  // the five-day plan after a mock leads while it is enough; capped at the most the plan asks for, revision as a whole leads
+  const afterMock = !!catchUp.mock && catchUp.left > 0 && catchUp.target < MAX_EXTRA
+  const next = rankNext({ mockRunning: !!running, final, afterMock, wellBehind, catchUp: catchUp.left > 0, mockDue, csatStale })
+  // new work is kept out of the way while revision is the priority
+  const revisionFirst = next === 'revision' || next === 'catch-up' || final
+
+  // the repeated concept to do next: one with a wrong answer first, else the most repeated one still open
+  const repeat = revisionFirst ? null : restedConcept(bank, progress, paper, reserved)
+  const repeatYears = repeat ? bank.conceptYears(repeat.concept) : []
+
   const missionTotal = mission.due.length + mission.fresh.length + mission.sweep.length
   const startMission = () => {
     // CSAT maths and reasoning due for revision come back as a fresh problem of the same type
-    const { list, twins } = withTwins(
-      mission.due,
-      bank,
-      progress,
-      reservedPapers(bank, progress),
-      mission.fresh.map((q) => q.id),
-    )
+    const { list, twins } = withTwins(mission.due, bank, progress, reserved, mission.fresh.map((q) => q.id))
     practise([...list, ...mission.fresh, ...mission.sweep], "Today's set", { kind: 'practice', back: '/', twins })
   }
+  const startExtra = () => {
+    const more = dueQuestions(inPaper, progress).slice(catchUp.skip, catchUp.skip + catchUp.left)
+    const { list, twins } = withTwins(more, bank, progress, reserved)
+    practise(list, 'Extra revision', { kind: 'revision', back: '/', twins })
+  }
+  const startOptions = () => {
+    if (!optShare.share.length) return
+    saveOptSession({ title: 'From the options · due for revision', ids: optShare.share, index: 0, answered: {}, back: '/' })
+    navigate('/options/practice')
+  }
   const goalDone = st.today >= goal
+  const adds = mockAdds(bank, progress, paper, mockPlan)
+  // a full paper is chosen on the Mocks page; a suggested test opens on its start screen
+  const mocksLink = mockPlan.test && !mockPlan.paper ? `/mock?test=${mockPlan.test}` : `/mock?paper=${paper}`
+
+  // headline, reason and (for a mock or CSAT) its own button
+  let headline: string
+  let why: ReactNode = null
+  let lead: ReactNode = null
+  if (next === 'resume-mock' && running) {
+    headline = `Your ${mockTitle(bank, running)} is still running`
+    why = 'Its clock does not stop when you leave. Finish it, or submit what you have, before anything else.'
+    lead = (
+      <Link className="btn btn-big" to={`/mock/${running.id}`}>
+        Go back to it
+      </Link>
+    )
+  } else if (next === 'final') {
+    headline = missionTotal ? `${missionTotal} questions for the final weeks` : 'Everything here is done'
+    why = `No new questions in the last ${FINAL_WEEKS_DAYS} days: revision, and past mistakes not yet put right.`
+  } else if (next === 'revision') {
+    headline = `Revision first: ${outlook.backlog} questions are waiting`
+    why = outlookText(outlook, mission.fresh.length)
+  } else if (next === 'catch-up') {
+    headline = catchUp.mock ? 'Catch up after your mock' : 'Revision needs a little more today'
+    why = catchUp.mock
+      ? `${mockTitle(bank, catchUp.mock)} put ${catchUp.added} question${catchUp.added === 1 ? '' : 's'} into revision. Day ${catchUp.day} of ${CATCH_UP_DAYS}: today's set, then ${catchUp.left} more, and revision stays in hand.`
+      : outlookText(outlook, mission.fresh.length)
+  } else if (next === 'mock') {
+    headline = mockPlan.paper ? `Sit ${mockName(mockPlan, paper)} as a mock` : `Time for ${mockName(mockPlan, paper)}`
+    why = mockPlan.paper
+      ? `It is due now${mockPlan.since === null ? ': you have practised enough for a first full paper' : `: your last full ${short(paper)} mock was ${mockPlan.since} days ago`}. Find two quiet hours.${adds ? ` Expect about ${adds} of its questions to come back in revision afterwards.` : ''}`
+      : `Every ${short(paper)} paper left is one you have largely practised, so a mock on it would measure memory. A timed test on questions you have not tried is the better check.`
+    lead = (
+      <Link className="btn btn-big" to={mocksLink}>
+        {mockPlan.paper ? 'Go to mocks' : 'Open the test'}
+      </Link>
+    )
+  } else if (next === 'csat') {
+    headline = 'Twelve minutes of CSAT first'
+    why = `${csatGap === null ? 'You have not started CSAT yet.' : `You last practised CSAT ${csatGap} days ago.`} It only has to reach 66 of 200, but about two thirds of it is maths and reasoning, which fade without practice.`
+    lead = (
+      <Link className="btn btn-big" to="/mock?test=csat-block">
+        CSAT daily block
+      </Link>
+    )
+  } else {
+    headline = missionTotal ? `${missionTotal} questions, picked for you` : 'Everything here is done'
+  }
+  // revision behind, but not the headline: still say where it is heading
+  const behindNote = outlook.behind && !final && next !== 'revision' && next !== 'catch-up'
+
+  const otherPaper: PaperKind = paper === 'gs' ? 'csat' : 'gs'
+  const mockLine = (p: PaperKind) => {
+    const plan = plans[p]
+    if (!plan.paper && !plan.test) return null
+    if (plan.held || (plan.behind && plan.dueIn !== null))
+      return (
+        <span key={p}>
+          next {short(p)} {plan.paper ? 'mock' : 'test'} <strong className="warn">after revision</strong>
+        </span>
+      )
+    if (plan.dueIn === null) return null
+    return (
+      <span key={p}>
+        next {short(p)} {plan.paper ? 'mock' : 'test'} <strong>{whenText(plan.dueIn)}</strong>
+      </span>
+    )
+  }
+  // a mock card under the set, unless the mock is already the headline or waits on revision that is not yet due to release it
+  const showMockCard = next !== 'mock' && next !== 'resume-mock' && (mockPlan.held || (mockPlan.dueIn !== null && mockPlan.dueIn <= 3 && !(mockPlan.behind && mockPlan.dueIn > 0)))
+  const csatPlan = plans.csat
+  const csatMockSoon = csatPlan.dueIn !== null && csatPlan.dueIn <= 3 && (!!csatPlan.paper || !!csatPlan.test)
+  const showCsatCard = paper === 'gs' && next !== 'csat' && (csatStale || csatDue > 0 || csatMockSoon)
 
   return (
     <div className="page home">
@@ -142,6 +273,108 @@ export default function Home() {
       </header>
 
       <StorageWarning />
+
+      <div className="seg" role="tablist" aria-label="Paper">
+        {(['gs', 'csat'] as const).map((p) => (
+          <button key={p} role="tab" aria-selected={paper === p} className={paper === p ? 'is-on' : ''} onClick={() => setPaper(p)}>
+            {paperLabel(p)}
+          </button>
+        ))}
+      </div>
+
+      {timedOut && (
+        <div className="card notice timed-out-note" role="note">
+          <span>
+            <strong>Your {mockTitle(bank, timedOut)} ran out of time</strong> on{' '}
+            {new Date(timedOut.submittedAt!).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })} and has been scored with the
+            answers you had given.
+          </span>
+          <Link className="btn btn-small" to={`/mock/${timedOut.id}/result`}>
+            See the result
+          </Link>
+        </div>
+      )}
+
+      {session && next !== 'resume-mock' && (
+        <Link to="/practice" className="continue card">
+          <span>
+            <span className="eyebrow">Continue where you stopped</span>
+            <strong className="truncate">{session.title}</strong>
+          </span>
+          <span className="continue-count">
+            {session.index + 1} / {session.ids.length} →
+          </span>
+        </Link>
+      )}
+
+      <section className={'mission card next-' + next} style={mission.focus ? subjectStyle(mission.focus.subject) : undefined} aria-label="Do this next">
+        <div className="mission-head">
+          <p className="eyebrow">
+            Do this next · {paperLabel(paper)}
+            {mission.final && ' · final weeks'}
+          </p>
+          <h2>{headline}</h2>
+          {why && <p className="next-why">{why}</p>}
+        </div>
+        {lead && (
+          <div className="row gap wrap next-lead">
+            {lead}
+            {missionTotal > 0 && <span className="muted small">then today's set:</span>}
+          </div>
+        )}
+        {missionTotal > 0 && (
+          <>
+            <ol className="mission-steps">
+              {mission.due.length > 0 && (
+                <li>
+                  <span className="step-n">{mission.due.length}</span>
+                  <span>
+                    <strong>Revise</strong> what is due
+                    <small>
+                      {mission.backlog > mission.due.length
+                        ? `The most urgent ${mission.due.length} of the ${mission.backlog} due.`
+                        : 'Questions you got wrong or guessed, back on schedule.'}
+                    </small>
+                  </span>
+                </li>
+              )}
+              {mission.focus && mission.fresh.length > 0 && (
+                <li>
+                  <span className="step-n">{mission.fresh.length}</span>
+                  <span>
+                    <strong>New</strong>, mostly from {bank.topicName(mission.focus.subject, mission.focus.topic)}
+                    <small>
+                      {mission.reason}
+                      {mission.mixed > 0 && ` ${mission.mixed} more are mixed in from topics you have started.`}
+                    </small>
+                  </span>
+                </li>
+              )}
+              {mission.sweep.length > 0 && (
+                <li>
+                  <span className="step-n">{mission.sweep.length}</span>
+                  <span>
+                    <strong>Past mistakes</strong> not yet put right
+                    <small>Mistakes made while "Sure" first, then the newest papers.</small>
+                  </span>
+                </li>
+              )}
+            </ol>
+            {behindNote && <p className="behind-note">{outlookText(outlook, mission.fresh.length)}</p>}
+            <div className="row gap wrap">
+              <button className={'btn btn-big' + (lead ? ' btn-quiet' : '')} onClick={startMission}>
+                Start today's set
+              </button>
+              {catchUp.left > 0 && (
+                <button className="btn btn-quiet" onClick={startExtra}>
+                  Revise {catchUp.left} more
+                </button>
+              )}
+            </div>
+          </>
+        )}
+      </section>
+
       {summary.size === 0 && !welcomeDone && (
         <section className="card welcome" aria-label="How this works">
           <h2>How this works</h2>
@@ -169,35 +402,40 @@ export default function Home() {
       )}
 
       {summary.size > 0 && (
-        <p className="plan-line" aria-label="Where you stand">
-          <span>
-            <strong>{cover.total ? Math.round((cover.done / cover.total) * 100) : 0}%</strong> of {paperLabel(paper)} tried
-          </span>
-          <span>
-            revision{' '}
-            {mission.behindDays ? <strong className="warn">{mission.behindDays} days behind</strong> : <strong>up to date</strong>}
-          </span>
-          <span>
-            CSAT{' '}
-            <strong className={csatGap === null || csatGap >= 4 ? 'warn' : ''}>
-              {csatGap === null ? 'not started' : csatGap === 0 ? 'today' : csatGap === 1 ? 'yesterday' : `${csatGap} days ago`}
-            </strong>
-          </span>
-          {mockPlan.paper && mockPlan.dueIn !== null && (
+        <div className="standing" aria-label="Where you stand">
+          <p className="plan-line">
             <span>
-              next {paper === 'gs' ? 'GS' : 'CSAT'} mock <strong>{whenText(mockPlan.dueIn)}</strong>
+              <strong>{cover.total ? Math.round((cover.done / cover.total) * 100) : 0}%</strong> of {paperLabel(paper)} tried
             </span>
+            <span>
+              revision{' '}
+              {outlook.behind ? <strong className="warn">{outlook.backlog} waiting</strong> : <strong>up to date</strong>}
+            </span>
+            <span>
+              CSAT{' '}
+              <strong className={csatGap === null || csatGap >= 4 ? 'warn' : ''}>
+                {csatGap === null ? 'not started' : csatGap === 0 ? 'today' : csatGap === 1 ? 'yesterday' : `${csatGap} days ago`}
+              </strong>
+            </span>
+            {mockLine(paper)}
+            {mockLine(otherPaper)}
+          </p>
+          {pace && pace.needGoal !== null && (
+            <p className="plan-pace">
+              At this pace you will have tried about <strong>{Math.round(pace.willReach * 100)}%</strong> of {paperLabel(paper)} before the
+              final weeks.{' '}
+              {pace.needGoal <= 50 ? (
+                <>
+                  All of it needs about <strong>{pace.needGoal} answers a day</strong>; your goal is {goal}.{' '}
+                </>
+              ) : (
+                <>All of it would need more than 50 answers a day, so the set takes the topics UPSC asks most first. </>
+              )}
+              <Link to="/me">Change your goal</Link>
+            </p>
           )}
-        </p>
+        </div>
       )}
-
-      <div className="seg" role="tablist" aria-label="Paper">
-        {(['gs', 'csat'] as const).map((p) => (
-          <button key={p} role="tab" aria-selected={paper === p} className={paper === p ? 'is-on' : ''} onClick={() => setPaper(p)}>
-            {paperLabel(p)}
-          </button>
-        ))}
-      </div>
 
       {backup.due && (
         <div className="backup-nudge" role="note">
@@ -211,149 +449,77 @@ export default function Home() {
         </div>
       )}
 
-      {session && (
-        <Link to="/practice" className="continue card">
-          <span>
-            <span className="eyebrow">Continue where you stopped</span>
-            <strong className="truncate">{session.title}</strong>
-          </span>
-          <span className="continue-count">
-            {session.index + 1} / {session.ids.length} →
-          </span>
-        </Link>
+      {showMockCard && (
+        <div className="nudge-card card">
+          <div>
+            <p className="eyebrow">{mockPlan.paper ? 'Next full mock' : 'Next timed test'}</p>
+            {mockPlan.held ? (
+              <>
+                <strong>On hold for revision: {mockName(mockPlan, paper)}</strong>
+                <p className="muted small">
+                  It has reached its date, but {mockPlan.backlog} questions are waiting in revision and a mock adds about{' '}
+                  {adds || 'as many again'}. Catch up first. In {mockPlan.heldFor} day{mockPlan.heldFor === 1 ? '' : 's'} it is due
+                  either way.
+                </p>
+              </>
+            ) : (
+              <>
+                <strong>
+                  {mockPlan.dueIn === 0 ? 'Due now' : `Due ${whenText(mockPlan.dueIn ?? 0)}`}: {mockName(mockPlan, paper)}
+                </strong>
+                <p className="muted small">
+                  {mockPlan.behind
+                    ? `Revision is still behind, but this has waited two weeks: sit it when you have two quiet hours, then use the catch-up plan. Expect about ${adds} more questions in revision.`
+                    : mockPlan.since === null
+                      ? 'You have practised enough for a first full paper. Find two quiet hours.'
+                      : `Your last one was ${mockPlan.since} days ago; one every ${mockPlan.every} days spreads them up to the exam.`}
+                </p>
+              </>
+            )}
+          </div>
+          <Link className="btn btn-quiet" to={mocksLink}>
+            {mockPlan.paper ? 'Go to mocks' : 'Open the test'}
+          </Link>
+        </div>
       )}
 
-      {paper === 'gs' && (csatGap === null ? summary.size >= 40 : csatGap >= 4) && (
+      {showCsatCard && (
         <div className="nudge-card card">
           <div>
             <p className="eyebrow">CSAT</p>
-            <strong>{csatGap === null ? 'You have not started CSAT yet.' : `You last practised CSAT ${csatGap} days ago.`}</strong>
+            <strong>
+              {csatStale
+                ? csatGap === null
+                  ? 'You have not started CSAT yet.'
+                  : `You last practised CSAT ${csatGap} days ago.`
+                : csatDue > 0
+                  ? `${csatDue} CSAT question${csatDue === 1 ? ' is' : 's are'} due for revision.`
+                  : `Next CSAT ${csatPlan.paper ? 'mock' : 'test'} ${whenText(csatPlan.dueIn ?? 0)}.`}
+            </strong>
             <p className="muted small">
-              It only has to reach 66 of 200, but that is not automatic: about two thirds of it is maths and reasoning, which fade
-              without practice. Twelve minutes keeps it alive.
+              {csatStale && csatDue > 0 && `${csatDue} CSAT question${csatDue === 1 ? ' is' : 's are'} due for revision. `}
+              {csatDue > 0
+                ? 'The 12-minute daily block brings some of it each time, with new questions.'
+                : csatStale
+                  ? 'It only has to reach 66 of 200, but that is not automatic: about two thirds of it is maths and reasoning, which fade without practice. Twelve minutes keeps it alive.'
+                  : ''}
+              {csatMockSoon && (csatStale || csatDue > 0) && ` Next CSAT ${csatPlan.paper ? 'mock' : 'test'}: ${whenText(csatPlan.dueIn ?? 0)} (${mockName(csatPlan, 'csat')}).`}
+              {csatMockSoon && !csatStale && csatDue === 0 && `It is ${mockName(csatPlan, 'csat')}: find it on the CSAT tab of Mocks.`}
             </p>
           </div>
-          <Link className="btn" to="/mock?test=csat-block">
+          <Link className="btn btn-quiet" to="/mock?test=csat-block">
             CSAT daily block
           </Link>
         </div>
       )}
 
-      <section className="mission card" style={mission.focus ? subjectStyle(mission.focus.subject) : undefined}>
-        <div className="mission-head">
-          <p className="eyebrow">
-            Today's set · {paperLabel(paper)}
-            {mission.final && ' · final weeks'}
-          </p>
-          <h2>{missionTotal ? `${missionTotal} questions, picked for you` : 'Everything here is done'}</h2>
-        </div>
-        {missionTotal > 0 && (
-          <>
-            <ol className="mission-steps">
-              {mission.due.length > 0 && (
-                <li>
-                  <span className="step-n">{mission.due.length}</span>
-                  <span>
-                    <strong>Revise</strong> what is due today
-                    <small>
-                      Questions you got wrong or guessed, back on schedule, most urgent first.
-                      {mission.backlog > mission.due.length && ` ${mission.backlog - mission.due.length} more wait in Revise.`}
-                    </small>
-                  </span>
-                </li>
-              )}
-              {mission.focus && mission.fresh.length > 0 && (
-                <li>
-                  <span className="step-n">{mission.fresh.length}</span>
-                  <span>
-                    <strong>New</strong>, mostly from {bank.topicName(mission.focus.subject, mission.focus.topic)}
-                    <small>
-                      {mission.reason}
-                      {mission.mixed > 0 && ` ${mission.mixed} more are mixed in from topics you have started.`}
-                    </small>
-                  </span>
-                </li>
-              )}
-              {mission.sweep.length > 0 && (
-                <li>
-                  <span className="step-n">{mission.sweep.length}</span>
-                  <span>
-                    <strong>Past mistakes</strong> not yet put right
-                    <small>Confident mistakes first, then the newest papers. No new questions in the last {FINAL_WEEKS_DAYS} days.</small>
-                  </span>
-                </li>
-              )}
-            </ol>
-            {mission.behindDays > 0 && (
-              <p className="behind-note">
-                Revision is about <strong>{mission.behindDays} days</strong> behind, so today's set brings in only{' '}
-                {mission.fresh.length} new question{mission.fresh.length === 1 ? '' : 's'} until it catches up: a mistake left
-                for weeks is a mistake made again in the exam. <Link to="/revision">An extra round in Revise</Link> catches up
-                sooner.
-              </p>
-            )}
-            <div className="row gap wrap">
-              <button className="btn btn-big" onClick={startMission}>
-                Start today's set
-              </button>
-              <button
-                className="btn btn-quiet"
-                onClick={() => practise(quickSet(inPaper, progress, 10, reservedPapers(bank, progress)), `Quick 10 · ${paperLabel(paper)}`, { back: '/' })}
-              >
-                Quick 10, any topic
-              </button>
-            </div>
-          </>
-        )}
-      </section>
-
-      {mockPlan.paper && mockPlan.dueIn !== null && mockPlan.dueIn <= 3 && (
-        <div className="nudge-card card">
-          <div>
-            <p className="eyebrow">Next full mock</p>
-            <strong>
-              {mockPlan.dueIn === 0 ? 'Due now' : `Due ${whenText(mockPlan.dueIn)}`}: the {mockPlan.paper.year} {paperLabel(paper)}
-            </strong>
-            <p className="muted small">
-              {mockPlan.since === null
-                ? 'You have practised enough for a first full paper. Find two quiet hours.'
-                : `Your last full ${paper === 'gs' ? 'GS' : 'CSAT'} mock was ${mockPlan.since} days ago; one every ${mockPlan.every} days spreads the unseen papers up to the exam.`}
-            </p>
-          </div>
-          <Link className="btn btn-quiet" to={`/mock?paper=${paper}`}>
-            Go to mocks
-          </Link>
-        </div>
-      )}
-
-      <div className="quick">
-        <button className="quick-tile" disabled={!mistakes.length} onClick={() => practise(mistakes, `My mistakes · ${paperLabel(paper)}`, { back: '/' })}>
-          <strong>{mistakes.length}</strong>
-          <span>My mistakes</span>
-          <small>{paperLabel(paper)} · redo them now</small>
-        </button>
-        <Link className="quick-tile" to="/revision">
-          <strong>{dueCount}</strong>
-          <span>Due for revision</span>
-          <small>{paperLabel(paper)} · spaced over 1, 3, 7, 21 days</small>
-        </Link>
-        <button className="quick-tile" disabled={!bookmarks.length} onClick={() => practise(bookmarks, `Bookmarks · ${paperLabel(paper)}`, { back: '/' })}>
-          <strong>{bookmarks.length}</strong>
-          <span>Bookmarked</span>
-          <small>{paperLabel(paper)} · your saved questions</small>
-        </button>
-        <Link className="quick-tile quick-drill" to="/drill">
-          <strong>{drillDue}</strong>
-          <span>Statement drill</span>
-          <small>{drillDue ? 'Statements you missed' : 'True or false, 20 at a go'}</small>
-        </Link>
-      </div>
-
       {repeat && (
         <div className="nudge-card card repeat-next" style={subjectStyle(repeat.theme.subject)}>
           <div>
             <p className="eyebrow">{repeat.reason === 'fix' ? 'Repeated concept to fix' : 'Most repeated concept still open'}</p>
-            <strong>{repeat.concept.name}</strong>
+            <strong>
+              <Link to={`/repeats?c=${encodeURIComponent(repeat.concept.id)}`}>{repeat.concept.name}</Link>
+            </strong>
             <p className="muted small">
               UPSC asked it in {repeatYears.length} years ({repeatYears.join(', ')}).{' '}
               {repeat.reason === 'fix'
@@ -361,25 +527,58 @@ export default function Home() {
                 : `${repeat.state.untried.length} of its questions are new to you.`}
             </p>
           </div>
-          <div className="row gap wrap">
-            <button className="btn btn-quiet" onClick={() => practise(repeatSet, repeat.concept.name, { back: '/' })}>
-              Practise {repeatSet.length}
-            </button>
-            <Link className="btn btn-quiet" to={`/repeats?c=${encodeURIComponent(repeat.concept.id)}`}>
-              See the concept
-            </Link>
-          </div>
+          <button className="btn btn-quiet" onClick={() => practise(repeat.set, repeat.concept.name, { back: '/' })}>
+            Practise {repeat.set.length}
+          </button>
         </div>
       )}
 
-      <Link className="options-entry card" to="/options">
+      <div className="options-entry card">
         <span className="options-badge">Not UPSC questions</span>
-        <strong>From the options</strong>
-        <span className="muted small">
-          New practice questions made from the options and statements UPSC printed, newest paper first. Kept apart
-          from your UPSC progress.
-        </span>
-      </Link>
+        <Link to="/options" className="options-entry-main">
+          <strong>From the options</strong>
+          <span className="muted small">
+            {optShare.due.length > 0
+              ? optShare.share.length > 0
+                ? `${optShare.due.length} due for revision; ${optShare.share.length} ${optShare.share.length === 1 ? 'is' : 'are'} today's share.`
+                : `Today's share of its revision is done; ${optShare.due.length} more wait.`
+              : 'Practice questions made from the options UPSC printed. A year opens once you have sat that paper as a mock.'}
+          </span>
+        </Link>
+        {optShare.share.length > 0 && (
+          <button className="btn btn-quiet btn-small" onClick={startOptions}>
+            From the options: {optShare.share.length} due
+          </button>
+        )}
+      </div>
+
+      <div className={'quick' + (bookmarks.length ? '' : ' is-3')}>
+        <button className="quick-tile" disabled={!mistakes.length} onClick={() => practise(mistakes, `My mistakes · ${paperLabel(paper)}`, { back: '/' })}>
+          <strong>{mistakes.length}</strong>
+          <span>My mistakes</span>
+          <small>last answer wrong</small>
+        </button>
+        {bookmarks.length > 0 && (
+          <button className="quick-tile" onClick={() => practise(bookmarks, `Bookmarks · ${paperLabel(paper)}`, { back: '/' })}>
+            <strong>{bookmarks.length}</strong>
+            <span>Bookmarked</span>
+            <small>{paperLabel(paper)} · your saved questions</small>
+          </button>
+        )}
+        <Link className="quick-tile quick-drill" to="/drill">
+          <strong>{drillDue}</strong>
+          <span>Statement drill</span>
+          <small>{drillDue ? 'statements you missed' : 'true or false'}</small>
+        </Link>
+        <button
+          className="quick-tile"
+          onClick={() => practise(quickSet(inPaper, progress, 10, reserved), `Quick 10 · ${paperLabel(paper)}`, { back: '/' })}
+        >
+          <strong>10</strong>
+          <span>Quick 10</span>
+          <small>any topic, untried</small>
+        </button>
+      </div>
 
       <section className="section-plain">
         <div className="section-head">
@@ -412,13 +611,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section-plain">
-        <div className="section-head">
+      {/* a duplicate of Trends: open for a first look, folded once the student is under way */}
+      <details className="section-plain fold" open={summary.size < 40}>
+        <summary className="section-head">
           <h2>What UPSC asks most</h2>
-          <Link to={`/trends${paper === 'csat' ? '?paper=csat' : ''}`} className="small">
-            All trends →
-          </Link>
-        </div>
+          <span className="muted small fold-hint">six topics</span>
+        </summary>
         <ul className="hot-list card">
           {hot.map((h) => {
             const qs = inPaper.filter((q) => q.subject === h.subject && q.topic === h.topic && isScorable(q))
@@ -439,7 +637,10 @@ export default function Home() {
             )
           })}
         </ul>
-      </section>
+        <p className="small">
+          <Link to={`/trends${paper === 'csat' ? '?paper=csat' : ''}`}>All trends →</Link>
+        </p>
+      </details>
     </div>
   )
 }

@@ -4,12 +4,15 @@ import { PageModal } from '../components/AnswerPanel'
 import { Markdown } from '../components/Markdown'
 import { QuestionBody } from '../components/QuestionBody'
 import { Confetti, Flame, Ring, SubjectChip } from '../components/Visuals'
+import { focusOn } from '../lib/a11y'
 import { useBank } from '../lib/bank'
 import { shortcutBlocked } from '../lib/keys'
 import { asQuestion, itemLabel, sourceLabel, useOptionBank, type OptionQuestion } from '../lib/optionBank'
 import { clearOptSession, saveOptSession, validOptSession, type OptSession } from '../lib/optionSession'
 import { WHY_LABEL } from '../lib/insights'
-import { loadOptProgress, optActions, useOptProgress } from '../lib/optionStore'
+import { lockedOptYears, optPlayable } from '../lib/optionPlan'
+import { getOptProgress, loadOptProgress, optActions, summarizeOpt, useOptProgress } from '../lib/optionStore'
+import { useProgress } from '../lib/store'
 import { dayNumber, dayToDate } from '../lib/srs'
 import { CONFIDENCE_LABEL } from '../lib/stats'
 import { subjectStyle } from '../lib/subjects'
@@ -19,12 +22,17 @@ const LEVELS: Confidence[] = ['sure', 'fair', 'guess']
 
 export default function OptionPractice() {
   const loaded = useOptionBank()
+  const bank = useBank()
+  const main = useProgress()
+  // years whose GS paper is still kept for a mock: their questions are not shown (see optionPlan.ts)
+  const locked = useMemo(() => lockedOptYears(bank, main), [bank, main])
   useEffect(() => {
     void loadOptProgress()
   }, [])
   if (loaded instanceof Error) {
     return (
       <div className="page">
+        <h1>From the options</h1>
         <p className="status-note status-unverified">{loaded.message}</p>
         <Link className="btn" to="/options">
           Back
@@ -33,13 +41,17 @@ export default function OptionPractice() {
     )
   }
   if (!loaded) return <p className="boot">Loading the practice questions…</p>
-  return <Runner byId={loaded.byId} />
+  return <Runner byId={loaded.byId} locked={locked} />
 }
 
-function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
+function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: Set<number> }) {
   const navigate = useNavigate()
   const progress = useOptProgress()
-  const [session, setSession] = useState<OptSession | null>(() => validOptSession((id) => byId.has(id)))
+  // a saved set, or a link, cannot bring in questions of a locked year (only ones answered before the lock)
+  const [session, setSession] = useState<OptSession | null>(() => {
+    const answered = summarizeOpt(getOptProgress())
+    return validOptSession((id) => byId.has(id) && optPlayable(id, locked, answered))
+  })
   const [selected, setSelected] = useState<Choice | null>(null)
   const [peeked, setPeeked] = useState(false)
   const [optionsShown, setOptionsShown] = useState(false)
@@ -99,6 +111,12 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
     [session, oq, selected, revealed, update],
   )
 
+  // the set ends without a change of screen: move focus to the result's heading, or it is left on nothing
+  const ended = !!session && session.ids.length > 0 && !oq
+  useEffect(() => {
+    if (ended) focusOn('main h1')
+  }, [ended])
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (shortcutBlocked(e)) return
@@ -119,8 +137,8 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
     return (
       <div className="page">
         <div className="empty">
-          <h2>No set is open</h2>
-          <p>Pick a paper in From the options.</p>
+          <h1>No set is open</h1>
+          <p>Pick a paper in From the options. A year opens once you have sat that GS paper as a mock.</p>
           <Link className="btn" to="/options">
             From the options
           </Link>
@@ -147,7 +165,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
         <div className="card summary">
           {share >= 0.7 && answered.length >= 5 && <Confetti />}
           <p className="eyebrow">{session.title}</p>
-          <h2>{answered.length < 3 ? 'Set closed early' : share >= 0.8 ? 'Excellent set' : share >= 0.6 ? 'Solid set' : 'Good effort'}</h2>
+          <h1>{answered.length < 3 ? 'Set closed early' : share >= 0.8 ? 'Excellent set' : share >= 0.6 ? 'Solid set' : 'Good effort'}</h1>
           <div className="summary-score">
             <Ring value={share} size={132} stroke={12} label="Correct" className={share >= 0.6 ? 'is-done' : ''}>
               <strong>{right}</strong>
@@ -210,7 +228,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
           Exit
         </Link>
         <div className="session-title">
-          <span className="truncate">{session.title}</span>
+          <h1 className="truncate">{session.title}</h1>
           <span className="muted">
             {session.index + 1} / {total}
           </span>
@@ -258,6 +276,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
             hideOptions={hideOptions}
             onShowOptions={() => setOptionsShown(true)}
             onSelect={revealed ? undefined : setSelected}
+            heading={`Question ${session.index + 1} of ${total}`}
           />
 
           {!revealed && !hideOptions && (
@@ -285,7 +304,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
             </div>
           )}
 
-          {revealed && <OptionAnswer key={oq.id} oq={oq} choice={shownChoice} />}
+          {revealed && <OptionAnswer key={oq.id} oq={oq} choice={shownChoice} sourceHidden={locked.has(oq.year)} />}
         </article>
       </div>
 
@@ -302,7 +321,7 @@ function Runner({ byId }: { byId: Map<string, OptionQuestion> }) {
   )
 }
 
-function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | null }) {
+function OptionAnswer({ oq, choice, sourceHidden }: { oq: OptionQuestion; choice: Choice | null; sourceHidden: boolean }) {
   const bank = useBank()
   const [scan, setScan] = useState(false)
   const source = bank.byId.get(oq.sourceQid)
@@ -335,7 +354,7 @@ function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | nul
   }
   return (
     <div className="answer-panel">
-      <div className={'verdict verdict-' + verdict.cls} role="status">
+      <div className={'verdict verdict-' + verdict.cls}>
         {verdict.text}
       </div>
       {verdict.cls === 'bad' && (
@@ -375,7 +394,12 @@ function OptionAnswer({ oq, choice }: { oq: OptionQuestion; choice: Choice | nul
           {links.length > 0 && <p className="muted small">Links open in your browser and need the internet.</p>}
         </details>
       )}
-      {source && (
+      {source && sourceHidden && (
+        <p className="muted small source-hidden">
+          The UPSC question it comes from ({sourceLabel(oq.sourceQid)}) stays hidden until you have sat the {oq.year} GS paper as a mock.
+        </p>
+      )}
+      {source && !sourceHidden && (
         <details className="source-q">
           <summary>
             The UPSC question it comes from: <strong>{sourceLabel(oq.sourceQid)}</strong>, {itemLabel(oq)}

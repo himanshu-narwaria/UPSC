@@ -1,0 +1,141 @@
+
+## D1 DEFAULT user: goal 20, GS tab only, CSAT block when nudged (70%), GS mocks when due (60%/day), concept card 1 day in 4, From the options 10/day without its revision
+d60: GS due 331 (plan line: 23 days behind), CSAT due 55; tried GS 44% CSAT 13% (of non-reserved); still wrong GS 51 CSAT 32; options done 490, options due 348; reserved now 2024-csat,2025-csat,2026-csat
+d120: GS due 589 (plan line: 40 days behind), CSAT due 116; tried GS 75% CSAT 26% (of non-reserved); still wrong GS 85 CSAT 65; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 722 (plan line: 49 days behind), CSAT due 147; tried GS 89% CSAT 33% (of non-reserved); still wrong GS 100 CSAT 83; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 767 (plan line: 52 days behind), CSAT due 155; tried GS 95% CSAT 34% (of non-reserved); still wrong GS 114 CSAT 90; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 840 (plan line: 56 days behind), CSAT due 173; tried GS 100% CSAT 39% (of non-reserved); still wrong GS 111 CSAT 96; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+attended 148 days; minutes/attended day mean 54 median 49 p90 72
+revision lateness GS median 11 p90 42 (second half of run: median 16 p90 49); CSAT revisions served 0, median late 0
+full mocks sat 11: 2024-gs@d25 2025-gs@d38 2026-gs@d52 2023-gs@d67 2022-gs@d80 2021-gs@d95 2020-gs@d109 2019-gs@d128 2018-gs@d140 2017-gs@d152 2016-gs@d165; GS days from "due now" to sat: 0,0,0,1,0,1,0,4,0,0,0
+revision items created by full mocks (due next day after the mock): 614
+timed tests: {"csat-block":40}; CSAT card shown on 46 days
+behind on 121 attended days, max shown 58 days; "N days behind" promise checks 87, caught up by then 4 (5%)
+From the options: first 2026 item on d0, first 2025 item on d31; option items answered while their paper was still kept for a mock: 310 of 570
+concept card answers 65, of which answered again within a day of a previous answer: 21
+
+## D1-dump (same seed as D1)
+d60: GS due 331 (plan line: 23 days behind), CSAT due 55; tried GS 44% CSAT 13% (of non-reserved); still wrong GS 51 CSAT 32; options done 490, options due 348; reserved now 2024-csat,2025-csat,2026-csat
+d120: GS due 589 (plan line: 40 days behind), CSAT due 116; tried GS 75% CSAT 26% (of non-reserved); still wrong GS 85 CSAT 65; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 722 (plan line: 49 days behind), CSAT due 147; tried GS 89% CSAT 33% (of non-reserved); still wrong GS 100 CSAT 83; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 767 (plan line: 52 days behind), CSAT due 155; tried GS 95% CSAT 34% (of non-reserved); still wrong GS 114 CSAT 90; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 840 (plan line: 56 days behind), CSAT due 173; tried GS 100% CSAT 39% (of non-reserved); still wrong GS 111 CSAT 96; options done 570, options due 420; reserved now 2024-csat,2025-csat,2026-csat
+attended 148 days; minutes/attended day mean 54 median 49 p90 72
+revision lateness GS median 11 p90 42 (second half of run: median 16 p90 49); CSAT revisions served 0, median late 0
+full mocks sat 11: 2024-gs@d25 2025-gs@d38 2026-gs@d52 2023-gs@d67 2022-gs@d80 2021-gs@d95 2020-gs@d109 2019-gs@d128 2018-gs@d140 2017-gs@d152 2016-gs@d165; GS days from "due now" to sat: 0,0,0,1,0,1,0,4,0,0,0
+revision items created by full mocks (due next day after the mock): 614
+timed tests: {"csat-block":40}; CSAT card shown on 46 days
+behind on 121 attended days, max shown 58 days; "N days behind" promise checks 87, caught up by then 4 (5%)
+From the options: first 2026 item on d0, first 2025 item on d31; option items answered while their paper was still kept for a mock: 310 of 570
+concept card answers 65, of which answered again within a day of a previous answer: 21
+
+## D2 same, but From the options revision done too
+d30: GS due 15 (plan line: up to date), CSAT due 22; tried GS 17% CSAT 6% (of non-reserved); still wrong GS 8 CSAT 12; options done 250, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 246 (plan line: 17 days behind), CSAT due 44; tried GS 39% CSAT 13% (of non-reserved); still wrong GS 19 CSAT 24; options done 510, options due 0; reserved now 2024-csat,2025-csat,2026-csat,2026-gs
+d90: GS due 416 (plan line: 28 days behind), CSAT due 70; tried GS 60% CSAT 18% (of non-reserved); still wrong GS 63 CSAT 36; options done 570, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d120: GS due 547 (plan line: 37 days behind), CSAT due 88; tried GS 74% CSAT 23% (of non-reserved); still wrong GS 62 CSAT 48; options done 570, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 663 (plan line: 45 days behind), CSAT due 115; tried GS 89% CSAT 29% (of non-reserved); still wrong GS 98 CSAT 66; options done 570, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 716 (plan line: 48 days behind), CSAT due 124; tried GS 95% CSAT 30% (of non-reserved); still wrong GS 117 CSAT 70; options done 570, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 152 days; minutes/attended day mean 87 median 75 p90 142
+revision lateness GS median 8 p90 41 (second half of run: median 14 p90 60); CSAT revisions served 0, median late 0
+full mocks sat 11: 2024-gs@d35 2025-gs@d48 2026-gs@d62 2023-gs@d75 2022-gs@d88 2021-gs@d100 2020-gs@d113 2019-gs@d126 2018-gs@d141 2017-gs@d155 2016-gs@d166; GS days from "due now" to sat: 7,0,1,1,1,0,0,0,2,0,0
+revision items created by full mocks (due next day after the mock): 535
+timed tests: {"csat-block":36}; CSAT card shown on 53 days
+behind on 123 attended days, max shown 55 days; "N days behind" promise checks 90, caught up by then 6 (7%)
+From the options: first 2026 item on d0, first 2025 item on d32; option items answered while their paper was still kept for a mock: 390 of 570
+concept card answers 80, of which answered again within a day of a previous answer: 26
+
+## S1 SERIOUS: goal 40 GS + CSAT tab goal 15, 95% days, all mocks when due (90%), GS mixed weekly, options 15/day + revision
+d30: GS due 183 (plan line: 6 days behind), CSAT due 124; tried GS 44% CSAT 31% (of non-reserved); still wrong GS 19 CSAT 14; options done 450, options due 0; reserved now 2026-csat,2026-gs
+d60: GS due 398 (plan line: 12 days behind), CSAT due 245; tried GS 65% CSAT 48% (of non-reserved); still wrong GS 32 CSAT 27; options done 570, options due 0; reserved now none
+d90: GS due 509 (plan line: 15 days behind), CSAT due 350; tried GS 85% CSAT 65% (of non-reserved); still wrong GS 41 CSAT 52; options done 570, options due 0; reserved now none
+d120: GS due 660 (plan line: 19 days behind), CSAT due 448; tried GS 99% CSAT 80% (of non-reserved); still wrong GS 60 CSAT 58; options done 570, options due 0; reserved now none
+d150: GS due 670 (plan line: 20 days behind), CSAT due 549; tried GS 100% CSAT 94% (of non-reserved); still wrong GS 49 CSAT 76; options done 570, options due 0; reserved now none
+d158: GS due 665 (plan line: 19 days behind), CSAT due 568; tried GS 100% CSAT 96% (of non-reserved); still wrong GS 47 CSAT 75; options done 570, options due 0; reserved now none
+d179: GS due 639 (plan line: 19 days behind), CSAT due 605; tried GS 100% CSAT 100% (of non-reserved); still wrong GS 34 CSAT 61; options done 570, options due 0; reserved now none
+attended 172 days; minutes/attended day mean 153 median 145 p90 209
+revision lateness GS median 4 p90 27 (second half of run: median 10 p90 30); CSAT revisions served 2140, median late 11
+full mocks sat 22: 2024-csat@d7 2024-gs@d8 2025-csat@d22 2025-gs@d23 2026-csat@d37 2026-gs@d38 2023-csat@d52 2023-gs@d53 2022-csat@d67 2022-gs@d68 2021-csat@d82 2021-gs@d84 2020-csat@d98 2020-gs@d100 2019-csat@d114 2019-gs@d115 2018-gs@d130 2018-csat@d131 2017-gs@d146 2017-csat@d147 2016-gs@d162 2016-csat@d163; GS days from "due now" to sat: 1,0,0,0,0,1,1,0,0,0,0
+revision items created by full mocks (due next day after the mock): 847
+timed tests: {"gs-mixed":20}; CSAT card shown on 0 days
+behind on 144 attended days, max shown 22 days; "N days behind" promise checks 125, caught up by then 0 (0%)
+From the options: first 2026 item on d0, first 2025 item on d18; option items answered while their paper was still kept for a mock: 330 of 570
+concept card answers 86, of which answered again within a day of a previous answer: 40
+
+## B1 BUSY: goal 20, 65% days, CSAT block 50%, mocks 40%, no options
+d30: GS due 13 (plan line: up to date), CSAT due 16; tried GS 13% CSAT 5% (of non-reserved); still wrong GS 6 CSAT 13; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 385 (plan line: 26 days behind), CSAT due 57; tried GS 50% CSAT 14% (of non-reserved); still wrong GS 69 CSAT 33; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d120: GS due 496 (plan line: 34 days behind), CSAT due 75; tried GS 70% CSAT 18% (of non-reserved); still wrong GS 146 CSAT 44; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 788 (plan line: 53 days behind), CSAT due 113; tried GS 100% CSAT 28% (of non-reserved); still wrong GS 153 CSAT 68; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 113 days; minutes/attended day mean 49 median 35 p90 64
+revision lateness GS median 13 p90 51 (second half of run: median 19 p90 68); CSAT revisions served 0, median late 0
+full mocks sat 11: 2024-gs@d38 2025-gs@d51 2026-gs@d66 2023-gs@d81 2022-gs@d95 2021-gs@d108 2020-gs@d120 2019-gs@d132 2018-gs@d147 2017-gs@d160 2016-gs@d179; GS days from "due now" to sat: 2,0,3,2,0,2,1,0,4,1,10
+revision items created by full mocks (due next day after the mock): 640
+timed tests: {"csat-block":28}; CSAT card shown on 58 days
+behind on 87 attended days, max shown 55 days; "N days behind" promise checks 63, caught up by then 3 (5%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 30, of which answered again within a day of a previous answer: 5
+
+## D0 Today only (goal 20), no mocks, no options, no concept card, CSAT block when nudged
+d30: GS due 8 (plan line: up to date), CSAT due 32; tried GS 17% CSAT 7% (of non-reserved); still wrong GS 5 CSAT 24; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 35 (plan line: 3 days behind), CSAT due 59; tried GS 24% CSAT 13% (of non-reserved); still wrong GS 8 CSAT 42; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d90: GS due 20 (plan line: up to date), CSAT due 86; tried GS 32% CSAT 20% (of non-reserved); still wrong GS 6 CSAT 60; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d120: GS due 39 (plan line: 3 days behind), CSAT due 122; tried GS 41% CSAT 26% (of non-reserved); still wrong GS 7 CSAT 83; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d150: GS due 78 (plan line: 6 days behind), CSAT due 154; tried GS 47% CSAT 33% (of non-reserved); still wrong GS 3 CSAT 98; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d158: GS due 68 (plan line: 5 days behind), CSAT due 162; tried GS 49% CSAT 34% (of non-reserved); still wrong GS 10 CSAT 101; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+d179: GS due 41 (plan line: 3 days behind), CSAT due 177; tried GS 49% CSAT 38% (of non-reserved); still wrong GS 9 CSAT 109; options done 0, options due 0; reserved now 2024-csat,2024-gs,2025-csat,2025-gs,2026-csat,2026-gs
+attended 152 days; minutes/attended day mean 37 median 32 p90 49
+revision lateness GS median 1 p90 7 (second half of run: median 1 p90 8); CSAT revisions served 0, median late 0
+full mocks sat 0: ; GS days from "due now" to sat: 
+revision items created by full mocks (due next day after the mock): 0
+timed tests: {"csat-block":39}; CSAT card shown on 54 days
+behind on 122 attended days, max shown 8 days; "N days behind" promise checks 118, caught up by then 11 (9%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 0, of which answered again within a day of a previous answer: 0
+
+## D0m Today only (goal 20) + GS mocks when due, no options, no concept
+d30: GS due 70 (plan line: 5 days behind), CSAT due 29; tried GS 25% CSAT 6% (of non-reserved); still wrong GS 30 CSAT 21; options done 0, options due 0; reserved now 2024-csat,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 277 (plan line: 19 days behind), CSAT due 59; tried GS 43% CSAT 13% (of non-reserved); still wrong GS 39 CSAT 39; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d90: GS due 389 (plan line: 26 days behind), CSAT due 82; tried GS 58% CSAT 19% (of non-reserved); still wrong GS 67 CSAT 58; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d120: GS due 550 (plan line: 37 days behind), CSAT due 114; tried GS 73% CSAT 23% (of non-reserved); still wrong GS 100 CSAT 76; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 814 (plan line: 55 days behind), CSAT due 167; tried GS 100% CSAT 35% (of non-reserved); still wrong GS 124 CSAT 110; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 144 days; minutes/attended day mean 46 median 32 p90 52
+revision lateness GS median 9 p90 46 (second half of run: median 16 p90 51); CSAT revisions served 0, median late 0
+full mocks sat 11: 2024-gs@d27 2025-gs@d42 2026-gs@d55 2023-gs@d71 2022-gs@d84 2021-gs@d98 2020-gs@d111 2019-gs@d124 2018-gs@d137 2017-gs@d151 2016-gs@d165; GS days from "due now" to sat: 0,2,0,3,0,1,0,0,0,0,1
+revision items created by full mocks (due next day after the mock): 584
+timed tests: {"csat-block":36}; CSAT card shown on 56 days
+behind on 119 attended days, max shown 57 days; "N days behind" promise checks 89, caught up by then 3 (3%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 0, of which answered again within a day of a previous answer: 0
+
+## D3 default + Revise 15 more on half of days
+d30: GS due 86 (plan line: 6 days behind), CSAT due 23; tried GS 27% CSAT 6% (of non-reserved); still wrong GS 14 CSAT 17; options done 0, options due 0; reserved now 2024-csat,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 274 (plan line: 19 days behind), CSAT due 53; tried GS 46% CSAT 13% (of non-reserved); still wrong GS 19 CSAT 29; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d90: GS due 409 (plan line: 28 days behind), CSAT due 84; tried GS 61% CSAT 19% (of non-reserved); still wrong GS 45 CSAT 53; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d120: GS due 563 (plan line: 38 days behind), CSAT due 113; tried GS 75% CSAT 24% (of non-reserved); still wrong GS 25 CSAT 67; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 684 (plan line: 46 days behind), CSAT due 130; tried GS 94% CSAT 30% (of non-reserved); still wrong GS 72 CSAT 83; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 701 (plan line: 47 days behind), CSAT due 142; tried GS 96% CSAT 31% (of non-reserved); still wrong GS 62 CSAT 85; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 806 (plan line: 54 days behind), CSAT due 153; tried GS 100% CSAT 34% (of non-reserved); still wrong GS 65 CSAT 92; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 154 days; minutes/attended day mean 56 median 55 p90 72
+revision lateness GS median 7 p90 32 (second half of run: median 10 p90 50); CSAT revisions served 0, median late 0
+full mocks sat 11: 2024-gs@d20 2025-gs@d34 2026-gs@d48 2023-gs@d65 2022-gs@d79 2021-gs@d93 2020-gs@d107 2019-gs@d121 2018-gs@d135 2017-gs@d149 2016-gs@d164; GS days from "due now" to sat: 0,0,0,3,0,0,0,0,0,0,0
+revision items created by full mocks (due next day after the mock): 565
+timed tests: {"csat-block":35}; CSAT card shown on 57 days
+behind on 126 attended days, max shown 57 days; "N days behind" promise checks 93, caught up by then 2 (2%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 73, of which answered again within a day of a previous answer: 25
+
+## G30: goal 30, GS tab only, CSAT block when nudged, GS mocks 60%
+d30: GS due 90 (plan line: 4 days behind), CSAT due 26; tried GS 30% CSAT 7% (of non-reserved); still wrong GS 13 CSAT 19; options done 0, options due 0; reserved now 2024-csat,2025-csat,2025-gs,2026-csat,2026-gs
+d60: GS due 280 (plan line: 12 days behind), CSAT due 44; tried GS 47% CSAT 12% (of non-reserved); still wrong GS 29 CSAT 29; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d150: GS due 646 (plan line: 26 days behind), CSAT due 131; tried GS 90% CSAT 29% (of non-reserved); still wrong GS 46 CSAT 74; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d158: GS due 702 (plan line: 29 days behind), CSAT due 135; tried GS 95% CSAT 31% (of non-reserved); still wrong GS 73 CSAT 80; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+d179: GS due 768 (plan line: 31 days behind), CSAT due 153; tried GS 100% CSAT 34% (of non-reserved); still wrong GS 42 CSAT 88; options done 0, options due 0; reserved now 2024-csat,2025-csat,2026-csat
+attended 155 days; minutes/attended day mean 60 median 50 p90 74
+revision lateness GS median 6 p90 34 (second half of run: median 8 p90 40); CSAT revisions served 0, median late 0
+full mocks sat 11: 2024-gs@d19 2025-gs@d39 2026-gs@d53 2023-gs@d67 2022-gs@d81 2021-gs@d94 2020-gs@d109 2019-gs@d123 2018-gs@d136 2017-gs@d155 2016-gs@d167; GS days from "due now" to sat: 2,5,0,1,0,0,0,1,0,5,1
+revision items created by full mocks (due next day after the mock): 565
+timed tests: {"csat-block":35}; CSAT card shown on 58 days
+behind on 128 attended days, max shown 32 days; "N days behind" promise checks 108, caught up by then 1 (1%)
+From the options: first 2026 item on d-, first 2025 item on d-; option items answered while their paper was still kept for a mock: 0 of 0
+concept card answers 64, of which answered again within a day of a previous answer: 27
