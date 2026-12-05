@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { applyOptAnswer, cleanOptProgress, dueOptIds, emptyOptProgress, mergeOptProgress, summarizeOpt, type OptProgress } from './optionStore'
+import { applyOptAnswer, cleanOptProgress, dueOptIds, emptyOptProgress, mergeOptProgress, optHasMore, optWorkPrint, summarizeOpt, type OptProgress } from './optionStore'
 import { dayNumber, INTERVALS } from './srs'
 
 const DAY = 86_400_000
@@ -132,5 +132,74 @@ describe('revision of option questions', () => {
     let p = answers(['op-1', false, 'sure', T0])
     p = applyOptAnswer(p, 'op-1', 'a', true, 'sure', T0 + 60_000)
     expect(p.q['op-1'].srs?.box).toBe(0)
+  })
+})
+
+// ---------------------------------------------------------------------------------------------------
+// Third review, December 2026 (stream "data")
+
+describe('revision dates that cannot be right (From the options)', () => {
+  const TODAY = dayNumber(T0)
+  const history = [1, 2, 3].map((d) => ({ qid: 'op-h' + d, t: T0 - d * DAY, choice: 'a', correct: true, confidence: 'sure' }))
+  const srsOf = (srs: unknown, today?: number, attempts: unknown[] = history) => cleanOptProgress({ attempts, q: { 'op-1': { u: 1, srs } } }, today)!.q['op-1'].srs
+
+  it('an absurd date or step is made safe instead of breaking the revision list', () => {
+    expect(srsOf({ box: 2, due: 1e12 }, TODAY)).toEqual({ box: 2, due: TODAY })
+    expect(srsOf({ box: 99, due: TODAY }, TODAY)).toEqual({ box: INTERVALS.length - 1, due: TODAY })
+    expect(srsOf({ box: -3, due: TODAY + 0.5 }, TODAY)).toEqual({ box: 0, due: TODAY })
+    expect(srsOf({ box: Number.NaN, due: TODAY }, TODAY)).toBeUndefined()
+  })
+
+  it('a date set while the device clock was a year ahead is pulled back to one step from today', () => {
+    expect(srsOf({ box: 0, due: TODAY + 366 }, TODAY)).toEqual({ box: 0, due: TODAY + 1 })
+    expect(srsOf({ box: 1, due: TODAY + 2, hot: true }, TODAY)).toEqual({ box: 1, due: TODAY + 2, hot: true })
+  })
+
+  it('but not when most answers are dated after "today" (the clock has been set back), or there is no history', () => {
+    expect(srsOf({ box: 4, due: TODAY + 60 }, TODAY - 2000)).toEqual({ box: 4, due: TODAY + 60 })
+    expect(srsOf({ box: 0, due: TODAY + 366 }, TODAY, [])).toEqual({ box: 0, due: TODAY + 366 })
+  })
+})
+
+describe('optWorkPrint and optHasMore', () => {
+  const p = () => {
+    const x = answers(['op-1', false], ['op-2', true, 'fair'])
+    x.q['op-1'] = { ...x.q['op-1'], note: 'n', nu: 5, bookmarked: true, flag: { text: 'f', t: 6 } }
+    return x
+  }
+
+  it('the print is the same for the same work in any order and after a reload, and ignores settings', () => {
+    const a = p()
+    const b: OptProgress = { ...p(), attempts: [...a.attempts].reverse(), q: { 'op-2': a.q['op-2'], 'op-1': a.q['op-1'] }, settings: { recall: true }, settingsAt: 9, savedAt: 99, epoch: 4 }
+    expect(optWorkPrint(b)).toBe(optWorkPrint(a))
+    expect(optWorkPrint(cleanOptProgress(JSON.parse(JSON.stringify(a)))!)).toBe(optWorkPrint(a))
+  })
+
+  it('the print changes with any new work', () => {
+    const base = optWorkPrint(p())
+    const changed: ((x: OptProgress) => OptProgress)[] = [
+      (x) => applyOptAnswer(x, 'op-3', 'a', true, 'sure', T0 + 5000),
+      (x) => ({ ...x, attempts: [...x.attempts, { qid: 'op-3', t: 1, choice: null, correct: null, confidence: null, skipped: true }] }),
+      (x) => ({ ...x, attempts: x.attempts.map((a, i) => (i === 0 ? { ...a, why: 'slip' as const, wu: 7 } : a)) }),
+      (x) => ({ ...x, q: { ...x.q, 'op-1': { ...x.q['op-1'], note: 'changed' } } }),
+      (x) => ({ ...x, q: { ...x.q, 'op-2': { ...x.q['op-2'], bookmarked: true } } }),
+      (x) => ({ ...x, q: { ...x.q, 'op-9': { u: 1 } } }),
+    ]
+    for (const change of changed) expect(optWorkPrint(change(p()))).not.toBe(base)
+  })
+
+  it('a copy has more only when it holds something missing or strictly newer', () => {
+    const a = p()
+    expect(optHasMore(a, p())).toBe(false)
+    expect(optHasMore(applyOptAnswer(a, 'op-3', 'a', true, 'sure', T0 + 5000), a)).toBe(true)
+    expect(optHasMore(a, applyOptAnswer(a, 'op-3', 'a', true, 'sure', T0 + 5000))).toBe(false)
+    expect(optHasMore({ ...a, settingsAt: 5 }, a)).toBe(true)
+    expect(optHasMore({ ...a, epoch: 5 }, a)).toBe(true)
+    expect(optHasMore(a, { ...emptyOptProgress(), epoch: 5 })).toBe(false)
+    // the same stamp on both sides is "the same", whatever the content
+    const one = { ...a, q: { ...a.q, 'op-1': { u: a.q['op-1'].u, note: 'one' } } }
+    const two = { ...a, q: { ...a.q, 'op-1': { u: a.q['op-1'].u, note: 'two' } } }
+    expect(optHasMore(mergeOptProgress(one, two), one)).toBe(false)
+    expect(optHasMore(mergeOptProgress(one, two), two)).toBe(false)
   })
 })
