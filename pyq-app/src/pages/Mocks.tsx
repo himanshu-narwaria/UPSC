@@ -13,6 +13,9 @@ import { useOptProgress } from '../lib/optionStore'
 import { backlogOf, CATCH_UP_DAYS, expectedMockRevision, nextMock, READY_FOR_MOCK, whenText } from '../lib/plan'
 import { buildSection, mockQuestions, mockTitle, SECTIONS, sectionDurationMs, sectionMark, type SectionPlan } from '../lib/sections'
 import type { MockSession, PaperInfo, PaperKind } from '../types'
+import { assetUrl } from '../lib/bank'
+// written by scripts/mock-build.mjs with the papers themselves (public/mock-papers/), so the list matches them
+import comingPapers from '../data/mock-papers.json'
 
 /** The mark a score is measured against: that year's GS cut-off, or the CSAT qualifying mark. */
 export function passMark(p: { year: number; paper: PaperKind }): number | null {
@@ -126,6 +129,33 @@ export default function Mocks() {
             ))}
           </span>
         </div>
+      )}
+
+      {paper === 'gs' && comingPapers.length > 0 && (
+        <section className="card section coming-papers" aria-labelledby="coming-papers">
+          <h2 id="coming-papers">Mock papers for the coming exams</h2>
+          <p className="muted small">
+            AI-written GS papers built from the pattern of the real ones. They do not predict UPSC's questions: about three in four sit
+            on a concept UPSC has asked before and ask a fact it has not. Each opens as a page of its own, with its own clock, and keeps
+            its answers apart from your progress here.
+          </p>
+          <div className="test-grid">
+            {comingPapers.map((c) => (
+              <div key={c.id} className="test-card">
+                <strong>Prelims {c.year}</strong>
+                <span className="muted small">
+                  {c.questions} questions, 2 hours.{' '}
+                  {c.early
+                    ? 'Early edition: its questions on the news will be replaced before that exam.'
+                    : `Facts checked ${c.factsCheckedOn}.`}
+                </span>
+                <a className="btn btn-small btn-quiet" href={assetUrl(`mock-papers/${c.id}.html`)}>
+                  Open the paper
+                </a>
+              </div>
+            ))}
+          </div>
+        </section>
       )}
 
       <section className="card section timed-tests">

@@ -86,7 +86,8 @@ function leanAndOffline(): Plugin {
       const stamped = fs
         .readFileSync(sw, 'utf8')
         .replace("'__BUILD__'", JSON.stringify(sha1(files)))
-        .replace("'__SCANS__'", JSON.stringify(sha1([...list('pages'), ...list('figures')])))
+        // the mock papers are kept the same way as the scans (as they are opened), so they share that version
+        .replace("'__SCANS__'", JSON.stringify(sha1([...list('pages'), ...list('figures'), ...list('mock-papers')])))
         // the page is kept under the address it is opened at, './' (see sw.js)
         .replace('self.__PRECACHE__ || []', JSON.stringify(files.map((f) => (f === 'index.html' ? './' : './' + f))))
       if (/__BUILD__|__SCANS__|__PRECACHE__/.test(stamped)) throw new Error('lean-and-offline: public/sw.js is missing a placeholder the build fills in')
@@ -116,6 +117,26 @@ function policyMatchesPage(): Plugin {
           const hash = `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`
           if (!allowed.includes(hash)) missing.push(`  ${directive} needs ${hash}  (the inline <${tag}> of index.html changed)`)
         }
+      }
+      // the mock papers (public/mock-papers/, from scripts/mock-build.mjs) run under the same policy, which allows no
+      // inline code of theirs at all: their script, styles and fonts must be files of their own
+      const papers: string[] = []
+      for (const f of list('mock-papers').filter((f) => f.endsWith('.html'))) {
+        const page = withoutComments(fs.readFileSync(path.join(dist, f), 'utf8'))
+        const inline = [
+          /<style[\s>]/.test(page) && 'a <style> element',
+          [...page.matchAll(/<script([^>]*)>/g)].some((m) => !/\bsrc=/.test(m[1]) && !/type="application\/json"/.test(m[1])) && 'an inline <script>',
+          /\sstyle="/.test(page) && 'a style="" attribute',
+          /\son[a-z]+="/.test(page) && 'an on…="" attribute',
+        ].filter(Boolean)
+        if (inline.length) papers.push(`  ${f} has ${inline.join(' and ')}`)
+      }
+      if (papers.length) {
+        throw new Error(
+          'The mock papers would not run on the hosted site: its Content-Security-Policy refuses inline code.\n' +
+            papers.join('\n') +
+            '\nRebuild them with node scripts/mock-build.mjs (it writes their script and styles as files), then build again.',
+        )
       }
       if (missing.length) {
         throw new Error(

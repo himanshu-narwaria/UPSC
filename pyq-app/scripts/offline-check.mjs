@@ -59,6 +59,16 @@ await page.waitForSelector('.answer-panel')
 await page.getByRole('button', { name: 'View original page' }).click()
 await page.waitForFunction(() => document.querySelector('.modal-page img')?.complete)
 const scan = await page.locator('.modal-page img').getAttribute('src')
+// open a mock paper from Mocks while online (a page of its own, kept as it is opened, like a scan)
+const paperHref = fs.existsSync(path.join(dist, 'mock-papers')) ? await (async () => {
+  await page.goto(base + '#/mock')
+  await page.waitForSelector('.coming-papers a', { timeout: 20000 })
+  const href = await page.locator('.coming-papers a').first().getAttribute('href')
+  await page.locator('.coming-papers a').first().click()
+  await page.waitForSelector('h1')
+  await page.evaluate(() => document.fonts.ready)
+  return href
+})() : null
 
 console.log('• offline')
 await ctx.setOffline(true)
@@ -77,6 +87,19 @@ const kept = await page.evaluate(async (src) => {
   }
 }, scan)
 expect(kept, 'a scanned page opened earlier is still available')
+if (paperHref) {
+  await page.goto(new URL(paperHref, base).href).catch(() => {})
+  const paper = await page.evaluate(async () => {
+    await document.fonts.ready
+    const started = !!document.querySelector('#start')
+    return { title: document.querySelector('h1')?.textContent ?? '', styled: getComputedStyle(document.body).fontFamily.includes('Atkinson'), font: document.fonts.check('600 20px Lexend'), started }
+  }).catch(() => ({ title: '', styled: false, font: false, started: false }))
+  expect(/Mock for Prelims/.test(paper.title) && paper.styled && paper.font, `a mock paper opened earlier opens offline, with its styles and fonts (${paper.title || 'did not open'})`)
+  if (paper.started) {
+    await page.locator('#start').click()
+    expect(await page.locator('#questions').isVisible(), 'and its script runs: the paper can be sat offline')
+  }
+}
 await page.goto(base + '#/me')
 await page.waitForSelector('text=Offline: ready', { timeout: 10000 }).catch(() => {})
 expect((await page.locator('text=Offline: ready').count()) === 1, 'the Me tab says offline use is ready')

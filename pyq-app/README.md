@@ -296,11 +296,19 @@ Every question has **View original page**, which shows the scanned page it came 
 
 ## Mock papers for the coming exams (outside the app)
 
-`Mock papers/` holds three AI-written mock papers for GS Paper 1: **Mock for Prelims 2027**, **2028** and
-**2029**. Double-click a file to open it. Each is complete in itself (no server, no internet): 100 questions, a
-two-hour clock, UPSC marking, then the key, an explanation for every question and its sources. It prints as a
-question paper or as a key. Answers are kept in the browser under the paper's own name and never touch the
-app's progress, mocks, revision or statistics.
+Three AI-written mock papers for GS Paper 1: **Mock for Prelims 2027**, **2028** and **2029**. Each has 100
+questions, a two-hour clock, UPSC marking, then the key, an explanation for every question and its sources, and
+prints as a question paper or as a key. Answers are kept in the browser under the paper's own name and never
+touch the app's progress, mocks, revision or statistics. Each paper exists twice:
+
+- **In the app:** Mocks, GS tab, "Mock papers for the coming exams" opens `mock-papers/mock-<year>.html`
+  (from `public/mock-papers/`), a page of its own with a link back to the app. Its script, styles and fonts
+  are files beside it (`paper.js`, `paper.css`, `fonts/`), because the hosted site's Content-Security-Policy
+  refuses inline code; `npm run build` stops if a paper there has any. On the hosted site the service worker
+  keeps a paper once it has been opened, so it opens again offline. The app lists the papers from
+  `src/data/mock-papers.json`, which the build script writes.
+- **As single files:** `Mock papers/<label> - GS Paper 1.html`, complete in itself (no server, no internet,
+  no app beside it). Double-click to open, or send the file to someone.
 
 **They do not predict UPSC's questions, and nothing can.** `pipeline/mock_pattern.py` forecasts each paper
 from 2021 on using only the papers before it. Out of 100 questions it gets the subject right for 87, the topic
@@ -329,8 +337,10 @@ pipeline/.venv/Scripts/python pipeline/mock_papers.py plan    # slots for seven 
 pipeline/.venv/Scripts/python pipeline/mock_papers.py blind <group>   # after that group's writer has finished
 #   checker agents  -> pipeline/work/mock-papers/check/<group>-blind-answers.json, <group>-verdicts.json
 pipeline/.venv/Scripts/python pipeline/mock_papers.py accept  # -> data/mock-papers/mock-<year>.json
-node scripts/mock-build.mjs                                   # -> "Mock papers/*.html"
-node scripts/mock-check.mjs                                   # sits each paper in Chrome, phone and laptop
+node scripts/mock-build.mjs        # -> "Mock papers/*.html", public/mock-papers/, src/data/mock-papers.json
+npm run build                      # copies the app's papers into dist/mock-papers/
+node scripts/mock-check.mjs        # sits each single file in Chrome, phone and laptop
+node scripts/mock-check.mjs --site # the same for the app's copies, served with vercel.json's headers
 ```
 
 A question ships only if a second agent, on a different model from the writer, answered it blind with the
@@ -410,7 +420,8 @@ is opened it is the new build. So a deploy reaches each device on the second ope
 
 Scanned pages and figures are kept as they are opened, in a cache named after a hash of the scans alone. It
 survives app updates. When a scan is changed, the scans a device had kept are checked with the server one
-by one: unchanged ones cost a short "not modified" answer, changed ones are downloaded again.
+by one: unchanged ones cost a short "not modified" answer, changed ones are downloaded again. The mock papers
+(`mock-papers/`) are kept the same way, in the same cache, and are part of that hash.
 
 ### Hosting on Vercel
 
@@ -432,7 +443,9 @@ The policy only allows scripts from the site itself. Anything loaded from anothe
 library, an analytics script) will be refused unless that address is added to `script-src`. The Supabase
 address in the policy is a placeholder until you put your own Project URL there (`supabase/SETUP.md`,
 step 1), and switching on the human check (Turnstile) needs two more additions to the policy (step 2).
-As of 5 December 2026 none of this had been deployed.
+As of 6 December 2026 none of this had been deployed: the earlier Vercel project (upsc-prelims-pyq, at
+upsc-prelims-pyq-fawn.vercel.app) was deleted and that address answers DEPLOYMENT_NOT_FOUND. The address
+without "-fawn" belongs to another party's site, so do not send anyone there.
 
 ## Rebuilding the data
 

@@ -1,21 +1,31 @@
-// Build the mock papers a student opens: one HTML file per paper, complete in itself.
+// Build the mock papers a student opens. Each paper is written twice:
+//
+// - "Mock papers/<label> - GS Paper 1.html": one file holding its questions, key, explanations, fonts and
+//   script. It opens by double-click, needs no server and no internet, and can be sent to someone as it is.
+// - public/mock-papers/mock-<year>.html: the copy the app links to (Mocks, GS). The same page, but its script,
+//   styles and fonts are files beside it (paper.js, paper.css, fonts/), so it runs under the hosted site's
+//   Content-Security-Policy, which refuses inline scripts and styles. `npm run build` copies it into dist/.
 //
 //   node scripts/mock-build.mjs            every paper in data/mock-papers/
 //   node scripts/mock-build.mjs mock-2027  one paper
 //
-// Each file holds its questions, key, explanations, fonts and script: it opens by double-click, needs no
-// server and no internet, and prints as a question paper or as a key. Nothing here touches the app's own
-// data or progress: a paper keeps its answers under its own name in the browser.
-import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs'
+// Both print as a question paper or as a key. Nothing here touches the app's own data or progress: a paper
+// keeps its answers under its own name in the browser. Run `npm run build` afterwards for the app's copy.
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { Marked } from 'marked'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DATA = join(ROOT, 'data', 'mock-papers')
-// MOCK_PAPERS_IN / MOCK_PAPERS_OUT: build from and to other folders (used by the browser check)
+// MOCK_PAPERS_IN / MOCK_PAPERS_OUT / MOCK_PAPERS_SITE_OUT: build from and to other folders (used by the
+// browser check). Given MOCK_PAPERS_OUT alone, the site copy is not written.
 const IN = process.env.MOCK_PAPERS_IN || DATA
 const OUT = process.env.MOCK_PAPERS_OUT || join(ROOT, 'Mock papers')
+const SITE_OUT = process.env.MOCK_PAPERS_SITE_OUT || (process.env.MOCK_PAPERS_OUT ? null : join(ROOT, 'public', 'mock-papers'))
+// the app's list of papers (Mocks, GS), so the app shows exactly the papers that were built
+const LIST_OUT = SITE_OUT && !process.env.MOCK_PAPERS_SITE_OUT ? join(ROOT, 'src', 'data', 'mock-papers.json') : null
+const FONTS = ['lexend.woff2', 'atkinson-hyperlegible-next.woff2']
 
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'))
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -52,6 +62,8 @@ const CONCEPT = {}
 for (const theme of bank.concepts) for (const c of theme.concepts ?? []) CONCEPT[c.id] = c
 
 const font = (name) => readFileSync(join(ROOT, 'src', 'fonts', name)).toString('base64')
+const inlineFont = (name) => `data:font/woff2;base64,${font(name)}`
+const fileFont = (name) => `fonts/${name}`
 
 // what the backtest measured, said the same way on every paper
 function measured() {
@@ -116,22 +128,8 @@ ${q.whyLikely ? `<p class="why"><strong>Why this is here:</strong> ${inline(q.wh
 </article>`
 }
 
-function page(paper) {
-  const m = measured()
-  const qs = paper.questions
-  const early = paper.examYear > pattern.years.at(-1) + 1
-  const keyTable = qs.map((q) => `<span class="k"><b>${q.number}</b> ${q.answer}</span>`).join('')
-  const meta = { id: paper.mock, label: paper.label, n: qs.length, minutes: 120 }
-  return `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>${esc(paper.label)}: GS Paper I (AI-written mock)</title>
-<style>
-@font-face{font-family:'Lexend';font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${font('lexend.woff2')}) format('woff2')}
-@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:200 800;font-display:swap;src:url(data:font/woff2;base64,${font('atkinson-hyperlegible-next.woff2')}) format('woff2')}
+const css = (fontUrl) => `@font-face{font-family:'Lexend';font-weight:100 900;font-display:swap;src:url(${fontUrl('lexend.woff2')}) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:200 800;font-display:swap;src:url(${fontUrl('atkinson-hyperlegible-next.woff2')}) format('woff2')}
 :root{--ink:#1d1d1b;--ink-2:#45443f;--muted:#6b6a64;--line:#e6e5e0;--line-strong:#cfcdc5;--soft:#f5f5f3;--accent:#1b6b4a;--accent-soft:#e4f1ea;--good:#17713f;--good-soft:#e3f3e8;--bad:#b3261e;--bad-soft:#fbe9e7;--warn:#8a5300;--warn-soft:#fff3d6;--focus:#2a78d6}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -207,6 +205,11 @@ table{border-collapse:collapse}
 .filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .keytable{display:grid;grid-template-columns:repeat(auto-fill,minmax(3.6rem,1fr));gap:.2rem .6rem;font-variant-numeric:tabular-nums;margin:.6rem 0}
 .keytable b{font-family:'Lexend',sans-serif;font-weight:500;color:var(--muted);display:inline-block;min-width:1.9rem}
+.badge{display:inline-block}
+.note{color:var(--muted);font-size:.95rem}
+.flush{margin-top:0}
+.home{margin:0 0 .6rem;font-size:.95rem}
+.home a{font-family:'Lexend',system-ui,sans-serif;font-weight:500}
 .foot{color:var(--muted);font-size:.9rem;margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}
 dialog{border:1px solid var(--line-strong);border-radius:.8rem;padding:1.1rem 1.2rem;width:min(26rem,calc(100vw - 2rem));color:var(--ink);background:#fff}
 dialog::backdrop{background:rgba(20,20,20,.5)}
@@ -232,80 +235,13 @@ body[data-view=result] .qtools{display:none}
  body.print-key .keysheet{display:block!important}
  a{color:inherit;text-decoration:none}
 }
-</style>
-</head>
-<body data-view="cover">
-<div class="bar only-paper only-sitting" role="region" aria-label="Paper controls">
- <span class="clock" id="clock" aria-live="off">2:00:00</span>
- <span id="count">0 of ${qs.length} answered</span>
- <span class="grow"></span>
- <button type="button" id="togglePalette" aria-expanded="false" aria-controls="palette">Questions</button>
- <button type="button" class="primary" id="finish">Finish</button>
-</div>
-<nav class="palette only-paper only-sitting" id="palette" aria-label="Jump to a question" hidden></nav>
-<main class="wrap">
-<header>
- <p class="tag" style="display:inline-block">AI-written mock paper</p>
- <h1>${esc(paper.label)}: General Studies Paper I</h1>
- <p class="only-cover">${qs.length} questions, 2 hours, 200 marks. 2 marks for a right answer, one third of that (0.66) taken off for a wrong one, nothing for a blank.</p>
-</header>
+`
 
-<section class="only-cover">
- <div class="notice"><strong>This is not a UPSC paper and it does not predict UPSC's questions.</strong> Nobody can: in ${pattern.years.length} years UPSC repeated one question out of ${Number(pattern.madeFrom.match(/(\d+) questions/)?.[1] ?? 1100).toLocaleString('en-IN')}. It is built to match what can be measured in the real papers, and to cover the concepts UPSC returns to.${early ? ` <strong>Early edition:</strong> this paper is for an exam more than a year away. Its questions on new developments rest only on what was already scheduled in December 2026 and will be replaced with that year's news before the exam.` : ''}</div>
-
- <div class="how">
- <h2>How it was built</h2>
- <ul class="plain">
-  <li>${esc(paper.reading)}</li>
-  <li>About three questions in four sit on a concept UPSC has asked before and ask a fact it has <em>not</em> asked yet. The rest are new ground, mostly the background of things in the news, as in every real paper.</li>
-  <li>Each question was written by one AI, answered blind and fact-checked by another, and kept only when the two agreed. Facts that can change were checked on the web on ${esc(paper.factsCheckedOn)}. It is still AI-written: if a fact looks wrong, check it and tell your mentor.</li>
- </ul>
- <h2>What the real papers show (${esc(m.span)})</h2>
- <table class="facts">
-  <tr><th>Forecasting a paper from the papers before it</th><th>Right, out of 100</th></tr>
-  <tr><td>The subject of each question</td><td>${m.subject}</td></tr>
-  <tr><td>The topic</td><td>${m.topic}</td></tr>
-  <tr><td>A concept asked before, same fact asked again</td><td>${esc(m.sameFact)}</td></tr>
-  <tr><td>A concept asked before, a new fact about it</td><td>${esc(m.newFact)}</td></tr>
-  <tr><td>Nothing like it in any earlier paper</td><td>${esc(m.fresh)}</td></tr>
- </table>
- <p>So learn the concept, not the question. After you finish, every explanation ends with <strong>Also learn</strong>: more facts on the same concept that UPSC has not asked yet. That line matters more than your score.</p>
- </div>
-
- <div class="btns">
-  <button type="button" class="primary" id="start">Start the 2-hour clock</button>
-  <button type="button" id="startUntimed">Sit it without a clock</button>
-  <button type="button" id="resume" hidden>Continue where you stopped</button>
-  <button type="button" id="printPaper">Print the question paper</button>
-  <button type="button" id="study">Read it with answers</button>
- </div>
- <p class="no-print" style="color:var(--muted);font-size:.95rem">Your answers are kept in this browser on this device only. They are not part of the Prelims PYQ app's progress.</p>
-</section>
-
-<section class="only-result" id="result" tabindex="-1" aria-label="Result"></section>
-<section class="only-result keysheet"><h2>Answer key</h2><div class="keytable">${keyTable}</div></section>
-<div class="only-result filters no-print" role="group" aria-label="Show questions">
- <button type="button" data-f="all" aria-pressed="true">All</button>
- <button type="button" data-f="wrong" aria-pressed="false">Wrong</button>
- <button type="button" data-f="blank" aria-pressed="false">Left blank</button>
- <button type="button" data-f="marked" aria-pressed="false">Marked for review</button>
-</div>
-
-<div id="questions">
-${qs.map(questionHtml).join('\n')}
-</div>
-
-<p class="foot">${esc(paper.label)}, GS Paper I. AI-written mock, not a UPSC paper. Pattern measured from ${esc(pattern.madeFrom)}. Facts checked ${esc(paper.factsCheckedOn)}.</p>
-</main>
-<dialog id="ask" aria-labelledby="askText">
- <p id="askText"></p>
- <div class="btns"><button type="button" class="primary" id="askYes">Yes</button><button type="button" id="askNo">Go back</button></div>
-</dialog>
-<script>
-(function () {
-  var PAPER = ${JSON.stringify(meta)};
-  var SUBJECT = ${JSON.stringify(SUBJECT)};
-  var FORMAT = ${JSON.stringify(FORMAT)};
+// the page's script: the same text in both copies (inline in the single file, paper.js on the site)
+const SCRIPT = `(function () {
+  // the paper's own facts come in a data block (never run as code), so this script is the same file for every paper
+  var DATA = JSON.parse(document.getElementById('paper-data').textContent);
+  var PAPER = DATA.paper, SUBJECT = DATA.subject, FORMAT = DATA.format;
   var STORE = 'mock-paper-' + PAPER.id + '-v1';
   var LIMIT = PAPER.minutes * 60 * 1000;
   var $ = function (s, r) { return (r || document).querySelector(s) };
@@ -458,8 +394,8 @@ ${qs.map(questionHtml).join('\n')}
     var head = '<tr><th></th><th>Questions</th><th>Right</th><th>Wrong</th><th>Blank</th><th>Marks</th></tr>';
     var used = state.untimed || !state.startedAt ? '' : ' Time used: ' + fmt(Math.min(LIMIT, state.finishedAt - state.startedAt)) + '.';
     $('#result').innerHTML = state.study
-      ? '<div class="result"><h2 style="margin-top:0">Reading with answers</h2><p>Nothing is scored. To sit the paper, start again.</p><div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>'
-      : '<div class="result"><h2 style="margin-top:0">Your result</h2>' +
+      ? '<div class="result"><h2 class="flush">Reading with answers</h2><p>Nothing is scored. To sit the paper, start again.</p><div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>'
+      : '<div class="result"><h2 class="flush">Your result</h2>' +
         '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * 2 + '</small></p>' +
         '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * 2 / 3).toFixed(2) + ' marks.</p>' +
         '<p>For scale: the General-category qualifying score in the real paper was between 75 and 98 out of 200 in every year from 2018 to 2025. A mock score is not a forecast of your real score.</p>' +
@@ -525,8 +461,99 @@ ${qs.map(questionHtml).join('\n')}
   if (state.finishedAt) { paint(); show() }
   else if (state.startedAt && !state.untimed && left() <= 0) { paint(); finish(state.startedAt + LIMIT) }
   else cover();
-})();
-</script>
+})();`
+
+const isEarly = (paper) => paper.examYear > pattern.years.at(-1) + 1
+
+/** `site`: the app's copy, whose script, styles and fonts are files beside it (see the top of this file) */
+function page(paper, site) {
+  const m = measured()
+  const qs = paper.questions
+  const early = isEarly(paper)
+  const keyTable = qs.map((q) => `<span class="k"><b>${q.number}</b> ${q.answer}</span>`).join('')
+  const meta = { id: paper.mock, label: paper.label, n: qs.length, minutes: 120 }
+  // a data block, not a script: "<" is written as \u003c so no text in it can close the tag
+  const data = JSON.stringify({ paper: meta, subject: SUBJECT, format: FORMAT }).replace(/</g, '\\u003c')
+  const head = site ? '<link rel="stylesheet" href="paper.css">' : `<style>\n${css(inlineFont)}</style>`
+  const tail = `<script type="application/json" id="paper-data">${data}</script>\n` + (site ? '<script src="paper.js"></script>' : `<script>\n${SCRIPT}\n</script>`)
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${esc(paper.label)}: GS Paper I (AI-written mock)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b6b4a'/%3E%3Cpath d='M9 16.5l5 5 9-11' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+${head}
+</head>
+<body data-view="cover">
+<div class="bar only-paper only-sitting" role="region" aria-label="Paper controls">
+ <span class="clock" id="clock" aria-live="off">2:00:00</span>
+ <span id="count">0 of ${qs.length} answered</span>
+ <span class="grow"></span>
+ <button type="button" id="togglePalette" aria-expanded="false" aria-controls="palette">Questions</button>
+ <button type="button" class="primary" id="finish">Finish</button>
+</div>
+<nav class="palette only-paper only-sitting" id="palette" aria-label="Jump to a question" hidden></nav>
+<main class="wrap">
+<header>
+${site ? ' <p class="home no-print"><a href="../index.html#/mock">&larr; Back to Prelims PYQ</a></p>\n' : ''} <p class="tag badge">AI-written mock paper</p>
+ <h1>${esc(paper.label)}: General Studies Paper I</h1>
+ <p class="only-cover">${qs.length} questions, 2 hours, 200 marks. 2 marks for a right answer, one third of that (0.66) taken off for a wrong one, nothing for a blank.</p>
+</header>
+
+<section class="only-cover">
+ <div class="notice"><strong>This is not a UPSC paper and it does not predict UPSC's questions.</strong> Nobody can: in ${pattern.years.length} years UPSC repeated one question out of ${Number(pattern.madeFrom.match(/(\d+) questions/)?.[1] ?? 1100).toLocaleString('en-IN')}. It is built to match what can be measured in the real papers, and to cover the concepts UPSC returns to.${early ? ` <strong>Early edition:</strong> this paper is for an exam more than a year away. Its questions on new developments rest only on what was already scheduled in December 2026 and will be replaced with that year's news before the exam.` : ''}</div>
+
+ <div class="how">
+ <h2>How it was built</h2>
+ <ul class="plain">
+  <li>${esc(paper.reading)}</li>
+  <li>About three questions in four sit on a concept UPSC has asked before and ask a fact it has <em>not</em> asked yet. The rest are new ground, mostly the background of things in the news, as in every real paper.</li>
+  <li>Each question was written by one AI, answered blind and fact-checked by another, and kept only when the two agreed. Facts that can change were checked on the web on ${esc(paper.factsCheckedOn)}. It is still AI-written: if a fact looks wrong, check it and tell your mentor.</li>
+ </ul>
+ <h2>What the real papers show (${esc(m.span)})</h2>
+ <table class="facts">
+  <tr><th>Forecasting a paper from the papers before it</th><th>Right, out of 100</th></tr>
+  <tr><td>The subject of each question</td><td>${m.subject}</td></tr>
+  <tr><td>The topic</td><td>${m.topic}</td></tr>
+  <tr><td>A concept asked before, same fact asked again</td><td>${esc(m.sameFact)}</td></tr>
+  <tr><td>A concept asked before, a new fact about it</td><td>${esc(m.newFact)}</td></tr>
+  <tr><td>Nothing like it in any earlier paper</td><td>${esc(m.fresh)}</td></tr>
+ </table>
+ <p>So learn the concept, not the question. After you finish, every explanation ends with <strong>Also learn</strong>: more facts on the same concept that UPSC has not asked yet. That line matters more than your score.</p>
+ </div>
+
+ <div class="btns">
+  <button type="button" class="primary" id="start">Start the 2-hour clock</button>
+  <button type="button" id="startUntimed">Sit it without a clock</button>
+  <button type="button" id="resume" hidden>Continue where you stopped</button>
+  <button type="button" id="printPaper">Print the question paper</button>
+  <button type="button" id="study">Read it with answers</button>
+ </div>
+ <p class="no-print note">Your answers are kept in this browser on this device only. They are not part of the Prelims PYQ app's progress.</p>
+</section>
+
+<section class="only-result" id="result" tabindex="-1" aria-label="Result"></section>
+<section class="only-result keysheet"><h2>Answer key</h2><div class="keytable">${keyTable}</div></section>
+<div class="only-result filters no-print" role="group" aria-label="Show questions">
+ <button type="button" data-f="all" aria-pressed="true">All</button>
+ <button type="button" data-f="wrong" aria-pressed="false">Wrong</button>
+ <button type="button" data-f="blank" aria-pressed="false">Left blank</button>
+ <button type="button" data-f="marked" aria-pressed="false">Marked for review</button>
+</div>
+
+<div id="questions">
+${qs.map(questionHtml).join('\n')}
+</div>
+
+<p class="foot">${esc(paper.label)}, GS Paper I. AI-written mock, not a UPSC paper. Pattern measured from ${esc(pattern.madeFrom)}. Facts checked ${esc(paper.factsCheckedOn)}.</p>
+</main>
+<dialog id="ask" aria-labelledby="askText">
+ <p id="askText"></p>
+ <div class="btns"><button type="button" class="primary" id="askYes">Yes</button><button type="button" id="askNo">Go back</button></div>
+</dialog>
+${tail}
 </body>
 </html>
 `
@@ -539,10 +566,28 @@ if (!files.length) {
   process.exit(1)
 }
 mkdirSync(OUT, { recursive: true })
-for (const f of files) {
-  const paper = read(join(IN, f))
+const papers = files.map((f) => read(join(IN, f)))
+for (const paper of papers) {
   const name = `${paper.label} - GS Paper 1.html`
-  writeFileSync(join(OUT, name), page(paper), 'utf8')
-  console.log(`${name}: ${paper.questions.length} questions, ${Math.round(Buffer.byteLength(page(paper)) / 1024)} KB`)
+  const html = page(paper, false)
+  writeFileSync(join(OUT, name), html, 'utf8')
+  console.log(`${name}: ${paper.questions.length} questions, ${Math.round(Buffer.byteLength(html) / 1024)} KB`)
 }
 console.log('written to', OUT)
+
+if (SITE_OUT) {
+  mkdirSync(join(SITE_OUT, 'fonts'), { recursive: true })
+  for (const paper of papers) writeFileSync(join(SITE_OUT, `${paper.mock}.html`), page(paper, true), 'utf8')
+  writeFileSync(join(SITE_OUT, 'paper.css'), css(fileFont), 'utf8')
+  writeFileSync(join(SITE_OUT, 'paper.js'), SCRIPT + '\n', 'utf8')
+  for (const f of FONTS) copyFileSync(join(ROOT, 'src', 'fonts', f), join(SITE_OUT, 'fonts', f))
+  console.log(`the app's copy: ${papers.map((p) => p.mock + '.html').join(', ')}, paper.js, paper.css, fonts -> ${SITE_OUT}`)
+  if (LIST_OUT && !only) {
+    const list = papers
+      .map((p) => ({ id: p.mock, year: p.examYear, label: p.label, questions: p.questions.length, early: isEarly(p), factsCheckedOn: p.factsCheckedOn }))
+      .sort((a, b) => a.year - b.year)
+    mkdirSync(dirname(LIST_OUT), { recursive: true })
+    writeFileSync(LIST_OUT, JSON.stringify(list, null, 2) + '\n', 'utf8')
+    console.log('the app lists them from', LIST_OUT, '- run npm run build next')
+  }
+}

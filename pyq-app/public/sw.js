@@ -1,6 +1,6 @@
 // Service worker for the hosted app (it never runs for the double-clicked file: browsers only allow it on https).
 // It keeps the app and the question banks on the device, so the app opens at once, with a weak connection or
-// none, and keeps any scanned page or figure that has been opened once.
+// none, and keeps any scanned page, figure or mock paper that has been opened once.
 //
 // One build = one cache. The build stamps VERSION (a hash of every file of the app and its question banks)
 // and PRECACHE (the list of those files). Installing downloads the whole list into the cache named after
@@ -16,8 +16,8 @@ const PRECACHE = self.__PRECACHE__ || []
 const APP_PREFIX = 'pyq-app-'
 const SCANS_PREFIX = 'pyq-scans-'
 const APP = APP_PREFIX + VERSION
-// Scanned pages and figures are kept as they are opened. They outlive app versions: SCANS_VERSION is a hash of
-// the scans alone, so this cache is only replaced when a scan has actually been changed.
+// Scanned pages, figures and the mock papers are kept as they are opened. They outlive app versions:
+// SCANS_VERSION is a hash of those files alone, so this cache is only replaced when one has actually changed.
 const SCANS = SCANS_PREFIX + SCANS_VERSION
 // The page is kept under the address it is opened at (the folder itself, not index.html: some hosts redirect one
 // to the other, and a browser will not open a page from an answer that was a redirect).
@@ -127,11 +127,17 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return
   const path = request.url.slice(SCOPE.length).replace(/[?#].*$/, '')
   if (request.mode === 'navigate') {
+    // a mock paper (mock-papers/, a page of its own) is kept as it is opened, like a scan: its script, styles
+    // and fonts come through the branch below, so a paper opened once opens again with no connection
+    if (path.startsWith('mock-papers/')) {
+      event.respondWith(scan(request))
+      return
+    }
     if (path !== '' && path !== 'index.html') return
     event.respondWith(fromBuild(event, true))
     // the app is being opened afresh from this build, so nothing needs the previous build's files any more
     tidy(event)
-  } else if (/^(pages|figures)\//.test(path)) {
+  } else if (/^(pages|figures|mock-papers)\//.test(path)) {
     event.respondWith(scan(request))
   } else if (/^(assets|data|icons)\//.test(path) || path === 'manifest.webmanifest') {
     event.respondWith(fromBuild(event, false))

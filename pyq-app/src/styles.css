@@ -2881,8 +2881,12 @@ td.pos {
 .nudge-card p {
   margin: 4px 0 0;
 }
-.timed-tests h2 {
+.timed-tests h2,
+.coming-papers h2 {
   margin-bottom: 4px;
+}
+.coming-papers {
+  margin-top: 12px;
 }
 .test-grid {
   display: grid;

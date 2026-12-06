@@ -1,23 +1,57 @@
-// Checks the built mock papers the way a student uses them: opened by double-click (file://), on a small
-// phone and a laptop. Sits a few questions, reloads, finishes, checks the score, the filters and print views.
+// Checks the built mock papers the way a student uses them, on a small phone and a laptop. Sits a few
+// questions, reloads, finishes, checks the score, the filters and print views.
 //
-//   node scripts/mock-check.mjs                 every paper in "Mock papers/"
-//   node scripts/mock-check.mjs <folder>        papers in another folder
+//   node scripts/mock-check.mjs                 every paper in "Mock papers/", opened by double-click (file://)
+//   node scripts/mock-check.mjs <folder>        papers in another folder, the same way
+//   node scripts/mock-check.mjs --site          the app's copies in dist/mock-papers/ (run npm run build first),
+//                                               served over http with the headers in vercel.json, as the hosted
+//                                               site sends them; also follows each paper's link back to the app
 //
 // Screenshots go to pipeline/work/tmp/mock-check/ (ignored by git).
 import { chromium } from 'playwright-core'
 import fs from 'node:fs'
+import http from 'node:http'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 const root = process.cwd()
-const dir = path.resolve(process.argv[2] || path.join(root, 'Mock papers'))
+const site = process.argv.includes('--site')
+const dist = path.join(root, 'dist')
+const dir = site ? path.join(dist, 'mock-papers') : path.resolve(process.argv[2] || path.join(root, 'Mock papers'))
 const shots = path.join(root, 'pipeline', 'work', 'tmp', 'mock-check')
 fs.mkdirSync(shots, { recursive: true })
 const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.html')) : []
 if (!files.length) {
-  console.error('no papers in', dir, '- run node scripts/mock-build.mjs first')
+  console.error('no papers in', dir, site ? '- run node scripts/mock-build.mjs, then npm run build' : '- run node scripts/mock-build.mjs first')
   process.exit(1)
+}
+
+// --site: a static server for dist/ that sends vercel.json's headers (each matching rule, later ones winning)
+let server = null
+let base = ''
+if (site) {
+  const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'))
+  const rules = vercel.headers.map((r) => ({
+    re: new RegExp('^' + r.source.split('(.*)').map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('(.*)') + '$'),
+    headers: r.headers,
+  }))
+  const headersFor = (rel) => Object.fromEntries(rules.filter((r) => r.re.test(rel)).flatMap((r) => r.headers.map((h) => [h.key, h.value])))
+  const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' }
+  server = http.createServer((req, res) => {
+    let rel = decodeURIComponent(new URL(req.url, 'http://x').pathname)
+    if (rel.endsWith('/')) rel += 'index.html'
+    const file = path.join(dist, rel)
+    if (!file.startsWith(dist) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) return res.writeHead(404).end('not found')
+    res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] ?? 'application/octet-stream', ...headersFor(rel) })
+    fs.createReadStream(file).pipe(res)
+  })
+  await new Promise((r) => server.listen(0, '127.0.0.1', r))
+  base = `http://127.0.0.1:${server.address().port}/`
+  const csp = headersFor('/mock-papers/mock-2027.html')['Content-Security-Policy'] ?? ''
+  if (!/default-src 'self'/.test(csp) || /unsafe-inline/.test(csp)) {
+    console.error('vercel.json does not send the strict policy this check expects for /mock-papers/:', csp)
+    process.exit(1)
+  }
 }
 
 const browser = await chromium.launch({ channel: 'chrome', headless: true })
@@ -28,8 +62,8 @@ const expect = (ok, msg) => {
 }
 
 for (const file of files) {
-  const url = pathToFileURL(path.join(dir, file)).href
-  const tag = file.match(/\d{4}/)?.[0] ?? 'paper'
+  const url = site ? base + 'mock-papers/' + file : pathToFileURL(path.join(dir, file)).href
+  const tag = (site ? 'site-' : '') + (file.match(/\d{4}/)?.[0] ?? 'paper')
   console.log('•', file)
 
   for (const [name, viewport] of [['phone', { width: 320, height: 640 }], ['laptop', { width: 1280, height: 800 }]]) {
@@ -41,7 +75,12 @@ for (const file of files) {
     page.on('dialog', (d) => d.accept())
     // some viewers (a phone's file viewer, a page shown inside another) show no confirm box and answer "no":
     // the paper must work there, so the check runs that way
-    await page.addInitScript(() => { window.confirm = () => false })
+    await page.addInitScript(() => {
+      window.confirm = () => false
+      // anything the Content-Security-Policy refuses (an inline script, style or font it would not allow)
+      window.__csp = []
+      document.addEventListener('securitypolicyviolation', (e) => window.__csp.push(`${e.violatedDirective}: ${e.blockedURI || 'inline'}`))
+    })
     await page.goto(url)
     const total = await page.locator('.q').count()
     const fits = () => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)
@@ -136,11 +175,44 @@ for (const file of files) {
     // it keeps out of the app's own progress
     const keysUsed = await page.evaluate(() => Object.keys(localStorage))
     expect(keysUsed.every((k) => k.startsWith('mock-paper-')), `${name}: it writes only its own key (${keysUsed.join(', ')})`)
+    const refused = await page.evaluate(() => window.__csp)
+    expect(refused.length === 0, refused.length ? `${name}: the Content-Security-Policy refused: ` + refused.slice(0, 4).join(' | ') : `${name}: nothing refused by the page's security policy`)
     expect(errors.length === 0, errors.length ? `${name}: errors: ` + errors.slice(0, 3).join(' | ') : `${name}: no errors in the page`)
+
+    const back = page.getByRole('link', { name: /Back to Prelims PYQ/ })
+    if (!site && !fs.existsSync(path.join(dir, '..', 'index.html'))) {
+      expect((await back.count()) === 0, `${name}: the single file has no link back to an app it does not sit beside`)
+    } else if (!site) {
+      // the app's copy opened from its folder (dist/mock-papers/): the link goes to the app beside it
+      expect((await back.getAttribute('href')) === '../index.html#/mock', `${name}: the app's copy links back to the app beside it`)
+    } else {
+      // "Start again" clears the sitting: the page must ask in its own dialog and only clear on "Start again"
+      await page.getByRole('button', { name: 'Start again' }).click()
+      expect(await page.locator('#ask').evaluate((d) => d.open), `${name}: "Start again" asks first`)
+      await page.locator('#askYes').click()
+      expect(await page.getByRole('button', { name: 'Start the 2-hour clock' }).isVisible(), `${name}: and then shows the cover again`)
+      expect(await back.isVisible(), `${name}: the cover links back to the app`)
+      await back.click()
+      await page.waitForLoadState('domcontentloaded')
+      await page.getByRole('heading', { name: 'Mock papers for the coming exams' }).waitFor({ timeout: 20000 }).catch(() => {})
+      expect(/#\/mock$/.test(page.url()) && (await page.getByRole('heading', { name: 'Mock papers for the coming exams' }).isVisible()), `${name}: the link opens the app's Mocks screen, which lists the papers (${page.url().replace(base, '/')})`)
+      const links = await page.locator('.coming-papers a').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
+      expect(links.length === files.length && files.every((f) => links.includes('./mock-papers/' + f)), `${name}: the app links every paper that was built (${links.join(', ')})`)
+      const app = await page.evaluate(() => window.__csp)
+      expect(app.length === 0, `${name}: the app itself ran with nothing refused` + (app.length ? ': ' + app.slice(0, 3).join(' | ') : ''))
+      if (file === files[0]) {
+        await page.locator('.coming-papers').scrollIntoViewIfNeeded()
+        await page.screenshot({ path: path.join(shots, `site-${name}-app-list.png`) })
+      }
+      await page.locator(`.coming-papers a[href="./mock-papers/${file}"]`).click()
+      await page.waitForLoadState('domcontentloaded')
+      expect(page.url() === url && (await page.locator('h1').isVisible()), `${name}: and the app's link opens this paper again`)
+    }
     await ctx.close()
   }
 }
 
 await browser.close()
+server?.close()
 console.log(failed ? `\n${failed} check(s) failed` : '\nall checks passed', '- screenshots in', path.relative(root, shots))
 process.exit(failed ? 1 : 0)
