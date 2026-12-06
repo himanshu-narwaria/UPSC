@@ -120,26 +120,15 @@ details.fold[open] > summary .fold-hint {
   display: none;
 }
 
-/* ---------- From the options: years locked until their mock ---------- */
-.lock-note {
-  padding: 16px 18px;
-  margin-bottom: 14px;
+/* ---------- From the options: years whose paper is kept for a mock ---------- */
+.kept-note {
+  padding: 12px 16px;
+  margin: 0 0 14px;
   border-left: 4px solid var(--warn);
   background: var(--warn-soft);
-}
-.lock-note h2 {
-  margin: 0 0 6px;
-  font-size: 1.1rem;
-}
-.lock-note p {
-  margin: 0 0 10px;
   font-size: 0.95rem;
 }
-.year-card.is-locked {
-  box-shadow: none;
-  background: var(--soft);
-}
-.lock-chip {
+.kept-chip {
   flex: none;
   align-self: flex-start;
   padding: 2px 10px;
@@ -147,10 +136,6 @@ details.fold[open] > summary .fold-hint {
   background: var(--warn-soft);
   color: var(--warn);
   font: 600 0.74rem/1.6 var(--head);
-}
-.lock-line {
-  margin: 0;
-  color: var(--ink-2);
 }
 .options-share {
   grid-column: 1 / -1;

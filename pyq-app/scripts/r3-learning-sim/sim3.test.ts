@@ -1,7 +1,7 @@
 /**
  * 180-day simulation of the whole daily system, run on the app's own code: buildMission, nextMock,
  * revisionOutlook, catchUpPlan, daysSincePractised, buildSection (CSAT block, GS mixed), restedConcept,
- * dueQuestions, applyAnswer, applyOptAnswer, optShareToday, lockedOptYears.
+ * dueQuestions, applyAnswer, applyOptAnswer, optShareToday, keptOptYears.
  *
  * Adapted from the third review's pipeline/work/tmp/analysis-3/learning/sim3.test.ts. The personas,
  * attendance, recall model and minutes per question are the reviewer's, unchanged. What changed is only
@@ -27,7 +27,7 @@ import { isScorable } from '../../src/lib/scoring'
 import { catchUpPlan, coverage, daysSincePractised, examPace, FINAL_WEEKS_DAYS, nextMock, plannedMock, revisionOutlook } from '../../src/lib/plan'
 import { buildSection, type SectionKind } from '../../src/lib/sections'
 import { applyOptAnswer, dueOptIds, emptyOptProgress, summarizeOpt, type OptProgress } from '../../src/lib/optionStore'
-import { lockedOptYears, optShareToday } from '../../src/lib/optionPlan'
+import { keptOptYears, optShareToday } from '../../src/lib/optionPlan'
 import { freshScore } from '../../src/lib/seen'
 
 const OUT = process.env.SIM_OUT ?? 'pipeline/work/tmp/r3-learning/after'
@@ -37,7 +37,8 @@ const optQs: { id: string; year: number; sourceQid: string; answer: Choice }[] =
   ...JSON.parse(readFileSync('data/option-questions/2026-gs.json', 'utf8')).questions,
   ...JSON.parse(readFileSync('data/option-questions/2025-gs.json', 'utf8')).questions,
 ]
-// the order the options page offers: newest paper first, then by source question (locked years are not offered)
+// the order the options page offers: newest paper first, then by source question (the simulated student leaves
+// the years kept for a mock until that mock is sat, as the page advises)
 const optOrder = [...optQs].sort((a, b) => b.year - a.year || a.sourceQid.localeCompare(b.sourceQid) || a.id.localeCompare(b.id))
 const out: string[] = []
 
@@ -283,7 +284,7 @@ function run(p: P) {
       }
     }
     if (p.optNew) {
-      const locked = lockedOptYears(bank, prog)
+      const locked = keptOptYears(bank, prog)
       const done = summarizeOpt(opt)
       const offer = optOrder.filter((q) => !locked.has(q.year) && !done.has(q.id)).slice(0, p.optNew)
       for (const oq of offer) {

@@ -1,5 +1,5 @@
 // Browser checks for the third review's "learning" fixes (the daily plan), on a phone-size screen:
-// From the options locked until its mock, option answers counted as seen in the mock, mocks held for
+// From the options open for every year (papers kept for a mock marked), option answers counted as seen in the mock, mocks held for
 // revision and the catch-up after one, the honest revision outlook, CSAT and the options queue on Today
 // and Revise, Today's one next action, and the final weeks.
 // Usage: node scripts/r3-learning-check.mjs        (run `npm run build` first)
@@ -101,52 +101,58 @@ const startBottom = (page) =>
   })
 
 {
-  console.log('• From the options: a new student finds it locked, and is told what opens it')
+  // Every year can be practised (until 6 December 2026 a year was locked until its GS mock was sat). A year whose
+  // paper is kept for a mock is marked, and the UPSC question behind each answer stays hidden until that mock.
+  console.log('• From the options: a new student can practise every year; years kept for a mock are marked')
   const s = await fresh()
   const { page } = s
   await open(page, '/options', '.options-hero')
-  const note = await text(page.locator('.lock-note'))
-  expect(/kept back for your mocks/.test(note) && /A year opens as soon as you have sat that year's GS paper as a mock/.test(note), `the page explains the lock: "${note.slice(0, 150)}…"`)
-  expect((await page.locator('.year-card.is-locked').count()) === optYears.length, `all ${optYears.length} years are locked (${optYears.join(', ')})`)
-  expect((await page.getByRole('button', { name: /^Practise/ }).count()) === 0, 'no year offers its questions')
-  expect(/2025 GS Paper 1/.test(await text(page.locator('.year-card').first())), 'the year the plan opens first (2025) is listed first')
-  await page.screenshot({ path: path.join(OUT, 'options-locked.png'), fullPage: true })
-  // a saved set or a typed address cannot get round it
-  const locked = options.filter((q) => q.year === 2026).slice(0, 3).map((q) => q.id)
-  await page.evaluate((ids) => localStorage.setItem('pyq-options-session', JSON.stringify({ title: 'Sneak', ids, index: 0, answered: {}, back: '/options' })), locked)
+  const note = await text(page.locator('.kept-note'))
+  expect(/kept for your mocks/.test(note) && /stays\s+hidden until you have sat that paper as a mock/.test(note), `the page says which papers are kept and what that means: "${note.slice(0, 150)}…"`)
+  expect((await page.getByRole('button', { name: /^Practise \(\d+ new\)/ }).count()) === optYears.length, `all ${optYears.length} years offer their questions (${optYears.join(', ')})`)
+  expect((await page.locator('.kept-chip').count()) >= 1 && (await page.locator('.year-card.is-locked, .lock-chip').count()) === 0, 'years kept for a mock are marked, none locked')
+  expect(/2026 GS Paper 1/.test(await text(page.locator('.year-card').first())), 'the newest paper (2026) is listed first')
+  await page.screenshot({ path: path.join(OUT, 'options-open.png'), fullPage: true })
+  // a saved set of a kept year opens
+  const kept = options.filter((q) => q.year === 2026).slice(0, 3).map((q) => q.id)
+  await page.evaluate((ids) => localStorage.setItem('pyq-options-session', JSON.stringify({ title: 'Kept year', ids, index: 0, answered: {}, back: '/options' })), kept)
   await page.goto(URL_ + '#/options/practice')
   await page.reload()
   await page.waitForSelector('.empty, .options-card')
-  expect((await page.locator('.options-card').count()) === 0 && /No set is open/.test(await text(page.locator('.empty'))), 'a saved set of locked questions does not open')
+  expect((await page.locator('.options-card').count()) === 1, 'a saved set of a kept year opens')
+  await page.locator('.options-card .option').first().click()
+  await page.locator('.conf-fair').click()
+  await page.waitForSelector('.answer-panel .verdict')
+  expect((await page.locator('.source-q').count()) === 0 && /stays hidden until you have sat the 2026 GS paper as a mock/.test(await text(page.locator('.source-hidden'))), 'in a kept year the UPSC question behind it stays hidden')
   await page.goto(URL_ + '#/options')
-  await page.waitForSelector('.lock-note')
-  await page.getByRole('link', { name: 'Go to the 2025 GS mock' }).click()
+  await page.waitForSelector('.kept-note')
+  await page.locator('.kept-note').getByRole('link', { name: 'GS mocks' }).click()
   await page.waitForSelector('.mock-card')
-  expect(/#\/mock\?paper=gs/.test(page.url()), 'the link goes to the GS mocks')
-  // Today says what to expect
+  expect(/#\/mock\?paper=gs/.test(page.url()), 'the note links to the GS mocks')
+  // Today no longer speaks of a lock
   await page.goto(URL_ + '#/')
   await page.waitForSelector('.mission')
-  expect(/A year opens once you have sat that paper as a mock/.test(await text(page.locator('.options-entry'))), 'Today says a year opens after its mock')
+  expect(/for every year made so far/.test(await text(page.locator('.options-entry'))), 'Today says every year made so far is there')
   await done(s)
 }
 
 {
-  console.log('• sitting the 2025 mock opens 2025, and only 2025; keeping no papers back opens everything')
+  console.log('• sitting the 2025 mock shows its UPSC questions; keeping no papers back marks nothing')
   const s = await fresh()
   const { page } = s
   await open(page, '/options', '.options-hero', { mocks: [sat('2025-gs', 1)] })
-  const first = page.locator('.year-card').first()
-  expect(/2025 GS Paper 1/.test(await text(first)) && !(await first.evaluate((el) => el.classList.contains('is-locked'))), '2025 is open and listed first')
-  expect(await page.locator('.year-card.is-locked').filter({ hasText: '2026 GS Paper 1' }).isVisible(), '2026 stays locked')
-  expect(/2026 is locked for now/.test(await text(page.locator('.lock-note h2'))), 'the note now speaks of 2026 only')
-  await first.getByRole('button', { name: /^Practise \(\d+ new\)/ }).click()
+  const y2025 = page.locator('.year-card').filter({ hasText: '2025 GS Paper 1' })
+  expect((await y2025.locator('.kept-chip').count()) === 0, '2025 is no longer marked as kept')
+  expect((await page.locator('.year-card').filter({ hasText: '2026 GS Paper 1' }).locator('.kept-chip').count()) === 1, '2026 is still marked')
+  expect(!/2025/.test(await text(page.locator('.kept-note'))), 'the note no longer names 2025')
+  await y2025.getByRole('button', { name: /^Practise \(\d+ new\)/ }).click()
   await page.waitForSelector('.options-card .option')
   await page.locator('.options-card .option').first().click()
   await page.locator('.conf-fair').click()
   await page.waitForSelector('.answer-panel .verdict')
-  expect((await page.locator('.source-q').count()) === 1 && (await page.locator('.source-hidden').count()) === 0, 'in an open year the source UPSC question is shown')
+  expect((await page.locator('.source-q').count()) === 1 && (await page.locator('.source-hidden').count()) === 0, 'once its mock is sat the source UPSC question is shown')
   await open(page, '/options', '.options-hero', { settings: { reserveYears: 0, reserveNewest: false } })
-  expect((await page.locator('.lock-note').count()) === 0 && (await page.locator('.year-card.is-locked').count()) === 0, 'with no papers kept for mocks nothing is locked')
+  expect((await page.locator('.kept-note').count()) === 0 && (await page.locator('.kept-chip').count()) === 0, 'with no papers kept for mocks nothing is marked')
   expect((await page.getByRole('button', { name: /^Practise \(\d+ new\)/ }).count()) === optYears.length, 'and every year offers its questions')
   await done(s)
 }
@@ -165,11 +171,11 @@ const startBottom = (page) =>
   await open(page, '/mock', '.mock-card', {}, opt)
   const card = await text(page.locator('.mock-card').filter({ hasText: '2026' }))
   expect(/30 met already \(all through From the options\)/.test(card), `the 2026 paper's card counts them: "${card.slice(0, 140)}"`)
-  // the locked year still offers what was answered before, with the source question hidden
+  // the kept year shows what was answered, and its revision keeps going with the source question hidden
   await page.goto(URL_ + '#/options')
   await page.waitForSelector('.options-hero')
   const y2026 = page.locator('.year-card').filter({ hasText: '2026 GS Paper 1' })
-  expect(new RegExp(`The ${done2026.length} you answered before stay in your revision here`).test(await text(y2026)), 'the locked 2026 card keeps the questions answered before')
+  expect(new RegExp(`${done2026.length} of \\d+ done`).test(await text(y2026)), 'the kept 2026 card counts the questions answered')
   const dueBtn = await text(page.getByRole('button', { name: /^Due for revision/ }))
   expect(new RegExp(`next 10 of ${done2026.length}`).test(dueBtn), `revision comes ten at a time ("${dueBtn}")`)
   await page.getByRole('button', { name: /^Due for revision/ }).click()
@@ -179,7 +185,7 @@ const startBottom = (page) =>
   await page.locator('.options-card .option').first().click()
   await page.locator('.conf-fair').click()
   await page.waitForSelector('.answer-panel .verdict')
-  expect((await page.locator('.source-q').count()) === 0 && /stays hidden until you have sat the 2026 GS paper as a mock/.test(await text(page.locator('.source-hidden'))), 'the UPSC question and its answer stay hidden while the year is locked')
+  expect((await page.locator('.source-q').count()) === 0 && /stays hidden until you have sat the 2026 GS paper as a mock/.test(await text(page.locator('.source-hidden'))), 'the UPSC question and its answer stay hidden while the paper is kept for a mock')
   // now the 2026 mock is sat: its result says how many questions were not new, and how they were met
   const paper = paperOf('2026-gs')
   const mock = sat('2026-gs', 0, { id: 'm2026', startedAt: Date.now() - 3600000, submittedAt: Date.now() - 60000, answers: Object.fromEntries(paper.filter(scorable).map((q) => [q.id, q.answer])) })
@@ -339,10 +345,10 @@ const startBottom = (page) =>
   await page.goto(URL_ + '#/mock')
   await page.waitForSelector('.mock-plan')
   expect(/The better check now is a GS mixed test, due now/.test(await text(page.locator('.mock-plan'))), 'the Mocks page says the same')
-  // the options questions of the sat years are open, the newest first
+  // every paper has been sat, so no year of the options questions is marked as kept, the newest first
   await page.goto(URL_ + '#/options')
   await page.waitForSelector('.options-hero')
-  expect((await page.locator('.year-card.is-locked').count()) === 0 && /2026 GS Paper 1/.test(await text(page.locator('.year-card').first())), 'From the options is fully open now, newest paper first')
+  expect((await page.locator('.kept-chip').count()) === 0 && /2026 GS Paper 1/.test(await text(page.locator('.year-card').first())), 'no year is marked as kept now, newest paper first')
   await done(s)
 }
 

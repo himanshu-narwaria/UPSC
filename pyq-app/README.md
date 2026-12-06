@@ -198,11 +198,12 @@ For whoever maintains it:
 - **From the options** (Today → From the options): new practice questions made from the options, statements and
   pairs UPSC printed in GS Paper 1. Each is AI-written, answered blind and fact-checked by a second AI
   (web-checked for anything time-sensitive), and labelled "not a UPSC question", with its sources and the UPSC
-  question it came from. A year's questions stay **locked until you have sat that year's GS paper as a mock**
-  (or stopped keeping it back: *Me → Practice → "Keep the newest" → none*). Each one is built from an option
-  of a real question and shows that question with UPSC's answer afterwards, so doing them first gave the 2025
-  and 2026 mocks away. Questions answered before the lock keep their revision, with the UPSC question hidden
-  until the mock is sat. Kept apart from UPSC progress: its answers live in their own store and never touch
+  question it came from. **Every year can be practised.** From 5 to 6 December 2026 a year was locked until
+  its GS paper had been sat as a mock; the owner asked for them all to be open. A year whose GS paper is still
+  kept back for a mock is marked "Kept for a mock", with a note at the top. The UPSC question behind each of
+  its option questions stays hidden until that mock is sat (or the paper is no longer kept: *Me → Practice →
+  "Keep the newest" → none*). The cost is that practising a kept year first gives part of that year's mock away:
+  some option questions reveal the UPSC answer, and the mock counts the questions met here as already seen. Kept apart from UPSC progress: its answers live in their own store and never touch
   UPSC coverage, accuracy, streak or revision; backups include them. The one link is to mocks: an option
   answer counts as having **seen** its source question, and the paper's card on Mocks and the mock's "new to
   you" score say how many were met that way. It has its own notes, "Report an error" flags (exported with the
@@ -232,8 +233,8 @@ visit gets a short "How this works"; and tables drop secondary columns on a phon
   (`src/lib/cutoffs.ts`); CSAT with the 66-mark qualifying score. Each paper shows how much of it you
   have already practised, and the result scores the questions that were new to you separately. The
   newest years (3 unless changed on Me: none, 2, 3, 4 or 5) are kept out of today's set, quick sets,
-  topic practice and timed tests until you sit them as mocks, and their From the options questions stay
-  locked until then. The result also says what to aim for (cut-off + 10), what your score would have
+  topic practice and timed tests until you sit them as mocks; their From the options questions can be
+  practised, but are marked as kept and hide their UPSC questions until then. The result also says what to aim for (cut-off + 10), what your score would have
   been had you left your guesses blank, your pace per question with the slowest ones (time is
   recorded per question), and marks by question format. The mock list keeps a table of every mock
   sat, against its cut-off and on new questions only. After every mock or test, a **fix set** takes you
@@ -496,8 +497,8 @@ The source data lives in `data/`, one file per paper:
     `option_asof.py --scan` lists undated questions that look time-bound, and `option_asof.py <review file>` dates
     the ones a web check confirmed. Do both before each exam season.
   - Leaks: `option_leak.py <year>` and `option_leak.py --report` record which questions give away the answer of
-    the UPSC question they were made from (102 of 570 in December 2026; harmless while a year's option questions
-    stay locked until its mock is sat).
+    the UPSC question they were made from (102 of 570 in December 2026). These mattered less while a year was
+    locked until its mock; with every year open, a student who practises a kept year first meets them.
 - `supabase/schema.sql`: the database for recording progress (tables, access rules, sync functions);
   `supabase/access-test.sql` checks the access rules on the real database and also runs inside the database
   tests under `supabase/tests/`; `supabase/SETUP.md` has the steps.

@@ -25,25 +25,18 @@ export function optYear(optId: string): number | null {
 }
 
 /**
- * Years whose option questions are locked: that year's GS paper is still kept back for a mock. A year opens
- * once the paper has been sat (submitted) as a mock, or when the student stops keeping it back on Me.
+ * Years whose GS paper is still kept back for a mock. Their option questions can be practised (they used to be
+ * locked until the mock; on 6 December 2026 the owner asked for every year to be open), but the card says the
+ * paper is kept for a mock, and the UPSC question behind each one stays hidden until that mock has been sat
+ * (submitted), or until the student stops keeping the paper back on Me.
  */
-export function lockedOptYears(bank: BankIndex, progress: Progress): Set<number> {
+export function keptOptYears(bank: BankIndex, progress: Progress): Set<number> {
   const out = new Set<number>()
   for (const key of reservedPapers(bank, progress)) {
     const m = /^(\d{4})-gs$/.exec(key)
     if (m) out.add(Number(m[1]))
   }
   return out
-}
-
-/**
- * May this option question be shown now? Yes when its year is open. In a locked year, only a question
- * answered before the lock: its source question already counts as seen, and its revision should not stall.
- */
-export function optPlayable(optId: string, locked: Set<number>, answered: { has(id: string): boolean }): boolean {
-  const y = optYear(optId)
-  return y === null || !locked.has(y) || answered.has(optId)
 }
 
 /** UPSC questions met through an option question answered before `before` (epoch ms). */

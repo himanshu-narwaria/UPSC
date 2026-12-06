@@ -10,8 +10,8 @@ import { shortcutBlocked } from '../lib/keys'
 import { asQuestion, itemLabel, sourceLabel, useOptionBank, type OptionQuestion } from '../lib/optionBank'
 import { clearOptSession, saveOptSession, validOptSession, type OptSession } from '../lib/optionSession'
 import { WHY_LABEL } from '../lib/insights'
-import { lockedOptYears, optPlayable } from '../lib/optionPlan'
-import { getOptProgress, loadOptProgress, optActions, summarizeOpt, useOptProgress } from '../lib/optionStore'
+import { keptOptYears } from '../lib/optionPlan'
+import { loadOptProgress, optActions, useOptProgress } from '../lib/optionStore'
 import { useProgress } from '../lib/store'
 import { dayNumber, dayToDate } from '../lib/srs'
 import { CONFIDENCE_LABEL } from '../lib/stats'
@@ -24,8 +24,8 @@ export default function OptionPractice() {
   const loaded = useOptionBank()
   const bank = useBank()
   const main = useProgress()
-  // years whose GS paper is still kept for a mock: their questions are not shown (see optionPlan.ts)
-  const locked = useMemo(() => lockedOptYears(bank, main), [bank, main])
+  // years whose GS paper is still kept for a mock: the UPSC question behind each answer stays hidden (optionPlan.ts)
+  const kept = useMemo(() => keptOptYears(bank, main), [bank, main])
   useEffect(() => {
     void loadOptProgress()
   }, [])
@@ -41,17 +41,14 @@ export default function OptionPractice() {
     )
   }
   if (!loaded) return <p className="boot">Loading the practice questions…</p>
-  return <Runner byId={loaded.byId} locked={locked} />
+  return <Runner byId={loaded.byId} kept={kept} />
 }
 
-function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: Set<number> }) {
+function Runner({ byId, kept }: { byId: Map<string, OptionQuestion>; kept: Set<number> }) {
   const navigate = useNavigate()
   const progress = useOptProgress()
-  // a saved set, or a link, cannot bring in questions of a locked year (only ones answered before the lock)
-  const [session, setSession] = useState<OptSession | null>(() => {
-    const answered = summarizeOpt(getOptProgress())
-    return validOptSession((id) => byId.has(id) && optPlayable(id, locked, answered))
-  })
+  // a saved set opens with whichever of its questions still exist
+  const [session, setSession] = useState<OptSession | null>(() => validOptSession((id) => byId.has(id)))
   const [selected, setSelected] = useState<Choice | null>(null)
   const [peeked, setPeeked] = useState(false)
   const [optionsShown, setOptionsShown] = useState(false)
@@ -304,7 +301,7 @@ function Runner({ byId, locked }: { byId: Map<string, OptionQuestion>; locked: S
             </div>
           )}
 
-          {revealed && <OptionAnswer key={oq.id} oq={oq} choice={shownChoice} sourceHidden={locked.has(oq.year)} />}
+          {revealed && <OptionAnswer key={oq.id} oq={oq} choice={shownChoice} sourceHidden={kept.has(oq.year)} />}
         </article>
       </div>
 

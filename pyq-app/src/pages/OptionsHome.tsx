@@ -3,7 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { Ring, SubjectChip } from '../components/Visuals'
 import { useBank } from '../lib/bank'
 import { useOptionBank, type OptionQuestion } from '../lib/optionBank'
-import { lockedOptYears, OPT_REVISION_A_DAY, optPlayable, optShareToday } from '../lib/optionPlan'
+import { keptOptYears, OPT_REVISION_A_DAY, optShareToday } from '../lib/optionPlan'
 import { saveOptSession, validOptSession } from '../lib/optionSession'
 import { loadOptProgress, summarizeOpt, useOptProgress } from '../lib/optionStore'
 import { pct } from '../lib/stats'
@@ -24,8 +24,8 @@ export default function OptionsHome() {
   }, [])
   const subject = params.get('subject') ?? ''
   const summary = summarizeOpt(progress)
-  // a year stays locked while its GS paper is kept for a mock: these questions would give the paper away
-  const locked = useMemo(() => lockedOptYears(bank, main), [bank, main])
+  // years whose GS paper is still kept for a mock: open to practise, marked, and their UPSC questions stay hidden
+  const kept = useMemo(() => keptOptYears(bank, main), [bank, main])
 
   const ready = loaded && !(loaded instanceof Error) ? loaded : null
   const pool = useMemo(
@@ -48,22 +48,18 @@ export default function OptionsHome() {
   }
   if (!ready) return <p className="boot">Loading the practice questions…</p>
 
-  const playable = (q: OptionQuestion) => optPlayable(q.id, locked, summary)
-  const session = validOptSession((id) => ready.byId.has(id))
-  // a set left open from before a year was locked keeps only what may still be shown
-  const open = session && session.ids.every((id) => optPlayable(id, locked, summary)) ? session : null
+  const open = validOptSession((id) => ready.byId.has(id))
   const openLeft = open && open.index < open.ids.length ? open : null
   const start = (list: OptionQuestion[], title: string) => {
-    const ok = list.filter(playable)
-    if (!ok.length) return
-    saveOptSession({ title, ids: ok.map((q) => q.id), index: 0, answered: {}, back: '/options' + (subject ? `?subject=${subject}` : '') })
+    if (!list.length) return
+    saveOptSession({ title, ids: list.map((q) => q.id), index: 0, answered: {}, back: '/options' + (subject ? `?subject=${subject}` : '') })
     navigate('/options/practice')
   }
   const order = (a: OptionQuestion, b: OptionQuestion) => a.sourceQid.localeCompare(b.sourceQid) || a.id.localeCompare(b.id)
   const done = pool.filter((q) => summary.has(q.id))
   const right = done.filter((q) => summary.get(q.id)!.firstCorrect).length
   const wrong = pool.filter((q) => summary.get(q.id)?.status === 'wrong')
-  const bookmarked = pool.filter((q) => progress.q[q.id]?.bookmarked && playable(q))
+  const bookmarked = pool.filter((q) => progress.q[q.id]?.bookmarked)
   const inPool = new Set(pool.map((q) => q.id))
   // revision: a day's share at a time, so this queue does not crowd out UPSC work
   const share = optShareToday(progress)
@@ -71,13 +67,9 @@ export default function OptionsHome() {
   const nextDue = due.slice(0, OPT_REVISION_A_DAY)
   const subjName = subject ? bank.subjectById.get(subject)?.short : ''
   const pending = ALL_YEARS.filter((y) => !ready.years.includes(y))
-  // open years first (newest first); then locked years in the order the plan has their mocks sat: oldest first
-  const years = [
-    ...ready.years.filter((y) => !locked.has(y)).sort((a, b) => b - a),
-    ...ready.years.filter((y) => locked.has(y)).sort((a, b) => a - b),
-  ]
-  const openYears = ready.years.filter((y) => !locked.has(y))
-  const lockedYears = ready.years.filter((y) => locked.has(y)).sort((a, b) => a - b)
+  // newest paper first
+  const years = [...ready.years].sort((a, b) => b - a)
+  const keptYears = ready.years.filter((y) => kept.has(y)).sort((a, b) => a - b)
   const list = (ys: number[]) => (ys.length > 1 ? ys.slice(0, -1).join(', ') + ' and ' + ys[ys.length - 1] : String(ys[0]))
 
   return (
@@ -126,7 +118,7 @@ export default function OptionsHome() {
               {due.length > nextDue.length ? `Due for revision: next ${nextDue.length} of ${due.length}` : `Due for revision (${due.length})`}
             </button>
           )}
-          {(wrong.length > 0 || openYears.length > 0) && (
+          {(wrong.length > 0 || years.length > 0) && (
             <button className={'btn' + (openLeft || due.length ? ' btn-quiet' : '')} disabled={wrong.length === 0} onClick={() => start(wrong, 'From the options · my mistakes')}>
               My mistakes ({wrong.length})
             </button>
@@ -145,29 +137,15 @@ export default function OptionsHome() {
         )}
       </header>
 
-      {lockedYears.length > 0 && (
-        <section className="card lock-note" aria-label="Why some years are locked">
-          <h2>{openYears.length ? `${list(lockedYears)} ${lockedYears.length > 1 ? 'are' : 'is'} locked for now` : 'Locked until your first mocks'}</h2>
-          <p>
-            These questions are built from the {list(lockedYears)} GS {lockedYears.length > 1 ? 'papers' : 'paper'}, which{' '}
-            {lockedYears.length > 1 ? 'are' : 'is'} kept back for your mocks. Each one tells you about an option of a real question and
-            then shows that question with UPSC's answer, so doing them first would give the mock away.
-          </p>
-          <p>
-            <strong>A year opens as soon as you have sat that year's GS paper as a mock.</strong>{' '}
-            {lockedYears.length > 1 && `Your plan has you sit ${list(lockedYears)} in that order. `}
-            Not planning to sit {lockedYears.length > 1 ? 'them' : 'it'} as {lockedYears.length > 1 ? 'mocks' : 'a mock'}? On Me, under
-            Practice, set "Keep the newest" to none and everything opens (today's set will then use those papers too).
-          </p>
-          <div className="row gap wrap">
-            <Link className="btn" to="/mock?paper=gs">
-              Go to the {lockedYears[0]} GS mock
-            </Link>
-            <Link className="btn btn-quiet" to="/me">
-              Papers kept for mocks (Me)
-            </Link>
-          </div>
-        </section>
+      {keptYears.length > 0 && (
+        <p className="card kept-note">
+          <strong>
+            The {list(keptYears)} GS {keptYears.length > 1 ? 'papers are' : 'paper is'} kept for your mocks.
+          </strong>{' '}
+          You can practise {keptYears.length > 1 ? 'their' : 'its'} questions here now. The real UPSC question behind each one stays
+          hidden until you have sat that paper as a mock, and the mock will count the questions you met here as already seen, so
+          sitting the mock first gives the truer score. <Link to="/mock?paper=gs">GS mocks</Link>
+        </p>
       )}
 
       <div className="chips" role="group" aria-label="Subject">
@@ -187,14 +165,14 @@ export default function OptionsHome() {
       <ul className="topic-list">
         {years.map((y) => {
           const qs = pool.filter((q) => q.year === y).sort(order)
-          const isLocked = locked.has(y)
+          const isKept = kept.has(y)
           const att = qs.filter((q) => summary.has(q.id))
           const ok = att.filter((q) => summary.get(q.id)!.firstCorrect).length
           const fresh = qs.filter((q) => !summary.has(q.id))
           const bySubject = new Map<string, number>()
           for (const q of qs) bySubject.set(q.subject, (bySubject.get(q.subject) ?? 0) + 1)
           return (
-            <li key={y} className={'topic-card card year-card' + (isLocked ? ' is-locked' : '')}>
+            <li key={y} className="topic-card card year-card">
               <div className="topic-top">
                 <div className="topic-title">
                   <strong>
@@ -202,7 +180,7 @@ export default function OptionsHome() {
                   </strong>
                   <span className="muted small">{qs.length} questions from its options and statements</span>
                 </div>
-                {isLocked && <span className="lock-chip">Locked</span>}
+                {isKept && <span className="kept-chip">Kept for a mock</span>}
               </div>
               {!subject && (
                 <div className="row gap wrap">
@@ -216,7 +194,7 @@ export default function OptionsHome() {
                     ))}
                 </div>
               )}
-              {qs.length > 0 && (!isLocked || att.length > 0) && (
+              {qs.length > 0 && (
                 <div className="topic-progress">
                   <span className="meter" aria-hidden>
                     <i className="meter-right" style={{ width: `${(ok / qs.length) * 100}%` }} />
@@ -228,33 +206,16 @@ export default function OptionsHome() {
                   </span>
                 </div>
               )}
-              {isLocked ? (
-                <>
-                  <p className="small lock-line">
-                    Opens when you have sat the <Link to="/mock?paper=gs">{y} GS Paper 1 as a mock</Link>.
-                    {att.length > 0 &&
-                      ` The ${att.length} you answered before stay in your revision here, and that mock will count their source questions as already seen.`}
-                  </p>
-                  {att.length > 0 && (
-                    <div className="row gap wrap">
-                      <button className="btn btn-small btn-quiet" onClick={() => start(att, `From the options · ${y}${subjName ? ' · ' + subjName : ''} · answered before`)}>
-                        Practise the {att.length} answered before
-                      </button>
-                    </div>
-                  )}
-                </>
-              ) : (
-                <div className="row gap wrap">
-                  <button className="btn btn-small" disabled={!qs.length} onClick={() => start(fresh.length ? fresh : qs, `From the options · ${y}${subjName ? ' · ' + subjName : ''}`)}>
-                    {fresh.length ? `Practise (${fresh.length} new)` : 'Practise again'}
+              <div className="row gap wrap">
+                <button className="btn btn-small" disabled={!qs.length} onClick={() => start(fresh.length ? fresh : qs, `From the options · ${y}${subjName ? ' · ' + subjName : ''}`)}>
+                  {fresh.length ? `Practise (${fresh.length} new)` : 'Practise again'}
+                </button>
+                {fresh.length > 0 && fresh.length < qs.length && (
+                  <button className="btn btn-small btn-quiet" onClick={() => start(qs, `From the options · ${y}${subjName ? ' · ' + subjName : ''} · all`)}>
+                    All {qs.length}
                   </button>
-                  {fresh.length > 0 && fresh.length < qs.length && (
-                    <button className="btn btn-small btn-quiet" onClick={() => start(qs, `From the options · ${y}${subjName ? ' · ' + subjName : ''} · all`)}>
-                      All {qs.length}
-                    </button>
-                  )}
-                </div>
-              )}
+                )}
+              </div>
             </li>
           )
         })}

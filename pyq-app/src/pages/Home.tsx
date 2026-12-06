@@ -542,7 +542,7 @@ export default function Home() {
               ? optShare.share.length > 0
                 ? `${optShare.due.length} due for revision; ${optShare.share.length} ${optShare.share.length === 1 ? 'is' : 'are'} today's share.`
                 : `Today's share of its revision is done; ${optShare.due.length} more wait.`
-              : 'Practice questions made from the options UPSC printed. A year opens once you have sat that paper as a mock.'}
+              : 'Practice questions made from the options UPSC printed, for every year made so far.'}
           </span>
         </Link>
         {optShare.share.length > 0 && (

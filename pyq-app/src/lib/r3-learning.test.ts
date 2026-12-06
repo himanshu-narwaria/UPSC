@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Attempt, Bank, Choice, MockSession, Progress, Question } from '../types'
 import { indexBank } from './bank'
-import { lockedOptYears, OPT_REVISION_A_DAY, optPlayable, optSeenSources, optShareToday, optSourceQid, optYear } from './optionPlan'
+import { keptOptYears, OPT_REVISION_A_DAY, optSeenSources, optShareToday, optSourceQid, optYear } from './optionPlan'
 import { applyOptAnswer, dueOptIds, emptyOptProgress, type OptProgress } from './optionStore'
 import {
   catchUpPlan,
@@ -81,25 +81,17 @@ describe('From the options and the papers kept for mocks', () => {
     expect(optSourceQid('2026-gs-001')).toBeNull()
   })
 
-  it('a year is locked while its GS paper is kept for a mock, and opens when the mock is sat or the paper is no longer kept', () => {
-    expect([...lockedOptYears(bank, empty())].sort()).toEqual([2024, 2025, 2026])
+  it('a year is marked as kept while its GS paper is kept for a mock, and no longer once the mock is sat or the paper is not kept', () => {
+    expect([...keptOptYears(bank, empty())].sort()).toEqual([2024, 2025, 2026])
     const after2025 = { ...empty(), mocks: [sat('2025-gs', 1)] }
-    expect(lockedOptYears(bank, after2025).has(2025)).toBe(false)
-    expect(lockedOptYears(bank, after2025).has(2026)).toBe(true)
-    // a mock that is started but not submitted opens nothing
-    expect(lockedOptYears(bank, { ...empty(), mocks: [sat('2025-gs', 0, { submittedAt: undefined })] }).has(2025)).toBe(true)
-    // sitting the CSAT paper of that year does not open the GS questions
-    expect(lockedOptYears(bank, { ...empty(), mocks: [sat('2025-csat', 1)] }).has(2025)).toBe(true)
-    expect(lockedOptYears(bank, empty({ reserveYears: 0 })).size).toBe(0)
-    expect(lockedOptYears(bank, empty({ reserveYears: 2 })).has(2024)).toBe(false)
-  })
-
-  it('in a locked year only questions answered before the lock may be shown', () => {
-    const locked = new Set([2026])
-    const answered = new Set(['op-2026-gs-001-a-1'])
-    expect(optPlayable('op-2026-gs-002-a-2', locked, answered)).toBe(false)
-    expect(optPlayable('op-2026-gs-001-a-1', locked, answered)).toBe(true)
-    expect(optPlayable('op-2025-gs-001-a-1', locked, answered)).toBe(true)
+    expect(keptOptYears(bank, after2025).has(2025)).toBe(false)
+    expect(keptOptYears(bank, after2025).has(2026)).toBe(true)
+    // a mock that is started but not submitted changes nothing
+    expect(keptOptYears(bank, { ...empty(), mocks: [sat('2025-gs', 0, { submittedAt: undefined })] }).has(2025)).toBe(true)
+    // sitting the CSAT paper of that year does not count for the GS questions
+    expect(keptOptYears(bank, { ...empty(), mocks: [sat('2025-csat', 1)] }).has(2025)).toBe(true)
+    expect(keptOptYears(bank, empty({ reserveYears: 0 })).size).toBe(0)
+    expect(keptOptYears(bank, empty({ reserveYears: 2 })).has(2024)).toBe(false)
   })
 
   it('an option answer counts as having seen its source question in the mock', () => {
