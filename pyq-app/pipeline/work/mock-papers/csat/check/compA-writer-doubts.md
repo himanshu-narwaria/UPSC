@@ -1,0 +1,5 @@
+﻿- p02-q2: keyed Neither; both statements stretch a claim of the passage into an absolute; may be medium rather than hard.
+- p04-q1: statement I (resistance bred in livestock reaches human patients) is assumed through one of three examples, not by the whole argument; keyed valid. Decide whether the conclusion truly needs it.
+- p05-q1: option (d) is a true supporting point with "mainly" added, meant as the too-narrow trap against (b).
+- p08-q2 (spare): statement II rests on the word "retraining" in the last sentence; the "miner in his forties" sentence is the intended trap.
+- Passages state some world facts from general knowledge (paddy procurement, near-free farm power, animals outside protected areas, where coal and solar sit); no key should depend on them.

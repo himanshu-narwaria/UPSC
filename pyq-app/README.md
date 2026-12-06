@@ -196,7 +196,8 @@ For whoever maintains it:
   again"), on its own page (Trends → All repeated concepts), and under any answered question that
   belongs to one. Papers kept back for mocks stay out of concept practice.
 - **From the options** (Today → From the options): new practice questions made from the options, statements and
-  pairs UPSC printed in GS Paper 1. Each is AI-written, answered blind and fact-checked by a second AI
+  pairs UPSC printed in GS Paper 1: 844 questions so far, from the 2024 (274), 2025 (304) and 2026 (266)
+  papers. Each is AI-written, answered blind and fact-checked by a second AI
   (web-checked for anything time-sensitive), and labelled "not a UPSC question", with its sources and the UPSC
   question it came from. **Every year can be practised.** From 5 to 6 December 2026 a year was locked until
   its GS paper had been sat as a mock; the owner asked for them all to be open. A year whose GS paper is still
@@ -297,18 +298,19 @@ Every question has **View original page**, which shows the scanned page it came 
 
 ## Mock papers for the coming exams (outside the app)
 
-Three AI-written mock papers for GS Paper 1: **Mock for Prelims 2027**, **2028** and **2029**. Each has 100
-questions, a two-hour clock, UPSC marking, then the key, an explanation for every question and its sources, and
+Five AI-written mock papers. For GS Paper 1: **Mock for Prelims 2027**, a **Second mock for Prelims 2027**,
+**2028** and **2029**, 100 questions each. For CSAT (GS Paper II): **Mock for Prelims 2027 - CSAT**, 80
+questions. Each has a two-hour clock, UPSC marking, then the key, an explanation for every question and its sources, and
 prints as a question paper or as a key. Answers are kept in the browser under the paper's own name and never
 touch the app's progress, mocks, revision or statistics. Each paper exists twice:
 
-- **In the app:** Mocks, GS tab, "Mock papers for the coming exams" opens `mock-papers/mock-<year>.html`
+- **In the app:** Mocks, GS or CSAT tab, "Mock papers for the coming exams" opens `mock-papers/<id>.html`
   (from `public/mock-papers/`), a page of its own with a link back to the app. Its script, styles and fonts
   are files beside it (`paper.js`, `paper.css`, `fonts/`), because the hosted site's Content-Security-Policy
   refuses inline code; `npm run build` stops if a paper there has any. On the hosted site the service worker
   keeps a paper once it has been opened, so it opens again offline. The app lists the papers from
   `src/data/mock-papers.json`, which the build script writes.
-- **As single files:** `Mock papers/<label> - GS Paper 1.html`, complete in itself (no server, no internet,
+- **As single files:** `Mock papers/<label> - GS Paper 1.html` (or `- CSAT.html`), complete in itself (no server, no internet,
   no app beside it). Double-click to open, or send the file to someone.
 
 **They do not predict UPSC's questions, and nothing can.** `pipeline/mock_pattern.py` forecasts each paper
@@ -352,6 +354,32 @@ letter above 30%, a give-away answer pattern, or a near-copy of a UPSC or From-t
 `check/overrides.json` (`{"<slot>": {"exclude": "reason"}}`) keeps a question out. The first round
 (6 December 2026): 342 written, 267 accepted as written, 68 corrected by the checker, 7 rejected (five for
 re-asking a fact UPSC had asked, two for facts that may go stale); blind answers matched the key on all 342.
+
+**The second 2027 paper** (`mock-2027-2`) is a second round of the same pipeline: add `--round r2` to `plan`,
+`blind`, `status` and `accept` (work files in `pipeline/work/mock-papers/r2/`). Its plan leaves out every
+concept of the first 2027 paper and the news hooks the first round used, so a student who sits both meets no
+concept twice; a concept also in the 2028 or 2029 paper must ask a different fact. 114 written (6 December
+2026): 84 accepted as written, 29 corrected, 1 rejected (a SEBI rule that has since changed) and 1 left out
+on review (a statement a careful candidate could read either way); blind answers matched on 113 of 114. Two
+how-many questions were turned into answer codes so that "Only three" did not answer 6 of 8, and were
+answered blind again by a fresh checker (`check/recheck-*.json`).
+
+**The CSAT paper** (`mock-2027-csat`) follows `pipeline/MOCK-CSAT-SPEC.md`: 26 comprehension questions on 13
+passages written for it, 31 numeracy, 20 reasoning, 2 decision making, 1 data interpretation, as measured in
+the 2022-2026 papers; 2.5 marks a question, 0.83 off for a wrong answer, and the result read against the
+qualifying 66.67. Every numeracy and reasoning key was solved twice or by listing every case, and each
+explanation ends with **Method**, the reusable technique. A passage prints once, before its questions.
+
+```sh
+pipeline/.venv/Scripts/python pipeline/mock_csat.py plan           # -> pipeline/work/mock-papers/csat/plan/
+pipeline/.venv/Scripts/python pipeline/mock_csat.py blind <group>  # after that group's writer has finished
+pipeline/.venv/Scripts/python pipeline/mock_csat.py accept         # -> data/mock-papers/mock-2027-csat.json
+```
+
+In one comprehension writer's first draft the key was the longest option in 7 of its 8 direct questions, a tell UPSC's papers
+do not have (the key is the longest option in 11% of their CSAT and 14% of their GS direct questions). The spec
+now asks for options of even length, and `mock_csat.py accept` refuses a paper where the key is the longest in
+more than 30% of direct questions; `mock_papers.py accept` reports the same figure (`keyLongest`).
 
 **Each spring before the exam:** add the last real paper to the bank and re-run `mock_pattern.py`; research
 the news since the last research date; replace that year's new-ground questions and any concept question the
@@ -564,7 +592,7 @@ whose title contains that word);
 `node scripts/r3-content-check.mjs` (the corrected option content, the answer-pattern check, the leak
 verdicts, the flag loop on a throwaway copy, and the rewritten questions in the built app; needs
 `npm run build` first and the pipeline's Python);
-`node scripts/r3-learning-check.mjs` (the lock on From the options, option answers counted
+`node scripts/r3-learning-check.mjs` (From the options years kept for a mock: marked, open, source hidden; option answers counted
 as seen, mocks held for revision and the catch-up after one, the revision outlook, CSAT and the options
 queue on Today and Revise, Today's first screen, the final weeks); `node scripts/r3-learning-shots.mjs`
 (phone screenshots of Today, Revise, From the options and Mocks for a new and a 3-month student);

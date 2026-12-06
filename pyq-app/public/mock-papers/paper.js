@@ -104,7 +104,14 @@
     reset(); paint(); view('paper'); clock();
     clearInterval(tick); tick = setInterval(clock, 1000);
   }
+  var passages = $$('.passage');
+  function passagesFollow() {
+    passages.forEach(function (p) {
+      p.hidden = p.dataset.qs.split(' ').every(function (n) { var a = $('#q' + n); return !a || a.hidden });
+    });
+  }
   function reset() {
+    passages.forEach(function (p) { p.hidden = false });
     arts.forEach(function (a) {
       a.className = 'q'; a.hidden = false;
       $('.after', a).hidden = true;
@@ -143,12 +150,12 @@
         : 'Left blank. The answer is (' + key + ')';
       var p = $('#p' + n); p.className = r === 'blank' ? '' : r;
     });
-    var marks = right * 2 - wrong * 2 / 3;
-    var noGuess = right * 2;
+    var M = PAPER.mark || 2;
+    var marks = right * M - wrong * M / 3;
     var rows = function (obj, names) {
       return Object.keys(obj).sort(function (x, y) { return obj[y].n - obj[x].n }).map(function (k) {
         var t = obj[k];
-        return '<tr><td>' + (names[k] || k) + '</td><td>' + t.n + '</td><td>' + t.right + '</td><td>' + t.wrong + '</td><td>' + t.blank + '</td><td>' + (t.right * 2 - t.wrong * 2 / 3).toFixed(2) + '</td></tr>';
+        return '<tr><td>' + (names[k] || k) + '</td><td>' + t.n + '</td><td>' + t.right + '</td><td>' + t.wrong + '</td><td>' + t.blank + '</td><td>' + (t.right * M - t.wrong * M / 3).toFixed(2) + '</td></tr>';
       }).join('');
     };
     var head = '<tr><th></th><th>Questions</th><th>Right</th><th>Wrong</th><th>Blank</th><th>Marks</th></tr>';
@@ -156,9 +163,9 @@
     $('#result').innerHTML = state.study
       ? '<div class="result"><h2 class="flush">Reading with answers</h2><p>Nothing is scored. To sit the paper, start again.</p><div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>'
       : '<div class="result"><h2 class="flush">Your result</h2>' +
-        '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * 2 + '</small></p>' +
-        '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * 2 / 3).toFixed(2) + ' marks.</p>' +
-        '<p>For scale: the General-category qualifying score in the real paper was between 75 and 98 out of 200 in every year from 2018 to 2025. A mock score is not a forecast of your real score.</p>' +
+        '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * M + '</small></p>' +
+        '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * M / 3).toFixed(2) + ' marks.</p>' +
+        '<p>' + PAPER.scale + '</p>' +
         '<div class="table-wrap"><table class="facts">' + head + rows(bySub, SUBJECT) + '</table></div>' +
         '<div class="table-wrap"><table class="facts">' + head + rows(byFmt, FORMAT) + '</table></div>' +
         '<div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>';
@@ -180,6 +187,7 @@
       var n = a.dataset.n;
       a.hidden = !(f === 'all' || (f === 'wrong' && a.classList.contains('is-wrong')) || (f === 'blank' && a.classList.contains('is-blank')) || (f === 'marked' && state.marked[n]));
     });
+    passagesFollow();
   }
   $$('.filters button').forEach(function (b) { b.addEventListener('click', function () { filter(b.dataset.f) }) });
 

@@ -1,0 +1,549 @@
+{
+  "group": "science-tech",
+  "questions": [
+    {
+      "slot": "mk27b-science-tech-01",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--microbes-viruses-and-infectious-disease--aedes-borne-viral-diseases-dengue-zika-and-wolbachia-control",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "biology-health",
+      "format": "statements-how-many",
+      "difficulty": "medium",
+      "stem": "With reference to the 'Wolbachia method' of controlling dengue, consider the following statements:\n\n1. Wolbachia is a bacterium that lives naturally in many species of insects.\n\n2. A female mosquito that carries Wolbachia passes it on to the next generation through her eggs.\n\n3. The method works by killing the larvae of the mosquito in the water in which they breed.\n\nHow many of the above statements are correct?",
+      "options": {
+        "a": "Only one",
+        "b": "Only two",
+        "c": "All three",
+        "d": "None"
+      },
+      "answer": "b",
+      "explanation": "In the Wolbachia method the mosquitoes are not killed; they are made poor carriers of viruses.\n\n**1 is correct.** Wolbachia is a common bacterium, found naturally in about half of all insect species, such as fruit flies, moths and butterflies. *Aedes aegypti*, the main dengue mosquito, does not normally carry it.\n\n**2 is correct.** Wolbachia lives inside the cells of the insect and passes to the next generation through the eggs. So once such mosquitoes are released and breed with the local ones, the method sustains itself.\n\n**3 is not correct.** Wolbachia stops the dengue virus from growing inside the mosquito, which is then less able to pass the virus to people. It does not kill larvae.\n\n**Also learn:** The method also cuts the spread of Zika, chikungunya and yellow fever, all carried by *Aedes aegypti*. It is not genetic modification, as the genes of the mosquito are not altered. The World Mosquito Program first released such mosquitoes in 2011.",
+      "whyLikely": "Asked in 2017 (Zika and its mosquito) and in 2023 (what the Wolbachia method is for); how the method works has not been asked.",
+      "newFact": "Wolbachia is a natural bacterium of insects, passed on through the eggs, that blocks the virus inside the mosquito; it does not kill larvae.",
+      "facts": [
+        {
+          "claim": "Wolbachia are common bacteria that occur naturally in about 50 per cent of insect species; Aedes aegypti does not normally carry them.",
+          "basis": "https://www.worldmosquitoprogram.org/en/work/wolbachia-method/how-it-works"
+        },
+        {
+          "claim": "Wolbachia lives inside insect cells and is passed from one generation to the next through the insect's eggs; the method is self-sustaining.",
+          "basis": "https://www.worldmosquitoprogram.org/en/work/wolbachia-method/how-it-works"
+        },
+        {
+          "claim": "Wolbachia blocks viruses such as dengue, chikungunya and Zika from growing in Aedes aegypti, reducing transmission; it does not work by killing larvae, and the mosquito's genetic material is not altered.",
+          "basis": "https://www.worldmosquitoprogram.org/en/work/wolbachia-method/how-it-works"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-science-tech-02",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--microbes-viruses-and-infectious-disease--where-microbes-live-biofilms-gut-probiotics-extremophiles",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "biology-health",
+      "format": "statements-code",
+      "difficulty": "hard",
+      "stem": "Which of the following statements with regard to microorganisms and the places where they live is/are correct?\n\n1. Around hydrothermal vents on the deep ocean floor, bacteria make food with the energy of chemicals such as hydrogen sulphide and not with that of sunlight.\n\n2. Bacteria living in the human intestine produce vitamin K.\n\n3. 'Prebiotics' are live bacteria and yeasts that are added to foods for the benefit of health.\n\nSelect the answer using the code given below:",
+      "options": {
+        "a": "1 only",
+        "b": "1 and 2 only",
+        "c": "2 and 3 only",
+        "d": "1, 2 and 3"
+      },
+      "answer": "b",
+      "explanation": "Microbes live where nothing else can, and some of those that live inside us are useful.\n\n**1 is correct.** No sunlight reaches the deep ocean floor. Bacteria at hydrothermal vents oxidise hydrogen sulphide and use the energy to make sugar, a process called chemosynthesis. NCERT names the deep-sea hydrothermal ecosystem as the one exception to the rule that the Sun is the source of energy for ecosystems.\n\n**2 is correct.** Besides what comes from food, vitamin K is made by bacteria in the lower intestine.\n\n**3 is not correct.** That describes probiotics. Prebiotics are food components that we cannot digest and that promote the growth of useful microbes in the gut.\n\n**Also learn:** Products that combine probiotics and prebiotics are called synbiotics. Lactic acid bacteria turn milk into curd and raise its vitamin B12 content. Chemosynthetic communities, first seen at a deep-sea vent in 1977, also live at cold seeps.",
+      "whyLikely": "Asked in 2022 (biofilms, probiotics) and in 2023 (extremophiles); prebiotics, the vitamin made by gut bacteria and the sunless life of deep-sea vents have not been asked.",
+      "newFact": "Vent bacteria live by chemosynthesis, gut bacteria make vitamin K, and prebiotics are indigestible food components, not live microbes.",
+      "facts": [
+        {
+          "claim": "At hydrothermal vents, bacteria oxidise hydrogen sulphide and make sugar by chemosynthesis, in a place with no sunlight; such communities were first observed at a deep-ocean vent in 1977 and also occur at cold seeps.",
+          "basis": "https://oceanexplorer.noaa.gov/facts/photochemo.html"
+        },
+        {
+          "claim": "Except for the deep sea hydro-thermal ecosystem, the Sun is the only source of energy for all ecosystems on Earth.",
+          "basis": "NCERT Class 12 Biology, Chapter 12 'Ecosystem', section 12.4"
+        },
+        {
+          "claim": "Vitamin K is also made by the bacteria in the lower intestinal tract.",
+          "basis": "https://medlineplus.gov/ency/article/002407.htm"
+        },
+        {
+          "claim": "Probiotics are live microorganisms; prebiotics are nondigestible food components that selectively stimulate the growth or activity of desirable microorganisms; synbiotics combine the two.",
+          "basis": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
+        },
+        {
+          "claim": "Lactic acid bacteria convert milk to curd and increase its vitamin B12.",
+          "basis": "NCERT Class 12 Biology, Chapter 8 'Microbes in Human Welfare', section 8.1"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-science-tech-03",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--satellite-navigation--regional-satellite-navigation-navic-irnss-and-japan-s-qzss",
+      "hook": "sci-012",
+      "subject": "science-tech",
+      "topic": "space",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "With reference to the second-generation (NVS) satellites of NavIC, India's satellite navigation system, the third of which was launched in 2026, consider the following statements:\n\n1. They are placed by the PSLV in a low Sun-synchronous polar orbit.\n\n2. They transmit a navigation signal in the L1 band, in addition to the L5 and S bands used by the earlier satellites.\n\n3. They carry an atomic clock developed in India.\n\nWhich of the statements given above is/are correct?",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "2 only",
+        "c": "3 only",
+        "d": "2 and 3 only"
+      },
+      "answer": "d",
+      "explanation": "The NVS series continues the service of the first NavIC satellites and adds to it.\n\n**1 is not correct.** NVS satellites are launched by the GSLV into a geosynchronous transfer orbit. They work from about 36,000 km up, in geostationary or geosynchronous orbit, so that they stay over the Indian region. NVS-03 went up on GSLV-F18.\n\n**2 is correct.** To the L5 and S band signals they add a civilian signal in the L1 band, which is interoperable with the signals of other systems such as GPS.\n\n**3 is correct.** Each carries an indigenous atomic clock along with procured ones. A receiver works out its position from the time that signals take to reach it, so the satellites must keep very exact time.\n\n**Also learn:** NavIC is designed to give position to better than 20 m and time to better than 50 nanoseconds. All NavIC satellites launched from 2023 broadcast in the L1, L5 and S bands.",
+      "whyLikely": "Asked in 2018 and 2023; NVS-03, the third second-generation NavIC satellite, was launched in 2026, and the L1 signal and the Indian atomic clock of this series have not been asked.",
+      "newFact": "NVS satellites add an L1 signal to L5 and S, carry an indigenous atomic clock, and are launched by the GSLV to geosynchronous transfer orbit.",
+      "facts": [
+        {
+          "claim": "GSLV-F18, the 20th flight of the GSLV, placed NVS-03 into a geosynchronous transfer orbit; NVS-03 is the third satellite of the next-generation navigation series.",
+          "basis": "https://www.isro.gov.in/Mission_GSLVF18.html"
+        },
+        {
+          "claim": "NVS-03 carries an indigenous atomic clock along with procured atomic clocks, and includes an L1 signal in addition to the existing L5 and S signals.",
+          "basis": "https://www.isro.gov.in/Mission_GSLVF18.html"
+        },
+        {
+          "claim": "NavIC services were provided in L5 and S bands; a new civilian signal is introduced in the L1 band and is interoperable with other GNSS signals; all NavIC satellites from 2023 onwards broadcast in L1, L5 and S; three satellites are in geostationary and four in inclined geosynchronous orbit; position accuracy better than 20 m and timing accuracy better than 50 ns.",
+          "basis": "https://www.isro.gov.in/SatelliteNavigationServices.html"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-science-tech-04",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--astrophysics-and-gravitational-waves--stars-and-their-life-cycle-giants-vs-dwarfs-pulsars-cepheids",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "space",
+      "format": "direct",
+      "difficulty": "medium",
+      "stem": "In the study of how stars end their lives, the 'Chandrasekhar limit' refers to",
+      "options": {
+        "a": "the greatest mass that a white dwarf star can have without collapsing further",
+        "b": "the smallest mass at which a ball of gas can begin nuclear fusion in its core",
+        "c": "the boundary around a black hole from within which no light can escape outside",
+        "d": "the greatest distance from a star at which a planet can still hold liquid water"
+      },
+      "answer": "a",
+      "explanation": "A white dwarf is the dense remnant of a star like the Sun, and it can be only so heavy.\n\n**(a) is correct.** Subrahmanyan Chandrasekhar showed that a white dwarf cannot have more than about 1.4 times the mass of the Sun. A heavier stellar core cannot hold itself up against its own gravity and collapses further, into a neutron star or a black hole.\n\n**(b)** is the lower limit for becoming a star; bodies below it are called brown dwarfs. **(c)** describes the event horizon of a black hole. **(d)** describes the outer edge of the habitable zone of a star.\n\n**Also learn:** Chandrasekhar shared the Nobel Prize in Physics for 1983 for his work on the structure and evolution of stars. The more massive a white dwarf is, the smaller it is. A white dwarf that gains matter from a companion star and nears the limit explodes as a Type Ia supernova.",
+      "whyLikely": "Stars were asked in 2023 and 2024, each time through a different object; the mass limit of a white dwarf, worked out by an India-born scientist, has not been asked.",
+      "newFact": "The Chandrasekhar limit, about 1.4 solar masses, is the greatest mass a white dwarf can have.",
+      "facts": [
+        {
+          "claim": "There is a limit on the amount of mass a white dwarf can have; Chandrasekhar found it to be 1.4 times the mass of the Sun (the Chandrasekhar limit). The more massive a white dwarf is, the smaller it is.",
+          "basis": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs2.html"
+        },
+        {
+          "claim": "Subrahmanyan Chandrasekhar received a half share of the Nobel Prize in Physics 1983 for studies of the structure and evolution of the stars.",
+          "basis": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-science-tech-05",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--blockchain-and-the-decentralised-web--decentralised-web-web-3-0-nfts-and-the-metaverse",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "it-communication",
+      "format": "direct",
+      "difficulty": "easy",
+      "stem": "In the context of Web 3.0, the term 'Decentralised Finance (DeFi)' refers to",
+      "options": {
+        "a": "a digital form of legal tender issued by a central bank and distributed through commercial banks",
+        "b": "online platforms, licensed by a central bank, that match individual lenders with individual borrowers",
+        "c": "a private ledger shared by a group of banks for settling the payments made among themselves",
+        "d": "lending and trading services run by automated programs on a blockchain, without intermediaries"
+      },
+      "answer": "d",
+      "explanation": "DeFi tries to offer financial services on a blockchain with no bank, broker or exchange in between.\n\n**(d) is correct.** In DeFi, the lending, trading and investing of crypto-assets are carried out by automated protocols (smart contracts), typically on a public blockchain that anyone may use. Stablecoins, which are crypto-assets that aim to hold a fixed value against a currency such as the US dollar, are used to move funds.\n\n**(a)** describes a central bank digital currency. **(b)** describes peer-to-peer lending platforms, which a regulator licenses. **(c)** describes a private or consortium blockchain; DeFi runs on open ones.\n\n**Also learn:** The Bank for International Settlements speaks of a 'decentralisation illusion': somebody still has to govern a DeFi protocol, and power tends to concentrate. DeFi has no shock absorbers such as banks to supply liquidity in times of stress, and its high leverage makes it fragile.",
+      "whyLikely": "Web 3.0 and NFTs were asked in 2022 and the metaverse in 2024; DeFi, the financial side of Web 3.0, has not been asked.",
+      "newFact": "DeFi means financial services such as lending and trading run by smart contracts on a public blockchain, without central intermediaries.",
+      "facts": [
+        {
+          "claim": "DeFi provides financial services without centralised intermediaries, by operating through automated protocols (smart contracts) on blockchains, typically permissionless ones; its building blocks are protocols for trading, lending and investing, and stablecoins.",
+          "basis": "https://www.bis.org/publ/qtrpdf/r_qt2112b.htm"
+        },
+        {
+          "claim": "BIS describes a 'decentralisation illusion' in DeFi, and vulnerabilities from high leverage and the lack of shock absorbers such as banks.",
+          "basis": "https://www.bis.org/publ/qtrpdf/r_qt2112b.htm"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-science-tech-06",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--energy-technologies-nuclear-storage-and-biofuels--advanced-biofuels-algae-and-sustainable-aviation-fuel-feedst",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "energy-nuclear",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "Which of the following statements with regard to algae as a source of biofuel is/are correct?\n\n1. Biofuels made from algae are referred to as third-generation (3G) biofuels.\n\n2. Depending on the strain, algae can be grown in saline water or in wastewater.\n\n3. The lipids (oils) that algae contain can be converted into biodiesel.\n\nSelect the answer using the code given below:",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "2 and 3 only",
+        "c": "1 and 3 only",
+        "d": "1, 2 and 3"
+      },
+      "answer": "d",
+      "explanation": "Algae can give fuel without taking away farmland or fresh water, which is why they count as an advanced feedstock.\n\n**1 is correct.** First-generation biofuels come from food material such as sugarcane molasses and grain, and second-generation (2G) ethanol from crop residues such as rice and wheat straw. India's National Policy on Biofuels, 2018 speaks of biofuels from algae as 3G.\n\n**2 is correct.** Depending on the strain, algae grow in fresh, saline or brackish water, and also in municipal or industrial wastewater.\n\n**3 is correct.** Algal biomass contains lipids, proteins and carbohydrates. The lipids can be turned into biodiesel, and the policy lists algal feedstock for biodiesel.\n\n**Also learn:** The policy notes the high oil content and small land requirement of algae, but calls the industry nascent. 'Algae' here covers microalgae, seaweeds (macroalgae) and cyanobacteria. Drop-in fuels are fuels from biomass or waste that meet the standards for petrol, diesel or jet fuel.",
+      "whyLikely": "Asked in 2017 (what holds back algal biofuel) and in 2024 (feedstocks of aviation fuel); the generation to which algal fuel belongs and where algae can be grown have not been asked.",
+      "newFact": "Algal biofuels are third-generation (3G); algae can be grown in saline water or wastewater, and their lipids give biodiesel.",
+      "facts": [
+        {
+          "claim": "The National Policy on Biofuels, 2018 refers to 'production of biofuels from Algae (3G)' with high oil content and minimal land requirements, calls it nascent, lists algal feedstock for biodiesel, speaks of first generation molasses-based ethanol and of 2G ethanol from lignocellulosic feedstock such as rice and wheat straw, and defines drop-in fuels.",
+          "basis": "https://mopng.gov.in/files/uploads/NATIONAL_POLICY_ON_BIOFUELS-2018.pdf (definitions; paragraphs 5.2, 5.12.5 and 5.29)"
+        },
+        {
+          "claim": "Algae (microalgae, macroalgae and cyanobacteria) contain lipids, proteins and carbohydrates that can be converted to biofuels; depending on the strain they grow in fresh, saline or brackish water and in industrial, municipal or agricultural wastewater.",
+          "basis": "https://www.energy.gov/eere/bioenergy/biomass-resources"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-science-tech-07",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--hydrogen-as-a-fuel--hydrogen-in-vehicles-h-cng-blends-and-fuel-cell-vehicles",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "energy-nuclear",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "With reference to the hydrogen fuel cell that powers a fuel cell electric vehicle, consider the following statements:\n\n1. In it, hydrogen is supplied to the anode and oxygen from the air to the cathode.\n\n2. Unlike a battery, it does not run down or need recharging, and goes on producing electricity as long as it is supplied with fuel.\n\nWhich of the statements given above is/are correct?",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "Both 1 and 2",
+        "d": "Neither 1 nor 2"
+      },
+      "answer": "c",
+      "explanation": "A fuel cell turns the chemical energy of hydrogen straight into electricity.\n\n**1 is correct.** The cell has two electrodes with an electrolyte between them. Hydrogen is fed to the anode (the negative electrode), where a catalyst separates it into protons and electrons. Air is fed to the cathode, where oxygen joins the protons and electrons to form water. The electrons flow through the outer circuit, and that flow is the current.\n\n**2 is correct.** A battery holds a fixed store of energy and runs down. A fuel cell works for as long as hydrogen and air are supplied to it.\n\n**Also learn:** NCERT notes that a hydrogen-oxygen fuel cell supplied power in the Apollo space programme, and that the water it formed was added to the drinking water of the astronauts. Its electrodes carried finely divided platinum or palladium as catalyst. Fuel cells are about 70 per cent efficient, far above thermal power plants.",
+      "whyLikely": "Hydrogen in vehicles was asked in 2019, 2023, 2024 and 2025, last on what a fuel cell vehicle gives out; what happens inside the fuel cell has not been asked.",
+      "newFact": "In a fuel cell hydrogen goes to the anode and air to the cathode, and the cell needs no recharging as long as fuel is supplied.",
+      "facts": [
+        {
+          "claim": "Fuel cells work like batteries, but they do not run down or need recharging; they produce electricity and heat as long as fuel is supplied. Hydrogen is fed to the anode and air to the cathode; a catalyst at the anode separates hydrogen into protons and electrons; at the cathode they unite with oxygen to produce water.",
+          "basis": "https://www.energy.gov/eere/fuelcells/fuel-cells"
+        },
+        {
+          "claim": "A hydrogen-oxygen fuel cell was used in the Apollo space programme and its water was added to the astronauts' drinking water; hydrogen is oxidised at the anode and oxygen reduced at the cathode; platinum or palladium catalysts; the cell runs continuously as long as the reactants are supplied; efficiency about 70 per cent.",
+          "basis": "NCERT Class 12 Chemistry Part I, Unit 2 'Electrochemistry', section 2.7 'Fuel Cells'"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-science-tech-08",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "science-tech--ai-and-quantum-computing--quantum-computing-qubits-new-chips-and-the-national-quantum-",
+      "hook": "sci-021",
+      "subject": "science-tech",
+      "topic": "it-communication",
+      "format": "statements-code",
+      "difficulty": "hard",
+      "stem": "With reference to quantum computing and quantum communication, two areas of work under India's National Quantum Mission, consider the following statements:\n\n1. In quantum key distribution, an attempt to intercept the key disturbs the quantum state of the photons that carry it, and can therefore be detected.\n\n2. A sufficiently powerful quantum computer could break many of the public-key encryption methods now in use.\n\n3. 'Post-quantum cryptography' is encryption that can be carried out only on a quantum computer.\n\n4. Quantum key distribution has been demonstrated in India over optical fibre as well as through free space.\n\nWhich of the statements given above are correct?",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "3 and 4 only",
+        "c": "1, 2 and 4 only",
+        "d": "1, 2, 3 and 4"
+      },
+      "answer": "c",
+      "explanation": "Quantum computers threaten today's encryption, and quantum physics also offers a defence.\n\n**1 is correct.** In quantum key distribution (QKD) the secret key travels as photons. Measuring or intercepting them disturbs their quantum state, so the users learn that someone is listening.\n\n**2 is correct.** Much encryption relies on ordinary computers finding it hard to factor very large numbers. A large quantum computer would not.\n\n**3 is not correct.** Post-quantum cryptography means new mathematical methods that work on ordinary computers and existing networks, yet resist attack by quantum computers.\n\n**4 is correct.** DRDO and IIT Delhi sent quantum keys over 100 km of optical fibre between Prayagraj and Vindhyachal in 2022; ISRO has done it through 300 m of open air.\n\n**Also learn:** The Mission aims at inter-city QKD over 2,000 km; a 1,000-km network was reported in April 2026. NIST of the USA issued its first three post-quantum standards in 2024.",
+      "whyLikely": "Quantum computing was asked in 2022, 2025 and 2026; secure quantum communication, in the news in April 2026 for a 1,000-km network under the National Quantum Mission, has not been asked.",
+      "newFact": "QKD reveals an eavesdropper, quantum computers threaten public-key encryption, and post-quantum cryptography runs on ordinary computers.",
+      "facts": [
+        {
+          "claim": "Any attempt to measure or intercept the photons disturbs the quantum state, allowing authorised users to detect the presence of an eavesdropper; free-space quantum secure communication over more than 1 km was demonstrated at IIT Delhi in June 2025.",
+          "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2136702"
+        },
+        {
+          "claim": "If large-scale quantum computers are built, they will be able to break many of the public-key cryptosystems currently in use; post-quantum cryptography aims at systems secure against both quantum and classical computers that can interoperate with existing communications protocols and networks.",
+          "basis": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+        },
+        {
+          "claim": "Many encryption algorithms rely on the difficulty conventional computers have with factoring large numbers; NIST released its first three finalised post-quantum standards in 2024.",
+          "basis": "https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+        },
+        {
+          "claim": "DRDO and IIT Delhi demonstrated a QKD link of more than 100 km between Prayagraj and Vindhyachal over commercial-grade optical fibre (February 2022).",
+          "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1800648"
+        },
+        {
+          "claim": "ISRO demonstrated free-space quantum key distribution over 300 m.",
+          "basis": "https://www.isro.gov.in/Quantum%20Key%20Distribution%20(QKD).html"
+        },
+        {
+          "claim": "The National Quantum Mission's deliverables include inter-city quantum key distribution over 2,000 km; a 1,000-km quantum communication network was reported as demonstrated in April 2026.",
+          "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1917888; https://pib.gov.in/PressReleasePage.aspx?PRID=2250162"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-science-tech-09",
+      "mock": "mock-2027-2",
+      "kind": "new",
+      "spare": false,
+      "concept": null,
+      "hook": "sci-020",
+      "subject": "science-tech",
+      "topic": "it-communication",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "Which of the following statements with regard to the Digital Personal Data Protection Act, 2023, the Rules under which were notified in November 2025, is/are correct?\n\n1. The Act calls the individual to whom personal data relates the 'Data Fiduciary'.\n\n2. An appeal against an order of the Data Protection Board of India lies to the Telecom Disputes Settlement and Appellate Tribunal.\n\n3. For the purposes of the Act, a child is an individual who has not completed the age of fourteen years.\n\nSelect the answer using the code given below:",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "1 and 3 only",
+        "d": "2 and 3 only"
+      },
+      "answer": "b",
+      "explanation": "The Act lays down who owes what to whom when personal data in digital form is processed.\n\n**1 is not correct.** The individual to whom the data relates is the Data Principal. The Data Fiduciary is the person or body that decides the purpose and means of processing the data.\n\n**2 is correct.** The Data Protection Board of India deals with breaches and complaints. The Act names the Telecom Disputes Settlement and Appellate Tribunal (TDSAT) as the Appellate Tribunal against its orders.\n\n**3 is not correct.** A child is an individual who has not completed eighteen years. A Data Fiduciary must get the verifiable consent of the parent before processing a child's data.\n\n**Also learn:** A Consent Manager, through whom a person gives and withdraws consent, must be an Indian company registered with the Board. The Act does not apply to data that an individual processes for a personal or domestic purpose. The Rules give 18 months for phased compliance.",
+      "whyLikely": "In the news in November 2025, when the Digital Personal Data Protection Rules were notified; the Act has not been asked.",
+      "newFact": "Under the Data Protection Act the individual is the Data Principal, a child is anyone below 18, and appeals from the Board go to TDSAT.",
+      "facts": [
+        {
+          "claim": "'Data Principal' means the individual to whom the personal data relates; 'Data Fiduciary' means any person who determines the purpose and means of processing of personal data.",
+          "basis": "Digital Personal Data Protection Act, 2023, section 2(i) and 2(j); https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+        },
+        {
+          "claim": "'Child' means an individual who has not completed the age of eighteen years; verifiable consent of the parent is needed before processing a child's personal data.",
+          "basis": "Digital Personal Data Protection Act, 2023, sections 2(f) and 9(1); https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+        },
+        {
+          "claim": "A person aggrieved by an order of the Board may appeal to the Appellate Tribunal, which the Act defines as the Telecom Disputes Settlement and Appellate Tribunal.",
+          "basis": "Digital Personal Data Protection Act, 2023, sections 2(a) and 29(1); https://pib.gov.in/PressReleasePage.aspx?PRID=2190014"
+        },
+        {
+          "claim": "The DPDP Rules, 2025 were notified in November 2025 with an 18-month phased compliance timeline; Consent Managers must be Indian companies.",
+          "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190014"
+        },
+        {
+          "claim": "A Consent Manager is a person registered with the Board; the Act does not apply to personal data processed by an individual for any personal or domestic purpose.",
+          "basis": "Digital Personal Data Protection Act, 2023, sections 2(g) and 3(c); https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-science-tech-10",
+      "mock": "mock-2027-2",
+      "kind": "new",
+      "spare": false,
+      "concept": null,
+      "hook": "sci-016",
+      "subject": "science-tech",
+      "topic": "energy-nuclear",
+      "format": "statements-code",
+      "difficulty": "hard",
+      "stem": "In June 2026 the Department of Atomic Energy inaugurated at Kalpakkam a facility that produces hydrogen by the copper-chlorine thermochemical cycle. Which of the following statements with regard to this facility is/are correct?\n\n1. It draws the heat it needs from the Fast Breeder Test Reactor.\n\n2. In the copper-chlorine cycle, the hydrogen is obtained by making natural gas react with steam.\n\nSelect the answer using the code given below:",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "Both 1 and 2",
+        "d": "Neither 1 nor 2"
+      },
+      "answer": "a",
+      "explanation": "A thermochemical cycle splits water with heat, which a nuclear reactor can supply.\n\n**1 is correct.** The facility at the Indira Gandhi Centre for Atomic Research uses process heat from the Fast Breeder Test Reactor (FBTR), a research reactor, and not from the 500 MWe Prototype Fast Breeder Reactor. It is described as the first in the world to run this cycle on nuclear heat.\n\n**2 is not correct.** Making natural gas react with steam is steam methane reforming, which gives off carbon dioxide. In the copper-chlorine cycle the hydrogen and the oxygen come from water. The compounds of copper and chlorine are used again and again, so only water is consumed.\n\n**Also learn:** The process was developed by the Bhabha Atomic Research Centre. Thermochemical cycles need heat at about 500 to 2,000 degrees C, which can also come from concentrated sunlight. The copper-chlorine cycle is a 'hybrid' cycle, which needs a lower temperature than direct cycles.",
+      "whyLikely": "In the news in June 2026, when the Kalpakkam facility was inaugurated; UPSC asked about hydrogen in 2023, 2024 and 2026 but never about making it with nuclear heat.",
+      "newFact": "A thermochemical cycle such as copper-chlorine splits water using heat (here from the Fast Breeder Test Reactor) and reuses its chemicals.",
+      "facts": [
+        {
+          "claim": "On 26 June 2026 the Department of Atomic Energy inaugurated the world's first hydrogen production facility based on the copper-chlorine thermochemical cycle using nuclear process heat from the Fast Breeder Test Reactor at IGCAR, Kalpakkam; the process was developed by BARC; the PFBR is of 500 MWe.",
+          "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2278309"
+        },
+        {
+          "claim": "Thermochemical water splitting uses heat (500 to 2,000 degrees C), from concentrated solar power or nuclear reactors, and chemical reactions to produce hydrogen and oxygen from water; the chemicals are reused in a closed loop that consumes only water; the copper chloride cycle is a 'hybrid' cycle, and hybrid cycles need lower temperatures than direct cycles.",
+          "basis": "https://www.energy.gov/eere/fuelcells/hydrogen-production-thermochemical-water-splitting"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-science-tech-11",
+      "mock": "mock-2027-2",
+      "kind": "new",
+      "spare": false,
+      "concept": null,
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "defence-tech",
+      "format": "pairs-how-many",
+      "difficulty": "easy",
+      "stem": "With reference to India's defence, consider the following pairs:\n\n|  | Missile | Description |\n|---|---|---|\n| 1. | Akash | Air-to-air missile |\n| 2. | Nag | Anti-tank guided missile |\n| 3. | Pralay | Surface-to-air missile |\n\nHow many of the pairs given above are correctly matched?",
+      "options": {
+        "a": "Only one",
+        "b": "Only two",
+        "c": "All three",
+        "d": "None"
+      },
+      "answer": "a",
+      "explanation": "A missile is described by where it is fired from and what it is meant to hit.\n\n**Pair 1 is not correctly matched.** Akash is a surface-to-air missile: it is fired from the ground at aircraft and other targets in the air. India's air-to-air missile, fired from one aircraft at another beyond visual range, is Astra.\n\n**Pair 2 is correctly matched.** Nag is an anti-tank guided missile.\n\n**Pair 3 is not correctly matched.** Pralay is a surface-to-surface missile: a solid-propellant, quasi-ballistic missile fired from the ground at targets on the ground.\n\n**Also learn:** All four are DRDO systems. Rudram-2 is an air-to-surface missile, and Pinaka is a multiple launch rocket system. Pralay was developed by Research Centre Imarat with other DRDO laboratories, and its user evaluation trials were held in July 2025 from Dr APJ Abdul Kalam Island, off the coast of Odisha.",
+      "whyLikely": "No hook covers defence technology, so this is static new ground: UPSC matched aircraft with their roles in 2025 but has not matched India's missiles with theirs, and Pralay went through its user trials in 2025.",
+      "newFact": "Akash is a surface-to-air missile, Nag an anti-tank guided missile and Pralay a surface-to-surface quasi-ballistic missile; Astra is the air-to-air missile.",
+      "facts": [
+        {
+          "claim": "DRDO's own list names 'Surface to Air Missile Akash NG', 'Beyond Visual Range Air-to-Air Missile (BVRAAM) Astra Mk-II', 'Anti-Tank NAG Missile System', 'Surface to Surface Missile Pralay', 'Air-to-Surface Missile Rudram-2' and the 'Pinaka Multiple Launch Rocket System'.",
+          "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663"
+        },
+        {
+          "claim": "Pralay is an indigenously developed solid-propellant quasi-ballistic missile, developed by Research Centre Imarat with other DRDO laboratories; two user evaluation flight-tests were held on 28 and 29 July 2025 from Dr APJ Abdul Kalam Island off Odisha.",
+          "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2149610"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-science-tech-12",
+      "mock": "mock-2027-2",
+      "kind": "new",
+      "spare": false,
+      "concept": null,
+      "hook": "sci-002",
+      "subject": "science-tech",
+      "topic": "biotechnology",
+      "format": "direct",
+      "difficulty": "easy",
+      "stem": "'Optogenetics', for which the Nobel Prize in Physiology or Medicine for 2026 was awarded, is a method in which",
+      "options": {
+        "a": "fibre-optic cameras are passed into the body to examine the internal organs from the inside",
+        "b": "the bases of a person's DNA are tagged with fluorescent dyes and read one by one by a laser",
+        "c": "nerve cells are given the gene for a light-sensitive protein and then controlled with light",
+        "d": "pulses of laser light are used to reshape the cornea of the eye and correct defects of vision"
+      },
+      "answer": "c",
+      "explanation": "Optogenetics joins optics and genetics: a gene makes chosen cells respond to light.\n\n**(c) is correct.** Channelrhodopsin is a protein that opens a channel for ions when blue light falls on it. When its gene is put into nerve cells, a flash of light sets off a nerve signal, so chosen nerve cells can be switched on at will. This shows which nerve circuits lie behind a memory, a feeling or a behaviour.\n\n**(a)** describes endoscopy. **(b)** describes a way of sequencing DNA. **(d)** describes laser surgery of the eye. None of them puts a gene into a cell.\n\n**Also learn:** Peter Hegemann and Georg Nagel found channelrhodopsin in *Chlamydomonas*, a single-celled alga that swims towards light. Karl Deisseroth made it work in nerve cells (2005) and then in the brains of living mice. The method is being tried to restore sight. The medicine prize is awarded by the Nobel Assembly at Karolinska Institutet.",
+      "whyLikely": "In the news in October 2026, when the Nobel Prize in Physiology or Medicine went to optogenetics.",
+      "newFact": "Optogenetics controls nerve cells with light after they are given the gene for a light-gated ion channel (channelrhodopsin, from an alga).",
+      "facts": [
+        {
+          "claim": "The 2026 Nobel Prize in Physiology or Medicine was awarded to Karl Deisseroth, Peter Hegemann and Georg Nagel 'for their discoveries concerning light-gated ion channels and optogenetics', a method for controlling nerve signals with light.",
+          "basis": "https://www.nobelprize.org/prizes/medicine/2026/press-release/"
+        },
+        {
+          "claim": "Channelrhodopsin, found in the single-celled alga Chlamydomonas, opens a channel when lit by blue light and ions flow into the cell; Deisseroth introduced its gene into rat nerve cells (published 2005) and two years later made it work in the brains of living mice; the method is being used in attempts to restore sight.",
+          "basis": "https://www.nobelprize.org/prizes/medicine/2026/press-release/"
+        },
+        {
+          "claim": "The Nobel Assembly at Karolinska Institutet awards the Nobel Prize in Physiology or Medicine.",
+          "basis": "https://www.nobelprize.org/prizes/medicine/2026/press-release/"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-science-tech-13",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": true,
+      "concept": "science-tech--ai-and-quantum-computing--what-ai-and-machine-learning-can-do-and-how-they-work",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "it-communication",
+      "format": "statement-reason",
+      "difficulty": "medium",
+      "stem": "Consider the following statements:\n\n**Statement I:**  \nGraphics processing units (GPUs) are widely used for training large artificial intelligence models.\n\n**Statement II:**  \nA GPU has many more processing cores than a central processing unit (CPU) and can carry out thousands of operations at the same time.\n\nWhich one of the following is correct in respect of the above statements?",
+      "options": {
+        "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+        "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+        "c": "Statement I is correct but Statement II is not correct",
+        "d": "Statement I is not correct but Statement II is correct"
+      },
+      "answer": "a",
+      "explanation": "Training an AI model means repeating a vast number of simple calculations, and that suits hardware built for parallel work.\n\n**Statement I is correct.** Deep learning passes huge quantities of data through neural networks, and GPUs have become the key hardware for it. The IndiaAI Mission accordingly plans a public computing facility of 10,000 or more GPUs.\n\n**Statement II is correct and is the reason.** A CPU has a few cores and is good at doing tasks one after another. A GPU has hundreds of cores and breaks a problem into a great many parts that are worked out at once. The calculations of a neural network can be split up in just this way.\n\n**Also learn:** GPUs were first made to draw the graphics of computer games. The IndiaAI Mission was approved in March 2024 with an outlay of Rs 10,371.92 crore; it also covers indigenous foundational models, a datasets platform, financing of start-ups and safe and trusted AI.",
+      "whyLikely": "AI was asked in 2020, 2025 and 2026, last on how large language models work; the hardware on which they are trained has not been asked.",
+      "newFact": "AI models are trained on GPUs because a GPU has many cores that do thousands of calculations in parallel.",
+      "facts": [
+        {
+          "claim": "A CPU has a few cores and is good for serial processing; a GPU is composed of hundreds of cores that can handle thousands of threads simultaneously (parallel processing); GPUs break problems into thousands of separate tasks worked out at once; GPUs have become key to deep learning; they were first used for graphics.",
+          "basis": "https://blogs.nvidia.com/blog/whats-the-difference-between-a-cpu-and-a-gpu/"
+        },
+        {
+          "claim": "The Cabinet approved the IndiaAI Mission on 7 March 2024 with an outlay of Rs 10,371.92 crore; its compute pillar is to have 10,000 or more GPUs through public-private partnership; other components include the Innovation Centre for indigenous foundational models, the Datasets Platform, Startup Financing and Safe & Trusted AI.",
+          "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2012355"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-science-tech-14",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": true,
+      "concept": "science-tech--biotechnology-and-genetic-engineering--genome-sequencing-ome-terms-and-india-s-genome-project",
+      "hook": null,
+      "subject": "science-tech",
+      "topic": "biotechnology",
+      "format": "statements-how-many",
+      "difficulty": "hard",
+      "stem": "With reference to the findings of the Human Genome Project, which sequenced the human genome, consider the following statements:\n\n1. At a large number of locations in the genome, the DNA of one person differs from that of another by a single base.\n\n2. Among the human chromosomes, chromosome 1 has the most genes and the Y chromosome the fewest.\n\n3. The functions of more than half of the genes that it discovered were unknown.\n\nHow many of the above statements are correct?",
+      "options": {
+        "a": "Only one",
+        "b": "Only two",
+        "c": "All three",
+        "d": "None"
+      },
+      "answer": "c",
+      "explanation": "All three are among the 'salient features of the human genome' that NCERT lists from the Human Genome Project.\n\n**1 is correct.** Such single-base differences are called single nucleotide polymorphisms (SNPs, said as 'snips'). About 1.4 million such locations were identified.\n\n**2 is correct.** Chromosome 1 has the most genes (2,968) and the Y chromosome the fewest (231).\n\n**3 is correct.** The functions were unknown for over 50 per cent of the genes discovered, which is why reading a genome is only the first step.\n\n**Also learn:** SNPs help in finding the places on chromosomes that are linked with diseases, and in tracing human history. Catalogues of genetic variation, such as that of the GenomeIndia Project, build on this. The largest known human gene is dystrophin, with 2.4 million bases, while an average gene has about 3,000. Repeated sequences make up a very large part of the genome.",
+      "whyLikely": "Asked in 2016 (transcriptome), 2017 (uses of sequencing) and 2026 (GenomeIndia Project); single-base differences (SNPs) and the spread of genes over the chromosomes have not been asked.",
+      "newFact": "The Human Genome Project found about 1.4 million SNP locations, most genes on chromosome 1 and fewest on Y, and no known function for over half the genes.",
+      "facts": [
+        {
+          "claim": "Scientists have identified about 1.4 million locations where single-base DNA differences (SNPs) occur in humans; this helps in finding chromosomal locations for disease-associated sequences and tracing human history.",
+          "basis": "NCERT Class 12 Biology, Chapter 5 'Molecular Basis of Inheritance', section 5.9.1 'Salient Features of Human Genome'"
+        },
+        {
+          "claim": "Chromosome 1 has most genes (2968), and the Y has the fewest (231).",
+          "basis": "NCERT Class 12 Biology, Chapter 5 'Molecular Basis of Inheritance', section 5.9.1 'Salient Features of Human Genome'"
+        },
+        {
+          "claim": "The functions are unknown for over 50 per cent of the discovered genes; the largest known human gene is dystrophin at 2.4 million bases; the average gene consists of 3000 bases; repeated sequences make up a very large portion of the human genome.",
+          "basis": "NCERT Class 12 Biology, Chapter 5 'Molecular Basis of Inheritance', section 5.9.1 'Salient Features of Human Genome'"
+        }
+      ],
+      "asOf": null
+    }
+  ],
+  "notes": [
+    "mk27b-science-tech-01: a second Wolbachia strategy exists (releasing only males so that eggs do not hatch); all three statements hold for both, and the explanation describes the World Mosquito Program's method, which is the source used.",
+    "mk27b-science-tech-03: ISRO's GSLV-F18 page carries the date 28 October 2026 while the hook says 30 October; the question says only 'launched in 2026'. 'About 36,000 km' and the receiver-timing line in the explanation are standard facts, not taken from the ISRO pages.",
+    "mk27b-science-tech-04: the brown dwarf and Type Ia supernova lines in the explanation are standard astronomy and were not checked on an opened page; the key rests on NASA's page.",
+    "mk27b-science-tech-05: option (b) describes peer-to-peer lending platforms; a checker may want to confirm no reader could take it as 'decentralised finance'. The BIS definition (services run by smart contracts on a blockchain) is the basis.",
+    "mk27b-science-tech-07: NCERT describes the alkaline hydrogen-oxygen cell and the US DOE page the proton-exchange cell of vehicles; hydrogen at the anode and oxygen at the cathode is true of both. The '40 per cent for thermal plants' figure was left out because the NCERT line was cut off in extraction.",
+    "mk27b-science-tech-08: statement 4 and the 1,000-km network are recent (PIB, April 2026); the year of ISRO's 300 m free-space demonstration is not stated because the ISRO page gives no date.",
+    "mk27b-science-tech-10: the IGCAR page on the FBTR did not give the reactor's rating or coolant, so those are left out; statement 1 rests on the PIB release of 26 June 2026. The 'hybrid' label and temperature range are from the US DOE page; the hook's '530 degrees C' was not confirmed on an official page and is not used.",
+    "mk27b-science-tech-11: no defence hook exists, so this is static new ground. The types are taken from DRDO's Foundation Day release (PIB, 1 January 2026), which names Akash NG and Astra Mk-II; the question uses the family names Akash and Astra.",
+    "mk27b-science-tech-13 (spare): 'widely used' in Statement I rests on the maker's own page (NVIDIA) and on the IndiaAI Mission's plan for 10,000 or more GPUs; no neutral official page was opened for it.",
+    "mk27b-science-tech-14 (spare): the gene counts are NCERT's figures from the Human Genome Project and have since been revised; the statements are worded as the Project's findings. Statement 2's order (chromosome 1 most, Y fewest) still holds."
+  ]
+}

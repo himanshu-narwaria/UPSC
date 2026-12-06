@@ -1,0 +1,56 @@
+# Writer doubts: 2024 env-geo option questions
+
+One line per claim that I am less than sure of or that rests on a non-official source.
+
+- op-2024-gs-001-2-1: "Nitrogen is not a greenhouse gas" rests on the Hong Kong Observatory page (an official met service, but not Indian or UN); NCERT only lists the main GHGs.
+- op-2024-gs-005-a-1: "Algeria is Africa's largest country" is from Wikipedia. The Morocco phosphate reserves figure is from USGS MCS 2026, read with `pdftotext -raw` because the columns fused in layout mode.
+- op-2024-gs-005-b-1: Namib along the Atlantic coast, Benguela flowing north, and the Kalahari covering much of Botswana are all from Wikipedia.
+- op-2024-gs-006-b-1: The Gomati's source (Gomat Taal, Pilibhit) and its being fed by groundwater are from Wikipedia. NCERT confirms only that it is a left-bank tributary.
+- op-2024-gs-008-1-1: Finland's land borders (Sweden, Norway, Russia) are from Wikipedia.
+- op-2024-gs-008-2-1: Kiel Canal facts (98 km; Brunsbüttel to Holtenau; North Sea to Baltic) are from Wikipedia.
+- op-2024-gs-008-3-1: Svalbard's status (1920 Treaty, part of Norway since 1925) and the Norway–Russia land border are from Wikipedia.
+- op-2024-gs-008-4-1: Kaliningrad on the Baltic and Baltiysk being Russia's only ice-free Baltic port are from Wikipedia.
+- op-2024-gs-009-2-1: The Subarnarekha's source near Ranchi, its course through three States to Talsari, and Hundru Falls are from Wikipedia.
+- op-2024-gs-009-3-1: Jog Falls on the Sharavati (253 m, four cascades, Sagar taluk) is from Wikipedia.
+- op-2024-gs-010-1-1: The Vosges and Black Forest uplift with the Rhine graben is from Wikipedia. The NCERT Class VI block-mountain example is cited from memory of the pre-2024 edition; I did not open it this session.
+- op-2024-gs-010-2-1: Alps from the African–Eurasian collision, the Danube rising in the Black Forest, the Rhine in Graubünden, and Mont Blanc on the Franco-Italian border are all from Wikipedia. The Mont Blanc summit border is itself disputed between France and Italy.
+- op-2024-gs-010-3-1: All three "old fold" claims (Aravalli, Appalachians, Urals) are from Wikipedia plus the NCERT Class VI edition cited from memory. The Urals are sometimes described as old but rejuvenated.
+- op-2024-gs-010-4-1: Andes from Nazca subduction is from Wikipedia. NCERT confirms only the position of the Nazca plate.
+- op-2024-gs-013-b-1: The name "China type" for Cfa comes from Goh Cheng Leong (a standard textbook, not NCERT). Goh's "China type" is the warm temperate eastern margin, not exactly Koeppen Cfa.
+- op-2024-gs-015-3-1: The countries crossed by the Tropic of Capricorn (and that Zimbabwe is not crossed) are from the Wikipedia table.
+- op-2024-gs-015-4-1: The countries crossed by the Arctic Circle are from Wikipedia. That Estonia, Latvia and the UK lie wholly south of it is from general latitude knowledge.
+- op-2024-gs-016-c-1: The Kikori River in PNG flowing to the Gulf of Papua is from Wikipedia.
+- op-2024-gs-016-d-1: Río de la Plata formed by the Paraná and Uruguay is from Wikipedia. The distractor facts (Pilcomayo, Negro) are also from general knowledge.
+- op-2024-gs-018-2-1: Centipede biology (one pair of legs per segment, venomous predators) is from Wikipedia.
+- op-2024-gs-018-4-1: Termite gut symbionts are from Wikipedia.
+- op-2024-gs-018-5-1: Trichogramma as an egg parasitoid is from Wikipedia. Its use on Indian sugarcane, cotton and rice is from general knowledge.
+- op-2024-gs-019-1-1: Peanut geocarpy (underground pods) is from Wikipedia. The kharif claim is from NCERT.
+- op-2024-gs-019-2-1: Horse-gram = kulthi is from Wikipedia. Chana, masoor, urad and moong rest on standard usage; I did not open an official MSP list.
+- op-2024-gs-019-3-1: "About 90% of soybean from MP and Maharashtra" is NCERT's figure and may be dated. The explanation's reference to black soils is my own gloss.
+- op-2024-gs-020-1-1: The Act text was read from the NTCA-hosted copy of the 2022 Amendment Act, not from the Gazette or India Code directly. The remark that UPSC "likely" dropped Q20 because of the amendment is my inference.
+- op-2024-gs-020-2-1: Indian flying fox diet, roosting and pollination are from Wikipedia.
+- op-2024-gs-021-c-1: Cicada tymbals, froghopper foam and pond skater surface tension are from Wikipedia.
+- op-2024-gs-022-2-1: Chicle from Manilkara is from Wikipedia. The synthetic gum-base polymers (polyvinyl acetate, polyisobutylene) are from general knowledge.
+- op-2024-gs-023-1-1: Indri facts are from Wikipedia.
+- op-2024-gs-023-2-1: Komodo NP (Indonesia, 1980, UNESCO 1991) is from Wikipedia. Elk range is from general knowledge.
+- op-2024-gs-023-3-1: Bonobo range (south of the Congo River, DRC only) is from Wikipedia.
+- op-2024-gs-025-3-1: Black panther melanism, Panthera membership and the separate snow and clouded leopards are from Wikipedia. "Male leopards scent-mark" in the explanation is from general knowledge.
+- op-2024-gs-025-2-1: The February 2023 South Africa batch (12 cheetahs) rests on a PIB link seen only in search results, not opened.
+- op-2024-gs-026-a-1: WEF platform; I opened the 2024 WEF report PDF but not a WEF platform page. "With Bain & Company" is from that report.
+- op-2024-gs-028-c-1: Santalum album as a root hemiparasite is from Wikipedia. Wikipedia's stated native range for S. album (Indonesia, Philippines, W Australia) differs from the common Indian view, so I left nativity out.
+- op-2024-gs-029-3-1: Poison dart frog range and aposematism are from Wikipedia.
+- op-2024-gs-030-1-1: Cashew origin, Portuguese spread and the accessory fruit are from Wikipedia.
+- op-2024-gs-030-3-1: Red sanders endemic to the southern Eastern Ghats is from Wikipedia. Its Fabaceae family I inferred from the genus Pterocarpus; I did not read it in the species article text.
+- op-2024-gs-039-d-1: Membrane bioreactor features (small footprint, effluent quality) are from Wikipedia.
+- op-2024-gs-067-3-1: Nigeria's population (over 240 million), capital and Niger Delta are from Wikipedia. The population figure is time-sensitive, but only "most populous in Africa" is tested.
+- op-2024-gs-067-5-1: South Africa's three capitals, its enclosing of Lesotho, and its coastline are from Wikipedia.
+- op-2024-gs-067-4-1: Seoul's latitude, the Yellow Sea and the Korea Strait are from Wikipedia.
+- op-2024-gs-067-2-1: The Kuroshio as a warm current is from Wikipedia and an NCERT figure. Oyashio's description is from general knowledge.
+- op-2024-gs-067-1-1: Etna in Sicily, the Apennines and Rome on the Tiber are from Wikipedia. The Po flowing to the Adriatic is from general knowledge.
+- op-2024-gs-079-a-1: The 49th parallel, Niagara and Lake Michigan are from Wikipedia. The "longest international border" line in the explanation is from general knowledge.
+- op-2024-gs-079-b-1: The Tierra del Fuego division (about two-thirds Chilean) and Cape Horn are from Wikipedia.
+- op-2024-gs-079-d-1: Kazakhstan's borders, Caspian coast and capital history are from Wikipedia.
+- op-2024-gs-088-1-1: The distractor pipelines (Saudi East-West/Abqaiq–Yanbu, Eilat–Ashkelon, Kirkuk–Ceyhan) are from general knowledge. EIA confirms only SUMED and the Saudi East-West line.
+- op-2024-gs-089-1-1: Bab-el-Mandeb as the Red Sea's link to the Gulf of Aden is from Wikipedia and general knowledge. "No permanent river flows in" is my gloss.
+- op-2024-gs-090-d-1: FGD producing gypsum is from Wikipedia; I could not open the EPA FGD fact sheets (403/404).
+- op-2024-gs-096-2-1: The April 2026 entry into force of the 2040 amendment is as read on the EC climate-law page.

@@ -1,0 +1,4 @@
+﻿- Slots 12, 16, 24, 29, 31 and s4: standard textbook types (innings average, mark-up then discount, train past a platform, election margin, compound-interest amounts, two articles at the same selling price). The writer's numbers and wording are its own, but check they are not near-copies of well-known questions.
+- Slot 18 (escalator): the stem states its assumptions (steady climbing rate, same escalator speed both days, meaning of "visible steps"). Brute force gave only 60.
+- Slot 11 (second meeting of two runners): the stem does not say whether "meeting" means head-on only or also catching up. The writer found no catch-up before 450 s, so the key is 150 m under either reading; confirm.
+- Slot 25: one wrong option is 72.25 sq cm, a decimal among whole numbers; it may look odd.

@@ -1,0 +1,769 @@
+{
+ "group": "science-tech",
+ "subjects": [
+  "science-tech"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "round": "r2",
+ "mocks": {
+  "mock-2027-2": {
+   "label": "Second mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 12,
+   "spares": 2,
+   "formats": {
+    "pairs-how-many": 1,
+    "statements-how-many": 1,
+    "direct": 3,
+    "statements-code": 7
+   },
+   "slots": [
+    {
+     "slot": "mk27b-science-tech-01",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biology-health",
+     "concept": {
+      "id": "science-tech--microbes-viruses-and-infectious-disease--aedes-borne-viral-diseases-dengue-zika-and-wolbachia-control",
+      "name": "Aedes-borne viral diseases (dengue, Zika) and Wolbachia control",
+      "theme": "Microbes, viruses and infectious disease",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2023
+      ],
+      "core": "Aedes aegypti spreads dengue, Zika and chikungunya; Zika can also pass through sex and from mother to foetus. The Wolbachia method puts a bacterium into Aedes mosquitoes that reduces their ability to transmit these viruses.",
+      "twist": "2017 asked whether Zika shares dengue's mosquito and can spread sexually (both yes); 2023 asked what the Wolbachia method is for (controlling the same mosquito-borne viral diseases).",
+      "pyqs": [
+       {
+        "id": "2017-gs-031",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. In tropical regions, Zika virus disease is transmitted by the same mosquito that transmits dengue.\n2. Sexual transmission of Zika virus disease is possible.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-067",
+        "year": 2023,
+        "format": "direct",
+        "stem": "‘Wolbachia method’ is sometimes talked about with reference to which one of the following?",
+        "options": {
+         "a": "Controlling the viral diseases spread by mosquitoes",
+         "b": "Converting crop residues into packing material",
+         "c": "Producing biodegradable plastics",
+         "d": "Producing biochar from thermochemical conversion of biomass"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to dengue, consider the following statements:\n\n1. It is caused by a virus that has four serotypes.\n\n2. A second infection carries a greater risk of severe dengue than the first.\n\n3. The mosquitoes that spread it bite mainly at night.\n\n4. No vaccine against it has been licensed in any country.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 and 4 only",
+         "c": "1, 2 and 3 only",
+         "d": "1, 2 and 4 only"
+        },
+        "answer": "a",
+        "newFact": "Dengue virus has four serotypes, a second infection is riskier, Aedes bites by day, and a dengue vaccine is licensed in some countries."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-02",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biology-health",
+     "concept": {
+      "id": "science-tech--microbes-viruses-and-infectious-disease--where-microbes-live-biofilms-gut-probiotics-extremophiles",
+      "name": "Where microbes live: biofilms, gut probiotics, extremophiles",
+      "theme": "Microbes, viruses and infectious disease",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2023
+      ],
+      "core": "Microbes live almost everywhere: as biofilms on medical implants and food-processing surfaces, as natural residents of the human gut (the bacteria and yeasts sold as probiotics, some of which help digest milk sugar), and as extremophiles that grow above 100 degrees C, below 0 degrees C or below pH 3.",
+      "twist": "2022 asked two such sets in one paper (biofilms, all true; probiotics, with the trap that probiotic organisms do not occur naturally in the gut); 2023 switched to extremophiles in a 'how many' format (all three true).",
+      "pyqs": [
+       {
+        "id": "2022-gs-037",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Biofilms can form on medical implants within human tissues.\n2. Biofilms can form on food and food processing surfaces.\n3. Biofilms can exhibit antibiotic resistance.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-038",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of probiotics:\n\n1. Probiotics are made of both bacteria and yeast.\n2. The organisms in probiotics are found in foods we ingest but they do not naturally occur in our gut.\n3. Probiotics help in the digestion of milk sugars.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "1 and 3",
+         "d": "2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-018",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\n1. Some microorganisms can grow in environments with temperature above the boiling point of water.\n2. Some microorganisms can grow in environments with temperature below the freezing point of water.\n3. Some microorganisms can grow in highly acidic environment with a pH below 3.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following pairs:\n\n|  | Group of microorganisms | Habitat in which they typically thrive |\n|---|---|---|\n| 1. | Halophiles | Hot, acidic springs |\n| 2. | Thermoacidophiles | Marshy areas and the gut of cattle |\n| 3. | Methanogens | Extremely salty waters |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d",
+        "newFact": "Halophiles live in very salty water, thermoacidophiles in hot acidic springs, and methanogens in marshes and the gut of ruminants."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-03",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "space",
+     "concept": {
+      "id": "science-tech--satellite-navigation--regional-satellite-navigation-navic-irnss-and-japan-s-qzss",
+      "name": "Regional satellite navigation: NavIC (IRNSS) and Japan's QZSS",
+      "theme": "Satellite navigation",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2023
+      ],
+      "core": "Global systems are GPS (USA), GLONASS (Russia), Galileo (EU) and BeiDou (China); regional ones are India's NavIC and Japan's QZSS. NavIC has seven satellites, three geostationary and four geosynchronous, and covers India and about 1,500 km beyond its borders.",
+      "twist": "2018 tested NavIC's constellation, its coverage figure and a false claim of global coverage by 2019; 2023 asked which country has its own system (Japan), among countries that do not.",
+      "pyqs": [
+       {
+        "id": "2018-gs-061",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to the Indian Regional Navigation Satellite System (IRNSS), consider the following statements:\n\n1. IRNSS has three satellites in geostationary and four satellites in geosynchronous orbits.\n2. IRNSS covers entire India and about 5500 sq. km beyond its borders.\n3. India will have its own satellite navigation system with full global coverage by the middle of 2019.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "None"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2023-gs-057",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Which one of the following countries has its own Satellite Navigation System?",
+        "options": {
+         "a": "Australia",
+         "b": "Canada",
+         "c": "Israel",
+         "d": "Japan"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to India's NavIC (Navigation with Indian Constellation), consider the following statements:\n\n1. It offers a Standard Positioning Service for civilian users and a Restricted Service for strategic users.\n\n2. Its civilian signals are designed to be interoperable with those of GPS, GLONASS, Galileo and BeiDou.\n\n3. The International Maritime Organization has recognised it as a component of the World-Wide Radio Navigation System.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1, 2 and 3",
+         "d": "1 and 3 only"
+        },
+        "answer": "c",
+        "newFact": "NavIC has a civilian SPS and a restricted RS, is interoperable with the four global systems, and is recognised by the IMO as part of the World-Wide Radio Navigation System."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-04",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "space",
+     "concept": {
+      "id": "science-tech--astrophysics-and-gravitational-waves--stars-and-their-life-cycle-giants-vs-dwarfs-pulsars-cepheids",
+      "name": "Stars and their life cycle: giants vs dwarfs, pulsars, cepheids",
+      "theme": "Astrophysics and gravitational waves",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024
+      ],
+      "core": "Massive stars fuse their fuel much faster and so live much shorter lives than dwarf stars; when massive stars run out of fuel and collapse they can form neutron stars seen as pulsars. Cepheids are stars that brighten and dim at a regular period, and nebulae are clouds of gas and dust.",
+      "twist": "2023 matched cepheids, nebulae and pulsars against swapped descriptions (only pulsars right); 2024 used statement-reason, pairing a true reason (giants fuse faster) with a false claim (giants live longer).",
+      "pyqs": [
+       {
+        "id": "2023-gs-056",
+        "year": 2023,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Objects in space | Description |\n| --- | --- | --- |\n| 1. | Cepheids | Giant clouds of dust and gas in space |\n| 2. | Nebulae | Stars which brighten and dim periodically |\n| 3. | Pulsars | Neutron stars that are formed when massive stars run out of fuel and collapse |\n\nHow many of the above pairs are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-032",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nGiant stars live much longer than dwarf stars.\n\n**Statement-II:**  \nCompared to dwarf stars, giant stars have a greater rate of nuclear reactions.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Sun is expected to end its life as a white dwarf and not in a supernova explosion.\n\n**Statement II:**  \nA star of any mass turns into a white dwarf once its nuclear fuel is exhausted.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "c",
+        "newFact": "A Sun-like star ends as a white dwarf; only massive stars explode as supernovae and leave neutron stars or black holes."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-05",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--blockchain-and-the-decentralised-web--decentralised-web-web-3-0-nfts-and-the-metaverse",
+      "name": "Decentralised web: Web 3.0, NFTs and the metaverse",
+      "theme": "Blockchain and the decentralised web",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2024
+      ],
+      "core": "Web 3.0 is a blockchain-based internet where users control their own data and networks are run collectively, not by one company. NFTs are unique, non-interchangeable blockchain tokens that can represent digital or physical assets, and the metaverse is a network of interoperable 3D virtual worlds where users can own virtual items.",
+      "twist": "2022 asked two sets in one paper (Web 3.0, all true; NFTs, with the trap that they trade at equivalency, which is what 'fungible' means); 2024 gave the definition and asked for the term (metaverse).",
+      "pyqs": [
+       {
+        "id": "2022-gs-032",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to Web 3.0, consider the following statements:\n\n1. Web 3.0 technology enables people to control their own data.\n2. In Web 3.0 world, there can be blockchain based social networks.\n3. Web 3.0 is operated by users collectively rather than a corporation.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-069",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to Non-Fungible Tokens (NFTs), consider the following statements:\n\n1. They enable the digital representation of physical assets.\n2. They are unique cryptographic tokens that exist on a blockchain.\n3. They can be traded or exchanged at equivalency and therefore can be used as a medium of commercial transactions.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-048",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which one of the following words/phrases is most appropriately used to denote “an interoperable network of 3D virtual worlds that can be accessed simultaneously by millions of users, who can exert property rights over virtual items”?",
+        "options": {
+         "a": "Big data analytics",
+         "b": "Cryptography",
+         "c": "Metaverse",
+         "d": "Virtual matrix"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "In the context of blockchain-based applications, a 'Decentralised Autonomous Organisation (DAO)' is best described as",
+        "options": {
+         "a": "a regulator set up by governments to license and supervise cryptocurrency exchanges",
+         "b": "an organisation run by rules coded in smart contracts, with decisions voted on by its token holders",
+         "c": "a company that issues a digital currency backed by the reserves of a central bank",
+         "d": "a consortium of banks that maintains a shared private ledger of inter-bank payments"
+        },
+        "answer": "b",
+        "newFact": "A DAO is an organisation governed by smart-contract rules and token-holder votes, with no central management."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-06",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "energy-nuclear",
+     "concept": {
+      "id": "science-tech--energy-technologies-nuclear-storage-and-biofuels--advanced-biofuels-algae-and-sustainable-aviation-fuel-feedst",
+      "name": "Advanced biofuels: algae and Sustainable Aviation Fuel feedstocks",
+      "theme": "Energy technologies: nuclear, storage and biofuels",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2024
+      ],
+      "core": "Biofuels can be made from algae grown on land (ponds, raceways, photobioreactors) as well as at sea, and Sustainable Aviation Fuel can be made from agricultural residues, corn grain, sewage sludge and wood waste. The barriers are costly technology and the large scale needed for viability.",
+      "twist": "2017 asked what limits algal biofuel in developing countries (trap: algae can be grown only in seas); 2024 asked which feedstocks can make SAF (all four).",
+      "pyqs": [
+       {
+        "id": "2017-gs-022",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "It is possible to produce algae based biofuels, but what is/are the likely limitation(s) of developing countries in promoting this industry?\n\n1. Production of algae based biofuels is possible in seas only and not on continents.\n2. Setting up and engineering the algae based biofuel production requires high level of expertise/technology until the construction is completed.\n3. Economically viable production necessitates the setting up of large scale facilities which may raise ecological and social concerns.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-046",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Consider the following materials:\n\n1. Agricultural residues\n2. Corn grain\n3. Wastewater treatment sludge\n4. Wood mill waste\n\nWhich of the above can be used as feedstock for producing Sustainable Aviation Fuel?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 and 4 only",
+         "c": "1, 2, 3 and 4",
+         "d": "1, 3 and 4 only"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to Sustainable Aviation Fuel (SAF), consider the following statements:\n\n1. It consists of hydrocarbons chemically similar to conventional aviation turbine fuel and can be used blended with it in existing aircraft engines.\n\n2. An aircraft engine burning it releases no carbon dioxide.\n\n3. Its use can reduce the emissions that an airline has to offset under CORSIA, a scheme of the International Civil Aviation Organization.\n\n4. India's indicative targets for blending it in aviation turbine fuel apply to international flights.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "c",
+        "newFact": "SAF is a drop-in hydrocarbon fuel whose saving is over the life cycle, it lowers CORSIA offsets, and India's 1%, 2% and 5% targets are for international flights."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-07",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "energy-nuclear",
+     "concept": {
+      "id": "science-tech--hydrogen-as-a-fuel--hydrogen-in-vehicles-h-cng-blends-and-fuel-cell-vehicles",
+      "name": "Hydrogen in vehicles: H-CNG blends and fuel cell vehicles",
+      "theme": "Hydrogen as a fuel",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Hydrogen can be blended with CNG (around a fifth by volume was proposed for buses) to cut CO2, carbon monoxide and hydrocarbon emissions, though it does not eliminate carbon monoxide and costs more. In a fuel cell, hydrogen combines with oxygen to make electricity and the only exhaust is water vapour; battery and fuel cell vehicles are alternative powertrains.",
+      "twist": "2019 tested H-CNG for buses (traps: it 'eliminates' CO and is cheaper); 2023 listed direct combustion, gas blending and fuel cells as uses of green hydrogen; 2024 asked what a fuel cell vehicle emits (water vapour); 2025 asked whether battery, fuel cell and fuel cell-hybrid vehicles are alternative powertrains (all three).",
+      "pyqs": [
+       {
+        "id": "2019-gs-043",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "In the context of proposals to the use of hydrogen-enriched CNG (H-CNG) as fuel for buses in public transport, consider the following statements:\n\n1. The main advantage of the use of H-CNG is the elimination of carbon monoxide emissions.\n2. H-CNG as fuel reduces carbon dioxide and hydrocarbon emissions.\n3. Hydrogen up to one-fifth by volume can be blended with CNG as fuel for buses.\n4. H-CNG makes the fuel less expensive than CNG.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-060",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "With reference to green hydrogen, consider the following statements:\n\n1. It can be used directly as a fuel for internal combustion.\n2. It can be blended with natural gas and used as fuel for heat or power generation.\n3. It can be used in the hydrogen fuel cell to run vehicles.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-037",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which one of the following is the exhaust pipe emission from Fuel Cell Electric Vehicles, powered by hydrogen?",
+        "options": {
+         "a": "Hydrogen peroxide",
+         "b": "Hydronium",
+         "c": "Oxygen",
+         "d": "Water vapour"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-041",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following types of vehicles:\n\nI. Full battery electric vehicles\n\nII. Hydrogen fuel cell vehicles\n\nIII. Fuel cell-electric hybrid vehicles\n\nHow many of the above are considered as alternative powertrain vehicles?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the use of hydrogen as a fuel for vehicles, consider the following statements:\n\n1. A vehicle that burns hydrogen in an internal combustion engine gives out only water vapour from its exhaust, just as a fuel cell vehicle does.\n\n2. Weight for weight, hydrogen carries nearly three times as much energy as petrol.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b",
+        "newFact": "A hydrogen internal combustion engine emits oxides of nitrogen, unlike a fuel cell, and hydrogen has about three times the energy of petrol by weight but very little by volume."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-08",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--ai-and-quantum-computing--quantum-computing-qubits-new-chips-and-the-national-quantum-",
+      "name": "Quantum computing: qubits, new chips and the National Quantum Mission",
+      "theme": "AI and quantum computing",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2025,
+       2026
+      ],
+      "core": "Quantum computers use qubits, which can be in a superposition of 0 and 1 and can be entangled. Microsoft's Majorana 1 chip (2025) aims at more stable topological qubits, and India's National Quantum Mission (2023) targets intermediate-scale computers of 50-1000 physical qubits through four thematic hubs.",
+      "twist": "2022 only asked the context of the word 'qubit'; 2025 tested a new chip and its maker (Microsoft, not AWS); 2026 tested the Indian mission's qubit target and hub structure.",
+      "pyqs": [
+       {
+        "id": "2022-gs-035",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Which one of the following is the context in which the term “qubit” is mentioned?",
+        "options": {
+         "a": "Cloud Services",
+         "b": "Quantum Computing",
+         "c": "Visible Light Communication Technologies",
+         "d": "Wireless Communication Technologies"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-047",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. It is expected that Majorana 1 chip will enable quantum computing.\n\nII. Majorana 1 chip has been introduced by Amazon Web Services (AWS).\n\nIII. Deep learning is a subset of machine learning.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-049",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to the National Quantum Mission (NQM) is/are correct?\n\n1. It aims at developing intermediate-scale quantum computers with 50 – 1000 physical qubits.\n2. Its implementation includes setting up of four Thematic Hubs (T-Hubs) in academic and national R&D institutes across India.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-09",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "it-communication"
+    },
+    {
+     "slot": "mk27b-science-tech-10",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "energy-nuclear"
+    },
+    {
+     "slot": "mk27b-science-tech-11",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "defence-tech"
+    },
+    {
+     "slot": "mk27b-science-tech-12",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "biotechnology"
+    },
+    {
+     "slot": "mk27b-science-tech-13",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--ai-and-quantum-computing--what-ai-and-machine-learning-can-do-and-how-they-work",
+      "name": "What AI and machine learning can do and how they work",
+      "theme": "AI and quantum computing",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2025,
+       2026
+      ],
+      "core": "Machine learning is a subset of AI, and deep learning a subset of machine learning. Large language models assign probabilities to possible next words and are trained by optimisation to reduce prediction error; their outputs can be biased. UPSC treats established uses such as energy optimisation, disease diagnosis and text-to-speech as AI tasks.",
+      "twist": "2020 asked which tasks AI could do (traps: 'meaningful' stories and songs, wireless power transmission); 2025 slipped 'deep learning is a subset of machine learning' into a quantum chip question; 2026 asked how LLMs work, with 'unbiased outputs' as the trap.",
+      "pyqs": [
+       {
+        "id": "2020-gs-038",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With the present state of development, Artificial Intelligence can effectively do which of the following?\n\n1. Bring down electricity consumption in industrial units\n2. Create meaningful short stories and songs\n3. Disease diagnosis\n4. Text-to-Speech Conversion\n5. Wireless transmission of electrical energy\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2, 3 and 5 only",
+         "b": "1, 3 and 4 only",
+         "c": "2, 4 and 5 only",
+         "d": "1, 2, 3, 4 and 5"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-047",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. It is expected that Majorana 1 chip will enable quantum computing.\n\nII. Majorana 1 chip has been introduced by Amazon Web Services (AWS).\n\nIII. Deep learning is a subset of machine learning.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-042",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to Large Language Models (LLMs) used in machine learning is/are correct?\n\n1. LLMs assign probabilities to the next possible words and then pick the one with the highest probability.\n2. LLMs process data through mathematical optimization to minimise prediction errors.\n3. LLMs produce unbiased outputs.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-science-tech-14",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "biotechnology",
+     "concept": {
+      "id": "science-tech--biotechnology-and-genetic-engineering--genome-sequencing-ome-terms-and-india-s-genome-project",
+      "name": "Genome sequencing, '-ome' terms and India's genome project",
+      "theme": "Biotechnology and genetic engineering",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2026
+      ],
+      "core": "The genome is all of an organism's DNA and the transcriptome all of its RNA transcripts (chiefly mRNA) at a given time. Sequencing genomes finds markers for traits such as disease resistance, speeds up breeding and reveals host-pathogen links; India's GenomeIndia Project (DBT-funded, a national project) catalogues the genetic diversity of Indians.",
+      "twist": "2016 asked the meaning of 'transcriptome'; 2017 asked how genome sequencing helps crop breeding (all three statements true); 2026 moved to an Indian project, with the trap that GenomeIndia is part of the international Human Genome Project.",
+      "pyqs": [
+       {
+        "id": "2016-gs-031",
+        "year": 2016,
+        "format": "direct",
+        "stem": "In the context of the developments in Bioinformatics, the term ‘transcriptome’, sometimes seen in the news, refers to",
+        "options": {
+         "a": "a range of enzymes used in genome editing",
+         "b": "the full range of mRNA molecules expressed by an organism",
+         "c": "the description of the mechanism of gene expression",
+         "d": "a mechanism of genetic mutations taking place in cells"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-045",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to agriculture in India, how can the technique of ‘genome sequencing’, often seen in the news, be used in the immediate future?\n\n1. Genome sequencing can be used to identify genetic markers for disease resistance and drought tolerance in various crop plants.\n2. This technique helps in reducing the time required to develop new varieties of crop plants.\n3. It can be used to decipher the host-pathogen relationships in crops.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-048",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to GenomeIndia Project is/are correct?\n\n1. It is a part of the Human Genome Project.\n2. The project is funded by the Department of Biotechnology (DBT), Government of India.\n3. Its primary aim is to build a catalogue of genetic diversity of the Indian population.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2029",
+        "stem": "Consider the following pairs:\n\n|  | Term | What it refers to |\n|---|---|---|\n| 1. | Proteome | The complete set of proteins made by a cell or an organism |\n| 2. | Exome | The part of the genome that does not code for proteins |\n| 3. | Metabolome | The complete set of genes of the microbes living in the gut |\n| 4. | Epigenome | The chemical marks on DNA that regulate gene activity without changing its sequence |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b",
+        "newFact": "Exome is the protein-coding part of the genome (about 1 per cent), the metabolome is the set of metabolites, the proteome the set of proteins, and the epigenome the regulating marks on DNA."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "hooksTaken": [
+  "cul-001",
+  "cul-002",
+  "cul-005",
+  "eco-001",
+  "eco-002",
+  "eco-006",
+  "eco-007",
+  "eco-008",
+  "eco-009",
+  "eco-012",
+  "eco-013",
+  "eco-021",
+  "env-003",
+  "env-005",
+  "env-008",
+  "env-009",
+  "env-012",
+  "env-014",
+  "env-015",
+  "env-026",
+  "geo-001",
+  "geo-002",
+  "geo-003",
+  "geo-004",
+  "geo-005",
+  "geo-007",
+  "geo-009",
+  "ir-001",
+  "ir-004",
+  "ir-005",
+  "ir-007",
+  "ir-009",
+  "ir-010",
+  "pol-001",
+  "pol-002",
+  "pol-003",
+  "pol-005",
+  "pol-007",
+  "pol-019",
+  "pol-020",
+  "sch-004",
+  "sch-006",
+  "sch-012",
+  "sci-001",
+  "sci-007",
+  "sci-013",
+  "sci-014",
+  "sci-017",
+  "sci-019"
+ ]
+}

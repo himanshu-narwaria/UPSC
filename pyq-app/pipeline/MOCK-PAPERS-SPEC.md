@@ -239,6 +239,24 @@ of a row size (UPSC's own four-row questions had "Only two" in 15 of 27), or con
 question. `node scripts/mock-build.mjs` then writes the papers a student opens (`Mock papers/`), and
 `node scripts/mock-check.mjs` sits each one in Chrome on a phone and a laptop.
 
+## A second round: more papers for the same exam
+
+In December 2026 the student asked for more than one paper for 2027. `mock_papers.py <command> --round r2`
+runs the same steps for `mock-2027-2` ("Second mock for Prelims 2027"), with its own folder: plan, drafts,
+checks, rejects and report under `pipeline/work/mock-papers/r2/`, and the paper in `data/mock-papers/mock-2027-2.json`.
+What changes for the writer and checker:
+
+- The plan leaves out every concept of the first 2027 paper, so a student who sits both meets no concept twice.
+- A concept may also be in the 2028 or 2029 paper. Then its slot carries `inOtherMocks`: that paper's question,
+  key and `newFact`. Ask a **different** fact from those too, as you would from a PYQ.
+- `hooksTaken` (top of each plan file) lists the hooks the first round used. Do not use them again.
+- Slot ids start `mk27b-`; everything else in this spec holds.
+- Acceptance also compares the new paper with the three accepted papers, for near-copies.
+- A question changed after its check (in round 2, two four-row how-many questions were turned into
+  statement codes, because "Only three" answered 6 of 8) goes to a fresh checker: `check/recheck-blind.json`
+  holds only those questions, and that checker's `check/recheck-verdicts.json` replaces their first verdicts.
+  `check/overrides.json` records a question left out on review (`{"<slot>": {"exclude": "reason"}}`).
+
 ## After the real paper
 
 When UPSC holds the exam and the paper is in the bank, run `python pipeline/mock_score.py <year>`. It counts

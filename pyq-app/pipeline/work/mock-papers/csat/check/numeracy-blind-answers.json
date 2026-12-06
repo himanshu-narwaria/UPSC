@@ -1,0 +1,212 @@
+[
+ {
+  "slot": "cs27-numeracy-19",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "LCM(6,8,10) = 120, so the numbers are 120k + 4: 4, 124, 244... The smallest with three digits is 124. Program scan of 100-999 gives 124 first."
+ },
+ {
+  "slot": "cs27-numeracy-01",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "Strictly increasing digits: any 3 of the digits 1-9 in one order (0 cannot appear, it would have to lead). C(9,3) = 84. Program count over 100-999 = 84."
+ },
+ {
+  "slot": "cs27-numeracy-06",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "12 = 3x2x2 gives 2^2 x 3 x 5 = 60; other shapes give 72, 96, 2048. Program: first n with 12 divisors is 60 (48 has 10; 72 and 96 have 12 but are larger)."
+ },
+ {
+  "slot": "cs27-numeracy-20",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "Multiples of 4: 75; of 6: 50; of both (12): 25. Exactly one of the two: (75 - 25) + (50 - 25) = 75. Program count = 75. (My first mental sum gave 50, the program corrected it: 50 is the trap of subtracting 25 once too often.)"
+ },
+ {
+  "slot": "cs27-numeracy-04",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "7p + 4q = 140 needs p a multiple of 4: p = 4, 8, 12, 16 with q = 28, 21, 14, 7 (p = 20 gives q = 0, not allowed). 4 ways. Program lists the same four."
+ },
+ {
+  "slot": "cs27-numeracy-15",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "Divisible by 8: B72 = 100B + 72, so B is even. Divisible by 9: 17 + A + B is a multiple of 9, so A + B = 1 or 10. Pairs: (1,0), (8,2), (6,4), (4,6), (2,8) = 5. Program over all 100 pairs gives the same 5."
+ },
+ {
+  "slot": "cs27-numeracy-25",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "l + w = 17, l^2 + w^2 = 169, so 2lw = 289 - 169 = 120 and area = 60 (sides 12 and 5). Program confirms."
+ },
+ {
+  "slot": "cs27-numeracy-16",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "1.25 x 0.90 = 1.125, profit 12.5% of cost. Exact fraction 1/8."
+ },
+ {
+  "slot": "cs27-numeracy-07",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "7 cycles 7,9,3,1: 2027 mod 4 = 3 gives 3. 3 cycles 3,9,7,1: 2026 mod 4 = 2 gives 9. 3 x 9 = 27, unit digit 7. Program with the full integers gives 7."
+ },
+ {
+  "slot": "cs27-numeracy-14",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "NATION has two N's: 6!/2! = 360 arrangements; N's together 5! = 120; apart 240. Program over distinct permutations: 360 total, 240 without NN."
+ },
+ {
+  "slot": "cs27-numeracy-28",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "In 30!: power of 3 = 10 + 3 + 1 = 14, power of 2 = 15 + 7 + 3 + 1 = 26; 6^n needs both, so n = 14. Program by repeated division gives 14."
+ },
+ {
+  "slot": "cs27-numeracy-30",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "n(n+1) is always even; it is a multiple of 3 when n = 0 or 2 mod 3: 33 + 33 = 66. Program count = 66."
+ },
+ {
+  "slot": "cs27-numeracy-13",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "(x + 1/x)^2 = 16 = x^2 + 1/x^2 + 2, so 14. Real roots exist (2 +/- root 3); both give 14 numerically."
+ },
+ {
+  "slot": "cs27-numeracy-26",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "10, 17, ..., 94: 13 terms, sum 13 x (10 + 94)/2 = 676. Program sum = 676."
+ },
+ {
+  "slot": "cs27-numeracy-12",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Total needed after 22 innings: 22 x 42 = 924; he has 800; so 124 in the two innings."
+ },
+ {
+  "slot": "cs27-numeracy-24",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "Speed 240/12 = 20 m/s; distance to clear the platform 240 + 360 = 600 m; 30 seconds."
+ },
+ {
+  "slot": "cs27-numeracy-02",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "(x - 12)(y - 12) = 144; 144 = 2^4 x 3^2 has 15 divisors, each a positive ordered pair; negative factor pairs cannot both exceed -12. 15. Program search gives 15."
+ },
+ {
+  "slot": "cs27-numeracy-10",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "All committees C(7,3) = 35 minus all-men C(4,3) = 4, so 31. Program over the 35 committees gives 31."
+ },
+ {
+  "slot": "cs27-numeracy-22",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "N = 2^x 3^y: x odd and a multiple of 3 gives x = 3; y even and 1 more than a multiple of 3 gives y = 4. N = 8 x 81 = 648 (648/2 = 18^2, 648/3 = 6^3). Program search gives 648 first."
+ },
+ {
+  "slot": "cs27-numeracy-s4",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "Costs: 1200/1.2 = 1000 and 1200/0.8 = 1500, total 2500; sold for 2400; loss 100 = 4% of the total cost. Base of the 4% is not stated in the option; cost price is the convention and the stem's own usage."
+ },
+ {
+  "slot": "cs27-numeracy-09",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "Numbers are 12a and 12b with a, b coprime and ab = 30: (1,30), (2,15), (3,10), (5,6): 4 pairs. Program lists (12,360), (24,180), (36,120), (60,72)."
+ },
+ {
+  "slot": "cs27-numeracy-27",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "A: 40,000 x 6 + 30,000 x 6 = 4,20,000; B: 60,000 x 8 = 4,80,000; ratio 7 : 8; B gets 33,000 x 8/15 = 17,600. Month-by-month program gives the same."
+ },
+ {
+  "slot": "cs27-numeracy-03",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "5k - 6 = 3k + 6 gives k = 6: 30 boys and 18 girls, 48 students; after the change 24 and 24, still 48. Program finds only (30, 18)."
+ },
+ {
+  "slot": "cs27-numeracy-s3",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "10a + b = 4(a + b) gives b = 2a (12, 24, 36, 48); adding 27 reverses the digits when b - a = 3, so 36 (36 + 27 = 63). Program finds only 36."
+ },
+ {
+  "slot": "cs27-numeracy-05",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "5^2 = 25 and 7^2 = 49 both leave 1 on division by 12, so odd powers leave 5 and 7; 5 + 7 = 12, remainder 0. pow() check gives 0."
+ },
+ {
+  "slot": "cs27-numeracy-29",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "Margin = 58% - 42% = 16% of valid votes = 1,440, so 9,000 valid votes."
+ },
+ {
+  "slot": "cs27-numeracy-s2",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "Product odd only if both digits are odd: C(5,2) = 10 of C(9,2) = 36 pairs; even 26/36 = 13/18. Program over the 36 pairs gives 13/18."
+ },
+ {
+  "slot": "cs27-numeracy-11",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "First meeting at t = 150 s, 750 m from A's end. A turns at the far end at 240 s; B reaches A's end at 400 s (A then at 400 m, heading back; A has not caught B, that would need 600 s). They close the 400 m at 8 m/s in 50 s: second meeting at t = 450 s, 150 m from A's end. Simulation confirms meetings at 150 s (750 m) and 450 s (150 m), with no overtaking in between."
+ },
+ {
+  "slot": "cs27-numeracy-21",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Each replacement keeps 32/40 = 4/5 of the milk: 40 x 0.8 x 0.8 = 25.6 litres. Exact fraction 128/5."
+ },
+ {
+  "slot": "cs27-numeracy-31",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "6655/6050 = 1.1, so the rate is 10%; sum = 6050/1.21 = 5,000."
+ },
+ {
+  "slot": "cs27-numeracy-17",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Together 4 days: 4 x (1/12 + 1/18) = 5/9 done; 4/9 left; B needs (4/9) x 18 = 8 days."
+ },
+ {
+  "slot": "cs27-numeracy-18",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "Let the escalator bring e steps for each step of Ravi's at the first rate. N = 30 + 30e and, at double rate (half the time per step), N = 40 + 20e; so e = 1 and N = 60. Program scan of N gives only 60."
+ },
+ {
+  "slot": "cs27-numeracy-s1",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Only perfect squares have an odd number of divisors: 1, 4, 9, ..., 100 = 10 numbers. Program count = 10."
+ },
+ {
+  "slot": "cs27-numeracy-08",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Prime sums 2, 3, 5, 7, 11 occur in 1 + 2 + 4 + 6 + 2 = 15 of 36 outcomes = 5/12. Program over 36 outcomes gives 5/12."
+ },
+ {
+  "slot": "cs27-numeracy-23",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "4! = 24 and every later factorial is a multiple of 12, so the remainder is that of 1 + 2 + 6 = 9. Program with the full sum gives 9."
+ }
+]

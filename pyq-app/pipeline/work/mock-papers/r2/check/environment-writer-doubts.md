@@ -1,0 +1,10 @@
+﻿- mk27b-environment-13: date the 2022 e-waste rules came into force (1 April 2023) and the two-year validity of EPR certificates rest on a law-firm summary and the FAO legal database summary; gazette text not opened.
+- mk27b-environment-16: clouded leopard as Meghalaya's State animal rests on Wikipedia and a news report only; rest from PIB.
+- mk27b-environment-14: red mud (Bayer process), blast furnace slag, spent wash (distilleries) rest on standard texts; only CPCB guideline titles opened.
+- mk27b-environment-15: Rio+20 replacing the Commission on Sustainable Development with the high-level political forum cited to "The Future We Want" para 84 from memory, plus Wikipedia.
+- mk27b-environment-02: range facts for three animals from Wikipedia.
+- mk27b-environment-12: filter feeders and barracuda facts from standard zoology; no page opened.
+- mk27b-environment-17 (spare): Frankia and leghaemoglobin facts cited to the pre-2023 NCERT Class XI "Mineral Nutrition" chapter.
+- mk27b-environment-11: statement I rests on India's Fourth Biennial Update Report, section 2.7.3 (2020: enteric fermentation 54.84%, agricultural soils 23.26%, rice 16.68%).
+- mk27b-environment-05: Japan JCM under Article 6.2 and India's Green Credit Programme (EPA basis, ICFRE administrator); all three statements correct.
+- Difficulty: no question marked easy; judge fairly.

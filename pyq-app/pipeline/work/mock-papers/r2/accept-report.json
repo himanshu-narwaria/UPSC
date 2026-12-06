@@ -1,0 +1,72 @@
+{
+ "papers": {
+  "mock-2027-2": {
+   "questions": 100,
+   "subjects": {
+    "history-modern": 6,
+    "economy": 17,
+    "environment": 16,
+    "history-ancient": 7,
+    "current-ir": 11,
+    "polity": 13,
+    "science-tech": 12,
+    "art-culture": 4,
+    "history-medieval": 2,
+    "geography": 12
+   },
+   "formats": {
+    "statements-code": 52,
+    "direct": 22,
+    "statement-reason": 8,
+    "statements-how-many": 8,
+    "pairs-how-many": 4,
+    "pairs-code": 6
+   },
+   "answers": {
+    "a": 24,
+    "b": 25,
+    "c": 25,
+    "d": 26
+   },
+   "status": {
+    "checked-web": 86,
+    "checked": 14
+   },
+   "difficulty": {
+    "medium": 59,
+    "easy": 20,
+    "hard": 21
+   },
+   "kind": {
+    "concept": 80,
+    "new": 20
+   },
+   "sparesUsed": 2,
+   "keyLongest": "3 of 22 direct questions",
+   "codeShapes": {
+    "2 rows, 1 correct": 8,
+    "2 rows, 2 correct": 4,
+    "3 rows, 1 correct": 7,
+    "3 rows, 2 correct": 14,
+    "3 rows, 3 correct": 10,
+    "4 rows, 2 correct": 1,
+    "4 rows, 3 correct": 8
+   },
+   "howMany": {
+    "3 rows": {
+     "1": 4,
+     "2": 2
+    },
+    "4 rows": {
+     "2": 2,
+     "3": 4
+    }
+   }
+  }
+ },
+ "problems": [],
+ "rejected": {
+  "checker": 1,
+  "excluded": 1
+ }
+}

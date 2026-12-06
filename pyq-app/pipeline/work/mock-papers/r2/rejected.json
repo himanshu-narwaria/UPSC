@@ -1,0 +1,96 @@
+[
+ {
+  "slot": "mk27b-economy-05",
+  "group": "economy",
+  "why": "checker: Key (c) treats statement 2 as false on the strength of SEBI's FAQs of May 2022 (private unlisted InvITs). The regulations have changed: SEBI (InvIT) Regulations, 2014 as amended to 16 October 2026, reg. 14(5A), inserted with effect from 1 January 2023: 'No InvIT shall undertake any activity under Chapter VIA' (the unlisted framework), and reg. 16(1): 'It shall be mandatory for units of all InvITs to be listed on a recognized stock exchange having nationwide trading terminals, whether publicly issued or privately placed'. On today's text statement 2 is true, which makes the answer (d), my blind answer; Chapter VIA still stands in the book for units issued before 2023, so the row is arguable either way. The explanation and newFact teach the superseded rule. Statements 1 and 3 are sound.",
+  "question": {
+   "slot": "mk27b-economy-05",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "economy--financial-markets-and-instruments--investment-vehicles-invits-aifs-etfs-p-notes-crowdfunding",
+   "hook": null,
+   "subject": "economy",
+   "topic": "financial-markets",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to pooled investment vehicles in India, consider the following statements:\n\n1. An Infrastructure Investment Trust (InvIT) is a trust registered with SEBI, and its parties include a sponsor, an investment manager, a project manager and a trustee.\n\n2. The units of every InvIT, whether offered to the public or placed privately, must be listed on a recognised stock exchange.\n\n3. Units of an exchange-traded fund are bought and sold on a stock exchange at market prices during trading hours, whereas units of an index fund are bought from and redeemed with the fund at its net asset value.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "InvITs and exchange-traded funds both pool investors' money, but they are structured and traded differently.\n\n**1 is correct.** SEBI's FAQs define an InvIT as a trust registered with SEBI under the InvIT Regulations, 2014; its parties are the trustee, the sponsor(s), the investment manager and the project manager(s).\n\n**2 is not correct.** Public InvITs and private listed InvITs must list their units, but private unlisted InvITs, whose units are placed privately, are not permitted to list.\n\n**3 is correct.** An ETF is listed and traded like a share through the day; an index fund tracks an index too, but its units are bought from and sold back to the mutual fund at the day's NAV.\n\n**Also learn:** the trustee of an InvIT must be a SEBI-registered debenture trustee not associated with the sponsor or manager; listed InvITs can also raise money by issuing debt securities; once listed, InvIT units are bought and sold like shares.",
+   "whyLikely": "Investment vehicles were asked in 2019, 2023, 2024, 2025 and 2026 (P-Notes, InvIT tax, ETFs as instruments, AIFs, crowdfunding); the structure and listing of InvITs and the ETF-index fund difference have not been asked.",
+   "newFact": "An InvIT is a SEBI-registered trust whose privately placed unlisted units may not be listed; ETFs trade on exchanges while index fund units are dealt at NAV.",
+   "facts": [
+    {
+     "claim": "An InvIT is a trust registered with SEBI under the InvIT Regulations, 2014; parties include its trustee, sponsor(s), investment manager and project manager(s).",
+     "basis": "https://www.sebi.gov.in/sebi_data/faqfiles/may-2022/1652786847771.pdf (SEBI FAQs on InvITs), Q1-Q2"
+    },
+    {
+     "claim": "Public and private listed InvITs list their units; private unlisted InvITs are not permitted to list on recognised stock exchanges.",
+     "basis": "https://www.sebi.gov.in/sebi_data/faqfiles/may-2022/1652786847771.pdf (SEBI FAQs on InvITs), categories of InvITs"
+    },
+    {
+     "claim": "Listed InvITs can raise debt; listed units are traded like equity shares.",
+     "basis": "https://www.sebi.gov.in/sebi_data/faqfiles/may-2022/1652786847771.pdf (SEBI FAQs on InvITs)"
+    },
+    {
+     "claim": "ETF units are listed and traded on stock exchanges at market prices; index fund units are bought from and redeemed with the AMC at NAV.",
+     "basis": "SEBI (Mutual Funds) Regulations, 1996 (ETFs are listed schemes); standard text: NISM Mutual Fund Distributors workbook, chapter on scheme types"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ },
+ {
+  "slot": "mk27b-current-ir-03",
+  "group": "current-ir",
+  "why": "excluded: Reviewed 6 Dec 2026: statement 4 (cyber and space agencies 'under the command of the CDS') is the Cabinet release's own sentence, but the same release says the CDS exercises no military command over the Service Chiefs, so a careful candidate could fairly mark it false. The checker kept it as hard; a question that can be read two ways is not used, and both current-ir spares passed.",
+  "question": {
+   "slot": "mk27b-current-ir-03",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--defence-and-internal-security--how-india-s-armed-and-auxiliary-forces-are-organised",
+   "hook": "def-001",
+   "subject": "current-ir",
+   "topic": "defence-security",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "General N. S. Raja Subramani assumed charge as the third Chief of Defence Staff (CDS) in May 2026. With reference to the role of the CDS as approved by the Union Cabinet in December 2019, consider the following statements:\n\n1. The CDS is a member of the Defence Acquisition Council, which is chaired by the Defence Minister.\n\n2. The CDS chairs the Defence Planning Committee.\n\n3. The CDS functions as the Military Adviser to the Nuclear Command Authority.\n\n4. Tri-service agencies and commands related to cyber and space are under the command of the CDS.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1, 3 and 4 only",
+    "b": "1 and 3 only",
+    "c": "2, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "a",
+   "explanation": "Besides heading the Department of Military Affairs, the CDS sits on several higher defence bodies, but chairs only the Chiefs of Staff Committee.\n\n- **1 is correct.** The CDS is a member of the Defence Acquisition Council, chaired by the Defence Minister (Raksha Mantri).\n- **2 is not correct.** The CDS is a member of the Defence Planning Committee, which is chaired by the National Security Adviser.\n- **3 is correct.** The CDS is the Military Adviser to the Nuclear Command Authority.\n- **4 is correct.** Though the CDS commands none of the three Services or their Chiefs, tri-service agencies and commands for cyber and space are placed under the CDS's command.\n\n**Also learn:** The CDS is a four-star officer whose pay equals a Service Chief's, and also administers tri-service organisations. One of the tasks given to the post is to restructure military commands for jointness, including through joint or theatre commands.",
+   "whyLikely": "Asked in 2023, 2024 and 2026 (Home Guards, rank equivalence and the CDS's duties, corps headquarters); the CDS's seats on the DAC, DPC and Nuclear Command Authority have not been asked, and a new CDS took over in May 2026.",
+   "newFact": "The CDS is a member of the DAC (chaired by the Defence Minister) and the DPC (chaired by the NSA), Military Adviser to the Nuclear Command Authority, and commands tri-service cyber and space bodies.",
+   "facts": [
+    {
+     "claim": "General N. S. Raja Subramani assumed charge as the third CDS and Secretary, Department of Military Affairs on 31 May 2026.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267339"
+    },
+    {
+     "claim": "CDS will be member of Defence Acquisition Council chaired by Raksha Mantri and Defence Planning Committee chaired by NSA.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597425 (24 December 2019)"
+    },
+    {
+     "claim": "CDS will function as the Military Adviser to the Nuclear Command Authority.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597425"
+    },
+    {
+     "claim": "Tri-service agencies/organisations/commands related to Cyber and Space will be under the command of the CDS; CDS will not exercise any military command, including over the three Service Chiefs.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597425"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ }
+]

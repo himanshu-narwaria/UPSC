@@ -1,0 +1,641 @@
+{
+ "group": "numeracy",
+ "questions": [
+  {
+   "slot": "cs27-numeracy-01",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many three-digit numbers are there in which each digit is greater than the digit to its left (for example, 147)?",
+   "options": {
+    "a": "84",
+    "b": "120",
+    "c": "204",
+    "d": "504"
+   },
+   "answer": "a",
+   "explanation": "Once three different digits are chosen, there is exactly one way to write them in increasing order, so the count equals the number of ways of choosing the digits.\n\n- The digit 0 can never appear: in an increasing number it would have to stand first, and a three-digit number cannot begin with 0.\n- So choose any 3 of the 9 digits 1-9: 9C3 = (9 × 8 × 7)/(3 × 2 × 1) = 84.\n\nThe tempting 120 is 10C3, which wrongly lets 0 be one of the chosen digits. 504 = 9 × 8 × 7 counts ordered choices, though only one order is allowed. 204 adds the decreasing numbers too, which the question does not ask for.\n\n**Method:** when the order is forced (increasing, decreasing), counting arrangements becomes counting selections.",
+   "working": "Program listed every n from 100 to 999 and counted those with first digit < second digit < third digit: printed 84. It also counted increasing-or-decreasing numbers (printed 204, distractor c). Second method: 9C3 = 84."
+  },
+  {
+   "slot": "cs27-numeracy-02",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "How many ordered pairs (x, y) of positive integers satisfy 1/x + 1/y = 1/12? (Pairs such as (13, 156) and (156, 13) are counted as two different pairs.)",
+   "options": {
+    "a": "8",
+    "b": "14",
+    "c": "15",
+    "d": "30"
+   },
+   "answer": "c",
+   "explanation": "Clear the fractions and factorise.\n\n- 12(x + y) = xy, so xy − 12x − 12y + 144 = 144, that is (x − 12)(y − 12) = 144.\n- Both x and y must exceed 12 (if x ≤ 12 then 1/x ≥ 1/12 and 1/y would have to be zero or negative), so x − 12 and y − 12 are positive integers whose product is 144.\n- 144 = 2⁴ × 3² has (4 + 1)(2 + 1) = 15 divisors, and each divisor d gives one ordered pair (12 + d, 12 + 144/d).\n\nSo there are 15 ordered pairs. 8 is the count of unordered pairs, which the question rules out by its example; 14 leaves out (24, 24), where x = y; 30 wrongly adds negative factor pairs, which would make x or y zero or negative.\n\n**Method:** turn 1/x + 1/y = 1/n into (x − n)(y − n) = n² and count the divisors of n².",
+   "working": "Program: for every x from 13 to 156 tested whether 12x/(x − 12) is an integer, and separately brute-forced all x < 400, y < 3000 with 12(x + y) = xy. Both printed 15 ordered pairs; unordered pairs printed 8 (distractor a)."
+  },
+  {
+   "slot": "cs27-numeracy-03",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In a class, the ratio of the number of boys to the number of girls is 5 : 3. If 6 boys leave the class and 6 new girls join it, the numbers of boys and girls become equal. How many students are in the class now?",
+   "options": {
+    "a": "24",
+    "b": "48",
+    "c": "64",
+    "d": "96"
+   },
+   "answer": "b",
+   "explanation": "Let the class have 5k boys and 3k girls.\n\n- After the change: 5k − 6 = 3k + 6, so 2k = 12 and k = 6.\n- Boys 30 − 6 = 24, girls 18 + 6 = 24: 48 students.\n\nSix leave and six join, so the total does not change: it was 8k = 48 before and is 48 now. The tempting 24 is the number of boys (or of girls) after the change, not the class size.\n\n**Method:** write each quantity as a multiple of one unknown k taken from the ratio, then use the one extra fact to find k.",
+   "working": "Program tried every k from 1 to 99 for 5k − 6 = 3k + 6: only k = 6, giving 30 boys, 18 girls, total 48 (unchanged after 6 leave and 6 join). Hand check: 24 boys and 24 girls after the change."
+  },
+  {
+   "slot": "cs27-numeracy-04",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A pen costs ₹7 and a pencil costs ₹4. Rani spends exactly ₹140 on pens and pencils, buying at least one pen and at least one pencil. In how many different ways (different numbers of pens and pencils) can she do this?",
+   "options": {
+    "a": "3",
+    "b": "5",
+    "c": "6",
+    "d": "4"
+   },
+   "answer": "d",
+   "explanation": "Let p pens and q pencils be bought: 7p + 4q = 140, with p ≥ 1 and q ≥ 1.\n\n- 140 and 4q are multiples of 4, so 7p must be a multiple of 4, which means p is a multiple of 4.\n- p = 4, 8, 12, 16 give q = 28, 21, 14, 7.\n- p = 0 (q = 35) and p = 20 (q = 0) are ruled out by \"at least one of each\".\n\nSo there are 4 ways. A candidate who forgets the condition counts 6, and one who drops only one end case gets 5.\n\n**Method:** in an equation ax + by = c in whole numbers, use divisibility to fix the step between solutions, then list them between the bounds.",
+   "working": "Program listed every p from 0 to 20 and q from 0 to 35 with 7p + 4q = 140: printed (0,35), (4,28), (8,21), (12,14), (16,7), (20,0); with p ≥ 1 and q ≥ 1 it printed 4."
+  },
+  {
+   "slot": "cs27-numeracy-05",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the remainder when 5<sup>2027</sup> + 7<sup>2027</sup> is divided by 12?",
+   "options": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "10"
+   },
+   "answer": "a",
+   "explanation": "Use the fact that aⁿ + bⁿ is divisible by a + b whenever n is odd.\n\n- Here a + b = 5 + 7 = 12 and n = 2027 is odd, so 5²⁰²⁷ + 7²⁰²⁷ is a multiple of 12: remainder 0.\n- Check by cycles: 5² = 25 ≡ 1 and 7² = 49 ≡ 1 (mod 12), so an odd power of 5 leaves 5 and an odd power of 7 leaves 7; 5 + 7 = 12 ≡ 0.\n\nThe tempting 2 comes from treating both powers as if they left 1 (true only for even powers) and adding. 1 comes from reducing only one of them that way.\n\n**Method:** aⁿ + bⁿ is divisible by a + b for odd n; otherwise find the cycle of each power modulo the divisor.",
+   "working": "Program computed (pow(5,2027,12) + pow(7,2027,12)) mod 12 exactly with Python's modular power: printed 0. Second method: 5^odd ≡ 5 and 7^odd ≡ 7 (mod 12), sum 12 ≡ 0."
+  },
+  {
+   "slot": "cs27-numeracy-06",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "What is the smallest positive integer that has exactly 12 positive divisors (counting 1 and the number itself)?",
+   "options": {
+    "a": "48",
+    "b": "60",
+    "c": "72",
+    "d": "96"
+   },
+   "answer": "b",
+   "explanation": "If n = p^a × q^b × r^c..., the number of divisors is (a + 1)(b + 1)(c + 1)...\n\n- 12 can be written as 12, 6 × 2, 4 × 3 or 3 × 2 × 2, giving the shapes p¹¹, p⁵q, p³q², p²qr.\n- Smallest of each shape (largest power on the smallest prime): 2¹¹ = 2048; 2⁵ × 3 = 96; 2³ × 3² = 72; 2² × 3 × 5 = 60.\n- The least is 60 (divisors 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60).\n\n72 and 96 also have exactly 12 divisors but are larger; a candidate who stops after trying two primes lands on them. 48 = 2⁴ × 3 has only 5 × 2 = 10 divisors.\n\n**Method:** the divisor count is the product of (exponent + 1); split the target count into factors and give the biggest exponent to the smallest prime.",
+   "working": "Program counted divisors of every n below 1000 and printed the smallest with exactly 12: 60. It also printed the divisor counts of the options: 48 → 10, 60 → 12, 72 → 12, 96 → 12, so 60 is the only option that is both right and smallest."
+  },
+  {
+   "slot": "cs27-numeracy-07",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the unit digit of 7<sup>2027</sup> × 3<sup>2026</sup>?",
+   "options": {
+    "a": "1",
+    "b": "3",
+    "c": "7",
+    "d": "9"
+   },
+   "answer": "c",
+   "explanation": "Unit digits of powers of 7 run 7, 9, 3, 1 and of powers of 3 run 3, 9, 7, 1: both repeat every 4.\n\n- 2027 = 4 × 506 + 3, so 7²⁰²⁷ ends in the 3rd of 7, 9, 3, 1: 3.\n- 2026 = 4 × 506 + 2, so 3²⁰²⁶ ends in the 2nd of 3, 9, 7, 1: 9.\n- 3 × 9 = 27: unit digit 7.\n\nShortcut: 7²⁰²⁷ × 3²⁰²⁶ = 21²⁰²⁶ × 7, and 21²⁰²⁶ ends in 1, so the product ends in 7. A candidate who uses the same remainder for both powers gets 9 × 9 = 81 or 3 × 3 = 9, so 1 and 9 are the traps.\n\n**Method:** unit digits repeat in cycles of 4: reduce each power mod 4, then multiply only the unit digits.",
+   "working": "Program computed pow(7,2027,10) × pow(3,2026,10) mod 10 exactly: printed 7. Second method: 21^2026 × 7 ends in 1 × 7 = 7."
+  },
+  {
+   "slot": "cs27-numeracy-08",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Two fair six-sided dice, each numbered 1 to 6, are thrown together. What is the probability that the sum of the two numbers shown is a prime number?",
+   "options": {
+    "a": "1/3",
+    "b": "7/18",
+    "c": "4/9",
+    "d": "5/12"
+   },
+   "answer": "d",
+   "explanation": "There are 6 × 6 = 36 equally likely outcomes. The possible prime sums are 2, 3, 5, 7 and 11.\n\n- Sum 2: 1 way; sum 3: 2 ways; sum 5: 4 ways; sum 7: 6 ways; sum 11: 2 ways.\n- Total 1 + 2 + 4 + 6 + 2 = 15, so the probability is 15/36 = 5/12.\n\nThe trap 7/18 = 14/36 comes from forgetting that 2 is prime (the throw 1 + 1); 1/3 = 12/36 comes from missing both 2 and 11.\n\n**Method:** for two dice, list the sums wanted and use the counts 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 for sums 2 to 12.",
+   "working": "Program listed all 36 ordered outcomes (a, b), a and b from 1 to 6, and counted those with a + b in {2, 3, 5, 7, 11}: printed 5/12 (15 of 36)."
+  },
+  {
+   "slot": "cs27-numeracy-09",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many pairs of positive integers have HCF 12 and LCM 360? (The order of the two numbers in a pair does not matter.)",
+   "options": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "8"
+   },
+   "answer": "c",
+   "explanation": "Write the numbers as 12a and 12b with a and b co-prime. Then the LCM is 12ab, so ab = 360/12 = 30.\n\n- Co-prime pairs with product 30 = 2 × 3 × 5: (1, 30), (2, 15), (3, 10), (5, 6).\n- The numbers: (12, 360), (24, 180), (36, 120), (60, 72): 4 pairs.\n\n8 counts each pair twice, in both orders, which the question rules out. 3 comes from forgetting (1, 30), that is, the pair (12, 360) in which one number equals the LCM itself.\n\n**Method:** with HCF h and LCM l, the numbers are ha and hb where a and b are co-prime and ab = l/h; count the ways to split the prime powers of l/h between a and b.",
+   "working": "Program checked every pair a ≤ b of integers from 1 to 360 for gcd = 12 and lcm = 360: printed (12,360), (24,180), (36,120), (60,72), four pairs. Second method: 30 has 3 distinct primes, so 2³/2 = 4 unordered co-prime splits."
+  },
+  {
+   "slot": "cs27-numeracy-10",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A committee of 3 members is to be chosen from 4 men and 3 women. In how many ways can it be chosen if it must include at least one woman?",
+   "options": {
+    "a": "31",
+    "b": "18",
+    "c": "45",
+    "d": "35"
+   },
+   "answer": "a",
+   "explanation": "Count all committees and subtract those with no woman.\n\n- All committees of 3 from 7 people: 7C3 = 35.\n- Committees of men only: 4C3 = 4.\n- At least one woman: 35 − 4 = 31.\n- Check by cases: one woman 3 × 6 = 18, two women 3 × 4 = 12, three women 1: 18 + 12 + 1 = 31.\n\nThe trap 45 = 3 × 6C2 \"picks a woman first, then any two others\": it counts a committee with two women twice and one with three women three times. 18 is only the one-woman case, and 35 ignores the condition.\n\n**Method:** for \"at least one\", count the total and subtract the cases with none.",
+   "working": "Program listed all 35 three-member subsets of {M1..M4, W1..W3} and counted those containing a W: printed 31. Second method by cases 18 + 12 + 1 = 31."
+  },
+  {
+   "slot": "cs27-numeracy-11",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Two runners, A and B, start at the same moment from the two ends of a straight track 1200 m long and run towards each other, A at 5 m/s and B at 3 m/s. Each runner, on reaching an end of the track, turns back at once and keeps running at the same speed. How far from A's starting end do they meet for the second time?",
+   "options": {
+    "a": "75 m",
+    "b": "150 m",
+    "c": "450 m",
+    "d": "750 m"
+   },
+   "answer": "b",
+   "explanation": "Between meetings the two together cover twice the track.\n\n- First meeting: together they cover 1200 m at 8 m/s, so after 150 s, 750 m from A's end.\n- Second meeting: together they have covered 3 × 1200 = 3600 m, so after 450 s.\n- In 450 s A runs 2250 m: 1200 m to B's end, then 1050 m back, so A is 1200 − 1050 = 150 m from A's starting end.\n- Check with B: 1350 m, that is 1200 m to A's end and 150 m back: also 150 m from A's end.\n- Neither catches the other from behind in between: A turns at 240 s and B at 400 s, and they are level next only at 450 s.\n\n750 m is the first meeting; 450 m is 750 m measured from the other end.\n\n**Method:** for runners turning back at the ends, the n-th head-on meeting comes when their combined distance is (2n − 1) times the track length.",
+   "working": "Program modelled both positions exactly (fractions; reflecting at the ends) and scanned every 1/8 second from 0 to 1000 s for equal positions or a sign change of the gap: printed meetings at 150 s (750 m), 450 s (150 m), 600 s (600 m), 750 s (1050 m). The second meeting is at 150 m from A's end."
+  },
+  {
+   "slot": "cs27-numeracy-12",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "averages-ages",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A batsman's average after 20 innings is 40 runs. How many runs in all must he score in his next 2 innings to raise his average to 42 runs?",
+   "options": {
+    "a": "44",
+    "b": "84",
+    "c": "88",
+    "d": "124"
+   },
+   "answer": "d",
+   "explanation": "Work with totals, not averages.\n\n- Runs so far: 20 × 40 = 800.\n- Runs needed after 22 innings for an average of 42: 22 × 42 = 924.\n- Runs needed in the 2 innings: 924 − 800 = 124.\n\nAnother way: the new innings must lift each of the first 20 innings by 2 (40 runs) and themselves score 42 each (84): 40 + 84 = 124. A candidate who sees only the 84 (\"score the new average twice\") forgets the 40 runs needed to raise the old innings; 44 = 2 × 22 forgets the 84.\n\n**Method:** an average problem becomes easy as totals: total = average × count, before and after.",
+   "working": "Program computed 22 × 42 − 20 × 40: printed 124. Second method: 20 × 2 + 2 × 42 = 124."
+  },
+  {
+   "slot": "cs27-numeracy-13",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "If x + 1/x = 4, where x is a real number, what is the value of x<sup>2</sup> + 1/x<sup>2</sup>?",
+   "options": {
+    "a": "8",
+    "b": "12",
+    "c": "14",
+    "d": "16"
+   },
+   "answer": "c",
+   "explanation": "Square the given equation.\n\n- (x + 1/x)² = x² + 2 × x × (1/x) + 1/x² = x² + 2 + 1/x².\n- So x² + 1/x² = 4² − 2 = 16 − 2 = 14.\n\nThe trap 16 squares both sides and forgets the middle term 2. The value does not depend on which root is taken: x = 2 + √3 and x = 2 − √3 both give 14.\n\n**Method:** x² + 1/x² = (x + 1/x)² − 2; square the known sum instead of solving for x.",
+   "working": "Program evaluated x² + 1/x² at both real roots x = 2 ± √3 of x + 1/x = 4: printed 14.0 and 13.99999999999999 (14 up to rounding). Algebra: 4² − 2 = 14."
+  },
+  {
+   "slot": "cs27-numeracy-14",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In how many distinct ways can the six letters of the word NATION be arranged so that the two N's are not next to each other?",
+   "options": {
+    "a": "240",
+    "b": "120",
+    "c": "360",
+    "d": "600"
+   },
+   "answer": "a",
+   "explanation": "Count all arrangements, then subtract those with the N's together.\n\n- NATION has 6 letters with N twice: 6!/2! = 720/2 = 360 distinct arrangements.\n- N's together: treat NN as one block, giving 5 units, all different: 5! = 120.\n- N's not together: 360 − 120 = 240.\n\nThe trap 600 = 720 − 120 forgets that swapping the two N's gives the same word, so it uses 6! instead of 6!/2!. 120 is the count with the N's together, the opposite of what is asked.\n\n**Method:** \"not together\" = all arrangements − arrangements with the letters glued as one block; divide by the factorial of each repeated letter.",
+   "working": "Program generated the set of distinct permutations of 'NATION': printed 360 in all and 240 with no 'NN' substring."
+  },
+  {
+   "slot": "cs27-numeracy-15",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In the six-digit number 5A3B72, A and B are digits (not necessarily different). If the number is divisible by 72, how many pairs (A, B) are possible?",
+   "options": {
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "10"
+   },
+   "answer": "b",
+   "explanation": "72 = 8 × 9, and 8 and 9 are co-prime, so test each.\n\n- By 8: the last three digits B72 must be divisible by 8. B72 = 100B + 72, and 72 is a multiple of 8, so 100B must be: 100B = 96B + 4B, so 4B must be a multiple of 8, that is, B is even.\n- By 9: the digit sum 5 + A + 3 + B + 7 + 2 = 17 + A + B must be a multiple of 9, so A + B = 1 or 10 (A + B is at most 18, and 19 is too large).\n- B even with A + B = 1: (1, 0). With A + B = 10: (2, 8), (4, 6), (6, 4), (8, 2); (0, 10) is impossible.\n\nSo 5 pairs. The usual slip is to try only A + B = 10 and get 4.\n\n**Method:** for divisibility by a composite number, split it into co-prime factors (here 8 and 9) and apply each test.",
+   "working": "Program tested all 100 digit pairs (A, B), 0-9 each, for int('5A3B72') % 72 == 0: printed (1,0), (2,8), (4,6), (6,4), (8,2): 5 pairs."
+  },
+  {
+   "slot": "cs27-numeracy-16",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A shopkeeper marks an article 25% above its cost price and then sells it at a discount of 10% on the marked price. What is his profit as a percentage of the cost price?",
+   "options": {
+    "a": "10%",
+    "b": "12.5%",
+    "c": "13.5%",
+    "d": "15%"
+   },
+   "answer": "b",
+   "explanation": "Take the cost price as ₹100.\n\n- Marked price: ₹125.\n- Discount of 10% on ₹125 is ₹12.50, so the selling price is ₹112.50.\n- Profit ₹12.50 on ₹100: 12.5%.\n\nThe trap 15% subtracts the percentages (25 − 10) as if the discount were on the cost price; the discount is 10% of the larger marked price.\n\n**Method:** successive percentage changes multiply: 1.25 × 0.90 = 1.125.",
+   "working": "Program computed (125/100) × (90/100) − 1 exactly: printed 1/8, a profit of 12.5%."
+  },
+  {
+   "slot": "cs27-numeracy-17",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-work",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A can finish a piece of work in 12 days and B can finish it in 18 days. They work together for 4 days, and then A leaves. In how many more days will B finish the remaining work alone?",
+   "options": {
+    "a": "6",
+    "b": "10",
+    "c": "14",
+    "d": "8"
+   },
+   "answer": "d",
+   "explanation": "Take the whole work as 36 units (the LCM of 12 and 18).\n\n- A does 3 units a day and B does 2 units a day; together 5 units a day.\n- In 4 days together: 20 units, leaving 16 units.\n- B alone does 2 units a day: 16/2 = 8 days.\n\nThe traps skip the remaining-work step: 14 = 18 − 4 treats B as having done only his own 4 days of work; 10 = 18 × 5/9 uses the work already done instead of the work left; 6 = 18 − 12 just subtracts the days.\n\n**Method:** take the total work as the LCM of the days, so each worker's daily output is a whole number of units.",
+   "working": "Program computed (1 − 4 × (1/12 + 1/18)) ÷ (1/18) with exact fractions: printed 8. Second method in units: 36 − 4 × 5 = 16, 16/2 = 8."
+  },
+  {
+   "slot": "cs27-numeracy-18",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "An escalator moves upward at a constant speed. Ravi walks up it from the bottom, climbing steps at a steady rate, and takes 30 steps to reach the top. On another day, with the escalator moving at the same speed, he climbs at twice his earlier rate and takes 40 steps to reach the top. How many steps of the escalator are visible, that is, how many steps would he have to climb if the escalator were stopped?",
+   "options": {
+    "a": "60",
+    "b": "70",
+    "c": "80",
+    "d": "120"
+   },
+   "answer": "a",
+   "explanation": "While Ravi climbs, the escalator also carries him up; the steps he climbs plus the steps the escalator moves equal the visible steps N.\n\n- Let him climb m steps per second and the escalator move e steps per second.\n- Day 1: he climbs 30 steps in 30/m seconds, while the escalator moves 30e/m steps: N = 30 + 30e/m.\n- Day 2: he climbs 40 steps at 2m per second, taking 20/m seconds, while the escalator moves 20e/m steps: N = 40 + 20e/m.\n- Equate: 10e/m = 10, so e = m, and N = 30 + 30 = 60.\n\nOptions 70 (30 + 40), 80 (2 × 40) and 120 (2 × 60) combine the given numbers without using the time each trip takes, which is what fixes how far the escalator moved.\n\n**Method:** with a moving walkway, visible length = own steps + the walkway's movement during the same time; write one equation for each trip.",
+   "working": "Program searched every climbing rate m = 1-10 steps/s, escalator rate e = 0-30 steps/s and N = 1-399 for N·m/(m+e) = 30 and N·2m/(2m+e) = 40 (steps climbed = own rate × time to cover N): printed only N = 60 with e/m = 1. Algebra gives the same."
+  },
+  {
+   "slot": "cs27-numeracy-19",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "What is the smallest three-digit number that leaves a remainder of 4 when divided by each of 6, 8 and 10?",
+   "options": {
+    "a": "120",
+    "b": "124",
+    "c": "244",
+    "d": "484"
+   },
+   "answer": "b",
+   "explanation": "A number that leaves the same remainder 4 on division by 6, 8 and 10 is 4 more than a common multiple of them.\n\n- LCM of 6, 8 and 10: 6 = 2 × 3, 8 = 2³, 10 = 2 × 5, so LCM = 2³ × 3 × 5 = 120.\n- The numbers are 4, 124, 244, ...; the smallest three-digit one is 124.\n- Check: 124 = 6 × 20 + 4 = 8 × 15 + 4 = 10 × 12 + 4.\n\n120 is the LCM itself, which leaves remainder 0. 484 uses the product 6 × 8 × 10 = 480 in place of the LCM.\n\n**Method:** a number leaving the same remainder r with several divisors is (LCM of the divisors) × k + r.",
+   "working": "Program scanned 100-999 for n % 6 == 4 and n % 8 == 4 and n % 10 == 4: smallest printed 124."
+  },
+  {
+   "slot": "cs27-numeracy-20",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many integers from 1 to 300 (both inclusive) are divisible by 4 or by 6, but not by both?",
+   "options": {
+    "a": "25",
+    "b": "50",
+    "c": "75",
+    "d": "100"
+   },
+   "answer": "c",
+   "explanation": "Count each set, then remove the overlap from both.\n\n- Divisible by 4: 300/4 = 75. Divisible by 6: 300/6 = 50.\n- Divisible by both means divisible by LCM(4, 6) = 12 (not by 24): 300/12 = 25.\n- Divisible by 4 only: 75 − 25 = 50. By 6 only: 50 − 25 = 25. Total 50 + 25 = 75.\n\nThe trap 100 = 75 + 50 − 25 counts \"by 4 or by 6\", which still includes the 25 numbers divisible by both. 25 is the overlap itself.\n\n**Method:** for \"A or B but not both\", take n(A) + n(B) − 2 n(A and B), and \"both\" uses the LCM, not the product.",
+   "working": "Program counted n from 1 to 300 for which (n % 4 == 0) differs from (n % 6 == 0): printed 75."
+  },
+  {
+   "slot": "cs27-numeracy-21",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A can holds 40 litres of pure milk. 8 litres of milk are taken out and replaced with 8 litres of water, and the contents are mixed thoroughly. Then 8 litres of the mixture are taken out and replaced with 8 litres of water once more. How many litres of milk are now in the can?",
+   "options": {
+    "a": "24",
+    "b": "32",
+    "c": "28.8",
+    "d": "25.6"
+   },
+   "answer": "d",
+   "explanation": "Each draw removes the same fraction of whatever milk is there.\n\n- 8 litres out of 40 is one-fifth, so each operation leaves four-fifths of the milk.\n- After the first: 40 × 4/5 = 32 litres of milk.\n- After the second: 32 × 4/5 = 25.6 litres of milk (the 8 litres drawn held only 6.4 litres of milk).\n\nThe trap 24 assumes the second draw also removes 8 litres of pure milk; but by then the can holds milk and water mixed. 32 stops after one operation.\n\n**Method:** after n draws of x litres from V litres, replaced by water each time, milk left = V × (1 − x/V)ⁿ.",
+   "working": "Program simulated both operations with exact fractions (removing milk and water in proportion, then adding 8 L water): printed milk 25.6 L, water 14.4 L. Formula 40 × (4/5)² = 25.6."
+  },
+  {
+   "slot": "cs27-numeracy-22",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "N is the smallest positive integer such that N/2 is the square of an integer and N/3 is the cube of an integer. What is N?",
+   "options": {
+    "a": "648",
+    "b": "864",
+    "c": "1296",
+    "d": "1944"
+   },
+   "answer": "a",
+   "explanation": "Both N/2 and N/3 are whole numbers, so N is a multiple of 6; minimal N uses only the primes 2 and 3: N = 2ᵃ × 3ᵇ.\n\n- N/2 = 2ᵃ⁻¹ × 3ᵇ is a square: a − 1 and b are even.\n- N/3 = 2ᵃ × 3ᵇ⁻¹ is a cube: a and b − 1 are multiples of 3.\n- Smallest a: a multiple of 3 that is odd: a = 3. Smallest b: even and one more than a multiple of 3: b = 4.\n- N = 2³ × 3⁴ = 8 × 81 = 648. Check: 324 = 18², 216 = 6³.\n\nThe other options fail: 864/2 = 432 is not a square, 1296/3 = 432 is not a cube, 1944/2 = 972 is not a square.\n\n**Method:** write N in prime powers and turn each condition into a rule on the exponents (even for a square, multiple of 3 for a cube).",
+   "working": "Program scanned every multiple of 6 below 5000 (N/2 and N/3 must be integers) for N/2 a perfect square and N/3 a perfect cube: the only one printed was 648. It also tested each option: 648 passes both, 864, 1296 and 1944 fail both tests."
+  },
+  {
+   "slot": "cs27-numeracy-23",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the remainder when 1! + 2! + 3! + ... + 50! is divided by 12? (Here n! = 1 × 2 × 3 × ... × n.)",
+   "options": {
+    "a": "0",
+    "b": "3",
+    "c": "9",
+    "d": "11"
+   },
+   "answer": "c",
+   "explanation": "From 4! onwards every factorial contains 3 × 4 = 12 as a factor.\n\n- 4! = 24, and n! for n ≥ 4 is a multiple of 24, hence of 12: these terms leave remainder 0.\n- Only 1! + 2! + 3! = 1 + 2 + 6 = 9 matters.\n- Remainder: 9.\n\nThe trap 0 assumes the whole sum is divisible because most of its terms are. 3 = 1! + 2! comes from wrongly dropping 3! = 6 as well.\n\n**Method:** in a sum of factorials, every term from the first factorial divisible by the divisor onward contributes 0; add only the earlier terms.",
+   "working": "Program computed the exact sum of k! for k = 1 to 50 and its remainder mod 12: printed 9."
+  },
+  {
+   "slot": "cs27-numeracy-24",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A train 240 m long passes a signal pole in 12 seconds. Moving at the same speed, how long will it take to pass completely a platform 360 m long?",
+   "options": {
+    "a": "18 seconds",
+    "b": "30 seconds",
+    "c": "36 seconds",
+    "d": "48 seconds"
+   },
+   "answer": "b",
+   "explanation": "Passing a pole, the train covers its own length; passing a platform completely, it covers its own length plus the platform's.\n\n- Speed: 240 m / 12 s = 20 m/s.\n- Distance to pass the platform: 240 + 360 = 600 m.\n- Time: 600/20 = 30 seconds.\n\nThe trap 18 seconds counts only the platform (360/20) and forgets that the whole train must clear it.\n\n**Method:** a train crossing an object covers its own length plus the object's length.",
+   "working": "Program computed (240 + 360)/(240/12): printed 30.0. Hand check: 20 m/s × 30 s = 600 m."
+  },
+  {
+   "slot": "cs27-numeracy-25",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "geometry-mensuration",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The diagonal of a rectangle is 13 cm long and its perimeter is 34 cm. What is the area of the rectangle?",
+   "options": {
+    "a": "30 sq cm",
+    "b": "72.25 sq cm",
+    "c": "120 sq cm",
+    "d": "60 sq cm"
+   },
+   "answer": "d",
+   "explanation": "Let the sides be l and b. There is no need to find them: use the square of the sum.\n\n- Perimeter 34, so l + b = 17.\n- Diagonal 13, so l² + b² = 169 (Pythagoras).\n- (l + b)² = l² + b² + 2lb, so 289 = 169 + 2lb, 2lb = 120 and the area lb = 60 sq cm.\n- Check: the sides are 12 cm and 5 cm (12 + 5 = 17, 144 + 25 = 169).\n\nThe trap 120 forgets to halve 2lb. 72.25 = 8.5 × 8.5 is the area of the square with the same perimeter, which does not have a 13 cm diagonal.\n\n**Method:** when the sum and the sum of squares are known, the product is [(sum)² − (sum of squares)]/2.",
+   "working": "Program evaluated (17² − 169)/2: printed 60.0, and listed whole-number sides with l + b = 17 and l² + b² = 169: printed (12, 5) with area 60. The identity holds for any real sides, so the area is 60 whatever the sides are."
+  },
+  {
+   "slot": "cs27-numeracy-26",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "sequences",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the sum of all two-digit numbers that leave a remainder of 3 when divided by 7?",
+   "options": {
+    "a": "676",
+    "b": "624",
+    "c": "666",
+    "d": "728"
+   },
+   "answer": "a",
+   "explanation": "These numbers form an arithmetic progression with common difference 7.\n\n- First: 10 (= 7 + 3). Last: 94 (= 91 + 3; the next, 101, has three digits).\n- Number of terms: (94 − 10)/7 + 1 = 12 + 1 = 13.\n- Sum = number of terms × (first + last)/2 = 13 × 104/2 = 13 × 52 = 676.\n\nThe trap 624 = 12 × 52 forgets the \"+ 1\" in counting terms; 728 = 14 × 52 overcounts by one. 666 starts from 17, missing 10 (a two-digit number that leaves remainder 3).\n\n**Method:** sum of an arithmetic progression = number of terms × average of first and last term, where number of terms = (last − first)/difference + 1.",
+   "working": "Program listed every n from 10 to 99 with n % 7 == 3: printed 13 terms, first 10, last 94, sum 676."
+  },
+  {
+   "slot": "cs27-numeracy-27",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A starts a business with ₹40,000. Four months later, B joins with ₹60,000. Two months after B joins, A withdraws ₹10,000 of his capital. At the end of the year (12 months from the start), the profit of ₹33,000 is shared in the ratio of each partner's capital multiplied by the number of months for which it was invested. What is B's share?",
+   "options": {
+    "a": "₹15,400",
+    "b": "₹16,500",
+    "c": "₹17,600",
+    "d": "₹19,800"
+   },
+   "answer": "c",
+   "explanation": "Work out each partner's capital-months.\n\n- A: ₹40,000 for the first 6 months (4 before B joins + 2 after), then ₹30,000 for the remaining 6 months: 2,40,000 + 1,80,000 = 4,20,000.\n- B: ₹60,000 for 8 months (months 5 to 12): 4,80,000.\n- Ratio A : B = 420 : 480 = 7 : 8.\n- B's share = 33,000 × 8/15 = ₹17,600 (A gets ₹15,400).\n\nThe trap ₹16,500 ignores A's withdrawal (A would then have 4,80,000, the same as B). ₹19,800 ignores time and splits in the ratio 40 : 60. ₹15,400 is A's share.\n\n**Method:** in a partnership, profit is shared in the ratio of capital × time; when capital changes, add the pieces period by period.",
+   "working": "Program computed A = 40000 × 6 + 30000 × 6 = 420000, B = 60000 × 8 = 480000 and B's share 33000 × B/(A + B) with exact fractions: printed 17600."
+  },
+  {
+   "slot": "cs27-numeracy-28",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the largest whole number n such that 6<sup>n</sup> divides 1 × 2 × 3 × ... × 30?",
+   "options": {
+    "a": "5",
+    "b": "14",
+    "c": "10",
+    "d": "26"
+   },
+   "answer": "b",
+   "explanation": "6 = 2 × 3, so count the 2s and 3s in 30! and take the smaller count.\n\n- Factors of 3: [30/3] + [30/9] + [30/27] = 10 + 3 + 1 = 14.\n- Factors of 2: [30/2] + [30/4] + [30/8] + [30/16] = 15 + 7 + 3 + 1 = 26.\n- Each 6 needs one 2 and one 3, and the 3s run out first: n = 14.\n\nThe trap 10 counts only the multiples of 3 and forgets that 9, 18 and 27 give extra 3s (and 27 another). 26 counts the 2s, the factor that is not scarce. 5 counts only the multiples of 6 themselves (6, 12, ..., 30), ignoring the 2s and 3s spread over other numbers.\n\n**Method:** the power of a prime p in n! is [n/p] + [n/p²] + [n/p³] + ...; for a composite base, the scarcest prime decides.",
+   "working": "Program computed 30! exactly and divided by 6 repeatedly while divisible: printed 14. Second method: Legendre counts 3s = 14, 2s = 26."
+  },
+  {
+   "slot": "cs27-numeracy-29",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In an election between two candidates, every valid vote went to one of the two. The winner got 58% of the valid votes and won by 1,440 votes. How many valid votes were cast?",
+   "options": {
+    "a": "9,000",
+    "b": "10,000",
+    "c": "12,000",
+    "d": "18,000"
+   },
+   "answer": "a",
+   "explanation": "The loser got 100% − 58% = 42%, so the margin is 58% − 42% = 16% of the valid votes.\n\n- 16% of the valid votes = 1,440.\n- Valid votes = 1,440 × 100/16 = 9,000.\n- Check: winner 5,220, loser 3,780, difference 1,440.\n\nThe trap 18,000 takes the margin as 58% − 50% = 8%, measuring the lead over half the votes instead of over the loser.\n\n**Method:** in a two-way contest, the winning margin is (winner's % − loser's %) of the total; set that equal to the margin in votes.",
+   "working": "Program computed 1440/(0.58 − 0.42): printed 9000.000000000002 (9000 up to floating-point rounding). Exact check: 58% and 42% of 9,000 are 5,220 and 3,780, difference 1,440."
+  },
+  {
+   "slot": "cs27-numeracy-30",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "For how many integers n from 1 to 100 (both inclusive) is n<sup>2</sup> + n divisible by 6?",
+   "options": {
+    "a": "33",
+    "b": "34",
+    "c": "50",
+    "d": "66"
+   },
+   "answer": "d",
+   "explanation": "n² + n = n(n + 1), a product of two consecutive integers, so it is always even. It is divisible by 6 exactly when it is divisible by 3.\n\n- n(n + 1) is divisible by 3 when n is a multiple of 3 or n + 1 is, that is, n leaves remainder 0 or 2 on division by 3.\n- Remainder 0: 3, 6, ..., 99: 33 numbers. Remainder 2: 2, 5, ..., 98: 33 numbers.\n- Total 66. (Only those leaving remainder 1, namely 1, 4, ..., 100, 34 numbers, fail.)\n\nThe trap 33 counts only the multiples of 3 and misses n = 2, 5, 8, ..., where n + 1 supplies the factor 3. 34 counts the numbers that fail.\n\n**Method:** for a product of consecutive integers, check each prime factor of the divisor separately: among k consecutive integers, one is a multiple of k.",
+   "working": "Program counted n from 1 to 100 with (n² + n) % 6 == 0: printed 66."
+  },
+  {
+   "slot": "cs27-numeracy-31",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "interest",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A sum of money lent at compound interest, compounded annually at a fixed rate, amounts to ₹6,050 in 2 years and to ₹6,655 in 3 years. What is the sum lent?",
+   "options": {
+    "a": "₹4,840",
+    "b": "₹4,950",
+    "c": "₹5,000",
+    "d": "₹5,500"
+   },
+   "answer": "c",
+   "explanation": "From year 2 to year 3 the amount grows by one year's interest on ₹6,050.\n\n- Interest in the third year: 6,655 − 6,050 = ₹605, which is 10% of ₹6,050. So the rate is 10% a year.\n- Go back two years, dividing by 1.1 each time: 6,050/1.1 = 5,500, then 5,500/1.1 = 5,000.\n- Check: 5,000 × 1.1 × 1.1 = 6,050.\n\nThe trap ₹4,840 = 6,050 − 2 × 605 treats the interest as simple, the same ₹605 every year; under compound interest the earlier years earned less. ₹5,500 goes back only one year.\n\n**Method:** under compound interest, consecutive yearly amounts are in a constant ratio (1 + r); find it, then divide back.",
+   "working": "Program computed the ratio 6655/6050 exactly: printed 11/10, and the principal 6050/(11/10)²: printed 5000."
+  },
+  {
+   "slot": "cs27-numeracy-s1",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many integers from 1 to 100 (both inclusive) have an odd number of positive divisors?",
+   "options": {
+    "a": "9",
+    "b": "11",
+    "c": "50",
+    "d": "10"
+   },
+   "answer": "d",
+   "explanation": "Divisors come in pairs d and n/d. The pairing fails only when d = n/d, that is, when n is a perfect square, and then the divisor √n stands alone.\n\n- So a number has an odd number of divisors exactly when it is a perfect square.\n- The squares from 1 to 100: 1, 4, 9, ..., 100, that is, 1² to 10²: 10 numbers.\n\nThe trap 9 leaves out 1 (it has one divisor, an odd number) or 100 (the range is inclusive). 50 confuses \"odd number of divisors\" with \"odd number\".\n\n**Method:** only perfect squares have an odd number of divisors, because divisors pair up as d and n/d.",
+   "working": "Program counted the divisors of every n from 1 to 100 and counted those with an odd count: printed 10."
+  },
+  {
+   "slot": "cs27-numeracy-s2",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Two different digits are chosen at random from 1, 2, 3, ..., 9, every pair of different digits being equally likely. What is the probability that their product is even?",
+   "options": {
+    "a": "5/18",
+    "b": "13/18",
+    "c": "4/9",
+    "d": "1/2"
+   },
+   "answer": "b",
+   "explanation": "The product is odd only when both digits are odd, so find that and subtract.\n\n- Pairs of different digits: 9C2 = 36.\n- Odd digits: 1, 3, 5, 7, 9; pairs of two odd digits: 5C2 = 10.\n- P(product even) = 1 − 10/36 = 26/36 = 13/18.\n\nThe trap 5/18 = 10/36 is the probability that the product is odd. 4/9 is the chance that a single digit is even, which ignores that only one of the two needs to be even.\n\n**Method:** a product is even unless every factor is odd; count the all-odd case and take the complement.",
+   "working": "Program listed all 36 pairs of different digits from 1-9 and counted those with an even product: printed 13/18 (26 of 36)."
+  },
+  {
+   "slot": "cs27-numeracy-s3",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A two-digit number is 4 times the sum of its digits. If 27 is added to the number, its digits are reversed. What is the number?",
+   "options": {
+    "a": "36",
+    "b": "24",
+    "c": "48",
+    "d": "63"
+   },
+   "answer": "a",
+   "explanation": "Let the number be 10a + b, with tens digit a and units digit b.\n\n- 10a + b = 4(a + b) gives 6a = 3b, so b = 2a: the number is one of 12, 24, 36, 48.\n- Adding 27 reverses the digits: (10b + a) − (10a + b) = 9(b − a) = 27, so b − a = 3.\n- With b = 2a: a = 3, b = 6. The number is 36. Check: 4 × 9 = 36 and 36 + 27 = 63.\n\n24 and 48 satisfy the first condition only (24 + 27 = 51, 48 + 27 = 75). 63 is the reversed number, not the original.\n\n**Method:** write a two-digit number as 10a + b; reversing its digits changes it by 9(b − a).",
+   "working": "Program checked every n from 10 to 99: those with n = 4 × digit sum printed 12, 24, 36, 48, and only 36 also satisfies n + 27 = reversed n."
+  },
+  {
+   "slot": "cs27-numeracy-s4",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A trader sells two articles for ₹1,200 each. On one he gains 20% of its cost price and on the other he loses 20% of its cost price. What is his overall result on the two articles together?",
+   "options": {
+    "a": "Neither profit nor loss",
+    "b": "A profit of 4%",
+    "c": "A loss of 4%",
+    "d": "A loss of 2%"
+   },
+   "answer": "c",
+   "explanation": "Find each cost price; the 20% gain and 20% loss are on different bases, so they do not cancel.\n\n- First article: cost × 1.2 = 1,200, so cost = ₹1,000.\n- Second article: cost × 0.8 = 1,200, so cost = ₹1,500.\n- Total cost ₹2,500, total sale ₹2,400: a loss of ₹100, which is 100/2,500 = 4%.\n\nThe trap \"neither profit nor loss\" assumes +20% and −20% cancel; they do not, because the loss is on the larger cost.\n\n**Method:** with equal selling prices and equal percentage gain and loss of x%, the result is always a loss of x²/100 per cent.",
+   "working": "Program computed the cost prices 1200/1.2 and 1200/0.8 with exact fractions: printed 1000 and 1500, and the overall result (2400 − 2500)/2500 × 100: printed −4, a loss of 4%."
+  }
+ ],
+ "notes": [
+  "cs27-numeracy-12, -16, -24, -29, -31 and s4 are standard textbook types (innings average, mark-up and discount, train past a platform, election margin, compound-interest amounts, equal selling prices) with my own numbers and wording; easy by design, not copied from any UPSC or coaching item, but a checker may find them familiar.",
+  "cs27-numeracy-18 (escalator) states the model in the stem: he climbs at a steady rate, the escalator speed is the same on both days, and 'visible steps' is defined; the key 60 was confirmed by a brute-force search over rates.",
+  "cs27-numeracy-11: the 'second meeting' counts head-on and catch-up meetings alike; the program found no catch-up meeting before t = 450 s, so the key is the same either way.",
+  "All keys were checked by verify.py / verify2.py in the writer's scratch folder; each question's working quotes the printed result."
+ ]
+}

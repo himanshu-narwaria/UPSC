@@ -1,0 +1,391 @@
+[
+ {
+  "qid": "2024-gs-027",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "Consider the following:\n\n1. Battery storage\n2. Biomass generators\n3. Fuel cells\n4. Rooftop solar photovoltaic units\n\nHow many of the above are considered “Distributed Energy Resources”?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "d",
+  "explanation": "Distributed Energy Resources (DERs) are small-scale units that generate or store electricity close to where it is used, usually connected to the local distribution grid. All four items qualify.\n\n1. **Battery storage**: yes. It stores power locally, for homes, businesses or the grid.\n2. **Biomass generators**: yes. These are small local generators that run on biomass or biogas.\n3. **Fuel cells**: yes. They generate power on site from hydrogen or natural gas.\n4. **Rooftop solar PV**: yes. This is the classic example of a DER.\n\nSo the answer is (d). Other DERs include small wind turbines, combined heat and power units, electric vehicles (which can feed power back to the grid) and demand-response systems. DERs make the grid more resilient and reduce transmission losses, which matters for India's rooftop solar programmes.",
+  "items": [
+   {
+    "key": "2024-gs-027:*",
+    "label": "*",
+    "text": "",
+    "role": "split"
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-031",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "With reference to radioisotope thermoelectric generators (RTGs), consider the following statements:\n\n1. RTGs are miniature fission reactors.\n2. RTGs are used for powering the onboard systems of spacecrafts.\n3. RTGs can use Plutonium-238, which is a by-product of weapons development.\n\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "A radioisotope thermoelectric generator (RTG) makes electricity from the heat of natural radioactive decay. It is not a reactor.\n\n1. **Incorrect.** An RTG has no fission chain reaction. Decaying plutonium-238 gives off heat, and thermocouples turn that heat directly into electricity (the Seebeck effect). There are no moving parts.\n2. **Correct.** RTGs power deep-space probes and rovers, where sunlight is too weak or unreliable. Examples include the Voyagers, Cassini, New Horizons, Curiosity and Perseverance.\n3. **Correct.** Pu-238 was historically produced as a by-product of the nuclear weapons programme in the United States. It is now made specifically for space missions.\n\nSo the answer is (b). Pu-238 is chosen because its half-life of about 88 years gives steady heat for decades, and it mainly emits alpha particles, which are easy to shield.",
+  "items": [
+   {
+    "key": "2024-gs-031:1",
+    "label": "1",
+    "text": "RTGs are miniature fission reactors.",
+    "role": "false-statement",
+    "why": "An RTG has no fission chain reaction. Decaying plutonium-238 gives off heat, and thermocouples turn that heat directly into electricity (the Seebeck effect). There are no moving parts."
+   },
+   {
+    "key": "2024-gs-031:2",
+    "label": "2",
+    "text": "RTGs are used for powering the onboard systems of spacecrafts.",
+    "role": "true-statement",
+    "why": "RTGs power deep-space probes and rovers, where sunlight is too weak or unreliable. Examples include the Voyagers, Cassini, New Horizons, Curiosity and Perseverance."
+   },
+   {
+    "key": "2024-gs-031:3",
+    "label": "3",
+    "text": "RTGs can use Plutonium-238, which is a by-product of weapons development.",
+    "role": "true-statement",
+    "why": "Pu-238 was historically produced as a by-product of the nuclear weapons programme in the United States. It is now made specifically for space missions."
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-032",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "Consider the following statements:\n\n**Statement-I:**  \nGiant stars live much longer than dwarf stars.\n\n**Statement-II:**  \nCompared to dwarf stars, giant stars have a greater rate of nuclear reactions.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+   "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+   "c": "Statement-I is correct, but Statement-II is incorrect",
+   "d": "Statement-I is incorrect, but Statement-II is correct"
+  },
+  "answer": "d",
+  "explanation": "More massive stars burn their nuclear fuel far faster, so they live much **shorter** lives than small dwarf stars.\n\n- **Statement-I is incorrect.** Giant, massive stars may live only a few million years. Red dwarfs can shine for hundreds of billions of years or more, longer than the present age of the universe.\n- **Statement-II is correct.** Greater mass means greater gravitational pressure and core temperature, so fusion runs much faster. Giant stars have more fuel, but they use it up disproportionately quickly.\n\nSo the answer is (d). Related facts: the Sun is a medium-sized, main-sequence star (often called a yellow dwarf) with a total lifetime of about 10 billion years. Very massive stars end as supernovae, leaving neutron stars or black holes. Sun-like stars end as white dwarfs.",
+  "items": [
+   {
+    "key": "2024-gs-032:1",
+    "label": "1",
+    "text": "Giant stars live much longer than dwarf stars.",
+    "role": "false-statement",
+    "why": "Giant, massive stars may live only a few million years. Red dwarfs can shine for hundreds of billions of years or more, longer than the present age of the universe."
+   },
+   {
+    "key": "2024-gs-032:2",
+    "label": "2",
+    "text": "Compared to dwarf stars, giant stars have a greater rate of nuclear reactions.",
+    "role": "true-statement",
+    "why": "Greater mass means greater gravitational pressure and core temperature, so fusion runs much faster. Giant stars have more fuel, but they use it up disproportionately quickly."
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-033",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "stem": "Which one of the following is synthesised in human body that dilates blood vessels and increases blood flow?",
+  "options": {
+   "a": "Nitric oxide",
+   "b": "Nitrous oxide",
+   "c": "Nitrogen dioxide",
+   "d": "Nitrogen pentoxide"
+  },
+  "answer": "a",
+  "explanation": "**Nitric oxide (NO)** is made in the human body, mainly by the endothelial cells lining blood vessels, from the amino acid L-arginine. It relaxes the smooth muscle in vessel walls, which widens (dilates) the vessels and increases blood flow.\n\nThe discovery of NO as a signalling molecule won the 1998 Nobel Prize in Physiology or Medicine. Drugs such as nitroglycerin, used for angina, and sildenafil work through the NO pathway.\n\nSo the answer is (a). The other options:\n- **Nitrous oxide (N₂O)** is \"laughing gas\", used as an anaesthetic. It is also a potent greenhouse gas, but the body does not make it to dilate vessels.\n- **Nitrogen dioxide** is a toxic air pollutant.\n- **Nitrogen pentoxide** is not a body chemical.",
+  "items": [
+   {
+    "key": "2024-gs-033:a",
+    "label": "a",
+    "text": "Nitric oxide",
+    "role": "correct-option"
+   },
+   {
+    "key": "2024-gs-033:b",
+    "label": "b",
+    "text": "Nitrous oxide",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-033:c",
+    "label": "c",
+    "text": "Nitrogen dioxide",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-033:d",
+    "label": "d",
+    "text": "Nitrogen pentoxide",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-034",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "Consider the following activities:\n\n1. Identification of narcotics on passengers at airports or in aircraft\n2. Monitoring of precipitation\n3. Tracking the migration of animals\n\nIn how many of the above activities can the radars be used?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "explanation": "Radar sends out radio waves and reads their reflections, so it can detect rain and moving animals. It cannot identify what chemical a substance is.\n\n1. **Identifying narcotics on passengers: no.** Airports detect drugs with X-ray scanners, sniffer dogs and trace-detection equipment such as ion mobility spectrometers. These identify a substance; radar does not.\n2. **Monitoring precipitation: yes.** Doppler weather radars measure the intensity and movement of rain, hail and snow. The India Meteorological Department runs a network of them.\n3. **Tracking animal migration: yes.** Weather and dedicated radars routinely track the movement of birds, bats and insect swarms, including locusts. This field is sometimes called radar ornithology or aeroecology.\n\nThat makes two activities, so the answer is (b).",
+  "items": [
+   {
+    "key": "2024-gs-034:1",
+    "label": "1",
+    "text": "Identification of narcotics on passengers at airports or in aircraft",
+    "role": "false-statement",
+    "why": "Airports detect drugs with X-ray scanners, sniffer dogs and trace-detection equipment such as ion mobility spectrometers. These identify a substance; radar does not."
+   },
+   {
+    "key": "2024-gs-034:2",
+    "label": "2",
+    "text": "Monitoring of precipitation",
+    "role": "true-statement",
+    "why": "Doppler weather radars measure the intensity and movement of rain, hail and snow. The India Meteorological Department runs a network of them."
+   },
+   {
+    "key": "2024-gs-034:3",
+    "label": "3",
+    "text": "Tracking the migration of animals",
+    "role": "true-statement",
+    "why": "Weather and dedicated radars routinely track the movement of birds, bats and insect swarms, including locusts. This field is sometimes called radar ornithology or aeroecology."
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-035",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "stem": "Consider the following aircraft:\n\n1. Rafael\n2. MiG-29\n3. Tejas MK-1\n\nHow many of the above are considered fifth generation fighter aircraft?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "explanation": "None of the three aircraft is a fifth-generation fighter.\n\nFifth-generation fighters are defined by full stealth, supercruise, sensor fusion and advanced avionics. Examples are the US F-22 and F-35, Russia's Su-57 and China's J-20.\n\n1. **Rafale**: a French twin-engine multirole fighter, usually classed as \"4.5 generation\".\n2. **MiG-29**: a Soviet-era fourth-generation fighter.\n3. **Tejas Mk-1**: India's indigenous Light Combat Aircraft, generally described as fourth or 4.5 generation.\n\nSo the answer is (d). India's own fifth-generation programme is the Advanced Medium Combat Aircraft (AMCA), being developed by DRDO's Aeronautical Development Agency.",
+  "items": [
+   {
+    "key": "2024-gs-035:*",
+    "label": "*",
+    "text": "",
+    "role": "split"
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-036",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "stem": "In which of the following are hydrogels used?\n\n1. Controlled drug delivery in patients\n2. Mobile air-conditioning systems\n3. Preparation of industrial lubricants\n\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Hydrogels are three-dimensional networks of water-loving polymers that can absorb and hold large amounts of water. Their best-established use is in medicine.\n\n1. **Controlled drug delivery: correct.** Hydrogels can release a drug slowly, or in response to triggers such as pH or temperature. They are also used in wound dressings, soft contact lenses and tissue engineering.\n2. **Mobile air-conditioning systems:** UPSC's key does not count this. Hydrogels have been studied for cooling and for capturing moisture from air, but this is not an established application.\n3. **Industrial lubricants:** also not counted. Hydrogels have been researched as low-friction surfaces, for example to mimic joint cartilage, but they are not used to make industrial lubricants.\n\nThe official answer is (a), 1 only. Hydrogels are also used in agriculture, where they retain soil moisture, and in disposable diapers ",
+  "items": [
+   {
+    "key": "2024-gs-036:1",
+    "label": "1",
+    "text": "Controlled drug delivery in patients",
+    "role": "true-statement",
+    "why": "Hydrogels can release a drug slowly, or in response to triggers such as pH or temperature. They are also used in wound dressings, soft contact lenses and tissue engineering."
+   },
+   {
+    "key": "2024-gs-036:2",
+    "label": "2",
+    "text": "Mobile air-conditioning systems",
+    "role": "false-statement",
+    "why": "UPSC's key does not count this. Hydrogels have been studied for cooling and for capturing moisture from air, but this is not an established application."
+   },
+   {
+    "key": "2024-gs-036:3",
+    "label": "3",
+    "text": "Preparation of industrial lubricants",
+    "role": "false-statement",
+    "why": "Also not counted. Hydrogels have been researched as low-friction surfaces, for example to mimic joint cartilage, but they are not used to make industrial lubricants."
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-037",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "Which one of the following is the exhaust pipe emission from Fuel Cell Electric Vehicles, powered by hydrogen?",
+  "options": {
+   "a": "Hydrogen peroxide",
+   "b": "Hydronium",
+   "c": "Oxygen",
+   "d": "Water vapour"
+  },
+  "answer": "d",
+  "explanation": "A hydrogen fuel cell combines hydrogen with oxygen from the air to make electricity. The only product is water, so the tailpipe gives off **water vapour** (with some warm air).\n\nThe overall reaction is 2H₂ + O₂ → 2H₂O + electrical energy + heat. That is why fuel cell electric vehicles (FCEVs) are called zero-emission at the tailpipe, unlike petrol or diesel vehicles, which emit CO₂, NOx and particulates.\n\nSo the answer is (d). The other options do not fit:\n- **Hydrogen peroxide** is not produced.\n- **Hydronium** is an ion found in acidic solutions, not a tailpipe gas.\n- **Oxygen** is consumed in the reaction, not emitted.\n\nHow clean an FCEV really is depends on how the hydrogen was made. \"Green\" hydrogen comes from electrolysis using renewable power. India's National Green Hydrogen Mission promotes green hydrogen.",
+  "items": [
+   {
+    "key": "2024-gs-037:a",
+    "label": "a",
+    "text": "Hydrogen peroxide",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-037:b",
+    "label": "b",
+    "text": "Hydronium",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-037:c",
+    "label": "c",
+    "text": "Oxygen",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-037:d",
+    "label": "d",
+    "text": "Water vapour",
+    "role": "correct-option"
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-038",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "Recently, the term “pumped-storage hydropower” is actually and appropriately discussed in the context of which one of the following?",
+  "options": {
+   "a": "Irrigation of terraced crop fields",
+   "b": "Lift irrigation of cereal crops",
+   "c": "Long duration energy storage",
+   "d": "Rainwater harvesting system"
+  },
+  "answer": "c",
+  "explanation": "Pumped-storage hydropower (PSH) is a way to store energy at large scale for long periods. Option (c) is correct.\n\nIt uses two reservoirs at different heights. When electricity is cheap or in surplus, for example from midday solar, water is pumped to the upper reservoir. When demand peaks, the water is released back down through turbines to generate power. In effect, it works like a giant rechargeable battery.\n\nPSH is the most widely used form of grid-scale energy storage in the world. It is being discussed more because solar and wind are variable and need storage to balance them. India has issued guidelines to promote PSH projects.\n\nThe other options mention water management, but PSH is not used for irrigation (terraced or lift) or for rainwater harvesting.",
+  "items": [
+   {
+    "key": "2024-gs-038:a",
+    "label": "a",
+    "text": "Irrigation of terraced crop fields",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-038:b",
+    "label": "b",
+    "text": "Lift irrigation of cereal crops",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-038:c",
+    "label": "c",
+    "text": "Long duration energy storage",
+    "role": "correct-option"
+   },
+   {
+    "key": "2024-gs-038:d",
+    "label": "d",
+    "text": "Rainwater harvesting system",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-046",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "Consider the following materials:\n\n1. Agricultural residues\n2. Corn grain\n3. Wastewater treatment sludge\n4. Wood mill waste\n\nWhich of the above can be used as feedstock for producing Sustainable Aviation Fuel?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 2, 3 and 4",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "explanation": "Sustainable Aviation Fuel (SAF) is jet fuel made from biological or waste sources instead of crude oil, and all four materials can be used to make it.\n\n1. **Agricultural residues: yes.** Straw and stalks are converted through cellulosic pathways, such as gasification or alcohol-to-jet routes.\n2. **Corn grain: yes.** It can be fermented to ethanol, which is then upgraded to jet fuel (the alcohol-to-jet route).\n3. **Wastewater treatment sludge: yes.** It can be processed by hydrothermal liquefaction or gasification.\n4. **Wood mill waste: yes.** Forestry and sawmill residues are standard cellulosic feedstocks.\n\nSo the answer is (c). Other common SAF feedstocks are used cooking oil, animal fats, municipal solid waste and oilseed crops. The most mature production route is HEFA (hydroprocessed esters and fatty acids), which makes fuel from waste oils and fats. SAF is usually blended with conve",
+  "items": [
+   {
+    "key": "2024-gs-046:1",
+    "label": "1",
+    "text": "Agricultural residues",
+    "role": "true-statement",
+    "why": "Straw and stalks are converted through cellulosic pathways, such as gasification or alcohol-to-jet routes."
+   },
+   {
+    "key": "2024-gs-046:2",
+    "label": "2",
+    "text": "Corn grain",
+    "role": "true-statement",
+    "why": "It can be fermented to ethanol, which is then upgraded to jet fuel (the alcohol-to-jet route)."
+   },
+   {
+    "key": "2024-gs-046:3",
+    "label": "3",
+    "text": "Wastewater treatment sludge",
+    "role": "true-statement",
+    "why": "It can be processed by hydrothermal liquefaction or gasification."
+   },
+   {
+    "key": "2024-gs-046:4",
+    "label": "4",
+    "text": "Wood mill waste",
+    "role": "true-statement",
+    "why": "Forestry and sawmill residues are standard cellulosic feedstocks."
+   }
+  ]
+ },
+ {
+  "qid": "2024-gs-048",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "Which one of the following words/phrases is most appropriately used to denote “an interoperable network of 3D virtual worlds that can be accessed simultaneously by millions of users, who can exert property rights over virtual items”?",
+  "options": {
+   "a": "Big data analytics",
+   "b": "Cryptography",
+   "c": "Metaverse",
+   "d": "Virtual matrix"
+  },
+  "answer": "c",
+  "explanation": "The **metaverse** is a network of persistent, shared 3D virtual worlds. Many users can enter at the same time, usually as avatars, and the virtual worlds are meant to work together (interoperate). Users can own and trade virtual items such as land, clothing or art, often recorded as NFTs on blockchains. This matches the description in the question, so the answer is (c).\n\nThe other options do not fit:\n- **Big data analytics** means examining very large datasets for patterns, and it involves no virtual world.\n- **Cryptography** is the science of securing information by encryption.\n- **Virtual matrix** is not a standard term for this idea.\n\nTechnologies that enable the metaverse include virtual reality (VR), augmented reality (AR), blockchain and high-speed networks such as 5G.",
+  "items": [
+   {
+    "key": "2024-gs-048:a",
+    "label": "a",
+    "text": "Big data analytics",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-048:b",
+    "label": "b",
+    "text": "Cryptography",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2024-gs-048:c",
+    "label": "c",
+    "text": "Metaverse",
+    "role": "correct-option"
+   },
+   {
+    "key": "2024-gs-048:d",
+    "label": "d",
+    "text": "Virtual matrix",
+    "role": "wrong-option"
+   }
+  ]
+ }
+]

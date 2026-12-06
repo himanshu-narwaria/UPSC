@@ -1,0 +1,24 @@
+[
+ {
+  "slot": "cs27-compA-p04-q1",
+  "why": "checker: Statement I is arguable either way, so 'II only' (b) is defensible against the key 'Both' (c). (1) The passage nearly states I: it lists 'drugs fed to healthy livestock' among the needless doses and says 'Each such use ... brings nearer the day when the medicine no longer works', so a candidate can call I a restatement, which the spec says is not an assumption. (2) Under the negation test the explanation teaches elsewhere, denying I removes one of three examples but leaves the conclusion (use existing antibiotics sparingly, as a shared resource) standing on human misuse alone, so I is not something the argument cannot do without. The writer flagged the same doubt. Statement II and the rest are sound, but a question with a defensible second answer cannot ship.",
+  "question": {
+   "slot": "cs27-compA-p04-q1",
+   "passage": "cs27-compA-p04",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the above passage, the following assumptions have been made:\n\nI. Resistance that arises from the use of antibiotics in farm animals can affect the treatment of human patients.\n\nII. Infections that follow routine procedures cannot at present be dependably treated without antibiotics.\n\nWhich of the above assumptions is/are valid?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "c",
+   "explanation": "The argument: routine procedures are safe only because infections after them can be treated; needless use of antibiotics, including in livestock, breeds resistance; new drugs will not save us; so the antibiotics we have must be used sparingly.\n\n- **I is valid.** Drugs fed to healthy livestock are counted among the needless doses that threaten medicine for people. That holds only if resistance arising in animals can reach human patients, which the passage nowhere states.\n- **II is valid.** The passage says procedures are safe because infections “can be treated”, and at once concludes that if antibiotics fail they “become gambles”. This takes for granted that nothing else can dependably treat such infections.\n\nSo the answer is (c), Both I and II.\n\n**Method:** look for the gap between two sentences: whatever must be true for the second to follow from the first is the assumption.",
+   "working": "Negation test. Deny I (resistance in animals never touches human treatment): feeding drugs to livestock would then be no part of an argument about caesareans and chemotherapy, so I is assumed. Deny II (such infections can be dependably treated by other means): the failure of antibiotics would then not turn routine procedures into gambles, so II is assumed. Neither statement is said in so many words."
+  }
+ }
+]

@@ -1,0 +1,291 @@
+[
+ {
+  "slot": "cs27-numeracy-01",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-02",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs27-numeracy-03",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-04",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-05",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "problems": "Key right (0, proved by program). Explanation slip: it said option 1 'comes from reducing only one of them that way', but taking one power as 1 gives 1 + 7 = 8 or 5 + 1 = 6, never 1. That sentence is reworded; nothing else changes.",
+  "fixed": {
+   "explanation": "Use the fact that aⁿ + bⁿ is divisible by a + b whenever n is odd.\n\n- Here a + b = 5 + 7 = 12 and n = 2027 is odd, so 5²⁰²⁷ + 7²⁰²⁷ is a multiple of 12: remainder 0.\n- Check by cycles: 5² = 25 ≡ 1 and 7² = 49 ≡ 1 (mod 12), so an odd power of 5 leaves 5 and an odd power of 7 leaves 7; 5 + 7 = 12 ≡ 0.\n\nThe tempting 2 comes from treating both powers as if they left 1 (true only for even powers) and adding. 1 is what a single even power leaves, not the remainder of this sum.\n\n**Method:** aⁿ + bⁿ is divisible by a + b for odd n; otherwise find the cycle of each power modulo the divisor."
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-06",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "Key right (60; program: 48 has 10 divisors, 60, 72 and 96 have 12). Difficulty: with the options in view a candidate tests 48 then 60 and is done, so medium rather than hard.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-07",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "problems": "Key right (7, proved by program). Explanation slip: it said using the same remainder for both powers gives '3 × 3 = 9'; with remainder 3 for both the unit digits are 3 and 7 (3³ = 27), product ending in 1, so that route never gives 9. The sentence on the wrong options is corrected; nothing else changes.",
+  "fixed": {
+   "explanation": "Unit digits of powers of 7 run 7, 9, 3, 1 and of powers of 3 run 3, 9, 7, 1: both repeat every 4.\n\n- 2027 = 4 × 506 + 3, so 7²⁰²⁷ ends in the 3rd of 7, 9, 3, 1: 3.\n- 2026 = 4 × 506 + 2, so 3²⁰²⁶ ends in the 2nd of 3, 9, 7, 1: 9.\n- 3 × 9 = 27: unit digit 7.\n\nShortcut: 7²⁰²⁷ × 3²⁰²⁶ = 21²⁰²⁶ × 7, and 21²⁰²⁶ ends in 1, so the product ends in 7. A candidate who uses the same remainder for both powers gets 9 × 9 = 81 (remainder 2 for both) or 3 × 7 = 21 (remainder 3 for both), so 1 is the trap; 9 is the unit digit of 3²⁰²⁶ alone and 3 that of 7²⁰²⁷ alone.\n\n**Method:** unit digits repeat in cycles of 4: reduce each power mod 4, then multiply only the unit digits."
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-08",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-09",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-10",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-11",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "Writer's doubt checked: exact simulation gives meetings at 150 s (750 m), 450 s (150 m), 600 s (600 m, A catching B from behind), 750 s. No catch-up before 450 s, so the second meeting is at 150 m whether or not catching up counts as meeting.",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs27-numeracy-12",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "problems": "Key right (124). Two small corrections. Stem: a cricket average is strictly runs per dismissal, so the stem now says the average is total runs divided by innings played (the only reading under which the question can be answered; key unchanged). Explanation slip: '44 = 2 × 22 forgets the 84' is wrong arithmetic (124 − 44 = 80); reworded. Standard textbook type, no near-copy among the UPSC questions in the bank. Difficulty: two steps, easy rather than medium.",
+  "fixed": {
+   "stem": "A batsman's average (total runs divided by the number of innings played) after 20 innings is 40 runs. How many runs in all must he score in his next 2 innings to raise his average to 42 runs?",
+   "explanation": "Work with totals, not averages.\n\n- Runs so far: 20 × 40 = 800.\n- Runs needed after 22 innings for an average of 42: 22 × 42 = 924.\n- Runs needed in the 2 innings: 924 − 800 = 124.\n\nAnother way: the new innings must lift each of the first 20 innings by 2 (40 runs) and themselves score 42 each (84): 40 + 84 = 124. A candidate who sees only the 84 (\"score the new average twice\") forgets the 40 runs needed to raise the old innings; 44 = 2 × 22 counts only the rise of 2 runs over all 22 innings and forgets that the two new innings must first match the old 40 each (80 more).\n\n**Method:** an average problem becomes easy as totals: total = average × count, before and after."
+  },
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-13",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-14",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-15",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-16",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "Standard textbook type (mark-up then discount); own numbers, no near-copy among the UPSC questions in the bank.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-17",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-18",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "Writer's doubt checked: the stem states the model (steady rate, same escalator speed, what 'visible steps' means). N = 30(1 + r) = 40(1 + r/2) gives r = 1, N = 60; the other options would need 42, 43.6 or 48 steps on the fast trip.",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs27-numeracy-19",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-20",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-21",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-22",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs27-numeracy-23",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-24",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "Standard textbook type (train past a pole and a platform); the numbers and answer are its own, no near-copy among the UPSC questions in the bank.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-25",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "Writer's doubt: option (b) 72.25 sq cm is the only decimal. It is a real mistake's answer (the square with the same perimeter) and does not make a second option right, so it stays.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-26",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-27",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs27-numeracy-28",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-29",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "Standard textbook type (election margin); no near-copy among the UPSC questions in the bank.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs27-numeracy-30",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-31",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "Standard textbook type (compound-interest amounts in consecutive years); the 5,000 at 10% numbers are common in textbooks, but there is no near-copy among the UPSC questions in the bank.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-s1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-s2",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-s3",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs27-numeracy-s4",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "problems": "Key right (loss of 4% of total cost, 100 on 2,500). The options give a percentage without its base; the stem now says 'of their total cost price'. On selling price the loss would be 4.17%, which is no option, so the key was never in doubt. Standard textbook type, no near-copy among the UPSC questions in the bank.",
+  "fixed": {
+   "stem": "A trader sells two articles for ₹1,200 each. On one he gains 20% of its cost price and on the other he loses 20% of its cost price. What is his overall result on the two articles together, as a percentage of their total cost price?"
+  },
+  "difficulty": "medium"
+ }
+]

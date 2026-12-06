@@ -74,6 +74,8 @@ export default function Mocks() {
   const backlog = backlogOf(bank, progress, paper)
   const answered = summarize(progress).size
   const kind = paper === 'gs' ? 'GS' : 'CSAT'
+  // AI-written papers for exams still to come, on the tab of their kind (the list is sorted by year, then id)
+  const coming = comingPapers.filter((c) => (c.paper ?? 'gs') === paper)
   /** what sitting `count` questions will bring: new revision, and the extra a day that clears it in five days */
   const cost = (count: number) => {
     const adds = expectedMockRevision(bank, progress, paper, count)
@@ -131,18 +133,23 @@ export default function Mocks() {
         </div>
       )}
 
-      {paper === 'gs' && comingPapers.length > 0 && (
+      {coming.length > 0 && (
         <section className="card section coming-papers" aria-labelledby="coming-papers">
           <h2 id="coming-papers">Mock papers for the coming exams</h2>
           <p className="muted small">
-            AI-written GS papers built from the pattern of the real ones. They do not predict UPSC's questions: about three in four sit
-            on a concept UPSC has asked before and ask a fact it has not. Each opens as a page of its own, with its own clock, and keeps
-            its answers apart from your progress here.
+            {paper === 'gs'
+              ? "AI-written GS papers built from the pattern of the real ones. They do not predict UPSC's questions: about three in four sit on a concept UPSC has asked before and ask a fact it has not."
+              : 'AI-written CSAT papers with the parts, question types and level of the 2022-2026 papers, and a worked solution for every question.'}{' '}
+            Each opens as a page of its own, with its own clock, and keeps its answers apart from your progress here.
           </p>
           <div className="test-grid">
-            {comingPapers.map((c) => (
+            {coming.map((c) => (
               <div key={c.id} className="test-card">
-                <strong>Prelims {c.year}</strong>
+                <strong>
+                  Prelims {c.year}
+                  {coming.filter((x) => x.year === c.year).length > 1 &&
+                    ` · paper ${coming.filter((x) => x.year === c.year).findIndex((x) => x.id === c.id) + 1}`}
+                </strong>
                 <span className="muted small">
                   {c.questions} questions, 2 hours.{' '}
                   {c.early

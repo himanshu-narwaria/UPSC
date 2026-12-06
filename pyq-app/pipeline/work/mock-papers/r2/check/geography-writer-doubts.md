@@ -1,0 +1,11 @@
+﻿- mk27b-geography-01: UN pages would not open; the Security Council statement of 10 August 2025 on Syria confirmed from the Council's list and search titles only. Hodeidah and Bagram rest on atlas-level facts. Key depends only on which country each place is in.
+- mk27b-geography-02: topic set to geomorphology by content. Statement 1: water vapour "typically" the most abundant volcanic gas (USGS).
+- mk27b-geography-03: count rests on the Alpine Convention's list of Alpine countries; Hungary, Croatia, Romania kept out of the rows.
+- mk27b-geography-04: topic set to india-physical. Saddle Peak height (738 m NCERT vs 732 m elsewhere) only in the explanation.
+- mk27b-geography-05: Class IX NCERT line on the Purvachal not opened; key rests on Class XI text.
+- mk27b-geography-06: statement 2 rests on NCERT's July figures (above 27°C over equatorial oceans, above 30°C over subtropical continental Asia).
+- mk27b-geography-09: option (b) describes a real soil process; the stem says the crust is "at or near the surface" to keep one answer. Check it really leaves one answer.
+- mk27b-geography-10: Smithsonian page refused; facts from NASA Earth Observatory and USGS, plus NCERT.
+- mk27b-geography-11: hook said Senyar was the first cyclone recorded to form in the Strait of Malacca; NASA says second; explanation says "second".
+- mk27b-geography-12: the Ganga Water Treaty's renewal or replacement in 2026 was NOT checked. The whyLikely says the term "runs out in December 2026". Check the treaty's status today and that nothing in the question or explanation is wrong or stale; "only" in statement 2 rests on Article II and Annexures I and II.
+- mk27b-geography-14 (spare): soybean oil as the main US biodiesel feedstock (EIA), dated.

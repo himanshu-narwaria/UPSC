@@ -1,0 +1,4 @@
+﻿- cs27-compB-p02-q2: planned hard; rests on one statement that needs two sentences joined and an "only when" / "even when" reversal.
+- cs27-compB-p01-q2: assumption I ("States cannot readily tax or borrow more") is hinted at by the first sentence but not stated; keyed "I only".
+- cs27-compB-p01: the opening premise (States account for more than half of government spending) is a real-world claim stated in the passage; no question needs outside knowledge of it.
+- cs27-compB-p04-q1: "considerably" was removed from the key because the passage never compares private pumping with piped supply.

@@ -1,0 +1,253 @@
+[
+ {
+  "slot": "mk27b-economy-01",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk27b-economy-02",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-03",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-04",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Answerable from the wording alone: List I spelt out 'National Electronic Toll Collection', 'Bharat Bill Payment System' and 'Aadhaar Enabled Payment System' beside List II entries that say 'tolls', 'bills' and 'Aadhaar', so three rows matched by echo and the fourth by elimination. List I now gives only the abbreviations (NACH, AePS, NETC, BBPS) and the explanation expands them. 'bank correspondent' corrected to 'business correspondent' (RBI Payment System Report, December 2025, para 2.23: 'through Business Correspondents of banks'). Key unchanged; all facts confirmed in that report (paras 2.23, 2.25, 2.27, 2.29, 2.30).",
+  "fixed": {
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Payment system run by NPCI or its subsidiary) |  | List II (Main use) |\n|---|---|---|---|\n| A. | NACH | 1. | Paying the bills of many billers, such as electricity, water and DTH, through branches, apps and agent outlets |\n| B. | AePS | 2. | Paying tolls at highway plazas without stopping, through an RFID tag on the vehicle |\n| C. | NETC | 3. | Withdrawing or depositing cash at a business correspondent's micro ATM using Aadhaar authentication |\n| D. | BBPS | 4. | Bulk and repetitive credits such as salaries, pensions, dividends and subsidies |\n\nCode:",
+   "explanation": "The National Payments Corporation of India (NPCI) runs most of India's retail payment rails besides UPI and RuPay.\n\n**A-4:** NACH (National Automated Clearing House) handles bulk and repetitive payments: NACH Credit for salaries, pensions, interest, dividends and subsidies, NACH Debit for collections such as loan EMIs.\n\n**B-3:** AePS (Aadhaar Enabled Payment System) lets a bank customer withdraw or deposit cash, check the balance or transfer funds at a business correspondent's micro ATM by Aadhaar authentication.\n\n**C-2:** NETC (National Electronic Toll Collection) uses RFID FASTags so that tolls are paid without stopping.\n\n**D-1:** BBPS (Bharat Bill Payment System) is one platform for the bills of many billers; it is run by NPCI Bharat BillPay Ltd., NPCI's wholly owned subsidiary.\n\n**Also learn:** DBT payments that use Aadhaar as the address go through the Aadhaar Payment Bridge; BHIM Aadhaar Pay lets a merchant take payment through the buyer's Aadhaar and biometrics; NETC toll plazas almost doubled between December 2021 and December 2025."
+  },
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk27b-economy-05",
+  "blindAnswer": "d",
+  "verdict": "reject",
+  "web": true,
+  "problems": "Key (c) treats statement 2 as false on the strength of SEBI's FAQs of May 2022 (private unlisted InvITs). The regulations have changed: SEBI (InvIT) Regulations, 2014 as amended to 16 October 2026, reg. 14(5A), inserted with effect from 1 January 2023: 'No InvIT shall undertake any activity under Chapter VIA' (the unlisted framework), and reg. 16(1): 'It shall be mandatory for units of all InvITs to be listed on a recognized stock exchange having nationwide trading terminals, whether publicly issued or privately placed'. On today's text statement 2 is true, which makes the answer (d), my blind answer; Chapter VIA still stands in the book for units issued before 2023, so the row is arguable either way. The explanation and newFact teach the superseded rule. Statements 1 and 3 are sound.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-06",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Question and key are right, but the explanation of statement 2 was wrong on who does what. It said the Centre 'only' made a framework and that 'it was the SPVs that had to raise money for land'. The policy text (Annex to Press Note 2 of 2011) says: 'The State Government will be responsible for selection of land suitable for development of the NIMZ including land acquisition if necessary' (para 9.1) and 'The Central Government will bear the cost of master planning for the NIMZ' and 'will improve/provide external physical infrastructure linkages to the NIMZs including Rail, Road (National Highways), Ports, Airports, and Telecom' (para 9.5.1); internal infrastructure 'will in a large number of cases be undertaken by private developers', with viability gap funding not above twenty per cent of project cost (para 9.6). Explanation, newFact and facts rewritten from that text; 'about 5,000 hectares' made 'at least 5,000 hectares'; asOf added for the ₹3,000 crore figure.",
+  "fixed": {
+   "explanation": "The National Manufacturing Policy, announced on 4 November 2011, relied on partnership with the States, and NIMZs were its main instrument.\n\n**1 is correct.** An NIMZ was to be managed by a Special Purpose Vehicle and, to function as a self-governing and autonomous body, declared an industrial township by the State Government under Article 243Q.\n\n**2 is not correct.** The State Government was to select the land and acquire it where necessary. The Centre was to bear the cost of master planning and provide external links such as rail, national highways, ports and airports. Internal infrastructure was left largely to private developers, with viability gap funding of up to 20 per cent of project cost.\n\n**Also learn:** the policy aimed to raise manufacturing to 25 per cent of GDP and create 100 million additional jobs; an NIMZ needed at least 5,000 hectares; the zones were overshadowed by the industrial corridor nodes, which get central support of up to ₹3,000 crore.",
+   "newFact": "An NIMZ was to be run by an SPV as a self-governing industrial township; the State Government selects and acquires the land, the Centre pays for master planning and external links, and internal infrastructure is left largely to private developers with viability gap funding.",
+   "facts": [
+    {
+     "claim": "NIMZs would be managed by SPVs; to enable the NIMZ to function as a self-governing and autonomous body, it will be declared by the State Government as an Industrial Township under Article 243Q of the Constitution.",
+     "basis": "https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/national_manufacturing_policy_20111025.pdf (National Manufacturing Policy, Annex to Press Note No. 2 (2011 Series), DIPP), para 9 (introduction to NIMZs)"
+    },
+    {
+     "claim": "The State Government will be responsible for selection of land suitable for development of the NIMZ, including land acquisition if necessary; an NIMZ would have an area of at least 5,000 hectares.",
+     "basis": "https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/national_manufacturing_policy_20111025.pdf (National Manufacturing Policy, Annex to Press Note No. 2 (2011 Series), DIPP), para 9.1"
+    },
+    {
+     "claim": "The Central Government will bear the cost of master planning for the NIMZ and will improve or provide external physical infrastructure linkages including rail, road (National Highways), ports, airports and telecom.",
+     "basis": "https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/national_manufacturing_policy_20111025.pdf (National Manufacturing Policy, Annex to Press Note No. 2 (2011 Series), DIPP), para 9.5.1"
+    },
+    {
+     "claim": "Infrastructure development of the zone will in a large number of cases be undertaken by private developers; viability gap funding shall not exceed twenty per cent of the total project cost.",
+     "basis": "https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/national_manufacturing_policy_20111025.pdf (National Manufacturing Policy, Annex to Press Note No. 2 (2011 Series), DIPP), para 9.6"
+    },
+    {
+     "claim": "The NMP was announced on 4 November 2011; its objective was to raise manufacturing to 25% of GDP and create 100 million additional jobs; NIMZs were overshadowed by the nodes of the industrial corridors, under which GoI support of up to ₹3,000 crore is available.",
+     "basis": "https://www.dpiit.gov.in/static/uploads/2025/06/b9b3e4de5a2c890c8651b8c19e37bbc0.pdf (DPIIT note on manufacturing initiatives, section on National Manufacturing Policy, 2011)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-07",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Question and key confirmed in the Operational Guidelines (paras 2.0, 4.4, 11.1); the addendum of 3 February 2025 leaves these figures alone. One loose line: the explanation said 'at least half the shareholders must be small, marginal or landless tenant farmers' as if it were a rule for every FPO; para 11.3(iv) makes it a condition for the equity grant ('Minimum 50% of its shareholders are small, marginal and landless tenant farmers'). Moved into 'Also learn' and worded as that condition.",
+  "fixed": {
+   "explanation": "FPOs let small and marginal farmers act together while each keeps his own land.\n\n**1 is correct.** 'FPO' in the scheme means a producer organisation registered either under Part IXA of the Companies Act (producer companies) or under a State's Co-operative Societies Act.\n\n**2 is correct.** The minimum is 300 farmer-members in the plains and 100 in the North-Eastern and hilly areas.\n\n**3 is correct.** The equity grant matches members' equity up to ₹2,000 per farmer-member, with a cap of ₹15 lakh per FPO.\n\n**4 is not correct.** The grant is not government equity; the FPO issues additional shares to its own members.\n\n**Also learn:** to get the equity grant, at least half of an FPO's shareholders must be small, marginal or landless tenant farmers; SFAC, NCDC and NABARD are the implementing agencies named in the scheme, NCDC promoting the co-operative FPOs; Cluster-Based Business Organisations form and hand-hold FPOs."
+  },
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk27b-economy-08",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-09",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk27b-economy-10",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-11",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-12",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk27b-economy-13",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-14",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Question and key confirmed in the Consolidated FDI Policy (para 3.4.1: 'Under the Automatic Route, the non-resident investor or the Indian company does not require any approval from Government of India'; Annexure 4 on indirect foreign investment) and on fifp.gov.in. The 'Also learn' line said FDI is barred in atomic energy: that is in flux after the 2025 nuclear law (an FDI policy for the sector was reported cleared for consultations in April 2026) and I could not confirm where it stands in December 2026, so it is replaced by two entries from para 5.1 that are certain: 'FDI is prohibited in: a) Lottery Business ... b) Gambling and Betting including casinos etc.' The portal sentence now says applications 'go through' it (its own notice speaks of filing on the NSWS portal). Facts re-grounded on sources opened.",
+  "fixed": {
+   "explanation": "FDI enters India by two routes, and foreign money can also come in indirectly through Indian companies that foreigners own or control.\n\n**1 is correct.** On the automatic route no prior Government approval is needed; the investment is only reported afterwards.\n\n**2 is correct.** The FIPB was abolished in 2017. Government-route applications go through the Foreign Investment Facilitation Portal, administered by DPIIT, and the administrative Ministry or Department concerned processes them under a standard operating procedure.\n\n**3 is correct.** Such 'downstream' investment by a foreign-owned or foreign-controlled Indian company is treated as indirect foreign investment and must follow the FDI rules.\n\n**Also learn:** an Indian company that receives FDI must report it to the Reserve Bank after the investment; FDI is prohibited in lottery business and in gambling and betting; the portal also carries the list of competent authorities in each Ministry for FDI proposals.",
+   "facts": [
+    {
+     "claim": "Under the Automatic Route, the non-resident investor or the Indian company does not require any approval from the Government of India for the investment; proposals under the Government Route are considered by the respective Administrative Ministry/Department.",
+     "basis": "https://invest.up.gov.in/wp-content/uploads/go/FDI-PolicyCircular.pdf (DPIIT, Consolidated FDI Policy, effective 15 October 2020), para 3.4.1"
+    },
+    {
+     "claim": "The FIPB was abolished; the Foreign Investment Facilitation Portal, administered by DPIIT, facilitates single-window clearance of approval-route applications, which the concerned Administrative Ministry/Department processes as per the SOP; the portal lists the competent authorities of the administrative Ministries.",
+     "basis": "https://fifp.gov.in/ (Foreign Investment Facilitation Portal, home page and 'Abolition of FIPB')"
+    },
+    {
+     "claim": "Downstream investment by an Indian company that is owned or controlled by non-residents counts as indirect foreign investment; it is not counted only where the investing company is owned and controlled by resident Indian citizens.",
+     "basis": "https://invest.up.gov.in/wp-content/uploads/go/FDI-PolicyCircular.pdf (DPIIT, Consolidated FDI Policy, effective 15 October 2020), para 3.8.2 and Annexure 4, para 1.2(ii)"
+    },
+    {
+     "claim": "FDI is prohibited in lottery business and in gambling and betting; FDI received is reported to the Reserve Bank after the investment.",
+     "basis": "https://invest.up.gov.in/wp-content/uploads/go/FDI-PolicyCircular.pdf (DPIIT, Consolidated FDI Policy, effective 15 October 2020), para 5.1 (a) and (b), and the annexure paragraph 'Reporting of FDI' (reporting to the RBI through the Single Master Form)"
+    }
+   ]
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-15",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Question and key stand (Act text opened: ss. 5(4), 3(ba), 11A), but the explanation taught the three-month limit as the law today and said nothing of what has happened since. The Code on Social Security, 2020 took effect on 21 November 2025, and on 17 March 2026 the Supreme Court held: 'Section 60(4) of the 2020 Code insofar it puts an age limit of three months on the age of the adoptive child ... is violative of Articles 14, and 21' and that it 'should now be meaningfully read as: A woman who legally adopts a child or a commissioning mother shall be entitled to maternity benefit for a period of twelve weeks from the date the child is handed over' (2026 INSC 246, paras 167-168). Explanation put in the past tense and the 'Also learn' line rewritten around the Code and the judgment; facts and asOf added. Three specific statements, all true: medium, not easy.",
+  "fixed": {
+   "explanation": "Besides raising leave to 26 weeks (asked in 2019), the 2017 amendment covered new groups of mothers and added workplace duties.\n\n**1 is correct.** New Section 5(4) gave twelve weeks, from the date the child is handed over, to a woman who legally adopts a child below three months.\n\n**2 is correct.** A commissioning mother, as defined, got the same twelve weeks.\n\n**3 is correct.** New Section 11A required every establishment with fifty or more employees to have a crèche, separately or with common facilities.\n\n**Also learn:** the Code on Social Security, 2020, in force since 21 November 2025, now holds the field in place of the 1961 Act, and its Section 60(4) repeated the adoption rule; in March 2026 the Supreme Court (Hamsaanandini Nanduri v. Union of India) held the three-month age limit unconstitutional, so an adopting mother now gets twelve weeks whatever the child's age; the Court also urged the Union to provide for paternity leave.",
+   "facts": [
+    {
+     "claim": "A woman who legally adopts a child below three months or a commissioning mother is entitled to maternity benefit for twelve weeks from the date the child is handed over.",
+     "basis": "https://prsindia.org/files/bills_acts/acts_parliament/2017/the-maternity-benefit-(amendment)-act,-2017.pdf (Maternity Benefit (Amendment) Act, 2017, ss. 2-4), s. 3 inserting s. 5(4)"
+    },
+    {
+     "claim": "'Commissioning mother' means a biological mother who uses her egg to create an embryo implanted in any other woman.",
+     "basis": "https://prsindia.org/files/bills_acts/acts_parliament/2017/the-maternity-benefit-(amendment)-act,-2017.pdf (Maternity Benefit (Amendment) Act, 2017, ss. 2-4), s. 2 inserting s. 3(ba)"
+    },
+    {
+     "claim": "Every establishment having fifty or more employees shall have the facility of crèche; four visits a day; establishments must inform every woman in writing and electronically at initial appointment.",
+     "basis": "https://prsindia.org/files/bills_acts/acts_parliament/2017/the-maternity-benefit-(amendment)-act,-2017.pdf (Maternity Benefit (Amendment) Act, 2017, ss. 2-4), s. 4 inserting s. 11A"
+    },
+    {
+     "claim": "The Code on Social Security, 2020 came into effect on 21 November 2025; its Section 60(4) is the provision pari materia with Section 5(4) of the Maternity Benefit Act and holds the field.",
+     "basis": "https://api.sci.gov.in/supremecourt/2021/18032/18032_2021_7_1502_69584_Judgement_17-Mar-2026.pdf (Hamsaanandini Nanduri v. Union of India, 2026 INSC 246, 17 March 2026), para 4"
+    },
+    {
+     "claim": "Section 60(4), in so far as it puts an age limit of three months on the adopted child, violates Articles 14 and 21; it is to be read as giving twelve weeks to a woman who legally adopts a child, from the date the child is handed over.",
+     "basis": "https://api.sci.gov.in/supremecourt/2021/18032/18032_2021_7_1502_69584_Judgement_17-Mar-2026.pdf (Hamsaanandini Nanduri v. Union of India, 2026 INSC 246, 17 March 2026), paras 167-168"
+    },
+    {
+     "claim": "The Court urged the Union to come up with a provision recognising paternity leave as a social security benefit.",
+     "basis": "https://api.sci.gov.in/supremecourt/2021/18032/18032_2021_7_1502_69584_Judgement_17-Mar-2026.pdf (Hamsaanandini Nanduri v. Union of India, 2026 INSC 246, 17 March 2026), para 169"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-16",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-17",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk27b-economy-18",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27b-economy-19",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ }
+]

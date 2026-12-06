@@ -1,0 +1,7 @@
+﻿- mk27b-polity-02: the key says a Rajya Sabha Bill that the Lok Sabha passed with amendments, now back in the Rajya Sabha, lapses on dissolution. Rests on Article 107(5) and an exam-prep page; no Lok Sabha or Rajya Sabha source opened for this case. Confirm.
+- mk27b-polity-09: the "Also learn" line attributes the one-tenth test for Leader of the Opposition to the Speaker's rulings, which is loose; the 1977 Act has no seat minimum. The key does not depend on it.
+- mk27b-polity-07: "since omitted" for Article 379 is from memory (Seventh Amendment, 1956). The key does not depend on it.
+- mk27b-polity-14 (spare): Lok Sabha Rule numbers 228-229 are from memory.
+- mk27b-polity-12: PRS showed no assent for the National Honour Bill, so the question says "Bill ... passed by Parliament".
+- mk27b-polity-11/12/13: hooks pol-004, pol-016, pol-013; check they are not used by another group of this round.
+- mk27b-polity-10: all three statements correct (PESA sections 4(g), 4(k), 4(m)(iii)); rated hard.

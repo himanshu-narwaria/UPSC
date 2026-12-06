@@ -1,0 +1,12 @@
+﻿- mk27b-economy-01: rows 1-4 from RBI SFB Licensing Guidelines 2025; the payments-bank 75% SLR rule in "Also learn" is from the 2014 guidelines, not re-checked.
+- mk27b-economy-05: statement 3 (ETFs trade on exchange, index fund units at NAV) rests on standard texts; AMFI page did not load.
+- mk27b-economy-06: statement 2 false on the strength of a DPIIT note, not the 2011 policy text.
+- mk27b-economy-07: figures from the scheme's original operational guidelines on the SFAC site; later revisions not looked for.
+- mk27b-economy-09: judgment holdings from the SC Observer summary, not the judgment text.
+- mk27b-economy-11: National Jute Board and Coir Board facts in "Also learn" rest on their Acts; KVIC under MSME inferred from the KVIC site.
+- mk27b-economy-14: statements 1 and 3 rest on FEMA (Non-debt Instruments) Rules definitions, not opened online.
+- mk27b-economy-15: written in past tense about the 2017 Amendment Act; Code on Social Security commencement not confirmed.
+- mk27b-economy-16: IBC amendment passage by both Houses confirmed (PRS); assent not confirmed, stem says "passed by Parliament".
+- mk27b-economy-17: option (d) relies on memory that the Forward Contracts (Regulation) Act was repealed in 2015.
+- mk27b-economy-18 (spare): RBI June 2026 KCC directions; six-year tenure is new there.
+- mk27b-economy-19 (spare): NCERT wording recalled, not re-opened.

@@ -63,7 +63,10 @@ const expect = (ok, msg) => {
 
 for (const file of files) {
   const url = site ? base + 'mock-papers/' + file : pathToFileURL(path.join(dir, file)).href
-  const tag = (site ? 'site-' : '') + (file.match(/\d{4}/)?.[0] ?? 'paper')
+  // mock-2027, mock-2027-2, mock-2027-csat (the single files are named by label)
+  const tag = (site ? 'site-' : '') + file.replace(/\.html$/, '').replace(/[^A-Za-z0-9]+/g, '-').toLowerCase()
+  const csat = /csat/i.test(file)
+  const sameKind = files.filter((f) => /csat/i.test(f) === csat)
   console.log('•', file)
 
   for (const [name, viewport] of [['phone', { width: 320, height: 640 }], ['laptop', { width: 1280, height: 800 }]]) {
@@ -133,15 +136,19 @@ for (const file of files) {
     await page.getByRole('button', { name: 'Finish', exact: true }).click()
     await page.getByRole('button', { name: 'Finish the paper' }).click()
     const score = (await page.locator('.score').textContent()).trim()
-    expect(score.startsWith((2 - 2 / 3).toFixed(2)), `${name}: one right and one wrong score 1.33 (${score})`)
+    const mark = csat ? 2.5 : 2
+    expect(score.startsWith((mark - mark / 3).toFixed(2)), `${name}: one right and one wrong score ${(mark - mark / 3).toFixed(2)} (${score})`)
     expect(await page.locator('#q1').evaluate((e) => e.classList.contains('is-right')), `${name}: question 1 is marked right`)
     expect(await page.locator('#q2').evaluate((e) => e.classList.contains('is-wrong')), `${name}: question 2 is marked wrong`)
     expect(await page.locator('#q1 .expl').isVisible(), `${name}: explanations show after finishing`)
-    const also = await page.locator('.expl').evaluateAll((els) => els.filter((e) => /also learn/i.test(e.textContent)).length)
-    expect(also === total, `${name}: every explanation has its "Also learn" line (${also} of ${total})`)
+    const also = await page.locator('.expl').evaluateAll((els, re) => els.filter((e) => new RegExp(re, 'i').test(e.textContent)).length, csat ? 'method' : 'also learn')
+    expect(also === total, `${name}: every explanation has its "${csat ? 'Method' : 'Also learn'}" line (${also} of ${total})`)
     expect(await page.locator('#q1 input').first().isDisabled(), `${name}: answers cannot be changed after finishing`)
     await page.getByRole('button', { name: 'Wrong' }).click()
     expect(await page.locator('.q:visible').count() === 1, `${name}: the "Wrong" filter shows only the wrong answer`)
+    // a passage shows exactly when one of its questions shows
+    const strayPassages = await page.locator('.passage').evaluateAll((ps) => ps.filter((p) => !p.hidden !== p.dataset.qs.split(' ').some((n) => !document.getElementById('q' + n).hidden)).length)
+    expect(strayPassages === 0, `${name}: passages follow their questions under a filter`)
     await page.getByRole('button', { name: 'All', exact: true }).click()
     expect(await fits(), `${name}: the result fits the screen`)
     await page.screenshot({ path: path.join(shots, `${tag}-${name}-result.png`), fullPage: false })
@@ -180,11 +187,14 @@ for (const file of files) {
     expect(errors.length === 0, errors.length ? `${name}: errors: ` + errors.slice(0, 3).join(' | ') : `${name}: no errors in the page`)
 
     const back = page.getByRole('link', { name: /Back to Prelims PYQ/ })
-    if (!site && !fs.existsSync(path.join(dir, '..', 'index.html'))) {
+    // the app's copy sits in a built app's mock-papers/ folder; "Mock papers/" sits beside the app's source
+    // index.html, which is not an app to go back to
+    const besideApp = path.basename(dir) === 'mock-papers' && fs.existsSync(path.join(dir, '..', 'index.html'))
+    if (!site && !besideApp) {
       expect((await back.count()) === 0, `${name}: the single file has no link back to an app it does not sit beside`)
     } else if (!site) {
       // the app's copy opened from its folder (dist/mock-papers/): the link goes to the app beside it
-      expect((await back.getAttribute('href')) === '../index.html#/mock', `${name}: the app's copy links back to the app beside it`)
+      expect((await back.getAttribute('href')) === '../index.html#/mock' + (csat ? '?paper=csat' : ''), `${name}: the app's copy links back to the app beside it`)
     } else {
       // "Start again" clears the sitting: the page must ask in its own dialog and only clear on "Start again"
       await page.getByRole('button', { name: 'Start again' }).click()
@@ -195,14 +205,14 @@ for (const file of files) {
       await back.click()
       await page.waitForLoadState('domcontentloaded')
       await page.getByRole('heading', { name: 'Mock papers for the coming exams' }).waitFor({ timeout: 20000 }).catch(() => {})
-      expect(/#\/mock$/.test(page.url()) && (await page.getByRole('heading', { name: 'Mock papers for the coming exams' }).isVisible()), `${name}: the link opens the app's Mocks screen, which lists the papers (${page.url().replace(base, '/')})`)
+      expect((csat ? /#\/mock\?paper=csat$/ : /#\/mock$/).test(page.url()) && (await page.getByRole('heading', { name: 'Mock papers for the coming exams' }).isVisible()), `${name}: the link opens the app's Mocks screen on the right tab, which lists the papers (${page.url().replace(base, '/')})`)
       const links = await page.locator('.coming-papers a').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
-      expect(links.length === files.length && files.every((f) => links.includes('./mock-papers/' + f)), `${name}: the app links every paper that was built (${links.join(', ')})`)
+      expect(links.length === sameKind.length && sameKind.every((f) => links.includes('./mock-papers/' + f)), `${name}: the app links every paper of this kind that was built (${links.join(', ')})`)
       const app = await page.evaluate(() => window.__csp)
       expect(app.length === 0, `${name}: the app itself ran with nothing refused` + (app.length ? ': ' + app.slice(0, 3).join(' | ') : ''))
-      if (file === files[0]) {
+      if (file === sameKind[0]) {
         await page.locator('.coming-papers').scrollIntoViewIfNeeded()
-        await page.screenshot({ path: path.join(shots, `site-${name}-app-list.png`) })
+        await page.screenshot({ path: path.join(shots, `site-${name}-app-list${csat ? '-csat' : ''}.png`) })
       }
       await page.locator(`.coming-papers a[href="./mock-papers/${file}"]`).click()
       await page.waitForLoadState('domcontentloaded')

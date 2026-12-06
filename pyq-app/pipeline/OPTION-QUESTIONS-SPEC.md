@@ -316,8 +316,10 @@ wrong option.
 Verdict: `"leak": "outright" | "partial" | "none"` and a one-line `"why"` (empty for none), in the question's
 verdict record, or for an audit in `check/<year>/<group>-leak-verdicts.json` as `[{"id", "leak", "why"}]`.
 `option_leak.py --report` counts them (it follows a question to its new id when a round replaced it). A leak is
-**recorded, not rejected**: the app keeps a year's option questions back until the student has sat that paper as
-a mock. A writer should still avoid an outright leak when another honest angle on the item exists.
+**recorded, not rejected**: the app marks a year whose paper is kept for a mock, warns the student, and hides the
+source question until that mock is sat. A writer should still avoid an outright leak when another honest angle on
+the item exists.
 
 The December 2026 audit of all 570 questions: 102 flagged (14 outright, 88 partial); list in
-`work/option-questions/leak-report.json`.
+`work/option-questions/leak-report.json`. The 2024 questions (added 6 December 2026) were judged by their checkers
+instead: of the 274 accepted, 3 outright and 28 partial leaks were recorded (`leak` in each verdict).

@@ -1,0 +1,606 @@
+{
+  "group": "polity",
+  "questions": [
+    {
+      "slot": "mk27b-polity-01",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--parliament-houses-procedure-and-money-matters--summoning-proroguing-and-dissolving-the-houses-art-85",
+      "hook": null,
+      "subject": "polity",
+      "topic": "parliament",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "With reference to the sessions of the Parliament of India, consider the following statements:\n\n1. The President may prorogue the Rajya Sabha while the Lok Sabha continues in session.\n\n2. The adjournment of a House *sine die* is done by the President on the advice of the Council of Ministers.\n\n3. The Constitution of India requires the President to address both Houses assembled together at the commencement of every session of Parliament.\n\nWhich of the statements given above is/are correct?",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "2 and 3 only",
+        "c": "1, 2 and 3",
+        "d": "1 only"
+      },
+      "answer": "d",
+      "explanation": "Summoning and prorogation belong to the President; adjourning a sitting belongs to the presiding officer.\n\n**1 is correct.** Article 85(2)(a) lets the President prorogue \"the Houses or either House\", so one House can be prorogued while the other sits.\n\n**2 is not correct.** Adjournment, including adjournment *sine die*, is ordered by the Speaker or the Chairman. Only prorogation, which ends the session, is the President's act.\n\n**3 is not correct.** Under Article 87(1) the special address is made only at the start of the first session after each general election and of the first session of each year, not of every session.\n\n**Also learn:** Rajya Sabha cannot be dissolved (Article 83(1)), so Article 85(2)(b) speaks of dissolving only the Lok Sabha. Rules of each House provide time for discussing the matters in the President's address (Article 87(2)).",
+      "whyLikely": "Asked in 2020 and 2024, both times on what the Constitution says about summoning, prorogation and dissolution; proroguing one House alone, who adjourns sine die and the special address have not been asked.",
+      "newFact": "Either House can be prorogued on its own (Article 85(2)(a)); adjournment sine die is the presiding officer's act; the President's special address comes only in the first session of a year and after a general election (Article 87).",
+      "facts": [
+        {
+          "claim": "The President may from time to time prorogue the Houses or either House.",
+          "basis": "Article 85(2)(a), Constitution of India"
+        },
+        {
+          "claim": "Adjournment of a sitting, including adjournment sine die, is ordered by the presiding officer, not the President.",
+          "basis": "Rules of Procedure and Conduct of Business in Lok Sabha (adjournment of the House by the Speaker); M. Laxmikanth, Indian Polity, chapter on Parliament (adjournment sine die)"
+        },
+        {
+          "claim": "The special address is made at the commencement of the first session after each general election and of the first session of each year.",
+          "basis": "Article 87(1), Constitution of India"
+        },
+        {
+          "claim": "The Council of States is not subject to dissolution.",
+          "basis": "Article 83(1), Constitution of India"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-02",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--parliament-houses-procedure-and-money-matters--which-bills-lapse-on-prorogation-vs-dissolution-of-lok-sabha",
+      "hook": null,
+      "subject": "polity",
+      "topic": "parliament",
+      "format": "statement-reason",
+      "difficulty": "hard",
+      "stem": "Consider the following statements:\n\n**Statement I:**  \nA Bill that originated in the Rajya Sabha and was passed by it, and was then passed by the Lok Sabha with amendments and returned to the Rajya Sabha, does not lapse if the Lok Sabha is dissolved before the Rajya Sabha has agreed to those amendments.\n\n**Statement II:**  \nThe Rajya Sabha is not subject to dissolution.\n\nWhich one of the following is correct in respect of the above statements?",
+      "options": {
+        "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+        "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+        "c": "Statement I is correct but Statement II is not correct",
+        "d": "Statement I is not correct but Statement II is correct"
+      },
+      "answer": "d",
+      "explanation": "What decides lapse is where the Bill stands and whether the Lok Sabha has passed it, not the House in which it began.\n\n**Statement I is not correct.** Article 107(5) says a Bill which, having been passed by the Lok Sabha, is pending in the Rajya Sabha lapses on dissolution of the Lok Sabha. Here the Lok Sabha has passed the Bill (with amendments) and it is pending in the Rajya Sabha for agreement, so it lapses.\n\n**Statement II is correct.** Article 83(1) makes the Council of States a permanent body; a third of its members retire every second year. But its permanence saves only Bills that the Lok Sabha has not yet passed (Article 107(4)); it is the tempting wrong reason here.\n\n**Also learn:** Bills of the Rajya Sabha that the Lok Sabha has not touched can stay pending there for decades. Private Members' Bills follow the same lapse rules as Government Bills.",
+      "whyLikely": "Asked in 2016 and 2024 on the standard cases of lapse; a Rajya Sabha Bill returned with Lok Sabha amendments has not been asked, and it needs the rule to be applied rather than remembered.",
+      "newFact": "A Rajya Sabha-originated Bill which the Lok Sabha has passed with amendments, and which is back in the Rajya Sabha, lapses on dissolution; the Rajya Sabha's permanence does not save it.",
+      "facts": [
+        {
+          "claim": "A Bill which, having been passed by the House of the People, is pending in the Council of States lapses on dissolution of the House of the People, subject to Article 108.",
+          "basis": "Article 107(5), Constitution of India"
+        },
+        {
+          "claim": "A Bill pending in the Council of States which has not been passed by the House of the People does not lapse on dissolution.",
+          "basis": "Article 107(4), Constitution of India"
+        },
+        {
+          "claim": "The Council of States is not subject to dissolution; one-third of its members retire every second year.",
+          "basis": "Article 83(1), Constitution of India"
+        },
+        {
+          "claim": "A Rajya Sabha Bill returned to it with Lok Sabha amendments and still pending there lapses on dissolution of the Lok Sabha.",
+          "basis": "Follows from the words of Article 107(5); stated as a lapse case in standard texts on lapsing of Bills (e.g. https://testbook.com/ias-preparation/lapsing-of-bills); general rule in https://prsindia.org/articles-by-prs-team/unfinished-business"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-03",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--scheduled-areas-panchayats-and-reservation--president-notifies-scheduled-areas-and-scheduled-tribes",
+      "hook": null,
+      "subject": "polity",
+      "topic": "local-government",
+      "format": "statements-code",
+      "difficulty": "hard",
+      "stem": "With reference to the powers of the President of India in respect of Scheduled Tribes and Scheduled Areas, consider the following statements:\n\n1. Under Article 342, the President may specify parts of or groups within a tribe or tribal community, and not necessarily the whole of it, as a Scheduled Tribe in relation to a State.\n\n2. The President may by order direct that the whole or any specified part of a Scheduled Area shall cease to be a Scheduled Area.\n\nWhich of the statements given above is/are correct?",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "Both 1 and 2",
+        "d": "Neither 1 nor 2"
+      },
+      "answer": "c",
+      "explanation": "Both the list of Scheduled Tribes and the map of Scheduled Areas are made by Presidential order, and both can be drawn finely.\n\n**1 is correct.** Article 342(1) lets the President specify \"tribes or tribal communities or parts of or groups within tribes or tribal communities\". So a section of a tribe can be listed without the whole tribe.\n\n**2 is correct.** Paragraph 6(2)(a) of the Fifth Schedule lets the President direct that the whole or part of a Scheduled Area shall cease to be one. He may also, in consultation with the Governor, make fresh orders redefining them.\n\n**Also learn:** Under Article 339(1) the President was bound to appoint a Commission on the Scheduled Areas and the welfare of Scheduled Tribes ten years after the Constitution began (the Dhebar Commission, 1960-61). For a Union territory, Article 342 needs no consultation before the notification.",
+      "whyLikely": "Asked in 2023 (Scheduled Areas by Presidential order) and 2024 (the President, not the Governor, notifies Scheduled Tribes); the President's power to list parts of a tribe and to de-schedule an area has not been asked.",
+      "newFact": "Article 342 allows parts of or groups within a tribe to be listed, and paragraph 6(2)(a) of the Fifth Schedule lets the President take an area out of the Scheduled Areas.",
+      "facts": [
+        {
+          "claim": "The President may specify tribes or tribal communities or parts of or groups within tribes or tribal communities as Scheduled Tribes in relation to a State (after consulting the Governor) or a Union territory.",
+          "basis": "Article 342(1), Constitution of India"
+        },
+        {
+          "claim": "The President may at any time by order direct that the whole or any specified part of a Scheduled Area shall cease to be a Scheduled Area; he may also rescind orders and, in consultation with the Governor, make fresh orders redefining Scheduled Areas.",
+          "basis": "Fifth Schedule, paragraph 6(2)(a) and (d), Constitution of India"
+        },
+        {
+          "claim": "The President shall, at the expiration of ten years from the commencement of the Constitution, appoint a Commission to report on the administration of the Scheduled Areas and the welfare of the Scheduled Tribes.",
+          "basis": "Article 339(1), Constitution of India; M. Laxmikanth, Indian Polity, chapter on Scheduled and Tribal Areas (Dhebar Commission)"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-04",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--constitutional-amendment-and-judicial-review--article-368-procedure-for-amending-the-constitution",
+      "hook": null,
+      "subject": "polity",
+      "topic": "amendments-emergency",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "With reference to the procedure laid down in Article 368 of the Constitution of India, consider the following statements:\n\n1. A Bill to amend the Constitution may be introduced in either House of Parliament by a private member, and not only by a Minister.\n\n2. Where an amendment requires ratification by the Legislatures of the States, the Constitution fixes the time within which the States must ratify it.\n\n3. An amendment of the provisions of Article 368 itself can be made without ratification by the Legislatures of the States.\n\nWhich of the statements given above is/are correct?",
+      "options": {
+        "a": "1 only",
+        "b": "1 and 2 only",
+        "c": "2 and 3 only",
+        "d": "1, 2 and 3"
+      },
+      "answer": "a",
+      "explanation": "Article 368 sets who may start an amendment and what majorities it needs, but it leaves some things unsaid.\n\n**1 is correct.** Article 368(2) says only that an amendment is initiated by a Bill in either House. It does not restrict this to Ministers, so private members can introduce such Bills.\n\n**2 is not correct.** The proviso to Article 368(2) asks for ratification by resolutions of not less than half the State Legislatures, but sets no time limit for it.\n\n**3 is not correct.** Clause (e) of the same proviso lists \"the provisions of this article\" among the matters that need State ratification, so Article 368 cannot be changed by Parliament alone.\n\n**Also learn:** The special majority is a majority of the total membership of each House and two-thirds of those present and voting. Article 368(3), added by the 24th Amendment (1971), says Article 13 does not apply to amendments.",
+      "whyLikely": "Asked in 2020, 2022, 2024 and 2025, on assent, prior recommendation, joint sitting, the words of the Article and the ratification list; who may introduce the Bill, the absence of a time limit and the Article's own entrenchment have not been asked.",
+      "newFact": "A private member may introduce a Constitution Amendment Bill; the Constitution sets no time limit for State ratification; amending Article 368 itself needs ratification by half the States.",
+      "facts": [
+        {
+          "claim": "An amendment may be initiated only by the introduction of a Bill in either House of Parliament; the Article does not limit this to Ministers.",
+          "basis": "Article 368(2), Constitution of India; M. Laxmikanth, Indian Polity, chapter on Amendment of the Constitution (Bill may be introduced by a minister or a private member)"
+        },
+        {
+          "claim": "Amendments on the matters in the proviso need ratification by resolutions of the Legislatures of not less than one-half of the States; no time limit is prescribed.",
+          "basis": "Proviso to Article 368(2), Constitution of India"
+        },
+        {
+          "claim": "The matters needing ratification include 'the provisions of this article' (Article 368).",
+          "basis": "Proviso to Article 368(2), clause (e), Constitution of India"
+        },
+        {
+          "claim": "Nothing in Article 13 applies to an amendment made under Article 368.",
+          "basis": "Article 368(3), inserted by the Constitution (Twenty-fourth Amendment) Act, 1971"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-05",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--fundamental-rights-and-directive-principles--directive-principles-matching-a-principle-to-part-iv",
+      "hook": null,
+      "subject": "polity",
+      "topic": "rights-dpsp-duties",
+      "format": "pairs-code",
+      "difficulty": "medium",
+      "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Provision) |  | List II (Part of the Constitution of India) |\n|---|---|---|---|\n| A. | Instruction in the mother tongue at the primary stage of education to children of linguistic minority groups | 1. | Fundamental Rights |\n| B. | Promotion with special care of the educational and economic interests of the weaker sections, in particular the Scheduled Castes and Scheduled Tribes | 2. | Directive Principles of State Policy |\n| C. | Developing the scientific temper, humanism and the spirit of inquiry and reform | 3. | Fundamental Duties |\n| D. | Right of a section of citizens having a distinct language, script or culture to conserve it | 4. | Official Language (Part XVII) |\n\nCode:",
+      "options": {
+        "a": "A-2, B-4, C-3, D-1",
+        "b": "A-4, B-2, C-3, D-1",
+        "c": "A-4, B-1, C-2, D-3",
+        "d": "A-2, B-1, C-3, D-4"
+      },
+      "answer": "b",
+      "explanation": "Several ideals that read like Directive Principles sit elsewhere in the Constitution, and the reverse.\n\n**A-4.** Article 350A, on mother-tongue instruction at the primary stage, is in Part XVII (Official Language), in the chapter of special directives. It was added by the 7th Amendment (1956).\n\n**B-2.** Article 46, on the educational and economic interests of the weaker sections, is a Directive Principle in Part IV.\n\n**C-3.** Scientific temper is a Fundamental Duty under Article 51A(h), Part IVA.\n\n**D-1.** Article 29(1) gives any section of citizens with a distinct language, script or culture the right to conserve it, a Fundamental Right in Part III.\n\nOnly (b) matches all four.\n\n**Also learn:** Article 351 (directive for the development of Hindi) and Article 335 (claims of SCs and STs to services) are also 'directives' outside Part IV. Article 48A (environment) is a Directive Principle, while Article 51A(g) makes protecting it a Fundamental Duty.",
+      "whyLikely": "Asked in 2017, 2020, 2021 and 2025, each time placing an ideal in Part IV or outside it; Article 46, Article 350A and scientific temper have not been placed.",
+      "newFact": "Mother-tongue instruction (Article 350A) is in Part XVII, not Part IV; Article 46 is a Directive Principle; scientific temper is a Fundamental Duty; conserving a distinct language or culture is a Fundamental Right (Article 29(1)).",
+      "facts": [
+        {
+          "claim": "Every State shall endeavour to provide adequate facilities for instruction in the mother tongue at the primary stage to children belonging to linguistic minority groups; this is in Part XVII.",
+          "basis": "Article 350A, Part XVII, Chapter IV (Special Directives), Constitution of India; inserted by the Constitution (Seventh Amendment) Act, 1956"
+        },
+        {
+          "claim": "The State shall promote with special care the educational and economic interests of the weaker sections, in particular the SCs and STs.",
+          "basis": "Article 46, Part IV, Constitution of India"
+        },
+        {
+          "claim": "Developing the scientific temper, humanism and the spirit of inquiry and reform is a Fundamental Duty.",
+          "basis": "Article 51A(h), Part IVA, Constitution of India"
+        },
+        {
+          "claim": "Any section of citizens having a distinct language, script or culture has the right to conserve the same.",
+          "basis": "Article 29(1), Part III, Constitution of India"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-06",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--parliament-houses-procedure-and-money-matters--speaker-and-deputy-speaker-tenure-removal-and-conventions",
+      "hook": null,
+      "subject": "polity",
+      "topic": "parliament",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "With reference to the Speaker and the Deputy Speaker of the Lok Sabha, consider the following statements:\n\n1. The Constitution of India does not fix any time limit within which the House must choose its Deputy Speaker.\n\n2. On being elected, the Speaker makes and subscribes an oath of office in the form set out for the Speaker in the Third Schedule.\n\n3. While a resolution for the removal of the Deputy Speaker from his/her office is under consideration, the Deputy Speaker shall not preside at a sitting of the House, though present.\n\nWhich of the statements given above is/are correct?",
+      "options": {
+        "a": "1 only",
+        "b": "1 and 3 only",
+        "c": "2 and 3 only",
+        "d": "1, 2 and 3"
+      },
+      "answer": "b",
+      "explanation": "The Constitution gives the two presiding offices a few firm rules and leaves much to practice.\n\n**1 is correct.** Article 93 says only that the House shall choose a Speaker and a Deputy Speaker \"as soon as may be\". It sets no deadline, which is why a Lok Sabha can go long without a Deputy Speaker.\n\n**2 is not correct.** The Third Schedule has no oath for the Speaker. The Speaker takes only the oath of a member of Parliament under Article 99.\n\n**3 is correct.** Article 96(1) applies the same bar to both offices: while a resolution for his removal is under consideration, the Deputy Speaker, though present, shall not preside.\n\n**Also learn:** The Deputy Speaker addresses his resignation to the Speaker (Article 94(b)). Under the proviso to Article 94, the Speaker stays in office after dissolution until just before the new House first meets, but the Deputy Speaker has no such protection.",
+      "whyLikely": "Asked in 2017, 2018, 2022, 2024 and 2025, mostly on the Speaker's removal and tenure; the absence of a deadline for electing the Deputy Speaker, the missing oath and the Deputy Speaker's own removal have not been asked.",
+      "newFact": "Article 93 sets no time limit for choosing the Deputy Speaker; there is no separate oath for the Speaker; Article 96(1) bars the Deputy Speaker from presiding during his own removal resolution.",
+      "facts": [
+        {
+          "claim": "The House of the People shall, as soon as may be, choose two members to be Speaker and Deputy Speaker.",
+          "basis": "Article 93, Constitution of India"
+        },
+        {
+          "claim": "The Third Schedule contains no form of oath for the Speaker; members take the oath under Article 99.",
+          "basis": "Article 99 and the Third Schedule (forms of oath; none is prescribed for the Speaker), Constitution of India"
+        },
+        {
+          "claim": "While a resolution for the removal of the Deputy Speaker is under consideration, the Deputy Speaker shall not preside, though present.",
+          "basis": "Article 96(1), Constitution of India"
+        },
+        {
+          "claim": "The Speaker does not vacate office on dissolution until immediately before the first meeting of the new House; a Deputy Speaker resigns by writing to the Speaker.",
+          "basis": "Article 94(b) and proviso, Constitution of India"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-07",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--constitution-s-making-and-the-preamble--constituent-assembly-milestones-and-commencement-dates",
+      "hook": null,
+      "subject": "polity",
+      "topic": "constitution-basics",
+      "format": "direct",
+      "difficulty": "easy",
+      "stem": "When the Constitution of India came into force on 26 January 1950, the Constituent Assembly",
+      "options": {
+        "a": "was dissolved on that day, its task of framing the Constitution having been completed",
+        "b": "was reconstituted as the first Council of States, its members serving six-year terms",
+        "c": "continued as a body to advise the President on amendments until the first general election",
+        "d": "continued as the provisional Parliament until the newly elected Houses first met"
+      },
+      "answer": "d",
+      "explanation": "The Constituent Assembly did not end with the Constitution; it carried on as India's legislature for two more years.\n\n**(d) is right.** Article 379 provided that, until both Houses of Parliament were duly constituted and summoned, the body functioning as the Constituent Assembly immediately before the commencement would be the provisional Parliament. It worked as such until the Houses elected in 1951-52 first met.\n\n**(a)** It was not dissolved in 1950. **(b)** The first Rajya Sabha was constituted in 1952 under Article 80, by election and nomination. **(c)** The Constitution gave it no advisory role on amendments.\n\n**Also learn:** Article 379 was among the provisions that came into force on 26 November 1949. Even before 1950 the Assembly had a second role as the Dominion legislature, with G.V. Mavalankar presiding over its legislative sittings. At its last sitting on 24 January 1950 it elected Rajendra Prasad the first President.",
+      "whyLikely": "Asked in 2023, 2024 and 2026 on Constitution Day, the provisional President and Articles 393-395; what became of the Assembly after 26 January 1950 has not been asked.",
+      "newFact": "Under Article 379 the Constituent Assembly served as the provisional Parliament from 26 January 1950 until the first elected Houses met in 1952.",
+      "facts": [
+        {
+          "claim": "Until both Houses of Parliament have been duly constituted and summoned, the body functioning as the Constituent Assembly immediately before the commencement shall be the provisional Parliament.",
+          "basis": "Article 379 (as originally enacted; since omitted), Constitution of India"
+        },
+        {
+          "claim": "Article 379 came into force on 26 November 1949.",
+          "basis": "Article 394, Constitution of India"
+        },
+        {
+          "claim": "The Constituent Assembly also functioned as the Dominion legislature, with G.V. Mavalankar presiding over its legislative sittings; on 24 January 1950 it elected Rajendra Prasad as President.",
+          "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1; M. Laxmikanth, Indian Polity, chapter on Making of the Constitution"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-08",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--scheduled-areas-panchayats-and-reservation--reservation-provisions-and-their-built-in-limits",
+      "hook": null,
+      "subject": "polity",
+      "topic": "rights-dpsp-duties",
+      "format": "statements-how-many",
+      "difficulty": "medium",
+      "stem": "With reference to reservation under the Constitution of India, consider the following statements:\n\n1. After the Constitution (One Hundred and Fourth Amendment) Act, 2019, the reservation of seats for the Scheduled Castes and the Scheduled Tribes in the Lok Sabha and the State Legislative Assemblies is to cease on the expiration of eighty years from the commencement of the Constitution.\n\n2. The same Amendment also extended, for the same period, the nomination of members of the Anglo-Indian community to the Lok Sabha and the State Legislative Assemblies.\n\n3. In *State of Punjab v. Davinder Singh* (2024), the Supreme Court held that the Scheduled Castes form a homogeneous class and therefore cannot be sub-classified for reservation.\n\nHow many of the above statements are correct?",
+      "options": {
+        "a": "Only one",
+        "b": "Only two",
+        "c": "All three",
+        "d": "None"
+      },
+      "answer": "a",
+      "explanation": "Reservation in legislatures carries a sunset clause, and the Supreme Court has recently changed its view on dividing the SC list.\n\n**1 is correct.** Article 334, as amended by the 104th Amendment, extends SC/ST seat reservation to eighty years from 26 January 1950, that is, until January 2030.\n\n**2 is not correct.** The 104th Amendment kept seventy years for Anglo-Indian nomination, so it ended in January 2020.\n\n**3 is not correct.** In *Davinder Singh* (2024) a seven-judge Bench held, six to one, that States may sub-classify the Scheduled Castes for reservation on the basis of quantifiable data, overruling *E.V. Chinnaiah* (2005).\n\nOnly one statement is correct.\n\n**Also learn:** The Article 334 deadline has been pushed back by ten years at a time, by the 8th, 23rd, 45th, 62nd, 79th, 95th and 104th Amendments. Women's reservation under the 106th Amendment has its own fifteen-year limit in Article 334A.",
+      "whyLikely": "Asked in 2023, 2024 and 2026 on Article 335 and women's reservation; the sunset of SC/ST seat reservation under Article 334 and the 2024 ruling on sub-classification have not been asked.",
+      "newFact": "Article 334 now ends SC/ST seat reservation eighty years after 1950 while Anglo-Indian nomination ended at seventy; Davinder Singh (2024) allowed sub-classification of SCs.",
+      "facts": [
+        {
+          "claim": "Article 334 provides that reservation of seats for SCs and STs in the Lok Sabha and State Assemblies ceases after eighty years, and Anglo-Indian nomination after seventy years, from the commencement of the Constitution.",
+          "basis": "Article 334, as amended by the Constitution (One Hundred and Fourth Amendment) Act, 2019"
+        },
+        {
+          "claim": "In State of Punjab v. Davinder Singh (2024) a seven-judge Bench held by 6:1 that sub-classification of Scheduled Castes is permissible, overruling E.V. Chinnaiah v. State of Andhra Pradesh (2005).",
+          "basis": "State of Punjab v. Davinder Singh, Supreme Court of India, judgment of 1 August 2024"
+        },
+        {
+          "claim": "Women's reservation in the Lok Sabha and State Assemblies has a fifteen-year limit.",
+          "basis": "Article 334A, inserted by the Constitution (One Hundred and Sixth Amendment) Act, 2023"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-09",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--constitutional-text-vs-convention-statute-and-court-doctrine--is-it-in-the-constitution-or-only-convention-rules-or-statut",
+      "hook": null,
+      "subject": "polity",
+      "topic": "parliament",
+      "format": "statement-reason",
+      "difficulty": "easy",
+      "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Leader of the Opposition in the Lok Sabha is recognised under a law made by Parliament.\n\n**Statement II:**  \nThe Constitution of India provides that the leader of the largest party in opposition to the Government shall be the Leader of the Opposition in each House of Parliament.\n\nWhich one of the following is correct in respect of the above statements?",
+      "options": {
+        "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+        "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+        "c": "Statement I is correct but Statement II is not correct",
+        "d": "Statement I is not correct but Statement II is correct"
+      },
+      "answer": "c",
+      "explanation": "The Leader of the Opposition is a creature of statute, not of the Constitution.\n\n**Statement I is correct.** The Salary and Allowances of Leaders of Opposition in Parliament Act, 1977 defines the Leader of the Opposition in either House as the leader of the party in opposition having the greatest numerical strength, recognised as such by the Chairman or the Speaker.\n\n**Statement II is not correct.** The Constitution does not mention the office at all. The definition and the recognition rest on the 1977 Act.\n\n**Also learn:** The 1977 Act lays down no minimum number of seats; the practice of asking for one-tenth of the House comes from the Speaker's rulings, not the Act. The Leader of the Opposition sits on the committees that select the Lokpal, the Central Vigilance Commissioner, the CBI Director and, under the 2023 Act, the Chief Election Commissioner.",
+      "whyLikely": "Asked in 2017, 2020, 2022, 2025 and 2026, each time sorting what is in the Constitution from convention; the Leader of the Opposition, recognised by statute, has not been used.",
+      "newFact": "The Leader of the Opposition has statutory recognition under the Salary and Allowances of Leaders of Opposition in Parliament Act, 1977, and is not mentioned in the Constitution.",
+      "facts": [
+        {
+          "claim": "'Leader of the Opposition' in either House means the Leader in that House of the party in opposition having the greatest numerical strength and recognised as such by the Chairman or the Speaker.",
+          "basis": "Section 2, Salary and Allowances of Leaders of Opposition in Parliament Act, 1977; https://indiankanoon.org/doc/1362077/"
+        },
+        {
+          "claim": "The Constitution of India does not provide for the office of Leader of the Opposition.",
+          "basis": "Constitution of India (no such provision); M. Laxmikanth, Indian Polity, chapter on Parliament (Leader of the Opposition)"
+        },
+        {
+          "claim": "The Leader of the Opposition in the Lok Sabha is a member of the selection committees for the Lokpal, the CVC, the CBI Director and the Chief Election Commissioner.",
+          "basis": "Lokpal and Lokayuktas Act, 2013, s.4; Central Vigilance Commission Act, 2003, s.4; Delhi Special Police Establishment Act, 1946, s.4A; Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023, s.7"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-10",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": false,
+      "concept": "polity--scheduled-areas-panchayats-and-reservation--fifth-schedule-scheduled-areas-and-protection-of-tribal-land",
+      "hook": null,
+      "subject": "polity",
+      "topic": "local-government",
+      "format": "statements-code",
+      "difficulty": "hard",
+      "stem": "With reference to the Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996, consider the following statements:\n\n1. All seats of Chairpersons of Panchayats at all levels in the Scheduled Areas are to be reserved for the Scheduled Tribes.\n\n2. The recommendation of the Gram Sabha or the Panchayat at the appropriate level is mandatory before a prospecting licence or mining lease for minor minerals is granted in the Scheduled Areas.\n\n3. A State Legislature must endow the Gram Sabha and the Panchayats at the appropriate level with the power to prevent alienation of land in the Scheduled Areas and to restore unlawfully alienated land of a Scheduled Tribe.\n\nWhich of the statements given above is/are correct?",
+      "options": {
+        "a": "1, 2 and 3",
+        "b": "1 and 2 only",
+        "c": "2 and 3 only",
+        "d": "1 and 3 only"
+      },
+      "answer": "a",
+      "explanation": "PESA carries the Fifth Schedule's protection of tribal land down to the village, through the Gram Sabha.\n\n**1 is correct.** Section 4(g) reserves at least half the seats in every Panchayat in a Scheduled Area for STs and reserves all Chairperson posts at all levels for them.\n\n**2 is correct.** Section 4(k) makes the recommendation of the Gram Sabha or Panchayat mandatory before a prospecting licence or mining lease for minor minerals. Section 4(l) adds the same for auctioning minor mineral concessions. Major minerals are not covered.\n\n**3 is correct.** Section 4(m)(iii) requires States to give the Gram Sabha and Panchayats power to prevent land alienation and restore unlawfully alienated tribal land.\n\n**Also learn:** Section 4(m) also gives them ownership of minor forest produce, control over money-lending to STs and power to manage village markets. Section 4(i) requires consultation before land is acquired for development projects.",
+      "whyLikely": "Asked in 2019, 2022, 2023, 2025 and 2026 on how the Fifth Schedule protects tribal land; the 1996 Act that carries this protection to the Gram Sabha has not been asked in any of them.",
+      "newFact": "PESA reserves all Chairperson posts in Scheduled Area Panchayats for STs, makes Gram Sabha recommendation mandatory for minor-mineral leases, and requires States to give Gram Sabhas power to stop and reverse tribal land alienation.",
+      "facts": [
+        {
+          "claim": "Reservation for STs in Scheduled Area Panchayats shall not be less than one-half of the seats, and all seats of Chairpersons of Panchayats at all levels shall be reserved for STs.",
+          "basis": "Section 4(g), Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996; text at https://faolex.fao.org/docs/pdf/ind200703.pdf"
+        },
+        {
+          "claim": "Recommendations of the Gram Sabha or the Panchayats at the appropriate level are mandatory prior to grant of prospecting licence or mining lease for minor minerals in the Scheduled Areas.",
+          "basis": "Section 4(k), PESA, 1996; https://faolex.fao.org/docs/pdf/ind200703.pdf"
+        },
+        {
+          "claim": "The State Legislature shall endow Panchayats and the Gram Sabha with the power to prevent alienation of land and to restore unlawfully alienated land of a Scheduled Tribe, besides ownership of minor forest produce and control over money lending.",
+          "basis": "Section 4(m)(ii), (iii), (v), PESA, 1996; https://faolex.fao.org/docs/pdf/ind200703.pdf"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-11",
+      "mock": "mock-2027-2",
+      "kind": "new",
+      "spare": false,
+      "concept": null,
+      "hook": "pol-004",
+      "subject": "polity",
+      "topic": "federalism-states",
+      "format": "direct",
+      "difficulty": "hard",
+      "stem": "The Constitution (One Hundred and Thirtieth Amendment) Bill, 2025, on the removal of Ministers detained on serious criminal charges, also applies its provisions to the National Capital Territory of Delhi, while separate Bills were introduced to make the same provision for Puducherry and for Jammu and Kashmir. Which one of the following best explains this?",
+      "options": {
+        "a": "The Legislative Assembly of Delhi has the power to make laws on every matter in the State List.",
+        "b": "Delhi's Council of Ministers rests on the Constitution; the other two rest on Acts of Parliament.",
+        "c": "Puducherry and Jammu and Kashmir have Lieutenant Governors, while Delhi is administered without one.",
+        "d": "Delhi is the only Union territory whose Legislative Assembly is elected directly by the people."
+      },
+      "answer": "b",
+      "explanation": "Where a body is created decides how it is changed: the Constitution for Delhi, ordinary law for the other two.\n\n**(b) is right.** Delhi's Legislative Assembly and Council of Ministers come from Article 239AA, inserted by the 69th Amendment (1991), so changing the rules for its Ministers needs a constitutional amendment. Article 239A only lets Parliament create a legislature and Council of Ministers for Puducherry by law (the Government of Union Territories Act, 1963). Jammu and Kashmir's come from the Jammu and Kashmir Reorganisation Act, 2019. Ordinary amending Bills therefore suffice for them.\n\n**(a)** Delhi's Assembly cannot legislate on public order, police and land. **(c)** Delhi too has a Lieutenant Governor. **(d)** Puducherry and Jammu and Kashmir also have elected Assemblies.\n\n**Also learn:** The Bill covers the Prime Minister and Chief Ministers too. It was referred to a Joint Parliamentary Committee on the day it was introduced (20 August 2025) and was still there in December 2026.",
+      "whyLikely": "In the news since August 2025, when the Constitution (130th Amendment) Bill was introduced and sent to a Joint Parliamentary Committee; the question asks the static point of why Delhi needed a constitutional amendment.",
+      "newFact": "Delhi's Council of Ministers rests on Article 239AA, so the 130th Amendment Bill covers it, while Puducherry's (Article 239A, 1963 Act) and Jammu and Kashmir's (2019 Act) are statutory and were amended by separate Bills.",
+      "facts": [
+        {
+          "claim": "The Constitution (130th Amendment) Bill, 2025 provides for removal of the Prime Minister, Chief Ministers and other Ministers arrested and detained for 30 consecutive days for offences punishable with five years or more, applies these provisions to the UT of Delhi, and two other Bills apply them to Puducherry and J&K; it was introduced in Lok Sabha on 20 August 2025 and referred to a JPC the same day.",
+          "basis": "https://prsindia.org/billtrack/the-constitution-one-hundred-and-thirtieth-amendment-bill-2025 (status 'In Committee', opened December 2026)"
+        },
+        {
+          "claim": "Delhi has a Legislative Assembly and a Council of Ministers headed by a Chief Minister under Article 239AA; its Assembly cannot make laws on entries 1, 2 and 18 of the State List (public order, police, land).",
+          "basis": "Article 239AA(2), (3)(a), (4), Constitution of India (inserted by the Constitution (Sixty-ninth Amendment) Act, 1991)"
+        },
+        {
+          "claim": "Parliament may by law create a legislature and/or a Council of Ministers for Puducherry, and such a law is not an amendment of the Constitution.",
+          "basis": "Article 239A, Constitution of India; Government of Union Territories Act, 1963"
+        },
+        {
+          "claim": "Jammu and Kashmir's Legislative Assembly and Council of Ministers are provided by the Jammu and Kashmir Reorganisation Act, 2019.",
+          "basis": "Jammu and Kashmir Reorganisation Act, 2019"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-polity-12",
+      "mock": "mock-2027-2",
+      "kind": "new",
+      "spare": false,
+      "concept": null,
+      "hook": "pol-016",
+      "subject": "polity",
+      "topic": "rights-dpsp-duties",
+      "format": "statements-how-many",
+      "difficulty": "medium",
+      "stem": "With reference to the National Flag, the National Anthem and the national song of India, consider the following statements:\n\n1. Article 51A of the Constitution of India expressly mentions respect for the National Flag and the National Anthem, but does not mention the national song.\n\n2. In *Union of India v. Naveen Jindal* (2004), the Supreme Court held that the right to fly the National Flag with respect and dignity is a part of the freedom of speech and expression under Article 19(1)(a).\n\n3. The Flag Code of India, 2002 is an Act of Parliament, and a breach of any of its provisions is punishable with imprisonment.\n\n4. The Prevention of Insults to National Honour (Amendment) Bill, 2026, passed by Parliament, extends to the national song, Vande Mataram, the provisions that punish intentionally preventing the singing of the National Anthem.\n\nHow many of the above statements are correct?",
+      "options": {
+        "a": "Only one",
+        "b": "Only two",
+        "c": "Only three",
+        "d": "All four"
+      },
+      "answer": "c",
+      "explanation": "A Fundamental Duty, a statute and an executive code each protect the national symbols.\n\n**1 is correct.** Article 51A(a) names the National Flag and the National Anthem, not Vande Mataram.\n\n**2 is correct.** In *Naveen Jindal* the Court treated flying the flag with respect as expression under Article 19(1)(a), subject to reasonable restrictions.\n\n**3 is not correct.** The Flag Code is a set of executive instructions, so *Naveen Jindal* held it is not a 'law' that can restrict Article 19(1)(a). Penalties come from the Prevention of Insults to National Honour Act, 1971.\n\n**4 is correct.** The Bill, passed in July 2026, extends to Vande Mataram the offence of preventing the singing of the National Anthem or disturbing an assembly singing it.\n\n**Also learn:** That Act protects the National Flag, the Constitution and the National Anthem. Preventing the anthem's singing carries up to three years, and a repeat conviction at least one year.",
+      "whyLikely": "In the news in July 2026, when Parliament passed the Bill bringing Vande Mataram under the Prevention of Insults to National Honour Act; UPSC asked the Flag Code once (2023), never how the flag, anthem and song are protected.",
+      "newFact": "Article 51A names only the Flag and the Anthem; Naveen Jindal (2004) made flying the flag part of Article 19(1)(a); the Flag Code is executive, not statutory; the 2026 Bill extends the 1971 Act's anthem offence to Vande Mataram.",
+      "facts": [
+        {
+          "claim": "It shall be the duty of every citizen to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem.",
+          "basis": "Article 51A(a), Constitution of India"
+        },
+        {
+          "claim": "The Supreme Court held that the right to fly the National Flag with respect and dignity is a fundamental right under Article 19(1)(a), subject to reasonable restrictions, and that the Flag Code, being executive instructions, is not a law within Article 13.",
+          "basis": "Union of India v. Naveen Jindal, (2004) 2 SCC 510; https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/2004/volume%201/Part%20I/union%20of%20india_naveen%20jindal%20and%20anr._1699009039.pdf"
+        },
+        {
+          "claim": "The Prevention of Insults to National Honour Act, 1971 penalises insults to the national flag, the Constitution and the national anthem; intentionally preventing the singing of the anthem or disturbing an assembly singing it is punishable with up to three years, fine or both; the 2026 Bill extends these provisions to Vande Mataram; introduced in Rajya Sabha 24 July 2026, passed by Rajya Sabha 29 July and Lok Sabha 30 July 2026; Ministry of Home Affairs.",
+          "basis": "https://prsindia.org/billtrack/the-prevention-of-insults-to-national-honour-amendment-bill-2026 (opened December 2026)"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-polity-13",
+      "mock": "mock-2027-2",
+      "kind": "new",
+      "spare": false,
+      "concept": null,
+      "hook": "pol-013",
+      "subject": "polity",
+      "topic": "federalism-states",
+      "format": "statements-code",
+      "difficulty": "medium",
+      "stem": "With reference to the assent to Bills passed by a State Legislature and the advisory jurisdiction of the Supreme Court, consider the following statements:\n\n1. Under Article 143, the Supreme Court is bound to report its opinion on every question of law referred to it by the President.\n\n2. Under Article 200, the Governor cannot return a Money Bill to the Legislature for reconsideration.\n\n3. If a Bill returned by the Governor is passed again by the Legislature, with or without amendment, the Governor shall not withhold assent from it.\n\n4. In its opinion of November 2025 on the Presidential Reference, the Supreme Court held that a Bill is deemed to have received assent if the Governor does not act on it within three months.\n\nWhich of the statements given above are correct?",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "2, 3 and 4",
+        "c": "1, 3 and 4",
+        "d": "2 and 3 only"
+      },
+      "answer": "d",
+      "explanation": "The 2025 reference concerned Article 200 and was answered under Article 143.\n\n**1 is not correct.** Article 143(1) says the Court \"may\" report its opinion, so it can decline; it did so on the Ayodhya reference (*Ismail Faruqui*, 1994). Only under Article 143(2) must it report.\n\n**2 is correct.** The first proviso to Article 200 allows a Bill to be returned with a message only \"if it is not a Money Bill\".\n\n**3 is correct.** The same proviso says that if the House passes the Bill again, the Governor shall not withhold assent.\n\n**4 is not correct.** The November 2025 opinion said the Constitution has no concept of 'deemed assent' and that courts should not fix timelines it does not contain.\n\n**Also learn:** The opinion listed the Governor's three options under Article 200: assent, reserve for the President, or withhold and return (not for Money Bills). Only in prolonged inaction may a court issue limited directions.",
+      "whyLikely": "In the news in November 2025, when the Supreme Court answered the President's May 2025 reference on assent to State Bills; UPSC asked the Governor's reservation power in 2025 but not Article 143 or the provisos of Article 200.",
+      "newFact": "Article 143(1) leaves the Court free to decline a reference; a Money Bill cannot be returned under Article 200; a re-passed Bill cannot be refused assent; the 2025 opinion rejected deemed assent and court-made timelines.",
+      "facts": [
+        {
+          "claim": "On a question referred under Article 143(1) the Court 'may, after such hearing as it thinks fit, report' its opinion; under 143(2) it 'shall' report.",
+          "basis": "Article 143, Constitution of India; Dr. M. Ismail Faruqui v. Union of India (1994) 6 SCC 360 (reference declined)"
+        },
+        {
+          "claim": "The Governor may return a Bill, if it is not a Money Bill, with a message; if the House passes it again with or without amendment, the Governor shall not withhold assent therefrom.",
+          "basis": "First proviso to Article 200, Constitution of India"
+        },
+        {
+          "claim": "In November 2025 a five-judge Bench opined on the May 2025 Presidential Reference: the Governor has three options under Article 200; he is not bound by ministerial advice there; only limited directions may issue in prolonged inaction; courts should not prescribe timelines; the Constitution has no concept of deemed assent.",
+          "basis": "https://prsindia.org/policy/monthly-policy-review/november-2025 (opened December 2026)"
+        }
+      ],
+      "asOf": "December 2026"
+    },
+    {
+      "slot": "mk27b-polity-14",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": true,
+      "concept": "polity--parliament-houses-procedure-and-money-matters--parliamentary-committees-what-each-examines-and-who-sits-on-",
+      "hook": null,
+      "subject": "polity",
+      "topic": "parliament",
+      "format": "direct",
+      "difficulty": "easy",
+      "stem": "Which one of the following committees of the Lok Sabha has the Speaker as its Chairperson?",
+      "options": {
+        "a": "Committee on Privileges",
+        "b": "Committee on Petitions",
+        "c": "Business Advisory Committee",
+        "d": "Committee on Government Assurances"
+      },
+      "answer": "c",
+      "explanation": "Most Lok Sabha committees have a Chairperson whom the Speaker appoints from among their members; a few are chaired by the Speaker himself.\n\n**(c) is right.** Under the Lok Sabha Rules the Business Advisory Committee, which recommends how much time is to be allotted to Government business and Bills, consists of the Speaker and other members nominated by him, with the Speaker as Chairperson.\n\n**(a), (b) and (d)** are chaired by a member appointed by the Speaker; the Speaker is not a member of them.\n\n**Also learn:** The Speaker also chairs the Rules Committee and the General Purposes Committee. The Committee on Government Assurances checks whether Ministers' promises on the floor of the House have been kept, and the Committee on Petitions examines petitions on Bills and matters of public interest.",
+      "whyLikely": "Asked in 2018, 2019, 2024 and 2026 on what a committee examines and who sits on it; the committees the Speaker chairs himself have not been asked.",
+      "newFact": "The Speaker is the ex officio Chairperson of the Business Advisory Committee (and of the Rules and General Purposes Committees); other committees have chairpersons appointed by him.",
+      "facts": [
+        {
+          "claim": "The Business Advisory Committee of the Lok Sabha consists of not more than fifteen members including the Speaker, who is its Chairman, and recommends the allocation of time for Government business.",
+          "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, Rules 228-229; M. Laxmikanth, Indian Polity, chapter on Parliamentary Committees"
+        },
+        {
+          "claim": "The Speaker chairs the Rules Committee and the General Purposes Committee; the Committees on Privileges, Petitions and Government Assurances have chairpersons appointed by the Speaker from their members.",
+          "basis": "Rules of Procedure and Conduct of Business in Lok Sabha; M. Laxmikanth, Indian Polity, chapter on Parliamentary Committees"
+        }
+      ],
+      "asOf": null
+    },
+    {
+      "slot": "mk27b-polity-15",
+      "mock": "mock-2027-2",
+      "kind": "concept",
+      "spare": true,
+      "concept": "polity--fundamental-rights-and-directive-principles--which-fundamental-right-group-a-provision-belongs-to",
+      "hook": null,
+      "subject": "polity",
+      "topic": "rights-dpsp-duties",
+      "format": "direct",
+      "difficulty": "medium",
+      "stem": "The provision enabling the State to make special provisions for the admission of socially and educationally backward classes, Scheduled Castes and Scheduled Tribes to educational institutions, including private unaided ones, falls under which group of Fundamental Rights?",
+      "options": {
+        "a": "Cultural and Educational Rights",
+        "b": "Right to Equality",
+        "c": "Right to Freedom",
+        "d": "Right against Exploitation"
+      },
+      "answer": "b",
+      "explanation": "Reservation provisions are exceptions written into the equality Articles, not into the educational rights.\n\n**(b) is right.** The provision is Article 15(5), inserted by the 93rd Amendment (2005). Article 15 is under the Right to Equality (Articles 14 to 18), along with Article 15(4) and the service reservations in Article 16(4).\n\n**(a)** is the tempting trap: Cultural and Educational Rights (Articles 29 and 30) protect minorities and their institutions. In fact Article 15(5) expressly leaves out the minority institutions covered by Article 30(1). **(c)** The Right to Freedom covers Articles 19 to 22, including the right to education in Article 21A. **(d)** covers Articles 23 and 24.\n\n**Also learn:** Article 15(6), added by the 103rd Amendment (2019), allows up to ten per cent reservation for economically weaker sections in admissions. The Supreme Court upheld Article 15(5) in *Pramati Educational and Cultural Trust* (2014).",
+      "whyLikely": "Asked in 2017, 2020 and 2025, each time placing a provision in its group of Fundamental Rights; the reservation in admissions under Article 15(5) has not been placed.",
+      "newFact": "Article 15(5), on reservation in admissions including private unaided institutions, is under the Right to Equality, and it excludes minority institutions under Article 30(1).",
+      "facts": [
+        {
+          "claim": "Article 15(5) enables special provisions for SEBCs, SCs and STs relating to admission to educational institutions, including private institutions whether aided or unaided, other than minority institutions under Article 30(1).",
+          "basis": "Article 15(5), inserted by the Constitution (Ninety-third Amendment) Act, 2005"
+        },
+        {
+          "claim": "Articles 14 to 18 are grouped under 'Right to Equality'; 19 to 22 under 'Right to Freedom'; 23 and 24 under 'Right against Exploitation'; 29 and 30 under 'Cultural and Educational Rights'.",
+          "basis": "Part III headings, Constitution of India"
+        },
+        {
+          "claim": "Article 15(6) permits reservation of up to ten per cent for economically weaker sections in admissions.",
+          "basis": "Article 15(6), inserted by the Constitution (One Hundred and Third Amendment) Act, 2019"
+        },
+        {
+          "claim": "The Supreme Court upheld Article 15(5).",
+          "basis": "Pramati Educational and Cultural Trust v. Union of India (2014) 8 SCC 1"
+        }
+      ],
+      "asOf": null
+    }
+  ],
+  "notes": [
+    "mk27b-polity-02: the lapse of a Rajya Sabha Bill that the Lok Sabha has passed with amendments rests on the words of Article 107(5) and on standard texts; no official Lok Sabha or Rajya Sabha page stating this case was opened. Checker may wish to confirm.",
+    "mk27b-polity-09: the 'one-tenth of the House' practice is attributed only loosely to the Speaker's rulings in the Also-learn line; the key does not depend on it.",
+    "mk27b-polity-14 (spare): Lok Sabha Rule numbers for the Business Advisory Committee (228-229) are from memory; the fact that the Speaker chairs it is standard.",
+    "Hooks used: pol-004 (slot 11), pol-016 (slot 12), pol-013 (slot 13). Other writers in this round may also be eyeing these; check for double use.",
+    "mk27b-polity-12: PRS shows the National Honour (Amendment) Bill, 2026 as passed by both Houses; assent was not shown, so the question says 'Bill ... passed by Parliament', not 'Act'."
+  ]
+}

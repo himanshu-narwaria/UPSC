@@ -1,0 +1,482 @@
+{
+ "group": "reasoning",
+ "questions": [
+  {
+   "slot": "cs27-reasoning-01",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nHow many litres of water does a tank hold when it is full?\n\n**Statement I:**  \nA pipe that delivers 15 litres of water a minute fills the empty tank, which has no leak, in exactly 40 minutes.\n\n**Statement II:**  \nWhen the tank is three-fifths full, it needs exactly 240 litres more to become full.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "b",
+   "explanation": "Test each statement on its own: does it fix one value for the capacity?\n\n- **Statement I alone is enough.** Capacity = rate × time = 15 × 40 = 600 litres.\n- **Statement II alone is enough.** Three-fifths full means two-fifths is still empty, so two-fifths of the capacity is 240 litres and the capacity is 240 × 5/2 = 600 litres.\n\nEach statement gives 600 litres by itself, so the answer is **(b)**. Option (c) tempts those who feel that a second fact must always be needed; it is wrong here because neither statement leans on the other.\n\n**Method:** in data sufficiency, judge each statement alone before putting the two together, and ask only whether the answer is fixed, not what it is.",
+   "working": "Program (v_ds.py) searched every whole-litre capacity from 1 to 5000: Statement I (capacity ÷ 15 = 40) leaves {600}; Statement II (two-fifths of the capacity = 240) leaves {600}; both together leave {600}. Printed verdict: b (either alone). By hand: 15 × 40 = 600 and 240 ÷ (2/5) = 600, so the two statements also agree with each other."
+  },
+  {
+   "slot": "cs27-reasoning-02",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nWhat is the remainder when a positive integer n is divided by 12?\n\n**Statement I:**  \nWhen n is divided by 4, the remainder is 3.\n\n**Statement II:**  \nWhen n is divided by 6, the remainder is 5.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "The question asks for the remainder on division by 12, not for n itself, so n need not be fixed.\n\n- **Statement I alone is not enough.** n could be 3, 7 or 11, which leave 3, 7 and 11 on division by 12.\n- **Statement II alone is not enough.** n could be 5 or 11, which leave 5 and 11.\n- **Both together are enough.** n + 1 is then a multiple of both 4 and 6, so it is a multiple of their LCM, 12. Hence n is 1 less than a multiple of 12 and the remainder is always 11 (n = 11, 23, 35, ...).\n\nSo the answer is **(c)**. Option (d) is the trap: n can still take many values, but every one of them leaves the same remainder.\n\n**Method:** when each remainder is the same amount short of its divisor, add that amount and use the LCM of the divisors.",
+   "working": "Program (v_ds.py) ran n from 1 to 5000 and collected n mod 12: under Statement I alone {3, 7, 11}; under Statement II alone {5, 11}; under both {11}. Printed verdict: c (both together only). By hand: n + 1 is a common multiple of 4 and 6, so of 12."
+  },
+  {
+   "slot": "cs27-reasoning-03",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nIn a certain year, on which day of the week did 1 March fall? It is not known whether that year was a leap year.\n\n**Statement I:**  \n1 January of that year was a Monday.\n\n**Statement II:**  \n31 December of that year was a Tuesday.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "a",
+   "explanation": "February lies between 1 January and 1 March, but not between 1 March and 31 December. That decides everything.\n\n- **Statement I alone is not enough.** From 1 January to 1 March is 59 days in an ordinary year (8 weeks + 3 days, giving Thursday) but 60 days in a leap year (giving Friday).\n- **Statement II alone is enough.** From 1 March to 31 December is always 305 days = 43 weeks + 4 days. So 1 March is four weekdays before Tuesday, that is Friday, whatever the year.\n\nOne statement works and the other does not, so the answer is **(a)**. Those who forget the leap year choose (b); those who think Statement II also needs the leap-year fact choose (c) or (d).\n\n**Method:** count odd days only across the months that lie between the two dates; 29 February matters only if it falls inside that stretch.",
+   "working": "Program (v_ds.py) used Python's calendar for every year from 1600 to 2400. Years with 1 January a Monday: 1 March was a Thursday in some (e.g. 1601) and a Friday in others (e.g. 1624), so Statement I alone fails. Years with 31 December a Tuesday: 1 March was a Friday in every one, so Statement II alone works. Both hold together in leap years such as 2024 (1 Jan Monday, 31 Dec Tuesday, 1 Mar Friday), so the statements do not contradict each other. Days from 1 March to 31 December printed as 305 for both 2023 and 2024; 305 mod 7 = 4. Printed verdict: a."
+  },
+  {
+   "slot": "cs27-reasoning-04",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nAll chairs in a shop cost the same and all stools cost the same. What is the price of one chair?\n\n**Statement I:**  \n4 chairs and 6 stools together cost ₹5,400.\n\n**Statement II:**  \n6 chairs and 9 stools together cost ₹8,100.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "d",
+   "explanation": "Two unknown prices need two different facts. Check whether the statements really are different.\n\n- **Statement I alone is not enough.** 4 chairs + 6 stools = ₹5,400 has many solutions, such as chair ₹600 and stool ₹500, or chair ₹900 and stool ₹300.\n- **Statement II alone is not enough**, for the same reason.\n- **Both together are still not enough.** Divide Statement I by 2 and Statement II by 3: each becomes 2 chairs + 3 stools = ₹2,700. Statement II only repeats Statement I, and both pairs of prices above fit it.\n\nThe price of a chair cannot be fixed, so the answer is **(d)**. Option (c) is the trap for anyone who counts \"two equations, two unknowns\" without looking at them.\n\n**Method:** before solving two linear equations, reduce each to its simplest form; if they are the same equation, there is no single solution.",
+   "working": "Program (v_more.py) listed every pair of whole-rupee prices from 1 to 2999: Statement I allows 449 different chair prices, Statement II allows 449, and the two solution sets are identical (printed True), e.g. (chair, stool) = (300, 700), (303, 698), (306, 696). Printed verdict: d (not even both). By hand: I ÷ 2 and II ÷ 3 both give 2c + 3s = 2,700; (600, 500) and (900, 300) satisfy both statements."
+  },
+  {
+   "slot": "cs27-reasoning-05",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA test has 20 questions. Each correct answer earns 3 marks, each wrong answer loses 1 mark, and a question left unanswered earns no marks. How many questions did Ravi answer correctly?\n\n**Statement I:**  \nRavi answered all 20 questions and scored 36 marks.\n\n**Statement II:**  \nRavi scored 36 marks and gave more than 4 wrong answers.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "b",
+   "explanation": "Let c be the number of correct answers and w the number of wrong ones. A score of 36 means 3c − w = 36, and c + w cannot be more than 20.\n\n- **Statement I alone is enough.** With c + w = 20: 3c − (20 − c) = 36, so c = 14.\n- **Statement II alone is enough.** A score of 36 is possible in only three ways: 12 correct and 0 wrong, 13 correct and 3 wrong, or 14 correct and 6 wrong (15 correct would need 9 wrong, which is 24 questions). More than 4 wrong leaves only c = 14.\n\nEither statement alone gives 14, so the answer is **(b)**. Option (a) tempts because Statement II looks too loose, but the limit of 20 questions does the rest.\n\n**Method:** when a statement gives an inequality, list the few whole-number cases the total allows before calling it insufficient.",
+   "working": "Program (v_ds.py) listed every (correct, wrong, unanswered) adding up to 20. A score of 36 occurs only for (12, 0, 8), (13, 3, 4) and (14, 6, 0). Statement I (none unanswered) leaves {(14, 6, 0)}; Statement II (wrong > 4) leaves {(14, 6, 0)}. Printed verdict: b (either alone)."
+  },
+  {
+   "slot": "cs27-reasoning-06",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nFive friends A, B, C, D and E sit in a straight row of five chairs, one on each chair. Who sits on the middle chair?\n\n**Statement I:**  \nExactly two of the friends sit between A and B, and exactly two sit between C and D.\n\n**Statement II:**  \nE sits next to A and also next to C.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "a",
+   "explanation": "Number the chairs 1 to 5 and see where each statement can put the friends.\n\n- **Statement I alone is enough.** Two chairs with exactly two others between them must be chairs 1 and 4, or chairs 2 and 5. A and B take one of these pairs and C and D the other, so chairs 1, 2, 4 and 5 are all used up. E is left with chair 3.\n- **Statement II alone is not enough.** E has A on one side and C on the other, but this block of three can occupy chairs 1-3, 2-4 or 3-5, so the middle chair may hold A, C or E.\n\nOnly Statement I settles it, so the answer is **(a)**. Option (c) tempts those who do not notice that Statement I already fills every chair except the middle one.\n\n**Method:** in a short row, list the few chair pairs that fit a \"gap\" condition; the chairs left over often answer the question.",
+   "working": "Program (v_ds.py) went through all 120 seatings. Statement I holds in 8 of them and the middle chair is E every time; Statement II holds in 12 and the middle chair is A, C or E; both hold in 2 (B C E A D and D A E C B), middle E, so the statements are consistent. Printed verdict: a (one alone, not the other)."
+  },
+  {
+   "slot": "cs27-reasoning-07",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A sequence of numbers begins with 2. Every term after the first is the sum of the squares of the digits of the term just before it. So the second term is 4, the third is 16 and the fourth is 1 + 36 = 37. What is the 1001st term of the sequence?",
+   "options": {
+    "a": "2",
+    "b": "4",
+    "c": "20",
+    "d": "42"
+   },
+   "answer": "c",
+   "explanation": "Write out terms until the sequence starts repeating.\n\n2, 4, 16, 37, 58, 89, 145, 42, 20, 4, ...\n\nThe 10th term is 4 again, the same as the 2nd, so from the 2nd term onward a block of 8 terms (4, 16, 37, 58, 89, 145, 42, 20) repeats for ever. The first term, 2, stands outside the block and never returns.\n\nThe 1001st term is therefore the 1000th term of the repeating part. Since 1000 = 8 × 125 exactly, it is the last term of a block: **20**.\n\nOption (a), 2, comes from treating the cycle as if it began at the first term (1001 leaves remainder 1 on division by 8). Options (b) and (d) are the 1002nd and 1000th terms, one place off.\n\n**Method:** for a far-off term of a rule-based sequence, find the repeating block, note where it begins, and reduce the position by the block length.",
+   "working": "Program (v_series.py) generated 1,100 terms: the first twelve are 2, 4, 16, 37, 58, 89, 145, 42, 20, 4, 16, 37; term n equals term n − 8 for every n from 10 to 1099 (printed True); 2 never recurs. It printed the 1000th, 1001st and 1002nd terms as 42, 20, 4. Second method: (1001 − 2) mod 8 = 7, so the term equals the 9th term, 20."
+  },
+  {
+   "slot": "cs27-reasoning-08",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A short block of letters is written two or more times in a row, with nothing added or left out, to form the 20-letter string given below. Five letters of the string are missing and are shown by blanks.\n\na b _ c a _ b b c _ a b b _ a a _ b c a\n\nWhich one of the following gives the five missing letters in order from left to right?",
+   "options": {
+    "a": "b, a, a, c, b",
+    "b": "b, a, c, a, b",
+    "c": "c, a, a, b, b",
+    "d": "b, b, a, c, a"
+   },
+   "answer": "a",
+   "explanation": "The string has 20 letters, so the block is 1, 2, 4, 5 or 10 letters long. Blocks of 1, 2 or 4 would make the 4th and 8th letters the same, but they are c and b. So try 5 and write the string in rows of five:\n\n- a b _ c a\n- _ b b c _\n- a b b _ a\n- a _ b c a\n\nWherever letters are given, every column agrees, and together the rows show the block **a b b c a**. Reading it into the gaps: 3rd letter b, 6th a, 10th a, 14th c, 17th b, that is **b, a, a, c, b**. (A block of 10 gives the same filling: it is this block written twice.)\n\nOption (b) exchanges the 10th and 14th letters and so breaks rows two and three; (c) spoils the first row and (d) the second.\n\n**Method:** in a repeated-pattern string, stack the string in rows of the likely block length and read down each column.",
+   "working": "Program (v_series.py) filled the five blanks with each option and tested whether the 20-letter result is one block repeated a whole number of times (block lengths 1, 2, 4, 5, 10). Option (a) gives abbcaabbcaabbcaabbca, a repeat of abbca (lengths 5 and 10); options (b), (c) and (d) give no repeat. It also tried all 243 ways of filling the blanks with a, b or c: only b, a, a, c, b works."
+  },
+  {
+   "slot": "cs27-reasoning-09",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In a certain code, PLANT is written as QNDRY. How is CROWN written in that code?",
+   "options": {
+    "a": "DTRZS",
+    "b": "DSRAS",
+    "c": "DTQAS",
+    "d": "DTRAS"
+   },
+   "answer": "d",
+   "explanation": "Compare each letter of PLANT with the letter in the same place in QNDRY.\n\n- P to Q is 1 step forward, L to N is 2 steps, A to D is 3, N to R is 4 and T to Y is 5.\n\nSo the letter in the first place moves 1 step forward, the letter in the second place 2 steps, and so on. Apply this to CROWN: C + 1 = D, R + 2 = T, O + 3 = R, W + 4 = A (X, Y, Z, then back to A) and N + 5 = S. The code is **DTRAS**.\n\nOption (a) stops at Z for the fourth letter instead of going on to A. Options (b) and (c) move the second or the third letter one step too few.\n\n**Method:** in letter coding, write the shift under every letter first; a shift that grows with the position (1, 2, 3, ...) is a common pattern, and counting past Z goes on from A.",
+   "working": "Program (v_series.py) computed the shifts between PLANT and QNDRY as [1, 2, 3, 4, 5], re-coded PLANT by the rule 'shift = position in the word' to get QNDRY, and coded CROWN the same way: DTRAS. The other three options differ from DTRAS in one letter each (a one-step slip in the 4th, 2nd or 3rd letter). A letter-for-letter substitution table could not code CROWN at all (C, R, O and W do not occur in PLANT), so the position rule is the only reading that gives an answer."
+  },
+  {
+   "slot": "cs27-reasoning-10",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A four-letter word is put into code in two steps.\n\nStep 1: The first and fourth letters change places, and so do the second and third letters.\n\nStep 2: Each letter is then replaced by the letter that comes three places after it in the English alphabet, the alphabet being taken in a circle so that A follows Z.\n\nIf the code obtained is DJRB, what is the word?",
+   "options": {
+    "a": "AGOY",
+    "b": "YOGA",
+    "c": "GOYA",
+    "d": "YAGO"
+   },
+   "answer": "b",
+   "explanation": "To decode, undo the steps in reverse order: first Step 2, then Step 1.\n\n- Undo Step 2 by moving each letter of DJRB three places back: D to A, J to G, R to O, and B to Y (back from B through A and Z to Y). This gives AGOY.\n- Undo Step 1 by exchanging the first and fourth letters and the second and third: AGOY becomes **YOGA**.\n\nCheck forward: YOGA becomes AGOY after Step 1 and DJRB after Step 2.\n\nOption (a), AGOY, is what you get by stopping after Step 2 is undone. Options (c) and (d) have the right letters in the wrong places: coded forward they give DBRJ and RJDB, not DJRB.\n\n**Method:** a code built in steps is opened by reversing each step, starting with the last one, and then confirmed by coding the answer forward.",
+   "working": "Program (v_series.py) coded each option forward: AGOY gives BRJD, YOGA gives DJRB, GOYA gives DBRJ, YAGO gives RJDB. It also coded all 26^4 four-letter strings and found that only YOGA gives DJRB."
+  },
+  {
+   "slot": "cs27-reasoning-11",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Six colleagues P, Q, R, S, T and U sit in a straight row of six chairs, one on each chair, all facing North. Exactly three of them sit between P and Q. Q does not sit at either end of the row. R sits immediately to the right of P. S sits next to Q. U sits somewhere to the left of T, but not next to T. Which two of them sit at the two ends of the row?",
+   "options": {
+    "a": "P and S",
+    "b": "S and T",
+    "c": "P and T",
+    "d": "U and T"
+   },
+   "answer": "c",
+   "explanation": "Number the chairs 1 to 6 from the left and start with the tightest condition.\n\n- Three persons between P and Q puts them on chairs 1 and 5, or on chairs 2 and 6. Q is not at an end, so either P is on 1 and Q on 5, or P is on 6 and Q on 2.\n- R is immediately to the right of P, so P cannot be on chair 6. Hence P is on 1, R on 2 and Q on 5.\n- S is next to Q, on chair 4 or 6. If S were on 6, U and T would have chairs 3 and 4, side by side, which is not allowed. So S is on 4, U on 3 and T on 6.\n\nThe row is P R U S Q T, and the ends are **P and T**. Options (a) and (b) come from putting S on the end chair next to Q.\n\n**Method:** fix the pair with the widest gap first, then let each remaining condition remove cases.",
+   "working": "Program (v_arr.py) tested all 720 seatings against the five conditions: exactly one fits, P R U S Q T from left to right, so the ends are P and T. Dropping any one condition leaves 2 to 10 seatings, so every condition is needed. If left and right are read the other way round, the row is simply reversed (T Q S U R P) and the same two persons sit at the ends."
+  },
+  {
+   "slot": "cs27-reasoning-12",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "Six athletes P, Q, R, S, T and U ran a race and finished in positions 1 to 6, no two of them finishing together. P finished ahead of Q. R finished exactly two places behind S (for example, S second and R fourth). T finished neither first nor last. U finished either just ahead of P or just behind P. Q did not finish last.\n\nWhich of the following must be true?\n\nI. R finished last.\n\nII. P finished first.\n\nIII. If T finished third, then Q finished fifth.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "I and III only",
+    "c": "II and III only",
+    "d": "I, II and III"
+   },
+   "answer": "b",
+   "explanation": "Find who can be last, then place the rest.\n\n- Last cannot be T or Q (given), P (who is ahead of Q) or S (who is ahead of R). If U were last, P would be fifth, with no place left behind P for Q. So R is last, and S, two places ahead, is fourth.\n- P and U are neighbours among positions 1, 2, 3 and 5, so they hold 1-2 or 2-3. With 2-3, T (not first) would be fifth and Q first, ahead of P. So P and U hold 1 and 2 in either order, and Q and T hold 3 and 5 in either order.\n\n**I is true.** **II need not be true:** U may be first with P second. **III is true:** with T third, only fifth place is left for Q.\n\nOption (d) tempts those who forget that U may finish just ahead of P.\n\n**Method:** settle an end position by elimination, list the few orders left, and test each claim against all of them.",
+   "working": "Program (v_arr.py) tested all 720 finishing orders: four fit, namely P U Q S T R, P U T S Q R, U P Q S T R and U P T S Q R (first to last). R is last in all four (I true); P is first in two and second in two (II not necessary); the two orders with T third both have Q fifth (III true). Dropping any one condition leaves 8 to 36 orders."
+  },
+  {
+   "slot": "cs27-reasoning-13",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A wall clock runs slow at a steady rate: in every 60 minutes of correct time, its hands move forward by only 55 minutes. The clock is set to the correct time at 6:00 a.m. What is the correct time when this clock shows 5:00 p.m. on the same day?",
+   "options": {
+    "a": "4:05 p.m.",
+    "b": "5:55 p.m.",
+    "c": "6:00 p.m.",
+    "d": "6:05 p.m."
+   },
+   "answer": "c",
+   "explanation": "Compare what the clock has shown with the time that has really passed.\n\n- From 6:00 a.m. to 5:00 p.m. the clock has moved 11 hours = 660 minutes.\n- The clock moves 55 minutes for every 60 minutes of correct time, so 660 clock minutes take 660 × 60/55 = 720 real minutes = 12 hours.\n- Twelve hours after 6:00 a.m. is **6:00 p.m.**\n\nCheck: in 12 real hours the clock loses 12 × 5 = 60 minutes, and so shows 5:00 p.m.\n\nOption (b), 5:55 p.m., is the common slip: it adds 5 minutes for each of the 11 hours shown on the slow clock, but the loss is 5 minutes for each hour of correct time, and 12 such hours have passed. Option (a) subtracts the 55 minutes instead of adding them.\n\n**Method:** for a clock that gains or loses, set up the ratio of clock time to correct time and scale the interval shown on the clock.",
+   "working": "Program (v_misc.py): clock minutes elapsed 660; correct minutes = 660 × 60/55 = 720 = 12 hours, giving 18:00. As a second check it searched every whole minute t from 0 to 999 for which the slow clock (t × 55/60) reads exactly 660: only t = 720."
+  },
+  {
+   "slot": "cs27-reasoning-14",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "15 August 2027 is a Sunday. On which day of the week will 26 January 2028 fall?",
+   "options": {
+    "a": "Tuesday",
+    "b": "Wednesday",
+    "c": "Thursday",
+    "d": "Friday"
+   },
+   "answer": "b",
+   "explanation": "Count the days from one date to the other and keep only what is left over after full weeks.\n\n- Days left in August after the 15th: 16\n- September 30, October 31, November 30, December 31\n- January, up to the 26th: 26\n\nTotal = 16 + 30 + 31 + 30 + 31 + 26 = 164 days = 23 weeks + 3 days. Three days after Sunday is **Wednesday**.\n\nFebruary does not lie in this stretch, so it makes no difference that 2028 is a leap year.\n\nTuesday comes from counting only 15 days in August, one day too few; Thursday comes from counting 15 August itself as a day gone, one day too many.\n\n**Method:** day of the week = starting day + (number of days between the two dates, with the full weeks removed).",
+   "working": "Program (v_misc.py) used Python's calendar: 15 August 2027 is a Sunday and 26 January 2028 is a Wednesday; the days between are 164 and 164 mod 7 = 3. The month-by-month count 16 + 30 + 31 + 30 + 31 + 26 = 164 agrees. Odd days month by month: 2 + 2 + 3 + 2 + 3 + 5 = 17, which leaves 3."
+  },
+  {
+   "slot": "cs27-reasoning-15",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "syllogism-statements",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Consider the following statements, taking them to be true even if they differ from commonly known facts:\n\nAll poets are teachers. Some teachers are singers. No singer is a dancer.\n\nWhich of the following conclusions follow(s) logically from the statements?\n\nI. Some poets are singers.\n\nII. Some teachers are not dancers.\n\nIII. Some singers are teachers.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "I and II only",
+    "c": "I, II and III",
+    "d": "II and III only"
+   },
+   "answer": "d",
+   "explanation": "A conclusion follows only if it is true in every picture that fits the statements.\n\n- **I does not follow.** The teachers who are singers need not be poets: the poets may be a small group of teachers none of whom sings.\n- **II follows.** Some teachers are singers, and no singer is a dancer. Those teachers, at least, are not dancers.\n- **III follows.** \"Some teachers are singers\" says that at least one person is both a teacher and a singer; read the other way round, some singers are teachers.\n\nSo the answer is II and III only. Option (c) tempts those who link poets to singers through teachers; but \"all poets are teachers\" and \"some teachers are singers\" may be about different teachers.\n\n**Method:** a \"some\" statement can be turned round (some A are B gives some B are A), but two statements that meet only in a group never spoken of as a whole (here, teachers) give no sure conclusion.",
+   "working": "Program (v_misc.py) built every possible world from the 16 kinds of person (poet or not, teacher or not, singer or not, dancer or not), 65,535 worlds in all, and kept those in which the three statements hold (384 worlds; 312 if every group must have at least one member). In all of them II and III are true; I is false in some (the teacher-singers are not poets). The result is the same with and without the rule that every group has a member."
+  },
+  {
+   "slot": "cs27-reasoning-16",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Five officers A, B, C, D and E are each to inspect a school on a different day from Monday to Friday of the same week, one officer on each day. A inspects on a later day than E but on an earlier day than C. B inspects neither on Monday nor on Friday. D inspects on the day just after B. Which one of the following officers cannot be the one who inspects on Wednesday?",
+   "options": {
+    "a": "A",
+    "b": "B",
+    "c": "C",
+    "d": "D"
+   },
+   "answer": "a",
+   "explanation": "List the possible schedules, starting with B and D, who must take two days in a row.\n\n- B is not on Monday or Friday, so B and D take Tuesday-Wednesday, Wednesday-Thursday or Thursday-Friday.\n- E, A and C fill the other three days in that order (E before A before C).\n\nThis gives exactly three schedules, Monday to Friday:\n\n- E, B, D, A, C\n- E, A, B, D, C\n- E, A, C, B, D\n\nWednesday goes to D, B or C in turn, but never to A, who inspects on Tuesday or Thursday. So the answer is **A**.\n\nThe trap is to find one schedule and stop: each of B, C and D has a Wednesday in some schedule, so none of them can be ruled out.\n\n**Method:** for a \"cannot be\" question, write out every arrangement the conditions allow, then pick the option that appears in none.",
+   "working": "Program (v_arr.py) tested all 120 orders: three fit (E B D A C, E A B D C and E A C B D, Monday to Friday). Wednesday is taken by D, B and C respectively; A is on Thursday, Tuesday and Tuesday, never on Wednesday. (E is always on Monday but is not among the options.)"
+  },
+  {
+   "slot": "cs27-reasoning-17",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "directions",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "From her house, Asha walks 40 m towards the West, turns to her left and walks 30 m, turns to her left again and walks 70 m, and then turns to her left once more and walks 60 m to reach a temple. In which direction is her house from the temple?",
+   "options": {
+    "a": "South-West",
+    "b": "North-East",
+    "c": "South-East",
+    "d": "North-West"
+   },
+   "answer": "a",
+   "explanation": "Keep track of how far East or West and how far North or South of the house she is after each leg.\n\n- 40 m West: she is 40 m west of the house.\n- A left turn from West faces South; 30 m: 40 m west, 30 m south.\n- A left turn from South faces East; 70 m: 30 m east, 30 m south.\n- A left turn from East faces North; 60 m: 30 m east, 30 m north.\n\nThe temple is 30 m east and 30 m north of the house, that is, exactly North-East of it. Seen from the temple, the house lies the opposite way: **South-West**.\n\nOption (b), North-East, is the direction of the temple from the house, the reverse of what is asked.\n\n**Method:** add up the East-West and North-South movements separately, and read the word \"from\" with care: the direction of X from Y is the reverse of the direction of Y from X.",
+   "working": "Program (v_misc.py) walked the path, starting with a heading of West and turning left three times: positions (−40, 0), (−40, −30), (30, −30) and (30, 30), with East and North positive. The temple is at (30, 30), so the house is exactly South-West of it (equal offsets: printed True)."
+  },
+  {
+   "slot": "cs27-reasoning-18",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "blood-relations",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "G has exactly two children, a son and a daughter. They are H and J, not necessarily in that order. J is the mother of L. K is a child of H. M is the husband of J. Which one of the following is definitely true?",
+   "options": {
+    "a": "K is the nephew of J",
+    "b": "G is the grandfather of both K and L",
+    "c": "H is the maternal uncle of L",
+    "d": "M is the brother of H"
+   },
+   "answer": "c",
+   "explanation": "First settle who is male and who is female; only then name the relations.\n\n- J is a mother, so J is G's daughter. The other child, H, must be G's son.\n- So H and J are brother and sister. L is J's child and K is H's child.\n\n**(c) is definitely true:** H is the brother of L's mother, which is exactly what maternal uncle means.\n\n**(a) is not certain:** K is the child of J's brother, but nothing says whether K is a boy (nephew) or a girl (niece). **(b) is not certain:** G is a grandparent of both K and L, but G may be their grandmother. **(d) is false:** M is the husband of H's sister, so M is H's brother-in-law.\n\n**Method:** in family puzzles, mark a person as male or female only when a word such as mother, son or husband fixes it, and reject any option that needs a fact the puzzle never gives.",
+   "working": "Program (v_more.py) listed every way of making G, H, J, K and L male or female that fits the facts (H and J are one son and one daughter; J is female because she is a mother): 8 cases. Option (c) is true in all 8; (a) in 4 (only when K is male); (b) in 4 (only when G is male); (d) in none, since M is not a child of either parent of H in the stated family."
+  },
+  {
+   "slot": "cs27-reasoning-19",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "Five members A, B, C, D and E of a committee may or may not attend a meeting. The following rules are known to hold:\n\nIf A attends, then B does not attend. If B does not attend, then C attends. If C attends, then D does not attend. Exactly one of D and E attends.\n\nWhich of the following must be true?\n\nI. If E attends, then A attends.\n\nII. If E does not attend, then B attends.\n\nIII. If B attends, then C does not attend.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "I and III only",
+    "d": "II and III only"
+   },
+   "answer": "b",
+   "explanation": "A rule \"if X, then Y\" also tells us \"if not Y, then not X\", and nothing more.\n\n- **II must be true.** If E does not attend, D attends (exactly one of them does). Then C does not attend (third rule, read backwards), and so B attends (second rule, read backwards).\n- **I need not be true.** The rules give \"if A attends, then E attends\"; I is that statement turned round. B and E alone may attend, without A, and every rule holds.\n- **III need not be true.** The second rule says what happens when B is absent, not when B is present: B, C and E may all attend.\n\nSo the answer is II only. Option (c) collects the two classic errors: turning a rule round (I) and denying its first part (III).\n\n**Method:** from \"if X then Y\" conclude only \"if not Y then not X\"; chain such steps, and test a doubtful claim with one counter-example.",
+   "working": "Program (v_misc.py) listed all 32 attendance patterns and kept the 5 that obey the four rules; those attending are (C, E), (B, E), (B, D), (B, C, E) or (A, C, E). I fails for (C, E) and (B, E); II holds, since the only pattern without E is (B, D); III fails for (B, C, E). 'If A attends, then E attends' holds in all five."
+  },
+  {
+   "slot": "cs27-reasoning-20",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "sets-venn",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In a survey of 120 households, 75 take newspaper X, 60 take newspaper Y and 20 take neither of the two. How many households take newspaper X but not newspaper Y?",
+   "options": {
+    "a": "15",
+    "b": "25",
+    "c": "35",
+    "d": "40"
+   },
+   "answer": "d",
+   "explanation": "Work from the households that take at least one of the papers.\n\n- At least one paper: 120 − 20 = 100 households.\n- 75 + 60 = 135 counts the households that take both papers twice, so both = 135 − 100 = 35.\n- X but not Y = 75 − 35 = **40**.\n\nCheck: 40 (X only) + 25 (Y only) + 35 (both) + 20 (neither) = 120.\n\nOption (c), 35, is the number taking both papers: the working stopped one step early. Option (b), 25, is the number taking Y only, and option (a), 15, is just 75 − 60.\n\n**Method:** for two overlapping groups, both = (sum of the two groups) − (number in at least one); take \"both\" away from a group to get those in that group alone.",
+   "working": "Program (v_misc.py): at least one = 120 − 20 = 100; both = 75 + 60 − 100 = 35; X only = 40; Y only = 25; and 40 + 25 + 35 + 20 = 120. The wrong options are the other regions (35 and 25) and 75 − 60 = 15."
+  },
+  {
+   "slot": "cs27-reasoning-21",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Kind of non-verbal communication) |  | List II (What it deals with) |\n|---|---|---|---|\n| A. | Kinesics | 1. | The distance a speaker keeps from the listener |\n| B. | Proxemics | 2. | The pitch, loudness and pace of the voice |\n| C. | Paralanguage | 3. | Punctuality and the time given to a person |\n| D. | Chronemics | 4. | Gestures, posture and facial expression |\n\nCode:",
+   "options": {
+    "a": "A-4, B-1, C-2, D-3",
+    "b": "A-4, B-3, C-2, D-1",
+    "c": "A-2, B-1, C-4, D-3",
+    "d": "A-2, B-3, C-4, D-1"
+   },
+   "answer": "a",
+   "explanation": "Each term names one channel through which a message is sent without words, and the root of the word is the clue.\n\n- **A-4.** Kinesics (from the Greek for movement) is body language: gestures, posture and facial expression.\n- **B-1.** Proxemics (as in proximity) is the use of space, such as how near one stands to the listener.\n- **C-2.** Paralanguage is what goes along with the words: the pitch, loudness and pace of the voice.\n- **D-3.** Chronemics (as in chronology) is the use of time: punctuality, and how much time one is willing to give a person.\n\nOnly A-4, B-1, C-2, D-3 matches every row. The options with A-2 confuse kinesics with paralanguage (tone of voice is heard, not seen), and those with B-3 confuse space with time.\n\n**Method:** in a match question, fix the pair you are surest of, strike out the options that disagree, and settle the rest between the options left.",
+   "working": "No calculation: each pair is the standard textbook definition of the term (kinesics = body movement, proxemics = space and distance, paralanguage = features of the voice other than the words, chronemics = use of time; touch, which is not listed, is haptics). Checked every option row by row: (b) fails at B and D, (c) at A and C, (d) at all four; only (a) matches all four rows, and no entry of List II fits two terms."
+  },
+  {
+   "slot": "cs27-reasoning-22",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "decision-making",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Way of handling a conflict between two sides) |  | List II (What happens) |\n|---|---|---|---|\n| A. | Competing | 1. | Each side gives up a part of what it wanted, so that both get something |\n| B. | Accommodating | 2. | The two sides work together until they find a solution that meets the needs of both in full |\n| C. | Compromising | 3. | One side sets aside its own needs and lets the other have its way |\n| D. | Collaborating | 4. | One side presses its own claim and wins at the cost of the other |\n\nCode:",
+   "options": {
+    "a": "A-4, B-1, C-3, D-2",
+    "b": "A-3, B-4, C-1, D-2",
+    "c": "A-4, B-3, C-1, D-2",
+    "d": "A-4, B-3, C-2, D-1"
+   },
+   "answer": "c",
+   "explanation": "The four styles differ in whose needs are met at the end.\n\n- **A-4.** Competing: one side pushes its own claim and wins; the other loses.\n- **B-3.** Accommodating: one side gives way and lets the other have what it wants.\n- **C-1.** Compromising: both sides give up something and meet part-way, so each need is only partly met.\n- **D-2.** Collaborating: the sides work on the problem together until both needs are met in full.\n\nSo the code is A-4, B-3, C-1, D-2. Option (d) exchanges compromise and collaboration, the pair most often confused: in a compromise each side loses something, in collaboration neither does. Option (a) treats giving way altogether (accommodating) as if it were meeting half-way.\n\n**Method:** sort conflict styles by one test, how far my needs and the other side's needs are met: mine only, theirs only, both in part, both in full.",
+   "working": "No calculation: the pairs are the standard definitions of the conflict-handling styles in management texts (competing, accommodating, compromising, collaborating; the fifth style, avoiding, is not listed). Checked that each description fits one style only (who gets what: one side all, the other side all, both a part, both all) and every option row by row: (a) fails at B and C, (b) at A and B, (d) at C and D; only (c) matches all four rows."
+  },
+  {
+   "slot": "cs27-reasoning-23",
+   "passage": null,
+   "subject": "data-interpretation",
+   "topic": "tables",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A district has four blocks, P, Q, R and S. The table gives the number of schools in each block and the percentage of those schools that had a library in 2025 and in 2026. The number of schools in each block was the same in both years.\n\n| Block | Number of schools | Schools with a library in 2025 (%) | Schools with a library in 2026 (%) |\n|---|---|---|---|\n| P | 120 | 40 | 55 |\n| Q | 80 | 50 | 65 |\n| R | 200 | 30 | 36 |\n| S | 100 | 52 | 60 |\n\nBy what percentage did the number of schools with a library in the district as a whole rise from 2025 to 2026?",
+   "options": {
+    "a": "10%",
+    "b": "11%",
+    "c": "20%",
+    "d": "25%"
+   },
+   "answer": "d",
+   "explanation": "Percentages of blocks of different sizes cannot be added or averaged; turn them into numbers of schools first.\n\n- 2025: P 48, Q 40, R 60, S 52; total 200 schools.\n- 2026: P 66, Q 52, R 72, S 60; total 250 schools.\n- Rise = 50 schools on a base of 200 = **25%**.\n\nOption (a), 10%, is the tempting one: the share of the district's 500 schools with a library went from 40% to 50%, a rise of 10 percentage points, but the question asks by what percentage the number itself grew. Option (b), 11%, is the gap between the plain averages of the two percentage columns (43 and 54). Option (c), 20%, divides the rise of 50 by the new total, 250, instead of the old one.\n\n**Method:** turn each percentage into a count on its own base, add the counts, and take percentage change as (new − old) ÷ old.",
+   "working": "Program (v_misc.py) computed the counts: 2025 = 48, 40, 60, 52 (total 200); 2026 = 66, 52, 72, 60 (total 250); 500 schools in all. Rise in number = 50/200 = 25%. It also printed the three distractors: share of schools 40% to 50% (10 points), simple averages of the two columns 43 and 54 (difference 11), and 50/250 = 20%."
+  },
+  {
+   "slot": "cs27-reasoning-s1",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nIs the positive integer k divisible by 24?\n\n**Statement I:**  \nk is divisible by 4.\n\n**Statement II:**  \nk is divisible by 6.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "d",
+   "explanation": "A yes-or-no question is answered only if the statements force the same answer every time.\n\n- **Statement I alone is not enough.** k = 4 gives No; k = 24 gives Yes.\n- **Statement II alone is not enough.** k = 6 gives No; k = 24 gives Yes.\n- **Both together are still not enough.** A number divisible by both 4 and 6 is divisible by their LCM, which is 12, not by their product, 24. So k = 12 gives No while k = 24 gives Yes.\n\nThe question cannot be answered, so the answer is **(d)**. Option (c) is the trap: 4 × 6 = 24 suggests that the two statements together settle it, but 4 and 6 share the factor 2.\n\n**Method:** divisibility by two numbers guarantees divisibility by their LCM only; it guarantees the product only when the two numbers have no common factor.",
+   "working": "Program (v_more.py) ran k from 1 to 2000 and collected the answers to 'is k divisible by 24?': under Statement I alone {No, Yes}; under Statement II alone {No, Yes}; under both {No, Yes} (k = 12 gives No, k = 24 gives Yes). Printed verdict: d (not even both)."
+  },
+  {
+   "slot": "cs27-reasoning-s2",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Three officers P, Q and R work in three different departments, Finance, Health and Education, one in each. Each officer makes two statements, of which exactly one is true and the other is false.\n\nP: \"I work in Education. R works in Finance.\"\n\nQ: \"P works in Finance. I work in Education.\"\n\nR: \"P works in Health. I work in Health.\"\n\nWhich one of the following is correct?",
+   "options": {
+    "a": "P works in Health",
+    "b": "Q works in Finance",
+    "c": "R works in Education",
+    "d": "R works in Health"
+   },
+   "answer": "a",
+   "explanation": "Take one officer's pair of statements and try each way of making exactly one of them true. Start with P.\n\n- Suppose P's first statement is true and the second false: P is in Education and R is not in Finance, so R is in Health and Q in Finance. Then both of Q's statements are false. This case fails.\n- So P's first statement is false and the second true: R is in Finance and P is not in Education, so P is in Health and Q in Education.\n\nCheck the others. Q: \"P works in Finance\" is false and \"I work in Education\" is true. R: \"P works in Health\" is true and \"I work in Health\" is false. Each has exactly one true statement.\n\nSo P works in **Health**, Q in Education and R in Finance. Option (d) comes from the first case, which fails.\n\n**Method:** in a one-true-one-false puzzle, split into the two cases for one speaker and reject the case that gives another speaker two true or two false statements.",
+   "working": "Program (v_misc.py) tried all 6 ways of giving the three departments to P, Q and R and counted each officer's true statements. Only P = Health, Q = Education, R = Finance gives every officer exactly one true statement (P: false, true; Q: false, true; R: true, false). The other five fail."
+  },
+  {
+   "slot": "cs27-reasoning-s3",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In the sequence 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, ..., each positive integer n is written n times in a row. What is the 100th term of the sequence?",
+   "options": {
+    "a": "10",
+    "b": "13",
+    "c": "14",
+    "d": "15"
+   },
+   "answer": "c",
+   "explanation": "Find where each run of equal numbers ends.\n\n- The run of 1 ends at term 1, the run of 2 at term 1 + 2 = 3, the run of 3 at term 6, and in general the run of n ends at term 1 + 2 + ... + n = n(n + 1)/2.\n- The run of 13 ends at term 13 × 14/2 = 91, and the run of 14 ends at term 14 × 15/2 = 105.\n- Terms 92 to 105 are therefore all 14, and the 100th term lies among them: **14**.\n\nOption (b), 13, comes from stopping at 91, the last total below 100, and forgetting that the 100th term belongs to the next run. Option (a), 10, is a guess from 10 × 10 = 100, and option (d) goes one run too far.\n\n**Method:** when the nth group has n terms, the groups end at the triangular numbers n(n + 1)/2; find the two triangular numbers on either side of the required position.",
+   "working": "Program (v_series.py) wrote out the sequence and printed terms 91 to 106: 13, then fourteen 14s (terms 92 to 105), then 15; the 100th term is 14. Sums: 1 + ... + 13 = 91 and 1 + ... + 14 = 105."
+  }
+ ],
+ "notes": [
+  "All six data-sufficiency questions and the spare use the four options of 2026-csat-001 word for word, under a one-line lead-in taken from the 2025 paper; option (d) is read as 'not even with both statements together', and every explanation says so.",
+  "cs27-reasoning-09: the rule is read off a single example, as UPSC does (ZERO/ADSN). 'Shift = position in the word' is the only reading that can code a new word; a checker who wants a stated rule could add one, the key does not change.",
+  "cs27-reasoning-21 and cs27-reasoning-22: no program; the keys rest on standard textbook definitions (kinds of non-verbal communication; conflict-handling styles). Both are definition matches of the kind of 2026-csat-075, with no row that fits two entries.",
+  "cs27-reasoning-11: left and right are those of persons facing North; reading them the other way reverses the row and gives the same two persons at the ends.",
+  "cs27-reasoning-23: the district, its blocks and the figures are invented for the question; nothing rests on real data.",
+  "cs27-reasoning-14: the given weekday is real (15 August 2027 is a Sunday; 26 January 2028 is a Wednesday).",
+  "Key length: in the data-sufficiency questions the options are UPSC's fixed wording, where (a) and (c) have 22 words each; no key is the longest option by word count in any question of this file."
+ ]
+}

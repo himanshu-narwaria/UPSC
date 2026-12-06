@@ -1,0 +1,496 @@
+[
+ {
+  "id": "op-2024-gs-011-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "PIB 19 Nov 2022 re-read: 'first greenfield airport'; 'fourth operational airport for Arunachal Pradesh'."
+ },
+ {
+  "id": "op-2024-gs-011-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-011-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-040-a-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "RBI primer re-read: IIBs protect both coupon and principal; STRIPS not issued through auctions; FRB coupon re-set at pre-announced intervals. Hard but fair."
+ },
+ {
+  "id": "op-2024-gs-040-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-040-c-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-040-c-2",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in states that the tri-party repo (the collateralised successor of CBLO) is a money-market instrument; a student who links CBLO to tri-party repo can pick (c) Money market."
+ },
+ {
+  "id": "op-2024-gs-040-d-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-042-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: borderline but kept. The item is NBFC access to the LAF window; the stem is about the LAF itself (corridor and SDF, 'participants in the LAF'), so the item's subject appears. Corridor (MSF ceiling, SDF floor) not re-fetched but settled since April 2022."
+ },
+ {
+  "id": "op-2024-gs-042-1-2",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: borderline but kept. Statement 2 tests that standalone PDs are NBFCs, which is the item's own reason for NBFC access to the LAF. PD Master Direction (id 10476, updated 22 Nov 2018) re-read: 1995 and the NBFC/45-IA condition confirmed; no repeal note."
+ },
+ {
+  "id": "op-2024-gs-042-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key and stem are right, but the explanation is stale: in 2026 the RBI reworked the VRR (Feb 2026 circular; reports of fresh VRR investment being stopped by Directions of 4 Dec 2026) and the 2025 Master Direction defines FAR investors as FPIs, NRIs and OCIs. Explanation lines 3 and 4 rewritten to say what holds regardless (FAR was added alongside the existing routes in 2020; eligible investors listed), and the basis updated to the current Master Direction.",
+  "leak": "none",
+  "why": "",
+  "fixed": {
+   "explanation": "The Fully Accessible Route is a separate channel through which non-residents can invest in specified dated securities of the Government of India.\n\n- **1 is correct.** It was announced in the Union Budget 2020-21 and took effect on 1 April 2020.\n- **2 is correct.** There is no quantitative limit on investment in the 'specified securities' notified for it.\n- **3 is not correct.** It was opened in 2020 as an additional, separate channel alongside the routes that already existed, the General Route (then under the Medium Term Framework) and the Voluntary Retention Route; it did not replace either.\n- **4 is not correct.** Eligible investors include Foreign Portfolio Investors, Non-Resident Indians and Overseas Citizens of India, not just foreign central banks and sovereign wealth funds.\n\nTwo statements are correct, hence (b).\n\n*Made from statement 2 of UPSC 2024 GS Q42.*",
+   "facts": [
+    {
+     "claim": "The FAR directions came into effect from 1 April 2020, following the Union Budget 2020-21 announcement.",
+     "basis": "RBI, A.P. (DIR Series) Circular No. 25, 'Fully Accessible Route' for Investment by Non-residents in Government Securities, 30 March 2020, https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11849&Mode=0"
+    },
+    {
+     "claim": "Under the FAR there is no quantitative limit on investment by eligible investors in the specified Government of India dated securities.",
+     "basis": "RBI, A.P. (DIR Series) Circular No. 25, 'Fully Accessible Route' for Investment by Non-residents in Government Securities, 30 March 2020, https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11849&Mode=0"
+    },
+    {
+     "claim": "When introduced, the FAR operated along with the two existing routes for non-resident investment in G-secs, the Medium Term Framework and the Voluntary Retention Route.",
+     "basis": "RBI, A.P. (DIR Series) Circular No. 25, 30 March 2020, https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11849&Mode=0"
+    },
+    {
+     "claim": "Eligible investors under the FAR are Foreign Portfolio Investors, Non-Resident Indians and Overseas Citizens of India, and any other person resident outside India notified by the RBI; FPI investment in specified securities is not subject to any investment limit.",
+     "basis": "RBI Master Direction (Non-resident Investment in Debt Instruments) Directions, 2025, updated as on 5 June 2026, paras 6.1 and 6.3, https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12765"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ },
+ {
+  "id": "op-2024-gs-042-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: kept; statement 2 is about stock exchanges' role in the debt (G-sec) market. RBI primer re-read: non-competitive bidders quote no price; specified stock exchanges act as aggregators/facilitators."
+ },
+ {
+  "id": "op-2024-gs-043-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "RBI primer re-read: call money only banks and PDs; insurance companies listed for TREPS, corporate bond repo and E-Kuber membership. Current stem equals the blind stem."
+ },
+ {
+  "id": "op-2024-gs-043-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "PFRDA All Citizen page re-read (Dec 2026): 'any one of the Pension Funds'; Tier II only with active Tier I; active choice among E, C, G. MSF (from 1 Oct 2025) does not make any statement false."
+ },
+ {
+  "id": "op-2024-gs-043-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "RBI Retail Direct FAQ re-read (Dec 2026): only one RDG account (Q5); singly or jointly (Q6); no fee (Q42); primary (non-competitive) and secondary market (Q7)."
+ },
+ {
+  "id": "op-2024-gs-044-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-044-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-044-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: kept; a USD/INR buy/sell swap is a swap of currencies, which the item names. (Answer (a) adds to the statement-reason (a) count the spec warns about; not a correctness issue.)"
+ },
+ {
+  "id": "op-2024-gs-045-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: kept (storage of agricultural produce is named in the lead-in). wdra.gov.in re-read Dec 2026: statutory authority under the Department of Food and Public Distribution, constituted 26.10.2010."
+ },
+ {
+  "id": "op-2024-gs-045-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-045-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-045-3-2",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: kept; the stem names mineral exploration and the answer (finding coal) is exploration."
+ },
+ {
+  "id": "op-2024-gs-045-4-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-047-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem says a plough loses value every year through wear and tear, i.e. it is a durable good used over years, which settles pair 1 (plough - working capital) as wrong."
+ },
+ {
+  "id": "op-2024-gs-047-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-047-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in says the weaver buys yarn and weaves it into cloth (yarn is used up as a raw material), which settles pair 3 (yarn - fixed capital) as wrong."
+ },
+ {
+  "id": "op-2024-gs-047-4-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: kept; petrol (motor spirit) is the first listed product. Article 279A(5) text known; Finance/Constitution text stable."
+ },
+ {
+  "id": "op-2024-gs-049-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "RBI WOS Guidelines 2025 (updated 1 April 2026) re-read: single mode of presence; Rs 500 crore; PSL as for domestic banks (para 11(1)); optional dilution to 74% or less and listing (para 15)."
+ },
+ {
+  "id": "op-2024-gs-049-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Blind answer (b) was mine in doubt; the RBI WOS Guidelines 2025 (updated 1 April 2026, para 7) re-read: not less than two-thirds non-executive, not less than one-third independent, not less than 50% Indian nationals/NRIs/PIOs 'subject to the condition that one-third of the directors are Indian nationals resident in India'. Key (c) is right."
+ },
+ {
+  "id": "op-2024-gs-050-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-050-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-051-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "US debt limit is in standard current-affairs preparation (recurrent news); Treasury definition is stable."
+ },
+ {
+  "id": "op-2024-gs-051-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: kept; the stem is about US Government borrowing (the item's subject). T-bill/bond terms stable."
+ },
+ {
+  "id": "op-2024-gs-052-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-052-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-053-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Finance Act, 2022 amendment (s.2(aiv) 'physical or digital form', new s.22A) confirmed via the Finance Bill/Act text in search results; pilot dates from RBI releases."
+ },
+ {
+  "id": "op-2024-gs-053-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in says the digital rupee is issued by the RBI, settling part of the source's statement 1 and ruling out option (c).",
+  "notes": "RBI CBDC FAQ (updated 1 Oct 2026) re-read: guaranteed by Central Government under s.26; e-W for financial institutions; no charges. Same 'None' shape as op-2026-gs-090-d-2 but different statements: not a recreation."
+ },
+ {
+  "id": "op-2024-gs-053-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem states the RBI designed the retail e-rupee to earn no interest: it settles that the RBI issues it (statement 1) and points to statement 3 (inflation-insured) being false; (a) and (d) remain.",
+  "notes": "RBI CBDC FAQ: no interest on wallet balances. Stem presupposes what statement 1 of op-2026-gs-090-d-2 asks, but it tests the reason (disintermediation), so it is not a recreation."
+ },
+ {
+  "id": "op-2024-gs-053-4-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Statement 1 as written ('an e₹ wallet is opened by linking it to the savings bank account') is only mostly true: the RBI FAQ (1 Oct 2026, Q11) says a savings account is not mandatory for eligible DBT beneficiaries, who onboard by mobile/Aadhaar. Stem statement 1 qualified with 'for most users' and the explanation and basis amended; key (a) unchanged.",
+  "leak": "partial",
+  "why": "The lead-in says the retail digital rupee is piloted by the RBI, settling part of the source's statement 1 and ruling out option (c).",
+  "fixed": {
+   "stem": "With reference to the retail digital rupee (e₹) being piloted by the Reserve Bank of India, consider the following statements:\n\n1. At present, for most users, an e₹ wallet is opened by linking it to the user's savings bank account.\n\n2. e₹ wallets are provided to users directly by the Reserve Bank of India.\n\n3. The retail digital rupee can be used only to pay merchants, and not to send money to another person.\n\nWhich of the statements given above is/are correct?",
+   "explanation": "The retail digital rupee reaches the public in two tiers: the RBI creates it, and banks and non-banks pass it on to users.\n\n- **1 is correct.** For most users, opening an e₹ wallet is at present linked to their savings bank account, and money moves from that account into the wallet and back. (Eligible beneficiaries of Direct Benefit Transfer schemes can instead be onboarded with their mobile and/or Aadhaar number.)\n- **2 is not correct.** The RBI issues e₹ to banks and non-banks; it is they who open e₹ wallets for their customers.\n- **3 is not correct.** e₹ can be used for both person-to-person and person-to-merchant payments.\n\nHence (a).\n\n*Made from statement 4 of UPSC 2024 GS Q53.*",
+   "facts": [
+    {
+     "claim": "Currently, opening of e₹ wallets is linked to the user's savings bank account; a savings account is not mandatory for eligible DBT beneficiaries, who can be onboarded through mobile and/or Aadhaar authentication; e₹ can be loaded, redeemed or transferred between the bank account and the wallet.",
+     "basis": "RBI, FAQs on Central Bank Digital Currency (updated as on 1 October 2026), https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=169 (questions 9 and 11)"
+    },
+    {
+     "claim": "RBI creates e₹ and issues it to banks and non-banks electronically; banks and non-banks are responsible for onboarding and opening e₹ wallets for their customers.",
+     "basis": "RBI, FAQs on Central Bank Digital Currency (updated as on 1 October 2026), https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=169 (question 6)"
+    },
+    {
+     "claim": "e₹ can be held and transacted through e₹ wallets offered by banks and non-banks for Person-to-Person (P2P) and Person-to-Merchant (P2M) payments.",
+     "basis": "RBI, FAQs on Central Bank Digital Currency (updated as on 1 October 2026), https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=169 (question 2); RBI press release, Operationalisation of Central Bank Digital Currency – Retail (e₹-R) Pilot, 29 November 2022, https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54773"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2024-gs-059-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "igc.int About page re-read: Tallis House, London; oversees Grains Trade Convention, 1995; grains, rice and oilseeds monitored daily."
+ },
+ {
+  "id": "op-2024-gs-059-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-092-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "PIB 26 June 2023 re-read: additional 20% duty removed with settlement of six WTO disputes; MIP Rs 50/kg on 8 May 2023 for all countries except Bhutan."
+ },
+ {
+  "id": "op-2024-gs-092-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in presupposes that GM organisms and food are regulated in India, which points to the source's Statement II being correct and rules out (c)."
+ },
+ {
+  "id": "op-2024-gs-100-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-100-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-100-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "notes": "Stay on the item: borderline but kept. The item is the PM-SYM pension (Rs 3,000 at 60); Statement II tests who pays out that pension. PIB 4 March 2025 re-read: 'voluntary and contributory'; 'LIC is the Pension Fund Manager and responsible for Pension pay out'; maandhan.in still lists PM-SYM (Dec 2026)."
+ },
+ {
+  "id": "op-2024-gs-100-4-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2024-gs-100-4-2",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ }
+]

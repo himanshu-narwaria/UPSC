@@ -1,0 +1,16 @@
+# 2024 sci-tech: writer's doubts
+
+- op-2024-gs-027-2-1: the National Bioenergy Programme ran from 2021-22 to 2025-26 (ended 31 March 2026). I did not check for an extension. The stem dates it to its November 2022 notification, and the statements rest on the PIB release of 7 Nov 2022.
+- op-2024-gs-027-4-1: the DOE page says "system components" convert the modules' DC to AC. The word "inverter" in the explanation is standard usage, not quoted from the source.
+- op-2024-gs-031-3-1: the false statement 1 ("the type of plutonium used for nuclear weapons") rests on NASA's own wording. A reader may confuse it with the source question's true statement 3 (Pu-238 as a by-product of weapons development), which is a different claim. The explanation does not discuss that history, because I had no official source for it.
+- op-2024-gs-033-b-1: the figures in the explanation (265 times CO2 per pound, about 121 years in the air) are US EPA values on AR5 GWPs; AR6 gives a higher GWP. The statement says only "far more", so the key does not depend on the number.
+- op-2024-gs-034-2-1: the S/C/X-band list comes from the PIB annexure of 12 Dec 2024 (39 DWRs). The network has grown since then; the statement says only that all three bands exist.
+- op-2024-gs-034-3-1: rests on US sources (NWS Wilmington "roost rings" page, a NOAA repository abstract), not Indian ones. The physics is general.
+- op-2024-gs-035-2-1: "Soviet-designed" in the explanation is general knowledge. The PIB source says only that the MiG-29 procurement and upgrade come from Russia. The Indian Navy MiG-29K page (indiannavy.nic.in) refused connections.
+- op-2024-gs-035-3-1: "designed by ADA and produced by HAL" rests on PIB 1896759, which says this of the LCA (Navy) prototype, and PIB 1688289 (procurement from HAL). I could not open the ADA site (ada.gov.in) to confirm it for the Tejas generally.
+- op-2024-gs-036-1-1: the Pusa Hydrogel facts come from an ICAR compendium PDF ("Technologies Ready for Commercialization", filed Feb 2023, p. 86), which carries no publication date. The IARI pages and the Lok Sabha reply could not be opened.
+- op-2024-gs-036-2-1: rests on US EPA's MVAC listing. "Most new light-duty vehicles use HFO-1234yf" is a US fact, and the explanation says so. EPA's newer GWP table gives HFO-1234yf a GWP of 1 instead of 4; the statement only claims "much higher" for HFC-134a, so the key is unaffected.
+- op-2024-gs-037-d-1: DOE says some phosphoric acid fuel cells have powered city buses. The key relies on the stem's "about 80°C" and "particularly suitable", which DOE says of PEM only.
+- op-2024-gs-038-c-1: the 79% round-trip efficiency is the 2019 US average (EIA). "A net user of electricity" is my inference from round-trip efficiency below 100%, not a quoted sentence.
+- op-2024-gs-046-2-1: statements rest on the 2018 text of the National Policy on Biofuels. The stem says "as originally notified"; I did not check whether the 2022 amendment changed the definitions.
+- op-2024-gs-046-2-1: "Ethanol from corn grain is a first-generation fuel" is my inference from the policy, which counts grain ethanol under "1G technologies" (para 5.3) and limits "advanced" to lignocellulosic and non-food feedstocks.

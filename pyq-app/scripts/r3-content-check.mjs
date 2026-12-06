@@ -51,7 +51,7 @@ console.log('• corrected questions')
 const all = [2026, 2025].flatMap((y) => readJson(`data/option-questions/${y}-gs.json`).questions)
 const byId = new Map(all.map((q) => [q.id, q]))
 const text = (q) => [q.stem, ...Object.values(q.options), q.explanation].join('\n')
-expect(all.length === 570, `570 questions in data (${all.length})`)
+expect(all.length === 570, `570 questions of 2025 and 2026 in data (${all.length})`)
 
 const gonePhrases = [
   'the maximum subsidy a household can get is ₹78,000',
@@ -93,11 +93,13 @@ const mism = all.filter((q) => q.format.endsWith('how-many') && Object.keys(repl
   return !m || WORDS[m[1].toLowerCase()] !== want
 })
 expect(mism.length === 0, 'in each rewritten how-many question the explanation\'s "So ..." line matches the key' + (mism.length ? ': ' + mism.map((q) => q.id).join(', ') : ''))
+// the registry and the built bank hold every year (2024 was added after this round)
+const everything = new Map([2026, 2025, 2024].flatMap((y) => readJson(`data/option-questions/${y}-gs.json`).questions).map((q) => [q.id, q]))
 const registry = readJson('data/option-questions/registry.json')
 const regIds = Object.values(registry.items).flatMap((e) => e.questions)
-expect(regIds.every((i) => byId.has(i)), 'the registry names only questions that exist')
+expect(regIds.every((i) => everything.has(i)), 'the registry names only questions that exist')
 const built = readJson('public/data/options-bank.json').questions
-expect(built.length === all.length && built.every((q) => JSON.stringify(q) === JSON.stringify(byId.get(q.id))), 'public/data/options-bank.json is built from this data')
+expect(built.length === everything.size && built.every((q) => JSON.stringify(q) === JSON.stringify(everything.get(q.id))), 'public/data/options-bank.json is built from this data')
 const dated = all.filter((q) => q.asOf).length
 expect(dated >= 277, `at least 277 questions carry an "as of" date (${dated}; 226 before the scan)`)
 const scan = readJson('pipeline/work/option-questions/asof/2026-12.json')
@@ -111,8 +113,8 @@ const copy = (rel) => fs.cpSync(rel, path.join(tmp, rel), { recursive: true })
 for (const rel of ['data/option-questions', 'data/taxonomy.json', 'public/data/bank.json', 'pipeline/work/option-questions']) copy(rel)
 for (const f of fs.readdirSync('pipeline').filter((f) => f.endsWith('.py'))) copy('pipeline/' + f)
 const build = py(tmp, ['pipeline/build_options.py', '--strict'])
-expect(build.code === 0 && /570 option questions/.test(build.out), 'build_options.py --strict passes on the data' + (build.code ? '\n' + build.out.slice(-600) : ''))
-expect(/how-many, 4 rows, all: 47 questions; Only one 11, Only two 12, Only three 13, All four 11/.test(build.out), 'four-row how-many answers are spread 11 / 12 / 13 / 11')
+expect(build.code === 0 && /844 option questions/.test(build.out), 'build_options.py --strict passes on the data' + (build.code ? '\n' + build.out.slice(-600) : ''))
+expect(/how-many, 4 rows, all: 71 questions; Only one 17, Only two 18, Only three 20, All four 16/.test(build.out), 'four-row how-many answers are spread 17 / 18 / 20 / 16 (2024-2026)')
 // skew a copy: make "Only three" the stated answer of every four-row how-many question of 2026
 const skewPath = path.join(tmp, 'data/option-questions/2026-gs.json')
 const good2026 = fs.readFileSync(skewPath, 'utf8')

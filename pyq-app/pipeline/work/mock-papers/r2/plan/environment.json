@@ -1,0 +1,1442 @@
+{
+ "group": "environment",
+ "subjects": [
+  "environment"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "round": "r2",
+ "mocks": {
+  "mock-2027-2": {
+   "label": "Second mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 16,
+   "spares": 2,
+   "formats": {
+    "pairs-how-many": 1,
+    "statement-reason": 2,
+    "statements-how-many": 2,
+    "direct": 5,
+    "statements-code": 6
+   },
+   "slots": [
+    {
+     "slot": "mk27b-environment-01",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "protected-areas",
+     "concept": {
+      "id": "environment--protected-areas-and-where-species-live--locate-the-protected-area-state-zone-and-features",
+      "name": "Locate the protected area: state, zone and features",
+      "theme": "Protected areas and where species live",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2019,
+       2020,
+       2026
+      ],
+      "core": "Pakhui (Pakke) is in Arunachal Pradesh; the Valley of Flowers lies wholly in the temperate alpine zone; Desert National Park spans Jaisalmer and Barmer, has villages inside and shelters the Great Indian Bustard; Madhav National Park is in Madhya Pradesh only, became a tiger reserve in 2025 and contains the Sakhya Sagar Ramsar site.",
+      "twist": "2018 asked the state directly; 2019 asked which park is completely alpine; 2020 and 2026 switched to statement sets about one park (districts, habitation, species, states shared).",
+      "pyqs": [
+       {
+        "id": "2018-gs-094",
+        "year": 2018,
+        "format": "direct",
+        "stem": "In which one of the following States is Pakhui Wildlife Sanctuary located?",
+        "options": {
+         "a": "Arunachal Pradesh",
+         "b": "Manipur",
+         "c": "Meghalaya",
+         "d": "Nagaland"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2019-gs-018",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Which one of the following National Parks lies *completely* in the temperate alpine zone?",
+        "options": {
+         "a": "Manas National Park",
+         "b": "Namdapha National Park",
+         "c": "Neora Valley National Park",
+         "d": "Valley of Flowers National Park"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2020-gs-095",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to India’s Desert National Park, which of the following statements are correct?\n\n1. It is spread over two districts.\n2. There is no human habitation inside the Park.\n3. It is one of the natural habitats of Great Indian Bustard.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-032",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "With reference to Madhav National Park, which of the following statements is/are correct?\n\n1. It was declared a Tiger Reserve in India in 2025.\n2. Sakhya Sagar, which is designated as a Ramsar Site, is situated within this National Park.\n3. Its area is shared between Madhya Pradesh and Rajasthan.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to Keibul Lamjao National Park in Manipur, consider the following statements:\n\n1. It is the only natural home of the hard-ground barasingha.\n\n2. Much of the park consists of floating mats of vegetation, soil and organic matter called *phumdis*.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b",
+        "newFact": "Keibul Lamjao: floating phumdis on Loktak Lake and the sangai, not the barasingha."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-02",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "species",
+     "concept": {
+      "id": "environment--protected-areas-and-where-species-live--native-endemic-or-introduced-natural-range-of-species",
+      "name": "Native, endemic or introduced? Natural range of species",
+      "theme": "Protected areas and where species live",
+      "strength": "same-fact",
+      "askedIn": [
+       2016,
+       2019,
+       2023,
+       2024,
+       2026
+      ],
+      "core": "Red sanders is endemic to a small part of South India (dry forests, not rain forests); the Asiatic lion lives wild only in India; marsupials are not native to India; cashew and papaya came from the Americas; lemurs such as the indri live only in Madagascar; the foxtail orchid is not limited to the north-east.",
+      "twist": "Red sanders came back as the same fact (2016 statement, 2024 'how many are native'); 2019 asked which animals are found only in India; 2023 used a Statement I/II on marsupials; 2024 paired countries with animals (none correct); 2026 tested endemism of a state-flower orchid.",
+      "pyqs": [
+       {
+        "id": "2016-gs-053",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "With reference to ‘Red Sanders’, sometimes seen in the news, consider the following statements:\n\n1. It is a tree species found in a part of South India.\n2. It is one of the most important trees in the tropical rain forest areas of South India.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2019-gs-022",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Asiatic lion is naturally found in India only.\n2. Double-humped camel is naturally found in India only.\n3. One-horned rhinoceros is naturally found in India only.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2023-gs-012",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nMarsupials are not naturally found in India.\n\n**Statement-II:**  \nMarsupials can thrive only in montane grasslands with no predators.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-023",
+        "year": 2024,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Country | Animal found in its natural habitat |\n| --- | --- | --- |\n| 1. | Brazil | Indri |\n| 2. | Indonesia | Elk |\n| 3. | Madagascar | Bonobo |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-030",
+        "year": 2024,
+        "format": "statements-how-many",
+        "stem": "Consider the following:\n\n1. Cashew\n2. Papaya\n3. Red sanders\n\nHow many of the above trees are actually native to India?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-036",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements about *Rhynchostylis retusa* (Foxtail orchid):\n\n1. It is an epiphytic orchid.\n2. The species is endemic to North-east India.\n3. It is the State flower of Arunachal Pradesh and Assam.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 3",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following plants:\n\n1. Black pepper\n\n2. Chilli\n\n3. Jackfruit\n\n4. Sapota (chikoo)\n\nHow many of the above are native to India?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b",
+        "newFact": "Black pepper and jackfruit are native to the Western Ghats; chilli and sapota came from tropical America."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-03",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "species",
+     "concept": {
+      "id": "environment--protected-areas-and-where-species-live--where-to-find-a-species-in-its-natural-habitat",
+      "name": "Where to find a species in its natural habitat",
+      "theme": "Protected areas and where species live",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2019,
+       2020,
+       2026
+      ],
+      "core": "Match species to habitat: Great Hornbill in the Western Ghats, gharial in the Chambal, hard-ground barasingha in Kanha, musk deer in high Himalayan parks like Askot and Gangotri, blue-finned mahseer in the Cauvery, rusty-spotted cat in the Eastern Ghats, western hoolock gibbon in north-east sanctuaries; Kuno was the proposed second home for Gir lions.",
+      "twist": "The same idea is asked as a single 'best place to see' (2016, 2017), a site for translocation (2017), a pair-matching table (2019, Irrawaddy dolphin in the Chambal was false), a park known for a subspecies (2020), a multi-select of sanctuaries (2020) and statements about one species (2026).",
+      "pyqs": [
+       {
+        "id": "2016-gs-022",
+        "year": 2016,
+        "format": "direct",
+        "stem": "In which of the following regions of India are you most likely to come across the ‘Great Indian Hornbill’ in its natural habitat?",
+        "options": {
+         "a": "Sand deserts of northwest India",
+         "b": "Higher Himalayas of Jammu and Kashmir",
+         "c": "Salt marshes of western Gujarat",
+         "d": "Western Ghats"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-067",
+        "year": 2017,
+        "format": "direct",
+        "stem": "If you want to see gharials in their natural habitat, which one of the following is the best place to visit?",
+        "options": {
+         "a": "Bhitarkanika Mangroves",
+         "b": "Chambal River",
+         "c": "Pulicat Lake",
+         "d": "Deepor Beel"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-095",
+        "year": 2017,
+        "format": "direct",
+        "stem": "Recently there was a proposal to translocate some of the lions from their natural habitat in Gujarat to which one of the following sites?",
+        "options": {
+         "a": "Corbett National Park",
+         "b": "Kuno Palpur Wildlife Sanctuary",
+         "c": "Mudumalai Wildlife Sanctuary",
+         "d": "Sariska National Park"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2019-gs-029",
+        "year": 2019,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Wildlife | Naturally found in |\n|---|---|---|\n| 1. | Blue-finned Mahseer | Cauvery River |\n| 2. | Irrawaddy Dolphin | Chambal River |\n| 3. | Rusty-spotted Cat | Eastern Ghats |\n\nWhich of the pairs given above are correctly matched?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2020-gs-075",
+        "year": 2020,
+        "format": "direct",
+        "stem": "Which one of the following protected areas is well-known for the conservation of a sub-species of the Indian swamp deer (Barasingha) that thrives well on hard ground and is exclusively graminivorous?",
+        "options": {
+         "a": "Kanha National Park",
+         "b": "Manas National Park",
+         "c": "Mudumalai Wildlife Sanctuary",
+         "d": "Tal Chhapar Wildlife Sanctuary"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-077",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "Which of the following are the most likely places to find the musk deer in its natural habitat?\n\n1. Askot Wildlife Sanctuary\n2. Gangotri National Park\n3. Kishanpur Wildlife Sanctuary\n4. Manas National Park\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "3 and 4 only",
+         "d": "1 and 4 only"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-022",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "With respect to the Western Hoolock Gibbons, which of the following statements is/are correct?\n\n1. A Sanctuary in North-east India is home to this ape species listed as Endangered in the International Union for Conservation of Nature (IUCN) Red List.\n2. They have specialized brachiation and can easily swing between trees.\n3. They possess a strong and heavy build like gorillas, yet are remarkably agile tree climbers.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Species) |  | List II (Protected area known for it) |\n|---|---|---|---|\n| A. | Hangul | 1. | Manas National Park |\n| B. | Nilgiri tahr | 2. | Wild Ass Sanctuary, Little Rann of Kutch |\n| C. | Pygmy hog | 3. | Dachigam National Park |\n| D. | Indian wild ass (khur) | 4. | Eravikulam National Park |\n\nCode:",
+        "options": {
+         "a": "A-3, B-1, C-4, D-2",
+         "b": "A-4, B-3, C-1, D-2",
+         "c": "A-3, B-4, C-2, D-1",
+         "d": "A-3, B-4, C-1, D-2"
+        },
+        "answer": "d",
+        "newFact": "Hangul-Dachigam, Nilgiri tahr-Eravikulam, pygmy hog-Manas, wild ass-Little Rann of Kutch."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-04",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "climate-change",
+     "concept": {
+      "id": "environment--sustainable-agriculture-and-water-use--climate-smart-agriculture-initiatives",
+      "name": "Climate-smart agriculture initiatives",
+      "theme": "Sustainable agriculture and water use",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2021,
+       2024,
+       2026
+      ],
+      "core": "GACSA (2014, New York) is a voluntary alliance; Climate-Smart Villages in India are run by CCAFS under CGIAR, with ICRISAT as a CGIAR centre; '100 Million Farmers' is a World Economic Forum platform for net-zero, nature-positive food systems; Rainfed Area Development promotes integrated farming.",
+      "twist": "2018 asked GACSA's origin and binding nature; 2021 tested the CCAFS-CGIAR-ICRISAT chain; 2024 asked what '100 Million Farmers' is; 2026 asked RAD's objectives.",
+      "pyqs": [
+       {
+        "id": "2018-gs-035",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to the ‘Global Alliance for Climate-Smart Agriculture (GACSA)’, which of the following statements is/are correct?\n\n1. GACSA is an outcome of the Climate Summit held in Paris in 2015.\n2. Membership of GACSA does not create any binding obligations.\n3. India was instrumental in the creation of GACSA.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-059",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "In the context of India’s preparation for Climate-Smart Agriculture, consider the following statements:\n\n1. The ‘Climate-Smart Village’ approach in India is a part of a project led by the Climate Change, Agriculture and Food Security (CCAFS), an international research programme.\n2. The project of CCAFS is carried out under Consultative Group on International Agricultural Research (CGIAR) headquartered in France.\n3. The International Crops Research Institute for the Semi-Arid Tropics (ICRISAT) in India is one of the CGIAR’s research centres.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-026",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which one of the following is the correct description of “100 Million Farmers”?",
+        "options": {
+         "a": "It is a platform for accelerating the transition towards food and water systems that are net-zero (carbon), nature-positive and that aims to increase farmer resilience.",
+         "b": "It is an international alliance and a network of individuals and farming organisations interested in supporting and strengthening the development of the organic animal husbandry.",
+         "c": "It is a digital platform fully integrated with service providers and built on blockchain that lets buyers, sellers and third parties trade fertilizers quickly and securely.",
+         "d": "It is a platform with the mission of encouraging the farmers to form Farmer Product Organisations or Agribusiness Consortiums, thus facilitating the access to global open markets to sell their products."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-028",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which among the following is/are the objective(s) of the Rainfed Area Development (RAD) initiative under the National Mission for Sustainable Agriculture (NMSA)?\n\n1. Encouraging monoculture in rainfed areas\n2. Increasing rice cultivation in irrigated regions\n3. Enhancing productivity and minimising climatic risks through Integrated Farming Systems (IFS)\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "The 'National Innovations in Climate Resilient Agriculture' (NICRA), under which climate-resilient practices are demonstrated in farmers' fields in climatically vulnerable districts, is a network project of",
+        "options": {
+         "a": "the Indian Council of Agricultural Research",
+         "b": "the National Bank for Agriculture and Rural Development",
+         "c": "the India Meteorological Department",
+         "d": "the CGIAR programme on Climate Change, Agriculture and Food Security"
+        },
+        "answer": "a",
+        "newFact": "NICRA is ICAR's network project (2011), led by CRIDA and implemented in the field through KVKs."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-05",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "climate-change",
+     "concept": {
+      "id": "environment--climate-agreements-carbon-markets-and-mitigation--carbon-markets-and-kyoto-era-mechanisms-cdm-cers-credits",
+      "name": "Carbon markets and Kyoto-era mechanisms (CDM, CERs, credits)",
+      "theme": "Climate agreements, carbon markets and mitigation",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2023,
+       2025
+      ],
+      "core": "Carbon markets put a price on emissions through cap-and-trade or tradable credits; the Clean Development Mechanism and Certified Emission Reductions come from the Kyoto Protocol, and Article 6 of the Paris Agreement carries market cooperation forward.",
+      "twist": "2016 matched terms to their treaty (CDM to Kyoto was the only right pair); 2023 used a Statement I/II item on whether carbon markets move resources from private sector to the State; 2025 asked whether Article 6 sets out carbon-market principles.",
+      "pyqs": [
+       {
+        "id": "2016-gs-030",
+        "year": 2016,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Terms sometimes seen in the news | Their origin |\n|---|---|---|\n| 1. | Annex–I Countries | Cartagena Protocol |\n| 2. | Certified Emissions Reductions | Nagoya Protocol |\n| 3. | Clean Development Mechanism | Kyoto Protocol |\n\nWhich of the pairs given above is/are correctly matched?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-023",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nCarbon markets are likely to be one of the most widespread tools in the fight against climate change.\n\n**Statement-II:**  \nCarbon markets transfer resources from the private sector to the State.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-034",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nArticle 6 of the Paris Agreement on climate change is frequently discussed in global discussions on sustainable development and climate change.\n\n**Statement II:**  \nArticle 6 of the Paris Agreement on climate change sets out the principles of carbon markets.\n\n**Statement III:**  \nArticle 6 of the Paris Agreement on climate change intends to promote inter-country non-market strategies to reach their climate targets.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+         "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+         "c": "Only one of the Statements II and III is correct and that explains Statement I",
+         "d": "Neither Statement II nor Statement III is correct"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to India's Carbon Credit Trading Scheme, 2023, consider the following statements:\n\n1. It was notified under the Environment (Protection) Act, 1986.\n\n2. The Bureau of Energy Efficiency is the administrator of the Indian carbon market under the Scheme.\n\n3. Trading in carbon credit certificates under the Scheme is regulated by the Securities and Exchange Board of India.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b",
+        "newFact": "CCTS 2023: Energy Conservation Act basis, BEE administrator, CERC regulator, Grid-India registry."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-06",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "climate-change",
+     "concept": {
+      "id": "environment--global-environmental-initiatives-who-runs-what--european-union-climate-and-nature-laws",
+      "name": "European Union climate and nature laws",
+      "theme": "Global environmental initiatives: who runs what",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2024,
+       2025
+      ],
+      "core": "The EU runs the Global Climate Change Alliance (2007), passed the Net-Zero Industry Act to build clean-tech manufacturing, aims for climate neutrality by 2050, and enacted the Nature Restoration Law (2024) to restore damaged ecosystems.",
+      "twist": "2017 asked whether GCCA is an EU initiative; 2024 tested the EU's neutrality year (2040 was the wrong claim) in a Statement I/II item; 2025 asked directly which body enacted the Nature Restoration Law.",
+      "pyqs": [
+       {
+        "id": "2017-gs-052",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to ‘Global Climate Change Alliance’, which of the following statements is/are correct?\n\n1. It is an initiative of the European Union.\n2. It provides technical and financial support to targeted developing countries to integrate climate change into their development policies and budgets.\n3. It is coordinated by World Resources Institute (WRI) and World Business Council for Sustainable Development (WBCSD).\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-096",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThe European Parliament approved The Net-Zero Industry Act recently.\n\n**Statement-II:**  \nThe European Union intends to achieve carbon neutrality by 2040 and therefore aims to develop all of its own clean technology by that time.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-090",
+        "year": 2025,
+        "format": "direct",
+        "stem": "Which organization has enacted the Nature Restoration Law (NRL) to tackle climate change and biodiversity loss?",
+        "options": {
+         "a": "The European Union",
+         "b": "The World Bank",
+         "c": "The Organization for Economic Cooperation and Development",
+         "d": "The Food and Agriculture Organization"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to European Union laws that affect India's exports, consider the following statements:\n\n1. Cotton is one of the commodities covered by the EU Deforestation Regulation (EUDR).\n\n2. The EUDR covers commodities including cattle, cocoa, coffee and rubber, and certain products made from them.\n\n3. The Carbon Border Adjustment Mechanism (CBAM) applies to imports of goods from sectors such as cement, aluminium and fertilisers.\n\n4. Under the EUDR, operators must show through due diligence that the covered commodities were not produced on land deforested after a cut-off date.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "1, 3 and 4 only",
+         "c": "2, 3 and 4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "c",
+        "newFact": "EUDR covers seven commodities (not cotton); CBAM covers cement, iron and steel, aluminium, fertilisers, electricity and hydrogen."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-07",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "pollution-waste",
+     "concept": {
+      "id": "environment--pollution-sources-pollutants-and-treatment--clean-up-technologies-bioremediation-waste-to-energy-activat",
+      "name": "Clean-up technologies: bioremediation, waste-to-energy, activated carbon",
+      "theme": "Pollution sources, pollutants and treatment",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2019,
+       2025
+      ],
+      "core": "Bioremediation speeds up natural biodegradation (and can use engineered microbes) but cannot fully remove every heavy metal; pyrolysis and plasma gasification turn waste into fuel; activated carbon removes pollutants from effluents by adsorption on its large surface area.",
+      "twist": "2017 tested limits of bioremediation; 2019 asked which field two technical terms belong to; 2025 used a three-statement explain-the-claim format on activated carbon.",
+      "pyqs": [
+       {
+        "id": "2017-gs-014",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "In the context of solving pollution problems, what is/are the advantage/advantages of bioremediation technique?\n\n1. It is a technique for cleaning up pollution by enhancing the same biodegradation process that occurs in nature.\n2. Any contaminant with heavy metals such as cadmium and lead can be readily and completely treated by bioremediation using microorganisms.\n3. Genetic engineering can be used to create microorganisms specifically designed for bioremediation.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2019-gs-026",
+        "year": 2019,
+        "format": "direct",
+        "stem": "In the context of which one of the following are the terms ‘pyrolysis and plasma gasification’ mentioned?",
+        "options": {
+         "a": "Extraction of rare earth elements",
+         "b": "Natural gas extraction technologies",
+         "c": "Hydrogen fuel-based automobiles",
+         "d": "Waste-to-energy technologies"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-050",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nActivated carbon is a good and an attractive tool to remove pollutants from effluent streams and to remediate contaminants from various industries.\n\n**Statement II:**  \nActivated carbon exhibits a large surface area and a strong potential for adsorbing heavy metals.\n\n**Statement III:**  \nActivated carbon can be easily synthesized from environmental wastes with high carbon content.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+         "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+         "c": "Only one of the Statements II and III is correct and that explains Statement I",
+         "d": "Neither Statement II nor Statement III is correct"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to phytoremediation of polluted sites, consider the following statements:\n\n1. In phytoextraction, plants take up contaminants such as heavy metals from the soil and accumulate them in their harvestable shoots.\n\n2. Rhizofiltration uses plant roots to absorb or precipitate pollutants from contaminated water.\n\n3. Phytoremediation is best suited to contaminants lying far below the reach of plant roots.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b",
+        "newFact": "Phytoextraction, rhizofiltration and the root-zone limit of phytoremediation."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-08",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "ecology-concepts",
+     "concept": {
+      "id": "environment--ecology-concepts-and-ecosystems--coral-reefs-distribution-diversity-and-restoration",
+      "name": "Coral reefs: distribution, diversity and restoration",
+      "theme": "Ecology concepts and ecosystems",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2022
+      ],
+      "core": "Most reefs are in warm tropical waters, more than a third lie in Australia, Indonesia and the Philippines, and reefs host more animal phyla than rainforests; biorock (mineral accretion) uses a low electric current on a steel frame to restore damaged reefs.",
+      "twist": "2018 asked three facts about reef distribution; 2022 asked what biorock technology is used for.",
+      "pyqs": [
+       {
+        "id": "2018-gs-087",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Most of the world’s coral reefs are in tropical waters.\n2. More than one-third of the world’s coral reefs are located in the territories of Australia, Indonesia and Philippines.\n3. Coral reefs host far more number of animal phyla than those hosted by tropical rainforests.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-049",
+        "year": 2022,
+        "format": "direct",
+        "stem": "“Biorock technology” is talked about in which one of the following situations?",
+        "options": {
+         "a": "Restoration of damaged coral reefs",
+         "b": "Development of building materials using plant residues",
+         "c": "Identification of areas for exploration/extraction of shale gas",
+         "d": "Providing salt licks for wild animals in forests/protected areas"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nReef-building corals are largely confined to shallow, clear waters.\n\n**Statement II:**  \nThe algae (zooxanthellae) living in the tissues of reef-building corals, which supply much of the corals' food, need sunlight for photosynthesis.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "a",
+        "newFact": "Zooxanthellae need light, which confines reef-building corals to shallow, clear water; bleaching is their expulsion."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-09",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "ecology-concepts",
+     "concept": {
+      "id": "environment--ecology-concepts-and-ecosystems--environmental-buzzwords-sixth-extinction-miyawaki-greenwashi",
+      "name": "Environmental buzzwords: sixth extinction, Miyawaki, greenwashing",
+      "theme": "Ecology concepts and ecosystems",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2022
+      ],
+      "core": "The sixth mass extinction is the current, human-driven loss of species; the Miyawaki method plants dense native mini forests, often in cities; greenwashing is giving a false impression that a company's products are eco-friendly.",
+      "twist": "Each is a one-line 'what does this term mean' item (2018, 2022 twice), with distractors drawn from related but wrong ideas (GM crops, meteorites, green accounting).",
+      "pyqs": [
+       {
+        "id": "2018-gs-060",
+        "year": 2018,
+        "format": "direct",
+        "stem": "The term “sixth mass extinction/sixth extinction” is often mentioned in the news in the context of the discussion of",
+        "options": {
+         "a": "Widespread monoculture practices in agriculture and large-scale commercial farming with indiscriminate use of chemicals in many parts of the world that may result in the loss of good native ecosystems.",
+         "b": "Fears of a possible collision of a meteorite with the Earth in the near future in the manner it happened 65 million years ago that caused the mass extinction of many species including those of dinosaurs.",
+         "c": "Large scale cultivation of genetically modified crops in many parts of the world and promoting their cultivation in other parts of the world which may cause the disappearance of good native crop plants and the loss of food biodiversity.",
+         "d": "Mankind’s over-exploitation/misuse of natural resources, fragmentation/loss of natural habitats, destruction of ecosystems, pollution and global climate change."
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-050",
+        "year": 2022,
+        "format": "direct",
+        "stem": "The “Miyawaki method” is well known for the:",
+        "options": {
+         "a": "Promotion of commercial farming in arid and semi-arid areas",
+         "b": "Development of gardens using genetically modified flora",
+         "c": "Creation of mini forests in urban areas",
+         "d": "Harvesting wind energy on coastal areas and on sea surfaces"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-080",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Which one of the following best describes the term “greenwashing”?",
+        "options": {
+         "a": "Conveying a false impression that a company’s products are eco-friendly and environmentally sound",
+         "b": "Non-inclusion of ecological/environmental costs in the Annual Financial Statements of a country",
+         "c": "Ignoring the disastrous ecological consequences while undertaking infrastructure development",
+         "d": "Making mandatory provisions for environmental costs in a government project/programme"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "'Earth Overshoot Day', calculated each year, marks",
+        "options": {
+         "a": "the day on which the global average temperature first crosses 1.5 °C above the pre-industrial level in that year",
+         "b": "the date by which the world's annual plastic waste exceeds its total recycling capacity",
+         "c": "the day on which the concentration of carbon dioxide in the atmosphere reaches its peak for that year",
+         "d": "the date by which humanity's demand on nature in that year exceeds what the Earth can regenerate in that year"
+        },
+        "answer": "d",
+        "newFact": "Earth Overshoot Day: the date when the year's ecological footprint exceeds the year's biocapacity, computed by the Global Footprint Network."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-10",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "india-env-laws-bodies",
+     "concept": {
+      "id": "environment--protected-areas-and-where-species-live--wetlands-ramsar-obligations-locations-and-functions",
+      "name": "Wetlands: Ramsar obligations, locations and functions",
+      "theme": "Protected areas and where species live",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2022
+      ],
+      "core": "The Ramsar Convention asks for wise use of wetlands, not protection of every wetland; India's wetland rules cover catchments as decided by the authority; wetlands work like 'kidneys' because their plants absorb heavy metals and excess nutrients; know which state each Ramsar site is in.",
+      "twist": "2019 tested legal obligations; 2022 asked both location pairs (Hokera is in J&K, Sasthamkotta in Kerala) and the 'kidneys' function in a separate item.",
+      "pyqs": [
+       {
+        "id": "2019-gs-040",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Under Ramsar Convention, it is mandatory on the part of the Government of India to protect and conserve all the wetlands in the territory of India.\n2. The Wetlands (Conservation and Management) Rules, 2010 were framed by the Government of India based on the recommendations of Ramsar Convention.\n3. The Wetlands (Conservation and Management) Rules, 2010 also encompass the drainage area or catchment regions of the wetlands as determined by the authority.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-030",
+        "year": 2022,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Wetland/Lake | Location |\n| --- | --- | --- |\n| 1. | Hokera Wetland | Punjab |\n| 2. | Renuka Wetland | Himachal Pradesh |\n| 3. | Rudrasagar Lake | Tripura |\n| 4. | Sasthamkotta Lake | Tamil Nadu |\n\nHow many pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one pair",
+         "b": "Only two pairs",
+         "c": "Only three pairs",
+         "d": "All four pairs"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-043",
+        "year": 2022,
+        "format": "direct",
+        "stem": "“If rainforests and tropical forests are the lungs of the Earth, then surely wetlands function as its kidneys.” Which one of the following functions of wetlands best reflects the above statement?",
+        "options": {
+         "a": "The water cycle in wetlands involves surface runoff, subsoil percolation and evaporation.",
+         "b": "Algae form the nutrient base upon which fish, crustaceans, molluscs, birds, reptiles and mammals thrive.",
+         "c": "Wetlands play a vital role in maintaining sedimentation balance and soil stabilization.",
+         "d": "Aquatic plants absorb heavy metals and excess nutrients."
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the Convention on Wetlands (Ramsar Convention), consider the following statements:\n\n1. Its Conference of the Contracting Parties meets once every three years.\n\n2. Human-made wetlands such as reservoirs cannot be designated as Wetlands of International Importance.\n\n3. A wetland qualifies as internationally important if it regularly supports 10,000 or more waterbirds.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a",
+        "newFact": "Ramsar COP every three years; artificial wetlands can be listed; Criterion 5 is 20,000 waterbirds."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-11",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "pollution-waste",
+     "concept": {
+      "id": "environment--sustainable-agriculture-and-water-use--agriculture-as-a-source-of-methane-n2o-and-reactive-nitrogen",
+      "name": "Agriculture as a source of methane, N2O and reactive nitrogen",
+      "theme": "Sustainable agriculture and water use",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2022
+      ],
+      "core": "Flooded rice paddies release methane (anaerobic decay) and nitrous oxide (from fertiliser); farm soils, cattle and poultry release reactive nitrogen compounds such as NOx and ammonia; alternate wetting and drying cuts paddy methane.",
+      "twist": "2019 asked which farm sources release reactive nitrogen (all three); 2022 asked which crop emits both methane and N2O (rice) and, separately, what SRI reduces.",
+      "pyqs": [
+       {
+        "id": "2019-gs-041",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Agricultural soils release nitrogen oxides into environment.\n2. Cattle release ammonia into environment.\n3. Poultry industry releases reactive nitrogen compounds into environment.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 and 3 only",
+         "c": "2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-021",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Among the following crops, which one is the most important anthropogenic source of both methane and nitrous oxide?",
+        "options": {
+         "a": "Cotton",
+         "b": "Rice",
+         "c": "Sugarcane",
+         "d": "Wheat"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-022",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "“System of Rice Intensification” of cultivation, in which alternate wetting and drying of rice fields is practised, results in:\n\n1. Reduced seed requirement\n2. Reduced methane production\n3. Reduced electricity consumption\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n1. Enteric fermentation in cattle and buffaloes releases methane.\n\n2. Nitrous oxide is both a greenhouse gas and an ozone-depleting substance.\n\n3. Nitrous oxide remains in the atmosphere for a shorter time than methane.\n\n4. Much of the nitrous oxide from farming comes from nitrogen fertilisers and manure applied to soils.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "c",
+        "newFact": "Enteric methane; N2O is also ozone-depleting, lasts about 110 years against methane's 12, and comes mostly from fertilised soils."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-12",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "ecology-concepts",
+     "concept": {
+      "id": "environment--ecology-concepts-and-ecosystems--trophic-roles-producers-filter-feeders-detritivores-pollinat",
+      "name": "Trophic roles: producers, filter feeders, detritivores, pollinators",
+      "theme": "Ecology concepts and ecosystems",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2021
+      ],
+      "core": "Ocean primary producers are photosynthetic plankton such as cyanobacteria and diatoms (copepods and foraminifera are consumers); oysters are filter feeders; earthworms, millipedes and woodlice are detritivores; butterflies matter as pollinators and as food for wasps, spiders and birds.",
+      "twist": "2017 asked the knock-on effects of a butterfly crash; 2021 asked three separate role questions in the same paper (producers, filter feeder, detritivores).",
+      "pyqs": [
+       {
+        "id": "2017-gs-021",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Due to some reasons, if there is a huge fall in the population of species of butterflies, what could be its likely consequence/consequences?\n\n1. Pollination of some plants could be adversely affected.\n2. There could be a drastic increase in the fungal infections of some cultivated plants.\n3. It could lead to a fall in the population of some species of wasps, spiders and birds.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-022",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following kinds of organisms:\n\n1. Copepods\n2. Cyanobacteria\n3. Diatoms\n4. Foraminifera\n\nWhich of the above are primary producers in the food chains of oceans?",
+        "options": {
+         "a": "1 and 2",
+         "b": "2 and 3",
+         "c": "3 and 4",
+         "d": "1 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-026",
+        "year": 2021,
+        "format": "direct",
+        "stem": "Which one of the following is a filter feeder?",
+        "options": {
+         "a": "Catfish",
+         "b": "Octopus",
+         "c": "Oyster",
+         "d": "Pelican"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-028",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Which of the following are detritivores?\n\n1. Earthworms\n2. Jellyfish\n3. Millipedes\n4. Seahorses\n5. Woodlice\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1, 2 and 4 only",
+         "b": "2, 3, 4 and 5 only",
+         "c": "1, 3 and 5 only",
+         "d": "1, 2, 3, 4 and 5"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nIn an ecosystem, the pyramid of energy can be inverted.\n\n**Statement II:**  \nAt each step of a food chain much of the energy is lost as heat, so that only about 10% of it passes on to the next trophic level.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "d",
+        "newFact": "The energy pyramid is always upright; biomass and number pyramids can be inverted."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-13",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "india-env-laws-bodies",
+     "concept": {
+      "id": "environment--indian-environmental-law-and-institutions--waste-rules-and-e-waste-swm-rules-2016-epr-r2",
+      "name": "Waste rules and e-waste: SWM Rules 2016, EPR, R2",
+      "theme": "Indian environmental law and institutions",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2021
+      ],
+      "core": "The Solid Waste Management Rules 2016 require segregation into three streams, apply well beyond urban local bodies and give detailed criteria for siting landfills; Extended Producer Responsibility was first introduced in India in the e-waste rules of 2011; R2 (Responsible Recycling) is a standard for electronics recyclers.",
+      "twist": "2019 asked two separate items (SWM rule details and where EPR began); 2021 continued the e-waste thread by asking what the R2 Code is for.",
+      "pyqs": [
+       {
+        "id": "2019-gs-059",
+        "year": 2019,
+        "format": "direct",
+        "stem": "As per the Solid Waste Management Rules, 2016 in India, which one of the following statements is correct?",
+        "options": {
+         "a": "Waste generator has to segregate waste into five categories.",
+         "b": "The Rules are applicable to notified urban local bodies, notified towns and all industrial townships only.",
+         "c": "The Rules provide for exact and elaborate criteria for the identification of sites for landfills and waste processing facilities.",
+         "d": "It is mandatory on the part of waste generator that the waste generated in one district cannot be moved to another district."
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2019-gs-078",
+        "year": 2019,
+        "format": "direct",
+        "stem": "In India, ‘extended producer responsibility’ was introduced as an important feature in which of the following?",
+        "options": {
+         "a": "The Bio-medical Waste (Management and Handling) Rules, 1998",
+         "b": "The Recycled Plastic (Manufacturing and Usage) Rules, 1999",
+         "c": "The e-Waste (Management and Handling) Rules, 2011",
+         "d": "The Food Safety and Standard Regulations, 2011"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-016",
+        "year": 2021,
+        "format": "direct",
+        "stem": "‘R2 Code of Practices’ constitutes a tool available for promoting the adoption of",
+        "options": {
+         "a": "environmentally responsible practices in electronics recycling industry",
+         "b": "ecological management of ‘Wetlands of International Importance’ under the Ramsar Convention",
+         "c": "sustainable practices in the cultivation of agricultural crops in degraded lands",
+         "d": "‘Environmental Impact Assessment’ in the exploitation of natural resources"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the Solid Waste Management Rules, 2026, consider the following statements:\n\n1. They require waste to be segregated at source into wet, dry, sanitary and special care waste.\n\n2. They were notified under the Environment (Protection) Act, 1986.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c",
+        "newFact": "SWM Rules 2026: four-stream segregation (wet, dry, sanitary, special care), made under the EP Act."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-14",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "pollution-waste",
+     "concept": {
+      "id": "environment--pollution-sources-pollutants-and-treatment--slag-and-ash-reuse-in-roads-and-their-hazards",
+      "name": "Slag and ash: reuse in roads and their hazards",
+      "theme": "Pollution sources, pollutants and treatment",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2021
+      ],
+      "core": "Steel slag can be used for road bases, soil improvement and cement; copper slag, cold-mix asphalt and geotextiles are preferred for low-carbon rural roads; copper slag can leach heavy metals, and coal ash contains toxic trace elements.",
+      "twist": "2020 asked twice from the reuse side (steel slag uses, rural road materials) and once on coal ash; 2021 turned to the hazard side of copper slag.",
+      "pyqs": [
+       {
+        "id": "2020-gs-076",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "Steel slag can be the material for which of the following?\n\n1. Construction of base road\n2. Improvement of agricultural soil\n3. Production of cement\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2020-gs-078",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "In rural road construction, the use of which of the following is preferred for ensuring environmental sustainability or to reduce carbon footprint?\n\n1. Copper slag\n2. Cold mix asphalt technology\n3. Geotextiles\n4. Hot mix asphalt technology\n5. Portland cement\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 3 only",
+         "b": "2, 3 and 4 only",
+         "c": "4 and 5 only",
+         "d": "1 and 5 only"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-079",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Coal ash contains arsenic, lead and mercury.\n2. Coal-fired power plants release sulphur dioxide and oxides of nitrogen into the environment.\n3. High ash content is observed in Indian coal.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2021-gs-017",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Why is there a concern about copper smelting plants?\n\n1. They may release lethal quantities of carbon monoxide into environment.\n2. The copper slag can cause the leaching of some heavy metals into environment.\n3. They may release sulphur dioxide as a pollutant.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements about the ash from coal-fired thermal power plants:\n\n1. Fly ash is captured from the flue gases, largely by electrostatic precipitators.\n\n2. Fly ash bricks must be fired in a kiln to gain strength.\n\n3. In pulverised coal boilers, bottom ash makes up most of the total ash produced.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "a",
+        "newFact": "Fly ash is about 80% of coal ash, is caught by ESPs and makes unfired bricks."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-15",
+     "kind": "concept",
+     "subject": "environment",
+     "topic": "international-env",
+     "concept": {
+      "id": "environment--global-environmental-initiatives-who-runs-what--earth-summit-lineage-agenda-21-rio-20-sdgs",
+      "name": "Earth Summit lineage: Agenda 21, Rio+20, SDGs",
+      "theme": "Global environmental initiatives: who runs what",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2018
+      ],
+      "core": "Agenda 21 came from the 1992 Rio Earth Summit; the 2012 Rio+20 conference produced 'The Future We Want', the Partnership for Action on Green Economy and the process that led to the SDGs, which were adopted in 2015 with a 2030 deadline.",
+      "twist": "2016 asked two pairs of statements with wrong origins (Agenda 21 placed at Johannesburg 2002, SDGs at the Club of Rome 1972); 2018 asked where PAGE emerged, offering Johannesburg, Paris and New Delhi as distractors.",
+      "pyqs": [
+       {
+        "id": "2016-gs-057",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "With reference to ‘Agenda 21’, sometimes seen in the news, consider the following statements:\n\n1. It is a global action plan for sustainable development.\n2. It originated in the World Summit on Sustainable Development held in Johannesburg in 2002.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2016-gs-098",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Sustainable Development Goals were first proposed in 1972 by a global think tank called the ‘Club of Rome’.\n2. The Sustainable Development Goals have to be achieved by 2030.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2018-gs-083",
+        "year": 2018,
+        "format": "direct",
+        "stem": "The Partnership for Action on Green Economy (PAGE), a UN mechanism to assist countries transition towards greener and more inclusive economies, emerged at",
+        "options": {
+         "a": "The Earth Summit on Sustainable Development 2002, Johannesburg",
+         "b": "The United Nations Conference on Sustainable Development 2012, Rio de Janeiro",
+         "c": "The United Nations Framework Convention on Climate Change 2015, Paris",
+         "d": "The World Sustainable Development Summit 2016, New Delhi"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-16",
+     "kind": "new",
+     "subject": "environment",
+     "topicHint": "species"
+    },
+    {
+     "slot": "mk27b-environment-17",
+     "kind": "concept",
+     "spare": true,
+     "subject": "environment",
+     "topic": "species",
+     "concept": {
+      "id": "environment--animal-and-plant-natural-history--legumes-and-nitrogen-fixing-plants",
+      "name": "Legumes and nitrogen-fixing plants",
+      "theme": "Animal and plant natural history",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2022,
+       2024
+      ],
+      "core": "Members of the pea family (Fabaceae), such as alfalfa, clover, chickpea, groundnut, horse-gram and soybean, host Rhizobium in root nodules and fix nitrogen; moringa, amaranth, spinach and purslane are not legumes.",
+      "twist": "2021 slipped 'moringa is leguminous' into a tree statement set (false); 2022 asked which plants fix nitrogen; 2024 asked how many crops belong to the pea family.",
+      "pyqs": [
+       {
+        "id": "2021-gs-063",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Moringa (drumstick tree) is a leguminous evergreen tree.\n2. Tamarind tree is endemic to South Asia.\n3. In India, most of the tamarind is collected as minor forest produce.\n4. India exports tamarind and seeds of moringa.\n5. Seeds of moringa and tamarind can be used in the production of biofuels.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1, 2, 4 and 5",
+         "b": "3, 4 and 5",
+         "c": "1, 3 and 4",
+         "d": "1, 2, 3 and 5"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-048",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Which of the following are nitrogen-fixing plants?\n\n1. Alfalfa\n2. Amaranth\n3. Chickpea\n4. Clover\n5. Purslane (Kulfa)\n6. Spinach\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 3 and 4 only",
+         "b": "1, 3, 5 and 6 only",
+         "c": "2, 4, 5 and 6 only",
+         "d": "1, 2, 4, 5 and 6"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-019",
+        "year": 2024,
+        "format": "statements-how-many",
+        "stem": "Consider the following plants:\n\n1. Groundnut\n2. Horse-gram\n3. Soybean\n\nHow many of the above belong to the pea family?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-environment-18",
+     "kind": "concept",
+     "spare": true,
+     "subject": "environment",
+     "topic": "species",
+     "concept": {
+      "id": "environment--animal-and-plant-natural-history--symbiosis-and-coevolved-partnerships",
+      "name": "Symbiosis and coevolved partnerships",
+      "theme": "Animal and plant natural history",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2022,
+       2024
+      ],
+      "core": "Symbiosis is a close long-term relationship between species: corals with algae, fungi in lichens and mycorrhizae, protozoa in termite guts; leafcutter ants farm fungi; each fig species depends on its own fig wasp for pollination.",
+      "twist": "2021 asked which groups have symbiotic species; 2022 asked which organism farms fungi; 2024 asked which tree has a single coevolved pollinator (fig).",
+      "pyqs": [
+       {
+        "id": "2021-gs-030",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Which of the following have species that can establish symbiotic relationship with other organisms?\n\n1. Cnidarians\n2. Fungi\n3. Protozoa\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-090",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Certain species of which one of the following organisms are well known as cultivators of fungi?",
+        "options": {
+         "a": "Ant",
+         "b": "Cockroach",
+         "c": "Crab",
+         "d": "Spider"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-028",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which one of the following shows a unique relationship with an insect that has coevolved with it and that is the only insect that can pollinate this tree?",
+        "options": {
+         "a": "Fig",
+         "b": "Mahua",
+         "c": "Sandalwood",
+         "d": "Silk cotton"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2029",
+        "stem": "Consider the following statements:\n\n1. Some species of termites cultivate fungus gardens inside their mounds.\n\n2. In a lichen, the fungal partner carries out photosynthesis while the algal partner absorbs water and minerals.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a",
+        "newFact": "Fungus-growing termites; in lichens the alga, not the fungus, photosynthesises."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "hooksTaken": [
+  "cul-001",
+  "cul-002",
+  "cul-005",
+  "eco-001",
+  "eco-002",
+  "eco-006",
+  "eco-007",
+  "eco-008",
+  "eco-009",
+  "eco-012",
+  "eco-013",
+  "eco-021",
+  "env-003",
+  "env-005",
+  "env-008",
+  "env-009",
+  "env-012",
+  "env-014",
+  "env-015",
+  "env-026",
+  "geo-001",
+  "geo-002",
+  "geo-003",
+  "geo-004",
+  "geo-005",
+  "geo-007",
+  "geo-009",
+  "ir-001",
+  "ir-004",
+  "ir-005",
+  "ir-007",
+  "ir-009",
+  "ir-010",
+  "pol-001",
+  "pol-002",
+  "pol-003",
+  "pol-005",
+  "pol-007",
+  "pol-019",
+  "pol-020",
+  "sch-004",
+  "sch-006",
+  "sch-012",
+  "sci-001",
+  "sci-007",
+  "sci-013",
+  "sci-014",
+  "sci-017",
+  "sci-019"
+ ]
+}

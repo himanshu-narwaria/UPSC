@@ -1,0 +1,10 @@
+﻿- mk27b-science-tech-01: a second Wolbachia strategy exists (male-only releases); the explanation describes the World Mosquito Program's method; all three statements said to hold for both.
+- mk27b-science-tech-03: ISRO's GSLV-F18 page shows 28 October 2026, the hook says 30 October; the question says only "launched in 2026". "About 36,000 km" and the receiver-timing line are standard facts not from ISRO pages.
+- mk27b-science-tech-04: brown dwarf and Type Ia supernova lines in the explanation are standard astronomy, not checked on a page.
+- mk27b-science-tech-05: option (b) describes peer-to-peer lending platforms; confirm no one could read it as decentralised finance. Basis: BIS definition.
+- mk27b-science-tech-07: NCERT describes the alkaline cell, US DOE the PEM cell; statement 1 said true of both.
+- mk27b-science-tech-08: statement 4 and the 1,000-km network are recent (PIB April 2026).
+- mk27b-science-tech-10: statement 1 (heat from the Fast Breeder Test Reactor) rests on PIB 26 June 2026.
+- mk27b-science-tech-11: missile types from DRDO's Foundation Day release (PIB 1 Jan 2026) naming "Akash NG" and "Astra Mk-II"; the question uses family names Akash and Astra.
+- mk27b-science-tech-13 (spare): "widely used" in Statement I rests on NVIDIA's page and IndiaAI's GPU plan.
+- mk27b-science-tech-14 (spare): gene counts are NCERT's Human Genome Project figures, since revised; worded as the Project's findings.

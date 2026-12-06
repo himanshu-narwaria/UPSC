@@ -96,6 +96,28 @@ function sourceLinks(facts) {
   return out.join('')
 }
 
+const isCsat = (paper) => paper.paper === 'csat'
+// what each kind of paper is: its name, marking and the line a score is read against
+const KIND = {
+  gs: {
+    name: 'General Studies Paper I', short: 'GS Paper I', file: 'GS Paper 1', mark: 2,
+    scale: 'For scale: the General-category qualifying score in the real paper was between 75 and 98 out of 200 in every year from 2018 to 2025. A mock score is not a forecast of your real score.',
+  },
+  csat: {
+    name: 'General Studies Paper II (CSAT)', short: 'CSAT', file: 'CSAT', mark: 2.5,
+    scale: 'CSAT is qualifying: in the real exam you need 66.67 out of 200 (33%), and below that your GS Paper I is not marked at all. Aim well above the line, because one bad day costs the whole year. A mock score is not a forecast of your real score.',
+  },
+}
+const kindOf = (paper) => KIND[isCsat(paper) ? 'csat' : 'gs']
+
+// a passage is printed once, before its first question; it hides only when all its questions are hidden
+function passageHtml(p, numbers) {
+  return `<section class="passage" id="${esc(p.id)}" data-qs="${numbers.join(' ')}">
+<div class="md dirs">${block(p.directions)}</div>
+<div class="md ptext">${block(p.text)}</div>
+</section>`
+}
+
 function questionHtml(q) {
   const opts = ['a', 'b', 'c', 'd']
     .map(
@@ -123,7 +145,7 @@ function questionHtml(q) {
 <div class="tags">${tags}</div>
 <div class="expl md">${block(q.explanation)}</div>
 ${q.whyLikely ? `<p class="why"><strong>Why this is here:</strong> ${inline(q.whyLikely)}${asked ? ` <span class="asked">UPSC asked this concept in ${esc(asked)}.</span>` : ''}</p>` : ''}
-<details class="src"><summary>Sources for this question</summary><ul>${sourceLinks(q.facts)}</ul></details>
+${q.facts?.length ? `<details class="src"><summary>Sources for this question</summary><ul>${sourceLinks(q.facts)}</ul></details>` : ''}
 </div>
 </article>`
 }
@@ -192,6 +214,10 @@ table{border-collapse:collapse}
 .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .6rem}
 .tag{font-size:.78rem;font-weight:500;padding:.15rem .5rem;border-radius:1rem;background:#fff;border:1px solid var(--line-strong);color:var(--ink-2)}
 .tag.ok{border-color:var(--good);color:var(--good)}
+.passage{border-top:1px solid var(--line);padding:1.3rem 0 .2rem}
+.passage .dirs{font-style:italic;color:var(--ink-2);font-size:.98rem}
+.passage .ptext{border-left:.25rem solid var(--line-strong);padding:.2rem 0 .2rem 1rem;margin:.4rem 0 0}
+.passage + .q{border-top:0}
 .why{margin:.6rem 0;font-size:.98rem}
 .asked{color:var(--muted)}
 .src{font-size:.92rem;color:var(--ink-2)}
@@ -225,6 +251,8 @@ body[data-view=result] .qtools{display:none}
  body{font-size:10.5pt;line-height:1.4}
  .wrap{max-width:none;padding:0}
  .q{break-inside:avoid;padding:.6rem 0}
+ .passage{padding:.6rem 0 0}
+ body.print-key .passage{display:none!important}
  .opt{padding:.1rem .3rem;border:0!important;background:none!important}
  .opt input{display:none}
  #questions{display:block!important}
@@ -344,7 +372,14 @@ const SCRIPT = `(function () {
     reset(); paint(); view('paper'); clock();
     clearInterval(tick); tick = setInterval(clock, 1000);
   }
+  var passages = $$('.passage');
+  function passagesFollow() {
+    passages.forEach(function (p) {
+      p.hidden = p.dataset.qs.split(' ').every(function (n) { var a = $('#q' + n); return !a || a.hidden });
+    });
+  }
   function reset() {
+    passages.forEach(function (p) { p.hidden = false });
     arts.forEach(function (a) {
       a.className = 'q'; a.hidden = false;
       $('.after', a).hidden = true;
@@ -383,12 +418,12 @@ const SCRIPT = `(function () {
         : 'Left blank. The answer is (' + key + ')';
       var p = $('#p' + n); p.className = r === 'blank' ? '' : r;
     });
-    var marks = right * 2 - wrong * 2 / 3;
-    var noGuess = right * 2;
+    var M = PAPER.mark || 2;
+    var marks = right * M - wrong * M / 3;
     var rows = function (obj, names) {
       return Object.keys(obj).sort(function (x, y) { return obj[y].n - obj[x].n }).map(function (k) {
         var t = obj[k];
-        return '<tr><td>' + (names[k] || k) + '</td><td>' + t.n + '</td><td>' + t.right + '</td><td>' + t.wrong + '</td><td>' + t.blank + '</td><td>' + (t.right * 2 - t.wrong * 2 / 3).toFixed(2) + '</td></tr>';
+        return '<tr><td>' + (names[k] || k) + '</td><td>' + t.n + '</td><td>' + t.right + '</td><td>' + t.wrong + '</td><td>' + t.blank + '</td><td>' + (t.right * M - t.wrong * M / 3).toFixed(2) + '</td></tr>';
       }).join('');
     };
     var head = '<tr><th></th><th>Questions</th><th>Right</th><th>Wrong</th><th>Blank</th><th>Marks</th></tr>';
@@ -396,9 +431,9 @@ const SCRIPT = `(function () {
     $('#result').innerHTML = state.study
       ? '<div class="result"><h2 class="flush">Reading with answers</h2><p>Nothing is scored. To sit the paper, start again.</p><div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>'
       : '<div class="result"><h2 class="flush">Your result</h2>' +
-        '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * 2 + '</small></p>' +
-        '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * 2 / 3).toFixed(2) + ' marks.</p>' +
-        '<p>For scale: the General-category qualifying score in the real paper was between 75 and 98 out of 200 in every year from 2018 to 2025. A mock score is not a forecast of your real score.</p>' +
+        '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * M + '</small></p>' +
+        '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * M / 3).toFixed(2) + ' marks.</p>' +
+        '<p>' + PAPER.scale + '</p>' +
         '<div class="table-wrap"><table class="facts">' + head + rows(bySub, SUBJECT) + '</table></div>' +
         '<div class="table-wrap"><table class="facts">' + head + rows(byFmt, FORMAT) + '</table></div>' +
         '<div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>';
@@ -420,6 +455,7 @@ const SCRIPT = `(function () {
       var n = a.dataset.n;
       a.hidden = !(f === 'all' || (f === 'wrong' && a.classList.contains('is-wrong')) || (f === 'blank' && a.classList.contains('is-blank')) || (f === 'marked' && state.marked[n]));
     });
+    passagesFollow();
   }
   $$('.filters button').forEach(function (b) { b.addEventListener('click', function () { filter(b.dataset.f) }) });
 
@@ -465,45 +501,24 @@ const SCRIPT = `(function () {
 
 const isEarly = (paper) => paper.examYear > pattern.years.at(-1) + 1
 
-/** `site`: the app's copy, whose script, styles and fonts are files beside it (see the top of this file) */
-function page(paper, site) {
-  const m = measured()
-  const qs = paper.questions
-  const early = isEarly(paper)
-  const keyTable = qs.map((q) => `<span class="k"><b>${q.number}</b> ${q.answer}</span>`).join('')
-  const meta = { id: paper.mock, label: paper.label, n: qs.length, minutes: 120 }
-  // a data block, not a script: "<" is written as \u003c so no text in it can close the tag
-  const data = JSON.stringify({ paper: meta, subject: SUBJECT, format: FORMAT }).replace(/</g, '\\u003c')
-  const head = site ? '<link rel="stylesheet" href="paper.css">' : `<style>\n${css(inlineFont)}</style>`
-  const tail = `<script type="application/json" id="paper-data">${data}</script>\n` + (site ? '<script src="paper.js"></script>' : `<script>\n${SCRIPT}\n</script>`)
-  return `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>${esc(paper.label)}: GS Paper I (AI-written mock)</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b6b4a'/%3E%3Cpath d='M9 16.5l5 5 9-11' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-${head}
-</head>
-<body data-view="cover">
-<div class="bar only-paper only-sitting" role="region" aria-label="Paper controls">
- <span class="clock" id="clock" aria-live="off">2:00:00</span>
- <span id="count">0 of ${qs.length} answered</span>
- <span class="grow"></span>
- <button type="button" id="togglePalette" aria-expanded="false" aria-controls="palette">Questions</button>
- <button type="button" class="primary" id="finish">Finish</button>
-</div>
-<nav class="palette only-paper only-sitting" id="palette" aria-label="Jump to a question" hidden></nav>
-<main class="wrap">
-<header>
-${site ? ' <p class="home no-print"><a href="../index.html#/mock">&larr; Back to Prelims PYQ</a></p>\n' : ''} <p class="tag badge">AI-written mock paper</p>
- <h1>${esc(paper.label)}: General Studies Paper I</h1>
- <p class="only-cover">${qs.length} questions, 2 hours, 200 marks. 2 marks for a right answer, one third of that (0.66) taken off for a wrong one, nothing for a blank.</p>
-</header>
+// the questions, with each passage printed once before its first question
+function questionsHtml(paper) {
+  const byId = Object.fromEntries((paper.passages ?? []).map((p) => [p.id, p]))
+  const done = new Set()
+  return paper.questions
+    .map((q) => {
+      let pre = ''
+      if (q.passageId && byId[q.passageId] && !done.has(q.passageId)) {
+        done.add(q.passageId)
+        pre = passageHtml(byId[q.passageId], paper.questions.filter((x) => x.passageId === q.passageId).map((x) => x.number)) + '\n'
+      }
+      return pre + questionHtml(q)
+    })
+    .join('\n')
+}
 
-<section class="only-cover">
- <div class="notice"><strong>This is not a UPSC paper and it does not predict UPSC's questions.</strong> Nobody can: in ${pattern.years.length} years UPSC repeated one question out of ${Number(pattern.madeFrom.match(/(\d+) questions/)?.[1] ?? 1100).toLocaleString('en-IN')}. It is built to match what can be measured in the real papers, and to cover the concepts UPSC returns to.${early ? ` <strong>Early edition:</strong> this paper is for an exam more than a year away. Its questions on new developments rest only on what was already scheduled in December 2026 and will be replaced with that year's news before the exam.` : ''}</div>
+function gsCover(paper, m, early) {
+  return ` <div class="notice"><strong>This is not a UPSC paper and it does not predict UPSC's questions.</strong> Nobody can: in ${pattern.years.length} years UPSC repeated one question out of ${Number(pattern.madeFrom.match(/(\\d+) questions/)?.[1] ?? 1100).toLocaleString('en-IN')}. It is built to match what can be measured in the real papers, and to cover the concepts UPSC returns to.${early ? ` <strong>Early edition:</strong> this paper is for an exam more than a year away. Its questions on new developments rest only on what was already scheduled in December 2026 and will be replaced with that year's news before the exam.` : ''}</div>
 
  <div class="how">
  <h2>How it was built</h2>
@@ -523,7 +538,65 @@ ${site ? ' <p class="home no-print"><a href="../index.html#/mock">&larr; Back to
  </table>
  <p>So learn the concept, not the question. After you finish, every explanation ends with <strong>Also learn</strong>: more facts on the same concept that UPSC has not asked yet. That line matters more than your score.</p>
  </div>
+`
+}
 
+function csatCover(paper) {
+  return ` <div class="notice"><strong>This is not a UPSC paper.</strong> It is built to match what can be measured in the real CSAT papers: the parts, the question types, their wording and their level. CSAT does not repeat questions, so the point is the methods, not the content.</div>
+
+ <div class="how">
+ <h2>How it was built</h2>
+ <ul class="plain">
+  <li>${esc(paper.reading)}</li>
+  <li>Every passage was written for this paper. Every question was written by one AI and solved blind by another; every numeracy and reasoning answer was also checked by a program that tries every case. A question was kept only when the two agreed.</li>
+  <li>CSAT is qualifying: 66.67 marks out of 200 (33%). Below that line your GS Paper I is not even marked, so know where you stand.</li>
+ </ul>
+ <p>After you finish, every solution ends with <strong>Method</strong>: the technique to reuse on the next question of that kind.</p>
+ </div>
+`
+}
+
+/** `site`: the app's copy, whose script, styles and fonts are files beside it (see the top of this file) */
+function page(paper, site) {
+  const m = measured()
+  const qs = paper.questions
+  const early = isEarly(paper)
+  const keyTable = qs.map((q) => `<span class="k"><b>${q.number}</b> ${q.answer}</span>`).join('')
+  const kind = kindOf(paper)
+  const csat = isCsat(paper)
+  const meta = { id: paper.mock, label: paper.label, n: qs.length, minutes: 120, mark: kind.mark, scale: kind.scale }
+  // a data block, not a script: "<" is written as \u003c so no text in it can close the tag
+  const data = JSON.stringify({ paper: meta, subject: SUBJECT, format: FORMAT }).replace(/</g, '\\u003c')
+  const head = site ? '<link rel="stylesheet" href="paper.css">' : `<style>\n${css(inlineFont)}</style>`
+  const tail = `<script type="application/json" id="paper-data">${data}</script>\n` + (site ? '<script src="paper.js"></script>' : `<script>\n${SCRIPT}\n</script>`)
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${esc(paper.label)}: ${kind.short} (AI-written mock)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b6b4a'/%3E%3Cpath d='M9 16.5l5 5 9-11' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+${head}
+</head>
+<body data-view="cover">
+<div class="bar only-paper only-sitting" role="region" aria-label="Paper controls">
+ <span class="clock" id="clock" aria-live="off">2:00:00</span>
+ <span id="count">0 of ${qs.length} answered</span>
+ <span class="grow"></span>
+ <button type="button" id="togglePalette" aria-expanded="false" aria-controls="palette">Questions</button>
+ <button type="button" class="primary" id="finish">Finish</button>
+</div>
+<nav class="palette only-paper only-sitting" id="palette" aria-label="Jump to a question" hidden></nav>
+<main class="wrap">
+<header>
+${site ? ` <p class="home no-print"><a href="../index.html#/mock${csat ? '?paper=csat' : ''}">&larr; Back to Prelims PYQ</a></p>\n` : ''} <p class="tag badge">AI-written mock paper</p>
+ <h1>${esc(paper.label)}: ${kind.name}</h1>
+ <p class="only-cover">${qs.length} questions, 2 hours, ${qs.length * kind.mark} marks. ${kind.mark} marks for a right answer, one third of that (${csat ? '0.83' : '0.66'}) taken off for a wrong one, nothing for a blank.${csat ? ' Qualifying: you need 66.67 marks (33%).' : ''}</p>
+</header>
+
+<section class="only-cover">
+${csat ? csatCover(paper) : gsCover(paper, m, early)}
  <div class="btns">
   <button type="button" class="primary" id="start">Start the 2-hour clock</button>
   <button type="button" id="startUntimed">Sit it without a clock</button>
@@ -544,10 +617,10 @@ ${site ? ' <p class="home no-print"><a href="../index.html#/mock">&larr; Back to
 </div>
 
 <div id="questions">
-${qs.map(questionHtml).join('\n')}
+${questionsHtml(paper)}
 </div>
 
-<p class="foot">${esc(paper.label)}, GS Paper I. AI-written mock, not a UPSC paper. Pattern measured from ${esc(pattern.madeFrom)}. Facts checked ${esc(paper.factsCheckedOn)}.</p>
+<p class="foot">${esc(paper.label)}, ${kind.short}. AI-written mock, not a UPSC paper. Pattern measured from ${esc(csat ? paper.builtFrom : pattern.madeFrom)}.${csat ? '' : ` Facts checked ${esc(paper.factsCheckedOn)}.`}</p>
 </main>
 <dialog id="ask" aria-labelledby="askText">
  <p id="askText"></p>
@@ -560,7 +633,8 @@ ${tail}
 }
 
 const only = process.argv[2]
-const files = readdirSync(IN).filter((f) => /^mock-\d{4}\.json$/.test(f) && (!only || f === only + '.json'))
+// mock-2027.json, mock-2027-2.json (a second paper for the same exam), mock-2027-csat.json
+const files = readdirSync(IN).filter((f) => /^mock-\d{4}(-[a-z0-9]+)?\.json$/.test(f) && (!only || f === only + '.json'))
 if (!files.length) {
   console.error('no accepted papers in data/mock-papers/ yet: run pipeline/mock_papers.py accept first')
   process.exit(1)
@@ -568,7 +642,7 @@ if (!files.length) {
 mkdirSync(OUT, { recursive: true })
 const papers = files.map((f) => read(join(IN, f)))
 for (const paper of papers) {
-  const name = `${paper.label} - GS Paper 1.html`
+  const name = `${paper.label} - ${kindOf(paper).file}.html`
   const html = page(paper, false)
   writeFileSync(join(OUT, name), html, 'utf8')
   console.log(`${name}: ${paper.questions.length} questions, ${Math.round(Buffer.byteLength(html) / 1024)} KB`)
@@ -584,8 +658,8 @@ if (SITE_OUT) {
   console.log(`the app's copy: ${papers.map((p) => p.mock + '.html').join(', ')}, paper.js, paper.css, fonts -> ${SITE_OUT}`)
   if (LIST_OUT && !only) {
     const list = papers
-      .map((p) => ({ id: p.mock, year: p.examYear, label: p.label, questions: p.questions.length, early: isEarly(p), factsCheckedOn: p.factsCheckedOn }))
-      .sort((a, b) => a.year - b.year)
+      .map((p) => ({ id: p.mock, paper: isCsat(p) ? 'csat' : 'gs', year: p.examYear, label: p.label, questions: p.questions.length, early: isEarly(p), factsCheckedOn: p.factsCheckedOn }))
+      .sort((a, b) => a.year - b.year || a.id.localeCompare(b.id))
     mkdirSync(dirname(LIST_OUT), { recursive: true })
     writeFileSync(LIST_OUT, JSON.stringify(list, null, 2) + '\n', 'utf8')
     console.log('the app lists them from', LIST_OUT, '- run npm run build next')

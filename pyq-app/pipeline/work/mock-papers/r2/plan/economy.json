@@ -1,0 +1,1467 @@
+{
+ "group": "economy",
+ "subjects": [
+  "economy"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "round": "r2",
+ "mocks": {
+  "mock-2027-2": {
+   "label": "Second mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 17,
+   "spares": 2,
+   "formats": {
+    "pairs-how-many": 1,
+    "pairs-code": 1,
+    "statement-reason": 2,
+    "statements-how-many": 1,
+    "direct": 4,
+    "statements-code": 8
+   },
+   "slots": [
+    {
+     "slot": "mk27b-economy-01",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "money-banking",
+     "concept": {
+      "id": "economy--banking-system-and-its-regulators--what-each-lender-type-may-do-payment-small-finance-ucb-nbfc-",
+      "name": "What each lender type may do: payment, small finance, UCB, NBFC, foreign",
+      "theme": "Banking system and its regulators",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2021,
+       2024,
+       2026
+      ],
+      "core": "Differentiated and non-bank lenders have fixed limits: payment banks take small deposits but cannot lend or issue credit cards; small finance banks lend to small businesses and small farmers; NBFCs cannot take demand deposits and their depositors have no DICGC cover; urban cooperative banks come under the Banking Regulation Act for banking functions.",
+      "twist": "2016 tested payment-bank promoters and the no-lending rule, 2017 the purpose of small finance banks, 2021 urban cooperative banks (brought under the BR Act in 1966, can issue shares), 2024 RBI rules for foreign banks' wholly owned subsidiaries, and 2026 NBFC limits (no demand deposits, no DICGC cover).",
+      "pyqs": [
+       {
+        "id": "2016-gs-004",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "The establishment of ‘Payment Banks’ is being allowed in India to promote financial inclusion. Which of the following statements is/are correct in this context?\n\n1. Mobile telephone companies and supermarket chains that are owned and controlled by residents are eligible to be promoters of Payment Banks.\n2. Payment Banks can issue both credit cards and debit cards.\n3. Payment Banks cannot undertake lending activities.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "1 and 3 only",
+         "c": "2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-040",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "What is the purpose of setting up of Small Finance Banks (SFBs) in India?\n\n1. To supply credit to small business units\n2. To supply credit to small and marginal farmers\n3. To encourage young entrepreneurs to set up business particularly in rural areas.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2021-gs-005",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "With reference to ‘Urban Cooperative Banks’ in India, consider the following statements:\n\n1. They are supervised and regulated by local boards set up by the State Governments.\n2. They can issue equity shares and preference shares.\n3. They were brought under the purview of the Banking Regulation Act, 1949 through an Amendment in 1966.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-049",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "With reference to the rule/rules imposed by the Reserve Bank of India while treating foreign banks, consider the following statements:\n\n1. There is no minimum capital requirement for wholly owned banking subsidiaries in India.\n2. For wholly owned banking subsidiaries in India, at least 50% of the board members should be Indian nationals.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-099",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements about the Non-Banking Financial Companies (NBFCs) in India:\n\n1. NBFCs cannot accept demand deposits.\n2. All the NBFCs operating in India have to be registered with the RBI.\n3. NBFCs form part of the payment and settlement system and can issue cheque drawn on itself.\n4. Deposit insurance facility of Deposit Insurance and Credit Guarantee Corporation (DICGC) is not available to the depositors of deposit taking NBFCs.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 4",
+         "b": "1, 2 and 3",
+         "c": "4 only",
+         "d": "2, 3 and 4"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to differentiated banks in India, consider the following statements:\n\n1. A payments bank can accept both savings deposits and fixed deposits, subject to a ceiling on the balance held by a customer.\n\n2. When small finance banks were first licensed, they were required to lend a larger share of their net bank credit to the priority sector than commercial banks were.\n\n3. In a Regional Rural Bank, the largest share of the capital is held by its sponsor bank.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "1 and 3 only",
+         "d": "2 and 3 only"
+        },
+        "answer": "b",
+        "newFact": "A payments bank takes only demand deposits; small finance banks were given a 75% priority sector target; in an RRB the Centre holds 50%, the sponsor bank 35% and the State 15%."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-02",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "financial-markets",
+     "concept": {
+      "id": "economy--banking-system-and-its-regulators--which-financial-regulator-oversees-what-sebi-vs-rbi-vs-fsdc",
+      "name": "Which financial regulator oversees what (SEBI vs RBI vs FSDC)",
+      "theme": "Banking system and its regulators",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2022,
+       2025,
+       2026
+      ],
+      "core": "SEBI regulates securities markets, credit rating agencies, ESG reporting (BRSR) and investment advisers; RBI regulates banks and NBFCs; the FSDC is a coordination council for financial stability chaired by the Finance Minister, not part of NITI Aayog.",
+      "twist": "The trap is usually a wrong regulator: 2016 placed FSDC under NITI Aayog, 2022 placed credit rating agencies under RBI, 2025 placed BRSR under RBI and claimed no body warns options traders, and 2026 matched reform committees (Malhotra, L.C. Gupta, Malegam) to wrong parent bodies.",
+      "pyqs": [
+       {
+        "id": "2016-gs-056",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "With reference to ‘Financial Stability and Development Council’, consider the following statements:\n\n1. It is an organ of NITI Aayog.\n2. It is headed by the Union Finance Minister.\n3. It monitors macroprudential supervision of the economy.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-063",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. In India, credit rating agencies are regulated by Reserve Bank of India.\n2. The rating agency popularly known as ICRA is a public limited company.\n3. Brickwork Ratings is an Indian credit rating agency.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-004",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. The Reserve Bank of India mandates all the listed companies in India to submit a Business Responsibility and Sustainability Report (BRSR).\n\nII. In India, a company submitting a BRSR makes disclosures in the report that are largely non-financial in nature.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I only",
+         "b": "II only",
+         "c": "Both I and II",
+         "d": "Neither I nor II"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-008",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. India accounts for a very large portion of all equity option contracts traded globally thus exhibiting a great boom.\n\nII. India’s stock market has grown rapidly in the recent past even overtaking Hong Kong’s at some point of time.\n\nIII. There is no regulatory body either to warn the small investors about the risks of options trading or to act on unregistered financial advisors in this regard.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-098",
+        "year": 2026,
+        "format": "pairs-code",
+        "stem": "With reference to different Committees in India, consider the following details:\n\n| Sl. No. | Committee | Objective | Organization under which it was formed |\n| --- | --- | --- | --- |\n| 1. | R.N. Malhotra Committee | Comprehensive reforms of Insurance sector in India | Insurance Regulatory and Development Authority of India |\n| 2. | L.C. Gupta Committee | Preparing a roadmap for the introduction of derivatives trading in India | Securities and Exchange Board of India |\n| 3. | Urjit R. Patel Committee | Preparing a roadmap for reforming bank lending to the Housing sector | Reserve Bank of India |\n| 4. | Y.H. Malegam Committee | Preparing a roadmap for reforms in Microfinance sector in India | Reserve Bank of India |\n\nIn which of the above rows are all the details correctly matched?",
+        "options": {
+         "a": "2 only",
+         "b": "2 and 3",
+         "c": "1, 3 and 4",
+         "d": "2 and 4"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following pairs:\n\n|  | Activity or entity | Regulated by |\n|---|---|---|\n| 1. | Commodity derivatives exchanges | Securities and Exchange Board of India |\n| 2. | Credit information companies | Reserve Bank of India |\n| 3. | Chit funds | Securities and Exchange Board of India |\n| 4. | Stock exchanges in an International Financial Services Centre | International Financial Services Centres Authority |\n| 5. | Pension funds under the National Pension System | Insurance Regulatory and Development Authority of India |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only two",
+         "b": "Only three",
+         "c": "Only four",
+         "d": "All five"
+        },
+        "answer": "b",
+        "newFact": "Commodity derivatives are under SEBI since 2015, credit information companies under RBI, chit funds under State Governments, IFSC entities under IFSCA and the NPS under PFRDA."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-03",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "money-banking",
+     "concept": {
+      "id": "economy--digital-payments-and-digital-money--digital-currencies-bitcoin-vs-central-bank-digital-currency-",
+      "name": "Digital currencies: Bitcoin vs central bank digital currency (e-rupee)",
+      "theme": "Digital payments and digital money",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2023,
+       2024,
+       2026
+      ],
+      "core": "A private cryptocurrency like Bitcoin is decentralised and not tracked by any central bank, while a CBDC such as the e-rupee is sovereign money issued by the RBI, appears as an RBI liability, and can carry programmed conditions.",
+      "twist": "2016 tested Bitcoin features, 2023 asked what CBDCs make possible (payments without the dollar or SWIFT, programmable spending conditions), 2024 listed e-rupee properties (RBI liability, not protected against inflation), and 2026 asked who bears the liability in UPI vs the e-rupee.",
+      "pyqs": [
+       {
+        "id": "2016-gs-066",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "With reference to ‘Bitcoins’, sometimes seen in the news, which of the following statements is/are correct?\n\n1. Bitcoins are tracked by the Central Banks of the countries.\n2. Anyone with a Bitcoin address can send and receive Bitcoins from anyone else with a Bitcoin address.\n3. Online payments can be sent without either side knowing the identity of the other.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-072",
+        "year": 2023,
+        "format": "statements-code",
+        "stem": "With reference to Central Bank digital currencies, consider the following statements:\n\n1. It is possible to make payments in a digital currency without using US dollar or SWIFT system.\n2. A digital currency can be distributed with a condition programmed into it such as a time-frame for spending it.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-053",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of the digital rupee:\n\n1. It is a sovereign currency issued by the Reserve Bank of India (RBI) in alignment with its monetary policy.\n2. It appears as a liability on the RBI’s balance sheet.\n3. It is insured against inflation by its very design.\n4. It is freely convertible against commercial bank money and cash.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "1 and 3 only",
+         "c": "2 and 4 only",
+         "d": "1, 2 and 4"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-090",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Which one of the following statements about Unified Payments Interface (UPI) and Central Bank Digital Currency (Digital Rupee) is ***not*** correct?",
+        "options": {
+         "a": "UPI is a real-time payment system but Digital Rupee is akin to sovereign paper currency.",
+         "b": "In case of UPI, settlement for end users happens instantly as the money gets immediately debited or credited but in case of Digital Rupee, there is no settlement as the wallet balance gets transferred to another wallet.",
+         "c": "UPI transactions are recorded by banks and reflected in bank statements but in case of Digital Rupee, no data is captured in bank statements as transactions are from one wallet to another.",
+         "d": "In both the cases (UPI and Digital Rupee), the liability lies with the users and their respective banks."
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Digital Rupee (e₹) issued by the Reserve Bank of India is legal tender in India.\n\n**Statement II:**  \nThe Reserve Bank of India Act, 1934 was amended in 2022 so that a 'bank note' includes a note issued by the Reserve Bank in digital form.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "a",
+        "newFact": "The e-rupee is legal tender because the Finance Act, 2022 widened 'bank note' in the RBI Act to include digital form; crypto assets are taxed but are not legal tender."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-04",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "money-banking",
+     "concept": {
+      "id": "economy--digital-payments-and-digital-money--upi-and-npci-s-payment-rails-rupay-atm-switch-bhim-upi-abroa",
+      "name": "UPI and NPCI's payment rails (RuPay, ATM switch, BHIM, UPI abroad)",
+      "theme": "Digital payments and digital money",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2018,
+       2025,
+       2026
+      ],
+      "core": "NPCI, an umbrella body set up by banks under RBI guidance, runs India's retail payment systems: RuPay cards, the National Financial Switch that links ATMs, UPI and the BHIM app; UPI moves money directly between bank accounts without a separate wallet.",
+      "twist": "2017 asked the likely effect of UPI (mobile wallets become unnecessary) and NPCI's role and RuPay, 2018 asked who links all ATMs and what BHIM allows, 2025 asked which countries accept UPI merchant payments, and 2026 contrasted UPI with the digital rupee.",
+      "pyqs": [
+       {
+        "id": "2017-gs-043",
+        "year": 2017,
+        "format": "direct",
+        "stem": "Which of the following is a most likely consequence of implementing the ‘Unified Payments Interface (UPI)’?",
+        "options": {
+         "a": "Mobile wallets will not be necessary for online payments.",
+         "b": "Digital currency will totally replace the physical currency in about two decades.",
+         "c": "FDI inflows will drastically increase.",
+         "d": "Direct transfer of subsidies to poor people will become very effective."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2017-gs-079",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. National Payments Corporation of India (NPCI) helps in promoting the financial inclusion in the country.\n2. NPCI has launched RuPay, a card payment scheme.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2018-gs-015",
+        "year": 2018,
+        "format": "direct",
+        "stem": "Which one of the following links all the ATMs in India?",
+        "options": {
+         "a": "Indian Banks’ Association",
+         "b": "National Securities Depository Limited",
+         "c": "National Payments Corporation of India",
+         "d": "Reserve Bank of India"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2018-gs-028",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to digital payments, consider the following statements:\n\n1. BHIM app allows the user to transfer money to anyone with a UPI-enabled bank account.\n2. While a chip-pin debit card has four factors of authentication, BHIM app has only two factors of authentication.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-069",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following countries:\n\nI. United Arab Emirates\n\nII. France\n\nIII. Germany\n\nIV. Singapore\n\nV. Bangladesh\n\nHow many countries amongst the above are there other than India where international merchant payments are accepted under UPI?",
+        "options": {
+         "a": "Only two",
+         "b": "Only three",
+         "c": "Only four",
+         "d": "All the five"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2026-gs-090",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Which one of the following statements about Unified Payments Interface (UPI) and Central Bank Digital Currency (Digital Rupee) is ***not*** correct?",
+        "options": {
+         "a": "UPI is a real-time payment system but Digital Rupee is akin to sovereign paper currency.",
+         "b": "In case of UPI, settlement for end users happens instantly as the money gets immediately debited or credited but in case of Digital Rupee, there is no settlement as the wallet balance gets transferred to another wallet.",
+         "c": "UPI transactions are recorded by banks and reflected in bank statements but in case of Digital Rupee, no data is captured in bank statements as transactions are from one wallet to another.",
+         "d": "In both the cases (UPI and Digital Rupee), the liability lies with the users and their respective banks."
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the payment products developed by the National Payments Corporation of India, consider the following statements:\n\n1. UPI Lite allows small-value payments to be made from a balance kept on the device, without entering the UPI PIN.\n\n2. UPI 123PAY enables users of feature phones to make UPI payments without an internet connection.\n\n3. e-RUPI is a prepaid electronic voucher, issued for a specific person and purpose, which can be redeemed without a card, a payments app or internet banking.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c",
+        "newFact": "UPI Lite makes small payments without a PIN from an on-device balance; UPI 123PAY works on feature phones without internet; e-RUPI is a person- and purpose-specific prepaid voucher."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-05",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "financial-markets",
+     "concept": {
+      "id": "economy--financial-markets-and-instruments--investment-vehicles-invits-aifs-etfs-p-notes-crowdfunding",
+      "name": "Investment vehicles: InvITs, AIFs, ETFs, P-Notes, crowdfunding",
+      "theme": "Financial markets and instruments",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2023,
+       2024,
+       2025,
+       2026
+      ],
+      "core": "Pooled and indirect routes to invest each have a defined form: P-Notes let unregistered foreigners take Indian exposure through registered FPIs; InvITs pool infrastructure assets; AIFs (hedge funds, venture capital) are SEBI-regulated private pools; ETFs and swaps are financial instruments while physical goods are not; crowdfunding raises small sums from many people online.",
+      "twist": "2019 asked what P-Notes are, 2023 the tax treatment of InvIT payouts, 2024 which items are financial instruments, 2025 which of four count as AIFs, and 2026 what crowdfunding is.",
+      "pyqs": [
+       {
+        "id": "2019-gs-067",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Which of the following is issued by registered foreign portfolio investors to overseas investors who want to be part of the Indian stock market without registering themselves directly?",
+        "options": {
+         "a": "Certificate of Deposit",
+         "b": "Commercial Paper",
+         "c": "Promissory Note",
+         "d": "Participatory Note"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2023-gs-021",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nInterest income from the deposits in Infrastructure Investment Trusts (InvITs) distributed to their investors is exempted from tax, but the dividend is taxable.\n\n**Statement-II:**  \nInvITs are recognized as borrowers under the ‘Securitization and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002’.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-044",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Consider the following:\n\n1. Exchange-Traded Funds (ETF)\n2. Motor vehicles\n3. Currency swap\n\nWhich of the above is/are considered financial instruments?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1, 2 and 3",
+         "d": "1 and 3 only"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-001",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "With reference to investments, consider the following:\n\nI. Bonds\n\nII. Hedge Funds\n\nIII. Stocks\n\nIV. Venture Capital\n\nHow many of the above are treated as Alternative Investment Funds?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All the four"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2026-gs-097",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements about Crowdfunding is/are correct?\n\n1. Crowdfunding is solicitation of funds (small amount) from multiple investors through a web-based platform or social networking site for a specific project.\n2. Small and Medium Enterprises (SMEs) are able to raise funds at lower cost of capital without undergoing rigorous procedures.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to Real Estate Investment Trusts (REITs) in India, consider the following statements:\n\n1. They are registered with the Reserve Bank of India as non-banking financial companies.\n\n2. At least 80 per cent of the value of the assets of a REIT has to be in completed and income-generating properties.\n\n3. A REIT is free to retain the whole of the rental income it earns, as no minimum distribution to unit holders is prescribed.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "a",
+        "newFact": "REITs are SEBI-registered trusts that must hold 80% of assets in completed income-generating property and distribute 90% of net distributable cash flows."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-06",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "industry-infrastructure",
+     "concept": {
+      "id": "economy--industry-standards-and-infrastructure-policy--manufacturing-push-nimz-niif-pli-semiconductor-plants",
+      "name": "Manufacturing push: NIMZ, NIIF, PLI, semiconductor plants",
+      "theme": "Industry, standards and infrastructure policy",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2023,
+       2026
+      ],
+      "core": "Government promotes industry through zones, funds and incentives: National Investment and Manufacturing Zones under the 2011 manufacturing policy, the NIIF infrastructure fund (not a NITI Aayog organ), production-linked incentives and approved semiconductor plants.",
+      "twist": "2016 asked where the first NIMZ was proposed, 2017 tested NIIF's status and corpus, 2023 referred to PLI take-up by firms, and 2026 matched semiconductor plants to states.",
+      "pyqs": [
+       {
+        "id": "2016-gs-061",
+        "year": 2016,
+        "format": "direct",
+        "stem": "Recently, India’s first ‘National Investment and Manufacturing Zone’ was proposed to be set up in",
+        "options": {
+         "a": "Andhra Pradesh",
+         "b": "Gujarat",
+         "c": "Maharashtra",
+         "d": "Uttar Pradesh"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2017-gs-055",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to ‘National Investment and Infrastructure Fund’, which of the following statements is/are correct?\n\n1. It is an organ of NITI Aayog.\n2. It has a corpus of ₹ 4,00,000 crore at present.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2023-gs-088",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nIndia accounts for 3.2% of global export of goods.\n\n**Statement-II:**  \nMany local companies and some foreign companies operating in India have taken advantage of India’s ‘Production-linked Incentive’ scheme.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-083",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Which one of the following pairs of semiconductor plants in India and their locations is ***not*** correctly matched?",
+        "options": {
+         "a": "CG Power and Industrial Solutions Pvt. Ltd. in partnership with Renesas Electronics and STARS Microelectronics : Gujarat",
+         "b": "Tata Semiconductor Assembly and Test Pvt. Ltd. : Assam",
+         "c": "HCL-Foxconn Joint Venture India Chip Ltd. : Madhya Pradesh",
+         "d": "SicSem Pvt. Ltd. : Odisha"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to measures to promote manufacturing in India, consider the following statements:\n\n1. Under the Production Linked Incentive schemes, the incentive is paid on the incremental sales, over a base year, of goods manufactured in India.\n\n2. The India Semiconductor Mission has been set up under the Ministry of Electronics and Information Technology.\n\n3. The National Manufacturing Mission announced in the Union Budget 2025-26 covers small, medium and large industries.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d",
+        "newFact": "PLI is paid on incremental sales over a base year; the India Semiconductor Mission is under MeitY; the National Manufacturing Mission (Budget 2025-26) covers small, medium and large industries."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-07",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "agriculture-food",
+     "concept": {
+      "id": "economy--agriculture-food-and-farm-support--schemes-aimed-at-small-and-marginal-farmers",
+      "name": "Schemes aimed at small and marginal farmers",
+      "theme": "Agriculture, food and farm support",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2023,
+       2025
+      ],
+      "core": "Several farm schemes are pitched at small, marginal and tribal farmers: the millets initiative (INSIMP) using a cluster approach, 'Small Farmer Large Field' where farmers synchronise operations while keeping their own land, and the Rashtriya Gokul Mission for indigenous cattle mostly owned by poor households.",
+      "twist": "2016 asked the features of INSIMP, 2023 what 'Small Farmer Large Field' means, and 2025 why the Gokul Mission matters for the rural poor.",
+      "pyqs": [
+       {
+        "id": "2016-gs-048",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "With reference to ‘Initiative for Nutritional Security through Intensive Millets Promotion’, which of the following statements is/are correct?\n\n1. This initiative aims to demonstrate the improved production and post-harvest technologies, and to demonstrate value addition techniques, in an integrated manner, with cluster approach.\n2. Poor, small, marginal and tribal farmers have larger stake in this scheme.\n3. An important objective of the scheme is to encourage farmers of commercial crops to shift to millet cultivation by offering them free kits of critical inputs of nutrients and microirrigation equipment.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-026",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Which one of the following best describes the concept of ‘Small Farmer Large Field’?",
+        "options": {
+         "a": "Resettlement of a large number of people, uprooted from their countries due to war, by giving them a large cultivable land which they cultivate collectively and share the produce",
+         "b": "Many marginal farmers in an area organize themselves into groups and synchronize and harmonize selected agricultural operations",
+         "c": "Many marginal farmers in an area together make a contract with a corporate body and surrender their land to the corporate body for a fixed term for which the corporate body makes a payment of agreed amount to the farmers",
+         "d": "A company extends loans, technical knowledge and material inputs to a number of small farmers in an area so that they produce the agricultural commodity required by the company for its manufacturing process and commercial production"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-030",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements about the Rashtriya Gokul Mission:\n\nI. It is important for the upliftment of rural poor as majority of low producing indigenous animals are with small and marginal farmers and landless labourers.\n\nII. It was initiated to promote indigenous cattle and buffalo rearing and conservation in a scientific and holistic manner.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I only",
+         "b": "II only",
+         "c": "Both I and II",
+         "d": "Neither I nor II"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n1. PM-KISAN is a Central Sector Scheme, the entire cost of which is borne by the Government of India.\n\n2. At present, only small and marginal farmers, that is those holding up to two hectares of cultivable land, are eligible for the benefit under PM-KISAN.\n\n3. The Pradhan Mantri Kisan Maan-Dhan Yojana is a voluntary and contributory pension scheme meant for small and marginal farmers.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c",
+        "newFact": "PM-KISAN is a fully centrally funded scheme now open to all landholding farmer families; PM Kisan Maan-Dhan is a contributory pension scheme only for small and marginal farmers."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-08",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "public-finance",
+     "concept": {
+      "id": "economy--budget-deficits-and-taxation--capital-vs-revenue-classifying-receipts-and-expenditure",
+      "name": "Capital vs revenue: classifying receipts and expenditure",
+      "theme": "Budget, deficits and taxation",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2022,
+       2025
+      ],
+      "core": "Capital receipts create a liability or reduce assets (borrowings, disinvestment, loan recoveries); capital expenditure creates assets or reduces liabilities (roads, machinery, loans to States). Interest received is a revenue receipt.",
+      "twist": "2016 asked what sits in the capital budget, 2022 applied the idea to a company's spending (new technology is capital expenditure), and 2025 asked about capital receipts and whether interest received creates a liability.",
+      "pyqs": [
+       {
+        "id": "2016-gs-012",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "Which of the following is/are included in the capital budget of the Government of India?\n\n1. Expenditure on acquisition of assets like roads, buildings, machinery, etc.\n2. Loans received from foreign governments\n3. Loans and advances granted to the States and Union Territories\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-009",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to the expenditure made by an organisation or a company, which of the following statements is/are correct?\n\n1. Acquiring new technology is capital expenditure.\n2. Debt financing is considered capital expenditure, while equity financing is considered revenue expenditure.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-010",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. Capital receipts create a liability or cause a reduction in the assets of the Government.\n\nII. Borrowings and disinvestment are capital receipts.\n\nIII. Interest received on loans creates a liability of the Government.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following items of expenditure of the Union Government:\n\n1. Grants given to State Governments for the creation of capital assets\n\n2. Subscription to the share capital of a public sector bank\n\n3. Interest paid on market loans\n\n4. Purchase of fighter aircraft for the Air Force\n\nHow many of the above are classified as capital expenditure in the Union Budget?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b",
+        "newFact": "Grants for creating capital assets and interest payments are revenue expenditure; equity put into a public sector bank and defence equipment are capital expenditure."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-09",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "industry-infrastructure",
+     "concept": {
+      "id": "economy--energy-mining-and-natural-resources--mining-law-minor-minerals-and-district-mineral-foundations",
+      "name": "Mining law: minor minerals and District Mineral Foundations",
+      "theme": "Energy, mining and natural resources",
+      "strength": "same-fact",
+      "askedIn": [
+       2016,
+       2019,
+       2025
+      ],
+      "core": "Under the MMDR Act the Centre notifies what counts as a minor mineral (ordinary sand is one) but State governments make the concession rules and rules against illegal mining; District Mineral Foundations work for people affected by mining.",
+      "twist": "2016 asked the purpose of DMFs, 2019 tested who frames rules for minor minerals, and 2025 re-asked the same Centre-State split as an assertion-reason pair.",
+      "pyqs": [
+       {
+        "id": "2016-gs-062",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "What is/are the purpose/purposes of ‘District Mineral Foundations’ in India?\n\n1. Promoting mineral exploration activities in mineral-rich districts\n2. Protecting the interests of the persons affected by mining operations\n3. Authorizing State Governments to issue licences for mineral exploration\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2019-gs-062",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "With reference to the management of minor minerals in India, consider the following statements:\n\n1. Sand is a ‘minor mineral’ according to the prevailing law in the country.\n2. State Governments have the power to grant mining leases of minor minerals, but the powers regarding the formation of rules related to the grant of minor minerals lie with the Central Government.\n3. State Governments have the power to frame rules to prevent illegal mining of minor minerals.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-089",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nIn India, State Governments have no power for making rules for grant of concessions in respect of extraction of minor minerals even though such minerals are located in their territories.\n\n**Statement II:**  \nIn India, the Central Government has the power to notify minor minerals under the relevant law.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the District Mineral Foundation and the taxation of minerals in India, consider the following statements:\n\n1. A District Mineral Foundation is set up by the State Government as a non-profit trust in a district affected by mining operations.\n\n2. The money of the Foundation comes from a share that the State Government sets apart out of the royalty it collects on minerals.\n\n3. Under the Constitution, taxes on mineral rights are a subject of the State List, subject to any limitations imposed by Parliament by law relating to mineral development.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c",
+        "newFact": "A DMF is a non-profit trust set up by the State and funded by lease holders over and above royalty; taxes on mineral rights are in the State List, subject to limits set by Parliament."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-10",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "financial-markets",
+     "concept": {
+      "id": "economy--financial-markets-and-instruments--bond-risk-seniority-over-shareholders-sovereign-backing-and-",
+      "name": "Bond risk: seniority over shareholders, sovereign backing and yields",
+      "theme": "Financial markets and instruments",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2024,
+       2025
+      ],
+      "core": "Bondholders are lenders and are repaid before shareholders, so bonds carry less risk than stocks; government bonds are backed by the state's credit rather than hard assets, and their yields move with central bank actions, inflation and foreign interest rates.",
+      "twist": "2021 asked what influences Indian bond yields (including the US Fed), 2024 used assertion-reason on a US debt default, and 2025 used a three-statement format on bondholders vs stockholders.",
+      "pyqs": [
+       {
+        "id": "2021-gs-006",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Indian Government Bond Yields are influenced by which of the following?\n\n1. Actions of the United States Federal Reserve\n2. Actions of the Reserve Bank of India\n3. Inflation and short-term interest rates\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-051",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nIf the United States of America (USA) were to default on its debt, holders of US Treasury Bonds will not be able to exercise their claims to receive payment.\n\n**Statement-II:**  \nThe USA Government debt is not backed by any hard assets, but only by the faith of the Government.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-007",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nAs regards returns from an investment in a company, generally, bondholders are considered to be relatively at lower risk than stockholders.\n\n**Statement II:**  \nBondholders are lenders to a company whereas stockholders are its owners.\n\n**Statement III:**  \nFor repayment purpose, bondholders are prioritized over stockholders by a company.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+         "b": "Both Statement I and Statement II are correct and Statement I explains Statement II",
+         "c": "Only one of the Statements II and III is correct and that explains Statement I",
+         "d": "Neither Statement II nor Statement III is correct"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "In the context of the bond market, an 'inverted yield curve' refers to a situation in which",
+        "options": {
+         "a": "short-term government securities carry higher yields than long-term government securities",
+         "b": "government securities carry higher yields than corporate bonds of the same maturity",
+         "c": "the price of a bond and the yield on it move in the same direction",
+         "d": "the yield on a government security is lower than the current rate of inflation"
+        },
+        "answer": "a",
+        "newFact": "An inverted yield curve means short-term government securities yield more than long-term ones, and is read as a sign of an expected slowdown."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-11",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "industry-infrastructure",
+     "concept": {
+      "id": "economy--industry-standards-and-infrastructure-policy--economic-bodies-and-parent-ministries-tea-board-coir-board-c",
+      "name": "Economic bodies and parent ministries (Tea Board, Coir Board, CCO, QCI)",
+      "theme": "Industry, standards and infrastructure policy",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2022,
+       2025
+      ],
+      "core": "UPSC tests the legal status and parent ministry of economic bodies: the Tea Board is statutory and under the Commerce Ministry, the Coir Board is under the MSME Ministry, the Labour Bureau compiles industrial dispute data, and the Quality Council of India was set up jointly by government and industry.",
+      "twist": "2017 asked how QCI was set up and its chair chosen, 2022 asked about the Labour Bureau, the Coal Controller's Organisation and the Tea Board, and 2025 matched boards to the wrong ministries.",
+      "pyqs": [
+       {
+        "id": "2017-gs-039",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to ‘Quality Council of India (QCI)’, consider the following statements:\n\n1. QCI was set up jointly by the Government of India and the Indian Industry.\n2. Chairman of QCI is appointed by the Prime Minister on the recommendations of the industry to the Government.\n\nWhich of the above statements is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-071",
+        "year": 2022,
+        "format": "direct",
+        "stem": "In India, which one of the following compiles information on industrial disputes, closures, retrenchments and lay-offs in factories employing workers?",
+        "options": {
+         "a": "Central Statistics Office",
+         "b": "Department for Promotion of Industry and Internal Trade",
+         "c": "Labour Bureau",
+         "d": "National Technical Manpower Information System"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-072",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "In India, what is the role of the Coal Controller’s Organization (CCO)?\n\n1. CCO is the major source of Coal Statistics in Government of India.\n2. It monitors progress of development of Captive Coal/Lignite blocks.\n3. It hears any objection to the Government’s notification relating to acquisition of coal-bearing areas.\n4. It ensures that coal mining companies deliver the coal to end users in the prescribed time.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "3 and 4 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 4"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-079",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to the “Tea Board” in India, consider the following statements:\n\n1. The Tea Board is a statutory body.\n2. It is a regulatory body attached to the Ministry of Agriculture and Farmers Welfare.\n3. The Tea Board’s Head Office is situated in Bengaluru.\n4. The Board has overseas offices at Dubai and Moscow.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 3",
+         "b": "2 and 4",
+         "c": "3 and 4",
+         "d": "1 and 4"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-057",
+        "year": 2025,
+        "format": "pairs-how-many",
+        "stem": "With reference to India, consider the following pairs:\n\n|  | Organization | Union Ministry |\n|---|---|---|\n| I. | The National Automotive Board | Ministry of Commerce and Industry |\n| II. | The Coir Board | Ministry of Heavy Industries |\n| III. | The National Centre for Trade Information | Ministry of Micro, Small and Medium Enterprises |\n\nHow many of the above pairs are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Commodity board) |  | List II (Headquarters) |\n|---|---|---|---|\n| A. | Coffee Board | 1. | Kottayam |\n| B. | Rubber Board | 2. | Guntur |\n| C. | Spices Board | 3. | Bengaluru |\n| D. | Tobacco Board | 4. | Kochi |\n\nCode:",
+        "options": {
+         "a": "A-3, B-1, C-4, D-2",
+         "b": "A-3, B-4, C-1, D-2",
+         "c": "A-4, B-1, C-3, D-2",
+         "d": "A-3, B-1, C-2, D-4"
+        },
+        "answer": "a",
+        "newFact": "Coffee Board: Bengaluru; Rubber Board: Kottayam; Spices Board: Kochi; Tobacco Board: Guntur; all are statutory boards under the Department of Commerce."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-12",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "financial-markets",
+     "concept": {
+      "id": "economy--external-sector-and-exchange-rates--how-us-fed-tightening-and-capital-flows-hit-india",
+      "name": "How US Fed tightening and capital flows hit India",
+      "theme": "External sector and exchange rates",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2022
+      ],
+      "core": "When the US Federal Reserve raises rates, foreign capital can leave India, pushing up bond yields and the rupee cost of servicing external commercial borrowings.",
+      "twist": "2021 asked what influences Indian bond yields (Fed, RBI, inflation); 2022 traced the chain from Fed tightening to capital flight to ECB costs (question dropped).",
+      "pyqs": [
+       {
+        "id": "2021-gs-006",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Indian Government Bond Yields are influenced by which of the following?\n\n1. Actions of the United States Federal Reserve\n2. Actions of the Reserve Bank of India\n3. Inflation and short-term interest rates\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-061",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Tight monetary policy of US Federal Reserve could lead to capital flight.\n2. Capital flight may increase the interest cost of firms with existing External Commercial Borrowings (ECBs).\n3. Devaluation of domestic currency decreases the currency risk associated with ECBs.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": null
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nOther things being equal, a rise in the policy interest rate of the United States Federal Reserve tends to make the rupee appreciate against the US dollar.\n\n**Statement II:**  \nHigher interest rates in the United States make dollar assets more attractive to foreign portfolio investors than assets in emerging markets such as India.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "d",
+        "newFact": "A US rate rise pulls portfolio money out of India, raises the demand for dollars and so tends to depreciate the rupee."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-13",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "international-economic-bodies",
+     "concept": {
+      "id": "economy--international-economic-institutions-and-trade-agreements--rescue-and-debt-relief-esm-imf-rapid-windows-g20-common-fram",
+      "name": "Rescue and debt relief: ESM, IMF rapid windows, G20 Common Framework",
+      "theme": "International economic institutions and trade agreements",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2022
+      ],
+      "core": "Distressed economies get help through dedicated mechanisms: the European Stability Mechanism lends to eurozone countries, the IMF's rapid windows meet urgent balance-of-payments needs, and the G20 Common Framework (with the Paris Club) restructures debts of low-income countries.",
+      "twist": "2016 asked what the ESM is; 2022 asked which body runs the rapid lending windows and what the G20 Common Framework does.",
+      "pyqs": [
+       {
+        "id": "2016-gs-082",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘European Stability Mechanism’, sometimes seen in the news, is an",
+        "options": {
+         "a": "agency created by EU to deal with the impact of millions of refugees arriving from Middle East",
+         "b": "agency of EU that provides financial assistance to eurozone countries",
+         "c": "agency of EU to deal with all the bilateral and multilateral agreements on trade",
+         "d": "agency of EU to deal with the conflicts arising among the member countries"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-001",
+        "year": 2022,
+        "format": "direct",
+        "stem": "“Rapid Financing Instrument” and “Rapid Credit Facility” are related to the provisions of lending by which one of the following?",
+        "options": {
+         "a": "Asian Development Bank",
+         "b": "International Monetary Fund",
+         "c": "United Nations Environment Programme Finance Initiative",
+         "d": "World Bank"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-004",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to the “G20 Common Framework”, consider the following statements:\n\n1. It is an initiative endorsed by the G20 together with the Paris Club.\n2. It is an initiative to support Low Income Countries with unsustainable debt.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "The 'Paris Club', often mentioned in the context of sovereign debt, is",
+        "options": {
+         "a": "an informal group of commercial banks that reschedules the loans owed to them by governments",
+         "b": "an informal group of creditor governments that reschedules the official debts owed to them by countries in difficulty",
+         "c": "a committee of the OECD that sets common terms for officially supported export credits",
+         "d": "a forum of the finance ministers of the countries that use the euro as their currency"
+        },
+        "answer": "b",
+        "newFact": "The Paris Club is an informal group of official creditor countries; the London Club is its counterpart for commercial banks; India is only an ad hoc participant."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-14",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "external-sector",
+     "concept": {
+      "id": "economy--external-sector-and-exchange-rates--what-counts-as-fdi-and-why-it-is-preferred",
+      "name": "What counts as FDI and why it is preferred",
+      "theme": "External sector and exchange rates",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2021
+      ],
+      "core": "FDI is a lasting equity stake, so it is a largely non-debt creating flow; India counts some equity-linked instruments (convertible bonds, depository receipts, some FII investment) as FDI but not NRI deposits.",
+      "twist": "2020 asked the key characteristic of FDI (non-debt creating); 2021 asked which instruments can be included in FDI.",
+      "pyqs": [
+       {
+        "id": "2020-gs-051",
+        "year": 2020,
+        "format": "direct",
+        "stem": "With reference to Foreign Direct Investment in India, which one of the following is considered its major characteristic?",
+        "options": {
+         "a": "It is the investment through capital instruments essentially in a listed company.",
+         "b": "It is a largely non-debt creating capital flow.",
+         "c": "It is the investment which involves debt-servicing.",
+         "d": "It is the investment made by foreign institutional investors in the Government securities."
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-007",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following:\n\n1. Foreign currency convertible bonds\n2. Foreign institutional investment with certain conditions\n3. Global depository receipts\n4. Non-resident external deposits\n\nWhich of the above can be included in Foreign Direct Investments?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "3 only",
+         "c": "2 and 4",
+         "d": "1 and 4"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to foreign investment in India, consider the following statements:\n\n1. Any investment by a person resident outside India in the equity instruments of an unlisted Indian company is treated as foreign direct investment, whatever its size.\n\n2. An investment by a foreign investor of ten per cent or more of the paid-up equity capital of a listed Indian company is treated as foreign direct investment.\n\n3. Foreign direct investment is prohibited in lottery business, chit funds and Nidhi companies.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d",
+        "newFact": "Foreign equity in an unlisted company is always FDI; in a listed company it is FDI at 10% or more; FDI is barred in lottery, chit funds and Nidhi companies."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-15",
+     "kind": "concept",
+     "subject": "economy",
+     "topic": "poverty-employment-inclusion",
+     "concept": {
+      "id": "economy--pensions-labour-and-poverty--labour-law-fixed-term-work-maternity-benefit-casual-workers",
+      "name": "Labour law: fixed-term work, maternity benefit, casual workers",
+      "theme": "Pensions, labour and poverty",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2021
+      ],
+      "core": "Labour rules define worker protections: fixed-term employment ends automatically at the end of the term, the 2017 maternity amendment gives 26 weeks' paid leave (reduced for women with two or more children), and benefits such as EPF do not cover every casual worker.",
+      "twist": "2019 asked twice (fixed-term employment rules and the maternity amendment); 2021 asked which protections apply to all casual workers.",
+      "pyqs": [
+       {
+        "id": "2019-gs-060",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nAs per the Industrial Employment (Standing Orders) Central (Amendment) Rules, 2018\n\n1. if rules for fixed-term employment are implemented, it becomes easier for the firms/companies to lay off workers\n2. no notice of termination of employment shall be necessary in the case of temporary workman\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2019-gs-076",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "Which of the following statements is/are correct regarding the Maternity Benefit (Amendment) Act, 2017?\n\n1. Pregnant women are entitled for three months pre-delivery and three months post-delivery paid leave.\n2. Enterprises with crèches must allow the mother minimum six crèche visits daily.\n3. Women with two children get reduced entitlements.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-002",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "With reference to casual workers employed in India, consider the following statements:\n\n1. All casual workers are entitled for Employees Provident Fund coverage.\n2. All casual workers are entitled for regular working hours and overtime payment.\n3. The government can by a notification specify that an establishment or industry shall pay wages only through its bank account.\n\nWhich of the above statements are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the four Labour Codes brought into force in India in November 2025, consider the following statements:\n\n1. The four Codes together replaced twenty-nine central labour laws.\n\n2. Under the Code on Wages, a statutory minimum wage applies only to workers in the employments listed in a schedule.\n\n3. A fixed-term employee becomes eligible for gratuity only after five years of continuous service.\n\n4. Aggregators are required to contribute a part of their annual turnover for the social security of gig workers and platform workers.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 4 only",
+         "b": "2 and 3 only",
+         "c": "1, 2 and 4 only",
+         "d": "1, 3 and 4 only"
+        },
+        "answer": "a",
+        "newFact": "The four Labour Codes replaced 29 laws; minimum wages now cover all workers; fixed-term employees get gratuity after one year; aggregators pay 1-2% of turnover for gig and platform workers."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-16",
+     "kind": "new",
+     "subject": "economy",
+     "topicHint": "industry-infrastructure"
+    },
+    {
+     "slot": "mk27b-economy-17",
+     "kind": "new",
+     "subject": "economy",
+     "topicHint": "financial-markets"
+    },
+    {
+     "slot": "mk27b-economy-18",
+     "kind": "concept",
+     "spare": true,
+     "subject": "economy",
+     "topic": "agriculture-food",
+     "concept": {
+      "id": "economy--agriculture-food-and-farm-support--rural-and-farm-credit-delivery-lead-bank-cooperative-banks-k",
+      "name": "Rural and farm credit delivery: Lead Bank, cooperative banks, KCC",
+      "theme": "Agriculture, food and farm support",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2020
+      ],
+      "core": "Rural credit flows through the Lead Bank Scheme (with its Service Area Approach), a three-tier cooperative structure in which DCCBs fund PACS, and the Kisan Credit Card for short-term crop, post-harvest and household consumption needs.",
+      "twist": "2019 asked under which scheme the Service Area Approach worked, and 2020 asked twice: whether DCCBs lend more than commercial banks and what KCC credit may be used for.",
+      "pyqs": [
+       {
+        "id": "2019-gs-061",
+        "year": 2019,
+        "format": "direct",
+        "stem": "The Service Area Approach was implemented under the purview of",
+        "options": {
+         "a": "Integrated Rural Development Programme",
+         "b": "Lead Bank Scheme",
+         "c": "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+         "d": "National Skill Development Mission"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2020-gs-059",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. In terms of short-term credit delivery to the agriculture sector, District Central Cooperative Banks (DCCBs) deliver more credit in comparison to Scheduled Commercial Banks and Regional Rural Banks.\n2. One of the most important functions of DCCBs is to provide funds to the Primary Agricultural Credit Societies.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2020-gs-066",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "Under the Kisan Credit Card scheme, short-term credit support is given to farmers for which of the following purposes?\n\n1. Working capital for maintenance of farm assets\n2. Purchase of combine harvesters, tractors and mini trucks\n3. Consumption requirements of farm households\n4. Post-harvest expenses\n5. Construction of family house and setting up of village cold storage facility\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 5 only",
+         "b": "1, 3 and 4 only",
+         "c": "2, 3, 4 and 5 only",
+         "d": "1, 2, 3, 4 and 5"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "The Rural Infrastructure Development Fund, which is maintained by NABARD and from which State Governments borrow for rural roads, irrigation and similar works, gets its money mainly from",
+        "options": {
+         "a": "an annual grant from the budget of the Ministry of Rural Development",
+         "b": "deposits of commercial banks that fall short of their priority sector targets",
+         "c": "the proceeds of the Agriculture Infrastructure and Development Cess",
+         "d": "long-term bonds sold by NABARD to the State Cooperative Banks"
+        },
+        "answer": "b",
+        "newFact": "The Rural Infrastructure Development Fund in NABARD is financed by deposits of commercial banks that fall short of their priority sector lending targets."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-economy-19",
+     "kind": "concept",
+     "spare": true,
+     "subject": "economy",
+     "topic": "national-income-growth",
+     "concept": {
+      "id": "economy--basic-economic-concepts-and-development--what-changed-after-the-1991-reforms",
+      "name": "What changed after the 1991 reforms",
+      "theme": "Basic economic concepts and development",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2020
+      ],
+      "core": "After 1991 agriculture's share of GDP kept falling while exports, FDI and reserves rose; rural areas saw growth in the non-farm economy but slower employment growth.",
+      "twist": "2017 asked about macro outcomes (trade share, FDI, reserves); 2020 switched to labour outcomes (rural non-farm growth, slower rural job growth).",
+      "pyqs": [
+       {
+        "id": "2017-gs-077",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Which of the following has/have occurred in India after its liberalization of economic policies in 1991?\n\n1. Share of agriculture in GDP increased enormously.\n2. Share of India’s exports in world trade increased.\n3. FDI inflows increased.\n4. India’s foreign exchange reserves increased enormously.\n\nSelect the correct answer using the codes given below:",
+        "options": {
+         "a": "1 and 4 only",
+         "b": "2, 3 and 4 only",
+         "c": "2 and 3 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2020-gs-058",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to the Indian economy after the 1991 economic liberalization, consider the following statements:\n\n1. Worker productivity (₹ per worker at 2004 – 05 prices) increased in urban areas while it decreased in rural areas.\n2. The percentage share of rural areas in the workforce steadily increased.\n3. In rural areas, the growth in non-farm economy increased.\n4. The growth rate in rural employment decreased.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 and 4 only",
+         "c": "3 only",
+         "d": "1, 2 and 4 only"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "hooksTaken": [
+  "cul-001",
+  "cul-002",
+  "cul-005",
+  "eco-001",
+  "eco-002",
+  "eco-006",
+  "eco-007",
+  "eco-008",
+  "eco-009",
+  "eco-012",
+  "eco-013",
+  "eco-021",
+  "env-003",
+  "env-005",
+  "env-008",
+  "env-009",
+  "env-012",
+  "env-014",
+  "env-015",
+  "env-026",
+  "geo-001",
+  "geo-002",
+  "geo-003",
+  "geo-004",
+  "geo-005",
+  "geo-007",
+  "geo-009",
+  "ir-001",
+  "ir-004",
+  "ir-005",
+  "ir-007",
+  "ir-009",
+  "ir-010",
+  "pol-001",
+  "pol-002",
+  "pol-003",
+  "pol-005",
+  "pol-007",
+  "pol-019",
+  "pol-020",
+  "sch-004",
+  "sch-006",
+  "sch-012",
+  "sci-001",
+  "sci-007",
+  "sci-013",
+  "sci-014",
+  "sci-017",
+  "sci-019"
+ ]
+}

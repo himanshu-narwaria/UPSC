@@ -1,0 +1,948 @@
+{
+ "group": "geography",
+ "subjects": [
+  "geography"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "round": "r2",
+ "mocks": {
+  "mock-2027-2": {
+   "label": "Second mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 12,
+   "spares": 2,
+   "formats": {
+    "pairs-code": 1,
+    "statement-reason": 1,
+    "statements-how-many": 1,
+    "direct": 2,
+    "statements-code": 7
+   },
+   "slots": [
+    {
+     "slot": "mk27b-geography-01",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--world-map-seas-borders-and-regions-in-the-news--regions-and-towns-in-the-news-matched-to-their-country",
+      "name": "Regions and towns in the news matched to their country",
+      "theme": "World map: seas, borders and regions in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2022,
+       2023,
+       2025
+      ],
+      "core": "Places tied to current conflicts or separatist movements are paired with countries: Catalonia (Spain), Crimea (Ukraine, annexed by Russia), Mindanao (Philippines), Oromia, Amhara and Tigray (Ethiopia), Kirkuk and Mosul (Iraq), Cabo Delgado (Mozambique), Donbas (Ukraine), Kachin (Myanmar). The Levant is the eastern Mediterranean shore (Syria, Lebanon, Israel, Palestine, Jordan).",
+      "twist": "2018 asked it twice (towns, then regions, with Catalonia correct); 2022 brought Catalonia back wrongly paired with Italy and asked what 'Levant' means; 2023 paired all three conflict zones wrongly ('how many correct': none); 2025 moved to European regions (Mallorca, Normandy, Sardinia), again all mismatched.",
+      "pyqs": [
+       {
+        "id": "2018-gs-037",
+        "year": 2018,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Towns sometimes mentioned in news | Country |\n|---|---|---|\n| 1. | Aleppo | Syria |\n| 2. | Kirkuk | Yemen |\n| 3. | Mosul | Palestine |\n| 4. | Mazar-i-sharif | Afghanistan |\n\nWhich of the pairs given above are correctly matched?",
+        "options": {
+         "a": "1 and 2",
+         "b": "1 and 4",
+         "c": "2 and 3",
+         "d": "3 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2018-gs-090",
+        "year": 2018,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Regions sometimes mentioned in news | Country |\n|---|---|---|\n| 1. | Catalonia | Spain |\n| 2. | Crimea | Hungary |\n| 3. | Mindanao | Philippines |\n| 4. | Oromia | Nigeria |\n\nWhich of the pairs given above are correctly matched?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "3 and 4 only",
+         "c": "1 and 3 only",
+         "d": "2 and 4 only"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-026",
+        "year": 2022,
+        "format": "direct",
+        "stem": "The term “Levant” often heard in the news roughly corresponds to which of the following regions?",
+        "options": {
+         "a": "Region along the eastern Mediterranean shores",
+         "b": "Region along North African shores stretching from Egypt to Morocco",
+         "c": "Region along Persian Gulf and Horn of Africa",
+         "d": "The entire coastal areas of Mediterranean Sea"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-088",
+        "year": 2022,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Region often mentioned in the news | Country |\n| --- | --- | --- |\n| 1. | Anatolia | Turkey |\n| 2. | Amhara | Ethiopia |\n| 3. | Cabo Delgado | Spain |\n| 4. | Catalonia | Italy |\n\nHow many pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one pair",
+         "b": "Only two pairs",
+         "c": "Only three pairs",
+         "d": "All four pairs"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-097",
+        "year": 2023,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Area of conflict mentioned in news | Country where it is located |\n| --- | --- | --- |\n| 1. | Donbas | Syria |\n| 2. | Kachin | Ethiopia |\n| 3. | Tigray | North Yemen |\n\nHow many of the above pairs are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-080",
+        "year": 2025,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Region | Country |\n|---|---|---|\n| I. | Mallorca | Italy |\n| II. | Normandy | Spain |\n| III. | Sardinia | France |\n\nIn how many of the above rows is the given information correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following pairs:\n\n|  | Region often mentioned in the news | Country |\n|---|---|---|\n| 1. | Kursk | Ukraine |\n| 2. | North Kivu | Democratic Republic of the Congo |\n| 3. | Darfur | South Sudan |\n| 4. | Rakhine | Myanmar |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b",
+        "newFact": "Kursk is in Russia, North Kivu in the DR Congo, Darfur in Sudan, Rakhine in Myanmar."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-02",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--earth-s-interior-rocks-and-landforms--volcanoes-what-they-emit-and-active-volcanoes-in-the-news",
+      "name": "Volcanoes: what they emit and active volcanoes in the news",
+      "theme": "Earth's interior, rocks and landforms",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2024,
+       2026
+      ],
+      "core": "Eruptions release lava, pyroclastic debris, ash and dust, and gases including water vapour, sulphur and nitrogen compounds. Know named active volcanoes: Barren Island in the Andaman Sea (India's only active one) and Tungurahua in Ecuador's Andes.",
+      "twist": "2018 tested Barren Island's location and activity; 2024 asked how many of four items are volcanic products (all four); 2026 asked the country of Tungurahua after its 2025 UNESCO Geopark listing.",
+      "pyqs": [
+       {
+        "id": "2018-gs-085",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Barren Island volcano is an active volcano located in the Indian territory.\n2. Barren Island lies about 140 km east of Great Nicobar.\n3. The last time the Barren Island volcano erupted was in 1991 and it has remained inactive since then.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3",
+         "c": "3 only",
+         "d": "1 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-003",
+        "year": 2024,
+        "format": "statements-how-many",
+        "stem": "Consider the following:\n\n1. Pyroclastic debris\n2. Ash and dust\n3. Nitrogen compounds\n4. Sulphur compounds\n\nHow many of the above are products of volcanic eruptions?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-031",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Tungurahua Volcano, which was declared a Global Geopark by UNESCO in 2025, is situated in which one among the following countries?",
+        "options": {
+         "a": "Ecuador",
+         "b": "Peru",
+         "c": "Bolivia",
+         "d": "Colombia"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the types of volcanoes, consider the following statements:\n\n1. Shield volcanoes are built mostly of basalt and are not steep, because the lava is very fluid when erupted.\n\n2. Composite volcanoes erupt lava that is hotter and more fluid than basalt.\n\n3. The Deccan Traps were built by repeated explosive eruptions of composite volcanoes.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a",
+        "newFact": "Shield volcanoes are of fluid basalt; composite volcanoes of cooler, viscous lava; the Deccan Traps are flood basalts fed through fissures."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-03",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--earth-s-interior-rocks-and-landforms--world-mountain-ranges-type-and-the-countries-they-cross",
+      "name": "World mountain ranges: type and the countries they cross",
+      "theme": "Earth's interior, rocks and landforms",
+      "strength": "same-concept",
+      "askedIn": [
+       2024,
+       2025,
+       2026
+      ],
+      "core": "Young fold mountains: Alps, Andes, Himalayas; old fold mountains: Appalachians; block mountains: Vosges and Black Forest on either side of the Rhine rift. The Andes run through Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina, not Brazil or Paraguay.",
+      "twist": "2024 used three-column rows (region, range, type) with the Vosges and Alps as traps; 2025 asked how many of six South American countries the Andes cross; 2026 asked which Andean country has Tungurahua.",
+      "pyqs": [
+       {
+        "id": "2024-gs-010",
+        "year": 2024,
+        "format": "pairs-how-many",
+        "stem": "Consider the following information:\n\n|  | Region | Name of the mountain range | Type of mountain |\n| --- | --- | --- | --- |\n| 1. | Central Asia | Vosges | Fold mountain |\n| 2. | Europe | Alps | Block mountain |\n| 3. | North America | Appalachians | Fold mountain |\n| 4. | South America | Andes | Fold mountain |\n\nIn how many of the above rows is the given information correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-022",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following countries:\n\nI. Bolivia\n\nII. Brazil\n\nIII. Colombia\n\nIV. Ecuador\n\nV. Paraguay\n\nVI. Venezuela\n\nAndes mountains pass through how many of the above countries?",
+        "options": {
+         "a": "Only two",
+         "b": "Only three",
+         "c": "Only four",
+         "d": "Only five"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-031",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Tungurahua Volcano, which was declared a Global Geopark by UNESCO in 2025, is situated in which one among the following countries?",
+        "options": {
+         "a": "Ecuador",
+         "b": "Peru",
+         "c": "Bolivia",
+         "d": "Colombia"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the mountains of the world, consider the following statements:\n\n1. The Atlas Mountains extend across Morocco, Algeria and Tunisia.\n\n2. The highest part of the Drakensberg lies along the border of South Africa and Lesotho.\n\n3. The Ural Mountains, among the oldest mountain ranges still standing, form part of the conventional boundary between Europe and Asia.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d",
+        "newFact": "The Atlas spans Morocco, Algeria and Tunisia; the Drakensberg is on the South Africa-Lesotho border; the Urals are old mountains dividing Europe from Asia."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-04",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--india-hills-coasts-islands-and-state-boundaries--andaman-and-nicobar-islands-position-volcano-and-climate",
+      "name": "Andaman and Nicobar Islands: position, volcano and climate",
+      "theme": "India: hills, coasts, islands and State boundaries",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2018,
+       2026
+      ],
+      "core": "Great Nicobar is closest to Sumatra, across the Six Degree Channel. Barren Island, north-east of Port Blair, is India's only active volcano and has erupted many times since 1991. The islands have a humid tropical maritime climate with rain from both the south-west and north-east monsoons; January to April is the drier spell.",
+      "twist": "2017 asked the nearest landmass to Great Nicobar; 2018 gave statements on Barren Island's status, location and eruption history; 2026 turned to the islands' climate and rainy months.",
+      "pyqs": [
+       {
+        "id": "2017-gs-098",
+        "year": 2017,
+        "format": "direct",
+        "stem": "Which of the following is geographically closest to Great Nicobar?",
+        "options": {
+         "a": "Sumatra",
+         "b": "Borneo",
+         "c": "Java",
+         "d": "Sri Lanka"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2018-gs-085",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Barren Island volcano is an active volcano located in the Indian territory.\n2. Barren Island lies about 140 km east of Great Nicobar.\n3. The last time the Barren Island volcano erupted was in 1991 and it has remained inactive since then.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3",
+         "c": "3 only",
+         "d": "1 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-033",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "With reference to the climate of Andaman and Nicobar Islands, which of the following statements is/are correct?\n\n1. The climate can be defined as a humid, tropical coastal climate.\n2. It receives rainfall from both South-west monsoon and North-east monsoon.\n3. Maximum precipitation is between December and May.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Which one of the following is the correct order of these water channels from north to south?",
+        "options": {
+         "a": "Coco Channel – Duncan Passage – Ten Degree Channel – Six Degree Channel",
+         "b": "Duncan Passage – Coco Channel – Ten Degree Channel – Six Degree Channel",
+         "c": "Coco Channel – Ten Degree Channel – Duncan Passage – Six Degree Channel",
+         "d": "Coco Channel – Duncan Passage – Six Degree Channel – Ten Degree Channel"
+        },
+        "answer": "a",
+        "newFact": "North to south: Coco Channel, Duncan Passage, Ten Degree Channel, Six Degree Channel."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-05",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--india-hills-coasts-islands-and-state-boundaries--indian-hill-ranges-and-peaks-which-mountain-system-they-belo",
+      "name": "Indian hill ranges and peaks: which mountain system they belong to",
+      "theme": "India: hills, coasts, islands and State boundaries",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2023,
+       2026
+      ],
+      "core": "Amarkantak (Maikal hills) is where the Vindhya and Satpura meet; the Biligirirangan hills are where the Western and Eastern Ghats meet; Seshachalam is part of the Eastern Ghats. Nanda Devi is in the Kumaon Himalaya, Namcha Barwa marks the eastern end of the Himalaya, and Nokrek is in Meghalaya's Garo hills. The Peninsular Block has worn-down residual hills such as Veliconda and Mahendragiri.",
+      "twist": "2022 used peak-range pairs; 2023 placed three hill ranges in the wrong system and asked how many are correct (none); 2026 asked about residual hills as a feature of the Peninsular Block.",
+      "pyqs": [
+       {
+        "id": "2022-gs-025",
+        "year": 2022,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Peak | Mountains |\n| --- | --- | --- |\n| 1. | Namcha Barwa | Garhwal Himalaya |\n| 2. | Nanda Devi | Kumaon Himalaya |\n| 3. | Nokrek | Sikkim Himalaya |\n\nWhich of the pairs given above is/are correctly matched?",
+        "options": {
+         "a": "1 and 2",
+         "b": "2 only",
+         "c": "1 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-009",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\n1. Amarkantak Hills are at the confluence of Vindhya and Sahyadri Ranges.\n2. Biligirirangan Hills constitute the easternmost part of Satpura Range.\n3. Seshachalam Hills constitute the southernmost part of Western Ghats.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-034",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following geographical features or phenomena is/are associated with the Peninsular Block of India?\n\n1. Submergence of parts of the western coast due to tectonic activity\n2. Presence of residual mountain ranges such as the Veliconda hills and Mahendragiri hills\n3. Deep, V-shaped river valleys formed by fast-flowing rivers\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Which one of the following hill ranges is a part of the Satpura range?",
+        "options": {
+         "a": "Kaimur Hills",
+         "b": "Javadi Hills",
+         "c": "Mahadeo Hills",
+         "d": "Cardamom Hills"
+        },
+        "answer": "c",
+        "newFact": "Mahadeo Hills are Satpura; Kaimur is Vindhya; Javadi is Eastern Ghats; Cardamom is Western Ghats."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-06",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--land-sea-differential-heating-and-january-isotherms",
+      "name": "Land-sea differential heating and January isotherms",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Water has a higher specific heat than land, so land heats and cools faster and the land-sea contrast is sharpest in winter. In the Northern Hemisphere in January, isotherms bend equatorward over the cold continents and poleward over the warmer oceans; the warm Gulf Stream and North Atlantic Drift strengthen the bend in the North Atlantic.",
+      "twist": "2023 asked whether the contrast is greater in summer (false) with specific heat as the reason; 2024 asked January isotherm inferences, with the trap calling the Gulf Stream a cold current; 2025 repeated the January bending as Statement-I, with warmer ocean air as the correct explanation.",
+      "pyqs": [
+       {
+        "id": "2023-gs-064",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThe temperature contrast between continents and oceans is greater during summer than in winter.\n\n**Statement-II:**  \nThe specific heat of water is more than that of land surface.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-004",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Which of the following is/are correct inference/inferences from isothermal maps in the month of January?\n\n1. The isotherms deviate to the north over the ocean and to the south over the continent.\n2. The presence of cold ocean currents, Gulf Stream and North Atlantic Drift make the North Atlantic Ocean colder and the isotherms bend towards the north.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-027",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nIn January, in the Northern Hemisphere, the isotherms bend equatorward while crossing the landmasses, and poleward while crossing the oceans.\n\n**Statement II:**  \nIn January, the air over the oceans is warmer than that over the landmasses in the Northern Hemisphere.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nIn coastal areas, the local wind generally blows from the land towards the sea at night.\n\n**Statement II:**  \nAt night the sea loses heat faster than the land, so the pressure over the sea becomes higher than over the land.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "c",
+        "newFact": "At night land cools faster than sea, pressure is higher over land and the land breeze blows seaward."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-07",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--the-atmosphere-is-heated-from-below-insolation-vs-terrestria",
+      "name": "The atmosphere is heated from below: insolation vs terrestrial radiation",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Incoming short-wave sunlight mostly passes through the air and heats the ground; the ground re-radiates long-wave (infrared) energy, which water vapour, carbon dioxide and other greenhouse gases absorb. So the lower atmosphere is heated mainly by terrestrial radiation, and without this natural greenhouse effect Earth's surface would be well below freezing.",
+      "twist": "2023 asked for the one correct statement on insolation and infrared (absorbed by water vapour low down; not visible light; not two-thirds of insolation); 2024 made it a Statement-I/II pair where Statement-I wrongly says sunlight heats the air more; 2025 gave three greenhouse statements, all true.",
+      "pyqs": [
+       {
+        "id": "2023-gs-062",
+        "year": 2023,
+        "format": "direct",
+        "stem": "With reference to the Earth’s atmosphere, which one of the following statements is correct?",
+        "options": {
+         "a": "The total amount of insolation received at the equator is roughly about 10 times of that received at the poles.",
+         "b": "Infrared rays constitute roughly two-thirds of insolation.",
+         "c": "Infrared waves are largely absorbed by water vapour that is concentrated in the lower atmosphere.",
+         "d": "Infrared waves are a part of visible spectrum of electromagnetic waves of solar radiation."
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-001",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThe atmosphere is heated more by incoming solar radiation than by terrestrial radiation.\n\n**Statement-II:**  \nCarbon dioxide and other greenhouse gases in the atmosphere are good absorbers of long wave radiation.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-029",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. Without the atmosphere, temperature would be well below freezing point everywhere on the Earth’s surface.\n\nII. Heat absorbed and trapped by the atmosphere maintains our planet’s average temperature.\n\nIII. Atmosphere’s gases, like carbon dioxide, are particularly good at absorbing and trapping radiation.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and III only",
+         "b": "I and II only",
+         "c": "I, II and III",
+         "d": "II and III only"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements:\n\n1. The maximum insolation at the Earth's surface is received over the subtropical deserts rather than at the equator.\n\n2. The Earth receives slightly more insolation on 4 July, when it is at aphelion, than on 3 January.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a",
+        "newFact": "The subtropical deserts, not the equator, receive the most insolation; the Earth gets slightly more at perihelion (3 January)."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-08",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--what-the-atmosphere-holds-and-how-thick-it-is-water-vapour-d",
+      "name": "What the atmosphere holds and how thick it is: water vapour, dust, troposphere",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Water vapour falls with height and from the tropics (up to about 4%) to the poles (under 1%), so it is concentrated in the lower atmosphere. Dust is greatest in subtropical and temperate belts because of dry winds. The troposphere is about 18 km thick at the equator and about 8 km at the poles because strong convection carries heat higher at the equator.",
+      "twist": "2023 slipped the water-vapour point into an insolation question; 2024 asked about water vapour (trap: 'maximum at the poles') and troposphere thickness (Statement-I/II, both true and linked); 2025 asked dust distribution with a reversed reason ('less dry winds').",
+      "pyqs": [
+       {
+        "id": "2023-gs-062",
+        "year": 2023,
+        "format": "direct",
+        "stem": "With reference to the Earth’s atmosphere, which one of the following statements is correct?",
+        "options": {
+         "a": "The total amount of insolation received at the equator is roughly about 10 times of that received at the poles.",
+         "b": "Infrared rays constitute roughly two-thirds of insolation.",
+         "c": "Infrared waves are largely absorbed by water vapour that is concentrated in the lower atmosphere.",
+         "d": "Infrared waves are a part of visible spectrum of electromagnetic waves of solar radiation."
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-002",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThickness of the troposphere at the equator is much greater as compared to poles.\n\n**Statement-II:**  \nAt the equator, heat is transported to great heights by strong convectional currents.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-012",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "With reference to “water vapour”, which of the following statements is/are correct?\n\n1. It is a gas, the amount of which decreases with altitude.\n2. Its percentage is maximum at the poles.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-026",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nThe amount of dust particles in the atmosphere is more in subtropical and temperate areas than in equatorial and polar regions.\n\n**Statement II:**  \nSubtropical and temperate areas have less dry winds.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the Earth's atmosphere, consider the following statements:\n\n1. After nitrogen and oxygen, argon is the most abundant gas in dry air by volume, well ahead of carbon dioxide.\n\n2. The air temperature at the tropopause is lower over the equator than over the poles.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c",
+        "newFact": "Argon is the third gas of dry air; the tropopause is colder over the equator than over the poles."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-09",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "geomorphology",
+     "concept": {
+      "id": "geography--earth-s-interior-rocks-and-landforms--water-and-rocks-weathering-porosity-and-soil-from-rock",
+      "name": "Water and rocks: weathering, porosity and soil from rock",
+      "theme": "Earth's interior, rocks and landforms",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2024,
+       2025
+      ],
+      "core": "Rainwater carries dissolved carbon dioxide (weak carbonic acid, causing carbonation of rocks like limestone) and oxygen (causing oxidation of iron minerals). Porosity is pore space; permeability is whether water can flow through: chalk is porous and permeable, clay is highly porous but nearly impermeable. Weathering of Deccan basalt from fissure eruptions produced black (regur) soil.",
+      "twist": "2021 asked the parent rock of black cotton soil; 2024 used a three-statement format on rainwater's carbon dioxide and oxygen (both true, both explain); 2025 used the same format on chalk vs clay, with 'clay is not at all porous' as the false one.",
+      "pyqs": [
+       {
+        "id": "2021-gs-064",
+        "year": 2021,
+        "format": "direct",
+        "stem": "The black cotton soil of India has been formed due to the weathering of",
+        "options": {
+         "a": "brown forest soil",
+         "b": "fissure volcanic rock",
+         "c": "granite and schist",
+         "d": "shale and limestone"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-007",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nRainfall is one of the reasons for weathering of rocks.\n\n**Statement-II:**  \nRain water contains carbon dioxide in solution.\n\n**Statement-III:**  \nRain water contains atmospheric oxygen.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-II and Statement-III are correct and both of them explain Statement-I",
+         "b": "Both Statement-II and Statement-III are correct, but only one of them explains Statement-I",
+         "c": "Only one of the Statements II and III is correct and that explains Statement-I",
+         "d": "Neither Statement-II nor Statement-III is correct"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-028",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nIn the context of effect of water on rocks, chalk is known as a very permeable rock whereas clay is known as quite an impermeable or least permeable rock.\n\n**Statement II:**  \nChalk is porous and hence can absorb water.\n\n**Statement III:**  \nClay is not at all porous.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+         "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+         "c": "Only one of the Statements II and III is correct and that explains Statement I",
+         "d": "Neither Statement II nor Statement III is correct"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-10",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "world-places"
+    },
+    {
+     "slot": "mk27b-geography-11",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "climatology"
+    },
+    {
+     "slot": "mk27b-geography-12",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "india-physical"
+    },
+    {
+     "slot": "mk27b-geography-13",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "india-resources-agriculture",
+     "concept": {
+      "id": "geography--indian-agriculture-crops-area-and-growing-conditions--crop-climate-needs-and-the-states-that-grow-them",
+      "name": "Crop climate needs and the States that grow them",
+      "theme": "Indian agriculture: crops, area and growing conditions",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2022,
+       2025
+      ],
+      "core": "Cotton needs about 210 frost-free days, 50-100 cm of rain and moisture-holding soil such as black soil. Black gram is grown in both kharif and rabi. Tea is grown well beyond Assam and West Bengal (Kerala, Himachal's Kangra, Tripura, small areas elsewhere). India is the largest producer and exporter of turmeric, with Maharashtra, Telangana, Karnataka and Tamil Nadu as major States.",
+      "twist": "2020 asked twice: identify the crop from a textbook description (cotton), and the seasons of black gram; 2022 asked how many of four States grow tea (all four, per UPSC); 2025 asked statements on turmeric production.",
+      "pyqs": [
+       {
+        "id": "2020-gs-086",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to pulse production in India, consider the following statements:\n\n1. Black gram can be cultivated as both kharif and rabi crop.\n2. Green-gram alone accounts for nearly half of pulse production.\n3. In the last three decades, while the production of kharif pulses has increased, the production of rabi pulses has decreased.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-087",
+        "year": 2020,
+        "format": "direct",
+        "stem": "“The crop is subtropical in nature. A hard frost is injurious to it. It requires at least 210 frost-free days and 50 to 100 centimeters of rainfall for its growth. A light well-drained soil capable of retaining moisture is ideally suited for the cultivation of the crop.” Which one of the following is that crop?",
+        "options": {
+         "a": "Cotton",
+         "b": "Jute",
+         "c": "Sugarcane",
+         "d": "Tea"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-062",
+        "year": 2022,
+        "format": "statements-how-many",
+        "stem": "Consider the following States:\n\n1. Andhra Pradesh\n2. Kerala\n3. Himachal Pradesh\n4. Tripura\n\nHow many of the above are generally known as tea-producing States?",
+        "options": {
+         "a": "Only one State",
+         "b": "Only two States",
+         "c": "Only three States",
+         "d": "All four States"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-024",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements about turmeric during the year 2022–23:\n\nI. India is the largest producer and exporter of turmeric in the world.\n\nII. More than 30 varieties of turmeric are grown in India.\n\nIII. Maharashtra, Telangana, Karnataka and Tamil Nadu are major turmeric producing States in India.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-geography-14",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "world-resources-human",
+     "concept": {
+      "id": "geography--world-resources-who-produces-what--biofuel-feedstocks-palm-biodiesel-corn-and-sugarcane-ethanol",
+      "name": "Biofuel feedstocks: palm biodiesel, corn and sugarcane ethanol",
+      "theme": "World resources: who produces what",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2021,
+       2025
+      ],
+      "core": "Palm oil can be turned into biodiesel; ethanol in the USA is made mainly from corn and in Brazil mainly from sugarcane.",
+      "twist": "2021 put palm biodiesel among palm oil uses; 2025 asked the US-Brazil feedstock contrast as Statement-II (correct), paired with a false production ranking.",
+      "pyqs": [
+       {
+        "id": "2020-gs-084",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "According to India’s National Policy on Biofuels, which of the following can be used as raw materials for the production of biofuels?\n\n1. Cassava\n2. Damaged wheat grains\n3. Groundnut seeds\n4. Horse gram\n5. Rotten potatoes\n6. Sugar beet\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2, 5 and 6 only",
+         "b": "1, 3, 4 and 6 only",
+         "c": "2, 3, 4 and 5 only",
+         "d": "1, 2, 3, 4, 5 and 6"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2021-gs-052",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "With reference to ‘palm oil’, consider the following statements:\n\n1. The palm oil tree is native to Southeast Asia.\n2. The palm oil is a raw material for some industries producing lipstick and perfumes.\n3. The palm oil can be used to produce biodiesel.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-063",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nOf the two major ethanol producers in the world, i.e., Brazil and the United States of America, the former produces more ethanol than the latter.\n\n**Statement II:**  \nUnlike in the United States of America where corn is the principal feedstock for ethanol production, sugarcane is the principal feedstock for ethanol production in Brazil.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2029",
+        "stem": "With reference to India's National Policy on Biofuels, 2018, consider the following statements:\n\n1. It classifies second-generation (2G) ethanol as an 'Advanced Biofuel'.\n\n2. It encourages supply chains for producing biodiesel from used cooking oil and non-edible oilseeds.\n\n3. It classifies bio-CNG as an 'Advanced Biofuel'.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d",
+        "newFact": "2G ethanol and bio-CNG are 'Advanced Biofuels'; Indian biodiesel is to come from used cooking oil and non-edible oilseeds."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "hooksTaken": [
+  "cul-001",
+  "cul-002",
+  "cul-005",
+  "eco-001",
+  "eco-002",
+  "eco-006",
+  "eco-007",
+  "eco-008",
+  "eco-009",
+  "eco-012",
+  "eco-013",
+  "eco-021",
+  "env-003",
+  "env-005",
+  "env-008",
+  "env-009",
+  "env-012",
+  "env-014",
+  "env-015",
+  "env-026",
+  "geo-001",
+  "geo-002",
+  "geo-003",
+  "geo-004",
+  "geo-005",
+  "geo-007",
+  "geo-009",
+  "ir-001",
+  "ir-004",
+  "ir-005",
+  "ir-007",
+  "ir-009",
+  "ir-010",
+  "pol-001",
+  "pol-002",
+  "pol-003",
+  "pol-005",
+  "pol-007",
+  "pol-019",
+  "pol-020",
+  "sch-004",
+  "sch-006",
+  "sch-012",
+  "sci-001",
+  "sci-007",
+  "sci-013",
+  "sci-014",
+  "sci-017",
+  "sci-019"
+ ]
+}

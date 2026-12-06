@@ -6,11 +6,17 @@
     python mock_papers.py accept    # data/mock-papers/<mock>.json from drafts + verdicts, with every check
     python mock_papers.py status    # what is written, checked and accepted so far
 
+    Add --round r2 to any command for the second round (a second paper for 2027, December 2026). A round
+    keeps its plan, drafts and checks in its own folder (work/mock-papers/r2/), so the first round's record
+    stays as it was.
+
 The rules the writers and checkers follow are in MOCK-PAPERS-SPEC.md. The numbers the plan rests on come
 from mock_pattern.py (run it first; it writes data/mock-papers/pattern.json).
 
 A mock is 100 questions. About three in four sit on a concept UPSC has asked before and ask a fact it has
 not asked yet; the rest are new ground, as in every real paper. The three mocks never share a concept.
+The second round's paper shares no concept with the first 2027 paper. It may take a concept that a 2028 or
+2029 paper carries, and then its plan shows the writer that paper's question, so the fact asked is a new one.
 """
 from __future__ import annotations
 
@@ -61,6 +67,35 @@ MOCKS = {
                     "pairs-how-many": 9, "statement-reason": 13},
     },
 }
+
+# The second round: one more paper for the next exam, so a student can sit two before it. Another reading
+# inside UPSC's range: subjects close to the forecast with ancient history and environment a little up;
+# formats between 2025 and 2026 (answer codes still most, some how-many and Statement I / II).
+MOCKS_R2 = {
+    "mock-2027-2": {
+        "label": "Second mock for Prelims 2027", "year": 2027, "idPart": "2027b",
+        "reading": "Subjects close to the forecast, ancient history and environment a little heavier; formats "
+                   "between 2025 and 2026 (answer codes most, some how-many and Statement I / II).",
+        "subjects": [7, 2, 6, 4, 13, 12, 17, 16, 12, 11],
+        "formats": {"direct": 22, "statements-code": 50, "statements-how-many": 10, "pairs-code": 6,
+                    "pairs-how-many": 4, "statement-reason": 8},
+    },
+}
+ROUNDS = {
+    "r1": {"work": WORK, "mocks": MOCKS, "tags": {"mock-2027": "27", "mock-2028": "28", "mock-2029": "29"}},
+    "r2": {"work": WORK / "r2", "mocks": MOCKS_R2, "tags": {"mock-2027-2": "27b"},
+           # concepts of these papers are not used again; the hooks of every earlier round are taken
+           "excludeConceptsOf": ["mock-2027"], "after": ["r1"]},
+}
+ROUND = "r1"
+for _i, _a in enumerate(sys.argv):
+    if _a == "--round" and _i + 1 < len(sys.argv):
+        ROUND = sys.argv[_i + 1]
+if ROUND not in ROUNDS:
+    sys.exit(f"unknown round {ROUND}: one of {', '.join(ROUNDS)}")
+R = ROUNDS[ROUND]
+RWORK = R["work"]
+HOOKS = WORK / "hooks"
 
 GROUPS = {
     "history-culture": ["history-ancient", "history-medieval", "history-modern", "art-culture"],
@@ -177,11 +212,34 @@ def plan():
         if r["name"] and r["id"] in details:
             by_subject[r["subject"]].append(r)
 
-    plans = {g: {"group": g, "subjects": ss, "spec": "pipeline/MOCK-PAPERS-SPEC.md", "mocks": {}}
+    plans = {g: {"group": g, "subjects": ss, "spec": "pipeline/MOCK-PAPERS-SPEC.md", "round": ROUND, "mocks": {}}
              for g, ss in GROUPS.items()}
     used = set()
+    # a later round: leave out the concepts of the papers it must not repeat, show the writer what the
+    # other accepted papers already ask about a concept, and list the hooks earlier rounds have taken
+    in_other = defaultdict(list)
+    hooks_taken = set()
+    for earlier in R.get("after", []):
+        ew = ROUNDS[earlier]["work"]
+        for g in GROUPS:
+            pf = ew / "plan" / f"{g}.json"
+            if pf.exists():
+                for mid, pm in read(pf)["mocks"].items():
+                    if mid in R.get("excludeConceptsOf", []):
+                        used.update(s["concept"]["id"] for s in pm["slots"] if s.get("concept"))
+            df = ew / "drafts" / f"{g}.json"
+            if df.exists():
+                hooks_taken.update(q["hook"] for q in read(df).get("questions", []) if q.get("hook"))
+        for mid in ROUNDS[earlier]["mocks"]:
+            pf = DATA / f"{mid}.json"
+            if pf.exists():
+                for q in read(pf)["questions"]:
+                    if q.get("concept"):
+                        in_other[q["concept"]].append({"paper": mid, "stem": q["stem"], "options": q["options"],
+                                                       "answer": q["answer"], "newFact": q.get("newFact")})
+    excluded = len(used)
     summary = []
-    for mid, mock in MOCKS.items():
+    for mid, mock in R["mocks"].items():
         alloc = dict(zip(SUBJECT_ORDER, mock["subjects"]))
         assert sum(alloc.values()) == 100 and sum(mock["formats"].values()) == 100, mid
         fmts = deal_formats(mock, alloc, weights, rng)
@@ -262,15 +320,23 @@ def plan():
                 for _ in range(SPARES - len(pool)):
                     pm["slots"].append({"kind": "new", "spare": True, "subject": ss[0], "topicHint": None})
 
-    tag = {"mock-2027": "27", "mock-2028": "28", "mock-2029": "29"}
+    tag = R["tags"]
     for g, p in plans.items():
+        if hooks_taken:
+            p["hooksTaken"] = sorted(hooks_taken)
         for mid, pm in p["mocks"].items():
             pm["formats"] = {k: v for k, v in pm["formats"].items() if v}
             for i, slot in enumerate(pm["slots"], 1):
                 slot["slot"] = f"mk{tag[mid]}-{g}-{i:02d}"
+                c = slot.get("concept")
+                if c and in_other.get(c["id"]):
+                    c["inOtherMocks"] = in_other[c["id"]]
             # put the slot id first for readability
             pm["slots"] = [{"slot": s["slot"], **{k: v for k, v in s.items() if k != "slot"}} for s in pm["slots"]]
-        write(WORK / "plan" / f"{g}.json", p)
+        write(RWORK / "plan" / f"{g}.json", p)
+    if excluded:
+        print(f"round {ROUND}: {excluded} concepts left out (used by {', '.join(R['excludeConceptsOf'])}); "
+              f"{len(hooks_taken)} hooks already taken")
 
     print("share of new ground by subject (last five papers):",
           {s: round(v, 2) for s, v in share_new.items()})
@@ -290,7 +356,7 @@ def plan():
 def load_drafts():
     out = {}
     for g in GROUPS:
-        p = WORK / "drafts" / f"{g}.json"
+        p = RWORK / "drafts" / f"{g}.json"
         if p.exists():
             out[g] = read(p).get("questions", [])
     return out
@@ -300,7 +366,7 @@ def load_plan_slots():
     """{slot id: (group, mock id, slot)}"""
     out = {}
     for g in GROUPS:
-        p = WORK / "plan" / f"{g}.json"
+        p = RWORK / "plan" / f"{g}.json"
         if not p.exists():
             continue
         for mid, pm in read(p)["mocks"].items():
@@ -319,17 +385,22 @@ def blind():
         rows = [{"slot": q["slot"], "mock": q["mock"], "subject": q["subject"], "format": q["format"],
                  "stem": q["stem"], "options": q["options"]} for q in qs]
         rng.shuffle(rows)
-        write(WORK / "check" / f"{g}-blind.json", rows)
+        write(RWORK / "check" / f"{g}-blind.json", rows)
         print(f"{g:16s} {len(rows):3d} questions -> check/{g}-blind.json")
 
 
 def load_verdicts():
     out = {}
     for g in GROUPS:
-        p = WORK / "check" / f"{g}-verdicts.json"
+        p = RWORK / "check" / f"{g}-verdicts.json"
         if p.exists():
             for v in read(p):
                 out[v["slot"]] = v
+    # A question changed after its check goes to a fresh checker; that verdict replaces the first one.
+    p = RWORK / "check" / "recheck-verdicts.json"
+    if p.exists():
+        for v in read(p):
+            out[v["slot"]] = v
     return out
 
 
@@ -342,7 +413,7 @@ def status():
         planned = sum(1 for s in slots.values() if s[0] == g)
         qs = drafts.get(g, [])
         vs = Counter(verdicts[q["slot"]]["verdict"] for q in qs if q["slot"] in verdicts)
-        ba = WORK / "check" / f"{g}-blind-answers.json"
+        ba = RWORK / "check" / f"{g}-blind-answers.json"
         nb = len(read(ba)) if ba.exists() else 0
         print(f"{g:16s} {planned:7d} {len(qs):7d}  {vs['accept']:6d} {vs['fix']:3d} {vs['reject']:6d}  ({nb})")
 
@@ -474,7 +545,7 @@ def accept():
     slots = load_plan_slots()
     drafts = load_drafts()
     verdicts = load_verdicts()
-    over_p = WORK / "check" / "overrides.json"
+    over_p = RWORK / "check" / "overrides.json"
     overrides = read(over_p) if over_p.exists() else {}     # {slot: {"exclude": reason} | {"allow": reason}}
 
     passed, rejected = defaultdict(list), []
@@ -528,6 +599,11 @@ def accept():
     if ob.exists():
         d = read(ob)
         old += d["questions"] if isinstance(d, dict) else d
+    for earlier in R.get("after", []):
+        for emid in ROUNDS[earlier]["mocks"]:
+            pf = DATA / f"{emid}.json"
+            if pf.exists():
+                old += [{"id": q["id"], "stem": q["stem"], "options": q["options"]} for q in read(pf)["questions"]]
     copies = near_copies(everything, old)
     own = [{"id": q["slot"], "stem": q["stem"], "options": q["options"]} for q in everything]
     copies += [c for c in near_copies(everything, own, jaccard=0.7) if c[0] != c[1]]
@@ -536,10 +612,10 @@ def accept():
         print("near-copy to look at:", c, "(allowed)" if c[0] not in copy_slots else "")
 
     problems = []
-    plan_files = {g: read(WORK / "plan" / f"{g}.json") for g in GROUPS}
+    plan_files = {g: read(RWORK / "plan" / f"{g}.json") for g in GROUPS}
     rng = random.Random(SEED)
     report = {}
-    for mid, mock in MOCKS.items():
+    for mid, mock in R["mocks"].items():
         chosen = []
         for g in GROUPS:
             need = plan_files[g]["mocks"][mid]["questions"]
@@ -576,9 +652,15 @@ def accept():
             for ans, n in c.items():
                 if tot >= 8 and n / tot > 0.60:
                     problems.append(f"{mid}: with {rows} rows, '{ans} correct' is the answer in {n} of {tot}")
+        # reported, not enforced: how often the key is the longest option of a direct question (UPSC 2022-2026:
+        # 14%, and 30% longer than every other option 7%)
+        wc = lambda s: len(str(s).split())
+        direct = [q for q in ordered if q["format"] == "direct"]
+        longest = sum(1 for q in direct
+                      if wc(q["options"][q["answer"]]) > max(wc(v) for k, v in q["options"].items() if k != q["answer"]))
         out_q = []
         for i, q in enumerate(ordered, 1):
-            rec = {"id": f"mk-{mock['year']}-gs-{i:03d}", "number": i}
+            rec = {"id": f"mk-{mock.get('idPart', mock['year'])}-gs-{i:03d}", "number": i}
             for k in ("slot", "kind", "concept", "hook", "subject", "topic", "format", "difficulty", "stem",
                       "options", "answer", "explanation", "whyLikely", "newFact", "facts", "asOf", "status"):
                 rec[k] = q.get(k)
@@ -592,6 +674,7 @@ def accept():
             "difficulty": dict(Counter(q["difficulty"] for q in out_q)),
             "kind": dict(Counter(q["kind"] for q in out_q)),
             "sparesUsed": sum(1 for q in ordered if q["spare"]),
+            "keyLongest": f"{longest} of {len(direct)} direct questions",
             "codeShapes": {f"{r} rows, {t} correct": n for (r, t), n in sorted(code.items())},
             "howMany": {f"{r} rows": {str(a): n for a, n in sorted(c.items(), key=lambda kv: str(kv[0]))}
                         for r, c in sorted(hm.items())},
@@ -607,12 +690,12 @@ def accept():
             "questions": out_q,
         })
 
-    write(WORK / "rejected.json", rejected)
-    write(WORK / "accept-report.json", {"papers": report, "problems": problems,
+    write(RWORK / "rejected.json", rejected)
+    write(RWORK / "accept-report.json", {"papers": report, "problems": problems,
                                         "rejected": Counter(r["why"].split(":")[0] for r in rejected)})
     for mid, r in report.items():
         print(f"\n{mid}: {r['questions']} questions, spares used {r['sparesUsed']}")
-        for k in ("subjects", "formats", "answers", "status", "difficulty", "kind", "codeShapes", "howMany"):
+        for k in ("subjects", "formats", "answers", "status", "difficulty", "kind", "codeShapes", "howMany", "keyLongest"):
             print(f"  {k}: {r[k]}")
     print(f"\nrejected or not ready: {len(rejected)}")
     for r in rejected:
@@ -624,13 +707,13 @@ def accept():
         if strict:
             sys.exit(1)
     else:
-        print("\nall three papers pass")
+        print(f"\nall {len(report)} papers of round {ROUND} pass")
 
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "plan":
-        if (WORK / "drafts").exists() and any((WORK / "drafts").glob("*.json")) and "--force" not in sys.argv:
+        if (RWORK / "drafts").exists() and any((RWORK / "drafts").glob("*.json")) and "--force" not in sys.argv:
             sys.exit("drafts exist: a new plan would orphan them. Use --force only for a fresh round.")
         plan()
     elif cmd == "blind":

@@ -1,0 +1,525 @@
+{
+ "group": "current-ir",
+ "questions": [
+  {
+   "slot": "mk27b-current-ir-01",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--awards-sports-and-culture--books-and-films-in-the-news-subject-author-or-director",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "awards-sports-misc",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Film) |  | List II (Director) |\n|---|---|---|---|\n| A. | All We Imagine as Light | 1. | Neeraj Ghaywan |\n| B. | Homebound | 2. | Sandhya Suri |\n| C. | Laapataa Ladies | 3. | Payal Kapadia |\n| D. | Santosh | 4. | Kiran Rao |\n\nCode:",
+   "options": {
+    "a": "A-3, B-1, C-4, D-2",
+    "b": "A-3, B-2, C-4, D-1",
+    "c": "A-1, B-3, C-2, D-4",
+    "d": "A-4, B-1, C-3, D-2"
+   },
+   "answer": "a",
+   "explanation": "Four recent Indian-story films that were in the news for Cannes and the Oscars, matched with who made them.\n\n- **A-3.** *All We Imagine as Light* (2024), mostly in Malayalam, was written and directed by Payal Kapadia.\n- **B-1.** *Homebound* (2025), a Hindi film, was directed by Neeraj Ghaywan.\n- **C-4.** *Laapataa Ladies* (released abroad as *Lost Ladies*) was directed by Kiran Rao.\n- **D-2.** *Santosh*, a Hindi-language police drama, was written and directed by Sandhya Suri.\n\n**Also learn:** *All We Imagine as Light* won the Grand Prix at Cannes in 2024, the first Indian film to do so. *Laapataa Ladies* was India's entry for Best International Feature Film at the 97th Academy Awards and *Homebound* at the 98th (it was shortlisted but not nominated). *Santosh*, though in Hindi, was the United Kingdom's entry at the 97th Academy Awards.",
+   "whyLikely": "Asked in 2016, 2024 and 2026 (who a film is about, who wrote two books, who directed 'Boong'); these four films were in the news in 2024-26 and none has been asked.",
+   "newFact": "The directors of All We Imagine as Light (Payal Kapadia), Homebound (Neeraj Ghaywan), Laapataa Ladies (Kiran Rao) and Santosh (Sandhya Suri).",
+   "facts": [
+    {
+     "claim": "All We Imagine as Light was written and directed by Payal Kapadia and won the Grand Prix at Cannes 2024, the first Indian film to do so.",
+     "basis": "https://en.wikipedia.org/wiki/All_We_Imagine_as_Light"
+    },
+    {
+     "claim": "Homebound (2025) was directed by Neeraj Ghaywan; it was India's submission for Best International Feature at the 98th Academy Awards, shortlisted but not nominated.",
+     "basis": "https://en.wikipedia.org/wiki/Homebound_(2025_film)"
+    },
+    {
+     "claim": "Laapataa Ladies was directed by Kiran Rao and was India's entry for the 97th Academy Awards.",
+     "basis": "https://en.wikipedia.org/wiki/Laapataa_Ladies"
+    },
+    {
+     "claim": "Santosh was written and directed by Sandhya Suri, is in Hindi, and was the UK's entry for the 97th Academy Awards.",
+     "basis": "https://en.wikipedia.org/wiki/Santosh_(2024_film)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-02",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--awards-sports-and-culture--rules-and-records-of-global-sporting-events-and-awards",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "awards-sports-misc",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "stem": "With reference to the FIFA World Cup held in 2026, consider the following statements:\n\n1. It was the first World Cup to be contested by 48 teams.\n\n2. It was the first World Cup to be hosted jointly by three countries.\n\n3. With it, Mexico became the first country to host the World Cup for a third time.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 3",
+    "d": "1 only"
+   },
+   "answer": "c",
+   "explanation": "The 2026 World Cup changed the tournament's structure: more teams and more hosts than ever before.\n\n- **1 is correct.** It expanded the field from 32 to 48 teams, split into 12 groups of four.\n- **2 is correct.** It was co-hosted by the United States, Canada and Mexico, the first World Cup with three hosts (2002, in Korea and Japan, had two).\n- **3 is correct.** Mexico had hosted in 1970 and 1986; 2026 made it the first three-time host.\n\n**Also learn:** The opening match was played on 11 June 2026 at Estadio Azteca in Mexico City, the only stadium used at three World Cups; the final was played on 19 July 2026 at MetLife Stadium in New Jersey, USA. With 48 teams the tournament had a round of 32 for the first time.",
+   "whyLikely": "Asked in 2021, 2025 and 2026 on how major events are run (Olympic sports, WTC ranking, Kho Kho World Cup, Grand Slam governance); the 2026 World Cup's new format has not been asked.",
+   "newFact": "The 2026 FIFA World Cup was the first with 48 teams and three hosts, and made Mexico the first three-time host.",
+   "facts": [
+    {
+     "claim": "The 2026 World Cup was the first hosted by three countries and the first with 48 teams, expanded from 32.",
+     "basis": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    },
+    {
+     "claim": "The 48-team World Cup opened on 11 June at Estadio Azteca, Mexico City, and the final was on 19 July at MetLife Stadium, New Jersey; Mexico became the first nation to stage the World Cup a third time.",
+     "basis": "https://www.aljazeera.com/amp/sports/2024/2/5/new-jersey-to-host-2026-fifa-world-cup-final"
+    },
+    {
+     "claim": "Estadio Azteca, used in 1970 and 1986, became the only stadium used for three World Cups; Mexico hosted in 1970 and 1986.",
+     "basis": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-03",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--defence-and-internal-security--how-india-s-armed-and-auxiliary-forces-are-organised",
+   "hook": "def-001",
+   "subject": "current-ir",
+   "topic": "defence-security",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "General N. S. Raja Subramani assumed charge as the third Chief of Defence Staff (CDS) in May 2026. With reference to the role of the CDS as approved by the Union Cabinet in December 2019, consider the following statements:\n\n1. The CDS is a member of the Defence Acquisition Council, which is chaired by the Defence Minister.\n\n2. The CDS chairs the Defence Planning Committee.\n\n3. The CDS functions as the Military Adviser to the Nuclear Command Authority.\n\n4. Tri-service agencies and commands related to cyber and space are under the command of the CDS.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1, 3 and 4 only",
+    "b": "1 and 3 only",
+    "c": "2, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "a",
+   "explanation": "Besides heading the Department of Military Affairs, the CDS sits on several higher defence bodies, but chairs only the Chiefs of Staff Committee.\n\n- **1 is correct.** The CDS is a member of the Defence Acquisition Council, chaired by the Defence Minister (Raksha Mantri).\n- **2 is not correct.** The CDS is a member of the Defence Planning Committee, which is chaired by the National Security Adviser.\n- **3 is correct.** The CDS is the Military Adviser to the Nuclear Command Authority.\n- **4 is correct.** Though the CDS commands none of the three Services or their Chiefs, tri-service agencies and commands for cyber and space are placed under the CDS's command.\n\n**Also learn:** The CDS is a four-star officer whose pay equals a Service Chief's, and also administers tri-service organisations. One of the tasks given to the post is to restructure military commands for jointness, including through joint or theatre commands.",
+   "whyLikely": "Asked in 2023, 2024 and 2026 (Home Guards, rank equivalence and the CDS's duties, corps headquarters); the CDS's seats on the DAC, DPC and Nuclear Command Authority have not been asked, and a new CDS took over in May 2026.",
+   "newFact": "The CDS is a member of the DAC (chaired by the Defence Minister) and the DPC (chaired by the NSA), Military Adviser to the Nuclear Command Authority, and commands tri-service cyber and space bodies.",
+   "facts": [
+    {
+     "claim": "General N. S. Raja Subramani assumed charge as the third CDS and Secretary, Department of Military Affairs on 31 May 2026.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267339"
+    },
+    {
+     "claim": "CDS will be member of Defence Acquisition Council chaired by Raksha Mantri and Defence Planning Committee chaired by NSA.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597425 (24 December 2019)"
+    },
+    {
+     "claim": "CDS will function as the Military Adviser to the Nuclear Command Authority.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597425"
+    },
+    {
+     "claim": "Tri-service agencies/organisations/commands related to Cyber and Space will be under the command of the CDS; CDS will not exercise any military command, including over the three Service Chiefs.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597425"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-04",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--government-schemes-purpose-design-and-nodal-body--scheme-mechanics-nodal-ministry-funding-share-and-operating-",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "schemes-programmes",
+   "format": "statements-how-many",
+   "difficulty": "medium",
+   "stem": "Consider the following statements:\n\n1. PM Vishwakarma, which gives credit support to traditional artisans and craftspeople at a concessional rate of interest, is a Central Sector Scheme.\n\n2. PM POSHAN, under which a hot cooked meal is served to children in government and government-aided schools, is a Central Sector Scheme.\n\n3. PM SHRI, which aims to develop selected schools as exemplars of the National Education Policy, 2020, is a centrally sponsored scheme.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "A Central Sector Scheme is paid for wholly by the Union Government; in a centrally sponsored scheme the States share the cost.\n\n- **1 is correct.** The Cabinet approved PM Vishwakarma in August 2023 as a new Central Sector Scheme with an outlay of Rs 13,000 crore for 2023-24 to 2027-28.\n- **2 is not correct.** PM POSHAN is a centrally sponsored scheme; the States and UTs bear part of its cost.\n- **3 is correct.** PM SHRI was approved in September 2022 as a new centrally sponsored scheme.\n\n**Also learn:** PM Vishwakarma gives credit of up to Rs 1 lakh (first tranche) and Rs 2 lakh (second tranche) at a concessional interest rate of 5%. PM POSHAN was earlier called the National Scheme for Mid Day Meal in Schools. PM SHRI covers more than 14,500 schools, with a central share of Rs 18,128 crore out of Rs 27,360 crore.",
+   "whyLikely": "Asked in eight papers from 2017 to 2026, lately on funding pattern (DILRMP 100% central in 2024, the revamped RGSA's central share in 2026); whether these three schemes are central sector or centrally sponsored has not been asked.",
+   "newFact": "PM Vishwakarma is a Central Sector Scheme; PM POSHAN and PM SHRI are centrally sponsored.",
+   "facts": [
+    {
+     "claim": "CCEA approved a new Central Sector Scheme 'PM Vishwakarma' with an outlay of Rs 13,000 crore for FY 2023-24 to FY 2027-28; credit support up to Rs 1 lakh (first tranche) and Rs 2 lakh (second tranche) at 5% concessional interest.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1949410 (16 August 2023)"
+    },
+    {
+     "claim": "Cabinet approved continuation of the Centrally Sponsored National Scheme for PM POSHAN in Schools for 2021-22 to 2025-26; central share Rs 54,061.73 crore, State/UT share Rs 31,733.17 crore; earlier the National Scheme for Mid Day Meal in Schools.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1759256 (29 September 2021)"
+    },
+    {
+     "claim": "Cabinet approved a new centrally sponsored scheme, PM SHRI Schools, for more than 14,500 schools; total cost Rs 27,360 crore including central share Rs 18,128 crore, 2022-23 to 2026-27.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1857409 (7 September 2022)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-05",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--international-groupings-forums-and-summits--eu-laws-and-initiatives-in-the-news",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "international-organisations",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to initiatives of the European Union (EU), consider the following statements:\n\n1. The Trade and Technology Council that the EU agreed in 2022 to set up with India was the first such council the EU had set up with any partner.\n\n2. 'Global Gateway' is the EU's strategy, launched in 2021, to mobilise investment in digital, energy and transport links and in health, education and research systems around the world.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "The EU has built partnerships on technology and infrastructure that rival China's Belt and Road.\n\n- **1 is not correct.** The EU-India Trade and Technology Council, agreed in New Delhi in April 2022, was the EU's second; its first was the one with the United States. It was, however, India's first such council with any partner.\n- **2 is correct.** The European Commission launched Global Gateway in 2021 to mobilise up to 300 billion euros of investment between 2021 and 2027.\n\n**Also learn:** The EU is itself one of the eight participants in the 2023 Memorandum of Understanding on the India-Middle East-Europe Economic Corridor, with India, the USA, Saudi Arabia, the UAE, France, Germany and Italy. The EU-India Council was announced in the 60th year of diplomatic relations between the two.",
+   "whyLikely": "Asked in 2017, 2019, 2023 and 2026 (Digital Single Market, GDPR, the US-EU Trade and Technology Council, EU membership); the EU-India Council and Global Gateway have not been asked.",
+   "newFact": "The EU-India Trade and Technology Council (2022) was the EU's second after the US one and India's first; Global Gateway (2021) is the EU's infrastructure investment strategy.",
+   "facts": [
+    {
+     "claim": "The decision to set up a Trade and Technology Council will be the first for India with any of its partners and second for the European Union following the first one it has set up with the US (25 April 2022, New Delhi).",
+     "basis": "https://ec.europa.eu/commission/presscorner/detail/en/ip_22_2643"
+    },
+    {
+     "claim": "Global Gateway, launched by the Commission and the High Representative, is the European strategy to boost links in digital, energy and transport and strengthen health, education and research systems, mobilising up to 300 billion euros in 2021-2027.",
+     "basis": "https://ec.europa.eu/commission/presscorner/detail/en/ip_21_6433"
+    },
+    {
+     "claim": "The European Union is one of the participants in the IMEC MoU of 9 September 2023.",
+     "basis": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/09/09/memorandum-of-understanding-on-the-principles-of-an-india-middle-east-europe-economic-corridor/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-06",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--international-groupings-forums-and-summits--which-countries-belong-to-grouping-x",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "international-organisations",
+   "format": "statements-how-many",
+   "difficulty": "medium",
+   "stem": "Consider the following groupings:\n\n1. IBSA Dialogue Forum\n\n2. BASIC group of countries\n\n3. G4, the group of countries seeking permanent membership of the UN Security Council\n\n4. Commonwealth of Nations\n\nSouth Africa is a member of how many of the above?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "South Africa belongs to several South-South and climate groupings, but not to the G4.\n\n- **1: member.** IBSA brings together India, Brazil and South Africa; it was formalised by the Brasilia Declaration of 6 June 2003.\n- **2: member.** BASIC is Brazil, South Africa, India and China, formed in November 2009 to coordinate their stand at the Copenhagen climate summit.\n- **3: not a member.** The G4 is Brazil, Germany, India and Japan, which back one another's bids for permanent seats.\n- **4: member.** South Africa left the Commonwealth in 1961 and rejoined in 1994.\n\nSo three are correct.\n\n**Also learn:** South Africa first joined the Commonwealth in 1931, on independence from Britain. IBSA's three members are also in BRICS and BASIC, but China is in BRICS and BASIC and not in IBSA; Brazil and India are the only countries in all of IBSA, BASIC and the G4.",
+   "whyLikely": "Asked in 2016, 2020, 2022, 2025 and 2026 (GCC, G20, Turkic States, NATO, BIMSTEC, BRICS, EU); the membership of IBSA, BASIC and the G4, and South Africa's return to the Commonwealth, have not been asked.",
+   "newFact": "South Africa is in IBSA, BASIC and the Commonwealth (rejoined 1994) but not in the G4 (Brazil, Germany, India, Japan).",
+   "facts": [
+    {
+     "claim": "IBSA brings together India, Brazil and South Africa; formalised as the IBSA Dialogue Forum by the Brasilia Declaration of 6 June 2003.",
+     "basis": "http://www.ibsa-trilateral.org/"
+    },
+    {
+     "claim": "The BASIC countries are Brazil, South Africa, India and China, formed by agreement on 28 November 2009 ahead of Copenhagen.",
+     "basis": "https://en.wikipedia.org/wiki/BASIC_countries"
+    },
+    {
+     "claim": "The G4 foreign ministers are those of Brazil, India, Japan and Germany (joint press statement, 23 September 2020).",
+     "basis": "https://www.indembassysweden.gov.in/section/press-releases/g4-ministerial-joint-press-statement/"
+    },
+    {
+     "claim": "South Africa joined the Commonwealth in 1931, left in 1961 and rejoined in 1994.",
+     "basis": "https://thecommonwealth.org/our-member-countries/south-africa"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-07",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--awards-sports-and-culture--indian-national-awards-who-decides-limits-and-criteria",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "awards-sports-misc",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to the Rashtriya Vigyan Puraskar, the national awards in science, technology and innovation announced by the Government of India in 2023, consider the following statements:\n\n1. The nominations are placed before a committee headed by the Principal Scientific Adviser to the Government of India.\n\n2. The Vigyan Yuva-Shanti Swarup Bhatnagar award is meant for young scientists up to the age of 40 years.\n\n3. Scientists of Indian origin living abroad are also eligible for the awards.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 3",
+    "d": "1 and 3 only"
+   },
+   "answer": "d",
+   "explanation": "The Rashtriya Vigyan Puraskar, set up in 2023, is the Government's top bouquet of science awards, with a fixed selection body and eligibility rules.\n\n- **1 is correct.** Nominations go to the Rashtriya Vigyan Puraskar Committee, headed by the Principal Scientific Adviser and including Secretaries of science departments and members of science academies.\n- **2 is not correct.** The Vigyan Yuva-Shanti Swarup Bhatnagar award is for young scientists up to the age of 45 years.\n- **3 is correct.** Persons of Indian origin abroad whose work benefits Indian communities or society are eligible.\n\n**Also learn:** There are four categories: Vigyan Ratna (lifetime achievement), Vigyan Shri (distinguished contribution), Vigyan Yuva-Shanti Swarup Bhatnagar, and Vigyan Team, for a team of three or more. The awards cover 13 domains, including atomic energy and space, and each carries a sanad and a medal.",
+   "whyLikely": "Asked in 2021, 2023 and 2025 (Bharat Ratna and Padma rules, sports awards, the Gandhi Peace Prize jury); the selection body and eligibility of the new science awards have not been asked.",
+   "newFact": "The Rashtriya Vigyan Puraskar Committee is headed by the Principal Scientific Adviser; the Yuva award is for those up to 45; PIOs abroad are eligible.",
+   "facts": [
+    {
+     "claim": "Nominations are placed before the Rashtriya Vigyan Puraskar Committee headed by the Principal Scientific Adviser, with Secretaries of Science Departments and members of academies.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1959262 (21 September 2023)"
+    },
+    {
+     "claim": "Vigyan Yuva-Shanti Swarup Bhatnagar award recognises young scientists up to the age of 45 years.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1959262"
+    },
+    {
+     "claim": "Scientists, technologists and innovators of Indian origin abroad with exceptional contributions benefitting Indian communities or society are eligible.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1959262"
+    },
+    {
+     "claim": "Four categories: Vigyan Ratna, Vigyan Shri, Vigyan Yuva-SSB, Vigyan Team (three or more); 13 domains; a sanad and a medal.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1959262"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-08",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "current-ir--india-s-connectivity-projects-and-bilateral-ties--westward-corridors-bri-chabahar-and-instc",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "india-foreign-relations",
+   "format": "pairs-code",
+   "difficulty": "hard",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Connectivity step) |  | List II (Year) |\n|---|---|---|---|\n| A. | Agreement among India, Iran and Russia on the International North-South Transport Corridor | 1. | 2000 |\n| B. | India's accession to the Ashgabat Agreement taking effect | 2. | 2023 |\n| C. | Memorandum of Understanding on the India-Middle East-Europe Economic Corridor | 3. | 2024 |\n| D. | Long-term contract for an Indian company to operate the Shahid Beheshti terminal at Chabahar | 4. | 2018 |\n\nCode:",
+   "options": {
+    "a": "A-1, B-2, C-4, D-3",
+    "b": "A-1, B-4, C-2, D-3",
+    "c": "A-4, B-1, C-2, D-3",
+    "d": "A-1, B-4, C-3, D-2"
+   },
+   "answer": "b",
+   "explanation": "India's routes to the west, bypassing Pakistan, were built up over a quarter of a century.\n\n- **A-1.** India, Iran and Russia signed the North-South Corridor agreement in September 2000.\n- **B-4.** India joined the Ashgabat Agreement, an international transport and transit corridor among Iran, Oman, Turkmenistan and Uzbekistan, in February 2018.\n- **C-2.** The IMEC Memorandum of Understanding was signed on 9 September 2023, during the G20 summit in New Delhi.\n- **D-3.** India Ports Global Limited and Iran's Ports and Maritime Organisation signed the long-term contract for the Shahid Beheshti terminal on 13 May 2024.\n\n**Also learn:** IMEC has two parts: an east corridor from India to the Arabian Gulf and a northern corridor from the Gulf to Europe, with a railway through the UAE, Saudi Arabia, Jordan and Israel. Its MoU states political commitments and creates no rights or obligations under international law.",
+   "whyLikely": "Asked in 2016, 2017 and 2025 (whose initiative BRI is, why Chabahar matters, what INSTC connects); when each westward step was taken, Ashgabat and IMEC have not been asked.",
+   "newFact": "INSTC agreement 2000; India in the Ashgabat Agreement 2018; IMEC MoU 2023; long-term Chabahar (Shahid Beheshti) contract 2024.",
+   "facts": [
+    {
+     "claim": "In September 2000, a North-South Corridor Project Agreement was signed between India, Iran and Russia.",
+     "basis": "https://archive.pib.gov.in/archive/releases98/lyr2001/rnov2001/06112001/r0611200112.html"
+    },
+    {
+     "claim": "India joined the Ashgabat Agreement in February 2018; it envisages a transport and transit corridor between Iran, Oman, Turkmenistan and Uzbekistan.",
+     "basis": "https://www.mea.gov.in/Portal/ForeignRelation/India-Turkmenistan0726.pdf"
+    },
+    {
+     "claim": "The IMEC MoU of 9 September 2023 has eight participants, two corridors (east: India-Arabian Gulf; northern: Gulf-Europe), a railway via UAE, Saudi Arabia, Jordan, Israel, and creates no rights or obligations under international law.",
+     "basis": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/09/09/memorandum-of-understanding-on-the-principles-of-an-india-middle-east-europe-economic-corridor/"
+    },
+    {
+     "claim": "India Ports Global Ltd and the Ports and Maritime Organisation of Iran signed the long-term contract for the Shahid Beheshti Port in Chabahar (13 May 2024).",
+     "basis": "https://www.newsonair.gov.in/india-iran-sign-long-term-contract-for-chabahar-port-operation"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-09",
+   "mock": "mock-2027-2",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "ir-006",
+   "subject": "current-ir",
+   "topic": "international-organisations",
+   "format": "statement-reason",
+   "difficulty": "hard",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nThe WTO Agreement on Fisheries Subsidies, which entered into force in September 2025, is the first multilateral agreement reached at the World Trade Organization since its inception.\n\n**Statement II:**  \nThe Agreement on Fisheries Subsidies is the first WTO agreement to focus on the environment.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "The Fisheries Subsidies Agreement is a first for the WTO in one sense, but not in the other.\n\n- **Statement I is not correct.** The WTO calls it only the second multilateral agreement reached since the WTO was set up. The earlier one is the Trade Facilitation Agreement, concluded at the Bali Ministerial Conference in 2013 and in force from 22 February 2017.\n- **Statement II is correct.** The WTO describes it as its first agreement to focus on the environment. It prohibits harmful subsidies, such as those to illegal fishing and to overfished stocks.\n\n**Also learn:** It was adopted at the 12th Ministerial Conference in Geneva in June 2022 and entered into force on 15 September 2025, once two-thirds of WTO members had deposited their instruments of acceptance. Talks on further rules continue in the Negotiating Group on Rules. The 14th Ministerial Conference was held at Yaounde, Cameroon, in March 2026.",
+   "whyLikely": "In the news in September 2025 (the Agreement entered into force) and March 2026 (the WTO's 14th Ministerial Conference at Yaounde); UPSC asked the Trade Facilitation Agreement in 2017.",
+   "newFact": "The Fisheries Subsidies Agreement is only the second multilateral agreement reached at the WTO (after the Trade Facilitation Agreement) and its first focused on the environment.",
+   "facts": [
+    {
+     "claim": "The Agreement is the first WTO agreement to focus on the environment, the first broad, binding, multilateral agreement on ocean sustainability, and only the second multilateral agreement reached at the WTO since its inception; adopted at MC12 in June 2022; in force once two-thirds of members deposited acceptances, reached on 15 September 2025; further negotiations in the Negotiating Group on Rules; Fisheries Funding Mechanism.",
+     "basis": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_e.htm"
+    },
+    {
+     "claim": "The Trade Facilitation Agreement was concluded at the 2013 Bali Ministerial Conference and entered into force on 22 February 2017 after ratification by two-thirds of WTO members.",
+     "basis": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm"
+    },
+    {
+     "claim": "MC14 took place in March 2026 in Yaounde, Cameroon.",
+     "basis": "https://www.wto.org/english/thewto_e/minist_e/mc14_e/mc14_e.htm"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-10",
+   "mock": "mock-2027-2",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "awd-002",
+   "subject": "current-ir",
+   "topic": "awards-sports-misc",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Veteran actor Anant Nag was chosen in September 2026 for the Dadasaheb Phalke Award for the year 2024. Which one of the following statements about this award is correct?",
+   "options": {
+    "a": "It was instituted in 1954, along with the National Film Awards.",
+    "b": "It is conferred by the Ministry of Culture through the Sangeet Natak Akademi.",
+    "c": "It was first presented in 1969, to the actress Devika Rani.",
+    "d": "It carries a Rajat Kamal (Silver Lotus) medallion and a cash prize."
+   },
+   "answer": "c",
+   "explanation": "The Dadasaheb Phalke Award is India's highest award in cinema, given for outstanding contribution to the growth and development of Indian cinema.\n\n- **(c) is correct.** It was instituted in 1969, when it was presented to Devika Rani.\n- **(a) is wrong.** The National Film Awards date from 1954; the Phalke Award came fifteen years later.\n- **(b) is wrong.** It is given by the Government of India through the Ministry of Information and Broadcasting, on the recommendation of a Dadasaheb Phalke Award Selection Committee, and is presented at the National Film Awards ceremony.\n- **(d) is wrong.** It carries a Swarna Kamal (Golden Lotus) medallion, a shawl and Rs 10 lakh.\n\n**Also learn:** Dadasaheb Phalke directed *Raja Harishchandra* (1913), India's first full-length feature film. Mohanlal received the award in September 2025, and Anant Nag's award was to be presented at the 72nd National Film Awards at Kevadia, Gujarat.",
+   "whyLikely": "In the news in September 2026 (Anant Nag named for the award) and September 2025 (Mohanlal received it); the award's own history has not been asked.",
+   "newFact": "The Dadasaheb Phalke Award: instituted 1969, first given to Devika Rani, Swarna Kamal and Rs 10 lakh, Ministry of Information and Broadcasting.",
+   "facts": [
+    {
+     "claim": "Anant Nag to be conferred the Dadasaheb Phalke Award 2024 on the recommendation of the Dadasaheb Phalke Award Selection Committee, to be presented at the 72nd National Film Awards ceremony on 22 September 2026 at Kevadia, Gujarat (Ministry of Information & Broadcasting).",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310989"
+    },
+    {
+     "claim": "Instituted in 1969 when presented to Devika Rani, the award commemorates Dadasaheb Phalke, who directed India's first full-length feature film, Raja Harishchandra, in 1913; it comprises a Swarna Kamal medallion, a shawl and Rs 10 lakh.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310989"
+    },
+    {
+     "claim": "The National Film Awards were instituted in 1954 and are conferred by the Ministry of Information and Broadcasting.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312645"
+    },
+    {
+     "claim": "Mohanlal was conferred the Dadasaheb Phalke Award by the President (September 2025).",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170309"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-11",
+   "mock": "mock-2027-2",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "ir-018",
+   "subject": "current-ir",
+   "topic": "treaties-agreements",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In July 2025 the International Court of Justice (ICJ) delivered an advisory opinion on the obligations of States in respect of climate change. With reference to the ICJ, which one of the following statements is correct?",
+   "options": {
+    "a": "As a rule, its advisory opinions do not bind the body that requests them.",
+    "b": "Its judges are elected for five-year terms by the UN General Assembly alone.",
+    "c": "International organisations may be parties to contentious cases before it.",
+    "d": "It has its seat at the Palais des Nations in Geneva, Switzerland."
+   },
+   "answer": "a",
+   "explanation": "The ICJ is the principal judicial organ of the United Nations and has two kinds of work: contentious cases between States, and advisory opinions.\n\n- **(a) is correct.** Unlike its judgments, its advisory opinions are not binding, save in rare cases where an instrument says so, though they carry great legal weight.\n- **(b) is wrong.** Its 15 judges are elected for nine years by both the General Assembly and the Security Council.\n- **(c) is wrong.** Only States can be parties to contentious cases; organisations can only seek advisory opinions.\n- **(d) is wrong.** It sits at the Peace Palace in The Hague.\n\n**Also learn:** The ICJ is the only one of the six principal UN organs not located in New York, and its official languages are English and French. The advisory procedure is open to five UN organs, fifteen specialised agencies and one related organisation; the climate opinion was requested by the General Assembly.",
+   "whyLikely": "In the news in July 2025 (the ICJ's advisory opinion on climate change, requested by the General Assembly); how the Court works has not been asked.",
+   "newFact": "ICJ advisory opinions are as a rule not binding; judges are elected for nine years by the General Assembly and Security Council; only States are parties to contentious cases.",
+   "facts": [
+    {
+     "claim": "The Court's advisory opinions are not binding, except in rare cases where expressly provided; the requesting organ remains free to decide their effect; they carry great legal weight. Only States may appear in contentious cases; the advisory procedure is available to five UN organs, fifteen specialised agencies and one related organisation.",
+     "basis": "https://www.icj-cij.org/advisory-jurisdiction"
+    },
+    {
+     "claim": "The seat of the Court is the Peace Palace in The Hague; the only one of the six principal UN organs not in New York; 15 judges elected for nine years by the General Assembly and the Security Council; official languages English and French.",
+     "basis": "https://www.icj-cij.org/court"
+    },
+    {
+     "claim": "Advisory Opinion of 23 July 2025 on Obligations of States in respect of Climate Change, requested by the General Assembly.",
+     "basis": "https://www.icj-cij.org/case/187"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-12",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": true,
+   "concept": "current-ir--treaties-conventions-and-the-nuclear-regime--iaea-safeguards-additional-protocol-and-nsg-for-india",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "treaties-agreements",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to India and the multilateral export control regimes, consider the following statements:\n\n1. The Nuclear Suppliers Group was set up in response to India's nuclear explosion of 1974.\n\n2. In 2008 the Nuclear Suppliers Group exempted India from its requirement that a recipient country must have comprehensive IAEA safeguards on all its nuclear activities.\n\n3. India joined the Wassenaar Arrangement before it joined the Missile Technology Control Regime.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 3",
+    "d": "1 and 2 only"
+   },
+   "answer": "d",
+   "explanation": "India is outside the NSG yet trades in nuclear material because of a special exemption, and it has joined the other three export control regimes.\n\n- **1 is correct.** India's 1974 explosion showed that imports meant for peaceful use could be diverted; in response, supplier states set up the NSG, then called the London Club, in 1975.\n- **2 is correct.** In 2008 the NSG waived, for India, its rule that a recipient must accept comprehensive (full-scope) IAEA safeguards, opening civil nuclear trade.\n- **3 is not correct.** India joined the MTCR first, in June 2016, and the Wassenaar Arrangement in December 2017.\n\n**Also learn:** India became the 35th member of the MTCR (2016), the 42nd Participating State of the Wassenaar Arrangement (2017) and the 43rd member of the Australia Group (January 2018). India's bid for NSG membership did not succeed at the 2016 Seoul plenary, and it is still not a member.",
+   "whyLikely": "Asked in 2018 and 2020 (what NSG membership brings, the Additional Protocol, why only some reactors are safeguarded); the NSG's origin, the 2008 waiver and India's order of entry into the other regimes have not been asked.",
+   "newFact": "The NSG arose from India's 1974 test; it gave India a waiver from full-scope safeguards in 2008; India joined MTCR (2016) before Wassenaar (2017).",
+   "facts": [
+    {
+     "claim": "In response to India's 1974 explosion, several Zangger Committee members and France established the NSG; in 2008 the NSG exempted India from its requirement of comprehensive IAEA safeguards; India is not an NSG member.",
+     "basis": "https://www.armscontrol.org/factsheets/nuclear-suppliers-group-nsg-glance"
+    },
+    {
+     "claim": "India joined the MTCR as the 35th member in June 2016, the Wassenaar Arrangement as the 42nd Participating State in December 2017 and the Australia Group as the 43rd member in January 2018; the USSR was a founding member of the London Club in 1975.",
+     "basis": "https://www.orfonline.org/research/india-and-non-proliferation-export-control-regimes"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-current-ir-13",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": true,
+   "concept": "current-ir--reports-and-indices--what-goes-into-an-index-indicators-and-sub-indices",
+   "hook": null,
+   "subject": "current-ir",
+   "topic": "reports-indices",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "The World Happiness Report ranks countries on the basis of which one of the following?",
+   "options": {
+    "a": "A composite index of six variables, such as GDP per capita and healthy life expectancy",
+    "b": "The average rating people give their own lives on a single 0-10 survey question",
+    "c": "Official statistics on income, health and education reported by national governments",
+    "d": "The share of people in each country who report positive emotions on the previous day"
+   },
+   "answer": "b",
+   "explanation": "Unlike most indices, the happiness ranking is not built from indicators at all.\n\n- **(b) is correct.** The ranking rests on one life-evaluation question, the Cantril Ladder: people place their own life on a ladder from 0 (worst possible) to 10 (best possible). The data come from the Gallup World Poll.\n- **(a) is wrong.** Six variables (GDP per capita, social support, healthy life expectancy, freedom to make life choices, generosity and freedom from corruption) are used only to explain why scores differ; they do not make up the score.\n- **(c) is wrong.** No official statistics go into the score.\n- **(d) is wrong.** Life evaluations, not emotions, are used, being more stable.\n\n**Also learn:** The report is published by the Wellbeing Research Centre at the University of Oxford with Gallup and the UN Sustainable Development Solutions Network. Each ranking pools three years of data; unemployment and inequality are not among the six variables for want of comparable data.",
+   "whyLikely": "Asked in 2016 and 2019 (the Global Hunger Index's indicators, the Ease of Doing Business sub-indices); how the World Happiness Report builds its ranking has not been asked.",
+   "newFact": "The World Happiness Report ranks countries by the average Cantril Ladder self-rating (0-10) from the Gallup World Poll; six variables only explain the differences.",
+   "facts": [
+    {
+     "claim": "The happiness ranking is based on a single life evaluation question, the Cantril Ladder (0-10), from Gallup World Poll data; six variables (GDP per capita, social support, healthy life expectancy, freedom, generosity, freedom from corruption) explain over three-quarters of the variation; unemployment and inequality are not included for lack of comparable data; rankings use combined data from three years.",
+     "basis": "https://worldhappiness.report/faq/"
+    },
+    {
+     "claim": "The World Happiness Report is published by the Wellbeing Research Centre at the University of Oxford, in partnership with Gallup, the UN SDSN and an independent editorial board.",
+     "basis": "https://worldhappiness.report/faq/"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ ],
+ "notes": [
+  "mk27b-current-ir-01: directors and Oscar entries rest on Wikipedia pages (stable facts, no official film-body page opened); Santosh confirmed through the fetch tool after Wikimedia blocked curl.",
+  "mk27b-current-ir-02: FIFA's own pages did not load (script-rendered); 48 teams, three hosts, Azteca opener and MetLife final rest on Wikipedia and Al Jazeera (5 Feb 2024, which reports FIFA's announcement and that Mexico became the first three-time host).",
+  "mk27b-current-ir-03: statement 2 (the Defence Planning Committee is chaired by the NSA, not the CDS) rests on the CDS charter of 24 Dec 2019 (PIB 1597425); the checker may confirm nothing has changed since. Statement 4 is true per the same release even though the CDS commands none of the Services.",
+  "mk27b-current-ir-06: BASIC membership rests on Wikipedia; G4 on an Indian embassy copy of the 2020 G4 joint statement; IBSA on ibsa-trilateral.org; Commonwealth on thecommonwealth.org.",
+  "mk27b-current-ir-07: the 2023 PIB release says awards are announced on 11 May and given on 23 August, but the 2025 awards were announced in October and given in December, so no dates are used.",
+  "mk27b-current-ir-08: India deposited its Ashgabat instrument in 2016 but accession took effect in February 2018, so the row says 'taking effect' and 2016 is not on offer; the INSTC agreement was signed in September 2000 (entered into force later), and 2002 is not on offer.",
+  "mk27b-current-ir-10: whether the 72nd National Film Awards ceremony was actually held on 22 Sept 2026 at Kevadia is not confirmed; the explanation says the award 'was to be presented' there.",
+  "mk27b-current-ir-12 (spare): NSG origin and the 2008 waiver rest on the Arms Control Association fact sheet; dates of India joining MTCR, Wassenaar and the Australia Group on an ORF paper (nsg-online.org pages returned 404)."
+ ]
+}

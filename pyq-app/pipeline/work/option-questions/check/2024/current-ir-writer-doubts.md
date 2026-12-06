@@ -1,0 +1,35 @@
+# 2024 current-ir: writer's doubts
+
+All web checks were made on 6 December 2026. One line per claim that is less than sure or rests on a source that is not the government's or the organisation's own page.
+
+- op-2024-gs-024-1-1, op-2024-gs-024-2-1, op-2024-gs-024-3-1: the World Toilet Organization's founding date, Singapore base, 2013 ECOSOC consultative status and its own initiatives rest on the organisation's own "About us" page (a primary source, but self-described; no UN list of NGOs in consultative status was opened).
+- op-2024-gs-024-2-1: the 2013 General Assembly resolution "Sanitation for All" and Singapore's role rest on a Singapore foreign ministry press statement, not on the UN resolution page.
+- op-2024-gs-069-1-1, op-2024-gs-069-2-1, op-2024-gs-069-3-1, op-2024-gs-069-4-1: the table of equivalent ranks comes from an NCERT vocational textbook (Unarmed Security Guard, Class IX, Table 2.1) with the Navy's pay-scale page and the UPSC CDS notice for the order within a Service; no Ministry of Defence table of the three Services together could be opened.
+- op-2024-gs-069-1-1, op-2024-gs-069-2-1, op-2024-gs-069-3-1, op-2024-gs-069-4-1: that Navy officer rank names are unchanged in December 2026 rests on a web search that found only sailor ranks and epaulettes changed; no official page says "officer ranks unchanged".
+- op-2024-gs-077-1-1, op-2024-gs-077-2-1, op-2024-gs-077-2-2, op-2024-gs-077-3-1: all rest on the PIB note of the Cabinet decision of 24 December 2019, and the stems say so; later changes to the post (for example who is eligible) were left out and not checked.
+- op-2024-gs-077-3-1: that the Defence Acquisition Council is still chaired by the Raksha Mantri was confirmed on a PIB release of 26 October 2026; an office-holder fact, so it can change.
+- op-2024-gs-078-c-1: Operation Sadbhavana's 1998 start, the Army Goodwill Schools and the handing over of assets rest on PIB releases of 2012 and 2013; a 2024 year-end review only confirms that the operation continues.
+- op-2024-gs-082-2-1: the explanation names the 2026 edition of Mitra Shakti from a PIB release of 13 November 2026 that says it "was scheduled" for 13 to 26 November 2026; no closing release was opened.
+- op-2024-gs-086-a-1, op-2024-gs-086-b-1: authorship of the four books rests on the publishers' pages (Penguin Random House India, Routledge), not on a government source.
+- op-2024-gs-086-b-1: "the former diplomat" for Shivshankar Menon is my wording; the publisher's page calls him a diplomatic practitioner and does not list his posts.
+- op-2024-gs-086-c-1: the year 2006 for the candidacy for UN Secretary-General is from general knowledge; the MEA page opened shows only the title of the press release (his visit to the African Union Summit in Banjul as India's candidate), and its body would not load.
+- op-2024-gs-086-c-1: the Under-Secretary-General post rests on a UN document of April 2004 that carries the title; the 2002 UN press release on the appointment (SG/A/803) returned 404 and was seen only in search results.
+- op-2024-gs-086-d-1: statement 4 (Lok Sabha) is false only as long as he sits in the Rajya Sabha; the MEA profile opened today says Rajya Sabha from Gujarat. Office-holder facts, so they can change.
+- op-2024-gs-087-1-1: MERCOSUR's founding members rest on the Brazilian foreign ministry's page; MERCOSUR's own site refused the fetch, so no date is given for the Treaty of Asunción.
+- op-2024-gs-087-2-1: "third largest country in Africa" is the MEA brief's phrase (April 2026); it does not say "by area".
+- op-2024-gs-087-2-1: that South Sudan separated "from Sudan" is general knowledge; the UN pages opened give its independence (9 July 2011) and its admission to the UN (14 July 2011) without the words "from Sudan".
+- op-2024-gs-087-2-1: Port Sudan on the Red Sea is inferred from two PIB texts (ships "diverted to Red Sea"; evacuation "from Port Sudan to Jeddah"); no page opened says it in one sentence.
+- op-2024-gs-087-3-1: the description of the Montreux Convention rests on the Turkish foreign ministry's page (a party's own account); the treaty text was not opened. Türkiye's EU status is as on the European Commission page today.
+- op-2024-gs-087-3-2: "Türkiye has given no such notice" in the explanation is inferred from its being listed as a member on NATO's page today.
+- op-2024-gs-091-1-1: the Great Green Wall figures are targets as stated on the UNCCD page; that page now says "22 African countries", so I gave no count of countries. "Semi-arid belt along the southern edge of the Sahara" is standard geography, not from a page opened.
+- op-2024-gs-091-2-1, op-2024-gs-091-2-2: both questions are about the Alliance of Sahel States, the grouping of the three states where the army took power, while the item is about the coups themselves. The stems leave the coups out on purpose, so as not to settle Statement II of the source question; a checker may read this as drift from the item.
+- op-2024-gs-091-2-1: the dates of the coups in the explanation (between 2020 and 2023) rest on the source question's own statement and note; no official page on them was opened.
+- op-2024-gs-091-2-1, op-2024-gs-091-2-2: that the Alliance still has only its three founders, and that none of them has returned to ECOWAS, rests on web searches that found no change up to December 2026 (ECOWAS named a chief negotiator in March 2026); the founding and the withdrawal dates are from UN and ECOWAS documents.
+- op-2024-gs-091-2-2: "12 member states" is from the footer of the ECOWAS website; a count, so it can change.
+- op-2024-gs-097-1-1: the figures move. "Nearly 7.9 million" and "more than 6.9 million in Latin America and the Caribbean" are from a UNHCR page updated in December 2025; Colombia's 2.86 million is from the UNHCR data portal (30 September 2026); R4V gave 6.98 million for the region in August 2026. Events in Venezuela in 2026 may bring returns that change them.
+- op-2024-gs-097-1-1: the R4V page opened only through WebFetch; its "about" page (who leads the platform) returned 404, so the explanation says only that R4V publishes the figures.
+- op-2024-gs-097-2-1: "one of the largest oil reserves in the world" in the explanation is OPEC's own wording on its Venezuela page; I did not write "the largest", which is the fact the source question tests.
+- op-2024-gs-098-1-1: NAKSHA is described from the Department's 2024 year-end review ("pilot in 150 cities", launched under DILRMP); whether it continues inside DILRMP 3.0 (launched September 2026) was not checked.
+- op-2024-gs-098-1-1: the old name is "National Land Record Modernization Programme" on PIB; the statement spells it "National Land Records Modernisation Programme".
+- op-2024-gs-098-2-1: statement 3 (issued by UIDAI) is false by inference: PIB places the ULPIN under DILRMP of the Department of Land Resources; no page says in words that UIDAI has no part in it.
+- op-2024-gs-099-1-1, op-2024-gs-099-2-1: all from the Health Ministry's PMSMA portal ("page last updated on June 17, 2025"); nothing newer was found or looked for.

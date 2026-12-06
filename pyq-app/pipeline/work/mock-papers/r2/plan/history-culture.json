@@ -1,0 +1,1389 @@
+{
+ "group": "history-culture",
+ "subjects": [
+  "history-ancient",
+  "history-medieval",
+  "history-modern",
+  "art-culture"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "round": "r2",
+ "mocks": {
+  "mock-2027-2": {
+   "label": "Second mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 19,
+   "spares": 2,
+   "formats": {
+    "direct": 4,
+    "statements-code": 12,
+    "pairs-code": 1,
+    "pairs-how-many": 1,
+    "statements-how-many": 1
+   },
+   "slots": [
+    {
+     "slot": "mk27b-history-culture-01",
+     "kind": "concept",
+     "subject": "history-ancient",
+     "topic": "mauryan-post-mauryan",
+     "concept": {
+      "id": "history-ancient--ashoka-and-the-rediscovery-of-ancient-india--colonial-scholars-who-recovered-india-s-past",
+      "name": "Colonial scholars who recovered India's past",
+      "theme": "Ashoka and the rediscovery of ancient India",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2023
+      ],
+      "core": "James Prinsep deciphered Brahmi in 1837-38 and so opened the Ashokan edicts; later officials such as Walter Elliot, Robert Sewell, James Burgess, Alexander Rea and A.H. Longhurst surveyed and excavated sites, mostly in South India.",
+      "twist": "2016 asked who first deciphered Ashoka's edicts (Prinsep, not Buhler, Max Muller or William Jones); 2023 listed five colonial officials and asked what linked them (archaeological excavation).",
+      "pyqs": [
+       {
+        "id": "2016-gs-039",
+        "year": 2016,
+        "format": "direct",
+        "stem": "Who of the following had first deciphered the edicts of Emperor Ashoka?",
+        "options": {
+         "a": "Georg Bühler",
+         "b": "James Prinsep",
+         "c": "Max Müller",
+         "d": "William Jones"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-081",
+        "year": 2023,
+        "format": "direct",
+        "stem": "With reference to the Indian History, Alexander Rea, A. H. Longhurst, Robert Sewell, James Burgess and Walter Elliot were associated with",
+        "options": {
+         "a": "archaeological excavations",
+         "b": "establishment of English Press in Colonial India",
+         "c": "establishment of Churches in Princely States",
+         "d": "construction of railways in Colonial India"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the recovery of India's early past in the colonial period, consider the following statements:\n\n1. Alexander Cunningham was the first Director-General of the Archaeological Survey of India.\n\n2. Daya Ram Sahni first found Harappan seals at Mohenjodaro.\n\n3. John Marshall announced the discovery of a new civilisation in the Indus valley in 1924.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1 and 3 only"
+        },
+        "answer": "d",
+        "newFact": "Cunningham as first DG of the ASI; Sahni at Harappa, Banerji at Mohenjodaro; Marshall's announcement of 1924."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-02",
+     "kind": "concept",
+     "subject": "history-ancient",
+     "topic": "prehistory-indus",
+     "concept": {
+      "id": "history-ancient--harappan-prehistoric-and-vedic-world--harappan-sites-and-their-signature-features",
+      "name": "Harappan sites and their signature features",
+      "theme": "Harappan, prehistoric and Vedic world",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2021
+      ],
+      "core": "Dholavira (Kutch) is known for dams and connected reservoirs, Kalibangan for a ploughed field and fire altars, Chanhudaro for bead-making, Kot Diji for early Harappan levels, Desalpur as a fortified Kutch site; Sohgaura is a Mauryan copper-plate site, not Harappan.",
+      "twist": "2019 asked which listed site is not Harappan (Sohgaura); 2021 described a water-management system and asked the town (Dholavira, with Kalibangan, Rakhigarhi and Ropar as decoys).",
+      "pyqs": [
+       {
+        "id": "2019-gs-007",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Which one of the following is ***not*** a Harappan site?",
+        "options": {
+         "a": "Chanhudaro",
+         "b": "Kot Diji",
+         "c": "Sohgaura",
+         "d": "Desalpur"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-032",
+        "year": 2021,
+        "format": "direct",
+        "stem": "Which one of the following ancient towns is well-known for its elaborate system of water harvesting and management by building a series of dams and channelizing water into connected reservoirs?",
+        "options": {
+         "a": "Dholavira",
+         "b": "Kalibangan",
+         "c": "Rakhigarhi",
+         "d": "Ropar"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "A ploughed field, with two sets of furrows at right angles to each other, has been found in the Early Harappan levels at",
+        "options": {
+         "a": "Banawali",
+         "b": "Kalibangan",
+         "c": "Lothal",
+         "d": "Rakhigarhi"
+        },
+        "answer": "b",
+        "newFact": "Kalibangan has the Early Harappan ploughed field; Banawali gave terracotta plough models."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-03",
+     "kind": "concept",
+     "subject": "history-ancient",
+     "topic": "ancient-society-economy",
+     "concept": {
+      "id": "history-ancient--buddhism-and-jainism--ascetics-bards-and-lay-followers-shramana-parivrajaka-upasak",
+      "name": "Ascetics, bards and lay followers: shramana, parivrajaka, upasaka, magadha",
+      "theme": "Buddhism and Jainism",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2020
+      ],
+      "core": "A shramana was an ascetic of the non-Vedic traditions (Buddhist, Jain, Ajivika), not a high-status priest; a parivrajaka was a wandering renunciant; an upasaka a lay Buddhist follower; magadhas (with sutas) were bards who memorised chronicles and dynastic tales.",
+      "twist": "2016 asked who memorised chronicles and offered Shramana and Parivraajaka as decoys for Maagadha; 2020 reused Shramana and Parivrajaka as pairs, falsely calling a shramana a 'priest with a high status'.",
+      "pyqs": [
+       {
+        "id": "2016-gs-089",
+        "year": 2016,
+        "format": "direct",
+        "stem": "With reference to the cultural history of India, the memorizing of chronicles, dynastic histories and epic tales was the profession of who of the following?",
+        "options": {
+         "a": "Shramana",
+         "b": "Parivraajaka",
+         "c": "Agrahaarika",
+         "d": "Maagadha"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2020-gs-071",
+        "year": 2020,
+        "format": "pairs-code",
+        "stem": "With reference to the cultural history of India, consider the following pairs:\n\n|  |  |  |\n| --- | --- | --- |\n| 1. | Parivrajaka | Renunciant and Wanderer |\n| 2. | Shramana | Priest with a high status |\n| 3. | Upasaka | Lay follower of Buddhism |\n\nWhich of the pairs given above are correctly matched?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the thinkers and teachers of the age of the Buddha, consider the following statements:\n\n1. Makkhali Gosala, a leader of the Ajivikas, taught that the course of life was fixed by destiny.\n\n2. Ajita Kesakambalin taught that nothing of a person survives after death.\n\n3. The *Therigatha* is a collection of verses composed by Buddhist lay women (*upasikas*).\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a",
+        "newFact": "Gosala's fatalism, Ajita's materialism, and the Therigatha as verses of Buddhist nuns."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-04",
+     "kind": "concept",
+     "subject": "history-ancient",
+     "topic": "buddhism-jainism",
+     "concept": {
+      "id": "history-ancient--buddhism-and-jainism--named-bodhisattvas-padmapani-avalokiteshvara-and-maitreya",
+      "name": "Named Bodhisattvas: Padmapani, Avalokiteshvara and Maitreya",
+      "theme": "Buddhism and Jainism",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2018
+      ],
+      "core": "Avalokiteshvara, Lokesvara and Padmapani ('lotus in hand') are one Bodhisattva of compassion, painted famously in Ajanta Cave 1; Maitreya is the future Buddha.",
+      "twist": "2017 asked where the Padmapani painting is (Ajanta, with Bagh, Badami and Ellora as decoys); 2018 listed Avalokiteshvara, Lokesvara, Padmapani and Maitreya and asked who is the future Buddha, so knowing the first three are one figure settles it.",
+      "pyqs": [
+       {
+        "id": "2017-gs-069",
+        "year": 2017,
+        "format": "direct",
+        "stem": "The painting of Bodhisattva Padmapani is one of the most famous and oft-illustrated paintings at",
+        "options": {
+         "a": "Ajanta",
+         "b": "Badami",
+         "c": "Bagh",
+         "d": "Ellora"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2018-gs-074",
+        "year": 2018,
+        "format": "direct",
+        "stem": "With reference to Indian history, who among the following is a future Buddha, yet to come to save the world?",
+        "options": {
+         "a": "Avalokiteshvara",
+         "b": "Lokesvara",
+         "c": "Maitreya",
+         "d": "Padmapani"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2029",
+        "stem": "With reference to the Bodhisattvas and deities of Mahayana Buddhism, consider the following statements:\n\n1. In Ajanta Cave 1, the Bodhisattvas Padmapani and Vajrapani are painted on either side of the entrance to the shrine.\n\n2. Manjushri, the Bodhisattva of wisdom, is often shown holding a sword.\n\n3. Tara, a female deity of the Mahayana and Vajrayana traditions, is worshipped as a saviour.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d",
+        "newFact": "Padmapani and Vajrapani flank the shrine door in Ajanta Cave 1; Manjushri (wisdom, sword); Tara as a saviour deity."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-05",
+     "kind": "concept",
+     "subject": "history-ancient",
+     "topic": "buddhism-jainism",
+     "concept": {
+      "id": "history-ancient--buddhism-and-jainism--telling-buddhist-from-jain-sects-texts-scholars-and-epithets",
+      "name": "Telling Buddhist from Jain: sects, texts, scholars and epithets",
+      "theme": "Buddhism and Jainism",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2022,
+       2024
+      ],
+      "core": "Look-alike names are the trap: Nayaputta (Nataputta) is Mahavira, while Shakyamuni and Tathagata are the Buddha; Parishishtaparvan (Hemachandra) and Trishashti-lakshana Mahapurana are Jain, while Nettipakarana and Avadanashataka are Buddhist; Aryadeva and Dignaga were Buddhist thinkers; Sautrantika and Sammitiya were Buddhist schools.",
+      "twist": "The trap stays the same while the object changes: sects in 2017 (Buddhist schools called Jain), texts and scholars in 2022 (Aryadeva labelled a Jaina scholar), and epithets in 2024 (Nayaputta slipped in among the Buddha's names).",
+      "pyqs": [
+       {
+        "id": "2017-gs-053",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to the religious history of India, consider the following statements:\n\n1. Sautrantika and Sammitiya were the sects of Jainism.\n2. Sarvastivadin held that the constituents of phenomena were not wholly momentary, but existed forever in a latent form.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-055",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to Indian history, consider the following texts:\n\n1. Nettipakarana\n2. Parishishtaparvan\n3. Avadanashataka\n4. Trishashtilakshana Mahapurana\n\nWhich of the above are Jaina texts?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "2 and 4 only",
+         "c": "1, 3 and 4",
+         "d": "2, 3 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-056",
+        "year": 2022,
+        "format": "pairs-how-many",
+        "stem": "With reference to Indian history, consider the following pairs:\n\n|  | Historical person | Known as |\n| --- | --- | --- |\n| 1. | Aryadeva | Jaina scholar |\n| 2. | Dignaga | Buddhist scholar |\n| 3. | Nathamuni | Vaishnava scholar |\n\nHow many pairs given above are correctly matched?",
+        "options": {
+         "a": "None of the pairs",
+         "b": "Only one pair",
+         "c": "Only two pairs",
+         "d": "All three pairs"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-054",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "With reference to ancient India, Gautama Buddha was generally known by which of the following epithets?\n\n1. Nayaputta\n2. Shakyamuni\n3. Tathagata\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1, 2 and 3",
+         "d": "None of the above are epithets of Gautama Buddha"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2029",
+        "stem": "Consider the following thinkers of early India:\n\n1. Vasubandhu\n\n2. Haribhadra Suri\n\n3. Buddhaghosa\n\n4. Nagarjuna\n\nHow many of the above were Jaina scholars?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "a",
+        "newFact": "Haribhadra Suri was Jaina; Vasubandhu, Buddhaghosa and Nagarjuna were Buddhist."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-06",
+     "kind": "new",
+     "subject": "history-ancient",
+     "topicHint": "prehistory-indus"
+    },
+    {
+     "slot": "mk27b-history-culture-07",
+     "kind": "new",
+     "subject": "history-ancient",
+     "topicHint": "vedic-mahajanapadas"
+    },
+    {
+     "slot": "mk27b-history-culture-08",
+     "kind": "concept",
+     "subject": "history-medieval",
+     "topic": "early-medieval",
+     "concept": {
+      "id": "history-medieval--early-medieval-and-medieval-kingdoms--pallava-and-chola-kings-mahendravarman-i-and-rajendra-i",
+      "name": "Pallava and Chola kings: Mahendravarman I and Rajendra I",
+      "theme": "Early medieval and medieval kingdoms",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2025
+      ],
+      "core": "Mahendravarman I (early 7th century) took the titles Mattavilasa, Vichitrachitta and Gunabhara and wrote the Mattavilasa Prahasana; Rajendra I Chola led the naval expedition against Srivijaya around 1025.",
+      "twist": "2020 placed Mahendravarman I and Parantaka I in a sequence; 2025 asked twice, once whose titles these were and once who campaigned against Srivijaya.",
+      "pyqs": [
+       {
+        "id": "2020-gs-024",
+        "year": 2020,
+        "format": "direct",
+        "stem": "Consider the following events in the history of India:\n\n1. Rise of Pratiharas under King Bhoja\n2. Establishment of Pallava power under Mahendravarman – I\n3. Establishment of Chola power by Parantaka – I\n4. Pala dynasty founded by Gopala\n\nWhat is the correct chronological order of the above events, starting from the earliest time?",
+        "options": {
+         "a": "2 – 1 – 4 – 3",
+         "b": "3 – 1 – 4 – 2",
+         "c": "2 – 4 – 1 – 3",
+         "d": "3 – 4 – 1 – 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-014",
+        "year": 2025,
+        "format": "direct",
+        "stem": "Who among the following rulers in ancient India had assumed the titles ‘Mattavilasa’, ‘Vichitrachitta’ and ‘Gunabhara’?",
+        "options": {
+         "a": "Mahendravarman I",
+         "b": "Simhavishnu",
+         "c": "Narasimhavarman I",
+         "d": "Simhavarman"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-016",
+        "year": 2025,
+        "format": "direct",
+        "stem": "Who among the following led a successful military campaign against the kingdom of Srivijaya, the powerful maritime State, which ruled the Malay Peninsula, Sumatra, Java and the neighbouring islands?",
+        "options": {
+         "a": "Amoghavarsha (Rashtrakuta)",
+         "b": "Prataparudra (Kakatiya)",
+         "c": "Rajendra I (Chola)",
+         "d": "Vishnuvardhana (Hoysala)"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "The inscriptions at Uttaramerur, which describe in detail how the members of the committees of a village *sabha* were chosen by lot, belong to the reign of which Chola ruler?",
+        "options": {
+         "a": "Vijayalaya",
+         "b": "Parantaka I",
+         "c": "Rajaraja I",
+         "d": "Kulottunga I"
+        },
+        "answer": "b",
+        "newFact": "The Uttaramerur inscriptions on election by lot belong to Parantaka I (919 and 921 CE)."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-09",
+     "kind": "concept",
+     "subject": "history-medieval",
+     "topic": "vijayanagara-regional",
+     "concept": {
+      "id": "history-medieval--economic-history-land-money-water-and-trade--historic-waterworks-dholavira-reservoirs-and-the-tungabhadra",
+      "name": "Historic waterworks: Dholavira reservoirs and the Tungabhadra dam",
+      "theme": "Economic history: land, money, water and trade",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2023
+      ],
+      "core": "Dholavira dammed its seasonal streams and fed a chain of stone reservoirs; Devaraya I of Vijayanagara built a dam across the Tungabhadra and a long canal-aqueduct to the capital.",
+      "twist": "2021 described the Harappan system and asked the town; 2023 described the Vijayanagara dam and canal and asked the ruler.",
+      "pyqs": [
+       {
+        "id": "2021-gs-032",
+        "year": 2021,
+        "format": "direct",
+        "stem": "Which one of the following ancient towns is well-known for its elaborate system of water harvesting and management by building a series of dams and channelizing water into connected reservoirs?",
+        "options": {
+         "a": "Dholavira",
+         "b": "Kalibangan",
+         "c": "Rakhigarhi",
+         "d": "Ropar"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2023-gs-048",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Who among the following rulers of Vijayanagara Empire constructed a large dam across Tungabhadra River and a canal-cum-aqueduct several kilometres long from the river to the capital city?",
+        "options": {
+         "a": "Devaraya I",
+         "b": "Mallikarjuna",
+         "c": "Vira Vijaya",
+         "d": "Virupaksha"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to historic waterworks in India, consider the following statements:\n\n1. The Kallanai (Grand Anicut) on the Kaveri is traditionally ascribed to the Chola king Karikala.\n\n2. The Sudarshana lake in Saurashtra was first built under the Gupta ruler Chandragupta II.\n\n3. The Rani-ki-Vav, a stepwell at Patan in Gujarat, was built under the Chaulukya (Solanki) dynasty.\n\n4. The Hauz-i-Khas reservoir in Delhi was first built by Firoz Shah Tughlaq.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 and 4 only",
+         "c": "1, 3 and 4 only",
+         "d": "1 and 3 only"
+        },
+        "answer": "d",
+        "newFact": "Kallanai (Karikala), Sudarshana lake (Mauryan origin, repaired by Rudradaman), Rani-ki-Vav (Chaulukya)."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-10",
+     "kind": "concept",
+     "subject": "history-modern",
+     "topic": "social-reform",
+     "concept": {
+      "id": "history-modern--social-reform-and-colonial-education--anti-caste-movements-and-their-founders",
+      "name": "Anti-caste movements and their founders",
+      "theme": "Social reform and colonial education",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2019,
+       2020,
+       2025
+      ],
+      "core": "Jyotiba Phule's Satyashodhak Samaj (1873) fought caste in Maharashtra; Gopal Baba Walangkar's Vital-Vidhvansak (1888) was the first journal aimed at untouchables; E.V. Ramaswami Naicker (Periyar) founded the Self-Respect Movement (1925) in Tamil Nadu.",
+      "twist": "2016 asked what the Satyashodhak Samaj organised; 2019 paired the Self-Respect Movement with Periyar; 2020 asked who published Vital-Vidhvansak; 2025 re-asked the founder of the Self-Respect Movement with Ambedkar and Maharashtra non-Brahmin leaders as decoys.",
+      "pyqs": [
+       {
+        "id": "2016-gs-058",
+        "year": 2016,
+        "format": "direct",
+        "stem": "Satya Shodhak Samaj organized",
+        "options": {
+         "a": "a movement for upliftment of tribals in Bihar",
+         "b": "a temple-entry movement in Gujarat",
+         "c": "an anti-caste movement in Maharashtra",
+         "d": "a peasant movement in Punjab"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2019-gs-006",
+        "year": 2019,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Movement/Organization | Leader |\n|---|---|---|\n| 1. | All India Anti-Untouchability League | Mahatma Gandhi |\n| 2. | All India Kisan Sabha | Swami Sahajanand Saraswati |\n| 3. | Self-Respect Movement | E. V. Ramaswami Naicker |\n\nWhich of the pairs given above is/are correctly matched?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2020-gs-028",
+        "year": 2020,
+        "format": "direct",
+        "stem": "The *Vital-Vidhvansak*, the first monthly journal to have the untouchable people as its target audience was published by",
+        "options": {
+         "a": "Gopal Baba Walangkar",
+         "b": "Jyotiba Phule",
+         "c": "Mohandas Karamchand Gandhi",
+         "d": "Bhimrao Ramji Ambedkar"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-078",
+        "year": 2025,
+        "format": "direct",
+        "stem": "Who among the following was the founder of the ‘Self-Respect Movement’?",
+        "options": {
+         "a": "‘Periyar’ E. V. Ramaswamy Naicker",
+         "b": "Dr. B. R. Ambedkar",
+         "c": "Bhaskarrao Jadhav",
+         "d": "Dinkarrao Javalkar"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to movements against caste in Kerala and Maharashtra, consider the following statements:\n\n1. Sree Narayana Guru gave the call 'One caste, one religion, one God for man'.\n\n2. Ayyankali founded the Sree Narayana Dharma Paripalana Yogam.\n\n3. The Mahad Satyagraha (1927) led by Dr. Ambedkar asserted the right of Dalits to draw water from a public tank.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b",
+        "newFact": "Sree Narayana Guru founded the SNDP Yogam with its motto; Ayyankali's body was the Sadhu Jana Paripalana Sangham; Mahad was about water from a public tank."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-11",
+     "kind": "concept",
+     "subject": "history-modern",
+     "topic": "constitutional-development",
+     "concept": {
+      "id": "history-modern--british-constitutional-development--government-of-india-act-1919-dyarchy-and-communal-electorate",
+      "name": "Government of India Act 1919: dyarchy and communal electorates",
+      "theme": "British constitutional development",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2021,
+       2022,
+       2026
+      ],
+      "core": "The 1919 Act brought dyarchy to the provinces: reserved subjects (justice, police, land revenue, finance) stayed with the Governor and his council, transferred subjects (local self-government, education, health, agriculture) went to ministers. It extended separate electorates to Sikhs and others, and left women's franchise to the provinces.",
+      "twist": "2016 asked what the Montagu-Chelmsford proposals concerned; 2017 asked what dyarchy meant; 2021 tested whether 1919 gave the vote to all women over 21; 2022 asked which subjects were reserved; 2026 asked why the reforms bred community-based politics.",
+      "pyqs": [
+       {
+        "id": "2016-gs-064",
+        "year": 2016,
+        "format": "direct",
+        "stem": "The Montague-Chelmsford Proposals were related to",
+        "options": {
+         "a": "social reforms",
+         "b": "educational reforms",
+         "c": "reforms in police administration",
+         "d": "constitutional reforms"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-062",
+        "year": 2017,
+        "format": "direct",
+        "stem": "In the context of Indian history, the principle of ‘Dyarchy (diarchy)’ refers to",
+        "options": {
+         "a": "Division of the central legislature into two houses.",
+         "b": "Introduction of double government i.e., Central and State governments.",
+         "c": "Having two sets of rulers; one in London and another in Delhi.",
+         "d": "Division of the subjects delegated to the provinces into two categories."
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2021-gs-042",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Montagu-Chelmsford Reforms of 1919 recommended granting voting rights to all the women above the age of 21.\n2. The Government of India Act of 1935 gave women reserved seats in legislature.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-051",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "In the Government of India Act 1919, the functions of Provincial Government were divided into “Reserved” and “Transferred” subjects. Which of the following were treated as “Reserved” subjects?\n\n1. Administration of Justice\n2. Local Self-Government\n3. Land Revenue\n4. Police\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "2, 3 and 4",
+         "c": "1, 3 and 4",
+         "d": "1, 2 and 4"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-018",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following assertion:\n\n*The genesis of political alliances based on community lay in the very nature of the Montague-Chelmsford Reforms, 1919.*\n\nWhich of the following statements support/supports the above assertion?\n\n1. Reforms retained and extended the principle of separate electorates.\n2. Separate electorates were supposed to counter Indian nationalism, which was growing stronger.\n3. Deprived classes rallied around the favours inherent in separate electorates.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the Government of India Act, 1919, consider the following statements:\n\n1. It made the central legislature bicameral, with a Council of State and a Legislative Assembly.\n\n2. It provided that the salary of the Secretary of State for India would be paid out of Indian revenues.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a",
+        "newFact": "The 1919 Act made the central legislature bicameral and moved the Secretary of State's salary to British revenues."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-12",
+     "kind": "concept",
+     "subject": "history-modern",
+     "topic": "british-policies",
+     "concept": {
+      "id": "history-modern--colonial-economy-and-land-revenue--land-revenue-settlements-permanent-ryotwari-and-awadh",
+      "name": "Land revenue settlements: Permanent, Ryotwari and Awadh",
+      "theme": "Colonial economy and land revenue",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2020,
+       2024,
+       2026
+      ],
+      "core": "The Permanent Settlement (Cornwallis, 1793) fixed revenue with zamindars, whose estates were sold if they defaulted; Ryotwari (Alexander Read, Thomas Munro) settled directly with cultivators in Madras and Bombay, where mirasidars were recognised revenue payers; after annexing Awadh in 1856 the Summary Settlement treated taluqdars as interlopers and disarmed them.",
+      "twist": "2017 asked who introduced Ryotwari (Cornwallis as decoy); 2020 asked what a mirasidar was; 2024's question was dropped because it tied Ryotwari to Cornwallis; 2026 tested British policy toward the Awadh taluqdars.",
+      "pyqs": [
+       {
+        "id": "2017-gs-013",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Who among the following was/were associated with the introduction of Ryotwari Settlement in India during the British rule?\n\n1. Lord Cornwallis\n2. Alexander Read\n3. Thomas Munro\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2020-gs-021",
+        "year": 2020,
+        "format": "pairs-code",
+        "stem": "With reference to the history of India, consider the following pairs:\n\n|  |  |  |\n| --- | --- | --- |\n| 1. | Aurang | In-charge of treasury of the State |\n| 2. | Banian | Indian agent of the East India Company |\n| 3. | Mirasidar | Designated revenue payer to the State |\n\nWhich of the pairs given above is/are correctly matched?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-057",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "With reference to revenue collection by Cornwallis, consider the following statements:\n\n1. Under the Ryotwari Settlement of revenue collection, the peasants were exempted from revenue payment in case of bad harvests or natural calamities.\n2. Under the Permanent Settlement in Bengal, if the Zamindar failed to pay his revenues to the state, on or before the fixed date, he would be removed from his Zamindari.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": null
+       },
+       {
+        "id": "2026-gs-017",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements regarding the British policy in Awadh immediately after its annexation in 1856:\n\n1. The *taluqdars* were dispossessed of their estates but allowed to retain their arms and forts.\n2. A Summary Revenue Settlement was made in 1856 assuming that the *taluqdars* were outsiders.\n3. The British believed in taking revenue directly from the peasants by removing the *taluqdars*.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "2 and 3 only",
+         "b": "1 and 3 only",
+         "c": "1, 2 and 3",
+         "d": "2 only"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the Mahalwari settlement of land revenue under the East India Company, consider the following statements:\n\n1. It was devised for the North-Western Provinces, and Holt Mackenzie is associated with its introduction in 1822.\n\n2. The village (*mahal*) was the unit of assessment, and the village headman was charged with collecting the revenue and paying it to the Company.\n\n3. The revenue demand under it was fixed in perpetuity, as in the Permanent Settlement.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b",
+        "newFact": "Mahalwari (Holt Mackenzie, 1822): village as the unit, headman collects, demand revised periodically."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-13",
+     "kind": "concept",
+     "subject": "history-modern",
+     "topic": "gandhian-phase",
+     "concept": {
+      "id": "history-modern--national-movement--civil-disobedience-salt-law-and-the-gandhi-irwin-pact",
+      "name": "Civil Disobedience: Salt law and the Gandhi-Irwin Pact",
+      "theme": "National movement",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2020,
+       2025
+      ],
+      "core": "Breaking the salt law at Dandi (1930) was when Gandhi said 'sedition has become my religion', and the Congress was declared illegal during the movement; the Gandhi-Irwin Pact (1931) brought Congress to the Second Round Table Conference, withdrew the ordinances and freed non-violent prisoners, but refused an enquiry into police excesses.",
+      "twist": "2019 hid the Congress ban inside a statement on Gandhi; 2020 asked the Gandhi-Irwin Pact's terms (question later dropped); 2025 asked when Gandhi made the sedition remark.",
+      "pyqs": [
+       {
+        "id": "2019-gs-014",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "With reference to the British colonial rule in India, consider the following statements:\n\n1. Mahatma Gandhi was instrumental in the abolition of the system of ‘indentured labour’.\n2. In Lord Chelmsford’s ‘War Conference’, Mahatma Gandhi did not support the resolution on recruiting Indians for World War.\n3. Consequent upon the breaking of Salt Law by Indian people, the Indian National Congress was declared illegal by the colonial rulers.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2020-gs-027",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "The Gandhi-Irwin Pact included which of the following?\n\n1. Invitation to Congress to participate in the Round Table Conference\n2. Withdrawal of Ordinances promulgated in connection with the Civil Disobedience Movement\n3. Acceptance of Gandhiji’s suggestion for enquiry into police excesses\n4. Release of only those prisoners who were not charged with violence\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1, 2 and 4 only",
+         "c": "3 only",
+         "d": "2, 3 and 4 only"
+        },
+        "answer": null
+       },
+       {
+        "id": "2025-gs-071",
+        "year": 2025,
+        "format": "direct",
+        "stem": "“Sedition has become my religion” was the famous statement given by Gandhiji at the time of",
+        "options": {
+         "a": "the Champaran Satyagraha",
+         "b": "publicly violating Salt Law at Dandi",
+         "c": "attending the Second Round Table Conference in London",
+         "d": "the launch of the Quit India Movement"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the Civil Disobedience Movement (1930-34), consider the following statements:\n\n1. Soldiers of the Garhwal Rifles refused to fire on a non-violent crowd in Peshawar.\n\n2. The Khudai Khidmatgars, organised by Khan Abdul Ghaffar Khan, were popularly called the Red Shirts.\n\n3. The Karachi session of the Congress (1931), which endorsed the Gandhi-Irwin Pact, also adopted a resolution on Fundamental Rights and a National Economic Programme.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d",
+        "newFact": "The Peshawar refusal by Garhwali soldiers, the Red Shirts, and the Karachi resolution on Fundamental Rights and economic programme."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-14",
+     "kind": "concept",
+     "subject": "history-modern",
+     "topic": "constitutional-development",
+     "concept": {
+      "id": "history-modern--british-constitutional-development--cripps-mission-1942-what-it-offered",
+      "name": "Cripps Mission 1942: what it offered",
+      "theme": "British constitutional development",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2022
+      ],
+      "core": "Cripps offered Dominion status after the war and a constitution-making body elected by provincial assemblies plus nominees of the princes, with any province free to stay out and sign a separate agreement with Britain.",
+      "twist": "2016 asked what the plan envisaged (Dominion status, not independence or partition); 2022 tested how the body would be formed (elected, not nominated, provincial members) and the provincial opt-out.",
+      "pyqs": [
+       {
+        "id": "2016-gs-093",
+        "year": 2016,
+        "format": "direct",
+        "stem": "The plan of Sir Stafford Cripps envisaged that after the Second World War",
+        "options": {
+         "a": "India should be granted complete independence",
+         "b": "India should be partitioned into two before granting independence",
+         "c": "India should be made a republic with the condition that she will join the Commonwealth",
+         "d": "India should be given Dominion status"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-054",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to the proposals of Cripps Mission, consider the following statements:\n\n1. The Constituent Assembly would have members nominated by the Provincial Assemblies as well as the Princely States.\n2. Any Province, which is not prepared to accept the new Constitution would have the right to sign a separate agreement with Britain regarding its future status.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Which one of the following was among the proposals that the Cripps Mission brought to India in 1942?",
+        "options": {
+         "a": "The Indian Union to be set up after the war would be free to decide its future relationship with the British Commonwealth.",
+         "b": "Control of defence would pass to an Indian member of the Viceroy's Executive Council for the duration of the war.",
+         "c": "Members of the constitution-making body would be elected directly by voters on the basis of adult franchise.",
+         "d": "Representatives of the princely states in the constitution-making body would be elected by the people of those states."
+        },
+        "answer": "a",
+        "newFact": "Cripps: the Indian Union could decide its future relationship with the Commonwealth; defence stayed with Britain during the war."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-15",
+     "kind": "new",
+     "subject": "history-modern",
+     "topicHint": "gandhian-phase"
+    },
+    {
+     "slot": "mk27b-history-culture-16",
+     "kind": "concept",
+     "subject": "art-culture",
+     "topic": "literature-languages",
+     "concept": {
+      "id": "art-culture--classical-literature-and-authors--sanskrit-plays-and-playwrights",
+      "name": "Sanskrit plays and playwrights",
+      "theme": "Classical literature and authors",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2021,
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Know playwright-play pairs: Kalidasa's Malavikagnimitram (Agnimitra, son of Pushyamitra Sunga), Bhasa's Svapnavasavadatta and Madhyama-vyayoga, Harsha's Ratnavali, Vishakhadatta's Devichandragupta and Mudrarakshasa, Bhavabhuti's Uttararamacharita, and Mahendravarman I's Mattavilasa Prahasana.",
+      "twist": "2016 asked which play tells Agnimitra's love story; 2021 asked what Bhavabhuti, Hastimalla and Kshemeshvara were (playwrights); 2023 wrongly gave Devichandragupta to Bilhana in a pair; 2024 asked which work is Bhasa's; 2025 asked which king took the title Mattavilasa.",
+      "pyqs": [
+       {
+        "id": "2016-gs-010",
+        "year": 2016,
+        "format": "direct",
+        "stem": "Which one of the following books of ancient India has the love story of the son of the founder of Sunga dynasty?",
+        "options": {
+         "a": "*Swapnavasavadatta*",
+         "b": "*Malavikagnimitra*",
+         "c": "*Meghadoota*",
+         "d": "*Ratnavali*"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-041",
+        "year": 2021,
+        "format": "direct",
+        "stem": "With reference to the history of ancient India, Bhavabhuti, Hastimalla and Kshemeshvara were famous",
+        "options": {
+         "a": "Jain monks",
+         "b": "playwrights",
+         "c": "temple architects",
+         "d": "philosophers"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-046",
+        "year": 2023,
+        "format": "pairs-how-many",
+        "stem": "With reference to ancient Indian History, consider the following pairs:\n\n|  | Literary work | Author |\n| --- | --- | --- |\n| 1. | *Devichandragupta* | Bilhana |\n| 2. | *Hammira-Mahakavya* | Nayachandra Suri |\n| 3. | *Milinda-panha* | Nagarjuna |\n| 4. | *Nitivakyamrita* | Somadeva Suri |\n\nHow many of the above pairs are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-063",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which one of the following is a work attributed to playwright Bhasa?",
+        "options": {
+         "a": "*Kavyalankara*",
+         "b": "*Natyashastra*",
+         "c": "*Madhyama-vyayoga*",
+         "d": "*Mahabhashya*"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-014",
+        "year": 2025,
+        "format": "direct",
+        "stem": "Who among the following rulers in ancient India had assumed the titles ‘Mattavilasa’, ‘Vichitrachitta’ and ‘Gunabhara’?",
+        "options": {
+         "a": "Mahendravarman I",
+         "b": "Simhavishnu",
+         "c": "Narasimhavarman I",
+         "d": "Simhavarman"
+        },
+        "answer": "a"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Which one of the following Sanskrit plays is built around the self-sacrifice of the Vidyadhara prince Jimutavahana and carries a Buddhist theme?",
+        "options": {
+         "a": "*Ratnavali*",
+         "b": "*Mrichchhakatika*",
+         "c": "*Nagananda*",
+         "d": "*Malatimadhava*"
+        },
+        "answer": "c",
+        "newFact": "Nagananda (Harsha) is the Sanskrit play on Jimutavahana's sacrifice, with a Buddhist theme."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-17",
+     "kind": "concept",
+     "subject": "art-culture",
+     "topic": "architecture-sculpture",
+     "concept": {
+      "id": "art-culture--architecture-monuments-and-heritage-listings--amaravati-dhanyakataka-stupa-on-the-lower-krishna",
+      "name": "Amaravati (Dhanyakataka) stupa on the lower Krishna",
+      "theme": "Architecture, monuments and heritage listings",
+      "strength": "same-fact",
+      "askedIn": [
+       2021,
+       2023,
+       2026
+      ],
+      "core": "The Amaravati stupa stood at Dhanyakataka (Dharanikota, Guntur) on the Krishna in Andhra, a Satavahana-era and Mahasanghika centre. It was larger than Sanchi, and its school of sculpture shaped later South Indian art and travelled to Sri Lanka and South-east Asia.",
+      "twist": "2021 asked its river (Krishna, not Godavari) among other monument-river pairs; 2023 asked in which region Dhanyakataka lay; 2026 asked about its location, its size compared with Sanchi, and its influence abroad.",
+      "pyqs": [
+       {
+        "id": "2021-gs-049",
+        "year": 2021,
+        "format": "direct",
+        "stem": "Which one of the following statements is correct?",
+        "options": {
+         "a": "Ajanta Caves lie in the gorge of Waghora river.",
+         "b": "Sanchi Stupa lies in the gorge of Chambal river.",
+         "c": "Pandu-lena Cave Shrines lie in the gorge of Narmada river.",
+         "d": "Amaravati Stupa lies in the gorge of Godavari river."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2023-gs-041",
+        "year": 2023,
+        "format": "direct",
+        "stem": "In which one of the following regions was Dhanyakataka, which flourished as a prominent Buddhist centre under the Mahasanghikas, located?",
+        "options": {
+         "a": "Andhra",
+         "b": "Gandhara",
+         "c": "Kalinga",
+         "d": "Magadha"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-014",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements on the Amaravati Stupa and its relief sculpture is/are correct?\n\n1. It was located in the lower Krishna valley.\n2. In India, it was next only to the Sanchi Stupa in size.\n3. The Amaravati school of sculpture made a lasting impact on the later South Indian sculpture, and its products were carried to Sri Lanka and South-east Asia.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to Buddhist sites of the lower Krishna valley, consider the following statements:\n\n1. Walter Elliot, the commissioner of Guntur, took several sculpted panels from Amaravati to Madras; they came to be called the 'Elliot marbles'.\n\n2. Nagarjunakonda, another major Buddhist centre of the region, flourished under the Ikshvakus.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c",
+        "newFact": "The Elliot marbles taken from Amaravati to Madras by Walter Elliot; Nagarjunakonda as the Ikshvaku Buddhist centre."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-18",
+     "kind": "concept",
+     "subject": "art-culture",
+     "topic": "music-dance-theatre",
+     "concept": {
+      "id": "art-culture--painting-music-and-living-traditions--hindustani-musicians-gharanas-and-institutions",
+      "name": "Hindustani musicians, gharanas and institutions",
+      "theme": "Painting, music and living traditions",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2025,
+       2026
+      ],
+      "core": "Tansen served Raja Ramchandra of Rewa before Akbar, and the name 'Tansen' was not a title from Akbar; V.D. Paluskar founded the first Gandharva Mahavidyalaya at Lahore in 1901; Mallikarjun Mansur of Karnataka sang in the Jaipur-Atrauli gharana.",
+      "twist": "2019 asked which statement about Tansen is wrong; 2025 asked the city of Paluskar's school (Lahore, with Gwalior as the tempting decoy); 2026 asked Mansur's gharana, with Agra, Gwalior and Patiala as decoys.",
+      "pyqs": [
+       {
+        "id": "2019-gs-016",
+        "year": 2019,
+        "format": "direct",
+        "stem": "With reference to Mian Tansen, which one of the following statements is ***not*** correct?",
+        "options": {
+         "a": "Tansen was the title given to him by Emperor Akbar.",
+         "b": "Tansen composed Dhrupads on Hindu gods and goddesses.",
+         "c": "Tansen composed songs on his patrons.",
+         "d": "Tansen invented many Ragas."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-018",
+        "year": 2025,
+        "format": "direct",
+        "stem": "The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in",
+        "options": {
+         "a": "Delhi",
+         "b": "Gwalior",
+         "c": "Ujjain",
+         "d": "Lahore"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-019",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Pandit Mallikarjun Mansur, the famous classical singer from Karnataka, represented the:",
+        "options": {
+         "a": "Agra Gharana",
+         "b": "Gwalior Gharana",
+         "c": "Patiala Gharana",
+         "d": "Jaipur-Atrauli Gharana"
+        },
+        "answer": "d"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2029",
+        "stem": "The Maihar *gharana* of Hindustani instrumental music, whose disciples included Ravi Shankar and Ali Akbar Khan, grew around the teaching of",
+        "options": {
+         "a": "Vilayat Khan",
+         "b": "Hafiz Ali Khan",
+         "c": "Bismillah Khan",
+         "d": "Allauddin Khan"
+        },
+        "answer": "d",
+        "newFact": "The Maihar gharana grew around Allauddin Khan, teacher of Ravi Shankar, Ali Akbar Khan and Annapurna Devi."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-19",
+     "kind": "new",
+     "subject": "art-culture",
+     "topicHint": "architecture-sculpture"
+    },
+    {
+     "slot": "mk27b-history-culture-20",
+     "kind": "concept",
+     "spare": true,
+     "subject": "history-medieval",
+     "topic": "medieval-society-economy",
+     "concept": {
+      "id": "history-medieval--economic-history-land-money-water-and-trade--foreign-travellers-and-what-they-recorded",
+      "name": "Foreign travellers and what they recorded",
+      "theme": "Economic history: land, money, water and trade",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2021,
+       2022,
+       2025
+      ],
+      "core": "Fa-hien came under Chandragupta II; Nuniz and Paes described Vijayanagara (Nuniz noted palace women as wrestlers, astrologers, accountants and soothsayers); Tavernier wrote on Golconda's diamond mines; Al-Biruni described Somnath in Kitab-ul-Hind.",
+      "twist": "2018 asked who wrote on diamond mines (Tavernier, against Bernier, Thevenot and Carre); 2021 asked what Nuniz said women did; 2022 hid Al-Biruni inside a Somnath question; 2025 asked under which Gupta king Fa-hien came.",
+      "pyqs": [
+       {
+        "id": "2018-gs-073",
+        "year": 2018,
+        "format": "direct",
+        "stem": "Which one of the following foreign travellers elaborately discussed about diamonds and diamond mines of India?",
+        "options": {
+         "a": "Francois Bernier",
+         "b": "Jean-Baptiste Tavernier",
+         "c": "Jean de Thevenot",
+         "d": "Abbe Barthelemy Carre"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-035",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "According to Portuguese writer Nuniz, the women in Vijayanagara Empire were expert in which of the following areas?\n\n1. Wrestling\n2. Astrology\n3. Accounting\n4. Soothsaying\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1, 2 and 3 only",
+         "b": "1, 3 and 4 only",
+         "c": "2 and 4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-096",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "The Prime Minister recently inaugurated the new Circuit House near Somnath Temple at Veraval. Which of the following statements are correct regarding Somnath Temple?\n\n1. Somnath Temple is one of the Jyotirlinga shrines.\n2. A description of Somnath Temple was given by Al-Biruni.\n3. Pran Pratishtha of Somnath Temple (installation of the present day temple) was done by President S. Radhakrishnan.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-015",
+        "year": 2025,
+        "format": "direct",
+        "stem": "Fa-hien (Faxian), the Chinese pilgrim, travelled to India during the reign of",
+        "options": {
+         "a": "Samudragupta",
+         "b": "Chandragupta II",
+         "c": "Kumaragupta I",
+         "d": "Skandagupta"
+        },
+        "answer": "b"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "Consider the following statements about foreign travellers to India:\n\n1. Ibn Battuta served as the *qazi* (judge) of Delhi under Muhammad bin Tughlaq.\n\n2. Abdur Razzaq Samarqandi, an envoy of the Timurid ruler Shah Rukh, visited Vijayanagara in the 1440s.\n\n3. Afanasy Nikitin, a Russian merchant, left an account of the Bahmani kingdom.\n\n4. Francois Bernier served as a physician at the court of Jahangir.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "c",
+        "newFact": "Ibn Battuta as qazi of Delhi, Abdur Razzaq in Vijayanagara, Nikitin in the Bahmani kingdom, Bernier under Shah Jahan and Aurangzeb."
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27b-history-culture-21",
+     "kind": "concept",
+     "spare": true,
+     "subject": "history-medieval",
+     "topic": "medieval-society-economy",
+     "concept": {
+      "id": "history-medieval--economic-history-land-money-water-and-trade--coins-and-credit-punch-marked-coins-hundi-and-fanam",
+      "name": "Coins and credit: punch-marked coins, hundi and fanam",
+      "theme": "Economic history: land, money, water and trade",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2022,
+       2026
+      ],
+      "core": "Pali texts give the first definite coin names (kahapana, nikkha), backed by mostly silver punch-marked coins, marking urban life and a money economy; the hundi was a bill of exchange used by merchants; the fanam was a small gold or silver coin of medieval South India.",
+      "twist": "2020 asked what a hundi was; 2022 asked what fanam referred to; 2026 asked what the Pali coin names and punch-marked coins point to (both urbanisation and a money economy).",
+      "pyqs": [
+       {
+        "id": "2020-gs-025",
+        "year": 2020,
+        "format": "direct",
+        "stem": "Which of the following phrases defines the nature of the ‘Hundi’ generally referred to in the sources of the post-Harsha period?",
+        "options": {
+         "a": "An advisory issued by the king to his subordinates",
+         "b": "A diary to be maintained for daily accounts",
+         "c": "A bill of exchange",
+         "d": "An order from the feudal lord to his subordinates"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-052",
+        "year": 2022,
+        "format": "direct",
+        "stem": "In medieval India, the term “Fanam” referred to:",
+        "options": {
+         "a": "Clothing",
+         "b": "Coins",
+         "c": "Ornaments",
+         "d": "Weapons"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2026-gs-003",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. Pali texts contain the first definite references to coins, e.g., *kahapana*, *nikkha*, *kamsa*, and *kakanika*.\n\nII. The literary evidence from Pali texts is corroborated by archaeological evidence of punch-marked coins from many sites, most of them made of silver.\n\nThe above statements have been associated with which of the following?\n\n1. Emergence of urban life\n2. Transition to money economy\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       }
+      ],
+      "inOtherMocks": [
+       {
+        "paper": "mock-2028",
+        "stem": "With reference to the coinage of the Delhi Sultanate and the Sur dynasty, consider the following statements:\n\n1. Iltutmish introduced the silver *tanka* and the copper *jital*.\n\n2. Sher Shah issued a silver coin called the *rupiya*.\n\n3. The token currency of Muhammad bin Tughlaq was issued in coins of leather.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b",
+        "newFact": "Iltutmish's tanka and jital; Sher Shah's rupiya; Muhammad bin Tughlaq's token coins of bronze."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "hooksTaken": [
+  "cul-001",
+  "cul-002",
+  "cul-005",
+  "eco-001",
+  "eco-002",
+  "eco-006",
+  "eco-007",
+  "eco-008",
+  "eco-009",
+  "eco-012",
+  "eco-013",
+  "eco-021",
+  "env-003",
+  "env-005",
+  "env-008",
+  "env-009",
+  "env-012",
+  "env-014",
+  "env-015",
+  "env-026",
+  "geo-001",
+  "geo-002",
+  "geo-003",
+  "geo-004",
+  "geo-005",
+  "geo-007",
+  "geo-009",
+  "ir-001",
+  "ir-004",
+  "ir-005",
+  "ir-007",
+  "ir-009",
+  "ir-010",
+  "pol-001",
+  "pol-002",
+  "pol-003",
+  "pol-005",
+  "pol-007",
+  "pol-019",
+  "pol-020",
+  "sch-004",
+  "sch-006",
+  "sch-012",
+  "sci-001",
+  "sci-007",
+  "sci-013",
+  "sci-014",
+  "sci-017",
+  "sci-019"
+ ]
+}

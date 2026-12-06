@@ -1,0 +1,6 @@
+﻿- reasoning-09 (PLANT/QNDRY coding): the rule is read off one example, as UPSC does; "shift = position in the word" is the only reading that codes a new word. Decide whether the rule is determined enough.
+- reasoning-21 and reasoning-22 (decision making, lists to match): no program; keys rest on textbook definitions (kinds of non-verbal communication, conflict-handling styles). Check no row fits two entries.
+- Data-sufficiency stems carry a one-line lead-in in the 2025 wording above "**Question:**"; options are 2026-csat-001 word for word; (d) read as "not even both together".
+- reasoning-13 (slow clock): same genre as 2019-csat-049 (fast clock), different mechanism and numbers; check it is not a near-copy.
+- reasoning-04 and reasoning-18 may be easier than their labels.
+- reasoning-23 (data interpretation): district and figures invented.

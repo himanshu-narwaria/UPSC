@@ -1,0 +1,669 @@
+{
+ "group": "environment",
+ "questions": [
+  {
+   "slot": "mk27b-environment-01",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--protected-areas-and-where-species-live--locate-the-protected-area-state-zone-and-features",
+   "hook": "env-002",
+   "subject": "environment",
+   "topic": "protected-areas",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the Cold Desert Biosphere Reserve, consider the following statements:\n\n1. It lies in the trans-Himalayan region of Himachal Pradesh.\n\n2. Pin Valley National Park lies within it.\n\n3. Hemis National Park lies within it.\n\n4. Chandratal Wildlife Sanctuary lies within it.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 and 4 only",
+    "c": "1, 2 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "c",
+   "explanation": "The Cold Desert Biosphere Reserve, added to UNESCO's World Network of Biosphere Reserves in September 2025, covers about 7,770 sq km of the Lahaul-Spiti district of Himachal Pradesh, at 3,300 to 6,600 metres.\n\n**1 is correct.** It lies in the trans-Himalaya, the cold, dry zone north of the Great Himalayan range.\n\n**2 is correct.** Pin Valley National Park, in Spiti, is part of it.\n\n**3 is not correct.** Hemis National Park is in Ladakh, not in Himachal Pradesh.\n\n**4 is correct.** It takes in the Kibber and Chandratal Wildlife Sanctuaries.\n\n**Also learn:** it is the 13th Indian reserve on the UNESCO network, out of India's 18 biosphere reserves; its fauna includes the snow leopard, Himalayan ibex, blue sheep and Himalayan wolf; its people practise agro-pastoralism and keep up Sowa Rigpa, the Tibetan system of medicine.",
+   "whyLikely": "UPSC asked where a protected area lies in 2018, 2019, 2020 and 2026; the Cold Desert reserve joined UNESCO's network in September 2025 and none of its parts has been asked.",
+   "newFact": "The Cold Desert Biosphere Reserve is in Lahaul-Spiti (Himachal Pradesh) and contains Pin Valley NP and the Kibber and Chandratal sanctuaries, not Hemis.",
+   "facts": [
+    {
+     "claim": "The Cold Desert Biosphere Reserve is in the trans-Himalayan region, in Lahaul-Spiti district of Himachal Pradesh, at 3,300-6,600 m, covering 777,000 ha, and encompasses Pin Valley National Park and the Kibber and Chandratal Wildlife Sanctuaries; fauna includes snow leopard, Himalayan ibex, blue sheep, Himalayan wolf; people practise agro-pastoralism and Sowa Rigpa.",
+     "basis": "https://www.unesco.org/en/mab/cold-desert (opened December 2026)"
+    },
+    {
+     "claim": "It was included in the World Network of Biosphere Reserves at the 37th MAB ICC session on 27 September 2025, making 13 Indian reserves on the network.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2172428 (opened December 2026)"
+    },
+    {
+     "claim": "Hemis National Park is in Ladakh (Leh district).",
+     "basis": "Standard geography; hook env-002 traps (Hemis is in Ladakh)"
+    },
+    {
+     "claim": "India has 18 biosphere reserves.",
+     "basis": "Hook env-002 background, sourced to PIB 2328896; long-standing MoEFCC figure"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-environment-02",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--protected-areas-and-where-species-live--native-endemic-or-introduced-natural-range-of-species",
+   "hook": null,
+   "subject": "environment",
+   "topic": "species",
+   "format": "statements-how-many",
+   "difficulty": "medium",
+   "stem": "Consider the following animals:\n\n1. Lion-tailed macaque\n\n2. Golden langur\n\n3. Red panda\n\nHow many of the above are found in the wild only in India?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "An animal found in the wild only in India must be endemic to India; many species of the Himalaya and the North-east also live across the border.\n\n**Lion-tailed macaque: only in India.** It is endemic to the Western Ghats of South India.\n\n**Golden langur: not only in India.** Gee's golden langur lives in western Assam and in the foothills of the Black Mountains of Bhutan.\n\n**Red panda: not only in India.** It is native to the eastern Himalaya and south-western China, including Nepal and Bhutan.\n\nSo only one of the three is confined to India.\n\n**Also learn:** the golden langur's range in Assam is bounded by the Brahmaputra, the Manas and the Sankosh rivers; it is Endangered on the IUCN Red List; a captive group released in Tripura's Sepahijala Wildlife Sanctuary lives outside its natural range.",
+   "whyLikely": "Endemism has been asked in 2016, 2019, 2023, 2024 and 2026, through the lion, camel, rhino, red sanders, marsupials and an orchid; the primates and the red panda have not been asked.",
+   "newFact": "The lion-tailed macaque is endemic to India; the golden langur also lives in Bhutan and the red panda in Nepal, Bhutan and China.",
+   "facts": [
+    {
+     "claim": "The lion-tailed macaque is endemic to the Western Ghats of South India.",
+     "basis": "https://en.wikipedia.org/wiki/Lion-tailed_macaque (opened December 2026)"
+    },
+    {
+     "claim": "Gee's golden langur lives in western Assam (range bounded by the Brahmaputra, Manas and Sankosh rivers) and in the foothills of the Black Mountains of Bhutan; it is Endangered; a released group survives in Sepahijala WLS, Tripura, outside its natural range.",
+     "basis": "https://en.wikipedia.org/wiki/Gee%27s_golden_langur (opened December 2026)"
+    },
+    {
+     "claim": "The red panda is native to the eastern Himalaya and south-western China; conservation programmes run in Nepal, Bhutan and north-eastern India.",
+     "basis": "https://en.wikipedia.org/wiki/Red_panda (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-03",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--protected-areas-and-where-species-live--where-to-find-a-species-in-its-natural-habitat",
+   "hook": "env-018",
+   "subject": "environment",
+   "topic": "species",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In India, the Indus river dolphin survives as a small population in which one of the following rivers?",
+   "options": {
+    "a": "Beas",
+    "b": "Chenab",
+    "c": "Jhelum",
+    "d": "Ghaghara"
+   },
+   "answer": "a",
+   "explanation": "The first nationwide survey of river dolphins (2021-23) estimated about 6,327 dolphins in India. Almost all were Ganges river dolphins; the Indus river dolphin was found only as a small population in the **Beas** in Punjab.\n\n**(a) is correct.**\n\n**(b) and (c) are wrong.** The Chenab and the Jhelum are Indus tributaries, but the Indian population of the species is in the Beas.\n\n**(d) is wrong.** The Ghaghara is a Ganga tributary that holds Ganges river dolphins.\n\n**Also learn:** the second range-wide estimation, begun from Bijnor in January 2026 under Project Dolphin, listens for the dolphins underwater with hydrophones; it adds the Irrawaddy dolphin of the Sundarbans and Odisha; the Ganges river dolphin is India's National Aquatic Animal.",
+   "whyLikely": "UPSC asks where to see a species in its natural habitat (2016, 2017, 2019, 2020, 2026; Irrawaddy dolphin in the Chambal was a false pair in 2019); a second national dolphin count began in January 2026.",
+   "newFact": "India's only Indus river dolphins live in the Beas.",
+   "facts": [
+    {
+     "claim": "The previous nationwide survey (2021-23) estimated around 6,327 riverine dolphins, including Ganges river dolphins in the Ganga, Yamuna, Chambal, Gandak, Ghaghara, Kosi, Mahananda and Brahmaputra systems and a small population of Indus river dolphins in the Beas; the second estimation began from Bijnor on 17 January 2026, uses hydrophones and adds the Irrawaddy dolphin in the Sundarbans and Odisha.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2215575 (opened December 2026)"
+    },
+    {
+     "claim": "The Ganges river dolphin is India's National Aquatic Animal.",
+     "basis": "MoEFCC declaration, 2009 (Project Dolphin); hook env-018 background"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-environment-04",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--sustainable-agriculture-and-water-use--climate-smart-agriculture-initiatives",
+   "hook": null,
+   "subject": "environment",
+   "topic": "sustainable-agriculture-resources",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The '4 per 1000' initiative, launched by France at the COP21 climate conference in Paris in 2015, takes its name from the idea of",
+   "options": {
+    "a": "cutting the methane emitted by farm livestock by 0.4 per cent a year",
+    "b": "raising the carbon stored in the world's soils by 0.4 per cent a year",
+    "c": "reducing the nitrogen fertiliser applied to farmland by 0.4 per cent a year",
+    "d": "expanding the area under agroforestry by 0.4 per cent a year"
+   },
+   "answer": "b",
+   "explanation": "**(b) is correct.** The initiative argues that if the carbon held in the top 30 to 40 cm of soil rose by 0.4 per cent (four parts per thousand) a year, the yearly rise of CO<sub>2</sub> in the atmosphere would be greatly reduced. It ties soil health to both food security and climate.\n\n**(a), (c) and (d)** name real climate-smart practices, but none is the 0.4 per cent soil-carbon idea behind the name.\n\n**Also learn:** it was launched on 1 December 2015 and brings together voluntary public and private partners (countries, companies, NGOs, research bodies); it began under the Lima-Paris Action Agenda; the Global Alliance for Climate-Smart Agriculture, by contrast, was launched at the UN Climate Summit in New York in 2014.",
+   "whyLikely": "Climate-smart farming initiatives were asked in 2018 (GACSA), 2021 (CCAFS), 2024 ('100 Million Farmers') and 2026 (RAD); the soil-carbon initiative born at the Paris COP has not been asked.",
+   "newFact": "The '4 per 1000' initiative aims at a 0.4% annual rise in soil carbon stocks.",
+   "facts": [
+    {
+     "claim": "The '4 per 1000' initiative was launched by France on 1 December 2015 at COP21; if soil carbon in the top 30-40 cm rose by 0.4% a year, the annual rise of atmospheric CO2 would be considerably reduced; it federates voluntary public and private actors within the Lima-Paris Action Plan.",
+     "basis": "https://4p1000.org/discover/ (opened December 2026)"
+    },
+    {
+     "claim": "GACSA was launched at the UN Climate Summit in New York in 2014.",
+     "basis": "Plan concept core for this slot (2018 PYQ 2018-gs-035 key)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-05",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--climate-agreements-carbon-markets-and-mitigation--carbon-markets-and-kyoto-era-mechanisms-cdm-cers-credits",
+   "hook": "env-016",
+   "subject": "environment",
+   "topic": "climate-change",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to market-based climate and environment instruments in India, consider the following statements:\n\n1. The Joint Crediting Mechanism between India and Japan operates under Article 6.2 of the Paris Agreement.\n\n2. The Green Credit Rules, 2023 were notified under the Environment (Protection) Act, 1986.\n\n3. The Indian Council of Forestry Research and Education is the administrator of the Green Credit Programme.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "**1 is correct.** India and Japan signed a Memorandum of Cooperation on the JCM in August 2025 and adopted its Rules of Implementation on 8 June 2026, under Article 6.2 of the Paris Agreement, which covers bilateral cooperation in which mitigation outcomes are transferred between countries. It is not a Kyoto Protocol mechanism like the CDM.\n\n**2 is correct.** The Green Credit Rules were notified on 12 October 2023 under the Environment (Protection) Act, 1986.\n\n**3 is correct.** ICFRE, Dehradun, is the administrator and runs a Green Credit Cell that issues the credits.\n\n**Also learn:** in India, low-carbon technologies for Article 6.2 projects are approved by the National Designated Agency for Implementation of Article 6 of the Paris Agreement (NDAIAPA); the JCM has a Joint Committee of both governments and national registries that track credits; India's Carbon Credit Trading Scheme, 2023 rests on the Energy Conservation Act instead.",
+   "whyLikely": "Carbon markets were asked in 2016 (CDM), 2023 and 2025 (Article 6); India and Japan adopted JCM rules in June 2026, and the Green Credit Programme has not been asked.",
+   "newFact": "The India-Japan JCM is an Article 6.2 arrangement; the Green Credit Programme rests on the EP Act and is run by ICFRE.",
+   "facts": [
+    {
+     "claim": "India and Japan signed the MoC on the JCM under Article 6.2 of the Paris Agreement (PIB, 29 August 2025); low-carbon technologies are approved by the NDAIAPA.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2161892 (opened December 2026)"
+    },
+    {
+     "claim": "India and Japan adopted the JCM Rule of Implementation on 08.06.2026 under Article 6.2, with a Joint Committee of both governments and national registries to track issuance and transfer of credits.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2273527 (opened December 2026)"
+    },
+    {
+     "claim": "Green Credit Rules 2023 were notified on 12 October 2023 under the Environment Protection Act, 1986; ICFRE is the administrator of the GCP and has set up a Green Credit Cell.",
+     "basis": "https://english.icfre.gov.in/en/green-credit-cell (opened December 2026); Gazette G.S.R. 781(E), https://egazette.gov.in/WriteReadData/2023/247420.pdf"
+    },
+    {
+     "claim": "The Carbon Credit Trading Scheme, 2023 is made under the Energy Conservation Act, 2001.",
+     "basis": "Accepted mock-2028 question on CCTS (inOtherMocks), sourced there"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-environment-06",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--global-environmental-initiatives-who-runs-what--european-union-climate-and-nature-laws",
+   "hook": null,
+   "subject": "environment",
+   "topic": "international-env",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Which one of the following made the European Union's goal of climate neutrality by 2050 legally binding?",
+   "options": {
+    "a": "The European Green Deal",
+    "b": "The Effort Sharing Regulation",
+    "c": "The European Climate Law",
+    "d": "The Net-Zero Industry Act"
+   },
+   "answer": "c",
+   "explanation": "**(c) is correct.** The European Climate Law, Regulation (EU) 2021/1119, writes into law the European Green Deal's aim of a climate-neutral EU by 2050; EU institutions and Member States are bound to take the measures needed to meet it.\n\n**(a) is wrong.** The European Green Deal (2019) is the Commission's policy strategy that set out the goal; the Climate Law gave it legal force.\n\n**(b) is wrong.** The Effort Sharing Regulation sets national targets for sectors outside the EU emissions trading system.\n\n**(d) is wrong.** The Net-Zero Industry Act aims to build up clean-technology manufacturing in the EU.\n\n**Also learn:** the Climate Law also sets intermediate targets, a net cut of at least 55 per cent by 2030 and 90 per cent by 2040, both against 1990 levels; progress is reviewed every five years, in step with the Paris Agreement's global stocktake.",
+   "whyLikely": "EU climate and nature laws were asked in 2017 (GCCA), 2024 (Net-Zero Industry Act, 2050 neutrality) and 2025 (Nature Restoration Law); the instrument that makes 2050 binding has not been asked.",
+   "newFact": "The European Climate Law (2021) makes the EU's 2050 climate-neutrality target legally binding.",
+   "facts": [
+    {
+     "claim": "The European Climate Law writes into law the European Green Deal goal of climate neutrality by 2050 and sets a legally binding target of net zero GHG emissions by 2050; intermediate targets of at least 55% by 2030 and 90% by 2040 compared to 1990; progress reviewed every five years in line with the global stocktake; it is Regulation (EU) 2021/1119.",
+     "basis": "https://climate.ec.europa.eu/eu-action/european-climate-law_en (opened December 2026)"
+    },
+    {
+     "claim": "The Effort Sharing Regulation sets binding national targets for emissions outside the EU ETS; the Net-Zero Industry Act concerns clean-tech manufacturing capacity.",
+     "basis": "European Commission climate pages; 2024 PYQ 2024-gs-096 (Net-Zero Industry Act)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-environment-07",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--pollution-sources-pollutants-and-treatment--clean-up-technologies-bioremediation-waste-to-energy-activat",
+   "hook": null,
+   "subject": "environment",
+   "topic": "pollution-waste",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the bioremediation of contaminated sites, consider the following statements:\n\n1. In bioaugmentation, microorganisms able to break down the pollutant are added to the site.\n\n2. Biostimulation depends on introducing genetically engineered microorganisms into the contaminated soil.\n\n3. Bioventing is an ex situ method in which contaminated soil is dug out and treated in heaps away from the site.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "Bioremediation can be helped along in two ways: by adding microbes (bioaugmentation) or by adding what the microbes already present need (biostimulation).\n\n**1 is correct.** Bioaugmentation is used where the microbes needed are absent from the site or too few.\n\n**2 is not correct.** Biostimulation adds amendments such as air, nutrients or electron donors so that the native microbes grow; it does not need engineered organisms.\n\n**3 is not correct.** Bioventing is an *in situ* method: air is pushed into the unsaturated soil to give oxygen to native microbes, and nothing is dug out. Treating excavated soil in heaps is the ex situ 'biopile' method.\n\n**Also learn:** in situ treatment avoids the cost of moving soil but is harder to control; landfarming spreads excavated soil in thin layers and tills it; monitored natural attenuation relies on unaided natural breakdown.",
+   "whyLikely": "Clean-up technologies were asked in 2017 (bioremediation's limits), 2019 (pyrolysis, plasma gasification) and 2025 (activated carbon); the kinds of bioremediation have not been asked.",
+   "newFact": "Bioaugmentation adds microbes, biostimulation feeds native microbes, and bioventing is in situ.",
+   "facts": [
+    {
+     "claim": "Microorganisms (bioaugmentation) or amendments (biostimulation) such as air, organic substrates, electron donors/acceptors and nutrients can be added; biostimulation is used where the needed bacteria are present but conditions do not favour them; bioaugmentation where they do not occur naturally or are too few; in situ treats in place, ex situ removes media to a treatment area; MNA relies on indigenous microbes without amendments.",
+     "basis": "https://clu-in.org/techfocus/default.focus/sec/Bioremediation/cat/Overview/ (US EPA CLU-IN, opened December 2026)"
+    },
+    {
+     "claim": "Bioventing is an in situ technology that supplies air (oxygen) to the unsaturated zone to stimulate native microbes; biopiles and landfarming treat excavated soil ex situ.",
+     "basis": "US EPA, How to Evaluate Alternative Cleanup Technologies for UST Sites (EPA 510-B-17-003), chapters on bioventing, biopiles and landfarming"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-08",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--ecology-concepts-and-ecosystems--coral-reefs-distribution-diversity-and-restoration",
+   "hook": null,
+   "subject": "environment",
+   "topic": "ecology-concepts",
+   "format": "statement-reason",
+   "difficulty": "medium",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Union Territory of Lakshadweep is made up of coral atolls, reefs and submerged banks.\n\n**Statement II:**  \nAtolls form where the sea floor is slowly rising, so that fringing reefs are lifted above sea level.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "**Statement I is correct.** Lakshadweep, 220 to 440 km off Kochi, consists of 12 atolls, three reefs and five submerged banks; its 36 islands, ten of them inhabited, sit on these coral structures.\n\n**Statement II is not correct.** An atoll forms the other way round. A fringing reef grows around a volcanic island that slowly **sinks**; the coral keeps growing upward, and when the island has gone below sea level a ring-shaped reef is left around a central lagoon. This is Darwin's subsidence theory.\n\n**Also learn:** reefs are of three kinds: fringing (the commonest, growing straight out from the shore), barrier (separated from the land by a lagoon of deep water) and atoll; India's other main reef areas are the Gulf of Mannar, the Gulf of Kachchh and the Andaman and Nicobar Islands; Kavaratti is the capital of Lakshadweep.",
+   "whyLikely": "Coral reefs were asked in 2018 (where they lie) and 2022 (biorock); reef types, how atolls form and India's atolls have not been asked.",
+   "newFact": "Lakshadweep is made of atolls, and atolls form on a subsiding volcanic island.",
+   "facts": [
+    {
+     "claim": "Lakshadweep is an archipelago of 36 islands, comprising 12 atolls, three reefs, five submerged banks and ten inhabited islands, 220-440 km from Kochi; capital Kavaratti.",
+     "basis": "https://lakshadweep.gov.in/about-lakshadweep/ (opened December 2026)"
+    },
+    {
+     "claim": "Reefs take one of three structures, fringing (most common), barrier (separated by a lagoon of open, often deep water) or atoll; an atoll forms when a fringing reef around a volcanic island continues to grow upward as the island sinks completely below sea level.",
+     "basis": "https://oceanservice.noaa.gov/education/tutorial_corals/coral04_reefs.html (opened December 2026)"
+    },
+    {
+     "claim": "India's main coral reef areas are the Gulf of Mannar, Gulf of Kachchh, Lakshadweep and the Andaman and Nicobar Islands.",
+     "basis": "MoEFCC (National Coral Reef Research Institute / ENVIS) list of four major reef areas; NCERT Class XI India: Physical Environment, ch. 2 (Lakshadweep of coral origin)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-09",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--ecology-concepts-and-ecosystems--environmental-buzzwords-sixth-extinction-miyawaki-greenwashi",
+   "hook": null,
+   "subject": "environment",
+   "topic": "ecology-concepts",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Which one of the following best describes the term 'greenhushing'?",
+   "options": {
+    "a": "A company deliberately keeping quiet about its own environmental goals and actions",
+    "b": "A company exaggerating the environmental benefits of its products in order to win customers",
+    "c": "A company claiming carbon neutrality by buying offsets instead of cutting its own emissions",
+    "d": "A city planting dense belts of native trees along busy roads to reduce traffic noise"
+   },
+   "answer": "a",
+   "explanation": "**(a) is correct.** Greenhushing is the mirror image of greenwashing: a firm deliberately says little or nothing about its sustainability targets and work, often to avoid scrutiny or the charge of greenwashing.\n\n**(b) is wrong.** That is greenwashing, the false eco-friendly image UPSC asked about in 2022.\n\n**(c) is wrong.** That describes a misleading offset-based claim, itself a form of greenwashing.\n\n**(d) is wrong.** It plays on the word 'hush'; dense native plantings in towns are linked with the Miyawaki method.\n\n**Also learn:** greenhushing is also called 'brownwashing'; tourism researchers wrote about it in 2017 as the deliberate under-communication of sustainability practices; both greenwashing and greenhushing leave investors and buyers with poorer information.",
+   "whyLikely": "Environmental buzzwords were asked in 2018 (sixth extinction) and 2022 (Miyawaki, greenwashing); greenwashing's mirror term has not been asked.",
+   "newFact": "Greenhushing means deliberately under-reporting one's own environmental goals and actions.",
+   "facts": [
+    {
+     "claim": "Greenhushing is the deliberate practice of under-reporting or withholding communication about an organisation's sustainability or environmental initiatives; also called brownwashing or greenblushing; Font, Elgammal and Lamond (2017), Journal of Sustainable Tourism, 'Greenhushing: the deliberate under communicating of sustainability practices by tourism businesses'.",
+     "basis": "https://en.wikipedia.org/wiki/Greenhushing (opened December 2026)"
+    },
+    {
+     "claim": "Greenwashing is conveying a false impression that a company's products are eco-friendly.",
+     "basis": "UPSC 2022 GS Q (2022-gs-080) key"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-10",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--protected-areas-and-where-species-live--wetlands-ramsar-obligations-locations-and-functions",
+   "hook": null,
+   "subject": "environment",
+   "topic": "india-env-laws-bodies",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to the Wetlands (Conservation and Management) Rules, 2017, consider the following statements:\n\n1. The definition of 'wetland' in these Rules includes paddy fields and structures built for irrigation.\n\n2. These Rules do not apply to wetlands falling in areas covered by the Wild Life (Protection) Act, 1972 or the Indian Forest Act, 1927.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "The 2017 Rules, made under the Environment (Protection) Act, 1986, replaced the 2010 Rules.\n\n**1 is not correct.** The Rules define a wetland broadly, natural or artificial, fresh, brackish or salt, including marine water up to six metres deep at low tide, but they expressly exclude river channels, paddy fields, tanks built for drinking water and structures built for aquaculture, salt production, recreation and irrigation.\n\n**2 is correct.** A proviso keeps out wetlands in areas covered by the Indian Forest Act, the Wild Life (Protection) Act, the Forest (Conservation) Act, the State forest Acts and the Coastal Regulation Zone Notification.\n\n**Also learn:** the Rules set up a State Wetlands Authority in each State, chaired by the minister in charge of environment or forests, and a National Wetlands Committee; inside notified wetlands they prohibit conversion to non-wetland uses, setting up or expanding industries and dumping solid waste.",
+   "whyLikely": "Wetlands law was asked in 2019 (Ramsar obligations and the 2010 Rules) and 2022 (Ramsar sites, wetlands as kidneys); the 2017 Rules that replaced the 2010 ones have not been asked.",
+   "newFact": "The 2017 Wetlands Rules exclude paddy fields and irrigation structures and do not apply to wetlands under the WPA, IFA, FCA or CRZ.",
+   "facts": [
+    {
+     "claim": "Rule 2(1)(g): 'wetland' ... does not include river channels, paddy fields, human-made water bodies/tanks specifically constructed for drinking water purposes and structures specifically constructed for aquaculture, salt production, recreation and irrigation purposes; Rule 3 proviso: the rules shall not apply to wetlands in areas covered under the Indian Forest Act 1927, Wild Life (Protection) Act 1972, Forest (Conservation) Act 1980, State Forest Acts and the CRZ Notification 2011; Rule 4(2) prohibited activities; Rule 5 State Wetlands Authority chaired by the Minister in charge of Environment/Forests; Rule 6 National Wetlands Committee; made under the EP Act in supersession of the 2010 Rules.",
+     "basis": "Wetlands (Conservation and Management) Rules, 2017, G.S.R. 1203(E), Gazette of India 26 September 2017, as reproduced in https://tnswa.tn.gov.in/pdf/wetlands%20rules.pdf (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-11",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--sustainable-agriculture-and-water-use--agriculture-as-a-source-of-methane-n2o-and-reactive-nitrogen",
+   "hook": null,
+   "subject": "environment",
+   "topic": "climate-change",
+   "format": "statement-reason",
+   "difficulty": "hard",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nIndia's Fourth Biennial Update Report to the UNFCCC shows rice cultivation as the largest source of greenhouse gas emissions from the agriculture sector.\n\n**Statement II:**  \nMethane is released from flooded rice fields because organic matter decomposes there in the absence of oxygen.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "**Statement I is not correct.** For 2020, the Fourth Biennial Update Report (BUR-4, December 2024) attributes 54.84 per cent of agricultural emissions to enteric fermentation in livestock, 23.26 per cent to agricultural soils (mostly nitrous oxide) and only 16.68 per cent to rice cultivation; manure management (3.22) and burning of crop residues (2) make up the rest.\n\n**Statement II is correct.** In waterlogged paddy soil, methane-producing microbes break down organic matter anaerobically.\n\n**Also learn:** agriculture produced 13.72 per cent of India's total greenhouse gas emissions in 2020; cattle, buffalo, sheep, goats and pigs dominate India's animal husbandry, which is why enteric methane leads; alternate wetting and drying of paddy cuts methane.",
+   "whyLikely": "Farm emissions were asked in 2019 (reactive nitrogen) and 2022 (rice as a source of methane and N2O, SRI); how India's own inventory ranks the farm sources has not been asked.",
+   "newFact": "In India's GHG inventory (BUR-4, 2020 data) enteric fermentation, not rice, is the largest agricultural source; rice comes third after soils.",
+   "facts": [
+    {
+     "claim": "Agriculture sector: 13.72 per cent of total GHG emissions (4,05,983 GgCO2e) in 2020; 54.84 per cent of agricultural emissions from enteric fermentation, 23.26 per cent from agricultural soils (18.41 direct N2O, 4.85 indirect), 16.68 per cent from rice cultivation, 3.22 per cent manure management, 2 per cent field burning of residues; animal husbandry dominated by cattle, buffalo, sheep, goat and pig.",
+     "basis": "India: Fourth Biennial Update Report to the UNFCCC (MoEFCC 2024), section 2.7.3, https://unfccc.int/sites/default/files/resource/India%20BUR-4.pdf (opened December 2026)"
+    },
+    {
+     "claim": "Methane from flooded rice comes from anaerobic decomposition of organic matter by methanogens.",
+     "basis": "IPCC 2006 Guidelines Vol. 4 ch. 5.5 (rice cultivation); plan concept core for this slot"
+    },
+    {
+     "claim": "BUR-4 was submitted in December 2024.",
+     "basis": "UPSC 2026 GS Q (2026-gs-021) stem"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-environment-12",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--ecology-concepts-and-ecosystems--trophic-roles-producers-filter-feeders-detritivores-pollinat",
+   "hook": null,
+   "subject": "environment",
+   "topic": "ecology-concepts",
+   "format": "statements-how-many",
+   "difficulty": "medium",
+   "stem": "Consider the following animals:\n\n1. Whale shark\n\n2. Blue whale\n\n3. Flamingo\n\n4. Barracuda\n\nHow many of the above are filter feeders?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "A filter feeder strains plankton or other small food particles out of water.\n\n**Whale shark: yes.** The largest fish swims with its mouth open and sieves plankton and small fish through filter pads on its gills.\n\n**Blue whale: yes.** It takes in huge gulps of water and strains krill through its baleen plates.\n\n**Flamingo: yes.** It feeds with its head upside down, pumping water through comb-like plates on its bill to trap algae, small crustaceans and larvae.\n\n**Barracuda: no.** It is a fast predator that hunts other fish.\n\n**Also learn:** sponges, barnacles, mussels and oysters are filter feeders fixed in one place; the basking shark and manta rays also filter-feed; flamingos get their pink colour from carotenoid pigments in their food.",
+   "whyLikely": "Trophic roles were asked in 2017 (butterflies) and 2021 (ocean producers, one filter feeder, detritivores); large filter feeders among fish, mammals and birds have not been asked.",
+   "newFact": "Whale sharks, baleen whales and flamingos are filter feeders; the barracuda is a predator.",
+   "facts": [
+    {
+     "claim": "The whale shark filter-feeds on plankton and small fish; the blue whale strains krill through baleen; flamingos filter-feed with lamellae on the bill; barracudas are predatory fish.",
+     "basis": "Standard zoology (e.g., NOAA Fisheries species profiles for whale shark and blue whale); NCERT Class XI Biology, Animal Kingdom (sponges as filter feeders via water canal system)"
+    },
+    {
+     "claim": "Flamingo pink colouring comes from carotenoids in the diet.",
+     "basis": "Standard ornithology"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-13",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--indian-environmental-law-and-institutions--waste-rules-and-e-waste-swm-rules-2016-epr-r2",
+   "hook": null,
+   "subject": "environment",
+   "topic": "india-env-laws-bodies",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to the E-Waste (Management) Rules, 2022, consider the following statements:\n\n1. They bring discarded solar photovoltaic modules, panels and cells within their scope.\n\n2. They require refurbishers, besides producers and recyclers, to register.\n\n3. Producers can meet their extended producer responsibility targets by buying EPR certificates from registered recyclers.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "The 2022 Rules, made under the Environment (Protection) Act and in force from 1 April 2023, replaced the 2016 Rules and rebuilt extended producer responsibility around online registration and tradable certificates.\n\n**1 is correct.** A separate chapter deals with the management of solar photovoltaic modules, panels and cells.\n\n**2 is correct.** Manufacturers, producers, refurbishers and recyclers must all register, and registered entities may not deal with unregistered ones.\n\n**3 is correct.** EPR certificates are generated for e-waste recycled by registered recyclers, and producers buy them online to meet their targets.\n\n**Also learn:** registration is on a portal run by the Central Pollution Control Board; an EPR certificate stays valid for two years from the end of the financial year in which it was generated; the Rules also require producers to reduce hazardous substances in electrical and electronic equipment.",
+   "whyLikely": "Waste rules were asked in 2019 (SWM Rules 2016; EPR began in the 2011 e-waste rules) and 2021 (R2 code); the 2022 e-waste rules that now govern the sector have not been asked.",
+   "newFact": "The E-Waste Rules 2022 cover solar PV waste, register refurbishers and run EPR through certificates bought from recyclers.",
+   "facts": [
+    {
+     "claim": "E-Waste (Management) Rules, 2022 made under sections 6, 8 and 25 of the EP Act 1986, superseding the 2016 Rules; Chapter II requires registration of manufacturers, producers, refurbishers and recyclers and prohibits registered entities from dealing with unregistered ones; Chapter V provides for management of solar photo-voltaic modules, panels and cells; Chapter VI EPR modalities and certificates; Chapter VII reduction of hazardous substances; dated 2 November 2022.",
+     "basis": "https://faolex.fao.org/en/documents/LEX-FAOC227250/e-waste-management-rules-2022-ind-2022 (FAO legal database, opened December 2026)"
+    },
+    {
+     "claim": "The Rules came into force on 1 April 2023; producers purchase EPR certificates online from registered recyclers; CPCB runs the portal and issues certificates, valid two years from the end of the financial year of generation.",
+     "basis": "https://www.lkslaw.com/insights/articles/e-waste-management-rules-2022-an-analysis (opened December 2026); rule text, G.S.R. 801(E), 2 November 2022"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-environment-14",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--pollution-sources-pollutants-and-treatment--slag-and-ash-reuse-in-roads-and-their-hazards",
+   "hook": null,
+   "subject": "environment",
+   "topic": "pollution-waste",
+   "format": "pairs-how-many",
+   "difficulty": "medium",
+   "stem": "Consider the following pairs:\n\n|  | Industrial residue | Industry that produces it |\n|---|---|---|\n| 1. | Red mud | Refining of bauxite into alumina |\n| 2. | Phosphogypsum | Manufacture of phosphoric acid for fertilisers |\n| 3. | Granulated blast furnace slag | Copper smelting |\n| 4. | Spent wash | Petroleum refining |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "**1 is correctly matched.** Red mud is the strongly alkaline residue left when bauxite is digested with caustic soda (the Bayer process) to extract alumina.\n\n**2 is correctly matched.** Phosphogypsum is the by-product of making phosphoric acid from rock phosphate with sulphuric acid in fertiliser plants.\n\n**3 is not correctly matched.** Granulated blast furnace slag comes from iron-making blast furnaces; finely ground, it replaces part of the cement in concrete. Copper smelting leaves copper slag.\n\n**4 is not correctly matched.** Spent wash is the dark, highly polluting effluent of molasses-based distilleries.\n\n**Also learn:** the Central Pollution Control Board has issued separate guidelines for handling red mud from alumina refineries and phosphogypsum from phosphoric acid plants; phosphogypsum, being largely gypsum, is used to reclaim sodic (alkaline) soils and in cement.",
+   "whyLikely": "Industrial residues were asked in 2020 (steel slag, copper slag in roads, coal ash) and 2021 (copper slag hazards); red mud, phosphogypsum and distillery spent wash have not been asked.",
+   "newFact": "Red mud comes from alumina refining, phosphogypsum from phosphoric acid plants, GBFS from iron blast furnaces and spent wash from distilleries.",
+   "facts": [
+    {
+     "claim": "CPCB guidelines exist for management, handling, utilisation and disposal of phosphogypsum generated from phosphoric acid (fertiliser) plants (2014).",
+     "basis": "https://indiaenvironmentportal.org.in/reports-and-documents/guidelines-for-management-handling-utilisation-and-disposal-of-phosphogypsum-generated-from-phosphoric-acid-plants (opened December 2026)"
+    },
+    {
+     "claim": "CPCB issued Guidelines for Handling and Management of Red Mud generated from Alumina Refineries (2024).",
+     "basis": "PPCB forwarding letter no. 20468 dated 16.08.2024 (ppcb.punjab.gov.in), title of CPCB guideline"
+    },
+    {
+     "claim": "Red mud is the alkaline bauxite residue of the Bayer process (digestion with NaOH); blast furnace slag is a by-product of iron-making; spent wash is the effluent of molasses-based distilleries; phosphogypsum is produced with phosphoric acid by the wet process.",
+     "basis": "NCERT Class XII Chemistry, General Principles and Processes of Isolation of Elements (leaching of bauxite with NaOH; blast furnace slag); CPCB Charter on Corporate Responsibility for Environmental Protection, distilleries (spent wash)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-15",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "environment--global-environmental-initiatives-who-runs-what--earth-summit-lineage-agenda-21-rio-20-sdgs",
+   "hook": null,
+   "subject": "environment",
+   "topic": "international-env",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to the United Nations Conference on Environment and Development (the 'Earth Summit') of 1992 and its follow-up, consider the following statements:\n\n1. The UN Framework Convention on Climate Change and the Convention on Biological Diversity were opened for signature at the Earth Summit.\n\n2. The UN Convention to Combat Desertification was adopted at the Earth Summit.\n\n3. The Rio+20 Conference of 2012 decided to set up a high-level political forum that replaced the Commission on Sustainable Development.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "**1 is correct.** The climate and biodiversity conventions were opened for signature at Rio in June 1992; the summit also produced Agenda 21, the Rio Declaration with its 27 principles and the forest principles.\n\n**2 is not correct.** The Earth Summit only led to negotiations for it; the UNCCD was adopted in Paris in 1994.\n\n**3 is correct.** In *The Future We Want*, Rio+20 decided to create a universal intergovernmental high-level political forum to replace the Commission on Sustainable Development, a body the Earth Summit had led to; the forum first met in 2013.\n\n**Also learn:** the 1972 Stockholm Conference led to the creation of UNEP; the 1994 Barbados conference on small island developing States was another follow-up to Rio; Rio+20 also adopted a 10-year framework of programmes on sustainable consumption and production.",
+   "whyLikely": "The Rio lineage was asked in 2016 (Agenda 21, SDGs) and 2018 (PAGE at Rio+20); the other Rio outcomes, the UNCCD's date and the CSD's successor have not been asked.",
+   "newFact": "UNFCCC and CBD opened for signature at Rio 1992, UNCCD adopted only in 1994, and Rio+20 replaced the CSD with the HLPF.",
+   "facts": [
+    {
+     "claim": "The Earth Summit's achievements: Rio Declaration with 27 principles, UNFCCC, CBD, forest principles; it led to the creation of the CSD, the 1994 SIDS conference and negotiations for the UNCCD.",
+     "basis": "https://www.un.org/en/conferences/environment/rio1992 (opened December 2026)"
+    },
+    {
+     "claim": "The UNCCD was established in 1994 (adopted in Paris on 17 June 1994).",
+     "basis": "https://www.unccd.int/convention/overview (opened December 2026)"
+    },
+    {
+     "claim": "Rio+20 decided to establish a universal intergovernmental high-level political forum, subsequently replacing the Commission on Sustainable Development; the HLPF replaced the CSD in 2013.",
+     "basis": "The Future We Want, A/RES/66/288, para. 84; https://en.wikipedia.org/wiki/United_Nations_Commission_on_Sustainable_Development (opened December 2026)"
+    },
+    {
+     "claim": "Rio+20 adopted a 10-year framework of programmes on sustainable consumption and production and launched the SDG process.",
+     "basis": "https://www.un.org/en/conferences/environment/rio2012 (opened December 2026)"
+    },
+    {
+     "claim": "UNFCCC and CBD were opened for signature at Rio in June 1992.",
+     "basis": "UNFCCC and CBD treaty texts and depositary records (UNFCCC opened for signature 4 June 1992 at Rio; CBD 5 June 1992)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-16",
+   "mock": "mock-2027-2",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "env-021",
+   "subject": "environment",
+   "topic": "species",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "With reference to the clouded leopard, for which India released a Conservation Action Plan in 2026, which one of the following statements is correct?",
+   "options": {
+    "a": "It is one of the seven species of the International Big Cat Alliance.",
+    "b": "It is endemic to the hill forests of North-east India.",
+    "c": "It is a ground-dwelling cat of open grasslands and scrub.",
+    "d": "It has been declared the State animal of Meghalaya."
+   },
+   "answer": "d",
+   "explanation": "**(d) is correct.** The clouded leopard (*Neofelis nebulosa*) is the State animal of Meghalaya.\n\n**(a) is wrong.** The International Big Cat Alliance covers the tiger, lion, leopard, snow leopard, cheetah, jaguar and puma; the clouded leopard is not one of them.\n\n**(b) is wrong.** In India it lives in the North-east and the eastern Himalayan foothills, but its range runs on through Nepal, Bhutan, Myanmar and southern China into South-East Asia.\n\n**(c) is wrong.** It is a cat of dense forest and an expert climber.\n\n**Also learn:** the Action Plan, prepared under a Government of India-GEF-UNDP initiative and released at the National Board for Wild Life's Standing Committee in July 2026, identifies 14 priority conservation landscapes across the North-east; the species has been added to the Species Recovery Programme of the Integrated Development of Wildlife Habitats scheme; International Clouded Leopard Day is 4 August.",
+   "whyLikely": "In the news in July-August 2026 (Clouded Leopard Conservation Action Plan, Species Recovery Programme); UPSC asked about wild cats in 2024 and a north-eastern ape in 2026.",
+   "newFact": "The clouded leopard is Meghalaya's State animal and is not one of the IBCA's seven big cats.",
+   "facts": [
+    {
+     "claim": "The Clouded Leopard Conservation Action Plan, prepared under a GoI-GEF-UNDP initiative, was released at the 91st meeting of the SCNBWL in July 2026 at Coimbatore; it identifies 14 priority conservation landscapes across Northeast India; the species is included in the Species Recovery Programme of IDWH; release dated International Clouded Leopard Day, 4 August 2026.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2294168 (opened December 2026)"
+    },
+    {
+     "claim": "The IBCA covers seven major big cat species: tiger, lion, leopard, snow leopard, cheetah, jaguar and puma.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2136712 (opened December 2026, 'seven major big cat species'); hook env-007"
+    },
+    {
+     "claim": "The clouded leopard is the State animal of Meghalaya.",
+     "basis": "https://en.wikipedia.org/wiki/Meghalaya (state symbols); Meghalaya's 'Mission Clouded Leopard' for its State animal (Free Press Journal, August 2026)"
+    },
+    {
+     "claim": "The clouded leopard ranges from the Himalayan foothills through Nepal, Bhutan, India, Myanmar and southern China to mainland South-East Asia and is arboreal.",
+     "basis": "IUCN Red List account, Neofelis nebulosa"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-environment-17",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": true,
+   "concept": "environment--animal-and-plant-natural-history--legumes-and-nitrogen-fixing-plants",
+   "hook": null,
+   "subject": "environment",
+   "topic": "species",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "Consider the following statements about biological nitrogen fixation:\n\n1. *Frankia* forms nitrogen-fixing root nodules on some non-leguminous plants such as alder (*Alnus*).\n\n2. In the root nodules of legumes, leghaemoglobin supplies oxygen to the enzyme nitrogenase, which works best in oxygen-rich conditions.\n\n3. *Azolla*, a small water fern used as a biofertiliser in paddy fields, fixes nitrogen through a cyanobacterium that lives in association with it.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "Legumes are not the only plants with nitrogen-fixing partners.\n\n**1 is correct.** The actinomycete *Frankia* forms root nodules on non-legumes such as *Alnus*.\n\n**2 is not correct.** Nitrogenase is damaged by oxygen. The pink pigment leghaemoglobin in legume nodules mops up oxygen to keep the enzyme working.\n\n**3 is correct.** *Azolla* hosts the cyanobacterium *Anabaena azollae*; spread on flooded paddies, it adds nitrogen as it decays.\n\n**Also learn:** *Rhizobium* is the partner of legumes such as gram, groundnut and soybean; *Azotobacter* and *Beijerinckia* fix nitrogen while living free in the soil; cyanobacteria such as *Anabaena* and *Nostoc* are biofertilisers in their own right.",
+   "whyLikely": "Nitrogen-fixing plants were asked in 2021, 2022 and 2024, always as which plants are legumes; non-legume partners and the oxygen problem in nodules have not been asked.",
+   "newFact": "Frankia nodulates non-legumes, Azolla fixes N through Anabaena, and leghaemoglobin protects nitrogenase from oxygen.",
+   "facts": [
+    {
+     "claim": "Frankia produces nitrogen-fixing nodules on roots of non-leguminous plants (e.g., Alnus); nitrogenase is highly sensitive to oxygen and leghaemoglobin, a pink pigment in legume nodules, is an oxygen scavenger; free-living N-fixers include Azotobacter and Beijerinckia.",
+     "basis": "NCERT Biology Class XI (pre-2023 edition), ch. 12 Mineral Nutrition, section 12.4.1 Nitrogen fixation"
+    },
+    {
+     "claim": "Azolla forms a symbiosis with the cyanobacterium Anabaena azollae, which fixes atmospheric nitrogen; Azolla is widely used as a biofertiliser in rice paddies.",
+     "basis": "https://en.wikipedia.org/wiki/Azolla (opened December 2026); NCERT Biology Class XII, Microbes in Human Welfare (cyanobacteria such as Anabaena and Nostoc as biofertilisers)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-environment-18",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": true,
+   "concept": "environment--animal-and-plant-natural-history--symbiosis-and-coevolved-partnerships",
+   "hook": null,
+   "subject": "environment",
+   "topic": "ecology-concepts",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Which one of the following is an example of commensalism?",
+   "options": {
+    "a": "Barnacles growing on the back of a whale",
+    "b": "Mycorrhizal fungi living with the roots of a pine",
+    "c": "A cuckoo laying its eggs in the nest of a crow",
+    "d": "A bee trying to mate with the flower of an *Ophrys* orchid"
+   },
+   "answer": "a",
+   "explanation": "In commensalism one species benefits and the other is neither helped nor harmed.\n\n**(a) is correct.** Barnacles get a place to live and a supply of food-laden water; the whale is largely unaffected.\n\n**(b) is wrong.** Mycorrhiza is mutualism: the fungus helps the roots absorb nutrients, and the plant gives it carbohydrates.\n\n**(c) is wrong.** This is brood parasitism: the crow raises the cuckoo's young at its own cost.\n\n**(d) is wrong.** The Mediterranean orchid *Ophrys* uses sexual deceit: a petal resembles a female bee, and the male carries pollen while trying to mate; the bee gains nothing.\n\n**Also learn:** the cattle egret feeding on insects stirred up by grazing cattle, and the clown fish living among the stinging tentacles of a sea anemone, are other textbook cases of commensalism.",
+   "whyLikely": "Symbiosis was asked in 2021 (cnidarians, fungi, protozoa), 2022 (fungus-farming ants) and 2024 (fig and fig wasp), always on mutualism; the other interactions have not been asked.",
+   "newFact": "Barnacles on a whale are commensalism; cuckoo-crow is brood parasitism; Ophrys pollination is sexual deceit.",
+   "facts": [
+    {
+     "claim": "Commensalism examples: orchid on a mango branch, barnacles on a whale, cattle egret and grazing cattle, clown fish and sea anemone; mycorrhizae are mutualism; the cuckoo laying eggs in a crow's nest is brood parasitism; the Mediterranean orchid Ophrys employs sexual deceit to get pollinated by a species of bee.",
+     "basis": "NCERT Biology Class XII, Organisms and Populations, section on population interactions"
+    }
+   ],
+   "asOf": null
+  }
+ ],
+ "notes": [
+  "mk27b-environment-10: hook env-001 (Ramsar 103) was not used; Montreux Record and first Ramsar sites were avoided because options-bank op-2026-gs-032-2-2 already asks them.",
+  "mk27b-environment-05: Article 6.2 vs 6.4 is already in options-bank (op-2025-gs-034-II-1, III-1), so the question uses the JCM as a named case plus the Green Credit Programme.",
+  "mk27b-environment-11: the neem-coated urea idea was dropped because 2016-gs-024 asked it; figures in Statement I come from BUR-4 section 2.7.3 (2020 data).",
+  "mk27b-environment-13: in-force date (1 April 2023) and certificate validity rest on a law-firm summary (lkslaw.com) plus the FAO legal database; the gazette text itself was not opened.",
+  "mk27b-environment-16: Meghalaya's State animal is confirmed only from Wikipedia and a news report, not a Meghalaya government page.",
+  "mk27b-environment-14: red mud/Bayer, GBFS and spent wash facts are standard-text facts; only the CPCB guideline titles were opened online."
+ ]
+}

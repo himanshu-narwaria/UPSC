@@ -71,6 +71,10 @@ table{border-collapse:collapse}
 .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .6rem}
 .tag{font-size:.78rem;font-weight:500;padding:.15rem .5rem;border-radius:1rem;background:#fff;border:1px solid var(--line-strong);color:var(--ink-2)}
 .tag.ok{border-color:var(--good);color:var(--good)}
+.passage{border-top:1px solid var(--line);padding:1.3rem 0 .2rem}
+.passage .dirs{font-style:italic;color:var(--ink-2);font-size:.98rem}
+.passage .ptext{border-left:.25rem solid var(--line-strong);padding:.2rem 0 .2rem 1rem;margin:.4rem 0 0}
+.passage + .q{border-top:0}
 .why{margin:.6rem 0;font-size:.98rem}
 .asked{color:var(--muted)}
 .src{font-size:.92rem;color:var(--ink-2)}
@@ -104,6 +108,8 @@ body[data-view=result] .qtools{display:none}
  body{font-size:10.5pt;line-height:1.4}
  .wrap{max-width:none;padding:0}
  .q{break-inside:avoid;padding:.6rem 0}
+ .passage{padding:.6rem 0 0}
+ body.print-key .passage{display:none!important}
  .opt{padding:.1rem .3rem;border:0!important;background:none!important}
  .opt input{display:none}
  #questions{display:block!important}
@@ -2697,7 +2703,7 @@ body[data-view=result] .qtools{display:none}
  <p id="askText"></p>
  <div class="btns"><button type="button" class="primary" id="askYes">Yes</button><button type="button" id="askNo">Go back</button></div>
 </dialog>
-<script type="application/json" id="paper-data">{"paper":{"id":"mock-2027","label":"Mock for Prelims 2027","n":100,"minutes":120},"subject":{"history-ancient":"Ancient History","history-medieval":"Medieval History","history-modern":"Modern History","art-culture":"Art and Culture","polity":"Polity and Governance","geography":"Geography","economy":"Economy","environment":"Environment and Ecology","science-tech":"Science and Technology","current-ir":"Current Affairs and International Relations","comprehension":"Reading Comprehension","reasoning":"Logical Reasoning","numeracy":"Basic Numeracy","data-interpretation":"Data Interpretation","decision-making":"Decision Making"},"format":{"direct":"Direct","statements-code":"Statements, codes","statements-how-many":"Statements, how many","pairs-code":"Pairs, codes","pairs-how-many":"Pairs, how many","statement-reason":"Statement I / II"}}</script>
+<script type="application/json" id="paper-data">{"paper":{"id":"mock-2027","label":"Mock for Prelims 2027","n":100,"minutes":120,"mark":2,"scale":"For scale: the General-category qualifying score in the real paper was between 75 and 98 out of 200 in every year from 2018 to 2025. A mock score is not a forecast of your real score."},"subject":{"history-ancient":"Ancient History","history-medieval":"Medieval History","history-modern":"Modern History","art-culture":"Art and Culture","polity":"Polity and Governance","geography":"Geography","economy":"Economy","environment":"Environment and Ecology","science-tech":"Science and Technology","current-ir":"Current Affairs and International Relations","comprehension":"Reading Comprehension","reasoning":"Logical Reasoning","numeracy":"Basic Numeracy","data-interpretation":"Data Interpretation","decision-making":"Decision Making"},"format":{"direct":"Direct","statements-code":"Statements, codes","statements-how-many":"Statements, how many","pairs-code":"Pairs, codes","pairs-how-many":"Pairs, how many","statement-reason":"Statement I / II"}}</script>
 <script>
 (function () {
   // the paper's own facts come in a data block (never run as code), so this script is the same file for every paper
@@ -2805,7 +2811,14 @@ body[data-view=result] .qtools{display:none}
     reset(); paint(); view('paper'); clock();
     clearInterval(tick); tick = setInterval(clock, 1000);
   }
+  var passages = $$('.passage');
+  function passagesFollow() {
+    passages.forEach(function (p) {
+      p.hidden = p.dataset.qs.split(' ').every(function (n) { var a = $('#q' + n); return !a || a.hidden });
+    });
+  }
   function reset() {
+    passages.forEach(function (p) { p.hidden = false });
     arts.forEach(function (a) {
       a.className = 'q'; a.hidden = false;
       $('.after', a).hidden = true;
@@ -2844,12 +2857,12 @@ body[data-view=result] .qtools{display:none}
         : 'Left blank. The answer is (' + key + ')';
       var p = $('#p' + n); p.className = r === 'blank' ? '' : r;
     });
-    var marks = right * 2 - wrong * 2 / 3;
-    var noGuess = right * 2;
+    var M = PAPER.mark || 2;
+    var marks = right * M - wrong * M / 3;
     var rows = function (obj, names) {
       return Object.keys(obj).sort(function (x, y) { return obj[y].n - obj[x].n }).map(function (k) {
         var t = obj[k];
-        return '<tr><td>' + (names[k] || k) + '</td><td>' + t.n + '</td><td>' + t.right + '</td><td>' + t.wrong + '</td><td>' + t.blank + '</td><td>' + (t.right * 2 - t.wrong * 2 / 3).toFixed(2) + '</td></tr>';
+        return '<tr><td>' + (names[k] || k) + '</td><td>' + t.n + '</td><td>' + t.right + '</td><td>' + t.wrong + '</td><td>' + t.blank + '</td><td>' + (t.right * M - t.wrong * M / 3).toFixed(2) + '</td></tr>';
       }).join('');
     };
     var head = '<tr><th></th><th>Questions</th><th>Right</th><th>Wrong</th><th>Blank</th><th>Marks</th></tr>';
@@ -2857,9 +2870,9 @@ body[data-view=result] .qtools{display:none}
     $('#result').innerHTML = state.study
       ? '<div class="result"><h2 class="flush">Reading with answers</h2><p>Nothing is scored. To sit the paper, start again.</p><div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>'
       : '<div class="result"><h2 class="flush">Your result</h2>' +
-        '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * 2 + '</small></p>' +
-        '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * 2 / 3).toFixed(2) + ' marks.</p>' +
-        '<p>For scale: the General-category qualifying score in the real paper was between 75 and 98 out of 200 in every year from 2018 to 2025. A mock score is not a forecast of your real score.</p>' +
+        '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * M + '</small></p>' +
+        '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * M / 3).toFixed(2) + ' marks.</p>' +
+        '<p>' + PAPER.scale + '</p>' +
         '<div class="table-wrap"><table class="facts">' + head + rows(bySub, SUBJECT) + '</table></div>' +
         '<div class="table-wrap"><table class="facts">' + head + rows(byFmt, FORMAT) + '</table></div>' +
         '<div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>';
@@ -2881,6 +2894,7 @@ body[data-view=result] .qtools{display:none}
       var n = a.dataset.n;
       a.hidden = !(f === 'all' || (f === 'wrong' && a.classList.contains('is-wrong')) || (f === 'blank' && a.classList.contains('is-blank')) || (f === 'marked' && state.marked[n]));
     });
+    passagesFollow();
   }
   $$('.filters button').forEach(function (b) { b.addEventListener('click', function () { filter(b.dataset.f) }) });
 

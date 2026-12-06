@@ -1,0 +1,23 @@
+# 2024 history-culture: writer's doubts
+
+- op-2024-gs-054-1-1: "Nigantha Nataputta" and Parshvanatha as 23rd tirthankara rest on R. S. Sharma's old NCERT (not opened in this run); the 23 predecessors and the Prakrit Uttaradhyayana Sutta were checked in the current NCERT Themes I, Theme 4.
+- op-2024-gs-054-2-1: Kapilavastu as the Sakyas' chief town rests on R. S. Sharma's old NCERT (not opened); the Sakyas as a gana is inferred from NCERT Themes I (Buddha of the Sakya clan; Buddha belonged to a gana).
+- op-2024-gs-055-1-1: no official ASI or West Bengal page could be opened (ASI site refuses fetches); location and terracottas grounded in Banglapedia (Asiatic Society of Bangladesh), a scholarly but non-official source.
+- op-2024-gs-055-2-1: grounded in a UGC e-PG Pathshala module (INFLIBNET), not NCERT; statement 3 (chief's house) is explicitly the excavators' interpretation.
+- op-2024-gs-055-4-1: grounded in the Srikakulam district site and Incredible India (official tourism pages), not an ASI report.
+- op-2024-gs-056-b-1: Narasimha Saluva as founder of the Saluva line rests on Nilakanta Sastri (not opened); NCERT only says the Saluvas supplanted the Sangamas in 1485.
+- op-2024-gs-056-c-1: the CIIL page garbles the sultan's name ("Mehmud-3"); Muhammad Shah III as the sultan who executed Gawan rests on standard texts (Satish Chandra, Sherwani), not opened; the year (1481 or 1482) differs between sources and was left out of the question.
+- op-2024-gs-056-d-1: Yusuf Adil Shah founding Bijapur, Goa taken from Bijapur, and Gol Gumbaz as Muhammad Adil Shah's tomb rest on old NCERT texts not opened in this run; statement 2 is worded ("had been part of his kingdom") to avoid whether Yusuf was still alive at Albuquerque's second capture in November 1510.
+- op-2024-gs-057-1-1: the Read-and-Munro line in the explanation rests on the old Class 8 NCERT (not opened; the PDF is no longer served); the three statements themselves are from NCERT Themes III, Theme 9 (opened).
+- op-2024-gs-058-1-1: grounded in the Upanishad texts themselves and Radhakrishnan's edition, not in an NCERT chapter.
+- op-2024-gs-060-c-1: statement 3 ("only by men") is false on common knowledge; UNESCO's page does not state the dancers' gender directly, only that Garba is inclusive and dilutes gender structures.
+- op-2024-gs-062-1-1: princes' representatives "appointed by the rulers" rests on Bipan Chandra's old NCERT (not opened) and Laxmikanth.
+- op-2024-gs-062-2-1: section 11 of the 1935 Act quoted from memory (legislation.gov.uk could not be fetched); the list of reserved subjects matches Laxmikanth and Spectrum.
+- op-2024-gs-063-a-1: authorships (Bhamaha, Shudraka, Vishakhadatta, Banabhatta, Bhavabhuti, Harishena) rest on standard histories of Sanskrit literature, not official pages.
+- op-2024-gs-063-c-1: the Trivandrum plays' attribution to Bhasa is debated by scholars, so the statements say "ascribed"; the facts rest on A. B. Keith (standard text), not opened.
+- op-2024-gs-063-d-1: placing Patanjali under Pushyamitra Shunga is the mainstream view, but it is an inference from references inside the Mahabhashya (Upinder Singh, not opened).
+- op-2024-gs-064-a-1: Prajnaparamita as Sanskrit Mahayana texts rests on Upinder Singh (standard text, not opened).
+- op-2024-gs-064-b-1: Buddhaghosa and the other authors rest on Upinder Singh and R. S. Sharma (standard texts, not opened).
+- op-2024-gs-064-d-1: "Sanskrit" means Buddhist Hybrid Sanskrit; the source is Upinder Singh (not opened).
+- op-2024-gs-073-3-1: NCERT says the major opposition parties formed the Janata Party, but does not list the Bharatiya Lok Dal and Congress (O) as merging into it; that rests on standard knowledge.
+- op-2024-gs-073-4-1: the Swatantra Party box (Nagpur resolution, leaders, policies) is in the NCERT edition from before the 2023 rationalisation, quoted from memory; the current reprint only names "economy free from State control" and Minoo Masani in its exercises.

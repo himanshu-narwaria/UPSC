@@ -1,0 +1,548 @@
+{
+ "group": "geography",
+ "questions": [
+  {
+   "slot": "mk27b-geography-01",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--world-map-seas-borders-and-regions-in-the-news--regions-and-towns-in-the-news-matched-to-their-country",
+   "hook": null,
+   "subject": "geography",
+   "topic": "world-places",
+   "format": "pairs-code",
+   "difficulty": "easy",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Place in the news) |  | List II (Country) |\n|---|---|---|---|\n| A. | Sweida | 1. | Afghanistan |\n| B. | Fordow | 2. | Iran |\n| C. | Hodeidah | 3. | Syria |\n| D. | Bagram | 4. | Yemen |\n\nCode:",
+   "options": {
+    "a": "A-4, B-2, C-3, D-1",
+    "b": "A-3, B-2, C-4, D-1",
+    "c": "A-3, B-1, C-4, D-2",
+    "d": "A-4, B-1, C-3, D-2"
+   },
+   "answer": "b",
+   "explanation": "UPSC pairs places in the news with their countries; all four here have been scenes of conflict in West and South-West Asia.\n\n**A-3:** Sweida (As-Suwayda) is a Druze-majority province of southern Syria; violence there from mid-July 2025 drew a statement from the UN Security Council on 10 August 2025.\n\n**B-2:** Fordow is Iran's underground uranium-enrichment plant near Qom, bombed by the United States on 22 June 2025.\n\n**C-4:** Hodeidah (Al-Hudaydah) is Yemen's main port on the Red Sea.\n\n**D-1:** Bagram, north of Kabul, was the largest American air base in Afghanistan until the withdrawal of 2021.\n\n**Also learn:** Natanz and Isfahan are Iran's other main nuclear sites, and its nuclear power plant is at Bushehr on the Persian Gulf; the Druze of Syria live mainly in the Jabal al-Druze area near the Jordanian border; Aden, Yemen's other major port, lies on the Gulf of Aden, beyond the Bab-el-Mandeb.",
+   "whyLikely": "Asked in 2018 (twice), 2022, 2023 and 2025, each time with a fresh set of places; Sweida and Fordow were in the headlines in June-August 2025.",
+   "newFact": "Sweida is in Syria, Fordow in Iran, Hodeidah in Yemen and Bagram in Afghanistan.",
+   "facts": [
+    {
+     "claim": "Fordow is an Iranian nuclear site; the United States bombed it on Sunday 22 June 2025, and Natanz, Esfahan and Arak were also struck in the June 2025 conflict.",
+     "basis": "IAEA press release 56/2025 of 24 June 2025, 'Update on Developments in Iran (6)', https://www.iaea.org/newscenter/pressreleases/update-on-developments-in-iran-6"
+    },
+    {
+     "claim": "Sweida (Suwaida) is a governorate of southern Syria; the UN Security Council issued presidential statement S/PRST/2025/6 on Syria on 10 August 2025 after the violence there from 12 July 2025.",
+     "basis": "UN Security Council list of presidential statements for 2025 (S/PRST/2025/6, 10 August 2025, 'The situation in the Middle East (Syria)'), https://main.un.org/securitycouncil/en/content/statements-made-president-security-council-2025 ; UN press release SC/16141, https://press.un.org/en/2025/sc16141.doc.htm"
+    },
+    {
+     "claim": "Hodeidah (Al-Hudaydah) is Yemen's principal port on the Red Sea; Aden is on the Gulf of Aden.",
+     "basis": "Standard atlas (Oxford School Atlas, map of South-West Asia)"
+    },
+    {
+     "claim": "Bagram air base lies north of Kabul in Afghanistan and was the main US base there until US forces left in 2021.",
+     "basis": "Standard atlas and reference works; location is static"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-geography-02",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--earth-s-interior-rocks-and-landforms--volcanoes-what-they-emit-and-active-volcanoes-in-the-news",
+   "hook": null,
+   "subject": "geography",
+   "topic": "geomorphology",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the gases released by volcanic eruptions, consider the following statements:\n\n1. Water vapour is typically the most abundant of the gases released.\n\n2. Sulphur dioxide injected into the stratosphere by a large explosive eruption forms sulphate aerosols, which can lower the Earth's surface temperature for a year or more.\n\n3. Volcanoes at present release more carbon dioxide each year than human activities do.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Volcanic gases affect climate mainly through sulphur, not carbon.\n\n**1 is correct.** The US Geological Survey notes that water vapour is typically the most abundant volcanic gas, followed by carbon dioxide and sulphur dioxide.\n\n**2 is correct.** Sulphur dioxide that reaches the stratosphere turns into fine sulphate aerosols, which reflect sunlight back to space. After Mount Pinatubo in the Philippines erupted in 1991, global temperatures fell by about 0.5°C during 1991-93.\n\n**3 is not correct.** Human activities emit at least 60 times more carbon dioxide each year than all volcanoes together.\n\n**Also learn:** The same aerosols warm the stratosphere and help to destroy ozone; volcanic ash falls out of the stratosphere within days or weeks, so it affects climate little; the acid haze of volcanic gases near a vent is called 'vog' (volcanic smog).",
+   "whyLikely": "Asked in 2018, 2024 and 2026 on what volcanoes throw out and where they are; what the gases do to climate has not been asked, though UPSC linked stratospheric sulphate aerosols with cooling in 2019.",
+   "newFact": "Water vapour is the main volcanic gas; sulphur dioxide in the stratosphere cools the surface; volcanoes emit far less carbon dioxide than human activities.",
+   "facts": [
+    {
+     "claim": "Water vapour is typically the most abundant volcanic gas, followed by carbon dioxide and sulphur dioxide.",
+     "basis": "US Geological Survey Open-File Report 97-262, 'Volcanic Gas', https://pubs.usgs.gov/of/1997/of97-262/of97-262.html"
+    },
+    {
+     "claim": "Sulphur dioxide in the stratosphere forms sulphate aerosols that reflect solar radiation and cool the lower atmosphere for one to three years, while warming the stratosphere and promoting ozone loss; ash falls out within days to weeks.",
+     "basis": "US Geological Survey Open-File Report 97-262, https://pubs.usgs.gov/of/1997/of97-262/of97-262.html"
+    },
+    {
+     "claim": "Pinatubo (1991) put nearly 20 million tons of sulphur dioxide into the stratosphere and lowered global temperatures by about 0.5°C during 1991-93.",
+     "basis": "US Geological Survey Fact Sheet 113-97, https://pubs.usgs.gov/fs/1997/fs113-97/"
+    },
+    {
+     "claim": "Human activities emit 60 or more times the carbon dioxide released by volcanoes each year (volcanoes under 1 billion tonnes, humans over 35 billion tonnes).",
+     "basis": "NOAA Climate.gov, 'Which emits more carbon dioxide: volcanoes or human activities?', https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-03",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--earth-s-interior-rocks-and-landforms--world-mountain-ranges-type-and-the-countries-they-cross",
+   "hook": null,
+   "subject": "geography",
+   "topic": "world-places",
+   "format": "statements-how-many",
+   "difficulty": "hard",
+   "stem": "Consider the following countries:\n\n1. Germany\n\n2. Slovenia\n\n3. Spain\n\n4. Liechtenstein\n\nThrough how many of the above countries do the Alps pass?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "The Alps curve from the Mediterranean coast near Nice to the edge of Vienna through eight countries: France, Monaco, Italy, Switzerland, Liechtenstein, Germany, Austria and Slovenia.\n\n**1. Germany: yes.** The Bavarian Alps run along its southern border; Zugspitze, Germany's highest peak, is there.\n\n**2. Slovenia: yes.** The Julian Alps, with Triglav, are in its north-west.\n\n**3. Spain: no.** Its northern mountain wall is the Pyrenees, a separate range between Spain and France.\n\n**4. Liechtenstein: yes.** This small state between Switzerland and Austria lies wholly in the Alps.\n\n**Also learn:** Like the Himalayas and the Andes, the Alps are young fold mountains; Mont Blanc, their highest peak, stands on the French-Italian border; the Carpathians carry the mountain arc on eastwards through Slovakia, Poland, Ukraine and Romania.",
+   "whyLikely": "Asked in 2024 (type of range), 2025 (countries the Andes cross) and 2026; the same count for the Alps, which UPSC named in 2024, has not been asked.",
+   "newFact": "The Alps pass through eight countries, including Germany, Slovenia and Liechtenstein, but not Spain.",
+   "facts": [
+    {
+     "claim": "The Alps span eight countries: Austria, France, Germany, Italy, Liechtenstein, Monaco, Slovenia and Switzerland.",
+     "basis": "Alpine Convention (treaty body of the Alpine countries), https://www.alpconv.org/en/home/convention/ ; preamble of the Framework Convention, https://www.alpconv.org/en/home/convention/framework-convention/"
+    },
+    {
+     "claim": "The Pyrenees, not the Alps, lie between Spain and France; Zugspitze is in the Bavarian Alps and Triglav in the Julian Alps.",
+     "basis": "Standard atlas (Oxford School Atlas, physical map of Europe)"
+    },
+    {
+     "claim": "The Alps are young fold mountains.",
+     "basis": "G. C. Leong, Certificate Physical and Human Geography, chapter on mountains (Alpine orogeny); UPSC 2024 GS Q10 treats the Alps as fold mountains"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-04",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--india-hills-coasts-islands-and-state-boundaries--andaman-and-nicobar-islands-position-volcano-and-climate",
+   "hook": null,
+   "subject": "geography",
+   "topic": "india-physical",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the Andaman and Nicobar Islands, consider the following statements:\n\n1. The islands are believed to be an elevated portion of submarine mountains, though some of the smaller islands are volcanic in origin.\n\n2. Saddle Peak, the highest peak of the islands, is located in Great Nicobar.\n\n3. Indira Point, the southernmost point of the territory of India, lies on Little Andaman.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "NCERT treats the Andaman and Nicobar chain as the tops of a submerged mountain range.\n\n**1 is correct.** The islands are believed to be an elevated portion of submarine mountains; a few small ones, such as Barren Island, are volcanic.\n\n**2 is not correct.** Saddle Peak (738 m in NCERT) is in North Andaman. The highest peak of Great Nicobar is Mount Thuillier (642 m).\n\n**3 is not correct.** Indira Point, earlier called Pygmalion Point, is the southern tip of Great Nicobar, in the Nicobar group. Little Andaman is the southernmost large island of the Andaman group.\n\n**Also learn:** The Bay of Bengal group has about 572 islands and islets; the Lakshadweep islands, in contrast, are built entirely of coral deposits; Great Nicobar is the largest island of the Nicobar group, and Campbell Bay is its port.",
+   "whyLikely": "Asked in 2017 (nearest landmass), 2018 (Barren Island) and 2026 (climate); the origin of the islands, their highest peak and Indira Point have not been asked.",
+   "newFact": "The islands are raised submarine mountains; Saddle Peak is in North Andaman; Indira Point is on Great Nicobar.",
+   "facts": [
+    {
+     "claim": "The islands are believed to be an elevated portion of submarine mountains, some smaller islands being volcanic; about 572 islands; Saddle Peak (North Andaman, 738 m), Mount Thuillier (Great Nicobar, 642 m); Lakshadweep is built of coral deposits.",
+     "basis": "NCERT India: Physical Environment (Class XI), Chapter 2 'Structure and Physiography', The Islands; https://ncert.nic.in/textbook/pdf/kegy102.pdf"
+    },
+    {
+     "claim": "Indira Point, formerly Pygmalion Point, is the southernmost tip of Indian territory and is part of Great Nicobar Island, the largest of the Nicobar group; it is linked by road to Campbell Bay.",
+     "basis": "Directorate General of Lighthouses and Lightships, Indira Point Lighthouse, https://www.dgll.nic.in/DGLL-light-house-location/about-portblair/indira-point-lighthouse"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-05",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--india-hills-coasts-islands-and-state-boundaries--indian-hill-ranges-and-peaks-which-mountain-system-they-belo",
+   "hook": null,
+   "subject": "geography",
+   "topic": "india-physical",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Which one of the following hill ranges is geologically an extension of the Peninsular plateau, and not a part of the Himalayan mountain system?",
+   "options": {
+    "a": "Patkai Bum",
+    "b": "Naga Hills",
+    "c": "Mizo Hills",
+    "d": "Garo Hills"
+   },
+   "answer": "d",
+   "explanation": "The Meghalaya plateau is a detached piece of the Peninsular Block.\n\n**(d) is correct.** NCERT explains that when the Indian plate pushed north-eastwards, a huge fault opened between the Rajmahal hills and the Meghalaya plateau (the Malda fault), and rivers later filled the gap with sediment. The plateau, divided into the Garo, Khasi and Jaintia hills, is thus old Peninsular rock.\n\n**(a), (b) and (c)** belong to the Purvachal, the eastern hills in which the Himalayan ranges turn south and run north-south through Arunachal Pradesh, Nagaland, Manipur and Mizoram: the Patkai, Naga, Manipur and Mizo hills.\n\n**Also learn:** The Karbi Anglong hills of Assam are part of the same extension; like Chotanagpur, the Meghalaya plateau has coal, iron ore, sillimanite, limestone and uranium; heavy monsoon rain has left Cherrapunji with a bare rocky surface.",
+   "whyLikely": "Asked in 2022, 2023 and 2026, each time by placing hills in the wrong mountain system; the Meghalaya hills, which look Himalayan on the map but belong to the Peninsular Block, have not been asked.",
+   "newFact": "The Garo, Khasi and Jaintia hills are an extension of the Peninsular plateau, cut off by the Malda fault; the Patkai, Naga and Mizo hills are Himalayan (Purvachal).",
+   "facts": [
+    {
+     "claim": "The Meghalaya plateau and Karbi Anglong are extensions of the Peninsular Block, separated by the Malda fault from the Chotanagpur plateau; a fault formed between the Rajmahal hills and the Meghalaya plateau and was filled by river deposits; the plateau is sub-divided into the Garo, Khasi and Jaintia hills; its minerals and the bare surface of Cherrapunji.",
+     "basis": "NCERT India: Physical Environment (Class XI), Chapter 2 'Structure and Physiography', The Peninsular Block and The Northeastern Plateau; https://ncert.nic.in/textbook/pdf/kegy102.pdf"
+    },
+    {
+     "claim": "In Nagaland, Manipur and Mizoram the Himalayan ranges run north-south.",
+     "basis": "NCERT India: Physical Environment (Class XI), Chapter 2 'Structure and Physiography', The North and Northeastern Mountains; https://ncert.nic.in/textbook/pdf/kegy102.pdf"
+    },
+    {
+     "claim": "The Purvachal or eastern hills comprise the Patkai hills, the Naga hills, the Manipur hills and the Mizo hills.",
+     "basis": "NCERT Contemporary India I (Class IX), Chapter 2 'Physical Features of India', The Himalayan Mountains"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-06",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--atmosphere-heating-composition-and-circulation--land-sea-differential-heating-and-january-isotherms",
+   "hook": null,
+   "subject": "geography",
+   "topic": "climatology",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "Land heats up and cools down more quickly than the sea. In this context, consider the following statements:\n\n1. The oceans of the Southern Hemisphere record a higher average surface temperature than the oceans of the Northern Hemisphere.\n\n2. In July, mean temperatures over the subtropical continental interior of Asia are higher than those over the equatorial oceans.\n\n3. A place in the interior of a continent generally has a larger annual range of temperature than a coastal place in the same latitude.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Because land warms and cools faster than water, the hemisphere and the season with more land in play show the bigger swings of temperature.\n\n**1 is not correct.** The oceans of the Northern Hemisphere are the warmer ones, about 19°C on average against 16°C, because they are in contact with a larger extent of land. The highest sea temperature is recorded slightly north of the equator.\n\n**2 is correct.** In July the equatorial oceans record a little over 27°C, but more than 30°C is seen over subtropical continental Asia along 30° N.\n\n**3 is correct.** The sea moderates coastal temperatures; the range between January and July exceeds 60°C over north-eastern Eurasia.\n\n**Also learn:** The least range, about 3°C, is found between 20° S and 15° N; isotherms depart from the latitudes more in January than in July; in January the mean temperature along 60° E is about minus 20°C at both 80° N and 50° N.",
+   "whyLikely": "Asked in 2023, 2024 and 2025, always on the January map of the Northern Hemisphere; what the same land-sea contrast does in July and to the two hemispheres has not been asked.",
+   "newFact": "Northern oceans are warmer than southern ones (19°C against 16°C); in July the hottest areas are subtropical continental interiors, not the equatorial oceans.",
+   "facts": [
+    {
+     "claim": "The oceans in the Northern Hemisphere record higher temperature than those in the Southern; the averages are about 19°C and 16°C; the highest temperature is slightly north of the equator; the cause is the unequal distribution of land and water.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 12 'Water (Oceans)', Horizontal and vertical distribution of temperature; https://ncert.nic.in/textbook/pdf/kegy212.pdf"
+    },
+    {
+     "claim": "In July the equatorial oceans record more than 27°C and more than 30°C is noticed over the subtropical continental region of Asia along 30° N; the range of temperature exceeds 60°C over north-eastern Eurasia and is least (3°C) between 20° S and 15° N; along 60° E the January mean is minus 20°C at both 80° N and 50° N.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 8 'Solar Radiation, Heat Balance and Temperature', Distribution of temperature; https://ncert.nic.in/textbook/pdf/kegy208.pdf"
+    },
+    {
+     "claim": "Compared with land, the sea heats and cools slowly, so the variation of temperature over the sea is less and places near the sea have a moderate climate.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 8, Factors controlling temperature distribution (distance from the sea); https://ncert.nic.in/textbook/pdf/kegy208.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-07",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--atmosphere-heating-composition-and-circulation--the-atmosphere-is-heated-from-below-insolation-vs-terrestria",
+   "hook": null,
+   "subject": "geography",
+   "topic": "climatology",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the processes by which the Earth's atmosphere is heated, consider the following statements:\n\n1. Conduction is important in heating the lower layers of the atmosphere, which are in contact with the Earth's surface.\n\n2. The transfer of heat by convection is confined to the troposphere.\n\n3. The 'loo' of northern India is an outcome of advection, the transfer of heat by the horizontal movement of air.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "The Earth's surface, warmed by insolation, passes its heat to the air above in more ways than radiation alone.\n\n**1 is correct.** Air touching the warm ground is heated by conduction, and this matters only for the lowest layers.\n\n**2 is correct.** Heated air rises in vertical currents and carries heat upwards; NCERT says this convective transfer is confined to the troposphere.\n\n**3 is correct.** Advection is the horizontal transfer of heat by moving air. In the middle latitudes most of the day-to-night change in weather is caused by advection, and the 'loo' of the northern Indian summer is its outcome.\n\n**Also learn:** Of the 51 units of heat the surface gives off, the atmosphere takes up 34: 19 through the latent heat of condensation, 9 by convection and turbulence and 6 by direct absorption; the normal lapse rate is 6.5°C per 1,000 m; a long winter night with clear skies and still air favours an inversion of temperature.",
+   "whyLikely": "Asked in 2023, 2024 and 2025 on terrestrial radiation and greenhouse gases; conduction, convection and advection, from the same NCERT page, have not been asked.",
+   "newFact": "Conduction heats only the lowest air, convection is confined to the troposphere, and advection (horizontal transfer) produces the loo.",
+   "facts": [
+    {
+     "claim": "Conduction is important in heating the lower layers of the atmosphere; the convective transfer of energy is confined only to the troposphere; advection is the transfer of heat through horizontal movement of air, causes most diurnal variation of weather in middle latitudes, and the 'loo' of northern India is its outcome.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 8 'Solar Radiation, Heat Balance and Temperature', Heating and cooling of atmosphere; https://ncert.nic.in/textbook/pdf/kegy208.pdf"
+    },
+    {
+     "claim": "Of 51 units radiated by the Earth, 34 are absorbed by the atmosphere: 6 directly, 9 through convection and turbulence and 19 through latent heat of condensation; the normal lapse rate is 6.5°C per 1,000 m; a long winter night with clear skies and still air is ideal for inversion.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 8, Heat budget of the planet Earth and Inversion of temperature; https://ncert.nic.in/textbook/pdf/kegy208.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-08",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--atmosphere-heating-composition-and-circulation--what-the-atmosphere-holds-and-how-thick-it-is-water-vapour-d",
+   "hook": null,
+   "subject": "geography",
+   "topic": "climatology",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "stem": "With reference to the structure of the Earth's atmosphere, consider the following statements:\n\n1. The stratosphere contains the ozone layer, which absorbs ultraviolet radiation.\n\n2. In the mesosphere, temperature increases with altitude.\n\n3. The ionosphere contains electrically charged particles and reflects radio waves back to the Earth.\n\n4. About 99 per cent of the total mass of the atmosphere lies within 32 km of the Earth's surface.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 and 4 only",
+    "c": "1, 2 and 3 only",
+    "d": "1, 3 and 4 only"
+   },
+   "answer": "d",
+   "explanation": "The atmosphere is divided into layers by the way temperature changes with height, and nearly all of its mass is packed close to the surface.\n\n**1 is correct.** The stratosphere, which extends up to 50 km, holds the ozone layer.\n\n**2 is not correct.** In the mesosphere, up to 80 km, temperature falls again with height, to about minus 100°C at the top. It is in the ionosphere above that temperature rises with height.\n\n**3 is correct.** The ionosphere, between 80 and 400 km, contains ions and reflects radio waves sent from the Earth.\n\n**4 is correct.** NCERT puts 99 per cent of the mass of the atmosphere within 32 km of the surface.\n\n**Also learn:** Oxygen is almost negligible at a height of 120 km, and carbon dioxide and water vapour are found only up to about 90 km; in the troposphere temperature falls by 1°C for every 165 m; the outermost layer is the exosphere.",
+   "whyLikely": "Asked in 2023, 2024 and 2025 on water vapour, dust and the troposphere; the layers above the troposphere, and how the mass of the atmosphere is distributed, have not been asked.",
+   "newFact": "Ozone is in the stratosphere, temperature falls with height in the mesosphere, the ionosphere reflects radio waves, and 99 per cent of the atmosphere's mass lies within 32 km.",
+   "facts": [
+    {
+     "claim": "99 per cent of the total mass of the atmosphere is confined to a height of 32 km; oxygen is almost negligible at 120 km; carbon dioxide and water vapour are found only up to 90 km.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 7 'Composition and Structure of Atmosphere'; https://ncert.nic.in/textbook/pdf/kegy207.pdf"
+    },
+    {
+     "claim": "The stratosphere extends up to 50 km and contains the ozone layer; the mesosphere extends up to 80 km and its temperature decreases with altitude to minus 100°C; the ionosphere lies between 80 and 400 km, contains ions, reflects radio waves, and its temperature increases with height; tropospheric temperature decreases by 1°C per 165 m; the exosphere is the uppermost layer.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 7 'Composition and Structure of Atmosphere', Structure of the atmosphere; https://ncert.nic.in/textbook/pdf/kegy207.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-09",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": false,
+   "concept": "geography--earth-s-interior-rocks-and-landforms--water-and-rocks-weathering-porosity-and-soil-from-rock",
+   "hook": null,
+   "subject": "geography",
+   "topic": "geomorphology",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In hot, dry regions a hard crust of salts often develops at or near the surface of the soil. Which one of the following best explains how such a crust is formed?",
+   "options": {
+    "a": "Groundwater drawn up by capillary action evaporates and leaves its salts behind",
+    "b": "Rainwater percolating downwards carries salts from the surface into the lower layers",
+    "c": "Heavy leaching removes silica from the soil, so that the salts are concentrated at the top",
+    "d": "Humus from decaying plants binds the salts and soil particles into a hard surface layer"
+   },
+   "answer": "a",
+   "explanation": "In soil, water can move upwards as well as downwards, and in a dry climate the upward movement wins.\n\n**(a) is correct.** In dry climates evaporation exceeds precipitation, so groundwater is brought up to the surface by capillary action; the water evaporates and the salts it carried are left behind as a crust known as a hardpan.\n\n**(b)** describes the opposite movement, in which water washes soil material downwards (eluviation) and deposits it lower down (illuviation). **(c)** is wrong because leaching carries salts out of the soil, and it belongs to wet climates. **(d)** is wrong because humus is organic matter, not salt.\n\n**Also learn:** Removal of silica from the soil in wet equatorial climates is called desilication; nodules of calcium carbonate (kankar) form in tropical climates with intermediate rainfall; humus accumulates in cold climates, where bacteria act slowly; parent material and topography are passive factors of soil formation, climate an active one.",
+   "whyLikely": "Asked in 2021, 2024 and 2025 on what water does to rock and soil (black soil, rainwater, porosity); the upward movement of water by capillary action, from NCERT's chapter on geomorphic processes, has not been asked.",
+   "newFact": "In dry climates groundwater rises by capillary action and evaporates, leaving a crust of salts (hardpan) in the soil.",
+   "facts": [
+    {
+     "claim": "In dry climates evaporation exceeds precipitation, groundwater is brought to the surface by capillary action and evaporates, leaving salts that form a crust known as hardpans; excess water moves soil components down (eluviation) and deposits them below (illuviation); removal of silica in wet equatorial areas is desilication; calcium carbonate nodules (kanker) form in tropical climates with intermediate precipitation.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 5 'Geomorphic Processes', Soil-forming factors (Climate); https://ncert.nic.in/textbook/pdf/kegy205.pdf"
+    },
+    {
+     "claim": "Parent material and topography are passive control factors of soil formation; climate is an important active factor; humus accumulates in cold climates as bacterial growth is slow, and in humid tropical and equatorial climates dead vegetation is rapidly oxidised, leaving very low humus.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 5 'Geomorphic Processes', Soil-forming factors; https://ncert.nic.in/textbook/pdf/kegy205.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-10",
+   "mock": "mock-2027-2",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "geo-008",
+   "subject": "geography",
+   "topic": "world-places",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the Hayli Gubbi volcano, whose eruption in November 2025 sent a plume of ash and gas as far as northern India, consider the following statements:\n\n1. It is located in the Afar (Danakil) Depression of Ethiopia.\n\n2. It lies along a plate boundary where an oceanic plate is being subducted beneath a continental plate.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "Hayli Gubbi is a volcano of a rift, not of a subduction zone.\n\n**1 is correct.** It is a shield volcano in the Afar (Danakil) Depression of northern Ethiopia, about 12 km from Erta Ale, the country's most active volcano. Its explosive eruption of 23 November 2025 was the first ever documented; the plume rose to about 15 km, drifted north-east and eventually passed over northern India and China, disrupting flights.\n\n**2 is not correct.** In Afar three plates are pulling away from one another: the Arabian plate and the Nubian and Somalian parts of the African plate. Magma rises where the crust is splitting. Subduction feeds volcanoes such as those of the Andes.\n\n**Also learn:** The Afar Triangle is a 'triple junction' linked with the East African Rift; Erta Ale holds a lava lake that has been active for decades; a shield volcano is built mostly of fluid basalt lava and has gentle slopes.",
+   "whyLikely": "In the news in November 2025, when its ash cloud disrupted flights over India; UPSC asked the country of Tungurahua in 2026 after a similar news item.",
+   "newFact": "Hayli Gubbi is a shield volcano in Ethiopia's Afar Depression, where plates are moving apart; its first documented eruption was on 23 November 2025.",
+   "facts": [
+    {
+     "claim": "Hayli Gubbi, a shield volcano in the Danakil (Afar) Depression of northern Ethiopia, about 12 km south-south-east of Erta Ale, had its first documented explosive eruption on 23 November 2025; the plume reached about 15 km, drifted north-east and crossed northern India and China, disrupting flights; in this area tectonic plates are moving away from each other; Erta Ale has a lava lake.",
+     "basis": "NASA Earth Observatory, 'Hayli Gubbi's Explosive First Impression', https://science.nasa.gov/earth/earth-observatory/hayli-gubbis-explosive-first-impression"
+    },
+    {
+     "claim": "The Afar Triangle is a triple junction where three plates are pulling away from one another: the Arabian Plate and the Nubian and Somalian parts of the African Plate, splitting along the East African Rift Zone.",
+     "basis": "US Geological Survey, This Dynamic Earth, https://pubs.usgs.gov/gip/dynamic/East_Africa.html"
+    },
+    {
+     "claim": "Shield volcanoes are mostly made up of basalt, a lava that is very fluid when erupted, and for this reason they are not steep.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 3 'Interior of the Earth', Volcanoes and volcanic landforms; https://ncert.nic.in/textbook/pdf/kegy203.pdf"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-geography-11",
+   "mock": "mock-2027-2",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "geo-013",
+   "subject": "geography",
+   "topic": "climatology",
+   "format": "statement-reason",
+   "difficulty": "medium",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nTropical cyclones seldom form over the seas lying very close to the equator.\n\n**Statement II:**  \nSea-surface temperatures near the equator are too low to supply the heat and moisture that a tropical cyclone needs.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "A tropical cyclone needs warm water and a spin; the equator supplies only the first.\n\n**Statement I is correct.** At the equator the Coriolis force is zero, so wind blows straight into a low-pressure area and fills it instead of circling around it. That is why tropical cyclones are not formed near the equator.\n\n**Statement II is not correct.** The equatorial oceans are among the warmest, above 27°C, which meets the first condition for a cyclone. What is missing is the Coriolis force.\n\nThis is why Cyclone Senyar of November 2025 was rare: IMD placed it near 4° N, over the Strait of Malacca and the adjoining coast of Indonesia, and NASA notes it was only the second cyclone documented to form in that strait.\n\n**Also learn:** The other conditions are little variation in vertical wind speed, a pre-existing low-pressure area and upper-level divergence; the storm's energy comes from condensation in cumulonimbus clouds; cyclones that cross 20° N generally recurve.",
+   "whyLikely": "In the news in November 2025, when Cyclone Senyar formed over the Strait of Malacca, almost on the equator; UPSC asked the Coriolis force in 2024 but not why cyclones avoid the equator.",
+   "newFact": "Tropical cyclones do not form near the equator because the Coriolis force is absent there, although the sea is warm enough.",
+   "facts": [
+    {
+     "claim": "At the equator the Coriolis force is zero, the wind blows perpendicular to the isobars and the low pressure gets filled instead of intensifying, which is why tropical cyclones are not formed near the equator.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 9 'Atmospheric Circulation and Weather Systems', Forces affecting the velocity and direction of wind; https://ncert.nic.in/textbook/pdf/kegy209.pdf"
+    },
+    {
+     "claim": "Conditions for tropical cyclones: large sea surface above 27°C, presence of the Coriolis force, small variations in vertical wind speed, a pre-existing weak low-pressure area, upper divergence; energy comes from condensation in cumulonimbus clouds; cyclones crossing 20° N generally recurve.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 9, Tropical Cyclones; https://ncert.nic.in/textbook/pdf/kegy209.pdf"
+    },
+    {
+     "claim": "Equatorial oceans record more than 27°C in January and in July.",
+     "basis": "NCERT Fundamentals of Physical Geography (Class XI), Chapter 8 'Solar Radiation, Heat Balance and Temperature', Distribution of temperature; https://ncert.nic.in/textbook/pdf/kegy208.pdf"
+    },
+    {
+     "claim": "Cyclonic Storm Senyar lay over the coastal areas of north-east Indonesia and the adjoining Strait of Malacca, centred near 4.0° N, 98.5° E at 1800 UTC of 26 November 2025.",
+     "basis": "IMD, RSMC New Delhi, Tropical Cyclone Advisory No. 7 of 26 November 2025, https://rsmcnewdelhi.imd.gov.in/uploads/archive/2/2_0e5bdc_TROPICAL_CYCLONE_ADVISORY_NO.7_based_1800_UTC_of_26.11.2025.pdf"
+    },
+    {
+     "claim": "Tropical cyclones almost never form over the Strait of Malacca because the Coriolis effect is too weak so close to the equator; Senyar was the second documented case.",
+     "basis": "NASA Earth Observatory, 'Senyar Swamps Sumatra', https://science.nasa.gov/earth/earth-observatory/senyar-swamps-sumatra"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-geography-12",
+   "mock": "mock-2027-2",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "geo-012",
+   "subject": "geography",
+   "topic": "india-physical",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "The treaty of 1996 under which India and Bangladesh share the waters of the Ganga at Farakka was concluded for thirty years. In this context, consider the following statements:\n\n1. The Farakka Barrage diverts a part of the flow of the Ganga through a feeder canal into the Bhagirathi-Hooghly, mainly to preserve the port of Kolkata.\n\n2. The treaty's formula for sharing the waters at Farakka applies only to the period from 1 January to 31 May of each year.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "The barrage at Farakka serves Kolkata port, and the treaty shares what reaches it in the dry season.\n\n**1 is correct.** The barrage, in Murshidabad district of West Bengal and commissioned in 1975, sends up to 40,000 cusecs down a feeder canal about 38 km long into the Bhagirathi-Hooghly to add to its flow, mainly to preserve Kolkata port.\n\n**2 is correct.** The treaty, signed at New Delhi on 12 December 1996, shares the flow at Farakka by ten-day periods from 1 January to 31 May, the dry season, half and half when 70,000 cusecs or less is available. It sets no shares for the rest of the year.\n\n**Also learn:** The Ganga splits into two distributaries, the Bhagirathi and the Padma; in Bangladesh the Brahmaputra, there called the Jamuna, merges with the Padma; the treaty is renewable by mutual consent; differences go first to a Joint Committee and then to the Indo-Bangladesh Joint Rivers Commission.",
+   "whyLikely": "In the news in 2026: the thirty-year term of the Ganga water treaty of 12 December 1996 runs out in December 2026. UPSC asks the geography behind such news, here Farakka and the Hooghly.",
+   "newFact": "The Farakka Barrage feeds the Bhagirathi-Hooghly for Kolkata port; the 1996 treaty shares the Ganga at Farakka only from 1 January to 31 May, and was made for thirty years.",
+   "facts": [
+    {
+     "claim": "The treaty on sharing of the Ganga/Ganges waters at Farakka was signed at New Delhi on 12 December 1996; sharing is by ten-day periods from 1 January to 31 May every year (Article II and Annexures); 50 per cent each at 70,000 cusecs or less; differences go to the Joint Committee and then the Indo-Bangladesh Joint Rivers Commission (Article VII); it remains in force for thirty years and is renewable by mutual consent (Article XII); Article VIII speaks of augmenting the flows of the Ganga during the dry season.",
+     "basis": "Text of the treaty on the website of the Department of Water Resources, Government of India, https://mowr.nic.in/core/WebsiteUpload/2023/2023011877.pdf"
+    },
+    {
+     "claim": "The Farakka Barrage Project, in Murshidabad district of West Bengal, was commissioned in May 1975; its head regulator diverts 40,000 cusecs into a 38.38 km feeder canal to the Bhagirathi-Hooghly, mainly for the preservation of Kolkata Port.",
+     "basis": "Farakka Barrage Project, Ministry of Jal Shakti, https://fbp.gov.in/"
+    },
+    {
+     "claim": "The Ganga splits into two distributaries, the Bhagirathi and the Padma; in Bangladesh the Brahmaputra is known as the Jamuna and merges with the Padma.",
+     "basis": "NCERT India: Physical Environment (Class XI), Chapter 3 'Drainage System', The Ganga System and The Brahmaputra System; https://ncert.nic.in/textbook/pdf/kegy103.pdf"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27b-geography-13",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": true,
+   "concept": "geography--indian-agriculture-crops-area-and-growing-conditions--crop-climate-needs-and-the-states-that-grow-them",
+   "hook": null,
+   "subject": "geography",
+   "topic": "india-resources-agriculture",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the seasons in which oilseeds are grown in India, consider the following statements:\n\n1. Sesamum is a kharif crop in north India and a rabi crop in south India.\n\n2. Castor seed is grown both as a rabi and as a kharif crop.\n\n3. Linseed and mustard are kharif crops.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "NCERT gives each oilseed its season, and two of them change season with the region.\n\n**1 is correct.** Sesamum (til) is sown with the monsoon in the north, but in the south it is a rabi crop.\n\n**2 is correct.** Castor seed is grown in both seasons, as a rabi and as a kharif crop.\n\n**3 is not correct.** Linseed and mustard are rabi crops, sown in winter and harvested in summer, from April to June. The main kharif oilseed is groundnut, which makes up about half of the major oilseeds produced in the country.\n\n**Also learn:** Maize is a kharif crop, but in States such as Bihar it is also grown in the rabi season; the short zaid season between rabi and kharif gives watermelon, muskmelon, cucumber and fodder crops; ragi, a crop of dry regions, is rich in iron and calcium.",
+   "whyLikely": "Asked in 2020 (the two seasons of black gram; the needs of cotton), 2022 and 2025; the seasons of the oilseeds, listed in NCERT's Class X chapter on agriculture, have not been asked.",
+   "newFact": "Sesamum is kharif in the north and rabi in the south; castor is grown in both seasons; linseed and mustard are rabi crops.",
+   "facts": [
+    {
+     "claim": "Groundnut is a kharif crop and accounts for about half of the major oilseeds produced; linseed and mustard are rabi crops; sesamum is a kharif crop in north and rabi crop in south India; castor seed is grown both as rabi and kharif crop.",
+     "basis": "NCERT Contemporary India II (Class X), Chapter 4 'Agriculture', Oil Seeds; https://ncert.nic.in/textbook/pdf/jess104.pdf"
+    },
+    {
+     "claim": "Rabi crops are sown in winter from October to December and harvested in summer from April to June; maize is a kharif crop also grown in rabi in States like Bihar; zaid crops are watermelon, muskmelon, cucumber, vegetables and fodder crops; ragi is a crop of dry regions, rich in iron and calcium.",
+     "basis": "NCERT Contemporary India II (Class X), Chapter 4 'Agriculture', Cropping pattern and Major crops; https://ncert.nic.in/textbook/pdf/jess104.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27b-geography-14",
+   "mock": "mock-2027-2",
+   "kind": "concept",
+   "spare": true,
+   "concept": "geography--world-resources-who-produces-what--biofuel-feedstocks-palm-biodiesel-corn-and-sugarcane-ethanol",
+   "hook": null,
+   "subject": "geography",
+   "topic": "world-resources-human",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to biodiesel, consider the following statements:\n\n1. Like ethanol, it is produced by the fermentation of sugars or starch.\n\n2. Soybean oil is the main feedstock for the biodiesel produced in the United States of America.\n\n3. Glycerin is obtained as a co-product when it is manufactured.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "Ethanol comes from sugar and starch; biodiesel comes from oils and fats.\n\n**1 is not correct.** Biodiesel is made by transesterification: a vegetable oil or animal fat is reacted with an alcohol, usually methanol, in the presence of a catalyst. Fermentation is the route to ethanol.\n\n**2 is correct.** The US Energy Information Administration names vegetable oils, mainly soybean oil, as the main feedstocks of American biodiesel; animal fats and used cooking oil are the other major ones.\n\n**3 is correct.** Transesterification yields glycerin (glycerol) along with the fuel, roughly one part for every ten parts of biodiesel.\n\n**Also learn:** Rapeseed oil, sunflower oil and palm oil are the major biodiesel feedstocks in other countries; algae are a potential source of biofuel; American ethanol, in contrast, comes mainly from corn and Brazilian ethanol from sugarcane.",
+   "whyLikely": "Asked in 2020, 2021 and 2025 on which raw material goes into which biofuel (palm oil, corn, sugarcane); how biodiesel is made, and what the United States makes it from, have not been asked.",
+   "newFact": "Biodiesel is made by transesterification of oils and fats, with glycerin as a co-product; soybean oil is the main US feedstock.",
+   "facts": [
+    {
+     "claim": "Biodiesel is produced by transesterification of vegetable oils and animal fats; vegetable oils (mainly soybean oil) are the main feedstocks for US biodiesel, followed by animal fats and used cooking oil; rapeseed, sunflower and palm oil are major feedstocks in other countries; algae are a potential source.",
+     "basis": "US Energy Information Administration, 'Biofuels explained: biodiesel, renewable diesel and other biofuels', https://www.eia.gov/energyexplained/biofuels/biodiesel-rd-other-basics.php"
+    },
+    {
+     "claim": "Transesterification converts fats and oils into biodiesel and glycerin (a co-product): about 100 pounds of oil or fat react with 10 pounds of a short-chain alcohol (usually methanol) with a catalyst to give 100 pounds of biodiesel and 10 pounds of glycerin.",
+     "basis": "US Department of Energy, Alternative Fuels Data Center, 'Biodiesel Production and Distribution', https://afdc.energy.gov/fuels/biodiesel-production"
+    },
+    {
+     "claim": "Corn is the principal feedstock for ethanol in the United States and sugarcane in Brazil.",
+     "basis": "UPSC 2025 GS Q63 (Statement II, keyed correct)"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ ],
+ "notes": [
+  "mk27b-geography-01: the key rests only on where the four places are. The dated lines in the explanation: Fordow was checked on the IAEA release of 24 June 2025; for Sweida, UN News and press.un.org returned 404 to curl and to the fetch tool, so the 10 August 2025 Security Council statement was confirmed from the Council's own list (date and subject 'Syria') and from the titles of UN pages in search results, not from the opened press release. Hodeidah and Bagram are described only by static facts.",
+  "mk27b-geography-02: statement 1 says 'typically', as the USGS does; gas proportions differ from volcano to volcano.",
+  "mk27b-geography-03: the count rests on the Alpine Convention's list of eight Alpine countries; Hungary, Croatia and Romania were kept out of the list of countries because their 'Alpine' foothills or range names could be argued.",
+  "mk27b-geography-04: NCERT gives Saddle Peak as 738 m (other sources give 732 m); the height appears only in the explanation.",
+  "mk27b-geography-05: the Class IX NCERT chapter with the Purvachal line could not be opened (the file names on ncert.nic.in have changed); the key rests on the Class XI text, which was opened and says the Meghalaya plateau is Peninsular and that the ranges of Nagaland, Manipur and Mizoram are Himalayan.",
+  "mk27b-geography-06: statement 2 rests on NCERT's two July figures (more than 27°C over equatorial oceans, more than 30°C over subtropical continental Asia).",
+  "mk27b-geography-10: the Smithsonian Global Volcanism Program page refused curl (403); facts are from NASA Earth Observatory and USGS. The hook's 'southernmost volcano of the Erta Ale Range' was not used.",
+  "mk27b-geography-11: the hook calls Senyar the first cyclone recorded to form in the Strait of Malacca; NASA Earth Observatory says it was the second documented case, so the explanation says 'second'. The key does not depend on Senyar; it rests on the NCERT text.",
+  "mk27b-geography-09: the current (rationalised) NCERT chapter no longer has the detailed weathering text, so the question is set on its soil-formation passage (capillary action and hardpans).",
+  "mk27b-geography-12: nothing in the question depends on what happens to the treaty after 12 December 2026; the explanation does not say whether it was renewed. Statement 2's 'only' rests on Article II and Annexures I and II, which give shares for 1 January to 31 May and for no other period; the treaty calls this 'the dry season' (Article VIII), not 'lean season'.",
+  "mk27b-geography-14 (spare): the US feedstock ranking is from the EIA page as opened in December 2026 and is dated for that reason.",
+  "Hooks not used: geo-010 (Strait of Hormuz: asked by UPSC in 2026 and by the first 2027 paper), geo-011 (Indus Waters Treaty: the first 2027 paper has the Indus rivers and the practice bank asks the eastern rivers), geo-014, geo-015 (Vizhinjam: asked by UPSC in 2026) and geo-018 (the practice bank has the Arka and BharatFS questions).",
+  "All 14 concept ideas were searched in the UPSC bank, the practice bank and the three accepted papers before writing; the Southern Hemisphere isotherm and 'highest annual range' facts were dropped from slot 06 because the practice bank already asks them."
+ ]
+}

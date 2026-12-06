@@ -1,0 +1,8 @@
+﻿- mk27b-current-ir-01: directors and Oscar entries rest on Wikipedia only; no official film-body page found. Also judge whether this is fair UPSC material or trivia.
+- mk27b-current-ir-02: FIFA pages would not load; 48 teams, three hosts, opening match at Estadio Azteca, final at MetLife Stadium, Mexico first three-time host rest on Wikipedia and an Al Jazeera report (5 Feb 2024).
+- mk27b-current-ir-03: statement 2 (Defence Planning Committee chaired by the NSA, not the CDS) rests on the 24 Dec 2019 CDS charter (PIB 1597425): confirm it has not changed. Statement 4 is true per the same release though the CDS commands none of the three Services; the nuance could be argued.
+- mk27b-current-ir-06: BASIC membership rests on Wikipedia; G4 membership on an Indian embassy copy of the 2020 G4 statement.
+- mk27b-current-ir-07: award dates left out (the 2023 schedule was not followed in 2025).
+- mk27b-current-ir-08: India deposited its Ashgabat instrument in 2016; accession took effect February 2018; the row says "taking effect". INSTC signed September 2000, in force later.
+- mk27b-current-ir-10: could not confirm the 72nd National Film Awards ceremony took place at Kevadia on 22 Sept 2026; the explanation says only that the award "was to be presented" there.
+- mk27b-current-ir-12 (spare): NSG origin and the 2008 waiver rest on an Arms Control Association fact sheet; years India joined other regimes rest on an ORF paper.
