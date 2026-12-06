@@ -7,10 +7,10 @@
   left: 8px;
   z-index: 100;
   padding: 11px 16px;
-  border-radius: 10px;
+  border-radius: var(--r-control);
   background: var(--ink);
   color: var(--bg);
-  font: 600 0.9rem/1.2 var(--head);
+  font: 600 var(--fs-sm)/1.2 var(--head);
   text-decoration: none;
   transform: translateY(-300%);
 }
@@ -39,10 +39,10 @@ h2.q-meta-strong {
 }
 /* headings that moved up a level keep their size */
 .summary h1 {
-  font-size: 1.6rem;
+  font-size: var(--fs-xl);
 }
 .empty h1 {
-  font-size: 1.15rem;
+  font-size: var(--fs-lg);
 }
 
 /* ---------- the mock on a small phone ---------- */
@@ -90,7 +90,7 @@ h2.q-meta-strong {
   .commit-buttons .btn {
     white-space: normal;
     padding: 8px 4px;
-    font-size: 0.9rem;
+    font-size: var(--fs-sm);
   }
   .commit-buttons kbd {
     display: none;

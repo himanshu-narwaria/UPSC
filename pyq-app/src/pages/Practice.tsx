@@ -265,7 +265,7 @@ export default function Practice() {
             title="Hide the options until you have thought of the answer"
             onClick={() => actions.setSettings({ recall: !progress.settings?.recall })}
           >
-            Recall<span className="wide-only"> {recall ? 'on' : 'off'}</span>
+            Recall mode<span className="wide-only"> {recall ? 'on' : 'off'}</span>
           </button>
         )}
         <button
@@ -275,6 +275,9 @@ export default function Practice() {
           aria-label={bookmarked ? 'Remove bookmark' : 'Bookmark'}
         >
           {bookmarked ? '★' : '☆'}
+          <span className="wide-only" aria-hidden>
+            {bookmarked ? ' Bookmarked' : ' Bookmark'}
+          </span>
         </button>
       </header>
       <div className="progress-track" aria-hidden>

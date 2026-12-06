@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom'
+import { useMedia } from '../lib/useMedia'
+import { ScrollArea } from './ScrollArea'
 
 export interface HeatRow {
   id: string
@@ -29,9 +31,13 @@ export function HeatGrid({ caption, rows, cols, value, cellTo, unit = 'questions
   let max = 0
   for (const r of rows) for (const c of cols) max = Math.max(max, value(r.id, c))
   const colTotals = cols.map((c) => rows.reduce((s, r) => s + value(r.id, c), 0))
+  // a phone has room for two or three year columns of eleven: there each row becomes a line with a small
+  // bar per year and its total, and opens to the counts by year
+  const narrow = useMedia('(max-width: 599px)')
+  if (narrow) return <HeatList caption={caption} rows={rows} cols={cols} value={value} cellTo={cellTo} unit={unit} colTotals={colTotals} />
 
   return (
-    <div className="table-wrap heat-wrap">
+    <ScrollArea label={caption} className="table-wrap heat-wrap">
       <table className="heat">
         <caption>{caption}</caption>
         <thead>
@@ -88,6 +94,85 @@ export function HeatGrid({ caption, rows, cols, value, cellTo, unit = 'questions
           </tr>
         </tfoot>
       </table>
+    </ScrollArea>
+  )
+}
+
+/** The phone form of the grid: one line per row (name, a bar per year, total), each opening to its years. */
+function HeatList({
+  caption,
+  rows,
+  cols,
+  value,
+  cellTo,
+  unit,
+  colTotals,
+}: Pick<Props, 'caption' | 'rows' | 'cols' | 'value' | 'cellTo'> & { unit: string; colTotals: number[] }) {
+  const span = `${String(cols[0]).slice(2)}–${String(cols[cols.length - 1]).slice(2)}`
+  const line = (key: string, label: string, counts: number[], to: (i: number) => string | null, link?: string) => {
+    const total = counts.reduce((a, b) => a + b, 0)
+    const top = Math.max(1, ...counts)
+    const trend = cols.map((c, i) => `${c}: ${counts[i]}`).join(', ')
+    return (
+      <li key={key}>
+        <details className="heat-line">
+          <summary>
+            <span className="heat-line-name">{label}</span>
+            <svg className="spark" viewBox={`0 0 ${cols.length * 8} 24`} aria-hidden="true" focusable="false">
+              {counts.map((v, i) => (
+                <rect key={i} x={i * 8 + 1} width="6" y={v ? 24 - Math.max(3, (v / top) * 24) : 22} height={v ? Math.max(3, (v / top) * 24) : 2} className={v ? '' : 'spark-none'} />
+              ))}
+            </svg>
+            <span className="heat-line-total">{total}</span>
+            <span className="sr-only">
+              {' '}
+              {unit}, by year: {trend}
+            </span>
+          </summary>
+          <ul className="heat-years">
+            {cols.map((c, i) => {
+              const href = to(i)
+              return (
+                <li key={c}>
+                  {counts[i] && href ? (
+                    <Link to={href}>
+                      <span>{c}</span> <strong>{counts[i]}</strong>
+                    </Link>
+                  ) : (
+                    <span className="heat-year-none">
+                      <span>{c}</span> <strong>{counts[i] || '–'}</strong>
+                    </span>
+                  )}
+                </li>
+              )
+            })}
+          </ul>
+          {link && (
+            <p className="heat-line-all">
+              <Link to={link}>Open all {total}</Link>
+            </p>
+          )}
+        </details>
+      </li>
+    )
+  }
+  return (
+    <div className="heat-list-wrap">
+      <p className="heat-list-cap">
+        {caption}. Bars run {span}; open a row for its numbers.
+      </p>
+      <ul className="heat-list">
+        {rows.map((r) =>
+          line(
+            r.id,
+            r.label,
+            cols.map((c) => value(r.id, c)),
+            (i) => cellTo(r.id, cols[i]),
+            r.to,
+          ),
+        )}
+        {line('all', 'All', colTotals, () => null)}
+      </ul>
     </div>
   )
 }

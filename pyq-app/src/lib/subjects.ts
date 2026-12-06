@@ -23,30 +23,9 @@ const HUE: Record<string, string> = {
   'decision-making': '#be185d',
 }
 
-const MONOGRAM: Record<string, string> = {
-  'history-ancient': 'An',
-  'history-medieval': 'Me',
-  'history-modern': 'Mo',
-  'art-culture': 'Cu',
-  polity: 'Po',
-  geography: 'Ge',
-  economy: 'Ec',
-  environment: 'En',
-  'science-tech': 'Sc',
-  'current-ir': 'CA',
-  comprehension: 'RC',
-  reasoning: 'LR',
-  numeracy: 'Nu',
-  'data-interpretation': 'DI',
-  'decision-making': 'DM',
-}
 
 export function subjectHue(id: string): string {
   return HUE[id] ?? '#1b6b4a'
-}
-
-export function subjectMonogram(id: string): string {
-  return MONOGRAM[id] ?? id.slice(0, 2)
 }
 
 /** Sets --subj on an element; the stylesheet derives washes and readable text shades from it. */

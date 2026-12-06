@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { useBank } from '../lib/bank'
-import { HEAT_LABEL, subjectMonogram, subjectStyle, type Heat } from '../lib/subjects'
+import { HEAT_LABEL, subjectStyle, type Heat } from '../lib/subjects'
 
 interface RingProps {
   /** 0 to 1 */
@@ -52,7 +52,7 @@ export function HeatChip({ subject, topic, compact }: { subject: string; topic: 
   const heat = bank.heat(subject, topic)
   return (
     <span className={`heat-chip heat-l${heat}`} title={`${HEAT_LABEL[heat]}: ${count} questions in ${bank.yearsAsc.length} years`}>
-      {heat >= 2 && <Flame />}
+      {heat >= 2 && <Frequency />}
       {compact ? `${count}×` : `Asked ${count}×`}
     </span>
   )
@@ -64,11 +64,22 @@ export function HeatLegend() {
     <span className="heat-legend">
       {levels.map((h) => (
         <span key={h} className={`heat-chip heat-l${h}`}>
-          {h >= 2 && <Flame />}
+          {h >= 2 && <Frequency />}
           {HEAT_LABEL[h]}
         </span>
       ))}
     </span>
+  )
+}
+
+/** Rising bars: how often UPSC asks something. Kept apart from the flame, which means the student's own streak. */
+export function Frequency() {
+  return (
+    <svg className="flame freq" viewBox="0 0 16 16" width="12" height="12" aria-hidden>
+      <rect x="1.5" y="9" width="3.2" height="6" rx="0.8" fill="currentColor" />
+      <rect x="6.4" y="5.5" width="3.2" height="9.5" rx="0.8" fill="currentColor" />
+      <rect x="11.3" y="1.5" width="3.2" height="13.5" rx="0.8" fill="currentColor" />
+    </svg>
   )
 }
 
@@ -83,13 +94,9 @@ export function Flame() {
   )
 }
 
-/** Coloured two-letter tile for a subject. */
-export function SubjectBadge({ id, size = 36 }: { id: string; size?: number }) {
-  return (
-    <span className="subject-badge" style={{ ...subjectStyle(id), width: size, height: size, fontSize: size * 0.38 }} aria-hidden>
-      {subjectMonogram(id)}
-    </span>
-  )
+/** A dot in the subject's colour: the name beside it does the rest. */
+export function SubjectBadge({ id, size = 14 }: { id: string; size?: number }) {
+  return <span className="subject-dot" style={{ ...subjectStyle(id), width: size, height: size }} aria-hidden />
 }
 
 export function SubjectChip({ id }: { id: string }) {

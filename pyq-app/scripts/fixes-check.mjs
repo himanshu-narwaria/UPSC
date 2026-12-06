@@ -165,7 +165,8 @@ const fresh = async (viewport = { width: 390, height: 844 }) => {
   const steps = await page.locator('.mission-steps .step-n').allInnerTexts()
   expect(JSON.stringify(steps) === '["18","2"]', `18 revision and 2 new questions (got ${steps})`)
   // "about 6 days behind" read as a promise and rarely came true: Today now says how many wait and where that is heading
-  const note = (await page.locator('.mission-head').innerText().catch(() => '')).replace(/\s+/g, ' ')
+  // the outlook waits under "Why this plan?" (closed), so read the card's words, not what is drawn
+  const note = ((await page.locator('.mission').textContent().catch(() => '')) ?? '').replace(/\s+/g, ' ')
   expect(/Revision first: 90 questions are waiting/.test(note) && /(will not catch up|back on schedule|only just keeping pace)/.test(note), `the set says how far behind revision is: "${note}"`)
   await page.screenshot({ path: path.join(OUT, 'behind.png'), fullPage: true })
   expect(errs.length === 0, errs.length ? 'page errors: ' + errs.join(' | ') : 'no page errors')

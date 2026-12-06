@@ -6,6 +6,8 @@ import { applyFilter, filterFromParams, filterToParams, searchWords, textMatch, 
 import { okToReplace, startSession } from '../lib/session'
 import { summarize, useProgress } from '../lib/store'
 import { subjectStyle } from '../lib/subjects'
+import { useMedia } from '../lib/useMedia'
+import { Modal } from '../components/Modal'
 import { MorePending } from '../components/MorePending'
 import { HeatChip } from '../components/Visuals'
 import type { Question } from '../types'
@@ -53,6 +55,9 @@ export default function Bank() {
   const filter = useMemo(() => filterFromParams(params), [params])
   const [text, setText] = useState(filter.text)
   const [shown, setShown] = useState(PAGE)
+  // on a phone the filters wait in a sheet, so the first screen shows questions and not a wall of controls
+  const wide = useMedia('(min-width: 820px)')
+  const [sheet, setSheet] = useState(false)
 
   const set = (patch: Partial<Filter>) => {
     setShown(PAGE)
@@ -112,6 +117,94 @@ export default function Bank() {
     navigate('/practice')
   }
 
+  const filterControls = (
+    <>
+      <div className="chips" aria-label="Years">
+        <button className={'chip' + (filter.years.length ? '' : ' is-on')} onClick={() => set({ years: [] })}>
+          All years
+        </button>
+        {years.map((y) => {
+          const on = filter.years.includes(y)
+          return (
+            <button
+              key={y}
+              className={'chip' + (on ? ' is-on' : '')}
+              aria-pressed={on}
+              onClick={() => set({ years: on ? filter.years.filter((x) => x !== y) : [...filter.years, y] })}
+            >
+              {y}
+            </button>
+          )
+        })}
+      </div>
+
+      <div className="chips" aria-label="My status">
+        {STATUS_OPTIONS.slice(0, 5).map(([v, l]) => (
+          <button key={v || 'any'} className={'chip chip-soft' + (filter.status === v ? ' is-on' : '')} aria-pressed={filter.status === v} onClick={() => set({ status: v })}>
+            {v ? l : 'Everything'}
+          </button>
+        ))}
+      </div>
+
+      <div className="filter-grid">
+        <label>
+          Subject
+          <select value={filter.subject} onChange={(e) => set({ subject: e.target.value, topic: '' })}>
+            <option value="">All subjects</option>
+            {subjects.map((s) => (
+              <option key={s.id} value={s.id}>
+                {s.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Topic
+          <select value={filter.topic} disabled={!subject} onChange={(e) => set({ topic: e.target.value })}>
+            <option value="">{subject ? 'All topics' : 'Choose a subject first'}</option>
+            {subject?.topics.map((t) => (
+              <option key={t.id} value={t.id}>
+                {t.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Question format
+          <select value={filter.format} onChange={(e) => set({ format: e.target.value })}>
+            <option value="">Any format</option>
+            {bank.formats.map((f) => (
+              <option key={f.id} value={f.id}>
+                {f.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          My status
+          <select value={filter.status} onChange={(e) => set({ status: e.target.value as StatusFilter })}>
+            {STATUS_OPTIONS.map(([v, l]) => (
+              <option key={v} value={v}>
+                {l}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+    </>
+  )
+  // what is filtered now, each one a chip that takes it off
+  const formatName = bank.formats.find((f) => f.id === filter.format)
+  const active: { key: string; label: string; clear: () => void }[] = [
+    ...[...filter.years].sort().map((y) => ({ key: 'y' + y, label: String(y), clear: () => set({ years: filter.years.filter((x) => x !== y) }) })),
+    ...(subject ? [{ key: 'subject', label: subject.short, clear: () => set({ subject: '', topic: '' }) }] : []),
+    ...(filter.topic ? [{ key: 'topic', label: bank.topicName(filter.subject, filter.topic), clear: () => set({ topic: '' }) }] : []),
+    ...(formatName ? [{ key: 'format', label: formatName.short ?? formatName.name, clear: () => set({ format: '' }) }] : []),
+    ...(filter.status
+      ? [{ key: 'status', label: STATUS_OPTIONS.find(([v]) => v === filter.status)?.[1] ?? filter.status, clear: () => set({ status: '' }) }]
+      : []),
+  ]
+
   return (
     <div className="page">
       <h1>Question bank</h1>
@@ -131,77 +224,7 @@ export default function Bank() {
           ))}
         </div>
 
-        <div className="chips" aria-label="Years">
-          <button className={'chip' + (filter.years.length ? '' : ' is-on')} onClick={() => set({ years: [] })}>
-            All years
-          </button>
-          {years.map((y) => {
-            const on = filter.years.includes(y)
-            return (
-              <button
-                key={y}
-                className={'chip' + (on ? ' is-on' : '')}
-                aria-pressed={on}
-                onClick={() => set({ years: on ? filter.years.filter((x) => x !== y) : [...filter.years, y] })}
-              >
-                {y}
-              </button>
-            )
-          })}
-        </div>
-
-        <div className="chips" aria-label="My status">
-          {STATUS_OPTIONS.slice(0, 5).map(([v, l]) => (
-            <button key={v || 'any'} className={'chip chip-soft' + (filter.status === v ? ' is-on' : '')} aria-pressed={filter.status === v} onClick={() => set({ status: v })}>
-              {v ? l : 'Everything'}
-            </button>
-          ))}
-        </div>
-
-        <div className="filter-grid">
-          <label>
-            Subject
-            <select value={filter.subject} onChange={(e) => set({ subject: e.target.value, topic: '' })}>
-              <option value="">All subjects</option>
-              {subjects.map((s) => (
-                <option key={s.id} value={s.id}>
-                  {s.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            Topic
-            <select value={filter.topic} disabled={!subject} onChange={(e) => set({ topic: e.target.value })}>
-              <option value="">{subject ? 'All topics' : 'Choose a subject first'}</option>
-              {subject?.topics.map((t) => (
-                <option key={t.id} value={t.id}>
-                  {t.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            Question format
-            <select value={filter.format} onChange={(e) => set({ format: e.target.value })}>
-              <option value="">Any format</option>
-              {bank.formats.map((f) => (
-                <option key={f.id} value={f.id}>
-                  {f.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            My status
-            <select value={filter.status} onChange={(e) => set({ status: e.target.value as StatusFilter })}>
-              {STATUS_OPTIONS.map(([v, l]) => (
-                <option key={v} value={v}>
-                  {l}
-                </option>
-              ))}
-            </select>
-          </label>
+        <div className="filter-top">
           <label className="filter-search">
             Search the text
             <input
@@ -212,7 +235,39 @@ export default function Bank() {
             />
           </label>
         </div>
+        {wide ? (
+          filterControls
+        ) : (
+          <div className="active-filters">
+            <button className="btn btn-quiet btn-small" aria-haspopup="dialog" onClick={() => setSheet(true)}>
+              Filters{active.length ? ` (${active.length})` : ''}
+            </button>
+            {active.map((f) => (
+              <button key={f.key} className="chip is-on chip-x" aria-label={`Remove the filter ${f.label}`} onClick={f.clear}>
+                {f.label} <span aria-hidden>×</span>
+              </button>
+            ))}
+          </div>
+        )}
       </div>
+      {sheet && !wide && (
+        <Modal label="Filters" onClose={() => setSheet(false)}>
+          <div className="modal filter-sheet">
+            <header className="modal-head">
+              <span>Filters</span>
+              <button className="btn btn-quiet btn-small" onClick={() => setSheet(false)}>
+                Close
+              </button>
+            </header>
+            <div className="pad filters">{filterControls}</div>
+            <footer className="modal-foot">
+              <button className="btn btn-big" onClick={() => setSheet(false)}>
+                Show {results.length} question{results.length === 1 ? '' : 's'}
+              </button>
+            </footer>
+          </div>
+        </Modal>
+      )}
 
       <div className="result-bar">
         <div>

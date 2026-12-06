@@ -144,13 +144,23 @@ const gs = bank.questions.filter((q) => q.paper === 'gs' && q.year === 2018 && s
   let p = await saved(page)
   const t = p.mocks[0]?.timeOn ?? {}
   expect(paper.slice(0, 4).every((q) => t[q.id] >= 500 && t[q.id] < 5000), `time on each answered question is saved (${paper.slice(0, 4).map((q) => t[q.id]).join(', ')} ms)`)
+  // a result needs a fifth of the paper answered (under that it says "Too short to measure"): 16 more, all right
+  // (a question with no single key, dropped or with two accepted answers, is passed over)
+  for (let i = 4, n = 0; n < 16; i++) {
+    if (typeof paper[i].answer === 'string' && paper[i].answer.length === 1) {
+      await page.keyboard.press(paper[i].answer)
+      await page.waitForTimeout(80)
+      n++
+    }
+    await page.keyboard.press('ArrowRight')
+  }
   await page.getByRole('button', { name: 'Submit', exact: true }).click()
   await page.getByRole('button', { name: 'Submit and see score' }).click()
   await page.waitForSelector('.result-hero')
   const text = await page.locator('.page').innerText()
   expect(/What this mock says/.test(text), 'the result has the analysis section')
   expect(/Aim for 97\.98/.test(text), 'the target is the 2024 cut-off + 10 (97.98)')
-  expect(/Your 2 guesses cost you/.test(text) && /would have been 4/.test(text), 'it shows the score without the two wrong guesses (4)')
+  expect(/Your 2 guesses cost you/.test(text) && /would have been 36/.test(text), 'it shows the score without the two wrong guesses (36)')
   expect(/Pace: \d+ s per answered question/.test(text), 'it shows the pace per question')
   expect(/By question format/.test(text), 'it splits marks by question format')
   await page.screenshot({ path: path.join(OUT, 'mock-analysis.png'), fullPage: true })

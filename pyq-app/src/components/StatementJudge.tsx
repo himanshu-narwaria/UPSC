@@ -49,7 +49,9 @@ export function StatementJudge({ q, marks, onMark, left, revealed }: Props) {
           return (
             <li key={it.label} className={'judge-row' + (verdict ? ' is-' + verdict : '')}>
               <span className="judge-label">{it.label}</span>
-              <span className="judge-text">{short(it.text)}</span>
+              <span className="judge-text" title={it.text}>
+                {short(it.text)}
+              </span>
               {revealed ? (
                 <span className="judge-truth">
                   {st.kind === 'pairs' ? (it.truth ? 'Matched' : 'Not matched') : it.truth ? 'True' : 'False'}

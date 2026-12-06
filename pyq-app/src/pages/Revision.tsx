@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Stat } from '../components/Bars'
 import { paperLabel, useBank } from '../lib/bank'
@@ -78,6 +79,16 @@ export default function Revision() {
   }))
   // From the options keeps its own queue; a day's share of it is offered here so it is not forgotten
   const optShare = useOptShare(optProgress, today)
+  // the schedule is explained open once; afterwards it waits behind its one line
+  const [firstVisit] = useState(() => {
+    try {
+      const seen = localStorage.getItem('pyq-revise-intro') === 'seen'
+      if (!seen) localStorage.setItem('pyq-revise-intro', 'seen')
+      return !seen
+    } catch {
+      return true
+    }
+  })
   const startOptions = () => {
     if (!optShare.share.length) return
     saveOptSession({ title: 'From the options · due for revision', ids: optShare.share, index: 0, answered: {}, back: '/revision' })
@@ -87,12 +98,16 @@ export default function Revision() {
   return (
     <div className="page">
       <h1>Revision</h1>
-      <p className="lede">
-        Every question you get wrong, and every one you guessed right, comes back after {INTERVALS.join(', ')} days;
-        one you got right but were only fairly sure of comes back once a week later. For CSAT maths and reasoning you
-        get a fresh problem of the same type instead, while unseen ones are left. Answer it correctly at each step and it
-        leaves the queue. Get it wrong and it starts again.
-      </p>
+      {/* how the schedule works: open on the first visit, a one-line disclosure after that */}
+      <details className="plan-more how-revision" open={firstVisit}>
+        <summary>How revision works</summary>
+        <p className="lede">
+          Every question you get wrong, and every one you guessed right, comes back after {INTERVALS.join(', ')} days;
+          one you got right but were only fairly sure of comes back once a week later. For CSAT maths and reasoning you
+          get a fresh problem of the same type instead, while unseen ones are left. Answer it correctly at each step and it
+          leaves the queue. Get it wrong and it starts again.
+        </p>
+      </details>
 
       <div className="card due-card">
         <div>
@@ -128,15 +143,20 @@ export default function Revision() {
         )}
       </div>
 
-      {outlooks.map(({ paper, o }) =>
-        o.behind ? (
-          <p key={paper} className="behind-note">
-            <strong>
-              {paperLabel(paper)}: {o.backlog} due.
-            </strong>{' '}
-            {outlookText(o)}
-          </p>
-        ) : null,
+      {outlooks.some(({ o }) => o.behind) && (
+        <details className="plan-more revise-outlook">
+          <summary>Where revision is heading</summary>
+          {outlooks.map(({ paper, o }) =>
+            o.behind ? (
+              <p key={paper} className="behind-note">
+                <strong>
+                  {paperLabel(paper)}: {o.backlog} due.
+                </strong>{' '}
+                {outlookText(o)}
+              </p>
+            ) : null,
+          )}
+        </details>
       )}
 
       {optShare.due.length > 0 && (

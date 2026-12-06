@@ -147,10 +147,14 @@ export default function Drill() {
           <Link to="/">Today</Link> · Statement drill
         </p>
         <h1>True or false?</h1>
-        <p className="lede">
-          Single statements from past GS questions. UPSC keeps re-using the same facts in new combinations, so knowing
-          each statement is what cracks the next question.
-        </p>
+        <p className="lede">Single statements from past GS questions: is each one true or false?</p>
+        <details className="plan-more">
+          <summary>Why statements?</summary>
+          <p className="muted small">
+            UPSC keeps re-using the same facts in new combinations, so knowing each statement is what cracks the next
+            question.
+          </p>
+        </details>
       </div>
       <div className="drill-stats">
         <span>

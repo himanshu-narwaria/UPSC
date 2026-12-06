@@ -4,7 +4,11 @@ import { ConceptRow } from '../components/Concepts'
 import { HeatGrid } from '../components/HeatGrid'
 import { paperLabel, useBank } from '../lib/bank'
 import { bankLink } from '../lib/filters'
+import { useMedia } from '../lib/useMedia'
 import type { PaperKind } from '../types'
+
+/** "Tap" on a touch screen, "Click" with a mouse */
+const TAP = typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches ? 'Tap' : 'Click'
 
 export default function Trends() {
   const bank = useBank()
@@ -14,6 +18,8 @@ export default function Trends() {
   const subjectId = subjects.some((s) => s.id === params.get('subject')) ? params.get('subject')! : subjects[0].id
   const subject = bank.subjectById.get(subjectId)!
   const years = useMemo(() => [...bank.years].sort((a, b) => a - b), [bank])
+  // a phone shows each grid as lines with a bar per year (see HeatGrid), so the intro says how to read those
+  const narrow = useMedia('(max-width: 599px)')
 
   const counts = useMemo(() => {
     const m = new Map<string, number>()
@@ -53,7 +59,9 @@ export default function Trends() {
     <div className="page">
       <h1>What UPSC asks</h1>
       <p className="lede">
-        Number of questions by year. Darker means more. Click any number to open those questions.
+        {narrow
+          ? `Number of questions by year: a bar for each year, the total on the right. Open a line, then ${TAP.toLowerCase()} a year to see its questions.`
+          : `Number of questions by year. Darker means more. ${TAP} any number to open those questions.`}
       </p>
 
       <div className="seg" role="tablist" aria-label="Paper">

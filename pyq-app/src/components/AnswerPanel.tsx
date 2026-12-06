@@ -95,17 +95,15 @@ export function QuestionTools({ q }: { q: Question }) {
 
   return (
     <div className="tools">
-      <div className="row gap wrap">
-        <button className="btn btn-quiet" onClick={() => setShowPage(true)}>
+      {/* one quiet row; bookmarking is the ☆ at the top of the question, so it is not repeated here */}
+      <div className="row gap wrap tools-row">
+        <button className="btn btn-quiet btn-small" onClick={() => setShowPage(true)}>
           View original page
         </button>
-        <button className={'btn btn-quiet' + (qs.note ? ' is-on' : '')} onClick={() => setPanel(panel === 'note' ? '' : 'note')}>
+        <button className={'btn btn-quiet btn-small' + (qs.note ? ' is-on' : '')} onClick={() => setPanel(panel === 'note' ? '' : 'note')}>
           {qs.note ? 'Edit note' : 'Add note'}
         </button>
-        <button className={'btn btn-quiet' + (qs.bookmarked ? ' is-on' : '')} onClick={() => actions.toggleBookmark(q.id)}>
-          {qs.bookmarked ? 'Bookmarked' : 'Bookmark'}
-        </button>
-        <button className={'btn btn-quiet' + (qs.flag ? ' is-warn' : '')} onClick={() => setPanel(panel === 'flag' ? '' : 'flag')}>
+        <button className={'btn btn-quiet btn-small' + (qs.flag ? ' is-warn' : '')} onClick={() => setPanel(panel === 'flag' ? '' : 'flag')}>
           {qs.flag ? 'Flagged' : 'Report an error'}
         </button>
       </div>

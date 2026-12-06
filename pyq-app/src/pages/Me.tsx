@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { AccuracyBars } from '../components/Bars'
 import { ScrollArea } from '../components/ScrollArea'
 import { ShortcutsSetting } from '../components/ShortcutsSetting'
@@ -219,16 +220,26 @@ export default function Me() {
 
   return (
     <div className="page">
+      <PlanJump />
       <div className="row between wrap">
         <h1>My numbers</h1>
         <button className="link small" onClick={() => document.getElementById('backup-settings')?.scrollIntoView({ behavior: 'smooth' })}>
-          Backup and settings ↓
+          Settings and backup ↓
         </button>
+      </div>
+
+      {/* the switch sits at the top of the numbers it changes; the 12 weeks below count both papers */}
+      <div className="seg" role="tablist" aria-label="Paper">
+        {(['gs', 'csat'] as const).map((p) => (
+          <button key={p} role="tab" aria-selected={paper === p} className={paper === p ? 'is-on' : ''} onClick={() => setPaper(p)}>
+            {paperLabel(p)}
+          </button>
+        ))}
       </div>
 
       <section className="card section">
         <div className="section-head">
-          <h2>Last 12 weeks</h2>
+          <h2>Last 12 weeks, both papers</h2>
           <span className="muted small">
             {st.current} day streak · best {st.best}
           </span>
@@ -245,45 +256,7 @@ export default function Me() {
         <p className="muted small cal-legend">
           <i className="cal-0" /> none <i className="cal-1" /> some <i className="cal-2" /> half the goal <i className="cal-3" /> goal met
         </p>
-        <div className="settings-grid">
-          <label>
-            Daily goal
-            <select value={goal} onChange={(e) => actions.setSettings({ dailyGoal: Number(e.target.value) })}>
-              {GOAL_CHOICES.map((n) => (
-                <option key={n} value={n}>
-                  {n} questions a day
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            My exam date
-            <input
-              type="date"
-              value={progress.settings?.examDate ?? ''}
-              onChange={(e) => actions.setSettings({ examDate: e.target.value || undefined })}
-            />
-          </label>
-        </div>
-        {left !== null && left >= 0 && (
-          <p className="muted small">
-            {left} day{left === 1 ? '' : 's'} to go.{' '}
-            {pace >= 0.5
-              ? `At your pace of the last two weeks, about ${Math.round(pace)} new question${Math.round(pace) === 1 ? '' : 's'} a day, you would try about ${Math.min(Math.round(pace * left), untried).toLocaleString()} of the ${untried.toLocaleString()} you have not tried yet.`
-              : `You have ${untried.toLocaleString()} questions not tried yet.`}{' '}
-            Each new question also brings about four revision answers over the following weeks, which today's set fits in first. To
-            cover more, raise the daily goal.
-          </p>
-        )}
       </section>
-
-      <div className="seg" role="tablist" aria-label="Paper">
-        {(['gs', 'csat'] as const).map((p) => (
-          <button key={p} role="tab" aria-selected={paper === p} className={paper === p ? 'is-on' : ''} onClick={() => setPaper(p)}>
-            {paperLabel(p)}
-          </button>
-        ))}
-      </div>
 
       <section className="card section">
         <h2>Does guessing pay off?</h2>
@@ -362,8 +335,42 @@ export default function Me() {
       </section>
 
       <h1 className="h1-second" id="backup-settings">
-        Backup and settings
+        Settings
       </h1>
+
+      <section className="card section" id="my-plan">
+        <h2>My plan</h2>
+        <div className="settings-grid">
+          <label>
+            Daily goal
+            <select value={goal} onChange={(e) => actions.setSettings({ dailyGoal: Number(e.target.value) })}>
+              {GOAL_CHOICES.map((n) => (
+                <option key={n} value={n}>
+                  {n} questions a day
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            My exam date
+            <input
+              type="date"
+              value={progress.settings?.examDate ?? ''}
+              onChange={(e) => actions.setSettings({ examDate: e.target.value || undefined })}
+            />
+          </label>
+        </div>
+        {left !== null && left >= 0 && (
+          <p className="muted small">
+            {left} day{left === 1 ? '' : 's'} to go.{' '}
+            {pace >= 0.5
+              ? `At your pace of the last two weeks, about ${Math.round(pace)} new question${Math.round(pace) === 1 ? '' : 's'} a day, you would try about ${Math.min(Math.round(pace * left), untried).toLocaleString()} of the ${untried.toLocaleString()} you have not tried yet.`
+              : `You have ${untried.toLocaleString()} questions not tried yet.`}{' '}
+            Each new question also brings about four revision answers over the following weeks, which today's set fits in first. To
+            cover more, raise the daily goal.
+          </p>
+        )}
+      </section>
 
       <AccountCard />
 
@@ -634,4 +641,17 @@ export default function Me() {
       </section>
     </div>
   )
+}
+
+/** "Change your goal" on Today opens Me at the plan (/me?at=plan), which sits under Settings. */
+function PlanJump() {
+  const [params] = useSearchParams()
+  const at = params.get('at')
+  useEffect(() => {
+    if (at !== 'plan') return
+    const el = document.getElementById('my-plan')
+    el?.scrollIntoView({ block: 'start' })
+    el?.querySelector<HTMLElement>('select')?.focus({ preventScroll: true })
+  }, [at])
+  return null
 }

@@ -49,7 +49,9 @@ const practised = gsOld.slice(0, 200).map((q, i) => ({
   await page.waitForSelector('.mission')
   const plan = (await page.locator('.plan-line').innerText()).replace(/\s+/g, ' ')
   expect(/of GS Paper 1 tried/.test(plan) && /CSAT not started/.test(plan), `the plan line: "${plan}"`)
-  expect(/next GS mock now/.test(plan), 'it says the next GS mock is due now')
+  // the mock dates moved under Today's "Mocks and pace" (closed), so read its words
+  const mocks = ((await page.locator('.plan-mocks').textContent().catch(() => '')) ?? '').replace(/\s+/g, ' ')
+  expect(/next GS mock now/.test(mocks), 'it says the next GS mock is due now')
   const nudges = await page.locator('.nudge-card').allInnerTexts()
   expect(nudges.some((t) => /not started CSAT/.test(t)), 'a CSAT reminder is shown')
   // a mock that is due is now the one thing Today puts first, not a card further down

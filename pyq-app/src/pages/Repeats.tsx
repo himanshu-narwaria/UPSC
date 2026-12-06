@@ -65,11 +65,7 @@ export default function Repeats() {
         <Link to="/trends">Trends</Link>
       </p>
       <h1>What UPSC repeats</h1>
-      <p className="lede">
-        UPSC rarely asks the same question twice. It asks the same idea again with a new angle, a flipped
-        statement or a different example. These are the ideas it has come back to in two or more years. Open one
-        to see what keeps being tested and how they changed it.
-      </p>
+      <p className="lede">The ideas UPSC has come back to in two or more years, each time with a new angle. Open one to see the twist.</p>
 
       <div className="seg" role="tablist" aria-label="Paper">
         {(['gs', 'csat'] as const).map((p) => (

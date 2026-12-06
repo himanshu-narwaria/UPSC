@@ -8,7 +8,7 @@ import { reservedPapers } from '../lib/today'
 import { usePractice } from '../lib/usePractice'
 import type { Concept, Question, Theme } from '../types'
 import { MorePending } from './MorePending'
-import { Flame, SubjectChip } from './Visuals'
+import { Frequency, SubjectChip } from './Visuals'
 
 /** Heat for a concept comes from how many different years UPSC asked it. */
 export function conceptHeat(years: number): Heat {
@@ -25,7 +25,7 @@ export function YearsChip({ years }: { years: number }) {
   const heat = conceptHeat(years)
   return (
     <span className={`heat-chip heat-l${heat}`} title={`Asked in ${years} different years`}>
-      {heat >= 2 && <Flame />}
+      {heat >= 2 && <Frequency />}
       {years} years
     </span>
   )

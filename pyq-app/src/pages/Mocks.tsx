@@ -88,10 +88,9 @@ export default function Mocks() {
     <div className="page">
       <h1>Mocks and timed tests</h1>
       <p className="lede">
-        Sit a real paper as it was set: two hours, no answers until you submit, UPSC's marking.{' '}
         {paper === 'gs'
-          ? 'Your score is measured against that year’s actual General-category cut-off.'
-          : `CSAT is qualifying: you need ${CSAT_QUALIFYING} of 200.`}
+          ? 'Sit a real paper as it was set, two hours and UPSC’s marking, scored against that year’s General-category cut-off.'
+          : `Sit a real paper as it was set, two hours and UPSC’s marking. CSAT is qualifying: you need ${CSAT_QUALIFYING} of 200.`}
       </p>
 
       <div className="row gap wrap between">

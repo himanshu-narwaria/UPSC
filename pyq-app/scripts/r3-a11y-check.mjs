@@ -221,7 +221,7 @@ if (wants('small')) {
       ['/subject/polity', '.topic-list', 'a subject'],
       ['/mock', '.mock-card', 'Mocks'],
       ['/revision', 'main h1', 'Revise'],
-      ['/trends', 'table.heat', 'Trends'],
+      ['/trends', '.heat-list', 'Trends'],
       ['/repeats', '.theme-list', 'Repeats'],
       ['/me', '.calendar', 'Me'],
       ['/options', '.options-hero', 'From the options'],
@@ -788,10 +788,20 @@ if (wants('contrast')) {
     await atLeast('.options-badge', 'the "not UPSC" badge on From the options')
     await go('/', '.mission')
     if (await page.locator('.options-badge').count()) await atLeast('.options-badge', 'the same badge on Today')
-    await go('/trends', 'table.heat')
-    await atLeast('.heat-cell a', 'the least readable count in the Trends grids')
-    const emptyTh = await page.evaluate(() => [...document.querySelectorAll('table.heat th')].filter((th) => !th.textContent.trim()).length)
-    expect(emptyTh === 0, `no column heading in the Trends grids is empty (${emptyTh} empty)`)
+    // on a phone Trends shows a line per row; the year-by-year grid is the laptop's
+    await go('/trends', '.heat-list')
+    await page.locator('.heat-line summary').first().click()
+    await atLeast('.heat-years a span', 'a year in an opened Trends row')
+    {
+      const lap = await open({ theme, viewport: LAPTOP })
+      await lap.go('/trends', 'table.heat')
+      const c = await contrastOf(lap.page, '.heat-cell a')
+      expect(c !== null && c >= 4.5, `the least readable count in the Trends grids: ${c === null ? 'not found' : c.toFixed(2) + ':1'} (needs 4.5:1)`)
+      const emptyTh = await lap.page.evaluate(() => [...document.querySelectorAll('table.heat th')].filter((th) => !th.textContent.trim()).length)
+      expect(emptyTh === 0, `no column heading in the Trends grids is empty (${emptyTh} empty)`)
+      noErrors(lap.errs)
+      await lap.ctx.close()
+    }
     await go('/repeats', '.theme-list')
     const levels = await page.evaluate(() => [...document.querySelectorAll('main h1, main h2, main h3, main h4')].map((h) => Number(h.tagName[1])))
     const skips = levels.filter((l, i) => i > 0 && l > levels[i - 1] + 1).length
@@ -864,7 +874,7 @@ if (wants('axe')) {
       await page.waitForSelector('dialog[open]')
       await audit('mock, submit pop-up')
       await page.keyboard.press('Escape')
-      await go('/trends', 'table.heat')
+      await go('/trends', '.heat-list, table.heat')
       await audit('Trends')
       await go('/repeats', '.theme-list')
       await audit('Repeats')

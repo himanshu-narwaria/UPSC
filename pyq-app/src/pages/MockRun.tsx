@@ -206,7 +206,8 @@ export default function MockRun() {
         <div className={'timer' + (low ? ' is-low' : '')} role="timer" aria-live="off">
           {clock(left)}
         </div>
-        <button className="btn btn-small" onClick={() => setConfirm(true)}>
+        {/* quiet on purpose: the control that ends the mock should not be the loudest on screen */}
+        <button className="btn btn-quiet btn-small" onClick={() => setConfirm(true)}>
           Submit
         </button>
       </header>
@@ -286,9 +287,15 @@ export default function MockRun() {
             <button className="btn btn-quiet palette-toggle" onClick={() => setPalette(true)}>
               All questions
             </button>
-            <button className="btn" disabled={cursor === questions.length - 1} onClick={() => goto(cursor + 1)}>
-              Next →
-            </button>
+            {cursor === questions.length - 1 ? (
+              <button className="btn" onClick={() => setConfirm(true)}>
+                {isTest ? 'Submit test' : 'Submit paper'}
+              </button>
+            ) : (
+              <button className="btn" onClick={() => goto(cursor + 1)}>
+                Next →
+              </button>
+            )}
           </footer>
         </div>
 

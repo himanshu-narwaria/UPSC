@@ -7,7 +7,7 @@
 .mission .next-why {
   margin: -0.2em 0 14px;
   color: var(--ink-2);
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
 }
 .mission .next-lead {
   align-items: center;
@@ -35,7 +35,7 @@
     margin-bottom: 12px;
   }
   .mission-steps small {
-    font-size: 0.82rem;
+    font-size: var(--fs-xs);
     line-height: 1.35;
   }
 }
@@ -49,7 +49,7 @@
 }
 .plan-pace {
   margin: 6px 0 0;
-  font-size: 0.88rem;
+  font-size: var(--fs-sm);
   color: var(--ink-2);
 }
 .home .welcome {
@@ -91,7 +91,7 @@ div.options-entry {
   padding: 12px;
 }
 .quick.is-3 .quick-tile strong {
-  font-size: 1.45rem;
+  font-size: var(--fs-xl);
 }
 
 /* a section that opens on a tap */
@@ -126,16 +126,16 @@ details.fold[open] > summary .fold-hint {
   margin: 0 0 14px;
   border-left: 4px solid var(--warn);
   background: var(--warn-soft);
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
 }
 .kept-chip {
   flex: none;
   align-self: flex-start;
   padding: 2px 10px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--warn-soft);
   color: var(--warn);
-  font: 600 0.74rem/1.6 var(--head);
+  font: 600 var(--fs-xs)/1.6 var(--head);
 }
 .options-share {
   grid-column: 1 / -1;
@@ -144,7 +144,7 @@ details.fold[open] > summary .fold-hint {
 .source-hidden {
   margin: 10px 0 0;
   padding: 8px 12px;
-  border-radius: 10px;
+  border-radius: var(--r-control);
   background: var(--soft);
 }
 
@@ -155,14 +155,13 @@ details.fold[open] > summary .fold-hint {
   align-items: center;
   justify-content: space-between;
   gap: 10px 18px;
-  border-left: 4px dashed color-mix(in srgb, var(--opt) 60%, var(--surface));
 }
 .options-due > div {
   flex: 1 1 260px;
 }
 .options-due h2 {
   margin: 6px 0 2px;
-  font-size: 1.05rem;
+  font-size: var(--fs-lg);
 }
 .options-due p {
   margin: 0;
@@ -172,16 +171,13 @@ details.fold[open] > summary .fold-hint {
 .mock-plan {
   margin: 0 0 14px;
   padding: 10px 14px;
-  border-radius: 12px;
+  border-radius: var(--r-control);
   background: var(--accent-soft);
-  font-size: 0.93rem;
+  font-size: var(--fs-sm);
   color: var(--ink-2);
 }
 .mock-plan.is-held {
   background: var(--warn-soft);
-}
-.mock-catch-up {
-  border-left: 4px solid var(--accent);
 }
 .mock-catch-up h2 {
   margin-bottom: 4px;
@@ -203,9 +199,6 @@ details.fold[open] > summary .fold-hint {
   .mission.next-catch-up,
   .mission.next-resume-mock {
     box-shadow: inset 0 0 0 1.5px var(--warn), var(--shadow);
-  }
-  .options-due {
-    border-left: 4px dashed var(--opt);
   }
   /* the a11y stream's dark-theme colour for the "Not UPSC questions" badge (r3-a11y.css), which met the
      phone stream's rule only when the branches were merged */

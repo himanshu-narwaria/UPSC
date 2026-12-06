@@ -7,7 +7,7 @@
   gap: 9px;
   margin: 14px 0;
   padding: 12px 16px;
-  border-radius: 12px;
+  border-radius: var(--r-control);
   background: var(--soft);
   color: var(--ink-2);
 }
@@ -42,7 +42,7 @@
 /* ---------- Me: advice shown only on an iPhone or iPad in Safari ---------- */
 .ios-advice {
   padding: 10px 14px;
-  border-radius: 12px;
+  border-radius: var(--r-control);
   background: var(--warn-soft);
   color: var(--ink);
 }
@@ -93,17 +93,5 @@
     :root:not([data-theme='light']) .options-badge {
       color: var(--ink);
     }
-  }
-  .options-entry {
-    border-left: 4px dashed var(--opt);
-  }
-  .options-hero {
-    border-left: 4px dashed var(--opt);
-  }
-  .year-card {
-    border-left-color: var(--opt);
-  }
-  .options-card {
-    border-top: 3px dashed var(--opt);
   }
 }

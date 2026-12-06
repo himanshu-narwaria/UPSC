@@ -8,7 +8,7 @@ import { useBank } from '../lib/bank'
 import { CSAT_QUALIFYING, fmtMarks, isScorable, judge, scoreMock, type ScoreBucket } from '../lib/scoring'
 import { okToReplace, startSession, type Session } from '../lib/session'
 import { CONFIDENCE_LABEL, pct } from '../lib/stats'
-import { useProgress } from '../lib/store'
+import { actions, useProgress } from '../lib/store'
 import { freshScore } from '../lib/seen'
 import { useOptProgress } from '../lib/optionStore'
 import { backlogOf, CATCH_UP_DAYS, mockRevision } from '../lib/plan'
@@ -103,12 +103,50 @@ export default function MockResult() {
   // with a fifth or more of the paper already practised, the raw score mostly measures memory
   const overstated = seenShare >= 0.2
   const confRows = (['sure', 'fair', 'guess', 'unmarked'] as const).filter((l) => s.byConfidence[l].counted > 0)
+  // under a fifth of the paper answered, a score and a verdict would mislead: say so and offer to throw it away
+  const answeredCount = s.correct + s.wrong
+  const tooShort = s.counted > 0 && answeredCount / s.counted < 0.2
+  const subjectRows = bank.subjectsFor(paper).filter((sub) => s.bySubject[sub.id])
+  const shownSubjects = subjectRows.filter((sub) => s.bySubject[sub.id].correct + s.bySubject[sub.id].wrong > 0)
+  const scorePct = Math.max(0, Math.min(100, (s.score / Math.max(s.max, 1)) * 100))
+  const discard = () => {
+    if (window.confirm(`Discard this ${isTest ? 'test' : 'mock'}? Its answers will be deleted and it will not count anywhere.`)) {
+      actions.deleteMock(id)
+      navigate('/mock')
+    }
+  }
 
   return (
     <div className="page">
       <p className="eyebrow">
         <Link to="/mock">Mocks</Link> · {name} · {new Date(mock.submittedAt).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}
       </p>
+      {tooShort ? (
+        <section className="card result-hero is-short">
+          <Ring value={answeredCount / s.counted} size={148} stroke={13} label="Questions answered">
+            <strong className="hero-number">{answeredCount}</strong>
+            <small>of {s.counted} answered</small>
+          </Ring>
+          <div className="result-hero-main">
+            <h1>Too short to measure</h1>
+            <p>
+              You answered {answeredCount} of the {s.counted} questions. A score on so little of the {isTest ? 'test' : 'paper'} says nothing
+              about the exam, so there is no verdict and no cut-off comparison.
+            </p>
+            <p className="muted small">
+              Keep it and the answers you gave still come back in revision. Discard it and it is as if you never sat it.
+            </p>
+            <div className="row gap wrap">
+              <button className="btn btn-quiet" onClick={discard}>
+                Discard this {isTest ? 'test' : 'mock'}
+              </button>
+              <Link className="btn" to="/mock">
+                Back to Mocks
+              </Link>
+            </div>
+          </div>
+        </section>
+      ) : (
       <section className={'card result-hero' + (cleared ? ' is-cleared' : '')}>
         {cleared && <Confetti />}
         <Ring value={Math.max(0, s.score) / Math.max(s.max, 1)} size={148} stroke={13} label="Score out of 200" className={cleared ? 'is-done' : ''}>
@@ -154,10 +192,16 @@ export default function MockResult() {
                 it.
               </p>
               <div className="cut-bar" role="img" aria-label={`Your score ${fmtMarks(s.score)} against the mark of ${fmtMarks(mark)}, out of ${fmtMarks(s.max)}`}>
-                <i style={{ width: `${Math.max(0, Math.min(100, (s.score / Math.max(s.max, 1)) * 100))}%` }} />
+                <i style={{ width: `${scorePct}%` }} />
                 <b style={{ left: `${(mark / Math.max(s.max, 1)) * 100}%` }}>
                   <span>{fmtMarks(mark)}</span>
                 </b>
+                {/* your score, drawn even when it is at or below zero and the fill has no width */}
+                <em className="cut-you" style={{ left: `${scorePct}%` }}>
+                  <span className={scorePct < 12 ? 'at-start' : scorePct > 88 ? 'at-end' : undefined}>
+                    You {fmtMarks(s.score)}
+                  </span>
+                </em>
               </div>
               {fresh.seen > 0 && isTest && (
                 <div className={'fresh-note' + (overstated ? ' is-warn' : '')}>
@@ -201,6 +245,7 @@ export default function MockResult() {
           )}
         </div>
       </section>
+      )}
 
       <div className="stats">
         <Stat label="Correct" value={s.correct} sub={`+${fmtMarks(s.correct * (s.max / Math.max(s.counted, 1)))} marks`} />
@@ -221,7 +266,7 @@ export default function MockResult() {
       )}
 
       {/* the "cut-off + 10" target is for full papers; a short test is measured against its scaled mark above */}
-      <MockAnalysis questions={questions} mock={mock} mark={isTest ? null : mark} />
+      {!tooShort && <MockAnalysis questions={questions} mock={mock} mark={isTest ? null : mark} />}
 
       {added >= 3 && daysSince <= CATCH_UP_DAYS && (
         <section className="card section mock-catch-up" aria-label="What this adds to revision">
@@ -272,6 +317,7 @@ export default function MockResult() {
         </button>
       </div>
 
+      {shownSubjects.length > 0 && (
       <section className="card section">
         <h2>By subject</h2>
         <div className="table-wrap">
@@ -287,16 +333,20 @@ export default function MockResult() {
               </tr>
             </thead>
             <tbody>
-              {bank
-                .subjectsFor(paper)
-                .filter((sub) => s.bySubject[sub.id])
-                .map((sub) => (
-                  <Row key={sub.id} label={sub.name} b={s.bySubject[sub.id]} />
-                ))}
+              {shownSubjects.map((sub) => (
+                <Row key={sub.id} label={sub.name} b={s.bySubject[sub.id]} />
+              ))}
             </tbody>
           </table>
         </div>
+        {subjectRows.length > shownSubjects.length && (
+          <p className="muted small">
+            {subjectRows.length - shownSubjects.length} subject{subjectRows.length - shownSubjects.length === 1 ? '' : 's'} with no answers{' '}
+            {subjectRows.length - shownSubjects.length === 1 ? 'is' : 'are'} not shown.
+          </p>
+        )}
       </section>
+      )}
 
       {confRows.some((l) => l !== 'unmarked') && (
         <section className="card section">

@@ -30,6 +30,8 @@ const dayNum = (t = Date.now()) => {
 const today = dayNum()
 const wrong = (q) => 'abcd'.split('').find((c) => c !== q.answer && !(q.alsoAccepted ?? []).includes(c))
 const text = async (loc) => (await loc.innerText().catch(() => '')).replace(/\s+/g, ' ').trim()
+// the words of an element including what waits in a closed <details> (Today's "Why this plan?" and "Mocks and pace")
+const allText = async (loc) => (await loc.first().textContent().catch(() => '') ?? '').replace(/\s+/g, ' ').trim()
 
 const fresh = async () => {
   const ctx = await browser.newContext({ viewport: PHONE })
@@ -211,13 +213,14 @@ const startBottom = (page) =>
   const head = await text(page.locator('.mission h2'))
   const waiting = Number((head.match(/Revision first: (\d+) questions are waiting/) ?? [])[1])
   expect(waiting > 100, `the headline is the priority: "${head}"`)
-  const mission = await text(page.locator('.mission'))
+  const mission = await allText(page.locator('.mission'))
   expect(!/days behind/.test(mission) && /will not catch up: the set takes 18 a day, and about \d+ more fall due each day/.test(mission), 'no "N days behind": it says the set alone will not catch up, with the numbers')
   expect(new RegExp(`The most urgent 18 of the ${waiting} due`).test(mission), 'the set and the headline give the same count')
   const line = await text(page.locator('.plan-line'))
   expect(new RegExp(`revision ${waiting} waiting`).test(line), `so does the line below ("${line}")`)
-  expect(/next GS (mock|test) after revision/.test(line), 'the GS mock waits for revision instead of being "due in 2 days"')
-  expect(/next CSAT (mock|test)/.test(line), 'the next CSAT mock shows on the GS tab too')
+  const mocks = await allText(page.locator('.plan-mocks'))
+  expect(/next GS (mock|test) after revision/.test(mocks), 'the GS mock waits for revision instead of being "due in 2 days"')
+  expect(/next CSAT (mock|test)/.test(mocks), 'the next CSAT mock shows on the GS tab too')
   const all = await text(page.locator('.page'))
   expect(!/1, 3, 7, 21 days/.test(all) && !/more wait in Revise/.test(all), 'the old ladder wording and the second revision count are gone')
   expect((await page.locator('.repeat-next').count()) === 0, 'the repeated-concept card (new questions) is put away while revision comes first')
@@ -225,7 +228,7 @@ const startBottom = (page) =>
   const csat = await text(page.locator('.nudge-card').filter({ hasText: 'CSAT' }).first())
   expect(/\d+ CSAT questions are due for revision/.test(csat) && /daily block brings some of it each time/.test(csat), `CSAT revision shows on the GS tab: "${csat.slice(0, 110)}"`)
   expect((await page.getByRole('link', { name: 'CSAT daily block' }).count()) === 1, 'with one CSAT daily block button')
-  const pace = await text(page.locator('.plan-pace'))
+  const pace = await allText(page.locator('.plan-pace'))
   expect(/At this pace you will have tried about \d+% of GS Paper 1 before the final weeks/.test(pace), `the plan states the pace: "${pace}"`)
   const size = await page.evaluate(() => ({
     screens: +(document.documentElement.scrollHeight / window.innerHeight).toFixed(1),
@@ -258,7 +261,7 @@ const startBottom = (page) =>
   await page.waitForSelector('.due-card')
   const od = await text(page.locator('.options-due'))
   expect(/From the options: \d+ due/.test(od) && /Revise today's 10/.test(od), `Revise shows it too: "${od.slice(0, 90)}"`)
-  expect(/GS Paper 1: \d+ due\. At (this pace|the pace you have kept \(about \d days in 7\)) revision will not catch up/.test(await text(page.locator('.behind-note').first())), 'Revise says where GS revision is heading')
+  expect(/GS Paper 1: \d+ due\. At (this pace|the pace you have kept \(about \d days in 7\)) revision will not catch up/.test(await allText(page.locator('.behind-note'))), 'Revise says where GS revision is heading')
   await page.screenshot({ path: path.join(OUT, 'revise-3-months.png'), fullPage: true })
   await done(s)
 }
@@ -274,7 +277,7 @@ const startBottom = (page) =>
   expect(/Revision first: 80 questions are waiting/.test(await text(page.locator('.mission h2'))), 'with 80 waiting, revision is the headline')
   const hold = await text(page.locator('.nudge-card').filter({ hasText: 'On hold for revision' }))
   expect(/On hold for revision: the 2025 GS Paper 1/.test(hold) && /80 questions are waiting in revision/.test(hold) && /In \d+ days it is due either way/.test(hold), `the mock is on hold, and says for how long: "${hold.slice(0, 170)}"`)
-  expect(/next GS mock after revision/.test(await text(page.locator('.plan-line'))), 'the plan line agrees')
+  expect(/next GS mock after revision/.test(await allText(page.locator('.plan-mocks'))), 'the plan line agrees')
   await page.screenshot({ path: path.join(OUT, 'today-mock-held.png'), fullPage: true })
   await page.goto(URL_ + '#/mock')
   await page.waitForSelector('.mock-plan')
@@ -361,7 +364,7 @@ const startBottom = (page) =>
     settings: { examDate: iso(180), lastBackup: Date.now() },
     attempts: [{ qid: one.id, t: Date.now() - DAY, choice: one.answer, correct: true, confidence: 'sure', mode: 'practice' }],
   })
-  const pace = await text(page.locator('.plan-pace'))
+  const pace = await allText(page.locator('.plan-pace'))
   expect(/you will have tried about \d+% of GS Paper 1 before the final weeks\. All of it needs about 30 answers a day; your goal is 20\./.test(pace), `a new student with 180 days is told the pace: "${pace}"`)
 
   const csat = bank.questions.filter((q) => q.paper === 'csat' && q.year <= 2022 && scorable(q) && !q.passageId && ['numeracy', 'reasoning'].includes(q.subject)).slice(0, 3)

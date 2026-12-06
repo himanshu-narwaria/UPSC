@@ -81,16 +81,16 @@ export default function OptionsHome() {
         <div className="options-hero-main">
           <span className="options-badge">Not UPSC questions</span>
           <h1>From the options</h1>
-          <p className="lede">
-            Each UPSC question prints four options, and often a list of statements. Only one answers it, and UPSC
-            often asks about the rest in later years. These are new practice questions made from those options and
-            statements.
-          </p>
-          <p className="muted small">
-            AI-written and checked by a second AI, with sources for every fact; not official. GS Paper 1 only. Your
-            answers here are kept separate and never count in your UPSC progress, revision or mocks. Wrong answers
-            and guesses come back here after 1, 3, 7, 21 and 60 days.
-          </p>
+          <p className="lede">New practice questions made from the options and statements UPSC printed but did not ask about.</p>
+          <p className="muted small">AI-written and checked by a second AI, with sources for every fact; not official.</p>
+          <details className="plan-more">
+            <summary>How this works</summary>
+            <p className="muted small">
+              Each UPSC question prints four options, and often a list of statements. Only one answers it, and UPSC often
+              asks about the rest in later years. GS Paper 1 only. Your answers here are kept separate and never count in
+              your UPSC progress, revision or mocks. Wrong answers and guesses come back here after 1, 3, 7, 21 and 60 days.
+            </p>
+          </details>
         </div>
         <Ring value={pool.length ? done.length / pool.length : 0} size={84} stroke={8} label="Done">
           <strong>{Math.round((done.length / Math.max(pool.length, 1)) * 100)}%</strong>

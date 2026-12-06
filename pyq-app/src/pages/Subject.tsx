@@ -84,9 +84,10 @@ export default function Subject() {
         <Link to="/">Today</Link> · {paperLabel(subject.paper)}
       </p>
       <header className="subject-hero card">
-        <SubjectBadge id={id} size={52} />
         <div className="subject-hero-main">
-          <h1>{subject.name}</h1>
+          <h1>
+            <SubjectBadge id={id} size={16} /> {subject.name}
+          </h1>
           <p className="muted">
             {questions.length} questions in {bank.yearsAsc.length} years · {topics.length} topics
           </p>

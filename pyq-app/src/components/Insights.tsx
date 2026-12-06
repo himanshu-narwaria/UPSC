@@ -103,6 +103,9 @@ export function MockAnalysis({ questions, mock, mark }: { questions: Question[];
   const actual = a.byFormat.reduce((s, r) => s + r.net, 0)
   const target = mark !== null && questions[0]?.paper === 'gs' ? mark + 10 : null
   const fmtTime = (sec: number) => (sec >= 60 ? `${Math.floor(sec / 60)} min ${sec % 60 ? `${sec % 60} s` : ''}`.trim() : `${sec} s`)
+  // a format with nothing answered is a row of zeros: leave it out and say how many were left out
+  const formats = a.byFormat.filter((r) => r.correct + r.wrong > 0)
+  const unanswered = a.byFormat.length - formats.length
   return (
     <section className="card section">
       <h2>What this mock says</h2>
@@ -146,6 +149,8 @@ export function MockAnalysis({ questions, mock, mark }: { questions: Question[];
           </ul>
         </details>
       )}
+      {formats.length > 0 && (
+        <>
       <h3 className="h3-gap">By question format</h3>
       <div className="table-wrap">
         <table className="data">
@@ -159,7 +164,7 @@ export function MockAnalysis({ questions, mock, mark }: { questions: Question[];
             </tr>
           </thead>
           <tbody>
-            {a.byFormat.map((r) => (
+            {formats.map((r) => (
               <tr key={r.format}>
                 <th scope="row">{bank.formatById.get(r.format)?.short ?? r.format}</th>
                 <td>{r.correct}</td>
@@ -171,6 +176,13 @@ export function MockAnalysis({ questions, mock, mark }: { questions: Question[];
           </tbody>
         </table>
       </div>
+      {unanswered > 0 && (
+        <p className="muted small">
+          {unanswered} format{unanswered === 1 ? '' : 's'} with no answers {unanswered === 1 ? 'is' : 'are'} not shown.
+        </p>
+      )}
+        </>
+      )}
       {!a.timing && <p className="muted small">Time per question is recorded for mocks sat from now on.</p>}
     </section>
   )

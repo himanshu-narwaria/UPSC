@@ -1,6 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Flame, HeatChip, Ring, SubjectBadge, YearSpark } from '../components/Visuals'
+import { Flame, HeatChip, Ring, YearSpark } from '../components/Visuals'
 import { paperLabel, useBank } from '../lib/bank'
 import { applyFilter, bankLink, DEFAULT_FILTER, dueQuestions } from '../lib/filters'
 import { isScorable } from '../lib/scoring'
@@ -8,7 +8,8 @@ import { openSession } from '../lib/session'
 import { accuracy, pct, tallyBy } from '../lib/stats'
 import { summarize, useProgress } from '../lib/store'
 import { subjectStyle } from '../lib/subjects'
-import { buildMission, daysUntil, DEFAULT_GOAL, greeting, quickSet, reservedPapers, restedConcept, streak } from '../lib/today'
+import { answeredBeforeToday, buildMission, daysUntil, DEFAULT_GOAL, greeting, quickSet, reservedPapers, restedConcept, streak } from '../lib/today'
+import { drillPool } from '../lib/statements'
 import { backupDue, exportProgress } from '../lib/backup'
 import { withTwins } from '../lib/insights'
 import { usePractice } from '../lib/usePractice'
@@ -114,6 +115,12 @@ export default function Home() {
   const backup = backupDue(progress)
   const drillDue = Object.values(progress.drill ?? {}).filter((d) => !d.ok).length
   const reserved = reservedPapers(bank, progress)
+  // statements ready for the drill: those of questions answered before today, not judged yet
+  const drillReady = useMemo(() => {
+    const unlocked = answeredBeforeToday(progress)
+    return drillPool(bank.questions, reserved, (id) => unlocked.has(id)).filter((c) => !progress.drill?.[c.id]).length
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [bank, progress])
   const running = progress.mocks.find((m) => !m.submittedAt)
   const optShare = useOptShare(optProgress)
   // a mock whose time ran out while the student was away, scored since: say so until the result is opened
@@ -173,6 +180,8 @@ export default function Home() {
   // headline, reason and (for a mock or CSAT) its own button
   let headline: string
   let why: ReactNode = null
+  // the arithmetic behind a revision-first plan: kept, but behind "Why this plan?" so the card reads as what to do
+  let whyMore: ReactNode = null
   let lead: ReactNode = null
   if (next === 'resume-mock' && running) {
     headline = `Your ${mockTitle(bank, running)} is still running`
@@ -187,12 +196,12 @@ export default function Home() {
     why = `No new questions in the last ${FINAL_WEEKS_DAYS} days: revision, and past mistakes not yet put right.`
   } else if (next === 'revision') {
     headline = `Revision first: ${outlook.backlog} questions are waiting`
-    why = outlookText(outlook, mission.fresh.length)
+    whyMore = outlookText(outlook, mission.fresh.length)
   } else if (next === 'catch-up') {
     headline = catchUp.mock ? 'Catch up after your mock' : 'Revision needs a little more today'
-    why = catchUp.mock
-      ? `${mockTitle(bank, catchUp.mock)} put ${catchUp.added} question${catchUp.added === 1 ? '' : 's'} into revision. Day ${catchUp.day} of ${CATCH_UP_DAYS}: today's set, then ${catchUp.left} more, and revision stays in hand.`
-      : outlookText(outlook, mission.fresh.length)
+    if (catchUp.mock)
+      why = `${mockTitle(bank, catchUp.mock)} put ${catchUp.added} question${catchUp.added === 1 ? '' : 's'} into revision. Day ${catchUp.day} of ${CATCH_UP_DAYS}: today's set, then ${catchUp.left} more, and revision stays in hand.`
+    else whyMore = outlookText(outlook, mission.fresh.length)
   } else if (next === 'mock') {
     headline = mockPlan.paper ? `Sit ${mockName(mockPlan, paper)} as a mock` : `Time for ${mockName(mockPlan, paper)}`
     why = mockPlan.paper
@@ -263,7 +272,7 @@ export default function Home() {
             </span>
           </p>
         </div>
-        <Link to="/me" className="goal" title="Change your daily goal">
+        <Link to="/me?at=plan" className="goal" title="Change your daily goal">
           <Ring value={st.today / goal} size={92} stroke={9} label="Today's goal" className={goalDone ? 'is-done' : ''}>
             <strong>{st.today}</strong>
             <small>of {goal}</small>
@@ -360,7 +369,6 @@ export default function Home() {
                 </li>
               )}
             </ol>
-            {behindNote && <p className="behind-note">{outlookText(outlook, mission.fresh.length)}</p>}
             <div className="row gap wrap">
               <button className={'btn btn-big' + (lead ? ' btn-quiet' : '')} onClick={startMission}>
                 Start today's set
@@ -372,6 +380,13 @@ export default function Home() {
               )}
             </div>
           </>
+        )}
+        {(whyMore || (behindNote && missionTotal > 0)) && (
+          <details className="plan-why">
+            <summary>Why this plan?</summary>
+            {whyMore && <p className="next-why">{whyMore}</p>}
+            {behindNote && missionTotal > 0 && <p className="behind-note">{outlookText(outlook, mission.fresh.length)}</p>}
+          </details>
         )}
       </section>
 
@@ -410,6 +425,8 @@ export default function Home() {
             <span>
               revision{' '}
               {outlook.behind ? <strong className="warn">{outlook.backlog} waiting</strong> : <strong>up to date</strong>}
+              {/* the Revise tab's count is both papers: say where the rest comes from */}
+              {paper === 'gs' && csatDue > 0 && <> (+{csatDue} CSAT)</>}
             </span>
             <span>
               CSAT{' '}
@@ -417,9 +434,16 @@ export default function Home() {
                 {csatGap === null ? 'not started' : csatGap === 0 ? 'today' : csatGap === 1 ? 'yesterday' : `${csatGap} days ago`}
               </strong>
             </span>
-            {mockLine(paper)}
-            {mockLine(otherPaper)}
           </p>
+          {(mockLine(paper) || mockLine(otherPaper) || (pace && pace.needGoal !== null)) && (
+            <details className="plan-more">
+              <summary>Mocks and pace</summary>
+              {(mockLine(paper) || mockLine(otherPaper)) && (
+                <p className="plan-mocks">
+                  {mockLine(paper)}
+                  {mockLine(otherPaper)}
+                </p>
+              )}
           {pace && pace.needGoal !== null && (
             <p className="plan-pace">
               At this pace you will have tried about <strong>{Math.round(pace.willReach * 100)}%</strong> of {paperLabel(paper)} before the
@@ -431,8 +455,10 @@ export default function Home() {
               ) : (
                 <>All of it would need more than 50 answers a day, so the set takes the topics UPSC asks most first. </>
               )}
-              <Link to="/me">Change your goal</Link>
+              <Link to="/me?at=plan">Change your goal</Link>
             </p>
+          )}
+            </details>
           )}
         </div>
       )}
@@ -554,9 +580,10 @@ export default function Home() {
 
       <div className={'quick' + (bookmarks.length ? '' : ' is-3')}>
         <button className="quick-tile" disabled={!mistakes.length} onClick={() => practise(mistakes, `My mistakes · ${paperLabel(paper)}`, { back: '/' })}>
-          <strong>{mistakes.length}</strong>
+          {/* an empty tile says what will fill it, not a big 0 */}
+          {mistakes.length ? <strong>{mistakes.length}</strong> : <strong className="is-quiet">None yet</strong>}
           <span>My mistakes</span>
-          <small>last answer wrong</small>
+          <small>{mistakes.length ? 'last answer wrong' : 'wrong answers gather here'}</small>
         </button>
         {bookmarks.length > 0 && (
           <button className="quick-tile" onClick={() => practise(bookmarks, `Bookmarks · ${paperLabel(paper)}`, { back: '/' })}>
@@ -566,9 +593,15 @@ export default function Home() {
           </button>
         )}
         <Link className="quick-tile quick-drill" to="/drill">
-          <strong>{drillDue}</strong>
+          {drillDue ? (
+            <strong>{drillDue}</strong>
+          ) : drillReady ? (
+            <strong>{drillReady}</strong>
+          ) : (
+            <strong className="is-quiet">Soon</strong>
+          )}
           <span>Statement drill</span>
-          <small>{drillDue ? 'statements you missed' : 'true or false'}</small>
+          <small>{drillDue ? 'statements you missed' : drillReady ? 'statements ready, true or false' : 'opens as you answer questions'}</small>
         </Link>
         <button
           className="quick-tile"
@@ -595,16 +628,24 @@ export default function Home() {
             const acc = accuracy(t)
             return (
               <Link key={s.id} to={`/subject/${s.id}`} className="subject-card card" style={subjectStyle(s.id)}>
-                <SubjectBadge id={s.id} />
                 <span className="subject-card-main">
                   <strong>{s.name}</strong>
                   <span className="muted small">
-                    {t.attempted} / {t.total} done{acc !== null && ` · ${pct(acc)} first try`}
+                    {t.attempted ? (
+                      <>
+                        {t.attempted} / {t.total} done{acc !== null && ` · ${pct(acc)} first try`}
+                      </>
+                    ) : (
+                      `${t.total} questions, none tried yet`
+                    )}
                   </span>
                 </span>
-                <Ring value={t.total ? t.attempted / t.total : 0} size={44} stroke={5} label={`${s.name} covered`}>
-                  <small>{Math.round((t.attempted / Math.max(t.total, 1)) * 100)}%</small>
-                </Ring>
+                {/* a ring at 0% says nothing: it appears with the first answer */}
+                {t.attempted > 0 && (
+                  <Ring value={t.attempted / t.total} size={44} stroke={5} label={`${s.name} covered`}>
+                    <small>{Math.round((t.attempted / Math.max(t.total, 1)) * 100)}%</small>
+                  </Ring>
+                )}
               </Link>
             )
           })}

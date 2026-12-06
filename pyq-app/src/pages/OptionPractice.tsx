@@ -242,7 +242,7 @@ function Runner({ byId, kept }: { byId: Map<string, OptionQuestion>; kept: Set<n
           title="Hide the options until you have thought of the answer"
           onClick={() => optActions.setRecall(!recall)}
         >
-          Recall<span className="wide-only"> {recall ? 'on' : 'off'}</span>
+          Recall mode<span className="wide-only"> {recall ? 'on' : 'off'}</span>
         </button>
         <button
           className={'btn btn-quiet btn-small' + (bookmarked ? ' is-on' : '')}

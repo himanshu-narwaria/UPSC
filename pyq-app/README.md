@@ -596,6 +596,12 @@ verdicts, the flag loop on a throwaway copy, and the rewritten questions in the 
 as seen, mocks held for revision and the catch-up after one, the revision outlook, CSAT and the options
 queue on Today and Revise, Today's first screen, the final weeks); `node scripts/r3-learning-shots.mjs`
 (phone screenshots of Today, Revise, From the options and Mocks for a new and a 3-month student);
+`node scripts/ux-check.mjs` (the UX review's fixes, `docs/ux-review/UX-CRITIQUE-AND-PLAN.md`: all six tabs on a
+320 px phone, the reading width on a laptop, the quiet Submit in a mock, 44 px touch targets and no text under
+13 px on a phone; then Today's first screen, the Question bank's filter sheet, Trends as lines on a phone,
+Revise's explanation, a long Statement-I/II question, a barely-sat mock and its Discard; then the type, corner
+and colour tokens in every stylesheet, card edges only for subjects, empty states, Me in two parts and short
+intros);
 `npx vitest run --config scripts/r3-learning-sim/vitest.config.mjs` (the two 180-day simulations of the
 daily plan, about a minute; results of the last run before and after these fixes are in
 `scripts/r3-learning-sim/results/`);
