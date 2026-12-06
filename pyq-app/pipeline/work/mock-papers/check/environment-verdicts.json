@@ -1,0 +1,692 @@
+[
+ {
+  "slot": "mk27-environment-01",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key holds: statement 2 is plainly false, and the Tamil Yeoman does occur in Sri Lanka (subspecies C. t. lanka), so only 1 is right. Small error in 'Also learn' and in the facts: Jammu and Kashmir is a Union Territory, so the Blue Pansy (declared June 2023) is not a 'State butterfly'. The butterfly facts still rest on Wikipedia pages (Troides minos, Papilio buddha, Cirrochroa thais, List of Indian state symbols), which I opened and which say what the draft says; 'second-largest butterfly' is Wikipedia's wording.",
+  "fixed": {
+   "explanation": "After Maharashtra named the Blue Mormon in 2015, several southern States chose butterflies of the Western Ghats as State symbols.\n\n**1 is correct.** The Southern Birdwing (*Troides minos*), Karnataka's State butterfly, is endemic to southern India and is commonest in the Western Ghats.\n\n**2 is not correct.** Kerala's State butterfly, the Malabar Banded Peacock (*Papilio buddha*), is a swallowtail of the **Western Ghats**, not of the Himalaya.\n\n**3 is not correct.** The Tamil Yeoman (*Cirrochroa thais*), declared Tamil Nadu's State butterfly in 2019, lives in South India **and Sri Lanka**; a separate subspecies, *C. t. lanka*, is named from Sri Lanka.\n\n**Also learn:** the Southern Birdwing is India's second-largest butterfly; the Union Territory of Jammu and Kashmir named the Blue Pansy (*Junonia orithya*) its official butterfly in 2023; Tamil Nadu's State flower is the glory lily (*Gloriosa superba*) and Maharashtra's is the Jarul (*Lagerstroemia speciosa*).",
+   "facts": [
+    {
+     "claim": "The Southern Birdwing is endemic to southern India, commonest in the Western Ghats, the State butterfly of Karnataka and India's second-largest butterfly.",
+     "basis": "https://en.wikipedia.org/wiki/Southern_birdwing (opened December 2026; cites The Hindu, 17 May 2017, 'State gets its own butterfly')"
+    },
+    {
+     "claim": "The Malabar Banded Peacock is found in the Western Ghats and was declared Kerala's State butterfly.",
+     "basis": "https://en.wikipedia.org/wiki/Papilio_buddha (opened December 2026)"
+    },
+    {
+     "claim": "The Tamil Yeoman is found in South India and Sri Lanka (subspecies C. t. lanka) and was declared Tamil Nadu's State butterfly in 2019.",
+     "basis": "https://en.wikipedia.org/wiki/Cirrochroa_thais (opened December 2026)"
+    },
+    {
+     "claim": "The Union Territory of Jammu and Kashmir declared the Blue Pansy its official butterfly in June 2023; Tamil Nadu's State flower is Gloriosa superba and Maharashtra's is Lagerstroemia speciosa.",
+     "basis": "https://en.wikipedia.org/wiki/List_of_Indian_state_symbols (opened December 2026)"
+    }
+   ]
+  },
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk27-environment-02",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk27-environment-03",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-04",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key is right and matches the FAO list: FAO's GIAHS pages opened on 6 December 2026 show 'India (2)' and, under India, only 'Koraput Traditional Agriculture' and 'Kuttanad Below Sea Level Farming System' (104 systems in 29 countries; the per-country counts add up to 104 with India at 2). The Saffron Heritage of Kashmir page now returns 404 on fao.org, though FAO's 2018 list of designated sites carried it (2011) and Indian books count three. The explanation was silent on this, so a student would be left unsure; one sentence added, and a piece of trivia dropped from 'Also learn' to keep the length. Difficulty is medium, not hard: a prepared candidate knows Koraput.",
+  "fixed": {
+   "explanation": "FAO's GIAHS register lists **Koraput Traditional Agriculture** (Odisha, designated 2012) and the **Kuttanad Below Sea Level Farming System** (Kerala, 2013) as designated Indian systems. Koraput, a tribal region, is valued for small fields woven into forest management and for conserving many traditional crop varieties in the field.\n\nThe Apatani rice-fish system, Nagaland's Zabo (forest, pond and terrace farming) and Goa's Khazan lands (reclaimed tidal wetlands with sluice gates) are celebrated traditional systems often proposed as heritage, but none is on the FAO list.\n\nMany books also count the **Saffron Heritage of Kashmir** (Pampore, recognised in 2011) as a third Indian system, and FAO's older lists carried it; FAO's current web list shows only two systems under India.\n\n**Also learn:** Kuttanad is the only system in India that grows rice below sea level, on land reclaimed from delta swamps in brackish water; GIAHS status is granted by FAO, not by the Government of India, and carries no Geographical Indication.",
+   "facts": [
+    {
+     "claim": "Koraput Traditional Agriculture, India, is a designated GIAHS with start date 2012.",
+     "basis": "https://www.fao.org/giahs/around-the-world/detail/india-koraput/en (opened December 2026)"
+    },
+    {
+     "claim": "Kuttanad Below Sea Level Farming System, India, is a designated GIAHS with start date 2013 and is the only system in India practising rice cultivation below sea level.",
+     "basis": "https://www.fao.org/giahs/around-the-world/detail/india-kuttanad/en (opened December 2026)"
+    },
+    {
+     "claim": "FAO's GIAHS 'around the world' page shows two designated systems for India.",
+     "basis": "https://www.fao.org/giahs/around-the-world/en/ (location filter 'India (2)', opened December 2026)"
+    },
+    {
+     "claim": "FAO's Asia and the Pacific page lists two systems under India, Koraput Traditional Agriculture and Kuttanad Below Sea Level Farming System; the Saffron Heritage of Kashmir, which FAO's older lists carried (2011), is not shown.",
+     "basis": "https://www.fao.org/giahs/regions/asia-pacific/en (opened 6 December 2026)"
+    }
+   ],
+   "newFact": "Koraput (2012) and Kuttanad (2013) are on FAO's current list of GIAHS sites in India; the Saffron Heritage of Kashmir (2011), counted in many books, is not shown on it now.",
+   "asOf": "December 2026"
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-05",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk27-environment-06",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-07",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk27-environment-08",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-09",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": false,
+  "problems": "Key is right. 'Also learn' named a single species as India's salamander; the Indian newts are now split into more than one species of Tylototriton (T. verrucosus, T. himalayanus and others), so the line is reworded to the genus, which is certain.",
+  "fixed": {
+   "explanation": "All three are **caecilians**, limbless burrowing **amphibians** of the order Gymnophiona. They look like large earthworms or small snakes, which is the trap: their bodies are ringed, their eyes are tiny and often covered by skin, and they live in moist soil and leaf litter, where they eat worms and insect larvae. Unlike earthworms they have a backbone and jaws with teeth; unlike lizards and snakes they have moist, glandular skin without scales on the outside and depend on damp habitats.\n\n**Also learn:** amphibians fall into three orders: frogs and toads (Anura), salamanders and newts (Caudata) and caecilians (Gymnophiona); India's only salamanders are the Himalayan newts (genus *Tylototriton*) of the eastern Himalaya and the North-East; caecilians carry a small sensory tentacle between eye and nostril, found in no other vertebrate.",
+   "facts": [
+    {
+     "claim": "Ichthyophis, Gegeneophis and Uraeotyphlus are caecilian genera (order Gymnophiona) occurring in the Western Ghats.",
+     "basis": "Amphibian Species of the World (American Museum of Natural History), genus pages for Ichthyophis, Gegeneophis, Uraeotyphlus; Zoological Survey of India, Fauna of Western Ghats"
+    },
+    {
+     "claim": "Caecilians are limbless burrowing amphibians with reduced eyes and a sensory tentacle unique among vertebrates.",
+     "basis": "Standard zoology text (e.g. Kardong, Vertebrates); Encyclopaedia Britannica, 'caecilian'"
+    },
+    {
+     "claim": "The Himalayan newts (genus Tylototriton, such as T. verrucosus and T. himalayanus) of the eastern Himalaya and the North-East are India's only salamanders.",
+     "basis": "Zoological Survey of India; Amphibian Species of the World, Tylototriton"
+    }
+   ]
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-10",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-11",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-12",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk27-environment-13",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-15",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key is right. 'Also learn' misstated Section 38W. The section reads: '(1) No alteration in the boundaries of a tiger reserve shall be made except on a recommendation of the Tiger Conservation Authority and the approval of the National Board for Wild Life. (2) No State Government shall de-notify a tiger reserve, except in public interest with the approval of the Tiger Conservation Authority and the National Board for Wild Life.' The draft had the NTCA approving and the Board advising, and attached 'public interest' to alteration. Corrected in the explanation and in the facts.",
+  "fixed": {
+   "explanation": "Tiger reserves are governed by Chapter IV-B of the Wildlife (Protection) Act, 1972, added in 2006.\n\n**1 is correct.** Section 38V(1): the State Government notifies an area as a tiger reserve on the recommendation of the NTCA.\n\n**2 is not correct.** Under Section 38L, the NTCA is chaired by the **Union Minister in charge of Environment and Forests**; the Prime Minister chairs the National Board for Wildlife.\n\n**3 is correct.** Section 38V(4) describes a tiger reserve as a core or critical tiger habitat, to be kept inviolate, and a buffer or peripheral area where co-existence with people is promoted.\n\n**Also learn:** each reserve must have a Tiger Conservation Plan prepared by the State (Section 38V(3)) and a Tiger Conservation Foundation (Section 38X); a reserve's boundaries can be altered only on the NTCA's recommendation with the approval of the National Board for Wildlife, and it can be de-notified only in public interest with the approval of both (Section 38W).",
+   "facts": [
+    {
+     "claim": "The State Government shall, on the recommendation of the Tiger Conservation Authority, notify an area as a tiger reserve; a tiger reserve includes a core or critical tiger habitat and a buffer or peripheral area; State prepares a Tiger Conservation Plan.",
+     "basis": "Wildlife (Protection) Act, 1972, Section 38V(1), (3), (4)"
+    },
+    {
+     "claim": "The NTCA consists of the Minister in charge of the Ministry of Environment and Forests as Chairperson.",
+     "basis": "Wildlife (Protection) Act, 1972, Section 38L(2)(a)"
+    },
+    {
+     "claim": "The National Board for Wildlife is chaired by the Prime Minister.",
+     "basis": "Wildlife (Protection) Act, 1972, Section 5A(1)(a)"
+    },
+    {
+     "claim": "Each reserve has a Tiger Conservation Foundation (Section 38X); a reserve's boundaries can be altered only on the recommendation of the NTCA and with the approval of the National Board for Wild Life, and a reserve can be de-notified only in public interest with the approval of both (Section 38W).",
+     "basis": "Wildlife (Protection) Act, 1972, Sections 38X and 38W; https://indiankanoon.org/doc/196232888/ (opened December 2026)"
+    }
+   ]
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-16",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk28-environment-01",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key and explanation are right. The 'Also learn' line states which Indian sites are on the Montreux Record (Keoladeo and Loktak), which can change; confirmed today, so asOf is set.",
+  "fixed": {
+   "asOf": "December 2026"
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk27-environment-14",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key is right; the stem's October 2026 release is confirmed (PIB, 3 October 2026, and press reports of 4 October). 'Also learn' said the bustard's 'forward-facing eyes give poor frontal vision', which is self-contradictory and wrong. Source line (Ministry of Power affidavit quoted by the Supreme Court in M.K. Ranjitsinh v. Union of India, 19 April 2021): 'The Great Indian Bustard (\"GIB\") lacks frontal vision. Due to this, they cannot detect power lines ahead of them, from far.' Reworded to that.",
+  "fixed": {
+   "explanation": "The Great Indian Bustard (*Ardeotis nigriceps*) is a large, heavy bird of dry, open country, listed as Critically Endangered.\n\n**b is correct.** It lives in arid grasslands and open scrub and lays its egg on bare ground, which makes nests vulnerable to trampling and predators.\n\n**a is wrong:** it is the **State bird of Rajasthan**. **c is wrong:** its main surviving population is in the Thar around **Desert National Park, Jaisalmer**; only a few birds remain in Kutch. **d is wrong:** the conservation breeding centres are at **Sam and Ramdevra** in Jaisalmer district; Kuno and Gandhi Sagar are cheetah sites.\n\n**Also learn:** collision with overhead power lines is its best-known threat, because the bird has poor frontal vision and cannot see the wires ahead in time; it is in Schedule I of the Wild Life (Protection) Act; a rewilding aviary has been built at Ramdevra and a soft-release facility at Naliya in Kutch."
+  },
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk28-environment-02",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk28-environment-03",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key is right. 'Also learn' named Nameri as a release site for pygmy hogs; Nameri (Potasali) holds a breeding and pre-release centre, and the releases were at Sonai Rupai, Orang and Barnadi (2008-2016) and later Manas. Corrected in the explanation and in the facts.",
+  "fixed": {
+   "explanation": "Each of these animals survives mainly in one well-known protected area.\n\n**A-3:** the hangul (Kashmir stag) survives mainly in **Dachigam National Park** near Srinagar.\n\n**B-4:** **Eravikulam National Park** in the Kerala part of the Anamalai hills holds the largest population of the Nilgiri tahr, a wild goat of the high-altitude grasslands of the southern Western Ghats.\n\n**C-1:** the pygmy hog, the world's smallest wild pig, survived in the tall grasslands of **Manas National Park**, Assam.\n\n**D-2:** the Indian wild ass lives in the **Little Rann of Kutch**, Gujarat.\n\n**Also learn:** captive-bred pygmy hogs have been released in other Assam grasslands such as Orang National Park and the Sonai Rupai and Barnadi sanctuaries; the Nilgiri tahr is the State animal of Tamil Nadu; the hangul is the only surviving Indian subspecies of the red deer group.",
+   "facts": [
+    {
+     "claim": "Dachigam National Park is the last major stronghold of the hangul (Cervus hanglu hanglu).",
+     "basis": "Department of Wildlife Protection, Jammu and Kashmir (jkwildlife.com), Dachigam NP; IUCN SSC Deer Specialist Group"
+    },
+    {
+     "claim": "Eravikulam National Park holds the largest population of Nilgiri tahr; the Nilgiri tahr is the State animal of Tamil Nadu.",
+     "basis": "Kerala Forest Department, Eravikulam NP (forest.kerala.gov.in); Tamil Nadu Forest Department, Project Nilgiri Tahr (2023)"
+    },
+    {
+     "claim": "The pygmy hog's last wild population survived in Manas National Park; captive-bred hogs have been released in the Sonai Rupai and Barnadi sanctuaries, Orang National Park and Manas.",
+     "basis": "Pygmy Hog Conservation Programme (Durrell / Assam Forest Department); IUCN Red List account Porcula salvania; https://en.wikipedia.org/wiki/Pygmy_hog (opened December 2026)"
+    },
+    {
+     "claim": "The Indian wild ass (Equus hemionus khur) is found in the Wild Ass Sanctuary, Little Rann of Kutch, Gujarat.",
+     "basis": "Gujarat Forest Department, Wild Ass Sanctuary (forests.gujarat.gov.in)"
+    }
+   ]
+  },
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk28-environment-04",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk28-environment-05",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk28-environment-06",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk28-environment-07",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk28-environment-08",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk28-environment-09",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk28-environment-10",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk28-environment-11",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk28-environment-12",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk28-environment-13",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk28-environment-14",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk28-environment-15",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key is right. 'Also learn' called the olive ridley 'the smallest' sea turtle; Kemp's ridley is the smallest and the olive ridley the second-smallest, so the line now says 'among the smallest'. The IUCN category (Vulnerable) can change; confirmed today, so asOf is set and a link added to the facts.",
+  "fixed": {
+   "explanation": "These three beaches are the world-famous **mass-nesting (arribada) sites of the olive ridley turtle**. Between about November and April, thousands of females come ashore together over a few nights to dig nests and lay eggs; the hatchlings emerge about 45-60 days later. Gahirmatha forms part of the Gahirmatha Marine Sanctuary.\n\nThe distractors are real animals of the same coast: saltwater crocodiles breed in **Bhitarkanika**, next to Gahirmatha; Irrawaddy dolphins are best known from **Chilika Lake**, where flamingos also winter.\n\n**Also learn:** the olive ridley is among the smallest of the sea turtles and the most abundant and is listed as Vulnerable by IUCN; most deaths come from drowning in trawl nets, which is why Turtle Excluder Devices and seasonal fishing bans are enforced off Odisha.",
+   "facts": [
+    {
+     "claim": "Gahirmatha, Rushikulya and Devi river mouth in Odisha are the three mass nesting (arribada) sites of olive ridley turtles; Gahirmatha Marine Sanctuary was notified in 1997.",
+     "basis": "Odisha Forest Department, Sea turtle conservation (odishawildlife.org); Wildlife Institute of India, sea turtle project reports"
+    },
+    {
+     "claim": "The olive ridley is the second-smallest sea turtle (after Kemp's ridley) and the most abundant; IUCN Red List category Vulnerable.",
+     "basis": "IUCN Red List, Lepidochelys olivacea (assessment 2008); NOAA Fisheries species page; https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle (opened December 2026)"
+    },
+    {
+     "claim": "Saltwater crocodiles breed in Bhitarkanika; Chilika Lake is known for Irrawaddy dolphins and wintering flamingos.",
+     "basis": "Odisha Forest Department, Bhitarkanika National Park and Chilika Development Authority (chilika.com)"
+    },
+    {
+     "claim": "Turtle Excluder Devices and seasonal fishing bans protect olive ridleys off Odisha; incubation is about 45-60 days.",
+     "basis": "Odisha Marine Fishing Regulation Act, 1982 orders; MoEFCC sea turtle action plan (2021)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk28-environment-16",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Nothing wrong with the question or the explanation. The draft set asOf but gave its two PIB sources only as release numbers, and a dated fact must carry a link; the full addresses are given. Both releases were opened and say what the draft says (UNCCD COP17 at Ulaanbaatar in August 2026; India's pledge of 26 million hectares by 2030).",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "The UNFCCC and the CBD were opened for signature at UNCED, Rio de Janeiro, June 1992; UNCED adopted Agenda 21, the Rio Declaration and the Forest Principles.",
+     "basis": "UN, 'United Nations Conference on Environment and Development, Rio de Janeiro, Brazil, 3-14 June 1992' (un.org/en/conferences/environment/rio1992)"
+    },
+    {
+     "claim": "The UNCCD was adopted in Paris on 17 June 1994 and entered into force in December 1996; 17 June is Desertification and Drought Day.",
+     "basis": "UNCCD, 'About the Convention' (unccd.int)"
+    },
+    {
+     "claim": "UNCCD COP17 was held in Ulaanbaatar in August 2026; India's restoration pledge is 26 million hectares by 2030; the Bonn Challenge is voluntary.",
+     "basis": "PIB, 24 August 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302676 and PIB, 17 August 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300585 (both opened December 2026); hook env-015"
+    },
+    {
+     "claim": "UNEP was established following the 1972 Stockholm Conference.",
+     "basis": "UNEP, 'About UN Environment Programme' (unep.org)"
+    }
+   ]
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk28-environment-17",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk29-environment-01",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-02",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-03",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-04",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key is right, but the scheme has ended and the draft wrote of it in the present tense. Lok Sabha Unstarred Question 1941, answered 11.12.2025: 'Atal Bhujal Yojana, a community led participatory ground water management scheme, was implemented as a pilot scheme across 8,203 priority water stressed Gram Panchayats of seven states viz. Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan and Uttar Pradesh.' PRS (Demands for Grants 2026-27) gives the period as 2020-26 and the outlay as Rs 6,000 crore; the Jal Shakti Minister later told the Rajya Sabha the scheme 'has been discontinued'. A February 2025 plan to add five States including Punjab was reported in the press and never took effect, so statement 2 stays false; the explanation now says so. Statement 2 put in the past tense to match statements 1 and 3. The first fact said 2020-2025 and cited Wikipedia; it now cites the Lok Sabha answer and PRS.",
+  "fixed": {
+   "stem": "With reference to the Atal Bhujal Yojana, consider the following statements:\n\n1. It was designed around community-led, demand-side management of groundwater.\n\n2. The States covered by it included Punjab.\n\n3. It was funded entirely by the Union Government, without any external assistance.\n\nWhich of the statements given above is/are correct?",
+   "explanation": "Atal Bhujal (Atal Jal), launched on 25 December 2019 by the Ministry of Jal Shakti, tried to manage groundwater by changing how much is used rather than by finding more water.\n\n**1 is correct.** Gram panchayats prepare water security plans and water budgets, and farmers adopt water-saving practices; incentives reward measured improvement.\n\n**2 is not correct.** It covered water-stressed gram panchayats of **seven States: Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan and Uttar Pradesh**. Punjab was never covered: a 2025 proposal to add five States, Punjab among them, was not carried through, and the scheme has since ended.\n\n**3 is not correct.** Half of the outlay of about ₹6,000 crore came as a **World Bank loan**.\n\n**Also learn:** the Central Ground Water Board, a subordinate office of the Jal Shakti Ministry, assesses groundwater resources with the States, while the CGWA under the Environment (Protection) Act regulates extraction; water is a State subject under Entry 17 of the State List.",
+   "facts": [
+    {
+     "claim": "Atal Bhujal Yojana was launched on 25 December 2019 and implemented from 2020 to 2026 in 8,203 water-stressed gram panchayats of seven States: Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan and Uttar Pradesh, with community participation in groundwater management; it has since been discontinued.",
+     "basis": "Lok Sabha Unstarred Question 1941, answered 11 December 2025, https://sansad.in/getFile/loksabhaquestions/annex/186/AU1941_njcSoG.pdf?source=pqals ; PRS, Demands for Grants 2026-27 Analysis, Jal Shakti, https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Jal_Shakti.pdf (both opened December 2026); PIB, 25 December 2019, 'PM launches Atal Bhujal Yojana'"
+    },
+    {
+     "claim": "Total outlay of Rs 6,000 crore, of which 50% is a World Bank loan; focus on demand-side management and community-led water security plans.",
+     "basis": "Cabinet approval, PIB, 24 December 2019; World Bank Program-for-Results P158119 'Atal Bhujal Yojana'"
+    },
+    {
+     "claim": "Water is Entry 17 of the State List; CGWA was constituted under section 3(3) of the Environment (Protection) Act, 1986.",
+     "basis": "Constitution of India, Seventh Schedule, List II, Entry 17; MoEF notification S.O. 38(E), 14 January 1997"
+    }
+   ]
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-05",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk29-environment-06",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Nothing wrong with the question or the explanation. The source line for the Environment Audit Rules gave the PIB release as 29 August 2025; the release at that address is dated 3 September 2025. Date corrected in the facts.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "The Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021 constitutes the Commission and dissolved the Environment Pollution (Prevention and Control) Authority.",
+     "basis": "CAQM Act, 2021 (Act 25 of 2021), sections 3 and 22"
+    },
+    {
+     "claim": "The National Council for Rejuvenation, Protection and Management of River Ganga, chaired by the Prime Minister, was constituted by the River Ganga (Rejuvenation, Protection and Management) Authorities Order, 2016 under the Environment (Protection) Act, 1986, replacing the NGRBA; NMCG is a registered society.",
+     "basis": "MoWR notification S.O. 3187(E), 7 October 2016; NMCG website (nmcg.nic.in)"
+    },
+    {
+     "claim": "Under the Environment Audit Rules, 2025, auditors are certified and registered by the MoEFCC-notified Environment Audit Designate Agency, which monitors them, takes disciplinary action and keeps an online register.",
+     "basis": "PIB, 3 September 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2163488 (opened December 2026)"
+    }
+   ]
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-07",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-08",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk29-environment-09",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk29-environment-10",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-11",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-12",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key is right (Section 36A: 'declare any area owned by the Government'; ESZs under the Environment (Protection) Act; CBD definition of OECM; guidelines released at CBD COP17, Yerevan, 3 November 2026). The 'Also learn' list of Indian examples (sacred groves, biodiversity parks, community-managed tanks) had no basis in the draft and I could not confirm it on a primary source, so it is replaced by two facts from the PIB release of 4 November 2026: 'NBA will take the final decision in coordination with MoEFCC, which will authorise recognition' and 'I-OECM recognition does not make an area a protected area and does not change its ownership or legal status.'",
+  "fixed": {
+   "explanation": "India uses several legal and non-legal categories besides national parks and sanctuaries.\n\n**1 is correct.** Section 36A of the Wild Life (Protection) Act lets the State Government, after consulting local communities, declare **Government-owned** land, especially land next to or linking protected areas, as a conservation reserve. Community reserves (Section 36C) are the category for community or private land.\n\n**2 is not correct.** Eco-sensitive zones are notified by the Environment Ministry under the **Environment (Protection) Act, 1986**, to act as shock absorbers around protected areas.\n\n**3 is correct.** That is the definition behind OECMs; India released guidelines to designate them at CBD COP17 in Yerevan in November 2026.\n\n**Also learn:** OECMs and protected areas together count towards Target 3 ('30x30') of the Kunming-Montreal Framework; under India's 2026 guidelines the National Biodiversity Authority takes the final decision in coordination with the Environment Ministry; recognition as an OECM does not make an area a protected area or change its ownership or legal status.",
+   "facts": [
+    {
+     "claim": "The State Government may, after consultation with local communities, declare any area owned by the Government, particularly areas adjacent to national parks and sanctuaries and those linking protected areas, as a conservation reserve; community reserves may be declared on community or private land.",
+     "basis": "Wild Life (Protection) Act, 1972, Sections 36A and 36C"
+    },
+    {
+     "claim": "Eco-sensitive zones around protected areas are notified under section 3 of the Environment (Protection) Act, 1986 read with rule 5 of the Environment (Protection) Rules, 1986.",
+     "basis": "MoEF, Guidelines for Declaration of Eco-Sensitive Zones around National Parks and Wildlife Sanctuaries, 9 February 2011"
+    },
+    {
+     "claim": "India's I-OECM Guidelines, 2026, released at CBD COP17 in Yerevan on 3 November 2026, provide a framework for recognising areas outside the legally protected and conserved areas that deliver long-term in-situ conservation of biodiversity, supporting KM-GBF Target 3.",
+     "basis": "PIB, 4 November 2026, https://pib.gov.in/PressReleasePage.aspx?PRID=2332733 (opened December 2026); hook env-014"
+    },
+    {
+     "claim": "An OECM is a geographically defined area other than a protected area that achieves positive and sustained long-term outcomes for in-situ conservation of biodiversity.",
+     "basis": "CBD Decision 14/8 (2018), Annex"
+    },
+    {
+     "claim": "Under the I-OECM Guidelines the National Biodiversity Authority takes the final decision in coordination with MoEFCC; recognition does not make an area a protected area and does not change its ownership or legal status.",
+     "basis": "PIB, 4 November 2026, https://pib.gov.in/PressReleasePage.aspx?PRID=2332733 (opened December 2026)"
+    }
+   ]
+  },
+  "difficulty": "hard"
+ },
+ {
+  "slot": "mk29-environment-13",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": false,
+  "problems": "Key is right. The explanation presented Taiwan's 'blackfoot disease' as a skin lesion; it is a disease of the blood vessels of the limbs that ends in gangrene, linked to arsenic in well water. Reworded.",
+  "fixed": {
+   "explanation": "**Itai-itai** ('it hurts, it hurts') disease struck people in the Jinzu river basin of Toyama Prefecture. A zinc-lead mine upstream released **cadmium**, which entered the river water used to irrigate rice; eating the rice for years softened bones (osteomalacia), caused fractures and damaged kidneys. It was officially recognised in 1968 as Japan's first pollution-caused disease.\n\n**Mercury** caused the separate Minamata disease, from methylmercury in fish of Minamata Bay. **Arsenic** in groundwater causes skin lesions and, in Taiwan, the gangrene called 'blackfoot disease'; it is a serious problem in the Ganga-Brahmaputra plains. **Lead** damages the nervous system, especially in children.\n\n**Also learn:** the Minamata Convention on Mercury (2013) entered into force in 2017 and India ratified it in 2018; it also covers artisanal gold mining; rice is a major dietary route for cadmium because the plant takes it up easily from soil."
+  },
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk29-environment-14",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": false,
+  "problems": "Key is right. 'Also learn' said keeda jadi 'grows only in the wild'; that holds for what is collected in India, but the fungus has been raised on cultured caterpillars in China, so the line is narrowed to India. Difficulty is medium: keeda jadi is well known from the news and the other three are plants.",
+  "fixed": {
+   "explanation": "**Keeda jadi** ('insect-herb'), *Ophiocordyceps sinensis*, also called caterpillar fungus or yartsa gunbu, is a **fungus**. It infects the larvae of ghost moths living in the soil of alpine meadows of the Himalaya, kills them and sends up a small fruiting body from the dead caterpillar's head. It is collected in the high Himalaya, including Uttarakhand, for sale as a costly tonic.\n\nThe other three are flowering plants: **guggul** is the gum resin of *Commiphora wightii*, a shrub of the dry regions of Rajasthan and Gujarat; **jatamansi** (*Nardostachys jatamansi*) is an aromatic Himalayan herb valued for its rhizome; **kutki** (*Picrorhiza kurroa*) is a Himalayan herb used in Ayurveda for liver ailments.\n\n**Also learn:** in India keeda jadi is gathered only from the wild, and its harvest is a major cash income in some high villages; gucchi, which UPSC asked in 2022, is another wild Himalayan fungus, a morel; over-harvesting has made guggul, jatamansi and kutki conservation concerns."
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-15",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "mk29-environment-16",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-17",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key and explanation are right. 'Also learn' gives IUCN categories (three Gyps vultures Critically Endangered), which can change; confirmed today, so asOf is set and a link added to the facts.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Diclofenac residues in livestock carcasses caused renal failure and visceral gout in Gyps vultures and were the main cause of their decline in South Asia.",
+     "basis": "Oaks et al., 'Diclofenac residues as the cause of vulture population decline in Pakistan', Nature 427 (2004); Green et al., Journal of Applied Ecology 41 (2004)"
+    },
+    {
+     "claim": "Populations of Gyps bengalensis and G. indicus fell by more than 95% between the early 1990s and 2007; White-rumped, Indian and Slender-billed Vultures are Critically Endangered.",
+     "basis": "Prakash et al., Bird Conservation International 17 (2007); IUCN Red List / BirdLife species factsheets; https://en.wikipedia.org/wiki/Gyps (opened December 2026)"
+    },
+    {
+     "claim": "India banned veterinary diclofenac in 2006; the first Vulture Conservation Breeding Centre was established at Pinjore, Haryana; MoEFCC launched the Action Plan for Vulture Conservation 2020-2025.",
+     "basis": "MoEFCC, Action Plan for Vulture Conservation in India 2020-2025 (moef.gov.in)"
+    },
+    {
+     "claim": "Old World vultures locate food by sight; the turkey vulture (Cathartes) uses smell.",
+     "basis": "Encyclopaedia Britannica, 'vulture'; standard ornithology text (Gill, Ornithology)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-18",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "mk29-environment-19",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "fixed": {},
+  "difficulty": "medium"
+ }
+]

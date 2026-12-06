@@ -1,0 +1,1716 @@
+{
+ "group": "science-tech",
+ "subjects": [
+  "science-tech"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "mocks": {
+  "mock-2027": {
+   "label": "Mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 12,
+   "spares": 2,
+   "formats": {
+    "statement-reason": 1,
+    "statements-how-many": 1,
+    "direct": 2,
+    "statements-code": 8
+   },
+   "slots": [
+    {
+     "slot": "mk27-science-tech-01",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biotechnology",
+     "concept": {
+      "id": "science-tech--biotechnology-and-genetic-engineering--gene-based-medicine-rna-interference-and-genetic-therapies",
+      "name": "Gene-based medicine: RNA interference and genetic therapies",
+      "theme": "Biotechnology and genetic engineering",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2026
+      ],
+      "core": "RNA interference uses small RNA molecules to silence particular genes; it is used for gene-silencing drugs, cancer research and virus-resistant crops. Genetic medicines more broadly correct or compensate for a faulty gene, are carried into cells by engineered viruses or lipid nanoparticles, and act on specific genes, not the whole DNA sequence.",
+      "twist": "2019 asked why RNAi is popular (trap: hormone replacement therapy); 2026 asked about genetic medicine in general, with the overreach trap that it alters the entire DNA sequence.",
+      "pyqs": [
+       {
+        "id": "2019-gs-096",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "‘RNA interference (RNAi)’ technology has gained popularity in the last few years. Why?\n\n1. It is used in developing gene silencing therapies.\n2. It can be used in developing therapies for the treatment of cancer.\n3. It can be used to develop hormone replacement therapies.\n4. It can be used to produce crop plants that are resistant to viral pathogens.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1, 2 and 4",
+         "b": "2 and 3",
+         "c": "1 and 3",
+         "d": "1 and 4 only"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-041",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to genetic medicine is/are correct?\n\n1. Genetic medicines correct/compensate for the faulty genes responsible for disease.\n2. Engineered viruses and lipid nanoparticles are used as carriers of the genetic medicine.\n3. Genetic medicines alter the entire DNA sequence.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-02",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "energy-nuclear",
+     "concept": {
+      "id": "science-tech--hydrogen-as-a-fuel--green-hydrogen-how-it-is-made-and-which-industries-it-decarb",
+      "name": "Green hydrogen: how it is made and which industries it decarbonises",
+      "theme": "Hydrogen as a fuel",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2026
+      ],
+      "core": "Green hydrogen is made by electrolysis of water using renewable electricity; hydrogen from natural gas is grey, and blue if the carbon is captured and stored. It can replace fossil-based hydrogen in fertiliser (ammonia), oil refining and steel making.",
+      "twist": "2023 asked twice in one paper, about its uses as a fuel and the industries it can decarbonise (all correct both times); 2026 tested the definition, with blue hydrogen offered as green, plus the mission's emission-cut target.",
+      "pyqs": [
+       {
+        "id": "2023-gs-060",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "With reference to green hydrogen, consider the following statements:\n\n1. It can be used directly as a fuel for internal combustion.\n2. It can be blended with natural gas and used as fuel for heat or power generation.\n3. It can be used in the hydrogen fuel cell to run vehicles.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-099",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following heavy industries:\n\n1. Fertilizer plants\n2. Oil refineries\n3. Steel plants\n\nGreen hydrogen is expected to play a significant role in decarbonizing how many of the above industries?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-045",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to Green Hydrogen is/are correct?\n\n1. It is decarbonized hydrogen obtained from natural gas reforming combined with carbon capture and storage (CCS).\n2. It is produced using electrolysis of water with electricity generated by renewable energy.\n3. National Green Hydrogen Mission of India aims for abatement of nearly 50 MMT of annual greenhouse gas emissions by 2030.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-03",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "space",
+     "concept": {
+      "id": "science-tech--indian-space-missions-and-launch-vehicles--launch-vehicles-pslv-gslv-and-private-rockets",
+      "name": "Launch vehicles: PSLV, GSLV and private rockets",
+      "theme": "Indian space missions and launch vehicles",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2026
+      ],
+      "core": "PSLV mainly places earth-observation satellites in polar orbits, and GSLV mainly launches communication satellites towards geostationary orbit. Since 2020, IN-SPACe authorises and supports private launch firms such as Skyroot (Vikram rockets) and Agnikul (Agnibaan, with a 3D-printed engine).",
+      "twist": "2018 tested PSLV vs GSLV roles and stage make-up (PSLV's solid-liquid stage pattern was pinned on GSLV Mk III); 2026 moved to private players and IN-SPACe, with the trap that Skyroot developed liquid fuel for GSLV.",
+      "pyqs": [
+       {
+        "id": "2018-gs-095",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to India’s satellite launch vehicles, consider the following statements:\n\n1. PSLVs launch the satellites useful for Earth resources monitoring whereas GSLVs are designed mainly to launch communication satellites.\n2. Satellites launched by PSLV appear to remain permanently fixed in the same position in the sky, as viewed from a particular location on Earth.\n3. GSLV Mk III is a four-staged launch vehicle with the first and third stages using solid rocket motors; and the second and fourth stages using liquid rocket engines.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3",
+         "c": "1 and 2",
+         "d": "3 only"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-046",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements with regard to involvement of private entities in India’s space programme:\n\n1. The Indian National Space Promotion and Authorisation Centre (IN-SPACe) is an autonomous agency formed to facilitate participation of private entities.\n2. Agnikul Cosmos launched the world’s first flight using 3D-printed rocket engine.\n3. Skyroot Aerospace has developed liquid fuel for GSLV.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-04",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "energy-nuclear",
+     "concept": {
+      "id": "science-tech--energy-technologies-nuclear-storage-and-biofuels--energy-storage-and-distributed-energy-batteries-pumped-hydro",
+      "name": "Energy storage and distributed energy: batteries, pumped hydro, DERs",
+      "theme": "Energy technologies: nuclear, storage and biofuels",
+      "strength": "same-concept",
+      "askedIn": [
+       2024,
+       2025
+      ],
+      "core": "Distributed energy resources are small generation or storage units close to the user (rooftop solar, batteries, fuel cells, small biomass generators). Pumped-storage hydropower is long-duration storage that pumps water uphill when power is surplus and releases it through turbines at peak demand. In lithium-ion batteries the cathode contains lithium with metals such as nickel and cobalt, while graphite is the anode.",
+      "twist": "2024 asked twice in one paper: which items are DERs (all four) and what pumped storage is for (long-duration storage, not irrigation); 2025 went inside the battery, asking which elements usually make up cathodes (graphite is the odd one out).",
+      "pyqs": [
+       {
+        "id": "2024-gs-027",
+        "year": 2024,
+        "format": "statements-how-many",
+        "stem": "Consider the following:\n\n1. Battery storage\n2. Biomass generators\n3. Fuel cells\n4. Rooftop solar photovoltaic units\n\nHow many of the above are considered “Distributed Energy Resources”?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-038",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Recently, the term “pumped-storage hydropower” is actually and appropriately discussed in the context of which one of the following?",
+        "options": {
+         "a": "Irrigation of terraced crop fields",
+         "b": "Lift irrigation of cereal crops",
+         "c": "Long duration energy storage",
+         "d": "Rainwater harvesting system"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-043",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "In the context of electric vehicle batteries, consider the following elements:\n\nI. Cobalt\n\nII. Graphite\n\nIII. Lithium\n\nIV. Nickel\n\nHow many of the above usually make up battery cathodes?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All the four"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-05",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "space",
+     "concept": {
+      "id": "science-tech--indian-space-missions-and-launch-vehicles--indian-space-missions-what-each-did-or-achieved",
+      "name": "Indian space missions: what each did or achieved",
+      "theme": "Indian space missions and launch vehicles",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2025
+      ],
+      "core": "Know each mission's purpose and real claims: Mangalyaan (Mars Orbiter Mission) made India the first to reach Mars orbit on its first attempt, but not the second country; AstroSat is a multi-wavelength observatory, and India was not the only country besides the USA and Russia to launch one. Axiom-4 and Gaganyaan support microgravity research, while SpaDeX demonstrated docking.",
+      "twist": "2016 asked two mission questions built on inflated 'only/second country' claims and wrong numbers (AstroSat's mass and orbit); 2025 asked which of three recent missions support microgravity research (the key left out SpaDeX).",
+      "pyqs": [
+       {
+        "id": "2016-gs-087",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "With reference to ‘Astrosat’, the astronomical observatory launched by India, which of the following statements is/are correct?\n\n1. Other than USA and Russia, India is the only country to have launched a similar observatory into space.\n2. Astrosat is a 2000 kg satellite placed in an orbit at 1650 km above the surface of the Earth.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2016-gs-091",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nThe Mangalyaan launched by ISRO\n\n1. is also called the Mars Orbiter Mission\n2. made India the second country to have a spacecraft orbit the Mars after USA\n3. made India the only country to be successful in making its spacecraft orbit the Mars in its very first attempt\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-083",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following space missions:\n\nI. Axiom-4\n\nII. SpaDeX\n\nIII. Gaganyaan\n\nHow many of the space missions given above encourage and support microgravity research?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-06",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biology-health",
+     "concept": {
+      "id": "science-tech--microbes-viruses-and-infectious-disease--how-viruses-live-only-inside-cells-dna-or-rna-genomes-host-r",
+      "name": "How viruses live: only inside cells, DNA or RNA genomes, host receptors",
+      "theme": "Microbes, viruses and infectious disease",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2025
+      ],
+      "core": "Viruses are obligate intracellular parasites: unlike bacteria and fungi they cannot be grown on a lifeless artificial medium, they enter cells by binding receptors (SARS-CoV-2 uses ACE2), and they take over the host cell's machinery, including its transcription. Their genome may be DNA (adenoviruses, double-stranded) or RNA (retroviruses such as HIV, which copy RNA into DNA).",
+      "twist": "2021 came at it from three angles in one paper: what can be cultured in a synthetic medium, adenovirus vs retrovirus genomes (statement 1 reversed the facts), and what ACE2 is; 2025 flipped to absolute 'no virus can...' statements, all false, including that viruses cannot alter host transcription.",
+      "pyqs": [
+       {
+        "id": "2021-gs-069",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following:\n\n1. Bacteria\n2. Fungi\n3. Virus\n\nWhich of the above can be cultured in artificial/synthetic medium?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2021-gs-070",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Adenoviruses have single-stranded DNA genomes whereas retroviruses have double-stranded DNA genomes.\n2. Common cold is sometime caused by an adenovirus whereas AIDS is caused by a retrovirus.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-073",
+        "year": 2021,
+        "format": "direct",
+        "stem": "The term ‘ACE2’ is talked about in the context of",
+        "options": {
+         "a": "genes introduced in the genetically modified plants",
+         "b": "development of India’s own satellite navigation system",
+         "c": "radio collars for wildlife tracking",
+         "d": "spread of viral diseases"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-049",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\nI. No virus can survive in ocean waters.\n\nII. No virus can infect bacteria.\n\nIII. No virus can change the cellular transcriptional activity in host cells.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-07",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biology-health",
+     "concept": {
+      "id": "science-tech--microbes-viruses-and-infectious-disease--viruses-infect-every-kind-of-life-even-bacteria",
+      "name": "Viruses infect every kind of life, even bacteria",
+      "theme": "Microbes, viruses and infectious disease",
+      "strength": "same-fact",
+      "askedIn": [
+       2016,
+       2025
+      ],
+      "core": "Viruses infect bacteria (bacteriophages), fungi, plants and animals, and they are abundant in ocean water.",
+      "twist": "2016 asked positively whether viruses can infect bacteria, fungi and plants (all yes); 2025 asked the same idea in negative form ('no virus can infect bacteria', 'no virus can survive in ocean waters'), all false.",
+      "pyqs": [
+       {
+        "id": "2016-gs-059",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "Which of the following statements is/are correct?\n\nViruses can infect\n\n1. bacteria\n2. fungi\n3. plants\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-049",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\nI. No virus can survive in ocean waters.\n\nII. No virus can infect bacteria.\n\nIII. No virus can change the cellular transcriptional activity in host cells.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-08",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biotechnology",
+     "concept": {
+      "id": "science-tech--biotechnology-and-genetic-engineering--identifying-species-from-dna-barcoding-edna-and-microsatelli",
+      "name": "Identifying species from DNA: barcoding, eDNA and microsatellites",
+      "theme": "Biotechnology and genetic engineering",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2023
+      ],
+      "core": "Short standard DNA regions (barcodes) and fast-changing repeat sequences (microsatellites) let scientists identify species, separate look-alike species, detect unwanted material in processed food and study population and evolutionary relationships. DNA filtered from air or water (environmental DNA, metagenomics) shows which species live in a habitat. DNA does not tell an organism's age.",
+      "twist": "2022 asked what DNA barcoding can do, with 'assess the age of a plant or animal' as the trap; 2023 asked two direct definitions in the same paper: aerial metagenomics (DNA sampled from the air, not bird genetics) and microsatellite DNA (evolutionary relationships among species).",
+      "pyqs": [
+       {
+        "id": "2022-gs-099",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nDNA Barcoding can be a tool to:\n\n1. assess the age of a plant or animal.\n2. distinguish among species that look alike.\n3. identify undesirable animal or plant materials in processed foods.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "3 only",
+         "c": "1 and 2",
+         "d": "2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2023-gs-069",
+        "year": 2023,
+        "format": "direct",
+        "stem": "‘Aerial metagenomics’ best refers to which one of the following situations?",
+        "options": {
+         "a": "Collecting DNA samples from air in a habitat at one go",
+         "b": "Understanding the genetic makeup of avian species of a habitat",
+         "c": "Using air-borne devices to collect blood samples from moving animals",
+         "d": "Sending drones to inaccessible areas to collect plant and animal samples from land surfaces and water bodies"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2023-gs-070",
+        "year": 2023,
+        "format": "direct",
+        "stem": "‘Microsatellite DNA’ is used in the case of which one of the following?",
+        "options": {
+         "a": "Studying the evolutionary relationships among various species of fauna",
+         "b": "Stimulating ‘stem cells’ to transform into diverse functional tissues",
+         "c": "Promoting clonal propagation of horticultural plants",
+         "d": "Assessing the efficacy of drugs by conducting series of drug trials in a population"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-09",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "it-communication"
+    },
+    {
+     "slot": "mk27-science-tech-10",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "energy-nuclear"
+    },
+    {
+     "slot": "mk27-science-tech-11",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "defence-tech"
+    },
+    {
+     "slot": "mk27-science-tech-12",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "biotechnology"
+    },
+    {
+     "slot": "mk27-science-tech-13",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "space",
+     "concept": {
+      "id": "science-tech--satellite-navigation--uses-of-gps-and-its-augmentation-gagan",
+      "name": "Uses of GPS and its augmentation (GAGAN)",
+      "theme": "Satellite navigation",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2025
+      ],
+      "core": "GPS provides precise time as well as position, so mobile networks, banks and power grids use it to synchronise. GAGAN, India's satellite-based augmentation system built by ISRO and the Airports Authority of India, corrects GPS signals for better accuracy and integrity, mainly for air traffic but also for other transport.",
+      "twist": "2018 asked where GPS can be used (all three, through timing); 2025 asked about GAGAN, with the trap that it benefits only aviation.",
+      "pyqs": [
+       {
+        "id": "2018-gs-055",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "In which of the following areas can GPS technology be used?\n\n1. Mobile phone operations\n2. Banking operations\n3. Controlling the power grids\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-094",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "GPS-Aided Geo Augmented Navigation (GAGAN) uses a system of ground stations to provide necessary augmentation. Which of the following statements is/are correct in respect of GAGAN?\n\nI. It is designed to provide additional accuracy and integrity.\n\nII. It will allow more uniform and high quality air traffic management.\n\nIII. It will provide benefits only in aviation but not in other modes of transportation.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "I, II and III",
+         "b": "II and III only",
+         "c": "I only",
+         "d": "I and II only"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-science-tech-14",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "biology-health",
+     "concept": {
+      "id": "science-tech--vaccines-and-immunity--adaptive-immunity-b-cells-t-cells-and-monoclonal-antibodies",
+      "name": "Adaptive immunity: B cells, T cells and monoclonal antibodies",
+      "theme": "Vaccines and immunity",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2025
+      ],
+      "core": "B cells make antibodies and T cells kill infected cells or coordinate the response, together protecting the body from pathogens. Monoclonal antibodies are lab-made copies of a single antibody that bind one specific antigen; they are used against cancers and viral infections.",
+      "twist": "2022 asked the role of B and T cells in one line; 2025 moved to man-made monoclonal antibodies, adding their use against Nipah virus.",
+      "pyqs": [
+       {
+        "id": "2022-gs-097",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Which one of the following statements best describes the role of B cells and T cells in the human body?",
+        "options": {
+         "a": "They protect the body from environmental allergens.",
+         "b": "They alleviate the body’s pain and inflammation.",
+         "c": "They act as immunosuppressants in the body.",
+         "d": "They protect the body from the diseases caused by pathogens."
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-048",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "With reference to monoclonal antibodies, often mentioned in news, consider the following statements:\n\nI. They are man-made proteins.\n\nII. They stimulate immunological function due to their ability to bind to specific antigens.\n\nIII. They are used in treating viral infections like that of Nipah virus.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mock-2028": {
+   "label": "Mock for Prelims 2028",
+   "examYear": 2028,
+   "questions": 11,
+   "spares": 2,
+   "formats": {
+    "pairs-code": 1,
+    "pairs-how-many": 1,
+    "statement-reason": 1,
+    "statements-how-many": 2,
+    "direct": 2,
+    "statements-code": 4
+   },
+   "slots": [
+    {
+     "slot": "mk28-science-tech-01",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biology-health",
+     "concept": {
+      "id": "science-tech--microbes-viruses-and-infectious-disease--aedes-borne-viral-diseases-dengue-zika-and-wolbachia-control",
+      "name": "Aedes-borne viral diseases (dengue, Zika) and Wolbachia control",
+      "theme": "Microbes, viruses and infectious disease",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2023
+      ],
+      "core": "Aedes aegypti spreads dengue, Zika and chikungunya; Zika can also pass through sex and from mother to foetus. The Wolbachia method puts a bacterium into Aedes mosquitoes that reduces their ability to transmit these viruses.",
+      "twist": "2017 asked whether Zika shares dengue's mosquito and can spread sexually (both yes); 2023 asked what the Wolbachia method is for (controlling the same mosquito-borne viral diseases).",
+      "pyqs": [
+       {
+        "id": "2017-gs-031",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. In tropical regions, Zika virus disease is transmitted by the same mosquito that transmits dengue.\n2. Sexual transmission of Zika virus disease is possible.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-067",
+        "year": 2023,
+        "format": "direct",
+        "stem": "‘Wolbachia method’ is sometimes talked about with reference to which one of the following?",
+        "options": {
+         "a": "Controlling the viral diseases spread by mosquitoes",
+         "b": "Converting crop residues into packing material",
+         "c": "Producing biodegradable plastics",
+         "d": "Producing biochar from thermochemical conversion of biomass"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-02",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biology-health",
+     "concept": {
+      "id": "science-tech--microbes-viruses-and-infectious-disease--where-microbes-live-biofilms-gut-probiotics-extremophiles",
+      "name": "Where microbes live: biofilms, gut probiotics, extremophiles",
+      "theme": "Microbes, viruses and infectious disease",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2023
+      ],
+      "core": "Microbes live almost everywhere: as biofilms on medical implants and food-processing surfaces, as natural residents of the human gut (the bacteria and yeasts sold as probiotics, some of which help digest milk sugar), and as extremophiles that grow above 100 degrees C, below 0 degrees C or below pH 3.",
+      "twist": "2022 asked two such sets in one paper (biofilms, all true; probiotics, with the trap that probiotic organisms do not occur naturally in the gut); 2023 switched to extremophiles in a 'how many' format (all three true).",
+      "pyqs": [
+       {
+        "id": "2022-gs-037",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Biofilms can form on medical implants within human tissues.\n2. Biofilms can form on food and food processing surfaces.\n3. Biofilms can exhibit antibiotic resistance.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-038",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of probiotics:\n\n1. Probiotics are made of both bacteria and yeast.\n2. The organisms in probiotics are found in foods we ingest but they do not naturally occur in our gut.\n3. Probiotics help in the digestion of milk sugars.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "1 and 3",
+         "d": "2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-018",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\n1. Some microorganisms can grow in environments with temperature above the boiling point of water.\n2. Some microorganisms can grow in environments with temperature below the freezing point of water.\n3. Some microorganisms can grow in highly acidic environment with a pH below 3.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-03",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "space",
+     "concept": {
+      "id": "science-tech--satellite-navigation--regional-satellite-navigation-navic-irnss-and-japan-s-qzss",
+      "name": "Regional satellite navigation: NavIC (IRNSS) and Japan's QZSS",
+      "theme": "Satellite navigation",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2023
+      ],
+      "core": "Global systems are GPS (USA), GLONASS (Russia), Galileo (EU) and BeiDou (China); regional ones are India's NavIC and Japan's QZSS. NavIC has seven satellites, three geostationary and four geosynchronous, and covers India and about 1,500 km beyond its borders.",
+      "twist": "2018 tested NavIC's constellation, its coverage figure and a false claim of global coverage by 2019; 2023 asked which country has its own system (Japan), among countries that do not.",
+      "pyqs": [
+       {
+        "id": "2018-gs-061",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to the Indian Regional Navigation Satellite System (IRNSS), consider the following statements:\n\n1. IRNSS has three satellites in geostationary and four satellites in geosynchronous orbits.\n2. IRNSS covers entire India and about 5500 sq. km beyond its borders.\n3. India will have its own satellite navigation system with full global coverage by the middle of 2019.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "None"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2023-gs-057",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Which one of the following countries has its own Satellite Navigation System?",
+        "options": {
+         "a": "Australia",
+         "b": "Canada",
+         "c": "Israel",
+         "d": "Japan"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-04",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "space",
+     "concept": {
+      "id": "science-tech--astrophysics-and-gravitational-waves--stars-and-their-life-cycle-giants-vs-dwarfs-pulsars-cepheids",
+      "name": "Stars and their life cycle: giants vs dwarfs, pulsars, cepheids",
+      "theme": "Astrophysics and gravitational waves",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024
+      ],
+      "core": "Massive stars fuse their fuel much faster and so live much shorter lives than dwarf stars; when massive stars run out of fuel and collapse they can form neutron stars seen as pulsars. Cepheids are stars that brighten and dim at a regular period, and nebulae are clouds of gas and dust.",
+      "twist": "2023 matched cepheids, nebulae and pulsars against swapped descriptions (only pulsars right); 2024 used statement-reason, pairing a true reason (giants fuse faster) with a false claim (giants live longer).",
+      "pyqs": [
+       {
+        "id": "2023-gs-056",
+        "year": 2023,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Objects in space | Description |\n| --- | --- | --- |\n| 1. | Cepheids | Giant clouds of dust and gas in space |\n| 2. | Nebulae | Stars which brighten and dim periodically |\n| 3. | Pulsars | Neutron stars that are formed when massive stars run out of fuel and collapse |\n\nHow many of the above pairs are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-032",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nGiant stars live much longer than dwarf stars.\n\n**Statement-II:**  \nCompared to dwarf stars, giant stars have a greater rate of nuclear reactions.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-05",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--blockchain-and-the-decentralised-web--decentralised-web-web-3-0-nfts-and-the-metaverse",
+      "name": "Decentralised web: Web 3.0, NFTs and the metaverse",
+      "theme": "Blockchain and the decentralised web",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2024
+      ],
+      "core": "Web 3.0 is a blockchain-based internet where users control their own data and networks are run collectively, not by one company. NFTs are unique, non-interchangeable blockchain tokens that can represent digital or physical assets, and the metaverse is a network of interoperable 3D virtual worlds where users can own virtual items.",
+      "twist": "2022 asked two sets in one paper (Web 3.0, all true; NFTs, with the trap that they trade at equivalency, which is what 'fungible' means); 2024 gave the definition and asked for the term (metaverse).",
+      "pyqs": [
+       {
+        "id": "2022-gs-032",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to Web 3.0, consider the following statements:\n\n1. Web 3.0 technology enables people to control their own data.\n2. In Web 3.0 world, there can be blockchain based social networks.\n3. Web 3.0 is operated by users collectively rather than a corporation.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-069",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to Non-Fungible Tokens (NFTs), consider the following statements:\n\n1. They enable the digital representation of physical assets.\n2. They are unique cryptographic tokens that exist on a blockchain.\n3. They can be traded or exchanged at equivalency and therefore can be used as a medium of commercial transactions.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-048",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which one of the following words/phrases is most appropriately used to denote “an interoperable network of 3D virtual worlds that can be accessed simultaneously by millions of users, who can exert property rights over virtual items”?",
+        "options": {
+         "a": "Big data analytics",
+         "b": "Cryptography",
+         "c": "Metaverse",
+         "d": "Virtual matrix"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-06",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "energy-nuclear",
+     "concept": {
+      "id": "science-tech--energy-technologies-nuclear-storage-and-biofuels--advanced-biofuels-algae-and-sustainable-aviation-fuel-feedst",
+      "name": "Advanced biofuels: algae and Sustainable Aviation Fuel feedstocks",
+      "theme": "Energy technologies: nuclear, storage and biofuels",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2024
+      ],
+      "core": "Biofuels can be made from algae grown on land (ponds, raceways, photobioreactors) as well as at sea, and Sustainable Aviation Fuel can be made from agricultural residues, corn grain, sewage sludge and wood waste. The barriers are costly technology and the large scale needed for viability.",
+      "twist": "2017 asked what limits algal biofuel in developing countries (trap: algae can be grown only in seas); 2024 asked which feedstocks can make SAF (all four).",
+      "pyqs": [
+       {
+        "id": "2017-gs-022",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "It is possible to produce algae based biofuels, but what is/are the likely limitation(s) of developing countries in promoting this industry?\n\n1. Production of algae based biofuels is possible in seas only and not on continents.\n2. Setting up and engineering the algae based biofuel production requires high level of expertise/technology until the construction is completed.\n3. Economically viable production necessitates the setting up of large scale facilities which may raise ecological and social concerns.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-046",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Consider the following materials:\n\n1. Agricultural residues\n2. Corn grain\n3. Wastewater treatment sludge\n4. Wood mill waste\n\nWhich of the above can be used as feedstock for producing Sustainable Aviation Fuel?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 and 4 only",
+         "c": "1, 2, 3 and 4",
+         "d": "1, 3 and 4 only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-07",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "energy-nuclear",
+     "concept": {
+      "id": "science-tech--hydrogen-as-a-fuel--hydrogen-in-vehicles-h-cng-blends-and-fuel-cell-vehicles",
+      "name": "Hydrogen in vehicles: H-CNG blends and fuel cell vehicles",
+      "theme": "Hydrogen as a fuel",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Hydrogen can be blended with CNG (around a fifth by volume was proposed for buses) to cut CO2, carbon monoxide and hydrocarbon emissions, though it does not eliminate carbon monoxide and costs more. In a fuel cell, hydrogen combines with oxygen to make electricity and the only exhaust is water vapour; battery and fuel cell vehicles are alternative powertrains.",
+      "twist": "2019 tested H-CNG for buses (traps: it 'eliminates' CO and is cheaper); 2023 listed direct combustion, gas blending and fuel cells as uses of green hydrogen; 2024 asked what a fuel cell vehicle emits (water vapour); 2025 asked whether battery, fuel cell and fuel cell-hybrid vehicles are alternative powertrains (all three).",
+      "pyqs": [
+       {
+        "id": "2019-gs-043",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "In the context of proposals to the use of hydrogen-enriched CNG (H-CNG) as fuel for buses in public transport, consider the following statements:\n\n1. The main advantage of the use of H-CNG is the elimination of carbon monoxide emissions.\n2. H-CNG as fuel reduces carbon dioxide and hydrocarbon emissions.\n3. Hydrogen up to one-fifth by volume can be blended with CNG as fuel for buses.\n4. H-CNG makes the fuel less expensive than CNG.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-060",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "With reference to green hydrogen, consider the following statements:\n\n1. It can be used directly as a fuel for internal combustion.\n2. It can be blended with natural gas and used as fuel for heat or power generation.\n3. It can be used in the hydrogen fuel cell to run vehicles.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-037",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which one of the following is the exhaust pipe emission from Fuel Cell Electric Vehicles, powered by hydrogen?",
+        "options": {
+         "a": "Hydrogen peroxide",
+         "b": "Hydronium",
+         "c": "Oxygen",
+         "d": "Water vapour"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-041",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following types of vehicles:\n\nI. Full battery electric vehicles\n\nII. Hydrogen fuel cell vehicles\n\nIII. Fuel cell-electric hybrid vehicles\n\nHow many of the above are considered as alternative powertrain vehicles?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-08",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "it-communication"
+    },
+    {
+     "slot": "mk28-science-tech-09",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "energy-nuclear"
+    },
+    {
+     "slot": "mk28-science-tech-10",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "defence-tech"
+    },
+    {
+     "slot": "mk28-science-tech-11",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "biotechnology"
+    },
+    {
+     "slot": "mk28-science-tech-12",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--ai-and-quantum-computing--quantum-computing-qubits-new-chips-and-the-national-quantum-",
+      "name": "Quantum computing: qubits, new chips and the National Quantum Mission",
+      "theme": "AI and quantum computing",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2025,
+       2026
+      ],
+      "core": "Quantum computers use qubits, which can be in a superposition of 0 and 1 and can be entangled. Microsoft's Majorana 1 chip (2025) aims at more stable topological qubits, and India's National Quantum Mission (2023) targets intermediate-scale computers of 50-1000 physical qubits through four thematic hubs.",
+      "twist": "2022 only asked the context of the word 'qubit'; 2025 tested a new chip and its maker (Microsoft, not AWS); 2026 tested the Indian mission's qubit target and hub structure.",
+      "pyqs": [
+       {
+        "id": "2022-gs-035",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Which one of the following is the context in which the term “qubit” is mentioned?",
+        "options": {
+         "a": "Cloud Services",
+         "b": "Quantum Computing",
+         "c": "Visible Light Communication Technologies",
+         "d": "Wireless Communication Technologies"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-047",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. It is expected that Majorana 1 chip will enable quantum computing.\n\nII. Majorana 1 chip has been introduced by Amazon Web Services (AWS).\n\nIII. Deep learning is a subset of machine learning.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-049",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to the National Quantum Mission (NQM) is/are correct?\n\n1. It aims at developing intermediate-scale quantum computers with 50 – 1000 physical qubits.\n2. Its implementation includes setting up of four Thematic Hubs (T-Hubs) in academic and national R&D institutes across India.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-science-tech-13",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--ai-and-quantum-computing--what-ai-and-machine-learning-can-do-and-how-they-work",
+      "name": "What AI and machine learning can do and how they work",
+      "theme": "AI and quantum computing",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2025,
+       2026
+      ],
+      "core": "Machine learning is a subset of AI, and deep learning a subset of machine learning. Large language models assign probabilities to possible next words and are trained by optimisation to reduce prediction error; their outputs can be biased. UPSC treats established uses such as energy optimisation, disease diagnosis and text-to-speech as AI tasks.",
+      "twist": "2020 asked which tasks AI could do (traps: 'meaningful' stories and songs, wireless power transmission); 2025 slipped 'deep learning is a subset of machine learning' into a quantum chip question; 2026 asked how LLMs work, with 'unbiased outputs' as the trap.",
+      "pyqs": [
+       {
+        "id": "2020-gs-038",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With the present state of development, Artificial Intelligence can effectively do which of the following?\n\n1. Bring down electricity consumption in industrial units\n2. Create meaningful short stories and songs\n3. Disease diagnosis\n4. Text-to-Speech Conversion\n5. Wireless transmission of electrical energy\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2, 3 and 5 only",
+         "b": "1, 3 and 4 only",
+         "c": "2, 4 and 5 only",
+         "d": "1, 2, 3, 4 and 5"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-047",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. It is expected that Majorana 1 chip will enable quantum computing.\n\nII. Majorana 1 chip has been introduced by Amazon Web Services (AWS).\n\nIII. Deep learning is a subset of machine learning.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-042",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to Large Language Models (LLMs) used in machine learning is/are correct?\n\n1. LLMs assign probabilities to the next possible words and then pick the one with the highest probability.\n2. LLMs process data through mathematical optimization to minimise prediction errors.\n3. LLMs produce unbiased outputs.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mock-2029": {
+   "label": "Mock for Prelims 2029",
+   "examYear": 2029,
+   "questions": 13,
+   "spares": 2,
+   "formats": {
+    "pairs-code": 1,
+    "pairs-how-many": 1,
+    "direct": 2,
+    "statements-how-many": 5,
+    "statements-code": 4
+   },
+   "slots": [
+    {
+     "slot": "mk29-science-tech-01",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biotechnology",
+     "concept": {
+      "id": "science-tech--biotechnology-and-genetic-engineering--genome-sequencing-ome-terms-and-india-s-genome-project",
+      "name": "Genome sequencing, '-ome' terms and India's genome project",
+      "theme": "Biotechnology and genetic engineering",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2026
+      ],
+      "core": "The genome is all of an organism's DNA and the transcriptome all of its RNA transcripts (chiefly mRNA) at a given time. Sequencing genomes finds markers for traits such as disease resistance, speeds up breeding and reveals host-pathogen links; India's GenomeIndia Project (DBT-funded, a national project) catalogues the genetic diversity of Indians.",
+      "twist": "2016 asked the meaning of 'transcriptome'; 2017 asked how genome sequencing helps crop breeding (all three statements true); 2026 moved to an Indian project, with the trap that GenomeIndia is part of the international Human Genome Project.",
+      "pyqs": [
+       {
+        "id": "2016-gs-031",
+        "year": 2016,
+        "format": "direct",
+        "stem": "In the context of the developments in Bioinformatics, the term ‘transcriptome’, sometimes seen in the news, refers to",
+        "options": {
+         "a": "a range of enzymes used in genome editing",
+         "b": "the full range of mRNA molecules expressed by an organism",
+         "c": "the description of the mechanism of gene expression",
+         "d": "a mechanism of genetic mutations taking place in cells"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-045",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to agriculture in India, how can the technique of ‘genome sequencing’, often seen in the news, be used in the immediate future?\n\n1. Genome sequencing can be used to identify genetic markers for disease resistance and drought tolerance in various crop plants.\n2. This technique helps in reducing the time required to develop new varieties of crop plants.\n3. It can be used to decipher the host-pathogen relationships in crops.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-048",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to GenomeIndia Project is/are correct?\n\n1. It is a part of the Human Genome Project.\n2. The project is funded by the Department of Biotechnology (DBT), Government of India.\n3. Its primary aim is to build a catalogue of genetic diversity of the Indian population.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-02",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--blockchain-and-the-decentralised-web--blockchain-as-a-shared-tamper-resistant-ledger-not-only-cryp",
+      "name": "Blockchain as a shared, tamper-resistant ledger (not only crypto)",
+      "theme": "Blockchain and the decentralised web",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2020,
+       2026
+      ],
+      "core": "A blockchain is a ledger copied across many computers, with blocks linked by cryptographic hashes and updated by consensus, so no single user controls it and recorded data are very hard to change. Cryptocurrency is only one use, and anyone can build applications on a public (permissionless) blockchain.",
+      "twist": "2018 simply paired blockchain with digital currency; 2020 tested public-ledger and permissionless features, with the trap that all its data are about cryptocurrency; 2026 added types of blockchain, treating 'consortium = blend of public and private' as wrong (that describes a hybrid chain).",
+      "pyqs": [
+       {
+        "id": "2018-gs-064",
+        "year": 2018,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Terms sometimes seen in news | Context/Topic |\n|---|---|---|\n| 1. | Belle II experiment | Artificial Intelligence |\n| 2. | Blockchain technology | Digital/Cryptocurrency |\n| 3. | CRISPR – Cas9 | Particle Physics |\n\nWhich of the pairs given above is/are correctly matched?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2020-gs-040",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to “Blockchain Technology”, consider the following statements:\n\n1. It is a public ledger that everyone can inspect, but which no single user controls.\n2. The structure and design of blockchain is such that all the data in it are about cryptocurrency only.\n3. Applications that depend on basic features of blockchain can be developed without anybody’s permission.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2 only",
+         "c": "2 only",
+         "d": "1 and 3 only"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-086",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements regarding the features of blockchain technology are correct?\n\n1. Records stored in the database may be made visible to relevant stakeholders without risk of alteration.\n2. Copies of the entire database are stored on multiple computers on a network, syncing within seconds.\n3. Consortium blockchain is a blend of public and private blockchains allowing selective data access.\n4. Mathematical algorithms make it impossible to change or delete any data once recorded and accepted.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 and 3",
+         "b": "2 and 4 only",
+         "c": "1, 2 and 4",
+         "d": "1 and 4 only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-03",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "materials-emerging",
+     "concept": {
+      "id": "science-tech--defence-technology-and-drones--drones-and-uavs-uses-designs-and-swarms",
+      "name": "Drones and UAVs: uses, designs and swarms",
+      "theme": "Defence technology and drones",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2025,
+       2026
+      ],
+      "core": "Drones can spray crops, inspect volcano craters and collect whale breath samples. Not all UAVs can hover, land vertically or run only on batteries (fixed-wing and fuel-engined types exist). Drones in a swarm talk to each other, and GPS spoofing and jamming are common ways to counter them.",
+      "twist": "2020 asked which tasks drones can do now (all three); 2025 used 'all types of UAVs can...' absolutes, all false; 2026 asked about drone swarms, with Terahertz communication as the trap.",
+      "pyqs": [
+       {
+        "id": "2020-gs-042",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "Consider the following activities:\n\n1. Spraying pesticides on a crop field\n2. Inspecting the craters of active volcanoes\n3. Collecting breath samples from spouting whales for DNA analysis\n\nAt the present level of technology, which of the above activities can be successfully carried out by using drones?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-042",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "With reference to Unmanned Aerial Vehicles (UAVs), consider the following statements:\n\nI. All types of UAVs can do vertical landing.\n\nII. All types of UAVs can do automated hovering.\n\nIII. All types of UAVs can use battery only as a source of power supply.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-047",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to drone swarms is/are correct?\n\n1. They use Terahertz band of frequency to communicate with the command centre.\n2. Individual drones in the swarm can communicate with other drones in the swarm.\n3. GPS Spoofing is a commonly used technique to counter drone swarm attack.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-04",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "defence-tech",
+     "concept": {
+      "id": "science-tech--defence-technology-and-drones--indian-defence-platforms-what-each-is-and-whether-india-buil",
+      "name": "Indian defence platforms: what each is and whether India builds it",
+      "theme": "Defence technology and drones",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2025,
+       2026
+      ],
+      "core": "Know what each named platform in Indian service does and where it comes from: INS Astradharini is an indigenous torpedo launch and recovery vessel; Su-30 MKI (HAL, Nashik) and T-90 tanks (Avadi) are licence-built in India; Akula-class submarines are Russian and India only leased one; Dornier-228 is built by HAL.",
+      "twist": "2016 asked what a named ship is; 2025 matched aircraft in India's inventory to their roles; 2026 asked which hardware is made in India, with the leased Akula-class submarine as the trap.",
+      "pyqs": [
+       {
+        "id": "2016-gs-046",
+        "year": 2016,
+        "format": "direct",
+        "stem": "Which one of the following is the best description of ‘INS Astradharini’, that was in the news recently?",
+        "options": {
+         "a": "Amphibious warfare ship",
+         "b": "Nuclear-powered submarine",
+         "c": "Torpedo launch and recovery vessel",
+         "d": "Nuclear-powered aircraft carrier"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-084",
+        "year": 2025,
+        "format": "pairs-how-many",
+        "stem": "With reference to India’s defence, consider the following pairs:\n\n|  | Aircraft type | Description |\n|---|---|---|\n| I. | Dornier-228 | Maritime patrol aircraft |\n| II. | IL-76 | Supersonic combat aircraft |\n| III. | C-17 Globemaster III | Military transport aircraft |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2026-gs-068",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following items of defence hardware is/are manufactured in India?\n\n1. Su-30 MKI Fighter Jets\n2. T-90 MK-III Tanks\n3. Akula Class Submarine\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 and 2",
+         "b": "1 and 3",
+         "c": "1 only",
+         "d": "2 only"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-05",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "defence-tech",
+     "concept": {
+      "id": "science-tech--defence-technology-and-drones--military-aircraft-generations-roles-and-stealth",
+      "name": "Military aircraft: generations, roles and stealth",
+      "theme": "Defence technology and drones",
+      "strength": "same-concept",
+      "askedIn": [
+       2024,
+       2025,
+       2026
+      ],
+      "core": "Fifth-generation fighters (such as the F-22, F-35, Su-57 and J-20) combine full stealth with sensor fusion; Rafale, MiG-29 and Tejas Mk-1 are fourth or 4.5 generation. Stealth means a very small radar cross-section and radar-absorbing coatings, though stealth aircraft can still be picked up at some frequencies. IL-76 and C-17 are transport aircraft; Dornier-228 does maritime patrol.",
+      "twist": "2024 asked how many of three fighters are fifth generation (none); 2025 matched aircraft to roles, with the IL-76 wrongly called a supersonic combat aircraft; 2026 asked about stealth, with the trap that metamaterial coatings increase scattering.",
+      "pyqs": [
+       {
+        "id": "2024-gs-035",
+        "year": 2024,
+        "format": "statements-how-many",
+        "stem": "Consider the following aircraft:\n\n1. Rafael\n2. MiG-29\n3. Tejas MK-1\n\nHow many of the above are considered fifth generation fighter aircraft?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-084",
+        "year": 2025,
+        "format": "pairs-how-many",
+        "stem": "With reference to India’s defence, consider the following pairs:\n\n|  | Aircraft type | Description |\n|---|---|---|\n| I. | Dornier-228 | Maritime patrol aircraft |\n| II. | IL-76 | Supersonic combat aircraft |\n| III. | C-17 Globemaster III | Military transport aircraft |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2026-gs-043",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to stealth technology is/are correct?\n\n1. Stealth objects have a very small radar cross-section and are coated with Radar Absorbing Material.\n2. Stealth objects can be detected using specific frequencies.\n3. Stealth objects are coated with metamaterials to increase the scattering of electromagnetic radiation.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-06",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "physics-chemistry",
+     "concept": {
+      "id": "science-tech--materials-and-display-technology--lighting-and-display-technologies-oled-led-sodium-lamps-phos",
+      "name": "Lighting and display technologies: OLED, LED, sodium lamps, phosphors",
+      "theme": "Materials and display technology",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2021,
+       2025
+      ],
+      "core": "OLED pixels make their own light, so OLED screens can be flexible, rollable and transparent, unlike backlit LCDs. LED street lights are directional, last longer and show colours better than sodium lamps, which glow in all directions with a nearly single-colour yellow light. Some rare earth elements (europium, terbium) are phosphors used in screens.",
+      "twist": "2017 asked the advantages of OLED over LCD (all three); 2021 compared sodium and LED street lights (trap: sodium lamps last longer); 2025 used statement-reason to link rare earths in flat screens to their phosphorescence.",
+      "pyqs": [
+       {
+        "id": "2017-gs-074",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Organic Light Emitting Diodes (OLEDs) are used to create digital display in many devices. What are the advantages of OLED displays over Liquid Crystal displays?\n\n1. OLED displays can be fabricated on flexible plastic substrates.\n2. Roll-up displays embedded in clothing can be made using OLEDs.\n3. Transparent displays are possible using OLEDs.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 only",
+         "c": "1, 2 and 3",
+         "d": "None of the above statements is correct"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-072",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "With reference to street-lighting, how do sodium lamps differ from LED lamps?\n\n1. Sodium lamps produce light in 360 degrees but it is not so in the case of LED lamps.\n2. As street-lights, sodium lamps have longer life span than LED lamps.\n3. The spectrum of visible light from sodium lamps is almost monochromatic while LED lamps offer significant colour advantages in street-lighting.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "3 only",
+         "b": "2 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-081",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nSome rare earth elements are used in the manufacture of flat television screens and computer monitors.\n\n**Statement II:**  \nSome rare earth elements have phosphorescent properties.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-07",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "it-communication",
+     "concept": {
+      "id": "science-tech--digital-platforms-security-and-connected-devices--india-stack-open-apis-and-open-source-public-digital-platfor",
+      "name": "India Stack: open APIs and open-source public digital platforms",
+      "theme": "Digital platforms, security and connected devices",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2022
+      ],
+      "core": "Aadhaar provides open APIs, so its authentication (fingerprint, iris, OTP) can be built into any device or application, and public platforms such as Aarogya Setu, CoWIN, DigiLocker and DIKSHA are built on open-source digital platforms.",
+      "twist": "2018 asked what Aadhaar's open APIs imply (both statements true); 2022 asked which public apps are built on open-source platforms (all four).",
+      "pyqs": [
+       {
+        "id": "2018-gs-017",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "The identity platform ‘Aadhaar’ provides open “Application Programming Interfaces (APIs)”. What does it imply?\n\n1. It can be integrated into any electronic device.\n2. Online authentication using iris is possible.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-031",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following:\n\n1. Aarogya Setu\n2. CoWIN\n3. DigiLocker\n4. DIKSHA\n\nWhich of the above are built on top of open-source digital platforms?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2, 3 and 4 only",
+         "c": "1, 3 and 4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-08",
+     "kind": "concept",
+     "subject": "science-tech",
+     "topic": "biotechnology",
+     "concept": {
+      "id": "science-tech--vaccines-and-immunity--vaccine-platforms-viral-vector-mrna-and-inactivated",
+      "name": "Vaccine platforms: viral vector, mRNA and inactivated",
+      "theme": "Vaccines and immunity",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2022
+      ],
+      "core": "Vector vaccines are made by genetic engineering: a harmless virus or bacterium carries a gene for the pathogen's antigen into the body's cells. Covishield and Sputnik V use adenovirus vectors, Covaxin uses inactivated whole virus, and the Pfizer and Moderna vaccines use mRNA.",
+      "twist": "2021 asked in general terms whether vector vaccines use genetic engineering and whether both bacteria and viruses serve as vectors (both yes); 2022 tested the platform of named COVID-19 vaccines, with Covishield wrongly labelled mRNA.",
+      "pyqs": [
+       {
+        "id": "2021-gs-065",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "With reference to recent developments regarding ‘Recombinant Vector Vaccines’, consider the following statements:\n\n1. Genetic engineering is applied in the development of these vaccines.\n2. Bacteria and viruses are used as vectors.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-039",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "In the context of vaccines manufactured to prevent COVID-19 pandemic, consider the following statements:\n\n1. The Serum Institute of India produced COVID-19 vaccine named Covishield using mRNA platform.\n2. Sputnik V vaccine is manufactured using vector based platform.\n3. COVAXIN is an inactivated pathogen based vaccine.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-09",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "it-communication"
+    },
+    {
+     "slot": "mk29-science-tech-10",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "energy-nuclear"
+    },
+    {
+     "slot": "mk29-science-tech-11",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "defence-tech"
+    },
+    {
+     "slot": "mk29-science-tech-12",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "biotechnology"
+    },
+    {
+     "slot": "mk29-science-tech-13",
+     "kind": "new",
+     "subject": "science-tech",
+     "topicHint": "space"
+    },
+    {
+     "slot": "mk29-science-tech-14",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "biotechnology",
+     "concept": {
+      "id": "science-tech--biotechnology-and-genetic-engineering--gm-crops-in-india-bt-cotton-bollgard-and-gm-mustard",
+      "name": "GM crops in India: Bt cotton (Bollgard) and GM mustard",
+      "theme": "Biotechnology and genetic engineering",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2021
+      ],
+      "core": "Bt cotton carries Cry genes from the soil bacterium Bacillus thuringiensis that make it toxic to bollworms (Bollgard I has one gene, Bollgard II two). GM mustard DMH-11 is different: its barnase-barstar genes create male sterility and restore fertility so hybrid seed can be made; it is not a pest-resistant crop.",
+      "twist": "2018 used GM mustard and planted a Bt-style 'pest resistance' claim as the trap (along with a wrong claim about who developed it); 2021 asked directly what Bollgard I and II refer to (GM crops).",
+      "pyqs": [
+       {
+        "id": "2018-gs-063",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to the Genetically Modified mustard (GM mustard) developed in India, consider the following statements:\n\n1. GM mustard has the genes of a soil bacterium that give the plant the property of pest-resistance to a wide variety of pests.\n2. GM mustard has the genes that allow the plant cross-pollination and hybridization.\n3. GM mustard has been developed jointly by the IARI and Punjab Agricultural University.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-067",
+        "year": 2021,
+        "format": "direct",
+        "stem": "Bollgard I and Bollgard II technologies are mentioned in the context of",
+        "options": {
+         "a": "clonal propagation of crop plants",
+         "b": "developing genetically modified crop plants",
+         "c": "production of plant growth substances",
+         "d": "production of biofertilizers"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-science-tech-15",
+     "kind": "concept",
+     "spare": true,
+     "subject": "science-tech",
+     "topic": "biotechnology",
+     "concept": {
+      "id": "science-tech--biotechnology-and-genetic-engineering--mitochondrial-replacement-therapy-three-parent-babies",
+      "name": "Mitochondrial replacement therapy ('three-parent babies')",
+      "theme": "Biotechnology and genetic engineering",
+      "strength": "same-fact",
+      "askedIn": [
+       2020,
+       2021
+      ],
+      "core": "Mitochondrial DNA is passed on only through the mother's egg, so mitochondrial diseases are inherited from the mother. Mitochondrial replacement therapy swaps in a donor's healthy mitochondria while keeping the parents' nuclear DNA, either before fertilisation (spindle transfer) or after it (pronuclear transfer).",
+      "twist": "2020 asked what 'pronuclear transfer' is used for (preventing mitochondrial disease in offspring); 2021 recast the same idea as two statements: MRT can be done before or after IVF fertilisation, and the disease comes only from the mother.",
+      "pyqs": [
+       {
+        "id": "2020-gs-037",
+        "year": 2020,
+        "format": "direct",
+        "stem": "In the context of recent advances in human reproductive technology, “Pronuclear Transfer” is used for",
+        "options": {
+         "a": "fertilization of egg *in vitro* by the donor sperm",
+         "b": "genetic modification of sperm producing cells",
+         "c": "development of stem cells into functional embryos",
+         "d": "prevention of mitochondrial diseases in offspring"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2021-gs-066",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "In the context of hereditary diseases, consider the following statements:\n\n1. Passing on mitochondrial diseases from parent to child can be prevented by mitochondrial replacement therapy either before or after *in vitro* fertilization of egg.\n2. A child inherits mitochondrial diseases entirely from mother and not from father.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

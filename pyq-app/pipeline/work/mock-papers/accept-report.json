@@ -1,0 +1,211 @@
+{
+ "papers": {
+  "mock-2027": {
+   "questions": 100,
+   "subjects": {
+    "environment": 14,
+    "polity": 13,
+    "current-ir": 12,
+    "history-modern": 6,
+    "art-culture": 4,
+    "economy": 18,
+    "science-tech": 12,
+    "history-medieval": 1,
+    "geography": 13,
+    "history-ancient": 7
+   },
+   "formats": {
+    "direct": 23,
+    "statements-code": 58,
+    "statements-how-many": 6,
+    "pairs-how-many": 3,
+    "statement-reason": 4,
+    "pairs-code": 6
+   },
+   "answers": {
+    "a": 27,
+    "b": 24,
+    "c": 24,
+    "d": 25
+   },
+   "status": {
+    "checked": 36,
+    "checked-web": 64
+   },
+   "difficulty": {
+    "medium": 54,
+    "easy": 19,
+    "hard": 27
+   },
+   "kind": {
+    "concept": 79,
+    "new": 21
+   },
+   "sparesUsed": 1,
+   "codeShapes": {
+    "2 rows, 0 correct": 2,
+    "2 rows, 1 correct": 9,
+    "2 rows, 2 correct": 1,
+    "3 rows, 1 correct": 8,
+    "3 rows, 2 correct": 15,
+    "3 rows, 3 correct": 12,
+    "4 rows, 2 correct": 2,
+    "4 rows, 3 correct": 8,
+    "4 rows, 4 correct": 1
+   },
+   "howMany": {
+    "3 rows": {
+     "1": 1,
+     "2": 3,
+     "3": 2
+    },
+    "4 rows": {
+     "2": 1,
+     "3": 1
+    },
+    "5 rows": {
+     "2": 1
+    }
+   }
+  },
+  "mock-2028": {
+   "questions": 100,
+   "subjects": {
+    "geography": 11,
+    "environment": 15,
+    "current-ir": 10,
+    "history-medieval": 4,
+    "economy": 19,
+    "science-tech": 11,
+    "history-ancient": 4,
+    "history-modern": 7,
+    "polity": 16,
+    "art-culture": 3
+   },
+   "formats": {
+    "statements-code": 47,
+    "statement-reason": 8,
+    "statements-how-many": 12,
+    "direct": 25,
+    "pairs-how-many": 5,
+    "pairs-code": 3
+   },
+   "answers": {
+    "a": 25,
+    "b": 28,
+    "c": 26,
+    "d": 21
+   },
+   "status": {
+    "checked-web": 60,
+    "checked": 40
+   },
+   "difficulty": {
+    "easy": 27,
+    "hard": 23,
+    "medium": 50
+   },
+   "kind": {
+    "new": 21,
+    "concept": 79
+   },
+   "sparesUsed": 1,
+   "codeShapes": {
+    "2 rows, 0 correct": 3,
+    "2 rows, 1 correct": 6,
+    "2 rows, 2 correct": 4,
+    "3 rows, 1 correct": 9,
+    "3 rows, 2 correct": 12,
+    "3 rows, 3 correct": 7,
+    "4 rows, 2 correct": 4,
+    "4 rows, 3 correct": 2
+   },
+   "howMany": {
+    "3 rows": {
+     "0": 2,
+     "1": 4,
+     "3": 1
+    },
+    "4 rows": {
+     "2": 5,
+     "3": 4
+    },
+    "5 rows": {
+     "3": 1
+    }
+   }
+  },
+  "mock-2029": {
+   "questions": 100,
+   "subjects": {
+    "history-modern": 5,
+    "environment": 17,
+    "art-culture": 5,
+    "economy": 16,
+    "geography": 15,
+    "science-tech": 13,
+    "current-ir": 10,
+    "history-medieval": 2,
+    "polity": 12,
+    "history-ancient": 5
+   },
+   "formats": {
+    "statements-code": 36,
+    "statements-how-many": 20,
+    "direct": 20,
+    "statement-reason": 13,
+    "pairs-how-many": 9,
+    "pairs-code": 2
+   },
+   "answers": {
+    "a": 24,
+    "b": 25,
+    "c": 26,
+    "d": 25
+   },
+   "status": {
+    "checked-web": 63,
+    "checked": 37
+   },
+   "difficulty": {
+    "medium": 60,
+    "hard": 23,
+    "easy": 17
+   },
+   "kind": {
+    "concept": 79,
+    "new": 21
+   },
+   "sparesUsed": 1,
+   "codeShapes": {
+    "2 rows, 1 correct": 3,
+    "2 rows, 2 correct": 3,
+    "3 rows, 1 correct": 7,
+    "3 rows, 2 correct": 6,
+    "3 rows, 3 correct": 9,
+    "4 rows, 1 correct": 1,
+    "4 rows, 2 correct": 1,
+    "4 rows, 3 correct": 4,
+    "4 rows, 4 correct": 2
+   },
+   "howMany": {
+    "3 rows": {
+     "0": 3,
+     "1": 4,
+     "2": 6,
+     "3": 3
+    },
+    "4 rows": {
+     "1": 4,
+     "2": 2,
+     "3": 4,
+     "4": 3
+    }
+   }
+  }
+ },
+ "problems": [],
+ "rejected": {
+  "checker": 7
+ }
+}

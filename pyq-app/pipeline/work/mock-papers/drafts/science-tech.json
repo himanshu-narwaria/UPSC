@@ -1,0 +1,1667 @@
+{
+ "group": "science-tech",
+ "questions": [
+  {
+   "slot": "mk27-science-tech-01",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--biotechnology-and-genetic-engineering--gene-based-medicine-rna-interference-and-genetic-therapies",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Which of the following statements with regard to RNA interference (RNAi) is/are correct?\n\n1. It silences a gene by acting on the messenger RNA made from that gene, without changing the DNA sequence of the gene.\n\n2. It takes place naturally in eukaryotic organisms as a method of cellular defence.\n\n3. It has been used to protect tobacco plants against a nematode that infects their roots.\n\nSelect the answer using the code given below:",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "RNA interference is a natural way of switching a gene off after it has been copied into RNA.\n\n**1 is correct.** A double-stranded RNA that matches the gene makes the cell destroy or block that gene's messenger RNA, so the protein is not made. The DNA itself is left untouched.\n\n**2 is correct.** RNAi takes place in eukaryotic organisms as a method of cellular defence, for example against viruses with RNA genomes and against transposons.\n\n**3 is correct.** In the NCERT example, tobacco plants were given genes of the root-knot nematode *Meloidogyne incognita* that produce double-stranded RNA. This silences the nematode's own mRNA, so the parasite cannot survive in the plant.\n\n**Also learn:** Andrew Fire and Craig Mello won the 2006 Nobel Prize in Physiology or Medicine for discovering RNAi. The 2024 prize went to Victor Ambros and Gary Ruvkun for microRNA, the small RNAs with which cells regulate their own genes.",
+   "whyLikely": "Asked in 2019 (uses of RNAi) and 2026 (genetic medicine in general); how RNAi actually works and NCERT's own crop example have not been asked.",
+   "newFact": "RNAi silences the gene's mRNA and leaves the DNA unchanged, is a natural cellular defence in eukaryotes, and was used to make nematode-resistant tobacco.",
+   "facts": [
+    {
+     "claim": "RNAi silences a specific mRNA through a complementary double-stranded RNA that prevents its translation; the DNA is not altered.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology and its Applications' (pest-resistant plants: RNA interference)"
+    },
+    {
+     "claim": "RNAi takes place in all eukaryotic organisms as a method of cellular defence.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology and its Applications' (pest-resistant plants: RNA interference)"
+    },
+    {
+     "claim": "Nematode-specific genes introduced into tobacco through Agrobacterium vectors produced dsRNA that silenced the mRNA of Meloidogyne incognita, so the parasite could not survive in the transgenic plant.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology and its Applications' (pest-resistant plants: RNA interference)"
+    },
+    {
+     "claim": "Nobel Prize in Physiology or Medicine 2006: Fire and Mello, for RNA interference; 2024: Ambros and Ruvkun, for microRNA.",
+     "basis": "https://www.nobelprize.org/prizes/medicine/2006/summary/ ; https://www.nobelprize.org/prizes/medicine/2024/summary/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27-science-tech-02",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--hydrogen-as-a-fuel--green-hydrogen-how-it-is-made-and-which-industries-it-decarb",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Which of the following statements with regard to the production and transport of green hydrogen is/are correct?\n\n1. When water is split in an electrolyser, hydrogen is released at the cathode and oxygen at the anode.\n\n2. The electrical energy that an electrolyser consumes is less than the energy contained in the hydrogen it produces.\n\n3. Ammonia is considered a convenient carrier for shipping hydrogen, because ammonia can be liquefied far more easily than hydrogen.\n\nSelect the answer using the code given below:",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Green hydrogen is made by passing renewable electricity through water.\n\n**1 is correct.** In electrolysis, hydrogen is released at the cathode (the negative electrode) and oxygen at the anode.\n\n**2 is not correct.** Energy cannot be created. An electrolyser always takes in more electrical energy than the hydrogen it gives out contains, because part of it is lost as heat.\n\n**3 is correct.** Hydrogen becomes liquid only near minus 253 degrees C, while ammonia (NH3) liquefies at about minus 33 degrees C. So hydrogen is combined with nitrogen and shipped as 'green ammonia'.\n\n**Also learn:** About 9 kg of water is used up for each kg of hydrogen. The National Green Hydrogen Mission (approved in January 2023, initial outlay Rs 19,744 crore) expects a capacity of at least 5 million tonnes a year by 2030, with about 125 GW of added renewable capacity. Its SIGHT programme supports the making of electrolysers and the production of green hydrogen.",
+   "whyLikely": "Asked in 2023 (uses and industries) and 2026 (definition and the Mission's emission target); the science of electrolysis and how hydrogen is moved as ammonia have not been asked.",
+   "newFact": "Hydrogen comes off at the cathode, an electrolyser uses more energy than the hydrogen holds, and ammonia is the favoured carrier because it liquefies far more easily.",
+   "facts": [
+    {
+     "claim": "In the electrolysis of water, hydrogen collects at the cathode and oxygen at the anode, in the ratio 2:1 by volume.",
+     "basis": "NCERT Class 10 Science, chapter 'Chemical Reactions and Equations' (electrolysis of water activity)"
+    },
+    {
+     "claim": "An electrolyser cannot give out more energy as hydrogen than it takes in as electricity (conservation of energy; efficiency below 100 per cent).",
+     "basis": "NCERT Class 11 Physics, chapter 'Work, Energy and Power' (conservation of energy)"
+    },
+    {
+     "claim": "Hydrogen boils at about 20 K (minus 253 degrees C) and ammonia at about 240 K (minus 33 degrees C).",
+     "basis": "NCERT Class 11 Chemistry, unit 'Hydrogen' (physical properties of dihydrogen); NCERT Class 12 Chemistry, 'The p-Block Elements' (properties of ammonia)"
+    },
+    {
+     "claim": "9 kg of water gives 1 kg of hydrogen (2 H2O gives 2 H2 + O2; molar masses 18 and 2).",
+     "basis": "Stoichiometry, NCERT Class 11 Chemistry, 'Some Basic Concepts of Chemistry'"
+    },
+    {
+     "claim": "National Green Hydrogen Mission approved on 4 January 2023; initial outlay Rs 19,744 crore, of which Rs 17,490 crore for SIGHT; at least 5 MMT a year by 2030 with about 125 GW of renewable capacity; the Mission covers green hydrogen and its derivatives.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1888547"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-03",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--indian-space-missions-and-launch-vehicles--launch-vehicles-pslv-gslv-and-private-rockets",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to India's satellite launch vehicles, consider the following statements:\n\n1. In the PSLV, the first and third stages use solid propellant while the second and fourth stages use liquid propellant.\n\n2. The SSLV has three solid-propellant stages and is meant to place satellites of up to about 500 kg in low Earth orbit.\n\n3. In the GSLV, the core of the first stage burns liquid propellant and the four strap-on motors around it burn solid propellant.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 2 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "What matters here is which stages burn solid and which burn liquid propellant.\n\n**1 is correct.** The PSLV has four stages that alternate: solid first and third stages, liquid second (the Vikas engine) and fourth stages.\n\n**2 is correct.** The SSLV has three solid stages, with a small liquid Velocity Trimming Module on top, and can place about 500 kg in a 500 km orbit.\n\n**3 is not correct.** It is the other way round. The GSLV's first stage has a solid core, and its four strap-ons are liquid-fuelled, each with a Vikas engine.\n\n**Also learn:** The GSLV's third stage is cryogenic (liquid hydrogen and liquid oxygen). The LVM3 has two solid S200 strap-ons, a liquid L110 core and the cryogenic C25 upper stage. ISRO gives the payloads as 1,750 kg to a sun-synchronous polar orbit for the PSLV, 2,250 kg to geosynchronous transfer orbit for the GSLV and 4,000 kg for the LVM3.",
+   "whyLikely": "Asked in 2018 (PSLV and GSLV roles) and 2026 (private rockets). The 2018 paper pinned the PSLV's solid-liquid stage pattern on another rocket as a wrong statement; the pattern itself, and the SSLV, have not been asked.",
+   "newFact": "PSLV stages alternate solid, liquid, solid, liquid; SSLV is three solid stages for about 500 kg; GSLV has a solid core with four liquid strap-ons.",
+   "facts": [
+    {
+     "claim": "PSLV is a four-stage vehicle: PS1 solid (HTPB), PS2 liquid (Vikas engine), PS3 solid, PS4 two liquid engines; payload 1,750 kg to sun-synchronous polar orbit.",
+     "basis": "https://www.isro.gov.in/PSLV_CON.html"
+    },
+    {
+     "claim": "SSLV has three solid propulsion stages and a liquid Velocity Trimming Module as terminal stage; about 500 kg to a 500 km planar orbit; launch on demand.",
+     "basis": "https://www.isro.gov.in/sslv_CON.html"
+    },
+    {
+     "claim": "GSLV's first stage is a solid rocket motor (S139) augmented by four liquid strap-ons, each powered by a Vikas engine; cryogenic third stage; 2,250 kg to GTO.",
+     "basis": "https://www.isro.gov.in/GSLV_CON.html"
+    },
+    {
+     "claim": "LVM3 has two S200 solid strap-ons, an L110 liquid core stage and a C25 cryogenic upper stage; 4,000 kg to GTO.",
+     "basis": "https://www.isro.gov.in/GSLVmk3_CON.html"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-04",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--energy-technologies-nuclear-storage-and-biofuels--energy-storage-and-distributed-energy-batteries-pumped-hydro",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to technologies for storing electricity, consider the following statements:\n\n1. In a redox flow battery, the energy is stored in liquid electrolytes held in tanks outside the cells.\n\n2. A solid-state battery uses a solid electrolyte in place of the liquid electrolyte of an ordinary lithium-ion cell.\n\n3. Sodium-ion batteries are of interest because sodium is far more abundant than lithium.\n\n4. A pumped-storage hydropower plant generates more electricity than it consumes in pumping water.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2, 3 and 4 only",
+    "c": "1, 2 and 3 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "c",
+   "explanation": "Each storage technology is defined by where and how it holds the energy.\n\n**1 is correct.** A flow battery (for example the vanadium redox type) keeps its energy in two liquid electrolytes in external tanks, so bigger tanks give more hours of storage.\n\n**2 is correct.** Solid-state batteries replace the flammable liquid electrolyte with a solid one, which promises better safety.\n\n**3 is correct.** Sodium is one of the most abundant elements in the Earth's crust and in sea salt, so sodium-ion cells are pursued as a cheaper option, though they generally hold less energy per kg.\n\n**4 is not correct.** Pumped storage is a net consumer of electricity: only about 70 to 80 per cent of the energy used for pumping comes back.\n\n**Also learn:** Supercapacitors store charge electrostatically and release it very fast, but hold little energy. Storage is needed because solar and wind output varies.",
+   "whyLikely": "Asked in 2024 (distributed energy resources, pumped storage) and 2025 (what battery cathodes are made of); the newer storage chemistries, and the fact that pumped storage uses more power than it returns, have not been asked.",
+   "newFact": "Flow batteries store energy in external electrolyte tanks, solid-state batteries use a solid electrolyte, sodium-ion relies on abundant sodium, and pumped storage is a net consumer of electricity.",
+   "facts": [
+    {
+     "claim": "A redox flow battery stores energy in liquid electrolytes held in external tanks and pumped through the cell stack.",
+     "basis": "Standard text: IEA, Technology Roadmap: Energy Storage (section on redox flow batteries)"
+    },
+    {
+     "claim": "A solid-state battery uses a solid electrolyte instead of the liquid electrolyte of a conventional lithium-ion cell.",
+     "basis": "Standard text: IEA, Global EV Outlook (battery technology chapters)"
+    },
+    {
+     "claim": "Sodium is far more abundant in the Earth's crust than lithium (about 2.3 per cent by mass against roughly 0.002 per cent).",
+     "basis": "NCERT Class 11 Chemistry, 'The s-Block Elements' (occurrence of alkali metals)"
+    },
+    {
+     "claim": "A pumped-storage plant needs power to pump water back to the upper reservoir and returns less than it uses, so it is a net consumer of electricity.",
+     "basis": "https://www.energy.gov/eere/water/pumped-storage-hydropower ; conservation of energy"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27-science-tech-05",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--indian-space-missions-and-launch-vehicles--indian-space-missions-what-each-did-or-achieved",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Which of the following statements with regard to India's space science missions is/are correct?\n\n1. Aditya-L1 observes the Sun from a halo orbit around the Lagrange point L1 of the Sun-Earth system.\n\n2. At that location, Aditya-L1 is nearer to the Sun than to the Earth.\n\n3. XPoSat measures the polarisation of X-rays coming from sources such as black holes and neutron stars.\n\nSelect the answer using the code given below:",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1 and 3 only"
+   },
+   "answer": "d",
+   "explanation": "Both missions are space observatories. The key is where each one sits and what it measures.\n\n**1 is correct.** Aditya-L1, India's first space-based solar observatory, was placed in a halo orbit around the Sun-Earth Lagrange point L1 in January 2024. From there the Sun is always in view, with no eclipses.\n\n**2 is not correct.** L1 is only about 1.5 million km from the Earth, roughly one per cent of the 150 million km to the Sun. The spacecraft stays far nearer to the Earth.\n\n**3 is correct.** XPoSat is India's first dedicated polarimetry mission. Its POLIX and XSPECT payloads study X-rays from black holes, neutron stars and similar sources.\n\n**Also learn:** Both were launched by the PSLV (C57 and C58). Aditya-L1 carries seven payloads: four look at the Sun and three sample particles and fields at L1. The James Webb Space Telescope sits near the L2 point, on the side of the Earth away from the Sun.",
+   "whyLikely": "Asked in 2016 (AstroSat, Mangalyaan) and 2025 (Axiom-4, SpaDeX, Gaganyaan), each time on what a mission really does; Aditya-L1 and XPoSat have not been asked.",
+   "newFact": "Aditya-L1 is in a halo orbit around L1, only about 1.5 million km from the Earth, and XPoSat studies the polarisation of cosmic X-rays.",
+   "facts": [
+    {
+     "claim": "Aditya-L1 is in a halo orbit around the Sun-Earth L1 point, about 1.5 million km from the Earth (inserted on 6 January 2024); it is the first space-based Indian mission to study the Sun; seven payloads, four viewing the Sun and three in situ; launched by PSLV-C57.",
+     "basis": "https://www.isro.gov.in/Aditya_L1.html"
+    },
+    {
+     "claim": "The mean Earth-Sun distance is about 150 million km, so L1 at 1.5 million km is about one per cent of the way.",
+     "basis": "NCERT Class 11 Geography, Fundamentals of Physical Geography, chapter 'Solar Radiation, Heat Balance and Temperature' (Earth-Sun distance)"
+    },
+    {
+     "claim": "XPoSat is India's first dedicated polarimetry mission to study bright astronomical X-ray sources; payloads POLIX and XSPECT; launched by PSLV-C58.",
+     "basis": "https://www.isro.gov.in/XPoSat.html"
+    },
+    {
+     "claim": "The James Webb Space Telescope orbits the Sun near the second Sun-Earth Lagrange point (L2), about 1.5 million km from the Earth.",
+     "basis": "https://science.nasa.gov/mission/webb/orbit/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-06",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--microbes-viruses-and-infectious-disease--how-viruses-live-only-inside-cells-dna-or-rna-genomes-host-r",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statement-reason",
+   "difficulty": "medium",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nViruses with RNA genomes generally mutate and evolve faster than viruses with DNA genomes.\n\n**Statement II:**  \nThe enzymes that copy RNA genomes generally lack the proofreading ability found in the enzymes that copy DNA.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "a",
+   "explanation": "How fast a virus changes depends on how faithfully its genome is copied.\n\n**Statement I is correct.** NCERT notes that RNA mutates at a faster rate, so viruses with RNA genomes (the influenza virus and HIV, for example) mutate and evolve faster than DNA viruses.\n\n**Statement II is correct and is the reason.** The enzymes that copy RNA genomes generally have no proofreading step to remove a wrongly inserted base, while DNA-copying enzymes usually do. Copying errors therefore pile up as mutations. RNA is also chemically less stable than DNA.\n\n**Also learn:** This is why influenza vaccines are revised regularly. Retroviruses such as HIV copy their RNA into DNA with the enzyme reverse transcriptase. Viroids are infectious RNA with no protein coat (they cause potato spindle tuber disease), and prions are infectious, wrongly folded proteins with no nucleic acid at all.",
+   "whyLikely": "Asked in 2021 (culture media, DNA and RNA genomes, ACE2) and 2025 (what viruses can do to host cells); why RNA viruses change so fast, the reason behind new variants, has not been asked.",
+   "newFact": "RNA viruses mutate faster than DNA viruses because RNA-copying enzymes generally do not proofread.",
+   "facts": [
+    {
+     "claim": "RNA, being unstable, mutates at a faster rate; viruses having RNA genomes and shorter life spans mutate and evolve faster.",
+     "basis": "NCERT Class 12 Biology, chapter 'Molecular Basis of Inheritance' (section 'RNA World' / properties of genetic material)"
+    },
+    {
+     "claim": "RNA-dependent RNA polymerases and reverse transcriptases generally lack the 3' to 5' exonuclease proofreading activity of DNA polymerases, giving RNA viruses high mutation rates.",
+     "basis": "Standard text: Flint et al., Principles of Virology (genome replication); NCERT Class 12 Biology, 'Molecular Basis of Inheritance' (DNA polymerase fidelity)"
+    },
+    {
+     "claim": "Viroids are free RNA without a protein coat and cause potato spindle tuber disease; prions are abnormally folded proteins.",
+     "basis": "NCERT Class 11 Biology, chapter 'Biological Classification' (viruses, viroids, prions and lichens)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27-science-tech-07",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--microbes-viruses-and-infectious-disease--viruses-infect-every-kind-of-life-even-bacteria",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "difficulty": "hard",
+   "stem": "Consider the following plant diseases:\n\n1. Citrus canker\n\n2. Leaf curl of cotton\n\n3. Rust of wheat\n\n4. Yellow vein mosaic of okra (bhindi)\n\n5. Late blight of potato\n\nHow many of the above are caused by viruses?",
+   "options": {
+    "a": "Only two",
+    "b": "Only three",
+    "c": "Only four",
+    "d": "All five"
+   },
+   "answer": "a",
+   "explanation": "Viruses infect plants too, and are usually carried from plant to plant by sap-sucking insects.\n\n**Two of the five are viral.** Leaf curl of cotton is caused by a virus spread by the whitefly, and yellow vein mosaic of okra (bhindi) is also a whitefly-borne viral disease.\n\n**The other three are not.** Citrus canker is caused by a bacterium (*Xanthomonas*). Rust of wheat is caused by a fungus (*Puccinia*). Late blight of potato, the disease behind the Irish famine of the 1840s, is caused by the fungus-like water mould *Phytophthora infestans*.\n\n**Also learn:** The tobacco mosaic virus, an RNA virus, was the first virus to be identified, and in 1935 the first to be crystallised, by W. M. Stanley. Viral diseases of crops cannot be cured by spraying, so they are managed by controlling the insect vector and by growing resistant varieties. Viroids, which are bare RNA, also infect plants.",
+   "whyLikely": "Asked in 2016 and 2025, both times on whether viruses infect bacteria, fungi and plants; which common crop diseases are in fact viral has not been asked.",
+   "newFact": "Leaf curl of cotton and yellow vein mosaic of okra are viral (whitefly-borne); citrus canker is bacterial, wheat rust fungal, potato late blight a water mould.",
+   "facts": [
+    {
+     "claim": "Citrus canker is caused by bacteria, rust of wheat by fungi, and yellow vein mosaic of bhindi (okra) by a virus carried by an insect.",
+     "basis": "NCERT Class 8 Science, chapter 'Microorganisms: Friend and Foe' (table of common plant diseases)"
+    },
+    {
+     "claim": "Cotton leaf curl disease is caused by a whitefly-transmitted virus (Cotton leaf curl virus, a begomovirus).",
+     "basis": "ICAR-Central Institute for Cotton Research; standard plant pathology text (R. S. Singh, Plant Diseases)"
+    },
+    {
+     "claim": "Late blight of potato is caused by Phytophthora infestans, a fungus-like oomycete, and caused the Irish potato famine.",
+     "basis": "Standard plant pathology text (R. S. Singh, Plant Diseases); ICAR-Central Potato Research Institute"
+    },
+    {
+     "claim": "Ivanowsky (1892) found the agent of tobacco mosaic disease; W. M. Stanley (1935) showed that viruses could be crystallised.",
+     "basis": "NCERT Class 11 Biology, chapter 'Biological Classification'"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27-science-tech-08",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--biotechnology-and-genetic-engineering--identifying-species-from-dna-barcoding-edna-and-microsatelli",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to methods that identify species from their DNA, consider the following statements:\n\n1. A survey based on environmental DNA (eDNA) requires every animal to be caught so that a tissue sample can be taken from it.\n\n2. In DNA barcoding of animals, the marker generally used is a short stretch of a gene located in the mitochondria.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "Both methods read short stretches of DNA, but they get the DNA in different ways.\n\n**1 is not correct.** Environmental DNA is the DNA that organisms shed into water, soil or air through skin cells, mucus, scales and waste. A sample of pond water or soil is enough to show which species are present, so no animal needs to be seen or caught. That is why eDNA is used for rare, shy or invasive species.\n\n**2 is correct.** The standard animal barcode is a short region of the mitochondrial gene cytochrome c oxidase I (COI), which differs between species but very little within a species.\n\n**Also learn:** For plants the barcodes are chloroplast genes (rbcL and matK), because COI varies too little among plants. DNA barcoding identifies a species, while DNA fingerprinting, which uses repeated sequences (VNTRs), identifies an individual and is used in forensic and paternity cases.",
+   "whyLikely": "Asked in 2022 (what DNA barcoding can do) and twice in 2023 (aerial metagenomics, microsatellite DNA); which gene serves as the barcode, and how eDNA is collected from water and soil, have not been asked.",
+   "newFact": "The animal DNA barcode is a region of the mitochondrial COI gene, and eDNA surveys work from water or soil samples without catching the animal.",
+   "facts": [
+    {
+     "claim": "The standard DNA barcode for animals is a region of about 650 base pairs of the mitochondrial cytochrome c oxidase subunit I (COI) gene.",
+     "basis": "Hebert et al. (2003), Proceedings of the Royal Society B, 'Biological identifications through DNA barcodes', https://pmc.ncbi.nlm.nih.gov/articles/PMC1691236/"
+    },
+    {
+     "claim": "The agreed core barcode for land plants is the pair of chloroplast genes rbcL and matK.",
+     "basis": "CBOL Plant Working Group (2009), PNAS, 'A DNA barcode for land plants'"
+    },
+    {
+     "claim": "Environmental DNA is genetic material shed by organisms into water, soil or air, and is collected by sampling the environment, not the organism.",
+     "basis": "NOAA Ocean Exploration, https://oceanexplorer.noaa.gov/technology/edna/edna.html"
+    },
+    {
+     "claim": "DNA fingerprinting uses variable number of tandem repeats (VNTRs) to identify individuals.",
+     "basis": "NCERT Class 12 Biology, chapter 'Molecular Basis of Inheritance' (DNA fingerprinting)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk27-science-tech-09",
+   "mock": "mock-2027",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "sci-001",
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The 'IceCube' observatory at the South Pole, which was associated with the Nobel Prize in Physics for 2026, is designed to detect",
+   "options": {
+    "a": "gravitational waves produced when two black holes merge",
+    "b": "high-energy neutrinos that arrive from distant parts of the universe",
+    "c": "the faint microwave radiation left over from the Big Bang",
+    "d": "particles of dark matter that pass through the Earth"
+   },
+   "answer": "b",
+   "explanation": "IceCube is a neutrino telescope: a cubic kilometre of clear Antarctic ice fitted with light sensors.\n\n**(b) is correct.** Neutrinos have no electric charge and almost no mass, so they pass through the Earth and through our bodies unnoticed. Very rarely one hits an atomic nucleus in the ice and gives a flash of light, which the sensors record. Francis Halzen won the 2026 prize for his part in IceCube and in finding high-energy neutrinos from far outside the solar system.\n\n**(a)** is the work of laser interferometers such as LIGO. **(c)** is tempting because microwave telescopes also work at the South Pole, but IceCube is not one of them.\n\n**Also learn:** IceCube was completed in 2011. Neutrinos come in three types and change from one type to another, which shows that they have mass (Nobel Prize in Physics, 2015). The India-based Neutrino Observatory is proposed inside a hill in Theni district, Tamil Nadu.",
+   "whyLikely": "Hook sci-001: the 2026 Nobel Prize in Physics went to neutrino astronomy. UPSC asked the 2025 Nobel laureates in its 2026 paper, and in 2017 it printed 'to detect neutrinos' as a wrong option (eLISA) without ever asking how neutrinos are detected.",
+   "newFact": "IceCube is a neutrino observatory in the ice of the South Pole; a neutrino is detected by the flash of light given out when it hits an atomic nucleus.",
+   "facts": [
+    {
+     "claim": "The Nobel Prize in Physics 2026 went to Francis Halzen 'for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin'. IceCube is a cubic kilometre of South Pole ice equipped with light sensors, finished in 2011; a neutrino colliding with an atomic nucleus produces a flash of light that the sensors track; neutrinos pass through the Earth and reach us without changing direction or losing energy.",
+     "basis": "https://www.nobelprize.org/prizes/physics/2026/press-release/"
+    },
+    {
+     "claim": "The Nobel Prize in Physics 2015 was awarded for the discovery of neutrino oscillations, which shows that neutrinos have mass.",
+     "basis": "https://www.nobelprize.org/prizes/physics/2015/summary/"
+    },
+    {
+     "claim": "Gravitational waves are detected by laser interferometers such as LIGO; the cosmic microwave background is observed by microwave telescopes, some of them at the South Pole.",
+     "basis": "Standard reference: NobelPrize.org, Nobel Prize in Physics 2017 (LIGO); US National Science Foundation, Amundsen-Scott South Pole Station (South Pole Telescope)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-10",
+   "mock": "mock-2027",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "sci-014",
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Which of the following statements with regard to the Prototype Fast Breeder Reactor at Kalpakkam, which attained criticality in 2026, is/are correct?\n\n1. It uses liquid sodium as its coolant.\n\n2. Its fuel is a mixed oxide of uranium and plutonium.\n\n3. It marks the second stage of India's three-stage nuclear power programme.\n\nSelect the answer using the code given below:",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2",
+    "c": "2 and 3",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "A fast breeder reactor makes more fissile fuel than it burns, and so stretches India's small stock of uranium.\n\n**1 is correct.** The reactor is cooled by liquid sodium. It works with fast neutrons, so it has no moderator, and water, which slows neutrons down, is kept out of the core.\n\n**2 is correct.** The fuel is uranium-plutonium mixed oxide (MOX). Around the core lies a blanket of uranium-238, which fast neutrons turn into fissile plutonium-239.\n\n**3 is correct.** Stage one is the pressurised heavy water reactors burning natural uranium. Plutonium recovered from their spent fuel feeds stage two, the fast breeders. Stage three is to burn uranium-233 bred from thorium.\n\n**Also learn:** The 500 MWe reactor was designed by the Indira Gandhi Centre for Atomic Research and built by BHAVINI, a public sector company under the Department of Atomic Energy. Thorium-232 is fertile, not fissile. Homi Bhabha proposed the three-stage plan in 1954.",
+   "whyLikely": "Hook sci-014: the reactor went critical on 6 April 2026 after two decades of construction. Fast breeders and the three-stage programme have not been asked once in 2016-2026; UPSC came near them only through thorium in monazite (2022).",
+   "newFact": "The Kalpakkam fast breeder is sodium-cooled, burns uranium-plutonium mixed oxide, and begins stage two of the three-stage programme.",
+   "facts": [
+    {
+     "claim": "The 500 MWe Prototype Fast Breeder Reactor attained first criticality on 6 April 2026; it was designed by IGCAR and built by BHAVINI, a PSU under the Department of Atomic Energy; it uses uranium-plutonium mixed oxide fuel; its core is surrounded by a blanket of uranium-238, which fast neutrons convert into plutonium-239; it uses liquid sodium coolant technology.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249537"
+    },
+    {
+     "claim": "The reactor marks the start of the second stage of India's three-stage nuclear power programme.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255978"
+    },
+    {
+     "claim": "In the first stage PHWRs use natural uranium and the spent fuel is reprocessed to recover plutonium; in the second stage fast breeder reactors use this plutonium; in the third stage thorium-based reactors use uranium-233. Thorium-232 is fertile, not fissile. Homi Bhabha proposed the programme in 1954.",
+     "basis": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9724_20260828_10354401.pdf"
+    },
+    {
+     "claim": "A fast reactor sustains the chain reaction with fast neutrons and so has no moderator.",
+     "basis": "Standard text: Lamarsh and Baratta, Introduction to Nuclear Engineering (fast reactors)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-11",
+   "mock": "mock-2027",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "sci-007",
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the NISAR satellite, launched in 2025, consider the following statements:\n\n1. It carries two synthetic aperture radars, one working in the L band and the other in the S band.\n\n2. It was placed in a geosynchronous orbit so that it stays over the Indian subcontinent.\n\n3. It can take images only in daylight and when the sky is free of cloud.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "NISAR is a radar satellite built jointly by NASA and ISRO to watch how the Earth's land and ice change.\n\n**1 is correct.** It is the first Earth-observation satellite to carry radars of two frequencies on one platform: an L-band radar from NASA and an S-band radar from ISRO.\n\n**2 is not correct.** It flies in a Sun-synchronous polar orbit about 747 km high, from which it images the world's land and ice every 12 days. A satellite in geosynchronous orbit sees only one part of the globe.\n\n**3 is not correct.** A radar sends out its own microwaves and reads the echo, so it works by day and by night and sees through cloud.\n\n**Also learn:** NISAR went up on GSLV-F16, the first GSLV flight to a Sun-synchronous polar orbit. Its data are free and open, and are used to measure how the ground moves in earthquakes, landslides and subsidence, and to track glaciers, forest biomass and crops.",
+   "whyLikely": "Hook sci-007: NISAR was launched on 30 July 2025 and entered its science phase in November 2025. The bank has no question on it. UPSC's habit with a new satellite is to ask what it carries and where it orbits (Astrosat in 2016, IRNSS in 2018).",
+   "newFact": "NISAR carries an L-band and an S-band radar, flies in a Sun-synchronous polar orbit, and images by day and night through cloud.",
+   "facts": [
+    {
+     "claim": "NISAR is an L and S-band microwave imaging mission jointly developed by ISRO and NASA; L-band SAR from NASA and S-band SAR from ISRO; orbit Sun-synchronous, polar, 747 km; it images global land and ice-covered surfaces every 12 days; free and open data policy; it studies land deformation from seismicity, volcanism, landslides and subsidence, woody biomass, crops, ice sheets and glaciers.",
+     "basis": "https://www.isro.gov.in/Mission_GSLVF16_NISAR_Home.html"
+    },
+    {
+     "claim": "NISAR is the world's first Earth observation satellite to carry dual-frequency synthetic aperture radars on a single platform; it delivers all-weather, day-and-night imagery; GSLV-F16 was the first GSLV flight to place a satellite in a Sun-synchronous polar orbit.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150367"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-12",
+   "mock": "mock-2027",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "sci-019",
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "India's first indigenous gene therapy based on CRISPR, launched in 2025, is meant for sickle cell disease. Which one of the following statements about this disease is correct?",
+   "options": {
+    "a": "It is caused by a parasite that is carried by the female Anopheles mosquito.",
+    "b": "It is caused by a lack of iron and folic acid in the diet of young children.",
+    "c": "It appears in a child who inherits the faulty gene from both the parents.",
+    "d": "It is caused by a gene on the X chromosome and so affects only the males."
+   },
+   "answer": "c",
+   "explanation": "Sickle cell disease is an inherited disorder of haemoglobin, not an infection and not a deficiency.\n\n**(c) is correct.** It is an autosomal recessive condition. A change in the gene for the beta-globin chain of haemoglobin makes red blood cells turn stiff and sickle-shaped when oxygen is low. A child is affected only when both parents pass on the faulty gene; a child with one copy is a carrier and is usually healthy.\n\n**(a)** describes malaria. **(b)** describes nutritional anaemia; iron and folic acid cannot cure sickle cell disease. **(d)** is wrong because the gene is not on a sex chromosome, so boys and girls are affected alike.\n\n**Also learn:** The therapy, BIRSA 101, was developed at the CSIR-Institute of Genomics and Integrative Biology and is named after Birsa Munda; the burden of the disease is highest among tribal communities of central and eastern India. The national goal is a sickle cell-free India by 2047.",
+   "whyLikely": "Hook sci-019: BIRSA 101, the indigenous CRISPR therapy, was launched in November 2025. UPSC asked genetic medicine in 2026 and Cas9 in 2019, but has never asked sickle cell disease itself, which NCERT Class 12 Biology treats as its model of a recessive genetic disorder.",
+   "newFact": "Sickle cell disease is autosomal recessive: a change in the beta-globin gene, inherited from both parents.",
+   "facts": [
+    {
+     "claim": "Sickle-cell anaemia is an autosome-linked recessive trait transmitted when both parents are carriers; it is caused by the substitution of glutamic acid by valine at the sixth position of the beta-globin chain of haemoglobin; the mutant haemoglobin polymerises under low oxygen tension and changes the shape of the red blood cell to a sickle.",
+     "basis": "NCERT Class 12 Biology, chapter 'Principles of Inheritance and Variation' (Mendelian disorders: sickle-cell anaemia)"
+    },
+    {
+     "claim": "Variants in the HBB gene, which provides instructions for making beta-globin, cause sickle cell disease; the condition is inherited in an autosomal recessive pattern, so both copies of the gene must carry a variant.",
+     "basis": "https://medlineplus.gov/genetics/condition/sickle-cell-disease/"
+    },
+    {
+     "claim": "India's first indigenous CRISPR-based gene therapy for sickle cell disease, BIRSA 101, was launched on 19 November 2025; it was developed at CSIR-IGIB and named after Birsa Munda; the disease burden is highest among tribal communities of central and eastern India; the stated vision is a sickle cell-free India by 2047.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191740"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-13",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": true,
+   "concept": "science-tech--satellite-navigation--uses-of-gps-and-its-augmentation-gagan",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the Global Positioning System (GPS), consider the following statements:\n\n1. A GPS receiver has to send a signal to the satellites before its position can be worked out.\n\n2. Signals from at least four satellites are used to fix a position in three dimensions.\n\n3. GPS satellites are placed in geostationary orbit, so that each stays over the same point of the Earth.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "2 and 3 only"
+   },
+   "answer": "b",
+   "explanation": "GPS is a one-way system: the satellites broadcast and the receiver only listens.\n\n**1 is not correct.** Each satellite continuously sends out its position and the exact time. The receiver works out its own position from how long the signals took to arrive, and transmits nothing.\n\n**2 is correct.** Distances from three satellites would fix a point, and a fourth is needed to correct the error of the receiver's own clock, so four or more are used.\n\n**3 is not correct.** GPS satellites fly in medium Earth orbit at about 20,200 km and circle the Earth twice a day. A geostationary orbit lies much higher, near 36,000 km.\n\n**Also learn:** GPS is run by the United States Space Force, which flies about 31 working satellites. Each satellite carries atomic clocks, which is why GPS also gives precise time. The other global systems are GLONASS (Russia), Galileo (European Union) and BeiDou (China).",
+   "whyLikely": "Asked in 2018 (where GPS is used) and 2025 (GAGAN); how GPS itself works, its orbit and the four-satellite rule, has not been asked.",
+   "newFact": "GPS receivers only listen, need four or more satellites, and the satellites are in medium Earth orbit at about 20,200 km, not geostationary orbit.",
+   "facts": [
+    {
+     "claim": "GPS satellites fly in medium Earth orbit at about 20,200 km and circle the Earth twice a day; the US Space Force flies 31 operational satellites.",
+     "basis": "https://www.gps.gov/space-segment"
+    },
+    {
+     "claim": "A GPS receiver listens for satellite signals and works out its position once it has its distance from four or more satellites.",
+     "basis": "https://spaceplace.nasa.gov/gps/en/"
+    },
+    {
+     "claim": "A geostationary orbit lies about 36,000 km above the equator.",
+     "basis": "NCERT Class 11 Physics, chapter 'Gravitation' (geostationary satellites)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk27-science-tech-14",
+   "mock": "mock-2027",
+   "kind": "concept",
+   "spare": true,
+   "concept": "science-tech--vaccines-and-immunity--adaptive-immunity-b-cells-t-cells-and-monoclonal-antibodies",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "stem": "With reference to the human immune system, consider the following statements:\n\n1. The rejection of a transplanted organ is brought about mainly by the cell-mediated immune response.\n\n2. The response of the body to a second encounter with the same pathogen is quicker and stronger than its response to the first.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "Acquired immunity has two arms, antibodies made by B-lymphocytes and the cell-mediated response of T-lymphocytes, and it has memory.\n\n**1 is correct.** The body tells 'self' from 'non-self', and it is the cell-mediated response of the T-lymphocytes that attacks a grafted organ. That is why tissue matching is done before a transplant and the patient takes immunosuppressant drugs afterwards.\n\n**2 is correct.** The first encounter gives a slow, weak primary response but leaves memory cells behind. A later encounter with the same pathogen brings a much faster and stronger secondary (anamnestic) response. Vaccination works on this principle.\n\n**Also learn:** T-lymphocytes mature in the thymus and B-lymphocytes in the bone marrow, the two primary lymphoid organs. HIV weakens immunity by destroying helper T-lymphocytes. The antibodies in a mother's colostrum (IgA) give the newborn passive immunity, and IgE antibodies are the ones involved in allergies.",
+   "whyLikely": "Asked in 2022 (role of B and T cells) and 2025 (monoclonal antibodies); graft rejection and immune memory, the next NCERT facts on the same cells, have not been asked.",
+   "newFact": "Graft rejection is a cell-mediated (T-cell) response, and the secondary immune response is faster and stronger because of memory cells.",
+   "facts": [
+    {
+     "claim": "The cell-mediated immune response, mediated by T-lymphocytes, is responsible for graft rejection.",
+     "basis": "NCERT Class 12 Biology, chapter 'Human Health and Disease' (acquired immunity)"
+    },
+    {
+     "claim": "A subsequent encounter with the same pathogen elicits a highly intensified secondary or anamnestic response, because the body has memory of the first encounter.",
+     "basis": "NCERT Class 12 Biology, chapter 'Human Health and Disease' (acquired immunity)"
+    },
+    {
+     "claim": "Bone marrow and thymus are the primary lymphoid organs; HIV attacks helper T-lymphocytes; colostrum has IgA; IgE is produced in allergy.",
+     "basis": "NCERT Class 12 Biology, chapter 'Human Health and Disease' (immune system, AIDS, allergies)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-01",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--microbes-viruses-and-infectious-disease--aedes-borne-viral-diseases-dengue-zika-and-wolbachia-control",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to dengue, consider the following statements:\n\n1. It is caused by a virus that has four serotypes.\n\n2. A second infection carries a greater risk of severe dengue than the first.\n\n3. The mosquitoes that spread it bite mainly at night.\n\n4. No vaccine against it has been licensed in any country.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 and 4 only",
+    "c": "1, 2 and 3 only",
+    "d": "1, 2 and 4 only"
+   },
+   "answer": "a",
+   "explanation": "Dengue is a viral disease spread by *Aedes* mosquitoes, chiefly *Aedes aegypti*.\n\n**1 is correct.** The dengue virus has four serotypes, DEN-1 to DEN-4.\n\n**2 is correct.** Recovery protects against the serotype that caused the illness, not against the other three, and WHO notes that people infected a second time are at greater risk of severe dengue.\n\n**3 is not correct.** *Aedes* mosquitoes are active during the day. It is the *Anopheles* mosquito of malaria that bites mainly after dusk.\n\n**4 is not correct.** A dengue vaccine (Qdenga) is licensed in some countries. There is still no specific medicine that cures dengue; treatment is rest, fluids and paracetamol.\n\n**Also learn:** *Wolbachia* is a bacterium that lives naturally inside the cells of about half of all insect species, but not normally in *Aedes aegypti*. Put into this mosquito, it passes to the next generation through the eggs and reduces the insect's ability to transmit dengue, Zika, chikungunya and yellow fever viruses.",
+   "whyLikely": "Asked in 2017 (Zika and its mosquito) and 2023 (the Wolbachia method); dengue itself, its four serotypes, the risk in a second infection and the day-biting vector, has not been asked.",
+   "newFact": "Dengue virus has four serotypes, a second infection is riskier, Aedes bites by day, and a dengue vaccine is licensed in some countries.",
+   "facts": [
+    {
+     "claim": "There are four serotypes of the virus that causes dengue (DEN-1 to DEN-4).",
+     "basis": "https://www.who.int/news-room/questions-and-answers/item/dengue-and-severe-dengue"
+    },
+    {
+     "claim": "Individuals who are infected for the second time are at greater risk of severe dengue; the mosquitoes that spread dengue are active during the day; there is no specific treatment; one vaccine (QDenga) is available and licensed in some countries.",
+     "basis": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+     "claim": "Wolbachia are bacteria that occur naturally in about 50 per cent of insect species, live inside insect cells, pass through the eggs and are not normally carried by Aedes aegypti; they reduce the mosquito's ability to transmit dengue, Zika, chikungunya and yellow fever viruses.",
+     "basis": "https://www.worldmosquitoprogram.org/en/work/wolbachia-method/how-it-works"
+    },
+    {
+     "claim": "Malaria spreads through the bites of infected female Anopheles mosquitoes, against which nets and repellents are advised after dusk.",
+     "basis": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk28-science-tech-02",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--microbes-viruses-and-infectious-disease--where-microbes-live-biofilms-gut-probiotics-extremophiles",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "pairs-how-many",
+   "difficulty": "medium",
+   "stem": "Consider the following pairs:\n\n|  | Group of microorganisms | Habitat in which they typically thrive |\n|---|---|---|\n| 1. | Halophiles | Hot, acidic springs |\n| 2. | Thermoacidophiles | Marshy areas and the gut of cattle |\n| 3. | Methanogens | Extremely salty waters |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "These are the three groups of archaebacteria named in NCERT, and each lives in its own harsh habitat. Here all three habitats have been moved one place.\n\n**Pair 1 is not correct.** Halophiles are salt-lovers and live in extremely salty waters such as salt pans.\n\n**Pair 2 is not correct.** Thermoacidophiles live in hot, acidic springs.\n\n**Pair 3 is not correct.** Methanogens live where there is no oxygen: in marshes and in the gut (rumen) of cattle and buffaloes, where they produce methane.\n\n**Also learn:** Archaebacteria survive such extremes because their cell wall is built differently from that of other bacteria. Methanogens in cattle dung are what make biogas (gobar gas) plants work, and they also act in the sludge digesters of sewage treatment plants. The heat-stable enzyme used in PCR, Taq polymerase, comes from *Thermus aquaticus*, a bacterium of hot springs.",
+   "whyLikely": "Asked in 2022 (biofilms, probiotics) and 2023 (microbes at extreme temperature and acidity); the named groups of such microbes and where each one lives have not been asked.",
+   "newFact": "Halophiles live in very salty water, thermoacidophiles in hot acidic springs, and methanogens in marshes and the gut of ruminants.",
+   "facts": [
+    {
+     "claim": "Archaebacteria live in harsh habitats: extreme salty areas (halophiles), hot springs (thermoacidophiles) and marshy areas (methanogens); methanogens are present in the gut of ruminants such as cows and buffaloes and produce methane (biogas) from their dung; archaebacteria have a different cell wall structure.",
+     "basis": "NCERT Class 11 Biology, chapter 'Biological Classification' (Kingdom Monera: Archaebacteria)"
+    },
+    {
+     "claim": "Methanogens act in anaerobic sludge digesters and in biogas plants.",
+     "basis": "NCERT Class 12 Biology, chapter 'Microbes in Human Welfare'"
+    },
+    {
+     "claim": "The thermostable DNA polymerase used in PCR is isolated from the bacterium Thermus aquaticus.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology: Principles and Processes'"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-03",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--satellite-navigation--regional-satellite-navigation-navic-irnss-and-japan-s-qzss",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to India's NavIC (Navigation with Indian Constellation), consider the following statements:\n\n1. It offers a Standard Positioning Service for civilian users and a Restricted Service for strategic users.\n\n2. Its civilian signals are designed to be interoperable with those of GPS, GLONASS, Galileo and BeiDou.\n\n3. The International Maritime Organization has recognised it as a component of the World-Wide Radio Navigation System.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 3",
+    "d": "1 and 3 only"
+   },
+   "answer": "c",
+   "explanation": "NavIC, earlier called IRNSS, is India's own regional satellite navigation system.\n\n**1 is correct.** It offers two services: the Standard Positioning Service (SPS) for civilian users and an encrypted Restricted Service (RS) for strategic users.\n\n**2 is correct.** ISRO states that NavIC's SPS signals are interoperable with GPS, GLONASS, Galileo and BeiDou, so one receiver can combine them.\n\n**3 is correct.** The IMO has recognised NavIC as a component of the World-Wide Radio Navigation System, which lets merchant ships use it in the waters it covers.\n\n**Also learn:** NavIC broadcasts in the L5 and S bands. A new civilian signal in the L1 band, the band most phones and wearables use, is carried by the satellites launched from 2023 onwards (the NVS series). Its signals are designed for a position accuracy better than 20 metres. Japan's QZSS is the other regional system; it works alongside GPS.",
+   "whyLikely": "Asked in 2018 (the constellation and coverage) and 2023 (which country has its own system); NavIC's two services, its interoperability and its recognition by the IMO have not been asked.",
+   "newFact": "NavIC has a civilian SPS and a restricted RS, is interoperable with the four global systems, and is recognised by the IMO as part of the World-Wide Radio Navigation System.",
+   "facts": [
+    {
+     "claim": "NavIC offers two services: Standard Position Service (SPS) for civilian users and Restricted Service (RS) for strategic users, in L5 and S bands.",
+     "basis": "https://www.isro.gov.in/SatelliteNavigationServices.html"
+    },
+    {
+     "claim": "NavIC SPS signals are interoperable with GPS, GLONASS, Galileo and BeiDou; a new civilian signal is being introduced in the L1 band and all NavIC satellites from 2023 onwards broadcast SPS in L1, L5 and S bands; position accuracy better than 20 m.",
+     "basis": "https://www.isro.gov.in/SatelliteNavigationServices.html"
+    },
+    {
+     "claim": "The International Maritime Organisation has recognised NavIC as a component of the World-Wide Radio Navigation System (WWRNS) for maritime applications.",
+     "basis": "https://www.isro.gov.in/SatelliteNavigationServices.html"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk28-science-tech-04",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--astrophysics-and-gravitational-waves--stars-and-their-life-cycle-giants-vs-dwarfs-pulsars-cepheids",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statement-reason",
+   "difficulty": "medium",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Sun is expected to end its life as a white dwarf and not in a supernova explosion.\n\n**Statement II:**  \nA star of any mass turns into a white dwarf once its nuclear fuel is exhausted.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "How a star dies depends on its mass.\n\n**Statement I is correct.** The Sun is a low-mass star. When the hydrogen in its core runs out it will swell into a giant, throw off its outer layers as a planetary nebula, and leave behind its core as an Earth-sized white dwarf that slowly cools.\n\n**Statement II is not correct.** A massive star goes on fusing heavier elements until it has an iron core. The core then collapses and the star explodes as a supernova, leaving a neutron star or a black hole, not a white dwarf.\n\n**Also learn:** A white dwarf cannot be heavier than about 1.4 times the mass of the Sun. This is the Chandrasekhar limit, named after S. Chandrasekhar, who shared the 1983 Nobel Prize in Physics. Low-mass stars burn their fuel slowly and can shine for trillions of years, while the most massive last only a few million years.",
+   "whyLikely": "Asked in 2023 (cepheids, nebulae, pulsars) and 2024 (giant stars live shorter lives); how stars of different mass end, as a white dwarf, a neutron star or a black hole, has not been asked.",
+   "newFact": "A Sun-like star ends as a white dwarf; only massive stars explode as supernovae and leave neutron stars or black holes.",
+   "facts": [
+    {
+     "claim": "A low-mass star such as the Sun becomes a giant, sheds a planetary nebula and leaves a white dwarf; a high-mass star's iron core collapses and it explodes as a supernova, leaving a neutron star or a black hole; low-mass stars can shine for trillions of years, massive ones only a few million.",
+     "basis": "https://science.nasa.gov/universe/stars/"
+    },
+    {
+     "claim": "The Chandrasekhar limit, about 1.4 solar masses, is the greatest mass a white dwarf can have; S. Chandrasekhar shared the Nobel Prize in Physics 1983.",
+     "basis": "https://www.nobelprize.org/prizes/physics/1983/summary/ ; standard astrophysics text"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-05",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--blockchain-and-the-decentralised-web--decentralised-web-web-3-0-nfts-and-the-metaverse",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In the context of blockchain-based applications, a 'Decentralised Autonomous Organisation (DAO)' is best described as",
+   "options": {
+    "a": "a regulator set up by governments to license and supervise cryptocurrency exchanges",
+    "b": "an organisation run by rules coded in smart contracts, with decisions voted on by its token holders",
+    "c": "a company that issues a digital currency backed by the reserves of a central bank",
+    "d": "a consortium of banks that maintains a shared private ledger of inter-bank payments"
+   },
+   "answer": "b",
+   "explanation": "A DAO is the Web 3.0 idea of an organisation with no central management. Its rules are written into smart contracts on a blockchain, and its members, who hold its governance tokens, propose and vote on decisions such as how its funds are spent. The code then carries out the result. So **(b) is correct**.\n\n(a) is wrong because a DAO is not a government body; nobody licenses it into being. (c) describes a central bank digital currency or a reserve-backed coin, both of which have a central issuer. (d) describes a consortium (permissioned) blockchain run by known institutions.\n\n**Also learn:** A smart contract is a program stored on a blockchain that runs automatically when its conditions are met. Applications built from such contracts are called decentralised applications (dApps), and financial services built this way are called decentralised finance (DeFi). Web 1.0 was read-only, Web 2.0 lets users create content on company-owned platforms, and Web 3.0 adds ownership by users.",
+   "whyLikely": "Asked in 2022 (Web 3.0, NFTs) and 2024 (the metaverse), each time as the meaning of a Web 3.0 term; the DAO is the term from the same family that has not been asked.",
+   "newFact": "A DAO is an organisation governed by smart-contract rules and token-holder votes, with no central management.",
+   "facts": [
+    {
+     "claim": "A DAO is a member-owned community without centralised leadership whose rules are encoded in smart contracts and whose decisions are made by proposals and member voting.",
+     "basis": "https://ethereum.org/en/dao/"
+    },
+    {
+     "claim": "A smart contract is code stored on a blockchain that executes automatically when its conditions are met.",
+     "basis": "NIST IR 8202, Blockchain Technology Overview (2018), section on smart contracts, https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-06",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--energy-technologies-nuclear-storage-and-biofuels--advanced-biofuels-algae-and-sustainable-aviation-fuel-feedst",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-how-many",
+   "difficulty": "hard",
+   "stem": "With reference to Sustainable Aviation Fuel (SAF), consider the following statements:\n\n1. It consists of hydrocarbons chemically similar to conventional aviation turbine fuel and can be used blended with it in existing aircraft engines.\n\n2. An aircraft engine burning it releases no carbon dioxide.\n\n3. Its use can reduce the emissions that an airline has to offset under CORSIA, a scheme of the International Civil Aviation Organization.\n\n4. India's indicative targets for blending it in aviation turbine fuel apply to international flights.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "SAF is a 'drop-in' fuel: the same kind of molecules as jet fuel, made from renewable or waste material.\n\n**1 is correct.** It consists of aviation-grade hydrocarbons chemically similar to ATF, and is blended with it for use in ordinary engines.\n\n**2 is not correct.** Burning any hydrocarbon releases carbon dioxide. The saving is counted over the whole life cycle, because the carbon came from crops, residues or waste and not from fossil oil.\n\n**3 is correct.** CORSIA is the ICAO scheme under which international flights offset emissions above a baseline; using SAF reduces what has to be offset.\n\n**4 is correct.** The indicative targets are 1% in 2027, 2% in 2028 and 5% in 2030, for international flights.\n\n**Also learn:** The mandatory phase of CORSIA begins in 2027. In April 2026 the ATF Control Order was amended so that ATF blended with SAF is covered by it. Used cooking oil, ethanol and agricultural residues are among the feedstocks.",
+   "whyLikely": "Asked in 2017 (algal biofuels) and 2024 (which feedstocks can make SAF); what SAF is chemically, why it still emits carbon dioxide, and its link to CORSIA and India's blending targets have not been asked.",
+   "newFact": "SAF is a drop-in hydrocarbon fuel whose saving is over the life cycle, it lowers CORSIA offsets, and India's 1%, 2% and 5% targets are for international flights.",
+   "facts": [
+    {
+     "claim": "SAF consists of specially processed aviation-grade hydrocarbons that are chemically similar to ATF and fully compatible with aircraft engines; it is a renewable fuel derived from crops, biogenic residues and waste materials.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255021"
+    },
+    {
+     "claim": "ICAO is implementing CORSIA to control emissions from international flights; its mandatory phase begins from 2027 and requires offsetting of emissions above a baseline; use of SAF can reduce these offsetting requirements.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255021"
+    },
+    {
+     "claim": "India's indicative blending targets of SAF in ATF for international flights are 1% in 2027, 2% in 2028 and 5% in 2030; the ATF Control Order was amended by notification dated 17 April 2026 to cover SAF-blended ATF.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255021"
+    },
+    {
+     "claim": "Complete combustion of a hydrocarbon gives carbon dioxide and water.",
+     "basis": "NCERT Class 10 Science, chapter 'Carbon and its Compounds' (combustion)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk28-science-tech-07",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--hydrogen-as-a-fuel--hydrogen-in-vehicles-h-cng-blends-and-fuel-cell-vehicles",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the use of hydrogen as a fuel for vehicles, consider the following statements:\n\n1. A vehicle that burns hydrogen in an internal combustion engine gives out only water vapour from its exhaust, just as a fuel cell vehicle does.\n\n2. Weight for weight, hydrogen carries nearly three times as much energy as petrol.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "Hydrogen can drive a vehicle in two ways, through a fuel cell or by being burnt in an engine, and the two are not equally clean.\n\n**1 is not correct.** A fuel cell combines hydrogen and oxygen without a flame and gives out only water vapour. In an engine, hydrogen burns in air at a high temperature, and the nitrogen of the air forms oxides of nitrogen (NOx), which are air pollutants. Such engines are also less efficient than fuel cells.\n\n**2 is correct.** One kg of hydrogen holds about as much energy as 2.8 kg of petrol.\n\n**Also learn:** By volume the picture is reversed: hydrogen gas holds very little energy per litre. So vehicles carry it compressed to about 350 or 700 times atmospheric pressure (sold as H35 and H70). A fuel cell with an electric motor is two to three times as efficient as a petrol engine.",
+   "whyLikely": "Asked in 2019, 2023, 2024 and 2025 (H-CNG, uses of hydrogen, fuel cell exhaust, powertrains); that a hydrogen engine, unlike a fuel cell, still pollutes, and how much energy hydrogen holds by weight and by volume, have not been asked.",
+   "newFact": "A hydrogen internal combustion engine emits oxides of nitrogen, unlike a fuel cell, and hydrogen has about three times the energy of petrol by weight but very little by volume.",
+   "facts": [
+    {
+     "claim": "Hydrogen can serve as fuel for internal combustion engines, but unlike fuel cell vehicles these produce air pollution and are less efficient; a fuel cell vehicle emits only water vapour and warm air.",
+     "basis": "https://afdc.energy.gov/fuels/hydrogen-basics"
+    },
+    {
+     "claim": "The energy in 1 kg of hydrogen gas is about the same as in 1 gallon (2.8 kg) of gasoline; because of its low volumetric energy density it is stored on board as a compressed gas at 5,000 or 10,000 psi (H35 and H70); a fuel cell with an electric motor is two to three times more efficient than a gasoline engine.",
+     "basis": "https://afdc.energy.gov/fuels/hydrogen-basics"
+    },
+    {
+     "claim": "At high temperatures nitrogen and oxygen of the air combine to form oxides of nitrogen, as in engines.",
+     "basis": "NCERT Class 11 Chemistry, unit 'Environmental Chemistry' (oxides of nitrogen)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-08",
+   "mock": "mock-2028",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "difficulty": "easy",
+   "stem": "With reference to the optical fibres used in telecommunication, consider the following statements:\n\n1. They carry information in the form of pulses of light.\n\n2. Light stays inside the fibre because its core has a lower refractive index than the cladding around it.\n\n3. Signals in them are easily disturbed by electromagnetic interference from nearby power lines.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "An optical fibre is a hair-thin strand of very pure glass that guides light by total internal reflection.\n\n**1 is correct.** Data travel along the fibre as pulses of light from a laser or an LED.\n\n**2 is not correct.** It is the other way round. The core has a higher refractive index than the cladding, so light that strikes the boundary at a large enough angle is reflected back into the core again and again.\n\n**3 is not correct.** Glass does not conduct electricity and the signal is light, so power lines, motors and lightning do not disturb it.\n\n**Also learn:** Total internal reflection happens only when light passes from a denser to a rarer medium at an angle greater than the critical angle. The same effect makes a diamond sparkle and causes a mirage. Cables of optical fibre laid on the sea bed, not satellites, carry most of the world's international internet traffic.",
+   "whyLikely": "Static new ground: optical fibres and total internal reflection have never been asked in 2016-2026, though rural broadband, 5G backhaul and undersea cables keep fibre in the news. NCERT Class 12 Physics covers it.",
+   "newFact": "An optical fibre guides pulses of light by total internal reflection because its core has a higher refractive index than its cladding, and it is immune to electromagnetic interference.",
+   "facts": [
+    {
+     "claim": "Each optical fibre has a core and a cladding; the refractive index of the core is higher than that of the cladding; a light signal sent in at a suitable angle undergoes repeated total internal reflections along the fibre. Total internal reflection needs light going from a denser to a rarer medium at an angle greater than the critical angle; it explains the brilliance of diamond and the mirage.",
+     "basis": "NCERT Class 12 Physics, chapter 'Ray Optics and Optical Instruments', section on total internal reflection (optical fibres)"
+    },
+    {
+     "claim": "Optical fibres are immune to electromagnetic interference because they are made of glass, an insulator, and carry light.",
+     "basis": "Standard text: Gerd Keiser, Optical Fiber Communications (advantages of optical fibres)"
+    },
+    {
+     "claim": "Submarine optical fibre cables carry the bulk of international data traffic.",
+     "basis": "Standard reference: International Telecommunication Union, material on submarine cable resilience"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-09",
+   "mock": "mock-2028",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "pairs-code",
+   "difficulty": "easy",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Role in India's nuclear power programme) |  | List II (Material) |\n|---|---|---|---|\n| A. | Fuel of the pressurised heavy water reactors | 1. | Thorium-232 |\n| B. | Moderator in the pressurised heavy water reactors | 2. | Cadmium |\n| C. | Neutron absorber in control rods | 3. | Natural uranium |\n| D. | Fertile material from which uranium-233 is bred | 4. | Heavy water |\n\nCode:",
+   "options": {
+    "a": "A-3, B-2, C-4, D-1",
+    "b": "A-3, B-4, C-2, D-1",
+    "c": "A-1, B-4, C-2, D-3",
+    "d": "A-4, B-3, C-1, D-2"
+   },
+   "answer": "b",
+   "explanation": "A reactor needs a fuel that fissions, a moderator that slows the neutrons, and control rods that soak up neutrons to keep the chain reaction steady.\n\n**A-3 is correct.** India's pressurised heavy water reactors burn natural uranium, which needs no enrichment.\n\n**B-4 is correct.** They can do so because the moderator is heavy water (D2O), which slows neutrons while absorbing very few of them.\n\n**C-2 is correct.** Control rods hold strong absorbers of neutrons such as cadmium or boron; pushing them in slows or stops the reaction.\n\n**D-1 is correct.** Thorium-232 cannot keep a chain reaction going by itself. It is fertile: on absorbing a neutron it turns into fissile uranium-233, the fuel of the planned third stage.\n\n**Also learn:** Ordinary water absorbs more neutrons, so light water reactors need enriched uranium. A fast breeder reactor has no moderator at all. India follows a closed fuel cycle: spent fuel is reprocessed and the plutonium is used again.",
+   "whyLikely": "Static new ground: no question in 2016-2026 asks how a reactor works (fuel, moderator, control rods), though ITER (2016), IAEA safeguards (2020) and monazite (2022) circled the subject. The fast breeder at Kalpakkam and the small-reactor mission keep reactors in the news.",
+   "newFact": "Natural uranium is the fuel and heavy water the moderator of India's main reactors, cadmium absorbs neutrons in control rods, and thorium-232 is the fertile source of uranium-233.",
+   "facts": [
+    {
+     "claim": "India mainly uses natural uranium in pressurised heavy water reactors, which do not require enrichment; most countries use low-enriched uranium in light water reactors; thorium-232 is fertile and turns into fissile uranium-233 on absorbing a neutron; India follows a closed fuel cycle in which spent fuel is reprocessed.",
+     "basis": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9724_20260828_10354401.pdf"
+    },
+    {
+     "claim": "The moderators commonly used are water, heavy water and graphite; Indian power reactors use heavy water as moderator; control rods are made of neutron-absorbing material such as cadmium.",
+     "basis": "NCERT Class 12 Physics (edition before the 2022 rationalisation), chapter 'Nuclei', section on the nuclear reactor"
+    },
+    {
+     "claim": "The moderator slows the neutrons produced by fission to sustain the chain reaction; control rods are inserted to reduce the reaction rate or withdrawn to increase it.",
+     "basis": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-10",
+   "mock": "mock-2028",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "sci-013",
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the Bharatiya Antariksh Station, India's planned space station, consider the following statements:\n\n1. ISRO has worked out a configuration of five modules for it.\n\n2. 'Vyommitra' is the name given to its first module.\n\n3. The target is to make it operational by 2040, after an Indian has landed on the Moon.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "2 and 3 only"
+   },
+   "answer": "a",
+   "explanation": "The station grows out of the Gaganyaan programme, which the Union Cabinet widened in September 2024 to eight missions, the first module of the station among them.\n\n**1 is correct.** The station is planned as five modules in low Earth orbit. The first, BAS-01, has been approved for development and launch.\n\n**2 is not correct.** Vyommitra is a half-humanoid robot that is to fly on an uncrewed Gaganyaan mission to test the systems before astronauts go.\n\n**3 is not correct.** The two dates are swapped. The station is to be operational by 2035; an Indian landing on the Moon is the goal for 2040.\n\n**Also learn:** A station is put together by joining modules in orbit, which is why the SpaDeX experiment of January 2025 mattered: it made India the fourth country to dock two spacecraft in space. Chandrayaan-4, the mission to bring back samples from the Moon, also depends on docking.",
+   "whyLikely": "Hook sci-013: the station and the crewed Gaganyaan flights are scheduled and will stay in the news through 2027-28. UPSC asked Gaganyaan in 2025 only as one of three missions; the station, its five modules and the 2035 and 2040 goals have not been asked.",
+   "newFact": "The Bharatiya Antariksh Station is planned as five modules, to be operational by 2035; the Moon landing goal is 2040; Vyommitra is a half-humanoid robot.",
+   "facts": [
+    {
+     "claim": "Operationalisation of the Bharatiya Antariksh Station is targeted by 2035; ISRO has worked out a configuration of five modules; the Government has approved the development and launch of the first module, BAS-01; Rs 20,193 crore for eight missions was approved by the Union Cabinet in September 2024; the first uncrewed mission is to carry the half-humanoid Vyommitra.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771"
+    },
+    {
+     "claim": "An Indian landing on the Moon is planned by 2040; Chandrayaan-4 is to demonstrate docking and undocking, landing, sample collection and safe return.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2055983"
+    },
+    {
+     "claim": "The station is to be a five-module station in low Earth orbit; SpaDeX in January 2025 made India the fourth nation to demonstrate docking and undocking in space.",
+     "basis": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158973&ModuleId=3&reg=3&lang=1"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk28-science-tech-11",
+   "mock": "mock-2028",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In the polymerase chain reaction (PCR), the DNA polymerase used is taken from *Thermus aquaticus*, a bacterium of hot springs. This enzyme is preferred because it",
+   "options": {
+    "a": "cuts the DNA at fixed sequences to give sticky ends",
+    "b": "joins pieces of DNA taken from two different organisms",
+    "c": "copies RNA into DNA without needing any primer",
+    "d": "remains active at the heat used to separate DNA strands"
+   },
+   "answer": "d",
+   "explanation": "PCR makes millions of copies of a chosen stretch of DNA by repeating three steps: heating to separate the two strands, cooling so that primers attach, and copying by DNA polymerase.\n\n**(d) is correct.** The separating step needs a temperature close to that of boiling water, which would destroy an ordinary enzyme in the first cycle. The polymerase of *Thermus aquaticus* (Taq polymerase) survives the heat, so the cycle can be repeated many times without adding fresh enzyme.\n\n**(a)** describes restriction enzymes and **(b)** describes DNA ligase. **(c)** is nearest to reverse transcriptase, which copies RNA into DNA.\n\n**Also learn:** RT-PCR, the test used for RNA viruses such as the coronavirus, first turns the viral RNA into DNA with reverse transcriptase and then amplifies it. PCR needs two primers, one for each strand. It can detect a pathogen while it is still present in very small numbers, before symptoms appear.",
+   "whyLikely": "Static new ground: PCR has never been asked in 2016-2026, although RT-PCR became a household word in the pandemic and NCERT Class 12 Biology explains the method. UPSC has asked the neighbouring tools (Cas9 in 2019, recombinant vector vaccines in 2021).",
+   "newFact": "PCR uses the heat-stable Taq polymerase because it stays active at the temperature that separates the DNA strands.",
+   "facts": [
+    {
+     "claim": "In PCR, repeated amplification is achieved by a thermostable DNA polymerase isolated from the bacterium Thermus aquaticus, which remains active during the high temperature induced denaturation of double stranded DNA; two sets of primers are used; the steps are denaturation, annealing and extension.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology: Principles and Processes' (amplification of the gene of interest using PCR)"
+    },
+    {
+     "claim": "Restriction endonucleases cut DNA at specific sequences, many leaving sticky ends; DNA ligase joins DNA fragments.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology: Principles and Processes' (tools of recombinant DNA technology)"
+    },
+    {
+     "claim": "A very low concentration of a bacterium or virus can be detected by amplifying its nucleic acid by PCR, before symptoms appear.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology and its Applications' (molecular diagnosis)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk28-science-tech-12",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": true,
+   "concept": "science-tech--ai-and-quantum-computing--quantum-computing-qubits-new-chips-and-the-national-quantum-",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to quantum technologies, consider the following statements:\n\n1. In quantum key distribution, an attempt to intercept the key disturbs the quantum states that carry it, and can therefore be detected.\n\n2. 'Post-quantum cryptography' refers to encryption methods designed to withstand an attack by a quantum computer.\n\n3. A quantum computer carries out every kind of computation faster than a conventional computer.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Quantum technology both threatens today's encryption and offers a new way of protecting it.\n\n**1 is correct.** In quantum key distribution (QKD) the secret key travels as quantum states, usually of single photons. Measuring a quantum state changes it, so an eavesdropper leaves errors that the two users can detect.\n\n**2 is correct.** A large quantum computer could break the public-key encryption now in wide use. Post-quantum cryptography is ordinary software encryption, based on mathematical problems that even a quantum computer is not expected to solve quickly.\n\n**3 is not correct.** Quantum computers offer a speed-up only for particular kinds of problems, such as factoring large numbers and simulating molecules.\n\n**Also learn:** The United States' NIST released the first three finalised post-quantum encryption standards in August 2024. QKD needs special hardware (optical fibre or satellite links), while post-quantum cryptography runs on existing computers. The United Nations marked 2025 as the International Year of Quantum Science and Technology.",
+   "whyLikely": "Asked in 2022 (qubit), 2025 (Majorana 1) and 2026 (National Quantum Mission), all on computing hardware and the Mission; quantum communication and the threat to encryption, which the Mission also covers, have not been asked.",
+   "newFact": "QKD reveals an eavesdropper because measurement disturbs quantum states; post-quantum cryptography is encryption built to resist quantum computers; quantum computers are faster only for certain problems.",
+   "facts": [
+    {
+     "claim": "NIST released its first three finalised post-quantum encryption standards on 13 August 2024, designed to withstand the attack of a quantum computer, which could break current encryption.",
+     "basis": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    },
+    {
+     "claim": "In quantum key distribution, measurement by an eavesdropper disturbs the quantum states and introduces detectable errors.",
+     "basis": "Standard text: Nielsen and Chuang, Quantum Computation and Quantum Information (quantum key distribution, BB84)"
+    },
+    {
+     "claim": "Known quantum algorithms give large speed-ups only for specific problems such as integer factoring (Shor's algorithm) and simulation of quantum systems.",
+     "basis": "Standard text: Nielsen and Chuang, Quantum Computation and Quantum Information (quantum algorithms)"
+    },
+    {
+     "claim": "The UN General Assembly proclaimed 2025 the International Year of Quantum Science and Technology.",
+     "basis": "https://quantum2025.org/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk28-science-tech-13",
+   "mock": "mock-2028",
+   "kind": "concept",
+   "spare": true,
+   "concept": "science-tech--ai-and-quantum-computing--what-ai-and-machine-learning-can-do-and-how-they-work",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to artificial intelligence (AI) models, consider the following statements:\n\n1. 'Training' is the stage in which the parameters of a model are adjusted using data, and 'inference' is the stage in which the trained model is used to produce outputs.\n\n2. 'Fine-tuning' means training an already trained model further on a smaller set of data for a particular task.\n\n3. Graphics processing units (GPUs) are widely used for this work because they can carry out a very large number of calculations in parallel.\n\n4. In 'federated learning', the raw data of all users is first pooled on one central server before training begins.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1, 2 and 3 only",
+    "c": "2, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "b",
+   "explanation": "These are the working terms of machine learning.\n\n**1 is correct.** Training adjusts the model's parameters (weights) so that its errors on the training data fall. Inference is the later stage, when the finished model answers new inputs.\n\n**2 is correct.** Fine-tuning takes a general pre-trained model and trains it further on a small, specialised dataset.\n\n**3 is correct.** Training a neural network means millions of similar multiplications, which a GPU performs side by side.\n\n**4 is not correct.** Federated learning does the opposite. The model is trained on each user's device or each institution's server, and only the model updates are sent to the centre; the raw data never leaves its owner.\n\n**Also learn:** A model's size is given by its number of parameters. Language models read text as 'tokens' (pieces of words), and the amount of text they can take in at once is the 'context window'.",
+   "whyLikely": "Asked in 2020 (what AI can do), 2025 (deep learning) and 2026 (how LLMs work); the everyday vocabulary of building AI, training, inference, fine-tuning, GPUs, has not been asked.",
+   "newFact": "Training sets a model's parameters and inference uses them; fine-tuning retrains on a small dataset; GPUs work in parallel; federated learning keeps raw data on the user's device.",
+   "facts": [
+    {
+     "claim": "Training is the process of adjusting model parameters on data; inference is the use of a trained model to produce outputs; fine-tuning is further training of a pre-trained model on task-specific data.",
+     "basis": "Standard text: Goodfellow, Bengio and Courville, Deep Learning (MIT Press); Russell and Norvig, Artificial Intelligence: A Modern Approach"
+    },
+    {
+     "claim": "GPUs speed up neural network training because they execute many arithmetic operations in parallel.",
+     "basis": "Standard text: Goodfellow, Bengio and Courville, Deep Learning, chapter 12 (large-scale deep learning, GPU implementations)"
+    },
+    {
+     "claim": "In federated learning the training data stays on the devices and only model updates are sent to a central server for aggregation.",
+     "basis": "McMahan et al. (2017), 'Communication-Efficient Learning of Deep Networks from Decentralized Data', AISTATS"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-01",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--biotechnology-and-genetic-engineering--genome-sequencing-ome-terms-and-india-s-genome-project",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "pairs-how-many",
+   "difficulty": "hard",
+   "stem": "Consider the following pairs:\n\n|  | Term | What it refers to |\n|---|---|---|\n| 1. | Proteome | The complete set of proteins made by a cell or an organism |\n| 2. | Exome | The part of the genome that does not code for proteins |\n| 3. | Metabolome | The complete set of genes of the microbes living in the gut |\n| 4. | Epigenome | The chemical marks on DNA that regulate gene activity without changing its sequence |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "The ending '-ome' means 'the complete set of'.\n\n**Pair 1 is correct.** The proteome is the full set of proteins a cell or organism makes.\n\n**Pair 2 is not correct.** The exome is the opposite: all the exons, the protein-coding pieces of the genome, about 1 per cent of human DNA.\n\n**Pair 3 is not correct.** The metabolome is the full set of small molecules (metabolites such as sugars, amino acids and fats) in a cell or tissue. The genes of the gut microbes make up the gut microbiome, or metagenome.\n\n**Pair 4 is correct.** The epigenome is the set of chemical marks attached to DNA that switch genes on or off without altering the sequence of bases.\n\n**Also learn:** Whole exome sequencing is cheaper than whole genome sequencing and still catches most known disease-causing mutations, because most of them lie in exons. Epigenetic marks can be changed by diet and by exposure to pollutants.",
+   "whyLikely": "Asked in 2016 (transcriptome), 2017 (genome sequencing in crops) and 2026 (GenomeIndia); the sister terms, exome, proteome, metabolome and epigenome, have not been asked.",
+   "newFact": "Exome is the protein-coding part of the genome (about 1 per cent), the metabolome is the set of metabolites, the proteome the set of proteins, and the epigenome the regulating marks on DNA.",
+   "facts": [
+    {
+     "claim": "Exons, the pieces of DNA that provide instructions for making proteins, are thought to make up 1 per cent of a person's genome; together all the exons are the exome; most known disease-causing mutations occur in exons.",
+     "basis": "https://medlineplus.gov/genetics/understanding/testing/sequencing/"
+    },
+    {
+     "claim": "Epigenetic changes are modifications attached to DNA that regulate whether genes are turned on or off and do not change the DNA sequence; all such modifications in a cell make up the epigenome; diet and pollutants can affect it.",
+     "basis": "https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/"
+    },
+    {
+     "claim": "The proteome is the complete set of proteins expressed by a cell or organism; the metabolome is the complete set of small-molecule metabolites.",
+     "basis": "Standard text: Nelson and Cox, Lehninger Principles of Biochemistry (proteome, metabolome)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-02",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--blockchain-and-the-decentralised-web--blockchain-as-a-shared-tamper-resistant-ledger-not-only-cryp",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "difficulty": "medium",
+   "stem": "With reference to blockchain technology, consider the following statements:\n\n1. A 'smart contract' is a program stored on a blockchain that runs automatically when the conditions written into it are met.\n\n2. A user authorises a transaction by signing it with a private key, and others verify the signature with the matching public key.\n\n3. A public blockchain needs a central clearing house to make sure that the same digital coin is not spent twice.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "A blockchain lets strangers keep one agreed record without a central authority.\n\n**1 is correct.** A smart contract is code stored on the chain that executes by itself when its conditions are met, for example releasing a payment once delivery is recorded.\n\n**2 is correct.** Each user holds a private key that signs transactions, and anyone can check the signature with the matching public key.\n\n**3 is not correct.** Stopping 'double spending' without a bank or clearing house is the very problem a blockchain was invented to solve. All the nodes share the ledger and agree by consensus on the order of transactions, so a coin that is already spent is rejected.\n\n**Also learn:** Smart contracts are the basis of decentralised applications (dApps) and of decentralised autonomous organisations (DAOs). The digital rupee is a different thing: it is issued by the Reserve Bank of India as legal tender, a central bank digital currency and not a cryptocurrency.",
+   "whyLikely": "Asked in 2018, 2020 and 2026, each time on the ledger itself (shared, tamper-resistant, public or private); smart contracts, key pairs and the double-spending problem, the working parts behind those features, have not been asked.",
+   "newFact": "Smart contracts self-execute on the chain, transactions are signed with private keys, and consensus (not a clearing house) prevents double spending.",
+   "facts": [
+    {
+     "claim": "A smart contract is a collection of code and data deployed on a blockchain network and executed by its nodes; blockchains use asymmetric-key (public and private key) cryptography to sign and verify transactions.",
+     "basis": "NIST Interagency Report 8202, Blockchain Technology Overview (2018), sections on cryptography and smart contracts"
+    },
+    {
+     "claim": "Bitcoin was proposed as a solution to the double-spending problem using a peer-to-peer network, without a trusted third party.",
+     "basis": "Satoshi Nakamoto (2008), 'Bitcoin: A Peer-to-Peer Electronic Cash System' (abstract)"
+    },
+    {
+     "claim": "The digital rupee (e-rupee) is a central bank digital currency issued by the RBI and is legal tender.",
+     "basis": "RBI, Concept Note on Central Bank Digital Currency (October 2022); section 22A and the definition of 'bank note' in the RBI Act, 1934 as amended by the Finance Act, 2022"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-03",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--defence-technology-and-drones--drones-and-uavs-uses-designs-and-swarms",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-how-many",
+   "difficulty": "easy",
+   "stem": "With reference to drones in warfare and the means of countering them, consider the following statements:\n\n1. A loitering munition can circle over an area for some time and then strikes its target by crashing into it.\n\n2. Jamming the communication links of a drone is known as a 'soft kill'.\n\n3. Destroying a drone with a high-energy laser is known as a 'hard kill'.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "c",
+   "explanation": "Armed drones and the defences against them are described with a small set of terms.\n\n**1 is correct.** A loitering munition, often called a kamikaze or suicide drone, carries a warhead, waits in the air until a target is found, and is destroyed in the strike. It is used once, unlike an armed drone that fires a missile and returns.\n\n**2 is correct.** A soft kill disables the drone without physically destroying it, by jamming its control and navigation signals or by feeding it false signals (spoofing).\n\n**3 is correct.** A hard kill physically destroys the drone, with guns, missiles or a laser-based directed energy weapon.\n\n**Also learn:** DRDO's counter-drone system combines detection with both soft kill and laser-based hard kill, and its technology was transferred to Bharat Electronics Limited. Lasers are attractive against swarms because each shot costs little, but they need a clear line of sight and lose power in fog, dust and rain.",
+   "whyLikely": "Asked in 2020 (what drones can do), 2025 (types of UAV) and 2026 (drone swarms); the vocabulary of drone warfare, loitering munitions, soft kill and hard kill, has not been asked.",
+   "newFact": "A loitering munition is a one-way attack drone; jamming or spoofing is a soft kill and physical destruction, as by a laser, is a hard kill.",
+   "facts": [
+    {
+     "claim": "DRDO's counter-drone technology covers detection, soft kill (jamming the communication links of the drone) and hard kill (laser-based hard kill to destroy the drone); the technology was transferred to BEL.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1739951"
+    },
+    {
+     "claim": "A loitering munition is an unmanned aerial weapon with a built-in warhead that loiters over the target area and attacks by crashing into the target.",
+     "basis": "Standard defence reference: IISS, The Military Balance (definitions of uninhabited and one-way attack systems)"
+    },
+    {
+     "claim": "A laser beam is scattered and absorbed by fog, dust and rain, and needs a clear line of sight to the target.",
+     "basis": "NCERT Class 12 Physics (scattering of light); standard text on directed energy weapons"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-04",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--defence-technology-and-drones--indian-defence-platforms-what-each-is-and-whether-india-buil",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "pairs-code",
+   "difficulty": "easy",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Equipment in service with India's armed forces) |  | List II (Country where it was originally designed) |\n|---|---|---|---|\n| A. | K9 Vajra-T self-propelled howitzer | 1. | Israel |\n| B. | S-400 Triumf air defence system | 2. | France |\n| C. | Heron unmanned aerial vehicle | 3. | South Korea |\n| D. | Rafale fighter aircraft | 4. | Russia |\n\nCode:",
+   "options": {
+    "a": "A-4, B-3, C-2, D-1",
+    "b": "A-3, B-4, C-2, D-1",
+    "c": "A-2, B-1, C-4, D-3",
+    "d": "A-3, B-4, C-1, D-2"
+   },
+   "answer": "d",
+   "explanation": "All four are in Indian service, and each comes from a different country.\n\n**A-3.** The K9 Vajra-T is the Indian version of South Korea's K9 howitzer. The first ten guns came from Hanwha of South Korea in kit form, and the rest are built by Larsen & Toubro at Hazira in Gujarat.\n\n**B-4.** The S-400 Triumf long-range air defence system is Russian.\n\n**C-1.** The Heron is a medium-altitude, long-endurance UAV made by Israel Aerospace Industries.\n\n**D-2.** The Rafale is built by Dassault Aviation of France.\n\n**Also learn:** The M777 ultra-light howitzer, inducted along with the K9, is American and is assembled in India by BAE Systems with Mahindra Defence. The BrahMos supersonic cruise missile is an India-Russia joint venture, and the MRSAM surface-to-air missile was developed jointly by DRDO and Israel Aerospace Industries. An imported design built in India under licence still counts as 'manufactured in India', which is how the 2026 paper treated the Su-30 MKI and the T-90.",
+   "whyLikely": "Asked in 2016 (a naval vessel), 2025 (roles of aircraft) and 2026 (which hardware is made in India); where the better-known imported systems come from has not been asked.",
+   "newFact": "K9 Vajra-T is of South Korean design, the S-400 Russian, the Heron Israeli and the Rafale French.",
+   "facts": [
+    {
+     "claim": "The first ten K9 Vajra guns were imported from Hanwha Techwin of South Korea in semi-knocked-down state and assembled by L&T, the rest being largely manufactured in India; the M777 howitzers were procured from the USA and are assembled in India by BAE Systems with Mahindra Defence.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=1552297"
+    },
+    {
+     "claim": "K9 Vajra-T guns are made at the L&T Armoured Systems Complex at Hazira, Gujarat.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1599550"
+    },
+    {
+     "claim": "The S-400 Triumf is a Russian air defence system; the Heron UAV is made by Israel Aerospace Industries; the Rafale is made by Dassault Aviation, France; BrahMos is an India-Russia joint venture; MRSAM was jointly developed by DRDO and IAI.",
+     "basis": "Ministry of Defence, Annual Report (sections on the three Services and DRDO); India Year Book, chapter 'Defence'"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-05",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--defence-technology-and-drones--military-aircraft-generations-roles-and-stealth",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to fifth-generation fighter aircraft, consider the following statements:\n\n1. 'Supercruise' is the ability of such an aircraft to fly at supersonic speed for a sustained period without using its afterburners.\n\n2. India's Advanced Medium Combat Aircraft (AMCA), planned as a fighter of this generation, is being developed under a programme executed by the Aeronautical Development Agency.\n\n3. Under the execution model approved for the AMCA in 2025, private companies as well as public sector undertakings can bid to build it.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "A fifth-generation fighter combines stealth, supercruise and the fusion of data from all its sensors.\n\n**1 is correct.** An afterburner gives extra thrust by burning fuel in the jet pipe, at a heavy cost in fuel and with a large heat signature. Supercruise means staying supersonic without it.\n\n**2 is correct.** The AMCA is India's fifth-generation fighter programme, and the Aeronautical Development Agency (ADA), which also designed the Tejas, executes it.\n\n**3 is correct.** The execution model approved by the Raksha Mantri in May 2025 lets Indian companies of the private and the public sector bid on equal terms, alone, as a joint venture or as a consortium.\n\n**Also learn:** The plan is to build five AMCA prototypes, followed by series production. Fighters of this generation in service elsewhere are the F-22 and F-35 (USA), the Su-57 (Russia) and the J-20 (China). The Rafale, the Su-30 MKI and the Tejas are of the fourth or '4.5' generation.",
+   "whyLikely": "Asked in 2024 (which fighters are fifth generation), 2025 (roles of aircraft) and 2026 (stealth); India's own fifth-generation programme, and supercruise, the other mark of the generation, have not been asked.",
+   "newFact": "Supercruise is sustained supersonic flight without afterburner; the AMCA is executed by the Aeronautical Development Agency, with private and public companies both allowed to bid.",
+   "facts": [
+    {
+     "claim": "The Raksha Mantri approved the AMCA Programme Execution Model on 27 May 2025; the Aeronautical Development Agency (ADA) is to execute the programme through industry partnership; private and public sectors get equal opportunity on a competitive basis and may bid independently, as a joint venture or as consortia.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2131528"
+    },
+    {
+     "claim": "The AMCA programme is to build fifth-generation fighter aircraft in India; five prototypes are planned, followed by series production.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132250"
+    },
+    {
+     "claim": "Supercruise is sustained supersonic flight without the use of afterburner; F-22, F-35, Su-57 and J-20 are fifth-generation fighters.",
+     "basis": "Standard defence reference: Jane's All the World's Aircraft; IISS, The Military Balance"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk29-science-tech-06",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--materials-and-display-technology--lighting-and-display-technologies-oled-led-sodium-lamps-phos",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In most LED lamps used for household lighting, the white light is produced by",
+   "options": {
+    "a": "a blue light-emitting diode whose light excites a coating of phosphor",
+    "b": "a tungsten filament heated inside a bulb filled with a halogen gas",
+    "c": "an electric discharge passed through mercury vapour at low pressure",
+    "d": "a single diode whose semiconductor emits all the colours of white light"
+   },
+   "answer": "a",
+   "explanation": "A light-emitting diode gives out light of nearly one colour, fixed by its semiconductor, so no single LED is white. That rules out (d). White LED lamps start with a blue LED: part of its light falls on a phosphor coating, which glows in the other colours, and the mixture looks white. So **(a) is correct**.\n\n(b) describes a halogen lamp, a kind of incandescent bulb. (c) describes a fluorescent tube or CFL, where the ultraviolet light from mercury vapour makes a phosphor glow.\n\n**Also learn:** Red and green LEDs existed for decades, but the blue LED, made from gallium nitride, came only in the 1990s. Isamu Akasaki, Hiroshi Amano and Shuji Nakamura won the 2014 Nobel Prize in Physics for it. Unlike CFLs, LED lamps contain no mercury. In an LCD screen the liquid crystals give no light of their own and need a backlight, while each OLED pixel emits its own light.",
+   "whyLikely": "Asked in 2017 (OLED), 2021 (sodium and LED street lights) and 2025 (rare earth phosphors); how an LED lamp actually makes white light, which joins LEDs and phosphors, has not been asked.",
+   "newFact": "White LED lamps use a blue LED with a phosphor coating; a single LED emits nearly one colour.",
+   "facts": [
+    {
+     "claim": "LEDs emit nearly monochromatic light and are not inherently white; white light is obtained by phosphor conversion or by mixing red, green and blue LEDs.",
+     "basis": "https://www.energy.gov/eere/ssl/led-basics"
+    },
+    {
+     "claim": "White LED lamps can be made by using blue light to excite a phosphor, or by combining red, green and blue LEDs; the 2014 Nobel Prize in Physics went to Akasaki, Amano and Nakamura for efficient blue LEDs (gallium nitride), invented in the early 1990s.",
+     "basis": "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
+    },
+    {
+     "claim": "Fluorescent lamps work by a discharge through mercury vapour whose ultraviolet light excites a phosphor; LCDs need a backlight while OLEDs are self-emitting.",
+     "basis": "NCERT Class 12 Physics, chapter 'Semiconductor Electronics' (LEDs); standard text on lighting"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-07",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--digital-platforms-security-and-connected-devices--india-stack-open-apis-and-open-source-public-digital-platfor",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "The Account Aggregator framework is the consent-based data-sharing layer of India Stack. With reference to it, consider the following statements:\n\n1. An Account Aggregator is an entity regulated by the Reserve Bank of India and licensed as a non-banking financial company.\n\n2. It passes a customer's financial information from one institution to another only with the consent of the customer.\n\n3. It can read the customer's financial information and use it to offer loans of its own.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 2 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "India Stack has three layers: identity (Aadhaar, e-KYC), payments (UPI) and data. The Account Aggregator (AA) network is the data layer.\n\n**1 is correct.** An AA is an RBI-regulated entity holding an NBFC-AA licence.\n\n**2 is correct.** It carries a person's financial data, such as bank statements, from the institution that holds it to another regulated institution, say a lender, and only on that person's consent, given separately for each use.\n\n**3 is not correct.** An AA is 'data-blind'. The data is encrypted by the sender and can be decrypted only by the recipient, so the AA cannot see it, store it or aggregate it, and it does not lend.\n\n**Also learn:** The institution that holds the data is called a Financial Information Provider and the one that receives it a Financial Information User. The network began in 2021 with eight large banks. Consent can be withdrawn. The idea behind it is called DEPA, the Data Empowerment and Protection Architecture.",
+   "whyLikely": "Asked in 2018 (Aadhaar's open APIs) and 2022 (public apps on open-source platforms); the data-sharing layer of India Stack, the Account Aggregator, has not been asked.",
+   "newFact": "An Account Aggregator is an RBI-licensed NBFC that moves financial data only on the customer's consent and cannot itself read or store the data.",
+   "facts": [
+    {
+     "claim": "An Account Aggregator is a type of RBI-regulated entity (with an NBFC-AA licence) that helps an individual share information from one financial institution to another regulated institution in the AA network; data cannot be shared without the individual's consent.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753713"
+    },
+    {
+     "claim": "Account Aggregators cannot see the data; it is encrypted by the sender and can be decrypted only by the recipient; they cannot 'aggregate' it; the system started with eight of India's largest banks in 2021.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753713"
+    },
+    {
+     "claim": "Financial Information Providers and Financial Information Users are the two ends of the AA framework; consent can be revoked.",
+     "basis": "RBI Master Direction: Non-Banking Financial Company - Account Aggregator (Reserve Bank) Directions, 2016"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk29-science-tech-08",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": false,
+   "concept": "science-tech--vaccines-and-immunity--vaccine-platforms-viral-vector-mrna-and-inactivated",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-how-many",
+   "difficulty": "hard",
+   "stem": "Consider the following vaccines:\n\n1. BCG vaccine\n\n2. Injectable polio vaccine (IPV)\n\n3. Hepatitis B vaccine\n\n4. Tetanus and adult diphtheria (Td) vaccine\n\nHow many of the above are live attenuated vaccines?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "A live attenuated vaccine contains a living but weakened form of the germ. The other classic platforms use a killed germ, a part of it, or its inactivated toxin.\n\n**Only BCG is live attenuated.** It contains a weakened strain of *Mycobacterium bovis*.\n\n**IPV is an inactivated (killed) vaccine.** It is the oral polio vaccine (OPV) that is live attenuated.\n\n**The hepatitis B vaccine is a recombinant subunit vaccine.** It contains only the surface antigen of the virus, made in yeast by genetic engineering.\n\n**Td is a toxoid vaccine.** It contains the inactivated toxins of the tetanus and diphtheria bacteria.\n\n**Also learn:** The measles-rubella and rotavirus vaccines of the Universal Immunisation Programme are also live attenuated. Live vaccines generally give strong, long-lasting immunity but may not suit people with weak immune systems. In viral vector vaccines a harmless virus carries the gene of the antigen, and in mRNA vaccines the cell is given the mRNA to make the antigen itself.",
+   "whyLikely": "Asked in 2021 (recombinant vector vaccines) and 2022 (platforms of the COVID-19 vaccines); the platforms of the routine childhood vaccines, live, killed, subunit and toxoid, have not been asked.",
+   "newFact": "BCG (and OPV) are live attenuated; IPV is inactivated, hepatitis B vaccine is a recombinant subunit made in yeast, and tetanus-diphtheria vaccines are toxoids.",
+   "facts": [
+    {
+     "claim": "There are two polio vaccines: the oral polio vaccine and the inactivated polio vaccine.",
+     "basis": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis"
+    },
+    {
+     "claim": "Tetanus is prevented with tetanus-toxoid-containing vaccines.",
+     "basis": "https://www.who.int/news-room/fact-sheets/detail/tetanus"
+    },
+    {
+     "claim": "Hepatitis B vaccine is a recombinant vaccine produced from yeast.",
+     "basis": "NCERT Class 12 Biology, chapter 'Human Health and Disease' (vaccination and immunisation)"
+    },
+    {
+     "claim": "BCG is a live attenuated strain of Mycobacterium bovis; OPV, measles, rubella and rotavirus vaccines are live attenuated; IPV is a killed vaccine; diphtheria and tetanus vaccines are toxoids.",
+     "basis": "Standard text: Park's Textbook of Preventive and Social Medicine (immunising agents); Ministry of Health and Family Welfare, Immunization Handbook for Medical Officers"
+    },
+    {
+     "claim": "A live-attenuated vaccine uses a living but weakened version of the germ and may not suit people with compromised immune systems; viral vector vaccines use a safe virus to deliver the antigen's instructions.",
+     "basis": "https://www.who.int/news-room/feature-stories/detail/the-race-for-a-covid-19-vaccine-explained"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-09",
+   "mock": "mock-2029",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "difficulty": "medium",
+   "stem": "With reference to communication satellites in low Earth orbit (LEO), of the kind used to provide broadband internet, consider the following statements:\n\n1. Each of them takes about 24 hours to complete one orbit, and so appears fixed in the sky.\n\n2. Signals relayed through them suffer a longer delay than signals relayed through geostationary satellites.\n\n3. Three of them, suitably placed, are enough to cover nearly the whole of the Earth.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "All three statements describe geostationary satellites, not satellites in low Earth orbit.\n\n**1 is not correct.** A LEO satellite flies below 2,000 km and circles the Earth in about 90 minutes. It is the geostationary satellite, about 35,786 km above the equator, that takes a day for one orbit and appears fixed.\n\n**2 is not correct.** The signal has far less distance to travel, so the delay (latency) is much shorter.\n\n**3 is not correct.** Each LEO satellite sees only a small patch of the Earth and soon moves on. Continuous service needs a constellation of hundreds or thousands of satellites that pass the user from one to the next. Three satellites are enough only from geostationary height.\n\n**Also learn:** A dish for a geostationary satellite stays pointed at one spot, while a LEO terminal must follow moving satellites. Large constellations add to space debris and leave streaks in the images of astronomers.",
+   "whyLikely": "Static new ground: low Earth orbit and satellite broadband have never been asked (the bank has orbits only through IRNSS in 2018). Constellations in LEO and satellites that talk directly to phones are the growing form of satellite communication.",
+   "newFact": "LEO satellites orbit in about 90 minutes below 2,000 km, give a shorter signal delay than geostationary satellites, and must work as large constellations.",
+   "facts": [
+    {
+     "claim": "A low Earth orbit is under 2,000 km; satellites there complete an orbit in about 90 minutes; communication satellites in LEO work as a constellation to give continuous coverage. Geostationary satellites are at 35,786 km above the equator, take 23 hours 56 minutes per orbit, appear stationary, and let antennas on Earth stay in a fixed position; far fewer satellites are needed from that height.",
+     "basis": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+     "claim": "The delay of a radio signal is its path length divided by the speed of light, so a path of under 2,000 km gives a much shorter delay than one of about 36,000 km.",
+     "basis": "NCERT Class 12 Physics, chapter 'Electromagnetic Waves' (speed of electromagnetic waves)"
+    },
+    {
+     "claim": "Three geostationary satellites placed 120 degrees apart can cover nearly the whole Earth except the polar regions.",
+     "basis": "Standard text: Dennis Roddy, Satellite Communications (the geostationary orbit); first proposed by Arthur C. Clarke, 1945"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-10",
+   "mock": "mock-2029",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": "sci-017",
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to small modular reactors (SMRs), consider the following statements:\n\n1. An SMR is a fission reactor, typically of up to 300 MWe, whose design allows it to be manufactured in a factory.\n\n2. The Bharat Small Modular Reactor (BSMR-200) being designed in India is a pressurised water reactor.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "A small modular reactor is an ordinary fission reactor made small enough to be built in a factory.\n\n**1 is correct.** An SMR typically produces up to 300 MWe, against 700 MWe or more for a large reactor. Its modular design allows manufacture in a factory, quicker construction and the adding of units in phases.\n\n**2 is correct.** BSMR-200, a 220 MWe unit, is a pressurised water reactor, cooled and moderated by ordinary water. It is not a pressurised heavy water reactor, the type that makes up most of India's fleet, and it is not a fast breeder.\n\n**Also learn:** The Nuclear Energy Mission of the Union Budget 2025-26 set aside Rs 20,000 crore and aims at having at least five indigenous SMRs working by 2033. The other designs are the 55 MWe SMR-55 and a high temperature gas cooled reactor meant to supply heat for making hydrogen. The wider national goal is 100 GW of nuclear capacity by 2047.",
+   "whyLikely": "Hook sci-017: the Nuclear Energy Mission aims at five indigenous small modular reactors by 2033, so the subject will be in the news through 2028-29. Small modular reactors have never been asked.",
+   "newFact": "An SMR is a factory-built fission reactor of up to about 300 MWe; India's BSMR-200 is a pressurised water reactor of 220 MWe.",
+   "facts": [
+    {
+     "claim": "SMRs typically generate up to 300 MWe through nuclear fission; their compact, modular design enables factory-based manufacturing, faster construction and phased deployment; large conventional reactors are of 700 to 1,600 MW; India mainly uses pressurised heavy water reactors.",
+     "basis": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9724_20260828_10354401.pdf"
+    },
+    {
+     "claim": "Under the Nuclear Energy Mission of the Union Budget 2025-26, Rs 20,000 crore is allocated for SMRs with the objective of at least five indigenous SMRs by 2033; BARC is designing the 220 MWe BSMR-200, the 55 MWe SMR-55 and a high temperature gas cooled reactor of up to 5 MWth for hydrogen production; BSMR-200 is an indigenous pressurised water reactor; the goal is 100 GW of nuclear power by 2047.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294814"
+    },
+    {
+     "claim": "Light water reactors, of which the pressurised water reactor is one type, use normal water as both coolant and neutron moderator.",
+     "basis": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk29-science-tech-11",
+   "mock": "mock-2029",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "'Air-independent propulsion', a technology that DRDO has developed using fuel cells, is meant to",
+   "options": {
+    "a": "let a diesel-electric submarine stay under water for much longer",
+    "b": "let a fighter aircraft fly where the air is too thin for jet engines",
+    "c": "drive a torpedo at very high speed inside a bubble of gas",
+    "d": "power a rocket stage in space, where there is no air to burn fuel"
+   },
+   "answer": "a",
+   "explanation": "A conventional submarine runs on batteries under water. To recharge them it must come up near the surface and run its diesel engines, which need air, and that is when it is easiest to detect.\n\n**(a) is correct.** Air-independent propulsion (AIP) makes electricity on board without air from the atmosphere, so the boat can stay submerged several times longer. In the system of DRDO's Naval Materials Research Laboratory, fuel cells combine hydrogen with oxygen carried on board, and the hydrogen is generated on the boat itself.\n\n**(d)** is tempting because a rocket also carries its own oxidiser, but the term is not used for rockets. **(b)** and **(c)** have nothing to do with it.\n\n**Also learn:** A fuel cell has few moving parts and is quiet, which suits a submarine. A nuclear-powered submarine needs no AIP: its reactor needs no air, and it can stay under water for months. AIP adds endurance, not speed.",
+   "whyLikely": "Static new ground: never asked. UPSC asked which submarines India builds (2026) and what a named naval vessel is (2016), but not what separates a conventional submarine from a nuclear one; air-independent propulsion is that dividing line.",
+   "newFact": "Air-independent propulsion lets a diesel-electric submarine generate power without surfacing for air; DRDO's version uses fuel cells with hydrogen generated on board.",
+   "facts": [
+    {
+     "claim": "The Air Independent Propulsion system is being developed by the Naval Materials Research Laboratory of DRDO; AIP enhances the submerged endurance of a diesel-electric submarine several fold; the fuel cell-based AIP of NMRL is unique in that the hydrogen is generated on board.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1703456"
+    },
+    {
+     "claim": "A diesel-electric submarine must snorkel or surface to run its diesel engines and recharge its batteries; a nuclear-powered submarine does not need atmospheric air for propulsion.",
+     "basis": "Standard defence reference: IISS, The Military Balance (submarine categories); Indian Navy descriptions of SSK and SSN"
+    },
+    {
+     "claim": "A fuel cell converts the chemical energy of hydrogen directly into electricity, giving out only water and heat; fuel cells are quiet in operation as they have few moving parts.",
+     "basis": "https://www.energy.gov/eere/fuelcells/fuel-cells"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-12",
+   "mock": "mock-2029",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-how-many",
+   "difficulty": "medium",
+   "stem": "With reference to CAR-T cell therapy, consider the following statements:\n\n1. In it, T cells, a type of immune cell, are genetically modified so that they attach to cancer cells and attack them.\n\n2. It is a vaccine given to healthy persons to prevent cancer.\n\n3. India's first indigenous CAR-T cell therapy was developed by IIT Bombay and Tata Memorial Hospital with an industry partner.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "CAR-T cell therapy turns a patient's own immune cells into a targeted treatment for cancer.\n\n**1 is correct.** A gene is put into T cells so that they make a chimeric antigen receptor (CAR), a protein that latches on to cancer cells. The modified cells are multiplied and given back to the patient, where they attack the cancer.\n\n**2 is not correct.** It is a treatment for people who already have cancer, prepared separately for each patient.\n\n**3 is correct.** The therapy launched in April 2024 came from IIT Bombay and Tata Memorial Hospital with the start-up ImmunoACT.\n\n**Also learn:** 'Autologous' means that the cells come from the patient's own body. CAR-T therapy began with cancers of the blood. Because it works by adding a gene to cells, it is classed as a cell-based gene therapy; it is different from the CRISPR therapy for sickle cell disease launched in 2025, which edits a gene.",
+   "whyLikely": "Static new ground: never asked. UPSC asked B cells and T cells (2022), monoclonal antibodies (2025) and genetic medicine (2026); CAR-T cell therapy joins all three, and India now makes its own.",
+   "newFact": "CAR-T therapy gives a patient's T cells a gene for a receptor that attaches to cancer cells; India's first indigenous one came from IIT Bombay and Tata Memorial Hospital with ImmunoACT.",
+   "facts": [
+    {
+     "claim": "CAR T cell therapy is a cell-based gene therapy; it introduces a gene into a person's T cells, a type of immune cell; the gene makes a protein, the chimeric antigen receptor, that attaches to cancer cells, so that the modified cells attack cancer cells.",
+     "basis": "https://medlineplus.gov/genetics/understanding/therapy/othergenetictherapy/"
+    },
+    {
+     "claim": "The President launched India's first home-grown anti-cancer CAR-T cell therapy at IIT Bombay on 4 April 2024; it was developed by IIT Bombay and Tata Memorial Hospital in association with the industry partner ImmunoACT; it was described as the world's most affordable CAR-T cell therapy; ImmunoACT's autologous CAR-T therapies begin with blood cancers.",
+     "basis": "https://pib.gov.in/PressReleasePage.aspx?PRID=2017169"
+    },
+    {
+     "claim": "BIRSA 101, launched in November 2025, is a CRISPR-based gene therapy for sickle cell disease.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191740"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-13",
+   "mock": "mock-2029",
+   "kind": "new",
+   "spare": false,
+   "concept": null,
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "Which of the following statements with regard to the Venus Orbiter Mission of ISRO is/are correct?\n\n1. It is designed to study the surface and the atmosphere of Venus from an orbit around the planet.\n\n2. Its design includes aerobraking, in which the drag of the planet's atmosphere is used to change the orbit of the spacecraft.\n\n3. The planet it is to study has a hotter surface than Mercury, though Mercury is nearer to the Sun.\n\nSelect the answer using the code given below:",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2",
+    "c": "2 and 3",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "The Union Cabinet approved the Venus Orbiter Mission in September 2024. It is India's first mission to Venus.\n\n**1 is correct.** It is an orbiter. From orbit it is to study the surface of the planet and what lies under it, its atmosphere, and how the Sun affects that atmosphere.\n\n**2 is correct.** In aerobraking the spacecraft dips into the upper atmosphere again and again, and the drag lowers its orbit while saving fuel. ISRO is attempting it for the first time.\n\n**3 is correct.** Venus is the hottest planet, about 467 degrees Celsius at the surface, because its thick atmosphere, mostly carbon dioxide, traps heat in a runaway greenhouse effect.\n\n**Also learn:** Venus spins in the opposite direction to most planets, so the Sun rises there in the west. The pressure at its surface is about 93 times that at sea level on the Earth. Its surface has been mapped by radar, because thick clouds hide it from cameras.",
+   "whyLikely": "Static new ground with a scheduled mission: Venus has never been asked in 2016-2026. The mission was approved in 2024 with a launch opportunity in March 2028, so it will be in the news through 2028-29, and UPSC's habit with a mission is to ask its purpose and its method.",
+   "newFact": "India's Venus mission is an orbiter that is to use aerobraking; Venus, with its carbon dioxide atmosphere, is hotter than Mercury.",
+   "facts": [
+    {
+     "claim": "The Union Cabinet approved the Venus Orbiter Mission on 18 September 2024; it is to orbit a scientific spacecraft around Venus for better understanding of the Venusian surface and subsurface, atmospheric processes and the influence of the Sun on the Venusian atmosphere; it is expected to be accomplished on the opportunity available in March 2028.",
+     "basis": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2055982"
+    },
+    {
+     "claim": "The Venus Orbiter Mission is targeted for launch in March 2028; it will attempt aerobraking and advanced thermal management, technologies undertaken by ISRO for the first time.",
+     "basis": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158973&ModuleId=3&reg=3&lang=1"
+    },
+    {
+     "claim": "Venus is the hottest planet in the solar system, about 467 degrees Celsius at the surface, hotter than Mercury; its atmosphere is mostly carbon dioxide and traps heat in a runaway greenhouse effect; surface pressure is about 93 times that at sea level on Earth; it spins in the opposite direction to most planets; the Magellan spacecraft mapped its surface by radar.",
+     "basis": "https://science.nasa.gov/venus/venus-facts/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "slot": "mk29-science-tech-14",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": true,
+   "concept": "science-tech--biotechnology-and-genetic-engineering--gm-crops-in-india-bt-cotton-bollgard-and-gm-mustard",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to Bt cotton, consider the following statements:\n\n1. In the bacterium *Bacillus thuringiensis*, the Bt toxin exists as an inactive protoxin, which is converted into its active form in the alkaline gut of the insect.\n\n2. The proteins encoded by the genes cryIAc and cryIIAb control cotton bollworms.\n\n3. In India, proposals for the environmental release of a genetically modified crop are appraised by a committee that functions under the Ministry of Agriculture and Farmers Welfare.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Bt cotton carries insect-killing 'cry' genes taken from the soil bacterium *Bacillus thuringiensis*.\n\n**1 is correct.** The bacterium makes the toxin as inactive protoxin crystals. In the alkaline gut of a caterpillar the crystals dissolve and the toxin becomes active; it binds to the cells lining the midgut and makes pores in them, and the insect dies. This is also why the toxin does not kill the bacterium itself.\n\n**2 is correct.** The toxins are specific to insect groups: cryIAc and cryIIAb act on cotton bollworms, while cryIAb acts on the corn borer.\n\n**3 is not correct.** The Genetic Engineering Appraisal Committee (GEAC) functions in the Ministry of Environment, Forest and Climate Change, under rules made in 1989 under the Environment (Protection) Act, 1986.\n\n**Also learn:** Bt cotton was approved for commercial cultivation in India in 2002. Different Bt toxins act on different insect groups: moths and butterflies (lepidopterans), beetles (coleopterans) and flies and mosquitoes (dipterans).",
+   "whyLikely": "Asked in 2018 (GM mustard) and 2021 (Bollgard as a GM technology); how the Bt toxin works, which gene acts on which pest, and who clears a GM crop have not been asked.",
+   "newFact": "Bt toxin is an inactive protoxin activated in the insect's alkaline gut; cryIAc and cryIIAb act on bollworms; the GEAC sits in the Environment Ministry.",
+   "facts": [
+    {
+     "claim": "Bt toxin protein exists as inactive protoxins; in the insect the alkaline pH of the gut solubilises the crystals and activates the toxin, which binds to midgut epithelial cells and creates pores, causing death.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology and its Applications' (Bt cotton)"
+    },
+    {
+     "claim": "The proteins encoded by cryIAc and cryIIAb control cotton bollworms, and that of cryIAb controls the corn borer; Bt toxins act on lepidopterans, coleopterans and dipterans.",
+     "basis": "NCERT Class 12 Biology, chapter 'Biotechnology and its Applications' (Bt cotton)"
+    },
+    {
+     "claim": "The Genetic Engineering Appraisal Committee functions in the Ministry of Environment, Forest and Climate Change under the Rules of 1989 framed under the Environment (Protection) Act, 1986.",
+     "basis": "Rules for the Manufacture, Use, Import, Export and Storage of Hazardous Micro-organisms, Genetically Engineered Organisms or Cells, 1989 (rule 4); NCERT Class 12 Biology, 'Biotechnology and its Applications' (GEAC)"
+    },
+    {
+     "claim": "Bt cotton was approved for commercial cultivation in India in 2002.",
+     "basis": "Economic Survey 2011-12, chapter on agriculture (Bt cotton, introduced in 2002); UPSC 2021 GS Q67 treats Bollgard I and II as GM crop technologies"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "slot": "mk29-science-tech-15",
+   "mock": "mock-2029",
+   "kind": "concept",
+   "spare": true,
+   "concept": "science-tech--biotechnology-and-genetic-engineering--mitochondrial-replacement-therapy-three-parent-babies",
+   "hook": null,
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to mitochondrial replacement therapy, consider the following statements:\n\n1. Mitochondria carry a small amount of DNA of their own, separate from the DNA in the nucleus of the cell.\n\n2. In a child born after this therapy, the DNA in the nucleus comes from the woman who donated the healthy mitochondria.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "The therapy rests on the fact that a cell has two sets of DNA.\n\n**1 is correct.** Almost all our genes are in the nucleus, but the mitochondria, which release energy for the cell, have a small circular DNA of their own. Faults in it cause mitochondrial diseases.\n\n**2 is not correct.** It is the other way round. The nuclear genetic material, which decides the child's traits, comes from the intending mother and father. Only the healthy mitochondria come from the donor's egg. That is why the phrase 'three-parent baby' overstates the donor's share.\n\n**Also learn:** The two approved techniques are maternal spindle transfer, done before fertilisation, and pronuclear transfer, done after it. The United Kingdom was the first country to regulate mitochondrial donation. Because mitochondria pass down through the egg, mitochondrial DNA is used to trace the maternal line of descent.",
+   "whyLikely": "Asked in 2020 (pronuclear transfer) and 2021 (when the therapy is done and who passes on the disease); whose DNA the child actually carries has not been asked.",
+   "newFact": "Mitochondria have their own DNA; after mitochondrial replacement the child's nuclear DNA is from the two parents and only the mitochondria are from the donor.",
+   "facts": [
+    {
+     "claim": "In mitochondrial donation, eggs or embryos are created using the parents' nuclear genetic material and healthy donated mitochondria; the two techniques are maternal spindle transfer and pronuclear transfer; the UK is the first country to regulate mitochondrial donation.",
+     "basis": "https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/"
+    },
+    {
+     "claim": "Mitochondria contain their own circular DNA.",
+     "basis": "NCERT Class 11 Biology, chapter 'Cell: The Unit of Life' (mitochondria)"
+    },
+    {
+     "claim": "Mitochondrial DNA is inherited through the egg, that is, from the mother.",
+     "basis": "Standard text: Alberts et al., Molecular Biology of the Cell (maternal inheritance of mitochondria); https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/"
+    }
+   ],
+   "asOf": null
+  }
+ ],
+ "notes": [
+  "Hooks: only two science hooks are marked for the later years (sci-013 for 2028, sci-017 for 2029). So in mock-2028 one of four new slots uses a hook and three are static new ground; in mock-2029 one of five uses a hook and four are static. The spec asked for about half.",
+  "Hooks not used although marked science-tech, because the other hooks file carries the same event for another subject: sci-015 (SHANTI Act, also eco-008), sci-018 (AI Impact Summit, also ir-019), sci-020 (data protection rules, also pol-023).",
+  "Topic hints: no science hook is on defence technology, so mk27-science-tech-11 (hint defence-tech) is on NISAR and mk28-science-tech-10 (hint defence-tech) is on the Bharatiya Antariksh Station; mk27-science-tech-09 (hint it-communication) is on the IceCube neutrino observatory. The 2027 mock therefore has no defence or IT question from this group.",
+  "mk27-science-tech-07: a how-many question with five rows, options 'Only two / Only three / Only four / All five'. Check that the app shows this option set properly.",
+  "mk27-science-tech-04: the flow-battery and solid-state battery claims rest on a standard text (IEA roadmap); the US Department of Energy pages would not open. The explanation says sodium-ion cells 'generally' hold less energy per kg than lithium-ion.",
+  "mk29-science-tech-03 (loitering munition) and mk29-science-tech-05 (supercruise): the definitions rest on standard defence references, not on a page I opened. The DRDO soft-kill and hard-kill terms and the AMCA facts are from PIB.",
+  "mk29-science-tech-06: the stem says 'most LED lamps used for household lighting'. The DOE and Nobel pages confirm the blue LED plus phosphor method but do not use the word 'most'.",
+  "mk29-science-tech-14 (spare): that the Genetic Engineering Appraisal Committee works under the environment ministry rests on the 1989 Rules; the committee's site would not open.",
+  "mk29-science-tech-01: the definitions of proteome and metabolome rest on a standard text (genome.gov would not open); exome and epigenome are from MedlinePlus.",
+  "mk28-science-tech-12 (spare): the quantum key distribution and speed-up statements rest on a standard text; the NIST standards and the UN year were checked on the web.",
+  "mk28-science-tech-09: cadmium as the control-rod absorber and heavy water as moderator rest on the older NCERT Class 12 Physics chapter 'Nuclei' (the reactor section was dropped in the 2022 rationalisation); natural uranium and thorium-232 are from a PIB background paper of 28 August 2026.",
+  "mk28-science-tech-10 and mk29-science-tech-13 describe scheduled things as planned (station operational by 2035, Moon landing by 2040, Venus mission designed to use aerobraking). If a target year is revised before the mock is used, statement 3 of mk28-science-tech-10 needs a look.",
+  "mk29-science-tech-10: both statements are correct. The '300 MWe' and 'factory' definition is from the PIB background paper of 28 August 2026; the IAEA page that defines small modular reactors would not open.",
+  "mk29-science-tech-11: that a diesel-electric submarine must snorkel to recharge and that a nuclear submarine needs no air rest on standard references; the DRDO facts are from PIB (2021).",
+  "mk27-science-tech-09: the line on the India-based Neutrino Observatory (proposed in Theni district) is from memory and sits only in 'Also learn'; the key does not depend on it.",
+  "Explanations run 140 to 160 words; a few 'Also learn' lines carry facts from the same official pages as the key, and a few from standard texts as marked in the facts."
+ ]
+}

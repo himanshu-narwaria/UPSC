@@ -1,0 +1,2085 @@
+{
+ "group": "geography",
+ "subjects": [
+  "geography"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "mocks": {
+  "mock-2027": {
+   "label": "Mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 13,
+   "spares": 2,
+   "formats": {
+    "statement-reason": 1,
+    "pairs-code": 2,
+    "direct": 2,
+    "statements-code": 8
+   },
+   "slots": [
+    {
+     "slot": "mk27-geography-01",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--india-hills-coasts-islands-and-state-boundaries--coasts-shaped-by-changes-in-sea-level",
+      "name": "Coasts shaped by changes in sea level",
+      "theme": "India: hills, coasts, islands and State boundaries",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2026
+      ],
+      "core": "Parts of India's coast record the sea moving relative to the land: the Rann of Kutch is marshland left by repeated falls in sea level over a former shallow arm of the sea, and parts of the western coast are understood to have been submerged by tectonic movement.",
+      "twist": "2023 asked the best example of repeated falls in sea level creating marshland (Rann of Kutch, against mangroves and salt pans); 2026 listed submergence of the western coast as a Peninsular Block feature.",
+      "pyqs": [
+       {
+        "id": "2023-gs-005",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Which one of the following is the best example of repeated falls in sea level, giving rise to present-day extensive marshland?",
+        "options": {
+         "a": "Bhitarkanika Mangroves",
+         "b": "Marakkanam Salt Pans",
+         "c": "Naupada Swamp",
+         "d": "Rann of Kutch"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-034",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following geographical features or phenomena is/are associated with the Peninsular Block of India?\n\n1. Submergence of parts of the western coast due to tectonic activity\n2. Presence of residual mountain ranges such as the Veliconda hills and Mahendragiri hills\n3. Deep, V-shaped river valleys formed by fast-flowing rivers\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-02",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-places",
+     "concept": {
+      "id": "geography--india-hills-coasts-islands-and-state-boundaries--counting-states-boundaries-routes-and-features-spread-over-s",
+      "name": "Counting States: boundaries, routes and features spread over States",
+      "theme": "India: hills, coasts, islands and State boundaries",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2026
+      ],
+      "core": "Uttar Pradesh borders eight States (the most); Sikkim and Meghalaya each border only one State; West Bengal, not Rajasthan, has the longest international border. A road trip from Kohima to Kottayam must cross at least seven States, and the Western Ghats run through six States.",
+      "twist": "2017 asked it twice: the minimum number of States on a Kohima-Kottayam drive, and how many States the Himalayas, Western Ghats and Pulicat span; 2026 asked which statements on UP, Rajasthan and Sikkim are not correct.",
+      "pyqs": [
+       {
+        "id": "2017-gs-049",
+        "year": 2017,
+        "format": "direct",
+        "stem": "If you travel by road from Kohima to Kottayam, what is the minimum number of States within India through which you can travel, including the origin and the destination?",
+        "options": {
+         "a": "6",
+         "b": "7",
+         "c": "8",
+         "d": "9"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-058",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. In India, the Himalayas are spread over five States only.\n2. Western Ghats are spread over five States only.\n3. Pulicat Lake is spread over two States only.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 only",
+         "c": "2 and 3 only",
+         "d": "1 and 3 only"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2026-gs-026",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following with reference to Indian States is/are ***not*** correct?\n\n1. Uttar Pradesh shares its boundary with the highest number of other Indian States.\n2. Rajasthan shares the longest international border among all Indian States.\n3. Sikkim is the only State that shares its boundary with just one other Indian State.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-03",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "oceanography",
+     "concept": {
+      "id": "geography--indian-minerals-and-seabed-resources--deep-sea-minerals-isa-licences-and-india-s-deep-ocean-missio",
+      "name": "Deep-sea minerals: ISA licences and India's Deep Ocean Mission",
+      "theme": "Indian minerals and seabed resources",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2026
+      ],
+      "core": "Seabed mining in international waters is licensed by the International Seabed Authority (under UNCLOS); India holds ISA exploration contracts, including for polymetallic nodules in the Central Indian Ocean Basin. The Deep Ocean Mission is run by the Ministry of Earth Sciences and includes Samudrayaan, whose Matsya-6000 submersible carries three people.",
+      "twist": "2021 put a wrong licensing body (the Global Ocean Commission) beside true statements on India's licences and seabed rare earths; 2026 put a wrong ministry (Ports, Shipping and Waterways) beside true facts on Matsya-6000 and Samudrayaan.",
+      "pyqs": [
+       {
+        "id": "2021-gs-056",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Global Ocean Commission grants licences for seabed exploration and mining in international waters.\n2. India has received licences for seabed mineral exploration in international waters.\n3. ‘Rare earth minerals’ are present on seafloor in international waters.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2026-gs-050",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to India’s Deep Ocean Mission is/are correct?\n\n1. It was launched by the Ministry of Ports, Shipping and Waterways, Government of India.\n2. Matsya-6000 has been designed to carry 3 people for deep sea exploration.\n3. Samudrayaan is a project under this mission.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-04",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--indian-rivers-lakes-and-reservoirs--indus-system-the-sutlej-and-the-panjnad",
+      "name": "Indus system: the Sutlej and the Panjnad",
+      "theme": "Indian rivers, lakes and reservoirs",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2026
+      ],
+      "core": "The Jhelum and Ravi join the Chenab, the Beas joins the Sutlej, and the Chenab and Sutlej meet as the Panjnad, which then joins the Indus. The Sutlej rises near Rakshastal in Tibet, is antecedent (older than the Himalaya it cuts through), flows through China, India and Pakistan, and forms no delta.",
+      "twist": "2021 asked which of four Punjab rivers receives the other three before the Indus (UPSC's key: Sutlej); 2026 gave four clues (antecedent, three countries, Tibetan source, no distributaries) to identify the same river.",
+      "pyqs": [
+       {
+        "id": "2021-gs-053",
+        "year": 2021,
+        "format": "direct",
+        "stem": "With reference to the Indus river system, of the following four rivers, three of them pour into one of them which joins the Indus direct. Among the following, which one is such river that joins the Indus direct?",
+        "options": {
+         "a": "Chenab",
+         "b": "Jhelum",
+         "c": "Ravi",
+         "d": "Sutlej"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-025",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Identify the river of the Indian sub-continent on the basis of the following information:\n\n1. It has an antecedent drainage system.\n2. It flows through three countries.\n3. It originates in the Tibetan Plateau and is an important river for irrigation.\n4. It does not form distributaries.\n\nSelect the answer from the following:",
+        "options": {
+         "a": "Brahmaputra",
+         "b": "Indus",
+         "c": "Sutlej",
+         "d": "Teesta"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-05",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--world-map-seas-borders-and-regions-in-the-news--locating-world-lakes-equator-rift-valley-and-desert-lakes",
+      "name": "Locating world lakes: equator, rift valley and desert lakes",
+      "theme": "World map: seas, borders and regions in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2025,
+       2026
+      ],
+      "core": "The equator crosses Lake Victoria but not Lake Tanganyika (south of it), Tonle Sap (Cambodia) or Patos Lagoon (southern Brazil). Lake Turkana lies in Kenya's part of the East African Rift (northern tip in Ethiopia); it is the largest permanent desert lake and a World Heritage Site called the 'Jade Sea'.",
+      "twist": "2025 asked through how many of three lakes on three continents the equator passes (none); 2026 tested Turkana with a false location in South Sudan on the Sahara fringe.",
+      "pyqs": [
+       {
+        "id": "2025-gs-023",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following water bodies:\n\nI. Lake Tanganyika\n\nII. Lake Tonlé Sap\n\nIII. Patos Lagoon\n\nThrough how many of them does the equator pass?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-039",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with reference to Lake Turkana is/are correct?\n\n1. It is the largest desert lake in the world.\n2. The lake is situated in South Sudan along the eastern fringe of the Sahara desert.\n3. The lake is listed as a UNESCO World Heritage Site and is also referred to as the ‘Jade Sea’.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-06",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--world-map-seas-borders-and-regions-in-the-news--west-asian-sea-routes-strait-of-hormuz-red-sea-and-sumed-pip",
+      "name": "West Asian sea routes: Strait of Hormuz, Red Sea and SUMED pipeline",
+      "theme": "World map: seas, borders and regions in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2024,
+       2026
+      ],
+      "core": "Countries whose coast lies only inside the Persian Gulf (Bahrain, Qatar, Kuwait, Iraq) must use the Strait of Hormuz to reach the Indian Ocean. The SUMED pipeline in Egypt links the Gulf of Suez (Red Sea) to the Mediterranean as an alternative to the Suez Canal. The Red Sea gets almost no rain and no permanent river inflow, which makes it very salty.",
+      "twist": "2024 asked two questions on the Red Sea corridor (SUMED as a Statement-I/II pair, and the Red Sea's lack of rain and rivers); 2026 shifted to the Gulf end, asking whose ships must cross Hormuz (Syria and Egypt as traps).",
+      "pyqs": [
+       {
+        "id": "2024-gs-088",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nSumed pipeline is a strategic route for Persian Gulf oil and natural gas shipments to Europe.\n\n**Statement-II:**  \nSumed pipeline connects the Red Sea with the Mediterranean Sea.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-089",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Red Sea receives very little precipitation in any form.\n2. No water enters the Red Sea from rivers.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-030",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Ships from which of the following countries have to cross the Strait of Hormuz to reach out to the Indian Ocean?\n\n1. Bahrain\n2. Syria\n3. Qatar\n4. Egypt\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 and 2",
+         "b": "1 and 3",
+         "c": "2 and 3",
+         "d": "3 and 4"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-07",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "geomorphology",
+     "concept": {
+      "id": "geography--earth-s-interior-rocks-and-landforms--evidence-from-rocks-for-earth-s-history-and-drifting-contine",
+      "name": "Evidence from rocks for Earth's history and drifting continents",
+      "theme": "Earth's interior, rocks and landforms",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2025
+      ],
+      "core": "Rocks record many reversals of Earth's magnetic field, and the early atmosphere had almost no free oxygen until living organisms changed it. NCERT's evidence for continental drift: matching ancient rocks on the Brazil and West Africa coasts, Ghana's placer gold with source veins in Brazil, and Gondwana sediments with counterparts in six southern landmasses.",
+      "twist": "2018 mixed magnetic reversals with claims about the early atmosphere (the 54% oxygen claim false); 2025 asked which three items are evidence of continental drift (all three).",
+      "pyqs": [
+       {
+        "id": "2018-gs-057",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Earth’s magnetic field has reversed every few hundred thousand years.\n2. When the Earth was created more than 4000 million years ago, there was 54% oxygen and no carbon dioxide.\n3. When living organisms originated, they modified the early atmosphere of the Earth.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-025",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Which of the following are the evidences of the phenomenon of continental drift?\n\nI. The belt of ancient rocks from Brazil coast matches with those from Western Africa.\n\nII. The gold deposits of Ghana are derived from the Brazil plateau when the two continents lay side by side.\n\nIII. The Gondwana system of sediments from India is known to have its counterparts in six different landmasses of the Southern Hemisphere.\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "I and III only",
+         "b": "I and II only",
+         "c": "I, II and III",
+         "d": "II and III only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-08",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "earth-motions-time",
+     "concept": {
+      "id": "geography--earth-s-motions-latitude-and-time--longitude-time-zones-and-the-international-date-line",
+      "name": "Longitude, time zones and the International Date Line",
+      "theme": "Earth's motions, latitude and time",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2025
+      ],
+      "core": "Every 15 degrees of longitude is one hour of time. Delhi (about 77 degrees E) is almost on the same meridian as Bengaluru. Places just west of the Date Line (near 180 degrees) are a day ahead of those just east, so Anadyr in Siberia is a day ahead of Nome in Alaska. Countries with far-flung territories (UK, Denmark with Greenland, New Zealand, Australia) span many time zones.",
+      "twist": "2018 asked which city shares Delhi's longitude; 2025 asked it twice, once on the Date Line between Anadyr and Nome (trap: which side is ahead) and once on which countries have more than four time zones.",
+      "pyqs": [
+       {
+        "id": "2018-gs-029",
+        "year": 2018,
+        "format": "direct",
+        "stem": "Among the following cities, which one lies on a longitude closest to that of Delhi?",
+        "options": {
+         "a": "Bengaluru",
+         "b": "Hyderabad",
+         "c": "Nagpur",
+         "d": "Pune"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-076",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following countries:\n\nI. United Kingdom\n\nII. Denmark\n\nIII. New Zealand\n\nIV. Australia\n\nV. Brazil\n\nHow many of the above countries have more than four time zones?",
+        "options": {
+         "a": "All the five",
+         "b": "Only four",
+         "c": "Only three",
+         "d": "Only two"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-077",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. Anadyr in Siberia and Nome in Alaska are a few kilometers from each other, but when people are waking up and getting set for breakfast in these cities, it would be different days.\n\nII. When it is Monday in Anadyr, it is Tuesday in Nome.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I only",
+         "b": "II only",
+         "c": "Both I and II",
+         "d": "Neither I nor II"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-09",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-resources-human",
+     "concept": {
+      "id": "geography--world-resources-who-produces-what--countries-and-their-signature-minerals-critical-minerals-and",
+      "name": "Countries and their signature minerals (critical minerals and gold)",
+      "theme": "World resources: who produces what",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2025
+      ],
+      "core": "The DR Congo mines roughly three-quarters of world cobalt; Chile has large lithium reserves (the lithium triangle with Argentina and Bolivia); Indonesia is the largest nickel producer; Botswana is a leading diamond producer. Switzerland is a top gold exporter because it refines and trades gold, but the USA and Germany hold the largest official reserves.",
+      "twist": "2023 asked the cobalt leader directly and tested Switzerland's gold role as a Statement-I/II pair (the reserves claim false); 2025 gave three country-mineral rows, all correct.",
+      "pyqs": [
+       {
+        "id": "2023-gs-007",
+        "year": 2023,
+        "format": "direct",
+        "stem": "About three-fourths of world’s cobalt, a metal required for the manufacture of batteries for electric motor vehicles, is produced by",
+        "options": {
+         "a": "Argentina",
+         "b": "Botswana",
+         "c": "the Democratic Republic of the Congo",
+         "d": "Kazakhstan"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-086",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nSwitzerland is one of the leading exporters of gold in terms of value.\n\n**Statement-II:**  \nSwitzerland has the second largest gold reserves in the world.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-079",
+        "year": 2025,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Country | Resource-rich in |\n|---|---|---|\n| I. | Botswana | Diamond |\n| II. | Chile | Lithium |\n| III. | Indonesia | Nickel |\n\nIn how many of the above rows is the given information correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-10",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "world-places"
+    },
+    {
+     "slot": "mk27-geography-11",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "climatology"
+    },
+    {
+     "slot": "mk27-geography-12",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "india-physical"
+    },
+    {
+     "slot": "mk27-geography-13",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "world-resources-human"
+    },
+    {
+     "slot": "mk27-geography-14",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "india-resources-agriculture",
+     "concept": {
+      "id": "geography--indian-minerals-and-seabed-resources--beach-sand-minerals-monazite-ilmenite-and-rutile",
+      "name": "Beach-sand minerals: monazite, ilmenite and rutile",
+      "theme": "Indian minerals and seabed resources",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2023
+      ],
+      "core": "Heavy-mineral sands on parts of the Kerala, Tamil Nadu, Odisha and Andhra coasts contain ilmenite and rutile (ores of titanium), monazite (rare earths and thorium), zircon and garnet. Monazite occurs in particular stretches, not along the whole coast.",
+      "twist": "2022 gave four statements on monazite (trap: 'found in the entire coastal sands'); 2023 asked what ilmenite and rutile are sources of (titanium, with iron as a trap).",
+      "pyqs": [
+       {
+        "id": "2022-gs-028",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to India, consider the following statements:\n\n1. Monazite is a source of rare earths.\n2. Monazite contains thorium.\n3. Monazite occurs naturally in the entire Indian coastal sands in India.\n4. In India, Government bodies only can process or export monazite.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1, 2 and 3 only",
+         "b": "1, 2 and 4 only",
+         "c": "3 and 4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-006",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Ilmenite and rutile, abundantly available in certain coastal tracts of India, are rich sources of which one of the following?",
+        "options": {
+         "a": "Aluminium",
+         "b": "Copper",
+         "c": "Iron",
+         "d": "Titanium"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-geography-15",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--world-map-seas-borders-and-regions-in-the-news--congo-basin-member-countries-and-its-giant-peatland",
+      "name": "Congo Basin: member countries and its giant peatland",
+      "theme": "World map: seas, borders and regions in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024
+      ],
+      "core": "The Congo Basin rainforest, second only to the Amazon, spans the DR Congo, Republic of the Congo, Cameroon, Central African Republic, Gabon and Equatorial Guinea; Nigeria lies in the Niger basin, and Uganda and South Sudan drain to the Nile. Its Cuvette Centrale is the world's largest tropical peatland, a major carbon store.",
+      "twist": "2023 asked which country is part of the basin (Cameroon, against Niger and Nile basin countries); 2024 described the peatland's carbon store and asked you to name the basin.",
+      "pyqs": [
+       {
+        "id": "2023-gs-008",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Which one of the following is a part of the Congo Basin?",
+        "options": {
+         "a": "Cameroon",
+         "b": "Nigeria",
+         "c": "South Sudan",
+         "d": "Uganda"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-016",
+        "year": 2024,
+        "format": "direct",
+        "stem": "One of the following regions has the world’s largest tropical peatland, which holds about three years worth of global carbon emissions from fossil fuels; and the possible destruction of which can exert detrimental effect on the global climate. Which one of the following denotes that region?",
+        "options": {
+         "a": "Amazon Basin",
+         "b": "Congo Basin",
+         "c": "Kikori Basin",
+         "d": "Rio de la Plata Basin"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mock-2028": {
+   "label": "Mock for Prelims 2028",
+   "examYear": 2028,
+   "questions": 11,
+   "spares": 2,
+   "formats": {
+    "pairs-how-many": 1,
+    "statement-reason": 1,
+    "direct": 3,
+    "statements-code": 6
+   },
+   "slots": [
+    {
+     "slot": "mk28-geography-01",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--world-map-seas-borders-and-regions-in-the-news--regions-and-towns-in-the-news-matched-to-their-country",
+      "name": "Regions and towns in the news matched to their country",
+      "theme": "World map: seas, borders and regions in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2022,
+       2023,
+       2025
+      ],
+      "core": "Places tied to current conflicts or separatist movements are paired with countries: Catalonia (Spain), Crimea (Ukraine, annexed by Russia), Mindanao (Philippines), Oromia, Amhara and Tigray (Ethiopia), Kirkuk and Mosul (Iraq), Cabo Delgado (Mozambique), Donbas (Ukraine), Kachin (Myanmar). The Levant is the eastern Mediterranean shore (Syria, Lebanon, Israel, Palestine, Jordan).",
+      "twist": "2018 asked it twice (towns, then regions, with Catalonia correct); 2022 brought Catalonia back wrongly paired with Italy and asked what 'Levant' means; 2023 paired all three conflict zones wrongly ('how many correct': none); 2025 moved to European regions (Mallorca, Normandy, Sardinia), again all mismatched.",
+      "pyqs": [
+       {
+        "id": "2018-gs-037",
+        "year": 2018,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Towns sometimes mentioned in news | Country |\n|---|---|---|\n| 1. | Aleppo | Syria |\n| 2. | Kirkuk | Yemen |\n| 3. | Mosul | Palestine |\n| 4. | Mazar-i-sharif | Afghanistan |\n\nWhich of the pairs given above are correctly matched?",
+        "options": {
+         "a": "1 and 2",
+         "b": "1 and 4",
+         "c": "2 and 3",
+         "d": "3 and 4"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2018-gs-090",
+        "year": 2018,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Regions sometimes mentioned in news | Country |\n|---|---|---|\n| 1. | Catalonia | Spain |\n| 2. | Crimea | Hungary |\n| 3. | Mindanao | Philippines |\n| 4. | Oromia | Nigeria |\n\nWhich of the pairs given above are correctly matched?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "3 and 4 only",
+         "c": "1 and 3 only",
+         "d": "2 and 4 only"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-026",
+        "year": 2022,
+        "format": "direct",
+        "stem": "The term “Levant” often heard in the news roughly corresponds to which of the following regions?",
+        "options": {
+         "a": "Region along the eastern Mediterranean shores",
+         "b": "Region along North African shores stretching from Egypt to Morocco",
+         "c": "Region along Persian Gulf and Horn of Africa",
+         "d": "The entire coastal areas of Mediterranean Sea"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-088",
+        "year": 2022,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Region often mentioned in the news | Country |\n| --- | --- | --- |\n| 1. | Anatolia | Turkey |\n| 2. | Amhara | Ethiopia |\n| 3. | Cabo Delgado | Spain |\n| 4. | Catalonia | Italy |\n\nHow many pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one pair",
+         "b": "Only two pairs",
+         "c": "Only three pairs",
+         "d": "All four pairs"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-097",
+        "year": 2023,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Area of conflict mentioned in news | Country where it is located |\n| --- | --- | --- |\n| 1. | Donbas | Syria |\n| 2. | Kachin | Ethiopia |\n| 3. | Tigray | North Yemen |\n\nHow many of the above pairs are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-080",
+        "year": 2025,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Region | Country |\n|---|---|---|\n| I. | Mallorca | Italy |\n| II. | Normandy | Spain |\n| III. | Sardinia | France |\n\nIn how many of the above rows is the given information correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All the three",
+         "d": "None"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-02",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--earth-s-interior-rocks-and-landforms--volcanoes-what-they-emit-and-active-volcanoes-in-the-news",
+      "name": "Volcanoes: what they emit and active volcanoes in the news",
+      "theme": "Earth's interior, rocks and landforms",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2024,
+       2026
+      ],
+      "core": "Eruptions release lava, pyroclastic debris, ash and dust, and gases including water vapour, sulphur and nitrogen compounds. Know named active volcanoes: Barren Island in the Andaman Sea (India's only active one) and Tungurahua in Ecuador's Andes.",
+      "twist": "2018 tested Barren Island's location and activity; 2024 asked how many of four items are volcanic products (all four); 2026 asked the country of Tungurahua after its 2025 UNESCO Geopark listing.",
+      "pyqs": [
+       {
+        "id": "2018-gs-085",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Barren Island volcano is an active volcano located in the Indian territory.\n2. Barren Island lies about 140 km east of Great Nicobar.\n3. The last time the Barren Island volcano erupted was in 1991 and it has remained inactive since then.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3",
+         "c": "3 only",
+         "d": "1 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-003",
+        "year": 2024,
+        "format": "statements-how-many",
+        "stem": "Consider the following:\n\n1. Pyroclastic debris\n2. Ash and dust\n3. Nitrogen compounds\n4. Sulphur compounds\n\nHow many of the above are products of volcanic eruptions?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-031",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Tungurahua Volcano, which was declared a Global Geopark by UNESCO in 2025, is situated in which one among the following countries?",
+        "options": {
+         "a": "Ecuador",
+         "b": "Peru",
+         "c": "Bolivia",
+         "d": "Colombia"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-03",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--earth-s-interior-rocks-and-landforms--world-mountain-ranges-type-and-the-countries-they-cross",
+      "name": "World mountain ranges: type and the countries they cross",
+      "theme": "Earth's interior, rocks and landforms",
+      "strength": "same-concept",
+      "askedIn": [
+       2024,
+       2025,
+       2026
+      ],
+      "core": "Young fold mountains: Alps, Andes, Himalayas; old fold mountains: Appalachians; block mountains: Vosges and Black Forest on either side of the Rhine rift. The Andes run through Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina, not Brazil or Paraguay.",
+      "twist": "2024 used three-column rows (region, range, type) with the Vosges and Alps as traps; 2025 asked how many of six South American countries the Andes cross; 2026 asked which Andean country has Tungurahua.",
+      "pyqs": [
+       {
+        "id": "2024-gs-010",
+        "year": 2024,
+        "format": "pairs-how-many",
+        "stem": "Consider the following information:\n\n|  | Region | Name of the mountain range | Type of mountain |\n| --- | --- | --- | --- |\n| 1. | Central Asia | Vosges | Fold mountain |\n| 2. | Europe | Alps | Block mountain |\n| 3. | North America | Appalachians | Fold mountain |\n| 4. | South America | Andes | Fold mountain |\n\nIn how many of the above rows is the given information correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-022",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following countries:\n\nI. Bolivia\n\nII. Brazil\n\nIII. Colombia\n\nIV. Ecuador\n\nV. Paraguay\n\nVI. Venezuela\n\nAndes mountains pass through how many of the above countries?",
+        "options": {
+         "a": "Only two",
+         "b": "Only three",
+         "c": "Only four",
+         "d": "Only five"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-031",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Tungurahua Volcano, which was declared a Global Geopark by UNESCO in 2025, is situated in which one among the following countries?",
+        "options": {
+         "a": "Ecuador",
+         "b": "Peru",
+         "c": "Bolivia",
+         "d": "Colombia"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-04",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--india-hills-coasts-islands-and-state-boundaries--andaman-and-nicobar-islands-position-volcano-and-climate",
+      "name": "Andaman and Nicobar Islands: position, volcano and climate",
+      "theme": "India: hills, coasts, islands and State boundaries",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2018,
+       2026
+      ],
+      "core": "Great Nicobar is closest to Sumatra, across the Six Degree Channel. Barren Island, north-east of Port Blair, is India's only active volcano and has erupted many times since 1991. The islands have a humid tropical maritime climate with rain from both the south-west and north-east monsoons; January to April is the drier spell.",
+      "twist": "2017 asked the nearest landmass to Great Nicobar; 2018 gave statements on Barren Island's status, location and eruption history; 2026 turned to the islands' climate and rainy months.",
+      "pyqs": [
+       {
+        "id": "2017-gs-098",
+        "year": 2017,
+        "format": "direct",
+        "stem": "Which of the following is geographically closest to Great Nicobar?",
+        "options": {
+         "a": "Sumatra",
+         "b": "Borneo",
+         "c": "Java",
+         "d": "Sri Lanka"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2018-gs-085",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Barren Island volcano is an active volcano located in the Indian territory.\n2. Barren Island lies about 140 km east of Great Nicobar.\n3. The last time the Barren Island volcano erupted was in 1991 and it has remained inactive since then.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3",
+         "c": "3 only",
+         "d": "1 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-033",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "With reference to the climate of Andaman and Nicobar Islands, which of the following statements is/are correct?\n\n1. The climate can be defined as a humid, tropical coastal climate.\n2. It receives rainfall from both South-west monsoon and North-east monsoon.\n3. Maximum precipitation is between December and May.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-05",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--india-hills-coasts-islands-and-state-boundaries--indian-hill-ranges-and-peaks-which-mountain-system-they-belo",
+      "name": "Indian hill ranges and peaks: which mountain system they belong to",
+      "theme": "India: hills, coasts, islands and State boundaries",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2023,
+       2026
+      ],
+      "core": "Amarkantak (Maikal hills) is where the Vindhya and Satpura meet; the Biligirirangan hills are where the Western and Eastern Ghats meet; Seshachalam is part of the Eastern Ghats. Nanda Devi is in the Kumaon Himalaya, Namcha Barwa marks the eastern end of the Himalaya, and Nokrek is in Meghalaya's Garo hills. The Peninsular Block has worn-down residual hills such as Veliconda and Mahendragiri.",
+      "twist": "2022 used peak-range pairs; 2023 placed three hill ranges in the wrong system and asked how many are correct (none); 2026 asked about residual hills as a feature of the Peninsular Block.",
+      "pyqs": [
+       {
+        "id": "2022-gs-025",
+        "year": 2022,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Peak | Mountains |\n| --- | --- | --- |\n| 1. | Namcha Barwa | Garhwal Himalaya |\n| 2. | Nanda Devi | Kumaon Himalaya |\n| 3. | Nokrek | Sikkim Himalaya |\n\nWhich of the pairs given above is/are correctly matched?",
+        "options": {
+         "a": "1 and 2",
+         "b": "2 only",
+         "c": "1 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-009",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\n1. Amarkantak Hills are at the confluence of Vindhya and Sahyadri Ranges.\n2. Biligirirangan Hills constitute the easternmost part of Satpura Range.\n3. Seshachalam Hills constitute the southernmost part of Western Ghats.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-034",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following geographical features or phenomena is/are associated with the Peninsular Block of India?\n\n1. Submergence of parts of the western coast due to tectonic activity\n2. Presence of residual mountain ranges such as the Veliconda hills and Mahendragiri hills\n3. Deep, V-shaped river valleys formed by fast-flowing rivers\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "1 and 2",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-06",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--land-sea-differential-heating-and-january-isotherms",
+      "name": "Land-sea differential heating and January isotherms",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Water has a higher specific heat than land, so land heats and cools faster and the land-sea contrast is sharpest in winter. In the Northern Hemisphere in January, isotherms bend equatorward over the cold continents and poleward over the warmer oceans; the warm Gulf Stream and North Atlantic Drift strengthen the bend in the North Atlantic.",
+      "twist": "2023 asked whether the contrast is greater in summer (false) with specific heat as the reason; 2024 asked January isotherm inferences, with the trap calling the Gulf Stream a cold current; 2025 repeated the January bending as Statement-I, with warmer ocean air as the correct explanation.",
+      "pyqs": [
+       {
+        "id": "2023-gs-064",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThe temperature contrast between continents and oceans is greater during summer than in winter.\n\n**Statement-II:**  \nThe specific heat of water is more than that of land surface.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-004",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Which of the following is/are correct inference/inferences from isothermal maps in the month of January?\n\n1. The isotherms deviate to the north over the ocean and to the south over the continent.\n2. The presence of cold ocean currents, Gulf Stream and North Atlantic Drift make the North Atlantic Ocean colder and the isotherms bend towards the north.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-027",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nIn January, in the Northern Hemisphere, the isotherms bend equatorward while crossing the landmasses, and poleward while crossing the oceans.\n\n**Statement II:**  \nIn January, the air over the oceans is warmer than that over the landmasses in the Northern Hemisphere.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-07",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--the-atmosphere-is-heated-from-below-insolation-vs-terrestria",
+      "name": "The atmosphere is heated from below: insolation vs terrestrial radiation",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Incoming short-wave sunlight mostly passes through the air and heats the ground; the ground re-radiates long-wave (infrared) energy, which water vapour, carbon dioxide and other greenhouse gases absorb. So the lower atmosphere is heated mainly by terrestrial radiation, and without this natural greenhouse effect Earth's surface would be well below freezing.",
+      "twist": "2023 asked for the one correct statement on insolation and infrared (absorbed by water vapour low down; not visible light; not two-thirds of insolation); 2024 made it a Statement-I/II pair where Statement-I wrongly says sunlight heats the air more; 2025 gave three greenhouse statements, all true.",
+      "pyqs": [
+       {
+        "id": "2023-gs-062",
+        "year": 2023,
+        "format": "direct",
+        "stem": "With reference to the Earth’s atmosphere, which one of the following statements is correct?",
+        "options": {
+         "a": "The total amount of insolation received at the equator is roughly about 10 times of that received at the poles.",
+         "b": "Infrared rays constitute roughly two-thirds of insolation.",
+         "c": "Infrared waves are largely absorbed by water vapour that is concentrated in the lower atmosphere.",
+         "d": "Infrared waves are a part of visible spectrum of electromagnetic waves of solar radiation."
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-001",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThe atmosphere is heated more by incoming solar radiation than by terrestrial radiation.\n\n**Statement-II:**  \nCarbon dioxide and other greenhouse gases in the atmosphere are good absorbers of long wave radiation.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-029",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. Without the atmosphere, temperature would be well below freezing point everywhere on the Earth’s surface.\n\nII. Heat absorbed and trapped by the atmosphere maintains our planet’s average temperature.\n\nIII. Atmosphere’s gases, like carbon dioxide, are particularly good at absorbing and trapping radiation.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and III only",
+         "b": "I and II only",
+         "c": "I, II and III",
+         "d": "II and III only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-08",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--what-the-atmosphere-holds-and-how-thick-it-is-water-vapour-d",
+      "name": "What the atmosphere holds and how thick it is: water vapour, dust, troposphere",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024,
+       2025
+      ],
+      "core": "Water vapour falls with height and from the tropics (up to about 4%) to the poles (under 1%), so it is concentrated in the lower atmosphere. Dust is greatest in subtropical and temperate belts because of dry winds. The troposphere is about 18 km thick at the equator and about 8 km at the poles because strong convection carries heat higher at the equator.",
+      "twist": "2023 slipped the water-vapour point into an insolation question; 2024 asked about water vapour (trap: 'maximum at the poles') and troposphere thickness (Statement-I/II, both true and linked); 2025 asked dust distribution with a reversed reason ('less dry winds').",
+      "pyqs": [
+       {
+        "id": "2023-gs-062",
+        "year": 2023,
+        "format": "direct",
+        "stem": "With reference to the Earth’s atmosphere, which one of the following statements is correct?",
+        "options": {
+         "a": "The total amount of insolation received at the equator is roughly about 10 times of that received at the poles.",
+         "b": "Infrared rays constitute roughly two-thirds of insolation.",
+         "c": "Infrared waves are largely absorbed by water vapour that is concentrated in the lower atmosphere.",
+         "d": "Infrared waves are a part of visible spectrum of electromagnetic waves of solar radiation."
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-002",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThickness of the troposphere at the equator is much greater as compared to poles.\n\n**Statement-II:**  \nAt the equator, heat is transported to great heights by strong convectional currents.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-012",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "With reference to “water vapour”, which of the following statements is/are correct?\n\n1. It is a gas, the amount of which decreases with altitude.\n2. Its percentage is maximum at the poles.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-026",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nThe amount of dust particles in the atmosphere is more in subtropical and temperate areas than in equatorial and polar regions.\n\n**Statement II:**  \nSubtropical and temperate areas have less dry winds.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-09",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "world-places"
+    },
+    {
+     "slot": "mk28-geography-10",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "climatology"
+    },
+    {
+     "slot": "mk28-geography-11",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "india-physical"
+    },
+    {
+     "slot": "mk28-geography-12",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "geomorphology",
+     "concept": {
+      "id": "geography--earth-s-interior-rocks-and-landforms--water-and-rocks-weathering-porosity-and-soil-from-rock",
+      "name": "Water and rocks: weathering, porosity and soil from rock",
+      "theme": "Earth's interior, rocks and landforms",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2024,
+       2025
+      ],
+      "core": "Rainwater carries dissolved carbon dioxide (weak carbonic acid, causing carbonation of rocks like limestone) and oxygen (causing oxidation of iron minerals). Porosity is pore space; permeability is whether water can flow through: chalk is porous and permeable, clay is highly porous but nearly impermeable. Weathering of Deccan basalt from fissure eruptions produced black (regur) soil.",
+      "twist": "2021 asked the parent rock of black cotton soil; 2024 used a three-statement format on rainwater's carbon dioxide and oxygen (both true, both explain); 2025 used the same format on chalk vs clay, with 'clay is not at all porous' as the false one.",
+      "pyqs": [
+       {
+        "id": "2021-gs-064",
+        "year": 2021,
+        "format": "direct",
+        "stem": "The black cotton soil of India has been formed due to the weathering of",
+        "options": {
+         "a": "brown forest soil",
+         "b": "fissure volcanic rock",
+         "c": "granite and schist",
+         "d": "shale and limestone"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-007",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nRainfall is one of the reasons for weathering of rocks.\n\n**Statement-II:**  \nRain water contains carbon dioxide in solution.\n\n**Statement-III:**  \nRain water contains atmospheric oxygen.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-II and Statement-III are correct and both of them explain Statement-I",
+         "b": "Both Statement-II and Statement-III are correct, but only one of them explains Statement-I",
+         "c": "Only one of the Statements II and III is correct and that explains Statement-I",
+         "d": "Neither Statement-II nor Statement-III is correct"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2025-gs-028",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nIn the context of effect of water on rocks, chalk is known as a very permeable rock whereas clay is known as quite an impermeable or least permeable rock.\n\n**Statement II:**  \nChalk is porous and hence can absorb water.\n\n**Statement III:**  \nClay is not at all porous.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement II and Statement III are correct and both of them explain Statement I",
+         "b": "Both Statement II and Statement III are correct but only one of them explains Statement I",
+         "c": "Only one of the Statements II and III is correct and that explains Statement I",
+         "d": "Neither Statement II nor Statement III is correct"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-geography-13",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "india-resources-agriculture",
+     "concept": {
+      "id": "geography--indian-agriculture-crops-area-and-growing-conditions--crop-climate-needs-and-the-states-that-grow-them",
+      "name": "Crop climate needs and the States that grow them",
+      "theme": "Indian agriculture: crops, area and growing conditions",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2022,
+       2025
+      ],
+      "core": "Cotton needs about 210 frost-free days, 50-100 cm of rain and moisture-holding soil such as black soil. Black gram is grown in both kharif and rabi. Tea is grown well beyond Assam and West Bengal (Kerala, Himachal's Kangra, Tripura, small areas elsewhere). India is the largest producer and exporter of turmeric, with Maharashtra, Telangana, Karnataka and Tamil Nadu as major States.",
+      "twist": "2020 asked twice: identify the crop from a textbook description (cotton), and the seasons of black gram; 2022 asked how many of four States grow tea (all four, per UPSC); 2025 asked statements on turmeric production.",
+      "pyqs": [
+       {
+        "id": "2020-gs-086",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to pulse production in India, consider the following statements:\n\n1. Black gram can be cultivated as both kharif and rabi crop.\n2. Green-gram alone accounts for nearly half of pulse production.\n3. In the last three decades, while the production of kharif pulses has increased, the production of rabi pulses has decreased.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-087",
+        "year": 2020,
+        "format": "direct",
+        "stem": "“The crop is subtropical in nature. A hard frost is injurious to it. It requires at least 210 frost-free days and 50 to 100 centimeters of rainfall for its growth. A light well-drained soil capable of retaining moisture is ideally suited for the cultivation of the crop.” Which one of the following is that crop?",
+        "options": {
+         "a": "Cotton",
+         "b": "Jute",
+         "c": "Sugarcane",
+         "d": "Tea"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-062",
+        "year": 2022,
+        "format": "statements-how-many",
+        "stem": "Consider the following States:\n\n1. Andhra Pradesh\n2. Kerala\n3. Himachal Pradesh\n4. Tripura\n\nHow many of the above are generally known as tea-producing States?",
+        "options": {
+         "a": "Only one State",
+         "b": "Only two States",
+         "c": "Only three States",
+         "d": "All four States"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-024",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements about turmeric during the year 2022–23:\n\nI. India is the largest producer and exporter of turmeric in the world.\n\nII. More than 30 varieties of turmeric are grown in India.\n\nIII. Maharashtra, Telangana, Karnataka and Tamil Nadu are major turmeric producing States in India.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mock-2029": {
+   "label": "Mock for Prelims 2029",
+   "examYear": 2029,
+   "questions": 15,
+   "spares": 2,
+   "formats": {
+    "pairs-how-many": 2,
+    "statement-reason": 3,
+    "direct": 3,
+    "statements-how-many": 2,
+    "statements-code": 5
+   },
+   "slots": [
+    {
+     "slot": "mk29-geography-01",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-resources-human",
+     "concept": {
+      "id": "geography--world-resources-who-produces-what--biofuel-feedstocks-palm-biodiesel-corn-and-sugarcane-ethanol",
+      "name": "Biofuel feedstocks: palm biodiesel, corn and sugarcane ethanol",
+      "theme": "World resources: who produces what",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2021,
+       2025
+      ],
+      "core": "Palm oil can be turned into biodiesel; ethanol in the USA is made mainly from corn and in Brazil mainly from sugarcane.",
+      "twist": "2021 put palm biodiesel among palm oil uses; 2025 asked the US-Brazil feedstock contrast as Statement-II (correct), paired with a false production ranking.",
+      "pyqs": [
+       {
+        "id": "2020-gs-084",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "According to India’s National Policy on Biofuels, which of the following can be used as raw materials for the production of biofuels?\n\n1. Cassava\n2. Damaged wheat grains\n3. Groundnut seeds\n4. Horse gram\n5. Rotten potatoes\n6. Sugar beet\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2, 5 and 6 only",
+         "b": "1, 3, 4 and 6 only",
+         "c": "2, 3, 4 and 5 only",
+         "d": "1, 2, 3, 4, 5 and 6"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2021-gs-052",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "With reference to ‘palm oil’, consider the following statements:\n\n1. The palm oil tree is native to Southeast Asia.\n2. The palm oil is a raw material for some industries producing lipstick and perfumes.\n3. The palm oil can be used to produce biodiesel.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-063",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nOf the two major ethanol producers in the world, i.e., Brazil and the United States of America, the former produces more ethanol than the latter.\n\n**Statement II:**  \nUnlike in the United States of America where corn is the principal feedstock for ethanol production, sugarcane is the principal feedstock for ethanol production in Brazil.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-02",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-resources-human",
+     "concept": {
+      "id": "geography--world-resources-who-produces-what--leading-producers-and-exporters-of-farm-commodities-and-biof",
+      "name": "Leading producers and exporters of farm commodities and biofuel",
+      "theme": "World resources: who produces what",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2024,
+       2025
+      ],
+      "core": "India is the largest rice exporter (China produces most but is not a leading exporter); Cote d'Ivoire and Ghana are the two largest cocoa producers; India is the largest producer and exporter of turmeric; the USA produces more ethanol than Brazil.",
+      "twist": "2019 asked the largest rice exporter with China as the producer trap; 2024 asked the top two cocoa producers; 2025 asked twice, on turmeric (all true) and on ethanol (Statement-I wrongly puts Brazil ahead).",
+      "pyqs": [
+       {
+        "id": "2019-gs-037",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Among the following, which one is the largest exporter of rice in the world in the last five years?",
+        "options": {
+         "a": "China",
+         "b": "India",
+         "c": "Myanmar",
+         "d": "Vietnam"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-005",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Which of the following countries are well known as the two largest cocoa producers in the world?",
+        "options": {
+         "a": "Algeria and Morocco",
+         "b": "Botswana and Namibia",
+         "c": "Côte d’Ivoire and Ghana",
+         "d": "Madagascar and Mozambique"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-024",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements about turmeric during the year 2022–23:\n\nI. India is the largest producer and exporter of turmeric in the world.\n\nII. More than 30 varieties of turmeric are grown in India.\n\nIII. Maharashtra, Telangana, Karnataka and Tamil Nadu are major turmeric producing States in India.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "I and II only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-063",
+        "year": 2025,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement I:**  \nOf the two major ethanol producers in the world, i.e., Brazil and the United States of America, the former produces more ethanol than the latter.\n\n**Statement II:**  \nUnlike in the United States of America where corn is the principal feedstock for ethanol production, sugarcane is the principal feedstock for ethanol production in Brazil.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+         "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+         "c": "Statement I is correct but Statement II is not correct",
+         "d": "Statement I is not correct but Statement II is correct"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-03",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--clouds-and-earth-s-outgoing-radiation-dew-high-vs-low-clouds",
+      "name": "Clouds and Earth's outgoing radiation: dew, high vs low clouds",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2022
+      ],
+      "core": "Clouds absorb Earth's long-wave radiation and send much of it back down, so cloudy nights stay warm and dew does not form. Low thick clouds mainly reflect sunlight and cool the surface; high thin clouds let sunlight in but trap infrared, so their net effect is warming.",
+      "twist": "2019 asked why dew does not form on a cloudy night (clouds send back Earth's radiation); 2022 gave two statements that swap the roles of high and low clouds (neither correct).",
+      "pyqs": [
+       {
+        "id": "2019-gs-044",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Why are dewdrops ***not*** formed on a cloudy night?",
+        "options": {
+         "a": "Clouds absorb the radiation released from the Earth’s surface.",
+         "b": "Clouds reflect back the Earth’s radiation.",
+         "c": "The Earth’s surface would have low temperature on cloudy nights.",
+         "d": "Clouds deflect the blowing wind to ground level."
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-081",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. High clouds primarily reflect solar radiation and cool the surface of the Earth.\n2. Low clouds have a high absorption of infrared radiation emanating from the Earth’s surface and thus cause warming effect.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-04",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--world-map-seas-borders-and-regions-in-the-news--lakes-that-have-shrunk-or-dried-up",
+      "name": "Lakes that have shrunk or dried up",
+      "theme": "World map: seas, borders and regions in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2022
+      ],
+      "core": "The Aral Sea shrank after Soviet-era irrigation diverted the Amu Darya and Syr Darya for cotton; Lake Faguibine in Mali, once fed by Niger floods, dried after decades of drought and reduced flooding. The Black Sea and Lake Baikal have not shrunk.",
+      "twist": "2018 asked which of Aral, Black Sea and Baikal has dried up; 2022 moved the same idea to West Africa, with Lake Faguibine set against lakes that are still full (Victoria, Volta).",
+      "pyqs": [
+       {
+        "id": "2018-gs-013",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "Which of the following has/have shrunk immensely/dried up in the recent past due to human activities?\n\n1. Aral Sea\n2. Black Sea\n3. Lake Baikal\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3",
+         "c": "2 only",
+         "d": "1 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-023",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Which one of the following lakes of West Africa has become dry and turned into a desert?",
+        "options": {
+         "a": "Lake Victoria",
+         "b": "Lake Faguibine",
+         "c": "Lake Oguta",
+         "d": "Lake Volta"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-05",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--ocean-signals-used-to-forecast-the-monsoon-iod-and-omt",
+      "name": "Ocean signals used to forecast the monsoon: IOD and OMT",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2020
+      ],
+      "core": "The Indian Ocean Dipole is a sea-surface temperature difference between the western and eastern tropical Indian Ocean; a positive IOD can offset El Nino's drying effect on the monsoon. Ocean Mean Temperature is the average temperature of the upper ocean down to the 26 degree C isotherm, and its January-March value helps predict whether monsoon rain will be above or below the long-term mean.",
+      "twist": "2017 set the trap of placing the IOD's eastern pole in the Pacific; 2020 kept the forecasting use correct but gave a wrong depth for the 26 degree C isotherm.",
+      "pyqs": [
+       {
+        "id": "2017-gs-066",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to ‘Indian Ocean Dipole (IOD)’ sometimes mentioned in the news while forecasting Indian monsoon, which of the following statements is/are correct?\n\n1. IOD phenomenon is characterised by a difference in sea surface temperature between tropical Western Indian Ocean and tropical Eastern Pacific Ocean.\n2. An IOD phenomenon can influence an El Nino’s impact on the monsoon.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2020-gs-093",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to Ocean Mean Temperature (OMT), which of the following statements is/are correct?\n\n1. OMT is measured up to a depth of 26°C isotherm which is 129 meters in the south-western Indian Ocean during January – March.\n2. OMT collected during January – March can be used in assessing whether the amount of rainfall in monsoon will be less or more than a certain long-term mean.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-06",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--indian-rivers-lakes-and-reservoirs--himalayan-glaciers-and-the-rivers-they-feed",
+      "name": "Himalayan glaciers and the rivers they feed",
+      "theme": "Indian rivers, lakes and reservoirs",
+      "strength": "same-fact",
+      "askedIn": [
+       2019,
+       2020
+      ],
+      "core": "The Siachen glacier feeds the Nubra, so it lies north of the Nubra Valley (west of Aksai Chin, north-west of Leh). Other pairs: Bandarpunch with the Yamuna, Bara Shigri with the Chandra (Chenab), Milam with the Gori Ganga (not the Mandakini); Zemu is not a Manas glacier.",
+      "twist": "2019 gave five glacier-river pairs including Siachen-Nubra; 2020 asked the same link as a direction question (Siachen lies north of the Nubra Valley).",
+      "pyqs": [
+       {
+        "id": "2019-gs-038",
+        "year": 2019,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | Glacier | River |\n|---|---|---|\n| 1. | Bandarpunch | Yamuna |\n| 2. | Bara Shigri | Chenab |\n| 3. | Milam | Mandakini |\n| 4. | Siachen | Nubra |\n| 5. | Zemu | Manas |\n\nWhich of the pairs given above are correctly matched?",
+        "options": {
+         "a": "1, 2 and 4",
+         "b": "1, 3 and 4",
+         "c": "2 and 5",
+         "d": "3 and 5"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-096",
+        "year": 2020,
+        "format": "direct",
+        "stem": "Siachen Glacier is situated to the",
+        "options": {
+         "a": "East of Aksai Chin",
+         "b": "East of Leh",
+         "c": "North of Gilgit",
+         "d": "North of Nubra Valley"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-07",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "climatology",
+     "concept": {
+      "id": "geography--atmosphere-heating-composition-and-circulation--planetary-winds-coriolis-force-jet-streams-trade-winds-and-w",
+      "name": "Planetary winds: Coriolis force, jet streams, trade winds and westerlies",
+      "theme": "Atmosphere: heating, composition and circulation",
+      "strength": "same-concept",
+      "askedIn": [
+       2020,
+       2021,
+       2024
+      ],
+      "core": "The Coriolis force (2v x omega x sin latitude) grows with wind speed and latitude: greatest at the poles, zero at the equator. Jet streams blow in both hemispheres. Trade winds push warm water to the western side of tropical oceans, while the westerlies make the eastern side warmer in temperate latitudes.",
+      "twist": "2020 tested 'jet streams only in the Northern Hemisphere' (false) alongside cyclone-eye facts; 2021 asked how trade winds and westerlies warm opposite sides of oceans (both true); 2024 tested the two terms of the Coriolis formula as statements.",
+      "pyqs": [
+       {
+        "id": "2020-gs-099",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Jet streams occur in the Northern Hemisphere only.\n2. Only some cyclones develop an eye.\n3. The temperature inside the eye of a cyclone is nearly 10°C lesser than that of the surroundings.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "2 only",
+         "d": "1 and 3 only"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-058",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. In the tropical zone, the western sections of the oceans are warmer than the eastern sections owing to the influence of trade winds.\n2. In the temperate zone, westerlies make the eastern sections of oceans warmer than the western sections.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-014",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "With reference to “Coriolis force”, which of the following statements is/are correct?\n\n1. It increases with increase in wind velocity.\n2. It is maximum at the poles and is absent at the equator.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-08",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "earth-motions-time",
+     "concept": {
+      "id": "geography--earth-s-motions-latitude-and-time--june-solstice-where-the-sun-is-overhead-and-who-gets-long-da",
+      "name": "June solstice: where the Sun is overhead and who gets long days",
+      "theme": "Earth's motions, latitude and time",
+      "strength": "same-fact",
+      "askedIn": [
+       2019,
+       2022,
+       2024
+      ],
+      "core": "Around 21 June the Sun is overhead at the Tropic of Cancer: every northern latitude has more than 12 hours of daylight, the Sun does not set at the Arctic Circle, the Antarctic Circle stays dark, and the equator has about 12 hours. It is the Northern Hemisphere's longest day.",
+      "twist": "2019 asked what the Sun does on 21 June (does not set at the Arctic Circle); 2022 asked in which half of which month the longest day falls; 2024 asked which latitudes get more than 12 hours of sunlight on 21 June.",
+      "pyqs": [
+       {
+        "id": "2019-gs-020",
+        "year": 2019,
+        "format": "direct",
+        "stem": "On 21st June, the Sun",
+        "options": {
+         "a": "does not set below the horizon at the Arctic Circle",
+         "b": "does not set below the horizon at Antarctic Circle",
+         "c": "shines vertically overhead at noon on the Equator",
+         "d": "shines vertically overhead at the Tropic of Capricorn"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-029",
+        "year": 2022,
+        "format": "direct",
+        "stem": "In the northern hemisphere, the longest day of the year normally occurs in the:",
+        "options": {
+         "a": "First half of the month of June",
+         "b": "Second half of the month of June",
+         "c": "First half of the month of July",
+         "d": "Second half of the month of July"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-015",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "On June 21 every year, which of the following latitude(s) experience(s) a sunlight of more than 12 hours?\n\n1. Equator\n2. Tropic of Cancer\n3. Tropic of Capricorn\n4. Arctic Circle\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "3 and 4",
+         "d": "2 and 4"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-09",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--indian-rivers-lakes-and-reservoirs--ganga-and-brahmaputra-tributaries-names-sources-and-order",
+      "name": "Ganga and Brahmaputra tributaries: names, sources and order",
+      "theme": "Indian rivers, lakes and reservoirs",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2024
+      ],
+      "core": "Dibang, Lohit and Kameng are Brahmaputra tributaries from Arunachal Pradesh; the Teesta rises in north Sikkim (not at the Brahmaputra's source), takes in the Rangeet, and joins the Brahmaputra in Bangladesh rather than the sea. Below Prayagraj the Ganga's left-bank tributaries join from west to east: Gomati, Ghaghara, Gandak, Kosi.",
+      "twist": "2016 asked which listed rivers are Brahmaputra tributaries; 2017 tested the Teesta's source, tributary and mouth; 2024 asked the west-to-east joining order of Ganga tributaries.",
+      "pyqs": [
+       {
+        "id": "2016-gs-028",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "Which of the following is/are tributary/tributaries of Brahmaputra?\n\n1. Dibang\n2. Kameng\n3. Lohit\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-030",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to river Teesta, consider the following statements:\n\n1. The source of river Teesta is the same as that of Brahmaputra but it flows through Sikkim.\n2. River Rangeet originates in Sikkim and it is a tributary of river Teesta.\n3. River Teesta flows into Bay of Bengal on the border of India and Bangladesh.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-006",
+        "year": 2024,
+        "format": "direct",
+        "stem": "With reference to the Himalayan rivers joining the Ganga downstream of Prayagraj from West to East, which one of the following sequences is correct?",
+        "options": {
+         "a": "Ghaghara – Gomati – Gandak – Kosi",
+         "b": "Gomati – Ghaghara – Gandak – Kosi",
+         "c": "Ghaghara – Gomati – Kosi – Gandak",
+         "d": "Gomati – Ghaghara – Kosi – Gandak"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-10",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "world-places",
+     "concept": {
+      "id": "geography--world-map-seas-borders-and-regions-in-the-news--land-neighbours-and-borders-of-countries-in-the-news",
+      "name": "Land neighbours and borders of countries in the news",
+      "theme": "World map: seas, borders and regions in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2023,
+       2024
+      ],
+      "core": "Afghanistan borders Pakistan, Iran, Turkmenistan, Uzbekistan, Tajikistan and China (via the Wakhan Corridor), not Kyrgyzstan. Ukraine borders Russia, Belarus, Poland, Slovakia, Hungary, Romania and Moldova. The longest international border is Canada-USA, then Kazakhstan-Russia.",
+      "twist": "2022 asked Afghanistan's Central Asian neighbours (Kyrgyzstan and Azerbaijan as traps); 2023 asked 'how many' of six European countries touch Ukraine; 2024 asked which pair shares the world's longest border.",
+      "pyqs": [
+       {
+        "id": "2022-gs-027",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following countries:\n\n1. Azerbaijan\n2. Kyrgyzstan\n3. Tajikistan\n4. Turkmenistan\n5. Uzbekistan\n\nWhich of the above have borders with Afghanistan?",
+        "options": {
+         "a": "1, 2 and 5 only",
+         "b": "1, 2, 3 and 4 only",
+         "c": "3, 4 and 5 only",
+         "d": "1, 2, 3, 4 and 5"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-061",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following countries:\n\n1. Bulgaria\n2. Czech Republic\n3. Hungary\n4. Latvia\n5. Lithuania\n6. Romania\n\nHow many of the above-mentioned countries share a land border with Ukraine?",
+        "options": {
+         "a": "Only two",
+         "b": "Only three",
+         "c": "Only four",
+         "d": "Only five"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-079",
+        "year": 2024,
+        "format": "direct",
+        "stem": "The longest border between any two countries in the world is between:",
+        "options": {
+         "a": "Canada and the United States of America",
+         "b": "Chile and Argentina",
+         "c": "China and India",
+         "d": "Kazakhstan and Russian Federation"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-11",
+     "kind": "concept",
+     "subject": "geography",
+     "topic": "india-physical",
+     "concept": {
+      "id": "geography--indian-rivers-lakes-and-reservoirs--indian-lakes-type-origin-and-the-rivers-linked-to-them",
+      "name": "Indian lakes: type, origin and the rivers linked to them",
+      "theme": "Indian rivers, lakes and reservoirs",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2018,
+       2021,
+       2023
+      ],
+      "core": "Classify lakes: artificial (Kodaikanal, Hussain Sagar, Sukhna) vs natural (Nainital, Renuka); saline inland lakes of Rajasthan (Sambhar, Didwana, Kuchaman); oxbow lakes from meanders (Kanwar on the Burhi Gandak). The Jhelum flows through Wular; Kolleru lies between the Krishna and Godavari deltas and is fed by streams and drains, not directly by the Krishna; Pulicat spans Andhra Pradesh and Tamil Nadu.",
+      "twist": "2017 hid Pulicat inside a count-the-States question; 2018 asked which lake is artificial, with Kolleru as a distractor; 2021 asked what a group of Rajasthan names are (saline lakes); 2023 tested Kolleru again, plus Wular and Kanwar, as river-lake statements.",
+      "pyqs": [
+       {
+        "id": "2017-gs-058",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. In India, the Himalayas are spread over five States only.\n2. Western Ghats are spread over five States only.\n3. Pulicat Lake is spread over two States only.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 only",
+         "c": "2 and 3 only",
+         "d": "1 and 3 only"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2018-gs-077",
+        "year": 2018,
+        "format": "direct",
+        "stem": "Which one of the following is an artificial lake?",
+        "options": {
+         "a": "Kodaikanal (Tamil Nadu)",
+         "b": "Kolleru (Andhra Pradesh)",
+         "c": "Nainital (Uttarakhand)",
+         "d": "Renuka (Himachal Pradesh)"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2021-gs-054",
+        "year": 2021,
+        "format": "direct",
+        "stem": "With reference to India, Didwana, Kuchaman, Sargol and Khatu are the names of",
+        "options": {
+         "a": "glaciers",
+         "b": "mangrove areas",
+         "c": "Ramsar sites",
+         "d": "saline lakes"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2023-gs-001",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\n1. Jhelum River passes through Wular Lake.\n2. Krishna River directly feeds Kolleru Lake.\n3. Meandering of Gandak River formed Kanwar Lake.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-12",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "world-places"
+    },
+    {
+     "slot": "mk29-geography-13",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "climatology"
+    },
+    {
+     "slot": "mk29-geography-14",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "india-physical"
+    },
+    {
+     "slot": "mk29-geography-15",
+     "kind": "new",
+     "subject": "geography",
+     "topicHint": "world-resources-human"
+    },
+    {
+     "slot": "mk29-geography-16",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "world-resources-human",
+     "concept": {
+      "id": "geography--world-resources-who-produces-what--where-crops-originated-versus-where-they-grow-now",
+      "name": "Where crops originated versus where they grow now",
+      "theme": "World resources: who produces what",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2021
+      ],
+      "core": "Tobacco, cocoa and rubber were domesticated in the Americas (New World) and spread to the Old World; coffee comes from Ethiopia, and cotton was domesticated in both worlds. The oil palm is native to West Africa, though Indonesia and Malaysia now produce most palm oil.",
+      "twist": "2019 asked which group of crops came from the New World; 2021 tested whether the oil palm is native to Southeast Asia (false).",
+      "pyqs": [
+       {
+        "id": "2019-gs-021",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Which one of the following groups of plants was domesticated in the ‘New World’ and introduced into the ‘Old World’?",
+        "options": {
+         "a": "Tobacco, cocoa and rubber",
+         "b": "Tobacco, cotton and rubber",
+         "c": "Cotton, coffee and sugarcane",
+         "d": "Rubber, coffee and wheat"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2021-gs-052",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "With reference to ‘palm oil’, consider the following statements:\n\n1. The palm oil tree is native to Southeast Asia.\n2. The palm oil is a raw material for some industries producing lipstick and perfumes.\n3. The palm oil can be used to produce biodiesel.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-geography-17",
+     "kind": "concept",
+     "spare": true,
+     "subject": "geography",
+     "topic": "india-resources-agriculture",
+     "concept": {
+      "id": "geography--indian-agriculture-crops-area-and-growing-conditions--crop-area-and-production-shares-in-india",
+      "name": "Crop area and production shares in India",
+      "theme": "Indian agriculture: crops, area and growing conditions",
+      "strength": "same-concept",
+      "askedIn": [
+       2019,
+       2020,
+       2023
+      ],
+      "core": "Rice has the largest kharif area, and kharif oilseeds cover more area than jowar. Gram (chickpea), not green gram, makes up close to half of pulse output, and rabi pulse output has risen. India has more arable land than China but lower yields per hectare.",
+      "twist": "2019 ranked kharif crops by area; 2020 tested pulse shares and the rabi-kharif trend; 2023 compared India with China on arable area, irrigation share and yield.",
+      "pyqs": [
+       {
+        "id": "2019-gs-083",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "With reference to the cultivation of Kharif crops in India in the last five years, consider the following statements:\n\n1. Area under rice cultivation is the highest.\n2. Area under the cultivation of jowar is more than that of oilseeds.\n3. Area of cotton cultivation is more than that of sugarcane.\n4. Area under sugarcane cultivation has steadily decreased.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2, 3 and 4 only",
+         "c": "2 and 4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-086",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to pulse production in India, consider the following statements:\n\n1. Black gram can be cultivated as both kharif and rabi crop.\n2. Green-gram alone accounts for nearly half of pulse production.\n3. In the last three decades, while the production of kharif pulses has increased, the production of rabi pulses has decreased.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "2 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2023-gs-004",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\n1. India has more arable area than China.\n2. The proportion of irrigated area is more in India as compared to China.\n3. The average productivity per hectare in Indian agriculture is higher than that in China.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

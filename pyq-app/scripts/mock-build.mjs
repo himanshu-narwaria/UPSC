@@ -1,0 +1,548 @@
+// Build the mock papers a student opens: one HTML file per paper, complete in itself.
+//
+//   node scripts/mock-build.mjs            every paper in data/mock-papers/
+//   node scripts/mock-build.mjs mock-2027  one paper
+//
+// Each file holds its questions, key, explanations, fonts and script: it opens by double-click, needs no
+// server and no internet, and prints as a question paper or as a key. Nothing here touches the app's own
+// data or progress: a paper keeps its answers under its own name in the browser.
+import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { Marked } from 'marked'
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
+const DATA = join(ROOT, 'data', 'mock-papers')
+// MOCK_PAPERS_IN / MOCK_PAPERS_OUT: build from and to other folders (used by the browser check)
+const IN = process.env.MOCK_PAPERS_IN || DATA
+const OUT = process.env.MOCK_PAPERS_OUT || join(ROOT, 'Mock papers')
+
+const read = (p) => JSON.parse(readFileSync(p, 'utf8'))
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+
+const md = new Marked({
+  gfm: true,
+  breaks: false,
+  renderer: {
+    table(token) {
+      const head = token.header.map((c) => `<th>${this.parser.parseInline(c.tokens)}</th>`).join('')
+      const blankHead = token.header.every((c) => !c.text.trim())
+      const rows = token.rows
+        .map((r) => '<tr>' + r.map((c) => `<td>${this.parser.parseInline(c.tokens)}</td>`).join('') + '</tr>')
+        .join('')
+      return `<div class="table-wrap"><table>${blankHead ? '' : `<thead><tr>${head}</tr></thead>`}<tbody>${rows}</tbody></table></div>`
+    },
+    link({ href, tokens }) {
+      const text = this.parser.parseInline(tokens)
+      return /^https?:/.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${text}</a>` : text
+    },
+    html() {
+      return '' // the data is ours, but a paper has no use for raw HTML
+    },
+  },
+})
+const block = (t) => md.parse(String(t ?? ''), { async: false })
+const inline = (t) => md.parseInline(String(t ?? ''), { async: false })
+
+const bank = read(join(ROOT, 'public', 'data', 'bank.json'))
+const pattern = read(join(DATA, 'pattern.json'))
+const SUBJECT = Object.fromEntries(bank.taxonomy.subjects.map((s) => [s.id, s.name]))
+const FORMAT = Object.fromEntries(bank.taxonomy.formats.map((f) => [f.id, f.short]))
+const CONCEPT = {}
+for (const theme of bank.concepts) for (const c of theme.concepts ?? []) CONCEPT[c.id] = c
+
+const font = (name) => readFileSync(join(ROOT, 'src', 'fonts', name)).toString('base64')
+
+// what the backtest measured, said the same way on every paper
+function measured() {
+  const b = pattern.backtest
+  const best = (level) => Math.round(Math.max(...Object.values(b.levels[level]).map((m) => m.mean)))
+  const cm = Object.values(b.conceptModel)
+  const range = (k) => `${Math.min(...cm.map((r) => r[k]))} to ${Math.max(...cm.map((r) => r[k]))}`
+  return {
+    span: `${b.firstYear} to ${pattern.years.at(-1)}`,
+    subject: best('subject'),
+    topic: best('topic'),
+    sameFact: range('sameFact'),
+    newFact: range('sameConceptNewFact'),
+    fresh: range('newToTheBank'),
+    top300: range('300'),
+  }
+}
+
+function sourceLinks(facts) {
+  const out = []
+  for (const f of facts ?? []) {
+    const basis = String(f.basis ?? '')
+    const linked = esc(basis).replace(/https?:\/\/[^\s;,)]+/g, (u) => {
+      let host = u
+      try { host = new URL(u.replace(/&amp;/g, '&')).hostname.replace(/^www\./, '') } catch { /* keep the text */ }
+      return `<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(host)}</a>`
+    })
+    out.push(`<li><span class="claim">${inline(f.claim)}</span> <span class="basis">${linked}</span></li>`)
+  }
+  return out.join('')
+}
+
+function questionHtml(q) {
+  const opts = ['a', 'b', 'c', 'd']
+    .map(
+      (k) => `<label class="opt" data-k="${k}"><input type="radio" name="q${q.number}" value="${k}">` +
+        `<span class="letter">(${k})</span><span class="otext">${inline(q.options[k])}</span></label>`,
+    )
+    .join('')
+  const concept = q.concept && CONCEPT[q.concept]
+  const asked = concept
+    ? [...new Set(concept.questions.filter((id) => /-gs-/.test(id)).map((id) => id.slice(0, 4)))].join(', ')
+    : ''
+  const tags = [
+    `<span class="tag subj">${esc(SUBJECT[q.subject] ?? q.subject)}</span>`,
+    `<span class="tag">${esc(FORMAT[q.format] ?? q.format)}</span>`,
+    q.difficulty ? `<span class="tag">${esc(q.difficulty[0].toUpperCase() + q.difficulty.slice(1))}</span>` : '',
+    q.status === 'checked-web' ? `<span class="tag ok">Checked on the web${q.asOf ? ', ' + esc(q.asOf) : ''}</span>` : `<span class="tag ok">Checked</span>`,
+  ].join('')
+  return `<article class="q" id="q${q.number}" data-n="${q.number}" data-key="${q.answer}" data-subject="${esc(q.subject)}" data-format="${esc(q.format)}">
+<h2 class="qn"><span class="num">${q.number}.</span><span class="sr"> Question ${q.number}</span></h2>
+<div class="stem md">${block(q.stem)}</div>
+<fieldset class="opts"><legend class="sr">Options for question ${q.number}</legend>${opts}</fieldset>
+<div class="qtools"><button type="button" class="link clear">Clear</button><label class="mark"><input type="checkbox" class="markbox"> Mark for review</label></div>
+<div class="after" hidden>
+<p class="verdict"></p>
+<div class="tags">${tags}</div>
+<div class="expl md">${block(q.explanation)}</div>
+${q.whyLikely ? `<p class="why"><strong>Why this is here:</strong> ${inline(q.whyLikely)}${asked ? ` <span class="asked">UPSC asked this concept in ${esc(asked)}.</span>` : ''}</p>` : ''}
+<details class="src"><summary>Sources for this question</summary><ul>${sourceLinks(q.facts)}</ul></details>
+</div>
+</article>`
+}
+
+function page(paper) {
+  const m = measured()
+  const qs = paper.questions
+  const early = paper.examYear > pattern.years.at(-1) + 1
+  const keyTable = qs.map((q) => `<span class="k"><b>${q.number}</b> ${q.answer}</span>`).join('')
+  const meta = { id: paper.mock, label: paper.label, n: qs.length, minutes: 120 }
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${esc(paper.label)}: GS Paper I (AI-written mock)</title>
+<style>
+@font-face{font-family:'Lexend';font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${font('lexend.woff2')}) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:200 800;font-display:swap;src:url(data:font/woff2;base64,${font('atkinson-hyperlegible-next.woff2')}) format('woff2')}
+:root{--ink:#1d1d1b;--ink-2:#45443f;--muted:#6b6a64;--line:#e6e5e0;--line-strong:#cfcdc5;--soft:#f5f5f3;--accent:#1b6b4a;--accent-soft:#e4f1ea;--good:#17713f;--good-soft:#e3f3e8;--bad:#b3261e;--bad-soft:#fbe9e7;--warn:#8a5300;--warn-soft:#fff3d6;--focus:#2a78d6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 'Atkinson Hyperlegible Next',system-ui,sans-serif}
+h1,h2,h3,button,.bar,.num,.tag,th{font-family:'Lexend',system-ui,sans-serif}
+h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .3em;font-weight:600}
+h2{font-size:1.15rem;margin:1.6em 0 .5em;font-weight:600}
+a{color:var(--accent)}
+.wrap{max-width:46rem;margin:0 auto;padding:1.25rem 1rem 6rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.notice{border:1px solid var(--line-strong);border-left:.3rem solid var(--warn);background:var(--warn-soft);padding:.8rem 1rem;border-radius:.5rem;margin:1rem 0}
+.notice strong{font-family:'Lexend',sans-serif;font-weight:600}
+.facts{width:100%;border-collapse:collapse;margin:.6rem 0 1rem;font-size:.98rem}
+.facts td,.facts th{border-bottom:1px solid var(--line);padding:.45rem .5rem .45rem 0;text-align:left;vertical-align:top}
+.facts td:last-child,.facts th:last-child{text-align:right;white-space:nowrap;padding-right:0;font-variant-numeric:tabular-nums}
+ul.plain{padding-left:1.15rem;margin:.4rem 0}
+ul.plain li{margin:.3rem 0}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
+button{font-size:1rem;font-weight:500;border-radius:.55rem;border:1px solid var(--line-strong);background:#fff;color:var(--ink);padding:.65rem 1rem;cursor:pointer;min-height:2.75rem}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.link{border:0;background:none;padding:.3rem .2rem;min-height:0;color:var(--accent);text-decoration:underline;font-family:inherit;font-size:.95rem}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line-strong);display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.5rem 1rem;font-size:.95rem}
+.bar .clock{font-weight:600;font-variant-numeric:tabular-nums;font-size:1.1rem}
+.bar .clock.low{color:var(--bad)}
+.bar .grow{flex:1}
+.bar button{padding:.45rem .8rem;min-height:2.4rem}
+.palette{display:grid;grid-template-columns:repeat(10,1fr);gap:.3rem;padding:.75rem 1rem;border-bottom:1px solid var(--line-strong);background:var(--soft);position:sticky;top:3.3rem;z-index:4;max-height:60vh;overflow:auto}
+.palette a{display:block;text-align:center;padding:.35rem 0;border:1px solid var(--line-strong);border-radius:.35rem;background:#fff;color:var(--ink);text-decoration:none;font:500 .85rem 'Lexend',sans-serif}
+.palette a.done{background:var(--accent-soft);border-color:var(--accent)}
+.palette a.marked{border-style:dashed;border-width:2px;border-color:var(--warn)}
+.palette a.right{background:var(--good-soft);border-color:var(--good)}
+.palette a.wrong{background:var(--bad-soft);border-color:var(--bad)}
+.q{border-top:1px solid var(--line);padding:1.3rem 0 1rem;scroll-margin-top:4.5rem}
+.qn{margin:0;float:left;font-size:1.0625rem;line-height:1.6;font-weight:600;min-width:2.4rem}
+.stem{overflow:hidden}
+.md p{margin:0 0 .6rem}
+.md ol,.md ul{margin:0 0 .6rem;padding-left:1.4rem}
+.md li{margin:.25rem 0}
+.table-wrap{overflow-x:auto;margin:.3rem 0 .7rem}
+table{border-collapse:collapse}
+.md td,.md th{border:1px solid var(--line-strong);padding:.35rem .6rem;text-align:left;vertical-align:top}
+.md th{background:var(--soft);font-weight:500;font-size:.95rem}
+.opts{border:0;margin:.3rem 0 0;padding:0;clear:both}
+.opt{display:flex;gap:.55rem;align-items:flex-start;padding:.5rem .6rem;border:1px solid transparent;border-radius:.5rem;cursor:pointer;margin:.15rem 0}
+.opt:hover{background:var(--soft)}
+.opt input{margin:.38rem 0 0;width:1.05rem;height:1.05rem;accent-color:var(--accent);flex:none}
+.opt .letter{font-weight:600;flex:none}
+.opt:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.qtools{display:flex;gap:1.2rem;align-items:center;margin:.3rem 0 0 .6rem;font-size:.95rem;color:var(--ink-2)}
+.mark{display:flex;gap:.4rem;align-items:center;cursor:pointer}
+.after{margin:.8rem 0 0;padding:.8rem 1rem;background:var(--soft);border-radius:.6rem}
+.verdict{font-family:'Lexend',sans-serif;font-weight:600;margin:0 0 .5rem}
+.is-right .verdict{color:var(--good)}
+.is-wrong .verdict{color:var(--bad)}
+.opt.key{border-color:var(--good);background:var(--good-soft)}
+.opt.key .letter::after{content:' \\2713'}
+.opt.miss{border-color:var(--bad);background:var(--bad-soft)}
+.opt.miss .letter::after{content:' \\2717'}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .6rem}
+.tag{font-size:.78rem;font-weight:500;padding:.15rem .5rem;border-radius:1rem;background:#fff;border:1px solid var(--line-strong);color:var(--ink-2)}
+.tag.ok{border-color:var(--good);color:var(--good)}
+.why{margin:.6rem 0;font-size:.98rem}
+.asked{color:var(--muted)}
+.src{font-size:.92rem;color:var(--ink-2)}
+.src summary{cursor:pointer;color:var(--accent)}
+.src li{margin:.35rem 0}
+.src .basis{color:var(--muted);overflow-wrap:anywhere}
+.result{border:1px solid var(--line-strong);border-radius:.8rem;padding:1rem 1.1rem;margin:1rem 0}
+.score{font:600 2.4rem/1.1 'Lexend',sans-serif}
+.score small{font-size:1rem;font-weight:400;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 .2rem}
+.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.keytable{display:grid;grid-template-columns:repeat(auto-fill,minmax(3.6rem,1fr));gap:.2rem .6rem;font-variant-numeric:tabular-nums;margin:.6rem 0}
+.keytable b{font-family:'Lexend',sans-serif;font-weight:500;color:var(--muted);display:inline-block;min-width:1.9rem}
+.foot{color:var(--muted);font-size:.9rem;margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}
+dialog{border:1px solid var(--line-strong);border-radius:.8rem;padding:1.1rem 1.2rem;width:min(26rem,calc(100vw - 2rem));color:var(--ink);background:#fff}
+dialog::backdrop{background:rgba(20,20,20,.5)}
+dialog p{margin:0}
+dialog .btns{margin:1rem 0 0}
+body[data-view=cover] .only-paper,body[data-view=cover] .only-result,body[data-view=paper] .only-cover,body[data-view=paper] .only-result,body[data-view=result] .only-cover,body[data-view=result] .only-sitting{display:none!important}
+body[data-view=cover] #questions{display:none}
+body[data-view=result] .qtools{display:none}
+.palette[hidden]{display:none}
+@media (max-width:30rem){.wrap{padding:1rem .8rem 5rem}h1{font-size:1.4rem}.palette{grid-template-columns:repeat(8,1fr)}}
+@media print{
+ .bar,.palette,.btns,.filters,.qtools,.no-print,details.src,dialog{display:none!important}
+ body{font-size:10.5pt;line-height:1.4}
+ .wrap{max-width:none;padding:0}
+ .q{break-inside:avoid;padding:.6rem 0}
+ .opt{padding:.1rem .3rem;border:0!important;background:none!important}
+ .opt input{display:none}
+ #questions{display:block!important}
+ body.print-paper .after,body.print-paper .only-result,body.print-paper .only-cover .how{display:none!important}
+ body.print-paper .opt .letter::after{content:''!important}
+ body.print-key .only-cover,body.print-key .opts{display:none!important}
+ body.print-key .after{display:block!important;background:none;padding:0 0 0 2.4rem}
+ body.print-key .keysheet{display:block!important}
+ a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-view="cover">
+<div class="bar only-paper only-sitting" role="region" aria-label="Paper controls">
+ <span class="clock" id="clock" aria-live="off">2:00:00</span>
+ <span id="count">0 of ${qs.length} answered</span>
+ <span class="grow"></span>
+ <button type="button" id="togglePalette" aria-expanded="false" aria-controls="palette">Questions</button>
+ <button type="button" class="primary" id="finish">Finish</button>
+</div>
+<nav class="palette only-paper only-sitting" id="palette" aria-label="Jump to a question" hidden></nav>
+<main class="wrap">
+<header>
+ <p class="tag" style="display:inline-block">AI-written mock paper</p>
+ <h1>${esc(paper.label)}: General Studies Paper I</h1>
+ <p class="only-cover">${qs.length} questions, 2 hours, 200 marks. 2 marks for a right answer, one third of that (0.66) taken off for a wrong one, nothing for a blank.</p>
+</header>
+
+<section class="only-cover">
+ <div class="notice"><strong>This is not a UPSC paper and it does not predict UPSC's questions.</strong> Nobody can: in ${pattern.years.length} years UPSC repeated one question out of ${Number(pattern.madeFrom.match(/(\d+) questions/)?.[1] ?? 1100).toLocaleString('en-IN')}. It is built to match what can be measured in the real papers, and to cover the concepts UPSC returns to.${early ? ` <strong>Early edition:</strong> this paper is for an exam more than a year away. Its questions on new developments rest only on what was already scheduled in December 2026 and will be replaced with that year's news before the exam.` : ''}</div>
+
+ <div class="how">
+ <h2>How it was built</h2>
+ <ul class="plain">
+  <li>${esc(paper.reading)}</li>
+  <li>About three questions in four sit on a concept UPSC has asked before and ask a fact it has <em>not</em> asked yet. The rest are new ground, mostly the background of things in the news, as in every real paper.</li>
+  <li>Each question was written by one AI, answered blind and fact-checked by another, and kept only when the two agreed. Facts that can change were checked on the web on ${esc(paper.factsCheckedOn)}. It is still AI-written: if a fact looks wrong, check it and tell your mentor.</li>
+ </ul>
+ <h2>What the real papers show (${esc(m.span)})</h2>
+ <table class="facts">
+  <tr><th>Forecasting a paper from the papers before it</th><th>Right, out of 100</th></tr>
+  <tr><td>The subject of each question</td><td>${m.subject}</td></tr>
+  <tr><td>The topic</td><td>${m.topic}</td></tr>
+  <tr><td>A concept asked before, same fact asked again</td><td>${esc(m.sameFact)}</td></tr>
+  <tr><td>A concept asked before, a new fact about it</td><td>${esc(m.newFact)}</td></tr>
+  <tr><td>Nothing like it in any earlier paper</td><td>${esc(m.fresh)}</td></tr>
+ </table>
+ <p>So learn the concept, not the question. After you finish, every explanation ends with <strong>Also learn</strong>: more facts on the same concept that UPSC has not asked yet. That line matters more than your score.</p>
+ </div>
+
+ <div class="btns">
+  <button type="button" class="primary" id="start">Start the 2-hour clock</button>
+  <button type="button" id="startUntimed">Sit it without a clock</button>
+  <button type="button" id="resume" hidden>Continue where you stopped</button>
+  <button type="button" id="printPaper">Print the question paper</button>
+  <button type="button" id="study">Read it with answers</button>
+ </div>
+ <p class="no-print" style="color:var(--muted);font-size:.95rem">Your answers are kept in this browser on this device only. They are not part of the Prelims PYQ app's progress.</p>
+</section>
+
+<section class="only-result" id="result" tabindex="-1" aria-label="Result"></section>
+<section class="only-result keysheet"><h2>Answer key</h2><div class="keytable">${keyTable}</div></section>
+<div class="only-result filters no-print" role="group" aria-label="Show questions">
+ <button type="button" data-f="all" aria-pressed="true">All</button>
+ <button type="button" data-f="wrong" aria-pressed="false">Wrong</button>
+ <button type="button" data-f="blank" aria-pressed="false">Left blank</button>
+ <button type="button" data-f="marked" aria-pressed="false">Marked for review</button>
+</div>
+
+<div id="questions">
+${qs.map(questionHtml).join('\n')}
+</div>
+
+<p class="foot">${esc(paper.label)}, GS Paper I. AI-written mock, not a UPSC paper. Pattern measured from ${esc(pattern.madeFrom)}. Facts checked ${esc(paper.factsCheckedOn)}.</p>
+</main>
+<dialog id="ask" aria-labelledby="askText">
+ <p id="askText"></p>
+ <div class="btns"><button type="button" class="primary" id="askYes">Yes</button><button type="button" id="askNo">Go back</button></div>
+</dialog>
+<script>
+(function () {
+  var PAPER = ${JSON.stringify(meta)};
+  var SUBJECT = ${JSON.stringify(SUBJECT)};
+  var FORMAT = ${JSON.stringify(FORMAT)};
+  var STORE = 'mock-paper-' + PAPER.id + '-v1';
+  var LIMIT = PAPER.minutes * 60 * 1000;
+  var $ = function (s, r) { return (r || document).querySelector(s) };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)) };
+  var arts = $$('.q');
+  var state = { answers: {}, marked: {}, startedAt: null, finishedAt: null, untimed: false, study: false };
+  var mem = null;
+  function load() {
+    try { var s = JSON.parse(localStorage.getItem(STORE) || 'null'); if (s && typeof s === 'object') return s } catch (e) {}
+    return mem;
+  }
+  function save() {
+    mem = state;
+    try { localStorage.setItem(STORE, JSON.stringify(state)) } catch (e) {}
+  }
+  var saved = load();
+  if (saved) for (var k in state) if (saved[k] !== undefined) state[k] = saved[k];
+
+  // The page asks its own questions before it clears or ends a sitting. The browser's confirm box is not
+  // shown by every viewer (a phone's file viewer, a page shown inside another page), and there it answers no.
+  var dlg = $('#ask'), onYes = null;
+  function ask(text, yes, then) {
+    if (!dlg.showModal) { if (window.confirm(text)) then(); return }
+    $('#askText').textContent = text;
+    $('#askYes').textContent = yes;
+    onYes = then;
+    dlg.showModal();
+  }
+  $('#askYes').addEventListener('click', function () { var f = onYes; onYes = null; dlg.close(); if (f) f() });
+  $('#askNo').addEventListener('click', function () { onYes = null; dlg.close() });
+  dlg.addEventListener('cancel', function () { onYes = null });
+  // printing is refused when the page is shown inside another page, so the print buttons are not offered there
+  var framed = false;
+  try { framed = window.self !== window.top } catch (e) { framed = true }
+
+  // palette
+  var pal = $('#palette');
+  arts.forEach(function (a) {
+    var n = a.dataset.n, l = document.createElement('a');
+    l.href = '#q' + n; l.textContent = n; l.id = 'p' + n; l.setAttribute('aria-label', 'Question ' + n);
+    pal.appendChild(l);
+  });
+  pal.addEventListener('click', function () { setPalette(false) });
+  function setPalette(open) {
+    pal.hidden = !open;
+    $('#togglePalette').setAttribute('aria-expanded', String(open));
+  }
+  $('#togglePalette').addEventListener('click', function () { setPalette(pal.hidden) });
+
+  function paint() {
+    var done = 0;
+    arts.forEach(function (a) {
+      var n = a.dataset.n, ans = state.answers[n];
+      $$('input[type=radio]', a).forEach(function (i) { i.checked = i.value === ans });
+      $('.markbox', a).checked = !!state.marked[n];
+      var p = $('#p' + n);
+      p.className = (ans ? 'done ' : '') + (state.marked[n] ? 'marked' : '');
+      p.setAttribute('aria-label', 'Question ' + n + (ans ? ', answered' : ', not answered') + (state.marked[n] ? ', marked for review' : ''));
+      if (ans) done++;
+    });
+    $('#count').textContent = done + ' of ' + PAPER.n + ' answered';
+  }
+
+  $('#questions').addEventListener('change', function (e) {
+    if (state.finishedAt) return;
+    var a = e.target.closest('.q'); if (!a) return;
+    var n = a.dataset.n;
+    if (e.target.type === 'radio') state.answers[n] = e.target.value;
+    if (e.target.classList.contains('markbox')) { if (e.target.checked) state.marked[n] = 1; else delete state.marked[n] }
+    save(); paint();
+  });
+  $('#questions').addEventListener('click', function (e) {
+    if (!e.target.classList.contains('clear') || state.finishedAt) return;
+    delete state.answers[e.target.closest('.q').dataset.n];
+    save(); paint();
+  });
+
+  // clock
+  var tick = null;
+  function left() { return state.untimed ? Infinity : LIMIT - (Date.now() - state.startedAt) }
+  function fmt(ms) {
+    var s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
+    return h + ':' + (m < 10 ? '0' : '') + m + ':' + (x < 10 ? '0' : '') + x;
+  }
+  function clock() {
+    var c = $('#clock');
+    if (state.untimed) { c.textContent = 'No clock'; return }
+    var l = left();
+    c.textContent = fmt(l);
+    c.classList.toggle('low', l < 10 * 60 * 1000);
+    if (l <= 0) finish(state.startedAt + LIMIT);
+  }
+  function view(v) { document.body.dataset.view = v; window.scrollTo(0, 0) }
+
+  function begin(untimed) {
+    state = { answers: {}, marked: {}, startedAt: Date.now(), finishedAt: null, untimed: untimed, study: false };
+    save(); sit();
+  }
+  function sit() {
+    reset(); paint(); view('paper'); clock();
+    clearInterval(tick); tick = setInterval(clock, 1000);
+  }
+  function reset() {
+    arts.forEach(function (a) {
+      a.className = 'q'; a.hidden = false;
+      $('.after', a).hidden = true;
+      $$('.opt', a).forEach(function (o) { o.classList.remove('key', 'miss') });
+      $$('input', a).forEach(function (i) { i.disabled = false });
+    });
+  }
+
+  function finish(at) {
+    if (state.finishedAt) return;
+    state.finishedAt = at || Date.now();
+    save(); show();
+  }
+  function show() {
+    clearInterval(tick);
+    if (dlg.open) { onYes = null; dlg.close() }
+    var right = 0, wrong = 0, blank = 0, bySub = {}, byFmt = {};
+    arts.forEach(function (a) {
+      var n = a.dataset.n, key = a.dataset.key, ans = state.answers[n];
+      var r = ans === key ? 'right' : ans ? 'wrong' : 'blank';
+      if (r === 'right') right++; else if (r === 'wrong') wrong++; else blank++;
+      [[bySub, a.dataset.subject], [byFmt, a.dataset.format]].forEach(function (p) {
+        var t = p[0][p[1]] || (p[0][p[1]] = { n: 0, right: 0, wrong: 0, blank: 0 });
+        t.n++; t[r]++;
+      });
+      a.classList.add('is-' + r);
+      $$('.opt', a).forEach(function (o) {
+        if (o.dataset.k === key) o.classList.add('key');
+        else if (o.dataset.k === ans) o.classList.add('miss');
+      });
+      $$('input', a).forEach(function (i) { i.disabled = true });
+      $('.after', a).hidden = false;
+      $('.verdict', a).textContent = state.study ? 'Answer: (' + key + ')'
+        : r === 'right' ? 'Right: (' + key + ')'
+        : r === 'wrong' ? 'Wrong. You marked (' + ans + '); the answer is (' + key + ')'
+        : 'Left blank. The answer is (' + key + ')';
+      var p = $('#p' + n); p.className = r === 'blank' ? '' : r;
+    });
+    var marks = right * 2 - wrong * 2 / 3;
+    var noGuess = right * 2;
+    var rows = function (obj, names) {
+      return Object.keys(obj).sort(function (x, y) { return obj[y].n - obj[x].n }).map(function (k) {
+        var t = obj[k];
+        return '<tr><td>' + (names[k] || k) + '</td><td>' + t.n + '</td><td>' + t.right + '</td><td>' + t.wrong + '</td><td>' + t.blank + '</td><td>' + (t.right * 2 - t.wrong * 2 / 3).toFixed(2) + '</td></tr>';
+      }).join('');
+    };
+    var head = '<tr><th></th><th>Questions</th><th>Right</th><th>Wrong</th><th>Blank</th><th>Marks</th></tr>';
+    var used = state.untimed || !state.startedAt ? '' : ' Time used: ' + fmt(Math.min(LIMIT, state.finishedAt - state.startedAt)) + '.';
+    $('#result').innerHTML = state.study
+      ? '<div class="result"><h2 style="margin-top:0">Reading with answers</h2><p>Nothing is scored. To sit the paper, start again.</p><div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>'
+      : '<div class="result"><h2 style="margin-top:0">Your result</h2>' +
+        '<p class="score">' + marks.toFixed(2) + ' <small>out of ' + PAPER.n * 2 + '</small></p>' +
+        '<p>' + right + ' right, ' + wrong + ' wrong, ' + blank + ' blank.' + used + ' Wrong answers cost you ' + (wrong * 2 / 3).toFixed(2) + ' marks.</p>' +
+        '<p>For scale: the General-category qualifying score in the real paper was between 75 and 98 out of 200 in every year from 2018 to 2025. A mock score is not a forecast of your real score.</p>' +
+        '<div class="table-wrap"><table class="facts">' + head + rows(bySub, SUBJECT) + '</table></div>' +
+        '<div class="table-wrap"><table class="facts">' + head + rows(byFmt, FORMAT) + '</table></div>' +
+        '<div class="btns"><button type="button" id="again">Start again</button><button type="button" id="printKey">Print the key and explanations</button></div></div>';
+    $('#again').addEventListener('click', function () {
+      ask('Start again? Your answers to this paper will be cleared.', 'Start again', function () {
+        state = { answers: {}, marked: {}, startedAt: null, finishedAt: null, untimed: false, study: false };
+        save(); reset(); paint(); filter('all'); view('cover'); cover();
+      });
+    });
+    $('#printKey').hidden = framed;
+    $('#printKey').addEventListener('click', function () { printAs('print-key') });
+    view('result');
+    $('#result').focus({ preventScroll: true });
+  }
+
+  function filter(f) {
+    $$('.filters button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.f === f)) });
+    arts.forEach(function (a) {
+      var n = a.dataset.n;
+      a.hidden = !(f === 'all' || (f === 'wrong' && a.classList.contains('is-wrong')) || (f === 'blank' && a.classList.contains('is-blank')) || (f === 'marked' && state.marked[n]));
+    });
+  }
+  $$('.filters button').forEach(function (b) { b.addEventListener('click', function () { filter(b.dataset.f) }) });
+
+  function printAs(cls) {
+    document.body.classList.add(cls);
+    var done = function () { document.body.classList.remove(cls); window.removeEventListener('afterprint', done) };
+    window.addEventListener('afterprint', done);
+    window.print();
+  }
+
+  function cover() {
+    var going = state.startedAt && !state.finishedAt;
+    $('#resume').hidden = !going;
+  }
+  // starting anything new while a sitting is under way asks first
+  function fresh(text, yes, then) {
+    if (state.startedAt && !state.finishedAt) ask(text, yes, then); else then();
+  }
+  var under = 'A sitting is already under way. Start a new one and clear its answers?';
+  $('#start').addEventListener('click', function () { fresh(under, 'Start a new one', function () { begin(false) }) });
+  $('#startUntimed').addEventListener('click', function () { fresh(under, 'Start a new one', function () { begin(true) }) });
+  $('#resume').addEventListener('click', sit);
+  $('#printPaper').hidden = framed;
+  $('#printPaper').addEventListener('click', function () { printAs('print-paper') });
+  $('#study').addEventListener('click', function () {
+    fresh('A sitting is under way. Reading with answers will end it without a score. Go on?', 'Read with answers', function () {
+      state = { answers: {}, marked: {}, startedAt: null, finishedAt: Date.now(), untimed: true, study: true };
+      save(); show();
+    });
+  });
+  $('#finish').addEventListener('click', function () {
+    var n = Object.keys(state.answers).length;
+    ask('Finish the paper? You have answered ' + n + ' of ' + PAPER.n + '. You cannot change answers afterwards.', 'Finish the paper', function () { finish() });
+  });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && state.startedAt && !state.finishedAt) clock() });
+
+  // open where the student left off; a sitting whose time ran out while the page was closed is scored
+  // as of the moment its time ran out
+  if (state.finishedAt) { paint(); show() }
+  else if (state.startedAt && !state.untimed && left() <= 0) { paint(); finish(state.startedAt + LIMIT) }
+  else cover();
+})();
+</script>
+</body>
+</html>
+`
+}
+
+const only = process.argv[2]
+const files = readdirSync(IN).filter((f) => /^mock-\d{4}\.json$/.test(f) && (!only || f === only + '.json'))
+if (!files.length) {
+  console.error('no accepted papers in data/mock-papers/ yet: run pipeline/mock_papers.py accept first')
+  process.exit(1)
+}
+mkdirSync(OUT, { recursive: true })
+for (const f of files) {
+  const paper = read(join(IN, f))
+  const name = `${paper.label} - GS Paper 1.html`
+  writeFileSync(join(OUT, name), page(paper), 'utf8')
+  console.log(`${name}: ${paper.questions.length} questions, ${Math.round(Buffer.byteLength(page(paper)) / 1024)} KB`)
+}
+console.log('written to', OUT)

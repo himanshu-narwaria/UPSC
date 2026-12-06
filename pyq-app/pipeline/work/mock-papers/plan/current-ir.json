@@ -1,0 +1,2110 @@
+{
+ "group": "current-ir",
+ "subjects": [
+  "current-ir"
+ ],
+ "spec": "pipeline/MOCK-PAPERS-SPEC.md",
+ "mocks": {
+  "mock-2027": {
+   "label": "Mock for Prelims 2027",
+   "examYear": 2027,
+   "questions": 12,
+   "spares": 2,
+   "formats": {
+    "statements-how-many": 1,
+    "pairs-code": 3,
+    "direct": 3,
+    "statements-code": 5
+   },
+   "slots": [
+    {
+     "slot": "mk27-current-ir-01",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "defence-security",
+     "concept": {
+      "id": "current-ir--defence-and-internal-security--named-exercises-operations-and-defence-missions",
+      "name": "Named exercises, operations and defence missions",
+      "theme": "Defence and internal security",
+      "strength": "same-concept",
+      "askedIn": [
+       2024,
+       2026
+      ],
+      "core": "Know the partner and purpose behind a name: Mitra Shakti (India-Sri Lanka; Sampriti is with Bangladesh), Operation Sadbhavana (Army civic action in remote areas such as J&K and the North-East), Mission Sudarshan Chakra (a nationwide air and missile defence shield planned by 2035).",
+      "twist": "2024 asked the partner country and features of Mitra Shakti-2023 and the name of the Army's civic-action operation; 2026 asked the stated aims of a newly announced mission.",
+      "pyqs": [
+       {
+        "id": "2024-gs-078",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Operations undertaken by the Army towards upliftment of the local population in remote areas to include addressing of their basic needs is called:",
+        "options": {
+         "a": "Operation Sankalp",
+         "b": "Operation Maitri",
+         "c": "Operation Sadbhavana",
+         "d": "Operation Madad"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-082",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Which of the following statements about ‘Exercise Mitra Shakti-2023’ are correct?\n\n1. This was a joint military exercise between India and Bangladesh.\n2. It commenced in Aundh (Pune).\n3. Joint response during counter-terrorism operations was a goal of this operation.\n4. Indian Air Force was a part of this exercise.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "1, 2 and 4",
+         "c": "1, 3 and 4",
+         "d": "2, 3 and 4"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-060",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements about Mission Sudarshan Chakra of India:\n\n1. It aims to enhance India’s air defence, ballistic missile defence and aerial offensive capabilities.\n2. This Mission is being designed to enhance rapid, precise, and powerful defence responses, reinforcing India’s strategic autonomy.\n3. One of the aims of this Mission is to cover all public places of India by an expanded nationwide security shield by 2035.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1 only"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-02",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "india-foreign-relations",
+     "concept": {
+      "id": "current-ir--india-s-connectivity-projects-and-bilateral-ties--eastward-corridors-trilateral-highway-kaladan-and-bcim",
+      "name": "Eastward corridors: Trilateral Highway, Kaladan and BCIM",
+      "theme": "India's connectivity projects and bilateral ties",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2026
+      ],
+      "core": "India's links east: the India-Myanmar-Thailand Trilateral Highway (Moreh to Mae Sot), the Kaladan Multi-Modal project (Kolkata by sea to Sittwe, then on to Mizoram) and the BCIM corridor (Kolkata to Kunming); the Agartala-Akhaura rail line links India with Bangladesh, which is not an ASEAN member.",
+      "twist": "2023 gave wrong end-points (Chiang Mai, Varanasi, Dibrugarh-Surat) in a count format; 2026 asked which projects count as India-ASEAN cooperation.",
+      "pyqs": [
+       {
+        "id": "2023-gs-010",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "With reference to India’s projects on connectivity, consider the following statements:\n\n1. East-West Corridor under Golden Quadrilateral Project connects Dibrugarh and Surat.\n2. Trilateral Highway connects Moreh in Manipur and Chiang Mai in Thailand via Myanmar.\n3. Bangladesh-China-India-Myanmar Economic Corridor connects Varanasi in Uttar Pradesh with Kunming in China.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-066",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following connectivity projects is/are a part of cooperation between India and the ASEAN member countries?\n\n1. Kaladan Multi-Modal Transit Transport Project\n2. IMT Trilateral Highway\n3. Agartala-Akhaura Rail Line\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 and 2",
+         "b": "2 and 3",
+         "c": "1 and 3",
+         "d": "2 only"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-03",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "international-organisations",
+     "concept": {
+      "id": "current-ir--international-groupings-forums-and-summits--bimstec-members-founding-and-specialised-centres",
+      "name": "BIMSTEC: members, founding and specialised centres",
+      "theme": "International groupings, forums and summits",
+      "strength": "same-concept",
+      "askedIn": [
+       2025,
+       2026
+      ],
+      "core": "BIMSTEC has seven Bay of Bengal members (Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand); it was founded in 1997 by the Bangkok Declaration, with Nepal and Bhutan joining later; its specialised centres are spread over member states, with India hosting the Energy Centre (Bengaluru) and the Centre for Weather and Climate (NOIDA).",
+      "twist": "2025 used statements on member count, the founding declaration (Dhaka 1999 is the trap) and founding members; 2026 switched to matching BIMSTEC centres to host cities.",
+      "pyqs": [
+       {
+        "id": "2025-gs-092",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of BIMSTEC:\n\nI. It is a regional organization consisting of seven member States till January 2025.\n\nII. It came into existence with the signing of the Dhaka Declaration, 1999.\n\nIII. Bangladesh, India, Sri Lanka, Thailand and Nepal are founding member States of BIMSTEC.\n\nIV. In BIMSTEC, the subsector of ‘tourism’ is being led by India.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I and II",
+         "b": "II and III",
+         "c": "I and IV",
+         "d": "I only"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-072",
+        "year": 2026,
+        "format": "pairs-code",
+        "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (BIMSTEC Centre/Establishment) |  | List II (Location) |\n| --- | --- | --- | --- |\n| A. | BIMSTEC Cultural Industries Observatory | 1. | NOIDA |\n| B. | BIMSTEC Energy Centre | 2. | Bengaluru |\n| C. | BIMSTEC Centre for Weather and Climate | 3. | Colombo |\n| D. | BIMSTEC Technology Transfer Facility | 4. | Thimphu |",
+        "options": {
+         "a": "A-3, B-2, C-1, D-4",
+         "b": "A-3, B-1, C-2, D-4",
+         "c": "A-4, B-2, C-1, D-3",
+         "d": "A-4, B-1, C-2, D-3"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-04",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "world-events-places",
+     "concept": {
+      "id": "current-ir--international-groupings-forums-and-summits--global-ai-summits-hosts-co-chairs-and-declarations",
+      "name": "Global AI summits: hosts, co-chairs and declarations",
+      "theme": "International groupings, forums and summits",
+      "strength": "same-concept",
+      "askedIn": [
+       2025,
+       2026
+      ],
+      "core": "The summit series runs Bletchley Park (UK, 2023), Seoul (2024), the Paris AI Action Summit (February 2025, co-chaired by France and India; the US and UK did not sign its declaration) and the AI Impact Summit in New Delhi (February 2026).",
+      "twist": "2025 tested the co-chair and who signed the Paris declaration; 2026 moved to the Delhi summit's own framework (its Sutras and the pillars of the New Delhi Declaration).",
+      "pyqs": [
+       {
+        "id": "2025-gs-095",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements regarding AI Action Summit held in Grand Palais, Paris in February 2025:\n\nI. Co-chaired with India, the event builds on the advances made at the Bletchley Park Summit held in 2023 and the Seoul Summit held in 2024.\n\nII. Along with other countries, US and UK also signed the declaration on inclusive and sustainable AI.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I only",
+         "b": "II only",
+         "c": "Both I and II",
+         "d": "Neither I nor II"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-065",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements with respect to the AI Impact Summit, 2026 held in New Delhi:\n\n1. The Summit’s intellectual framework was based on three foundational Sutras: People, Planning, and Progress.\n2. The Preamble of the Summit stresses Democratising AI Resources, which acknowledges the Charter for Democratic Diffusion of AI as a binding framework to support locally relevant innovation and strengthen resilient AI ecosystems while respecting national laws.\n3. The New Delhi Declaration on AI Impact was structured around seven Chakras (Pillars), which included Access for Social Empowerment, AI for Science, and Secure and Trusted AI.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "3 only"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-05",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "international-organisations",
+     "concept": {
+      "id": "current-ir--treaties-conventions-and-the-nuclear-regime--ilo-conventions-and-india",
+      "name": "ILO conventions and India",
+      "theme": "Treaties, conventions and the nuclear regime",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2026
+      ],
+      "core": "ILO Conventions 138 (minimum age) and 182 (worst forms of child labour) are the core child-labour conventions, both ratified by India in 2017; UPSC also asks which other labour conventions India has or has not ratified.",
+      "twist": "2018 asked the subject of conventions 138 and 182; 2026 asked about India's ratification of ILO conventions (employment policy, forced labour) alongside UN conventions.",
+      "pyqs": [
+       {
+        "id": "2018-gs-030",
+        "year": 2018,
+        "format": "direct",
+        "stem": "International Labour Organization’s Conventions 138 and 182 are related to",
+        "options": {
+         "a": "Child labour",
+         "b": "Adaptation of agricultural practices to global climate change",
+         "c": "Regulation of food prices and food security",
+         "d": "Gender parity at the workplace"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-064",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following international conventions have ***not*** been ratified by India?\n\n1. Employment Policy Convention\n2. Abolition of Forced Labour Convention\n3. International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families\n4. Geneva Convention Relative to the Protection of Civilian Persons in Time of War\n5. Convention on Reduction of Statelessness\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "2 and 4",
+         "b": "1 and 2",
+         "c": "3 and 4 only",
+         "d": "3, 4 and 5"
+        },
+        "answer": null
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-06",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "treaties-agreements",
+     "concept": {
+      "id": "current-ir--treaties-conventions-and-the-nuclear-regime--migration-frameworks-binding-or-voluntary",
+      "name": "Migration frameworks: binding or voluntary",
+      "theme": "Treaties, conventions and the nuclear regime",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2026
+      ],
+      "core": "Global migration arrangements are voluntary and non-binding: the Global Compact for Migration (2018, international migration only, not adopted by every UN member), the Colombo Process, the Abu Dhabi Dialogue and the Global Forum on Migration and Development; India has not ratified the UN Migrant Workers Convention.",
+      "twist": "2023 set three traps on the GCM (adopted by all, binding, covers internal displacement); 2026 extended it to regional consultative processes and asked which conventions India has not ratified (that question was dropped from the key).",
+      "pyqs": [
+       {
+        "id": "2023-gs-090",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements:\n\n1. Recently, all the countries of the United Nations have adopted the first-ever compact for international migration, the ‘Global Compact for Safe, Orderly and Regular Migration (GCM)’.\n2. The objectives and commitments stated in the GCM are binding on the UN member countries.\n3. The GCM addresses internal migration or internally displaced people also in its objectives and commitments.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-064",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following international conventions have ***not*** been ratified by India?\n\n1. Employment Policy Convention\n2. Abolition of Forced Labour Convention\n3. International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families\n4. Geneva Convention Relative to the Protection of Civilian Persons in Time of War\n5. Convention on Reduction of Statelessness\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "2 and 4",
+         "b": "1 and 2",
+         "c": "3 and 4 only",
+         "d": "3, 4 and 5"
+        },
+        "answer": null
+       },
+       {
+        "id": "2026-gs-069",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements about platforms for multilateral co-operation:\n\n1. The ‘Colombo Process’ is a regional consultative process in which member states take binding decisions by consensus.\n2. The ‘Abu Dhabi Dialogue’ is a voluntary non-binding consultative process among Asian countries of labour origin and destination to facilitate regional cooperation on contractual labour mobility.\n3. The ‘Global Forum for Migration and Development’, created upon the proposal of a former UN Secretary General, is a voluntary forum whose decisions are non-binding in nature.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "2 only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-07",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "awards-sports-misc",
+     "concept": {
+      "id": "current-ir--awards-sports-and-culture--india-s-chess-milestones",
+      "name": "India's chess milestones",
+      "theme": "Awards, sports and culture",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2025
+      ],
+      "core": "India hosted its first Chess Olympiad (44th, Mamallapuram, 2022; mascot Thambi); the Hamilton-Russell Cup is the open-section trophy and the Vera Menchik Cup the women's; Gukesh became the youngest world champion at the 2024 World Championship, not the Olympiad.",
+      "twist": "2023 swapped the two Olympiad trophies; 2025 mixed up the Olympiad with the World Championship and named the wrong opponent.",
+      "pyqs": [
+       {
+        "id": "2023-gs-096",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements in respect of the 44th Chess Olympiad, 2022:\n\n1. It was the first time that Chess Olympiad was held in India.\n2. The official mascot was named ‘Thambi’.\n3. The trophy for the winning team in the open section is the Vera Menchik Cup.\n4. The trophy for the winning team in the women’s section is the Hamilton-Russell Cup.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-100",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nI. In the finals of the 45th Chess Olympiad held in 2024, Gukesh Dommaraju became the world’s youngest winner after defeating the Russian player Ian Nepomniachtchi.\n\nII. Abhimanyu Mishra, an American chess player, holds the record of becoming world’s youngest ever Grandmaster.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I only",
+         "b": "II only",
+         "c": "Both I and II",
+         "d": "Neither I nor II"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-08",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "international-organisations",
+     "concept": {
+      "id": "current-ir--international-organisations-nature-and-mandate--un-bodies-for-cities-and-infrastructure-un-habitat-and-unops",
+      "name": "UN bodies for cities and infrastructure: UN-Habitat and UNOPS",
+      "theme": "International organisations: nature and mandate",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2023
+      ],
+      "core": "UN-Habitat (Nairobi) is mandated by the UN General Assembly to promote sustainable towns and adequate shelter and works with a wide range of partners; UNOPS's S3i initiative invested in affordable housing, renewable energy and health infrastructure.",
+      "twist": "2017 used statements on UN-Habitat's mandate and partners; 2023 used a count format on S3i's investment sectors, with mass rapid transport as the one left out.",
+      "pyqs": [
+       {
+        "id": "2017-gs-060",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to the role of UN-Habitat in the United Nations programme working towards a better urban future, which of the statements is/are correct?\n\n1. UN-Habitat has been mandated by the United Nations General Assembly to promote socially and environmentally sustainable towns and cities to provide adequate shelter for all.\n2. Its partners are either governments or local urban authorities only.\n3. UN-Habitat contributes to the overall objective of the United Nations system to reduce poverty and to promote access to safe drinking water and basic sanitation.\n\nSelect the correct answer using the code given below;",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1 only"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-030",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following infrastructure sectors:\n\n1. Affordable housing\n2. Mass rapid transport\n3. Health care\n4. Renewable energy\n\nOn how many of the above does UNOPS Sustainable Investments in Infrastructure and Innovation (S3i) initiative focus for its investments?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-09",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "world-events-places",
+     "concept": {
+      "id": "current-ir--world-hotspots-and-countries-in-the-news--israel-palestine-and-the-arab-states",
+      "name": "Israel, Palestine and the Arab states",
+      "theme": "World hotspots and countries in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2023
+      ],
+      "core": "The 'two-state solution' refers to Israel and Palestine; Israel has diplomatic ties with Egypt (1979), Jordan (1994) and, through the Abraham Accords from 2020, with the UAE, Bahrain and Morocco, but Israel never signed the 2002 Arab Peace Initiative.",
+      "twist": "2018 asked which conflict the term belongs to; 2023 used a Statement I-II that paired a true fact (ties with some Arab states) with a false one (Israel signed the Arab Peace Initiative).",
+      "pyqs": [
+       {
+        "id": "2018-gs-024",
+        "year": 2018,
+        "format": "direct",
+        "stem": "The term “two-state solution” is sometimes mentioned in the news in the context of the affairs of",
+        "options": {
+         "a": "China",
+         "b": "Israel",
+         "c": "Iraq",
+         "d": "Yemen"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-094",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nIsrael has established diplomatic relations with some Arab States.\n\n**Statement-II:**  \nThe ‘Arab Peace Initiative’ mediated by Saudi Arabia was signed by Israel and Arab League.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-10",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "international-organisations"
+    },
+    {
+     "slot": "mk27-current-ir-11",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "awards-sports-misc"
+    },
+    {
+     "slot": "mk27-current-ir-12",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "world-events-places"
+    },
+    {
+     "slot": "mk27-current-ir-13",
+     "kind": "concept",
+     "spare": true,
+     "subject": "current-ir",
+     "topic": "world-events-places",
+     "concept": {
+      "id": "current-ir--world-hotspots-and-countries-in-the-news--country-in-the-news-for-an-economic-crisis-or-boom",
+      "name": "Country in the news for an economic crisis or boom",
+      "theme": "World hotspots and countries in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2022,
+       2024
+      ],
+      "core": "Country-reason pairs: Lebanon (prolonged depression), Argentina (inflation above 100%), Venezuela (economic collapse and mass emigration despite the world's largest proven oil reserves), Vietnam (export-led growth tied to global supply chains under a one-party state).",
+      "twist": "2022 hid Lebanon in a pairs set and tested Vietnam's growth drivers; 2024 used Argentina/Sudan/Turkey pairs and a Statement I-II on Venezuela where the oil-reserves fact is true but the recovery claim is false.",
+      "pyqs": [
+       {
+        "id": "2022-gs-067",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Vietnam has been one of the fastest growing economies in the world in the recent years.\n2. Vietnam is led by a multi-party political system.\n3. Vietnam’s economic growth is linked to its integration with global supply chains and focus on exports.\n4. For a long time Vietnam’s low labour costs and stable exchange rates have attracted global manufacturers.\n5. Vietnam has the most productive e-service sector in the Indo-Pacific region.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "2 and 4",
+         "b": "3 and 5",
+         "c": "1, 3 and 4",
+         "d": "1 and 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-087",
+        "year": 2022,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Country | Important reason for being in the news recently |\n| --- | --- | --- |\n| 1. | Chad | Setting up of permanent military base by China |\n| 2. | Guinea | Suspension of Constitution and Government by military |\n| 3. | Lebanon | Severe and prolonged economic depression |\n| 4. | Tunisia | Suspension of Parliament by President |\n\nHow many pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one pair",
+         "b": "Only two pairs",
+         "c": "Only three pairs",
+         "d": "All four pairs"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2024-gs-087",
+        "year": 2024,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Country | Reason for being in the news |\n| --- | --- | --- |\n| 1. | Argentina | Worst economic crisis |\n| 2. | Sudan | War between the country’s regular army and paramilitary forces |\n| 3. | Turkey | Rescinded its membership of NATO |\n\nHow many of the pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one pair",
+         "b": "Only two pairs",
+         "c": "All three pairs",
+         "d": "None of the pairs"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-097",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nRecently, Venezuela has achieved a rapid recovery from its economic crisis and succeeded in preventing its people from fleeing/emigrating to other countries.\n\n**Statement-II:**  \nVenezuela has the world’s largest oil reserves.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk27-current-ir-14",
+     "kind": "concept",
+     "spare": true,
+     "subject": "current-ir",
+     "topic": "international-organisations",
+     "concept": {
+      "id": "current-ir--international-groupings-forums-and-summits--when-and-where-a-forum-began-and-who-hosts-or-chairs-it",
+      "name": "When and where a forum began, and who hosts or chairs it",
+      "theme": "International groupings, forums and summits",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2023,
+       2025
+      ],
+      "core": "Founding facts of forums India is part of: the India-Africa Forum Summit began in 2008 (third in New Delhi, 2015); the Indian Ocean Naval Symposium was started by the Indian Navy in 2008; APMCHUD first met in New Delhi in 2006 and meets every two years in different countries; the G20 began in 1999 as a forum of finance ministers and central bank governors.",
+      "twist": "2016-2017 tested false origins and frequencies (Nehru in 1951, IONS in 2015, APMCHUD held annually in India); 2023 asked the G20's origin with India's presidency priority (digital public infrastructure); 2025 asked the chair, venue and theme of the 16th BRICS summit (Russia, Kazan).",
+      "pyqs": [
+       {
+        "id": "2016-gs-042",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\nThe India-Africa Summit\n\n1. held in 2015 was the third such Summit\n2. was actually initiated by Jawaharlal Nehru in 1951\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2017-gs-041",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to ‘Asia Pacific Ministerial Conference on Housing and Urban Development (APMCHUD)’, consider the following statements:\n\n1. The first APMCHUD was held in India in 2006 on the theme ‘Emerging Urban Forms — Policy Responses and Governance Structure’.\n2. India hosts all the Annual Ministerial Conferences in partnership with ADB, APEC and ASEAN.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-068",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following in respect of Indian Ocean Naval Symposium (IONS):\n\n1. Inaugural IONS was held in India in 2015 under the chairmanship of the Indian Navy.\n2. IONS is a voluntary initiative that seeks to increase maritime co-operation among navies of the littoral states of the Indian Ocean Region.\n\nWhich of the above statements is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2023-gs-100",
+        "year": 2023,
+        "format": "statements-code",
+        "stem": "Consider the following statements about G-20:\n\n1. The G-20 group was originally established as a platform for the Finance Ministers and Central Bank Governors to discuss the international economic and financial issues.\n2. Digital public infrastructure is one of India’s G-20 priorities.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-097",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements with regard to BRICS:\n\nI. 16th BRICS Summit was held under the Chairship of Russia in Kazan.\n\nII. Indonesia has become a full member of BRICS.\n\nIII. The theme of the 16th BRICS Summit was Strengthening Multiculturalism for Just Global Development and Security.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I and II",
+         "b": "II and III",
+         "c": "I and III",
+         "d": "I only"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mock-2028": {
+   "label": "Mock for Prelims 2028",
+   "examYear": 2028,
+   "questions": 10,
+   "spares": 2,
+   "formats": {
+    "pairs-how-many": 1,
+    "statements-how-many": 1,
+    "direct": 2,
+    "statements-code": 6
+   },
+   "slots": [
+    {
+     "slot": "mk28-current-ir-01",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "awards-sports-misc",
+     "concept": {
+      "id": "current-ir--awards-sports-and-culture--books-and-films-in-the-news-subject-author-or-director",
+      "name": "Books and films in the news: subject, author or director",
+      "theme": "Awards, sports and culture",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2024,
+       2026
+      ],
+      "core": "UPSC names a recent book or film and asks whom it is about or who made it.",
+      "twist": "2016 asked the subject of a film (Ramanujan); 2024 asked the author of two books (S. Jaishankar); 2026 used statements on the Manipuri film Boong and its BAFTA win.",
+      "pyqs": [
+       {
+        "id": "2016-gs-099",
+        "year": 2016,
+        "format": "direct",
+        "stem": "A recent movie titled *The Man Who Knew Infinity* is based on the biography of",
+        "options": {
+         "a": "S. Ramanujan",
+         "b": "S. Chandrasekhar",
+         "c": "S. N. Bose",
+         "d": "C. V. Raman"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2024-gs-086",
+        "year": 2024,
+        "format": "direct",
+        "stem": "Who of the following is the author of the books “*The India Way*” and “*Why Bharat Matters*”?",
+        "options": {
+         "a": "Bhupender Yadav",
+         "b": "Nalin Mehta",
+         "c": "Shashi Tharoor",
+         "d": "Subrahmanyam Jaishankar"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-085",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Consider the following statements with regard to the film ‘Boong’:\n\n1. The film has recently won the British Academy of Film and Television Arts (BAFTA) Award in the Children’s and Family Film category.\n2. The film is directed by Lakshmipriya Devi.\n3. This is the first Indian film to win a BAFTA award in the Children’s and Family Film category.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "2 and 3 only",
+         "c": "1 and 2 only",
+         "d": "3 only"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-02",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "awards-sports-misc",
+     "concept": {
+      "id": "current-ir--awards-sports-and-culture--rules-and-records-of-global-sporting-events-and-awards",
+      "name": "Rules and records of global sporting events and awards",
+      "theme": "Awards, sports and culture",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2025,
+       2026
+      ],
+      "core": "Facts about the structure of major events: Laureus Sportsman of the Year (first winner Tiger Woods), Tokyo 2020 (motto 'United by Emotion', new sports such as surfing and sport climbing), World Test Championship (ranked by percentage of points), first Kho Kho World Cup (New Delhi, 2025, India won both titles), the Grand Slams' shared governance.",
+      "twist": "2021 had a run of three such questions (Laureus, Olympics, WTC); 2025 asked about the Kho Kho World Cup with the men's and women's final scores swapped; 2026 moved to how the Grand Slams are governed and who may enter.",
+      "pyqs": [
+       {
+        "id": "2021-gs-098",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of the Laureus World Sports Award which was instituted in the year 2000:\n\n1. American golfer Tiger Woods was the first winner of this award.\n2. The award was received mostly by ‘Formula One’ players so far.\n3. Roger Federer received this award maximum number of times compared to others.\n\nWhich of the above statements are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-099",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of the 32nd Summer Olympics:\n\n1. The official motto for this Olympics is ‘A New World’.\n2. Sport Climbing, Surfing, Skateboarding, Karate and Baseball are included in this Olympics.\n\nWhich of the above statements is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2021-gs-100",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of the ICC World Test Championship:\n\n1. The finalists were decided by the number of matches they won.\n2. New Zealand was ranked ahead of England because it won more matches than England.\n\nWhich of the above statements is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-099",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of the first Kho Kho World Cup:\n\nI. The event was held in Delhi, India.\n\nII. Indian men beat Nepal with a score of 78–40 in the final to become the World Champion in men category.\n\nIII. Indian women beat Nepal with a score of 54–36 in the final to become the World Champion in women category.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I only",
+         "b": "II and III only",
+         "c": "I and III only",
+         "d": "I, II and III"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-082",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with regard to the Grand Slam Tennis Tournaments is/are correct?\n\n1. The tournaments have a shared governance structure establishing the partnership among the four Grand Slam tournaments.\n2. They are open for entry to all internationally ranked tennis players above the age of 14.\n3. There is a limitation on the number of ‘Wild Cards’ a player may receive to compete in a Grand Slam Tournament.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-03",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "defence-security",
+     "concept": {
+      "id": "current-ir--defence-and-internal-security--how-india-s-armed-and-auxiliary-forces-are-organised",
+      "name": "How India's armed and auxiliary forces are organised",
+      "theme": "Defence and internal security",
+      "strength": "same-concept",
+      "askedIn": [
+       2023,
+       2024,
+       2026
+      ],
+      "core": "Equivalent ranks (Brigadier = Air Commodore = Commodore; Major = Squadron Leader = Lieutenant Commander), the Chief of Defence Staff (heads the Department of Military Affairs, permanent chairman of the Chiefs of Staff Committee, principal military adviser, but no command over the service chiefs), corps headquarters, and Home Guards (raised under state laws as an auxiliary to the police).",
+      "twist": "2023 tested the legal basis and role of Home Guards; 2024 moved to rank equivalence across services and the CDS's duties; 2026 asked which corps headquarters is wrongly matched (33 Corps is at Sukna, not Srinagar).",
+      "pyqs": [
+       {
+        "id": "2023-gs-091",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "With reference to Home Guards, consider the following statements:\n\n1. Home Guards are raised under the Home Guards Act and Rules of the Central Government.\n2. The role of the Home Guards is to serve as an auxiliary force to the police in maintenance of internal security.\n3. To prevent infiltration on the international border/coastal areas, the Border Wing Home Guards Battalions have been raised in some States.\n\nHow many of the above statements are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "All three",
+         "d": "None"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-069",
+        "year": 2024,
+        "format": "pairs-code",
+        "stem": "Which of the following is/are correctly matched in terms of equivalent rank in the three services of Indian Defence forces?\n\n|  | Army | Airforce | Navy |\n| --- | --- | --- | --- |\n| 1. | Brigadier | Air Commodore | Commander |\n| 2. | Major General | Air Vice Marshal | Vice Admiral |\n| 3. | Major | Squadron Leader | Lieutenant Commander |\n| 4. | Lieutenant Colonel | Group Captain | Captain |\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 4",
+         "b": "1 and 3",
+         "c": "2, 3 and 4",
+         "d": "3 only"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-077",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "What are the duties of the Chief of Defence Staff (CDS) as Head of the Department of Military Affairs?\n\n1. Permanent Chairman of Chiefs of Staff Committee\n2. Exercise military command over the three Service Chiefs\n3. Principal Military Advisor to Defence Minister on all tri-service matters\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "1 and 2 only",
+         "c": "2 and 3 only",
+         "d": "1 and 3 only"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-073",
+        "year": 2026,
+        "format": "direct",
+        "stem": "Which one of the following pairs is ***not*** correctly matched?\n\n(Indian Army Corps) : (Headquarters)",
+        "options": {
+         "a": "3 Corps : Dimapur",
+         "b": "4 Corps : Tezpur",
+         "c": "14 Corps : Leh",
+         "d": "33 Corps : Srinagar"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-04",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "schemes-programmes",
+     "concept": {
+      "id": "current-ir--government-schemes-purpose-design-and-nodal-body--scheme-mechanics-nodal-ministry-funding-share-and-operating-",
+      "name": "Scheme mechanics: nodal ministry, funding share and operating rules",
+      "theme": "Government schemes: purpose, design and nodal body",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2018,
+       2019,
+       2020,
+       2022,
+       2023,
+       2024,
+       2026
+      ],
+      "core": "Beyond a scheme's aim, UPSC tests who runs it (PMKVY: Skill Development ministry; National Career Service: Labour ministry; Atal Innovation Mission: NITI Aayog; NIUA: Housing and Urban Affairs ministry), whether it is centrally sponsored or central sector, the central funding share, and its operating rules (MPLADS fund use and inspection).",
+      "twist": "2017-2019 swapped the nodal ministry (DoPT for Labour, Labour for Skill Development, DST for NITI Aayog); 2020 tested MPLADS fund rules; 2022 asked who funds and runs sanitation and urban bodies; 2023-2026 moved to funding pattern and dates (JSY is centrally sponsored, DILRMP is 100% central, revamped RGSA runs 2022-26 and is not 100% central for every state).",
+      "pyqs": [
+       {
+        "id": "2017-gs-063",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following in respect of ‘National Career Service’:\n\n1. National Career Service is an initiative of the Department of Personnel and Training, Government of India.\n2. National Career Service has been launched in a Mission Mode to improve the employment opportunities to uneducated youth of the country.\n\nWhich of the above statements is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2018-gs-078",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to Pradhan Mantri Kaushal Vikas Yojana, consider the following statements:\n\n1. It is the flagship scheme of the Ministry of Labour and Employment.\n2. It, among other things, will also impart training in soft skills, entrepreneurship, financial and digital literacy.\n3. It aims to align the competencies of the unregulated workforce of the country to the National Skill Qualification Framework.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2019-gs-019",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Atal Innovation Mission is set up under the",
+        "options": {
+         "a": "Department of Science and Technology",
+         "b": "Ministry of Labour and Employment",
+         "c": "NITI Aayog",
+         "d": "Ministry of Skill Development and Entrepreneurship"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2020-gs-003",
+        "year": 2020,
+        "format": "statements-code",
+        "stem": "With reference to the funds under Members of Parliament Local Area Development Scheme (MPLADS), which of the following statements are correct?\n\n1. MPLADS funds must be used to create durable assets like physical infrastructure for health, education, etc.\n2. A specified portion of each MP’s fund must benefit SC/ST populations.\n3. MPLADS funds are sanctioned on yearly basis and the unused funds cannot be carried forward to the next year.\n4. The district authority must inspect at least 10% of all works under implementation every year.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 and 4 only",
+         "c": "1, 2 and 3 only",
+         "d": "1, 2 and 4 only"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-074",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The India Sanitation Coalition is a platform to promote sustainable sanitation and is funded by the Government of India and the World Health Organization.\n2. The National Institute of Urban Affairs is an apex body of the Ministry of Housing and Urban Affairs in Government of India and provides innovative solutions to address the challenges of Urban India.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2023-gs-051",
+        "year": 2023,
+        "format": "statements-how-many",
+        "stem": "Consider the following statements in relation to Janani Suraksha Yojana:\n\n1. It is a safe motherhood intervention of the State Health Departments.\n2. Its objective is to reduce maternal and neonatal mortality among poor pregnant women.\n3. It aims to promote institutional delivery among poor pregnant women.\n4. Its objective includes providing public health facilities to sick infants up to one year of age.\n\nHow many of the statements given above are correct?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2024-gs-098",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "With reference to the Digital India Land Records Modernisation Programme, consider the following statements:\n\n1. To implement the scheme, the Central Government provides 100% funding.\n2. Under the Scheme, Cadastral Maps are digitised.\n3. An initiative has been undertaken to transliterate the Records of Rights from local language to any of the languages recognized by the Constitution of India.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2026-gs-074",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following statements with respect to the Revamped Rashtriya Gram Swaraj Abhiyan (RGSA) is/are correct?\n\n1. The period of its implementation is 1<sup>st</sup> April, 2021 to 31<sup>st</sup> March, 2026.\n2. The key objective of the Revamped RGSA is to develop the governance capabilities of the Panchayati Raj Institutions to deliver on the Sustainable Development Goals.\n3. The share of the Central funding for the Revamped RGSA is 100% for all States and Union Territories.\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1 and 2",
+         "b": "2 only",
+         "c": "1 and 3",
+         "d": "2 and 3"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-05",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "international-organisations",
+     "concept": {
+      "id": "current-ir--international-groupings-forums-and-summits--eu-laws-and-initiatives-in-the-news",
+      "name": "EU laws and initiatives in the news",
+      "theme": "International groupings, forums and summits",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2019,
+       2023,
+       2026
+      ],
+      "core": "Initiatives that belong to the European Union: the Digital Single Market Strategy (2015), the General Data Protection Regulation (adopted 2016, applied from 25 May 2018), the US-EU Trade and Technology Council (2021); and which countries are EU members.",
+      "twist": "2017 and 2019 asked which bloc or country owns the initiative; 2023 used a Statement I-II on the TTC with a distorted purpose; 2026 asked membership directly (Poland and Germany yes; Belarus and Switzerland no).",
+      "pyqs": [
+       {
+        "id": "2017-gs-018",
+        "year": 2017,
+        "format": "direct",
+        "stem": "The term ‘Digital Single Market Strategy’ seen in the news refers to",
+        "options": {
+         "a": "ASEAN",
+         "b": "BRICS",
+         "c": "EU",
+         "d": "G20"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2019-gs-088",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Which of the following adopted a law on data protection and privacy for its citizens known as ‘General Data Protection Regulation’ in April 2016 and started implementation of it from 25th May, 2018?",
+        "options": {
+         "a": "Australia",
+         "b": "Canada",
+         "c": "The European Union",
+         "d": "The United States of America"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-087",
+        "year": 2023,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nRecently, the United States of America (USA) and the European Union (EU) have launched the ‘Trade and Technology Council’.\n\n**Statement-II:**  \nThe USA and the EU claim that through this they are trying to bring technological progress and physical productivity under their control.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+         "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+         "c": "Statement-I is correct but Statement-II is incorrect",
+         "d": "Statement-I is incorrect but Statement-II is correct"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2026-gs-075",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following countries are members of the European Union?\n\n1. Belarus\n2. Poland\n3. Germany\n4. Switzerland\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 4",
+         "b": "1 and 4 only",
+         "c": "2 and 3",
+         "d": "2 and 4 only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-06",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "international-organisations",
+     "concept": {
+      "id": "current-ir--international-groupings-forums-and-summits--which-countries-belong-to-grouping-x",
+      "name": "Which countries belong to grouping X",
+      "theme": "International groupings, forums and summits",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2020,
+       2022,
+       2025,
+       2026
+      ],
+      "core": "A list of countries is given and you pick the members; the trap is a famous country that stays out (Iran is not in the GCC; Malaysia, Singapore and Iran are not in the G20; Austria and Serbia are not in NATO; Belarus and Switzerland are not in the EU; Armenia is not in the Organization of Turkic States).",
+      "twist": "2016 asked the odd one out of the GCC; 2020 asked for the one all-G20 set; 2022 flipped to India's own memberships (AIIB, MTCR, SCO) and the Organization of Turkic States; 2025 used a count format for NATO and membership statements on BIMSTEC and BRICS (Indonesia); 2026 asked EU members.",
+      "pyqs": [
+       {
+        "id": "2016-gs-070",
+        "year": 2016,
+        "format": "direct",
+        "stem": "Which of the following is ***not*** a member of ‘Gulf Cooperation Council’?",
+        "options": {
+         "a": "Iran",
+         "b": "Saudi Arabia",
+         "c": "Oman",
+         "d": "Kuwait"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-065",
+        "year": 2020,
+        "format": "direct",
+        "stem": "In which one of the following groups are all the four countries members of G20?",
+        "options": {
+         "a": "Argentina, Mexico, South Africa and Turkey",
+         "b": "Australia, Canada, Malaysia and New Zealand",
+         "c": "Brazil, Iran, Saudi Arabia and Vietnam",
+         "d": "Indonesia, Japan, Singapore and South Korea"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-066",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following:\n\n1. Asian Infrastructure Investment Bank\n2. Missile Technology Control Regime\n3. Shanghai Cooperation Organisation\n\nIndia is a member of which of the above?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "3 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-083",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following countries:\n\n1. Armenia\n2. Azerbaijan\n3. Croatia\n4. Romania\n5. Uzbekistan\n\nWhich of the above are members of the Organization of Turkic States?",
+        "options": {
+         "a": "1, 2 and 4",
+         "b": "1 and 3",
+         "c": "2 and 5",
+         "d": "3, 4 and 5"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-021",
+        "year": 2025,
+        "format": "statements-how-many",
+        "stem": "Consider the following countries:\n\nI. Austria\n\nII. Bulgaria\n\nIII. Croatia\n\nIV. Serbia\n\nV. Sweden\n\nVI. North Macedonia\n\nHow many of the above are members of the North Atlantic Treaty Organization?",
+        "options": {
+         "a": "Only three",
+         "b": "Only four",
+         "c": "Only five",
+         "d": "All the six"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-092",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of BIMSTEC:\n\nI. It is a regional organization consisting of seven member States till January 2025.\n\nII. It came into existence with the signing of the Dhaka Declaration, 1999.\n\nIII. Bangladesh, India, Sri Lanka, Thailand and Nepal are founding member States of BIMSTEC.\n\nIV. In BIMSTEC, the subsector of ‘tourism’ is being led by India.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I and II",
+         "b": "II and III",
+         "c": "I and IV",
+         "d": "I only"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2025-gs-097",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Consider the following statements with regard to BRICS:\n\nI. 16th BRICS Summit was held under the Chairship of Russia in Kazan.\n\nII. Indonesia has become a full member of BRICS.\n\nIII. The theme of the 16th BRICS Summit was Strengthening Multiculturalism for Just Global Development and Security.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "I and II",
+         "b": "II and III",
+         "c": "I and III",
+         "d": "I only"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2026-gs-075",
+        "year": 2026,
+        "format": "statements-code",
+        "stem": "Which of the following countries are members of the European Union?\n\n1. Belarus\n2. Poland\n3. Germany\n4. Switzerland\n\nSelect the answer using the code given below:",
+        "options": {
+         "a": "1, 2 and 4",
+         "b": "1 and 4 only",
+         "c": "2 and 3",
+         "d": "2 and 4 only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-07",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "awards-sports-misc",
+     "concept": {
+      "id": "current-ir--awards-sports-and-culture--indian-national-awards-who-decides-limits-and-criteria",
+      "name": "Indian national awards: who decides, limits and criteria",
+      "theme": "Awards, sports and culture",
+      "strength": "same-concept",
+      "askedIn": [
+       2021,
+       2023,
+       2025
+      ],
+      "core": "Bharat Ratna and Padma awards are not 'titles' under Article 18(1) (Balaji Raghavan, 1995), Padma awards were suspended twice, Bharat Ratna is limited to three a year; national sports awards each have a set purpose (Dronacharya for coaches); the Gandhi Peace Prize jury is chaired by the Prime Minister with the Chief Justice and the Leader of Opposition.",
+      "twist": "2021 gave three statements, all wrong; 2023 used pairs on sports awards (Arjuna is not for lifetime achievement); 2025 asked the composition of the Gandhi Peace Prize jury.",
+      "pyqs": [
+       {
+        "id": "2021-gs-096",
+        "year": 2021,
+        "format": "statements-code",
+        "stem": "Consider the following statements in respect of Bharat Ratna and Padma Awards:\n\n1. Bharat Ratna and Padma Awards are titles under the Article 18(1) of the Constitution of India.\n2. Padma Awards, which were instituted in the year 1954, were suspended only once.\n3. The number of Bharat Ratna Awards is restricted to a maximum of five in a particular year.\n\nWhich of the above statements are ***not*** correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2023-gs-095",
+        "year": 2023,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs with regard to sports awards:\n\n|  |  |  |\n| --- | --- | --- |\n| 1. | Major Dhyan Chand Khel Ratna Award | For the most spectacular and outstanding performance by a sportsperson over period of last four years |\n| 2. | Arjuna Award | For the lifetime achievement by a sportsperson |\n| 3. | Dronacharya Award | To honour eminent coaches who have successfully trained sportspersons or teams |\n| 4. | Rashtriya Khel Protsahan Puraskar | To recognize the contribution made by sportspersons even after their retirement |\n\nHow many of the above pairs are correctly matched?",
+        "options": {
+         "a": "Only one",
+         "b": "Only two",
+         "c": "Only three",
+         "d": "All four"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2025-gs-093",
+        "year": 2025,
+        "format": "statements-code",
+        "stem": "Who amongst the following are members of the Jury to select the recipient of ‘Gandhi Peace Prize’?\n\nI. The President of India\n\nII. The Prime Minister of India\n\nIII. The Chief Justice of India\n\nIV. The Leader of Opposition in the Lok Sabha\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "II and IV only",
+         "b": "I, II and III",
+         "c": "II, III and IV",
+         "d": "I and III only"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-08",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "international-organisations"
+    },
+    {
+     "slot": "mk28-current-ir-09",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "awards-sports-misc"
+    },
+    {
+     "slot": "mk28-current-ir-10",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "world-events-places"
+    },
+    {
+     "slot": "mk28-current-ir-11",
+     "kind": "concept",
+     "spare": true,
+     "subject": "current-ir",
+     "topic": "india-foreign-relations",
+     "concept": {
+      "id": "current-ir--india-s-connectivity-projects-and-bilateral-ties--westward-corridors-bri-chabahar-and-instc",
+      "name": "Westward corridors: BRI, Chabahar and INSTC",
+      "theme": "India's connectivity projects and bilateral ties",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2025
+      ],
+      "core": "India reaches Afghanistan, Central Asia, Russia and Europe through Iran to bypass Pakistan: Chabahar port and the International North-South Transport Corridor (2000, India-Iran-Russia); China's Belt and Road Initiative (2013) is the rival network, and India objects to its CPEC route through Pakistan-occupied Kashmir.",
+      "twist": "2016 asked whose initiative the BRI is; 2017 asked why Chabahar matters to India; 2025 asked what the INSTC connects, with a China route and a Bangladesh-Myanmar route as decoys.",
+      "pyqs": [
+       {
+        "id": "2016-gs-072",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘Belt and Road Initiative’ is sometimes mentioned in the news in the context of the affairs of",
+        "options": {
+         "a": "African Union",
+         "b": "Brazil",
+         "c": "European Union",
+         "d": "China"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-084",
+        "year": 2017,
+        "format": "direct",
+        "stem": "What is the importance of developing Chabahar Port by India?",
+        "options": {
+         "a": "India’s trade with African countries will enormously increase.",
+         "b": "India’s relations with oil-producing Arab countries will be strengthened.",
+         "c": "India will not depend on Pakistan for access to Afghanistan and Central Asia.",
+         "d": "Pakistan will facilitate and protect the installation of a gas pipeline between Iraq and India."
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2025-gs-062",
+        "year": 2025,
+        "format": "direct",
+        "stem": "India is one of the founding members of the International North-South Transport Corridor (INSTC), a multimodal transportation corridor, which will connect",
+        "options": {
+         "a": "India to Central Asia to Europe via Iran",
+         "b": "India to Central Asia via China",
+         "c": "India to South-East Asia through Bangladesh and Myanmar",
+         "d": "India to Europe through Azerbaijan"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk28-current-ir-12",
+     "kind": "concept",
+     "spare": true,
+     "subject": "current-ir",
+     "topic": "treaties-agreements",
+     "concept": {
+      "id": "current-ir--treaties-conventions-and-the-nuclear-regime--iaea-safeguards-additional-protocol-and-nsg-for-india",
+      "name": "IAEA safeguards, Additional Protocol and NSG for India",
+      "theme": "Treaties, conventions and the nuclear regime",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2020
+      ],
+      "core": "Indian reactors using imported uranium are under IAEA safeguards; the Additional Protocol widens inspections of civilian (not military) facilities; NSG membership gives a say in nuclear trade rules but does not make a country a party to the NPT.",
+      "twist": "2018 asked two angles in one paper (consequences of NSG membership, meaning of the Additional Protocol); 2020 asked why only some reactors are safeguarded (imported vs domestic fuel).",
+      "pyqs": [
+       {
+        "id": "2018-gs-007",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "What is/are the consequence/consequences of a country becoming the member of the ‘Nuclear Suppliers Group’?\n\n1. It will have access to the latest and most efficient nuclear technologies.\n2. It automatically becomes a member of “The Treaty on the Non-Proliferation of Nuclear Weapons (NPT)”.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2018-gs-033",
+        "year": 2018,
+        "format": "direct",
+        "stem": "In the Indian context, what is the implication of ratifying the ‘Additional Protocol’ with the ‘International Atomic Energy Agency (IAEA)’?",
+        "options": {
+         "a": "The civilian nuclear reactors come under IAEA safeguards.",
+         "b": "The military nuclear installations come under the inspection of IAEA.",
+         "c": "The country will have the privilege to buy uranium from the Nuclear Suppliers Group (NSG).",
+         "d": "The country automatically becomes a member of the NSG."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2020-gs-055",
+        "year": 2020,
+        "format": "direct",
+        "stem": "In India, why are some nuclear reactors kept under “IAEA Safeguards” while others are not?",
+        "options": {
+         "a": "Some use uranium and others use thorium",
+         "b": "Some use imported uranium and others use domestic supplies",
+         "c": "Some are operated by foreign enterprises and others are operated by domestic enterprises",
+         "d": "Some are State-owned and others are privately-owned"
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mock-2029": {
+   "label": "Mock for Prelims 2029",
+   "examYear": 2029,
+   "questions": 10,
+   "spares": 2,
+   "formats": {
+    "pairs-code": 1,
+    "statement-reason": 1,
+    "direct": 1,
+    "statements-how-many": 2,
+    "statements-code": 5
+   },
+   "slots": [
+    {
+     "slot": "mk29-current-ir-01",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "reports-indices",
+     "concept": {
+      "id": "current-ir--reports-and-indices--what-goes-into-an-index-indicators-and-sub-indices",
+      "name": "What goes into an index: indicators and sub-indices",
+      "theme": "Reports and indices",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2019
+      ],
+      "core": "The Global Hunger Index combines undernourishment, child stunting, child wasting and child mortality; Ease of Doing Business covered ten areas of business regulation such as construction permits, registering property and paying taxes, not law and order.",
+      "twist": "2016 asked which indicators are included (all of them); 2019 flipped to which one is not a sub-index.",
+      "pyqs": [
+       {
+        "id": "2016-gs-002",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "Which of the following is/are the indicator/indicators used by IFPRI to compute the Global Hunger Index Report?\n\n1. Undernourishment\n2. Child stunting\n3. Child mortality\n\nSelect the correct answer using the code given below.",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1, 2 and 3",
+         "d": "1 and 3 only"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2019-gs-077",
+        "year": 2019,
+        "format": "direct",
+        "stem": "Which one of the following is ***not*** a sub-index of the World Bank’s ‘Ease of Doing Business Index’?",
+        "options": {
+         "a": "Maintenance of law and order",
+         "b": "Paying taxes",
+         "c": "Registering property",
+         "d": "Dealing with construction permits"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-02",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "schemes-programmes",
+     "concept": {
+      "id": "current-ir--government-schemes-purpose-design-and-nodal-body--skilling-framework-pmkvy-nsqf-recognition-of-prior-learning",
+      "name": "Skilling framework: PMKVY, NSQF, Recognition of Prior Learning",
+      "theme": "Government schemes: purpose, design and nodal body",
+      "strength": "same-concept",
+      "askedIn": [
+       2017,
+       2018
+      ],
+      "core": "PMKVY (Ministry of Skill Development and Entrepreneurship) trains and certifies, including soft skills; NSQF arranges qualifications in levels whether learned formally, non-formally or informally; RPL certifies skills picked up on the job (for example by construction workers); National Career Service is a Labour ministry job portal for all job seekers.",
+      "twist": "2017 asked RPL's target group, the 'only formal learning' trap on NSQF and NCS's ministry and audience; 2018 returned to PMKVY's ministry and its alignment with NSQF.",
+      "pyqs": [
+       {
+        "id": "2017-gs-003",
+        "year": 2017,
+        "format": "direct",
+        "stem": "‘Recognition of Prior Learning Scheme’ is sometimes mentioned in the news with reference to",
+        "options": {
+         "a": "Certifying the skills acquired by construction workers through traditional channels.",
+         "b": "Enrolling the persons in Universities for distance learning programmes.",
+         "c": "Reserving some skilled jobs to rural and urban poor in some public sector undertakings.",
+         "d": "Certifying the skills acquired by trainees under the National Skill Development Programme."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2017-gs-061",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to ‘National Skills Qualification Framework (NSQF)’, which of the statements given below is/are correct?\n\n1. Under NSQF, a learner can acquire the certification for competency only through formal learning.\n2. An outcome expected from the implementation of NSQF is the mobility between vocational and general education.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-063",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following in respect of ‘National Career Service’:\n\n1. National Career Service is an initiative of the Department of Personnel and Training, Government of India.\n2. National Career Service has been launched in a Mission Mode to improve the employment opportunities to uneducated youth of the country.\n\nWhich of the above statements is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2018-gs-078",
+        "year": 2018,
+        "format": "statements-code",
+        "stem": "With reference to Pradhan Mantri Kaushal Vikas Yojana, consider the following statements:\n\n1. It is the flagship scheme of the Ministry of Labour and Employment.\n2. It, among other things, will also impart training in soft skills, entrepreneurship, financial and digital literacy.\n3. It aims to align the competencies of the unregulated workforce of the country to the National Skill Qualification Framework.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2 only",
+         "c": "2 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "c"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-03",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "schemes-programmes",
+     "concept": {
+      "id": "current-ir--government-schemes-purpose-design-and-nodal-body--decoding-a-scheme-from-its-name-alone",
+      "name": "Decoding a scheme from its name alone",
+      "theme": "Government schemes: purpose, design and nodal body",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017
+      ],
+      "core": "A bare scheme name is given with four plausible social goals; the name usually points to the target group (Garima, 'dignity', for manual scavengers; Indradhanush's seven colours for seven vaccine-preventable diseases; SWAYAM for free online courses).",
+      "twist": "2016 used Rashtriya Garima Abhiyaan, Mission Indradhanush and SWAYAM; 2017 repeated the format with Recognition of Prior Learning and Unnat Bharat Abhiyan, with options drawn from other real schemes.",
+      "pyqs": [
+       {
+        "id": "2016-gs-016",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘Rashtriya Garima Abhiyaan’ is a national campaign to",
+        "options": {
+         "a": "rehabilitate the homeless and destitute persons and provide them with suitable sources of livelihood",
+         "b": "release the sex workers from their practice and provide them with alternative sources of livelihood",
+         "c": "eradicate the practice of manual scavenging and rehabilitate the manual scavengers",
+         "d": "release the bonded labourers from their bondage and rehabilitate them"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2016-gs-032",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘Mission Indradhanush’ launched by the Government of India pertains to",
+        "options": {
+         "a": "immunization of children and pregnant women",
+         "b": "construction of smart cities across the country",
+         "c": "India’s own search for the Earth-like planets in outer space",
+         "d": "New Educational Policy"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2016-gs-063",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘SWAYAM’, an initiative of the Government of India, aims at",
+        "options": {
+         "a": "promoting the Self Help Groups in rural areas",
+         "b": "providing financial and technical assistance to young start-up entrepreneurs",
+         "c": "promoting the education and health of adolescent girls",
+         "d": "providing affordable and quality education to the citizens for free"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-003",
+        "year": 2017,
+        "format": "direct",
+        "stem": "‘Recognition of Prior Learning Scheme’ is sometimes mentioned in the news with reference to",
+        "options": {
+         "a": "Certifying the skills acquired by construction workers through traditional channels.",
+         "b": "Enrolling the persons in Universities for distance learning programmes.",
+         "c": "Reserving some skilled jobs to rural and urban poor in some public sector undertakings.",
+         "d": "Certifying the skills acquired by trainees under the National Skill Development Programme."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2017-gs-089",
+        "year": 2017,
+        "format": "direct",
+        "stem": "What is the aim of the programme ‘Unnat Bharat Abhiyan’?",
+        "options": {
+         "a": "Achieving 100% literacy by promoting collaboration between voluntary organizations and government’s education system and local communities.",
+         "b": "Connecting institutions of higher education with local communities to address development challenges through appropriate technologies.",
+         "c": "Strengthening India’s scientific research institutions in order to make India a scientific and technological power.",
+         "d": "Developing human capital by allocating special funds for health care and education of rural and urban poor, and organizing skill development programmes and vocational training for them."
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-04",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "world-events-places",
+     "concept": {
+      "id": "current-ir--world-hotspots-and-countries-in-the-news--military-coups-in-africa-and-the-sahel",
+      "name": "Military coups in Africa and the Sahel",
+      "theme": "World hotspots and countries in the news",
+      "strength": "same-fact",
+      "askedIn": [
+       2022,
+       2023,
+       2024
+      ],
+      "core": "Since 2020 the Sahel and nearby states (Mali, Guinea, Chad, Sudan, Burkina Faso, Niger) have seen military takeovers, which both reflect and worsen insecurity in the region.",
+      "twist": "2022 placed Guinea's suspension of its constitution inside a country-reason pairs set; 2023 asked the common reason for Chad, Guinea, Mali and Sudan; 2024 turned it into a Statement I-II on whether coups explain Sahel instability.",
+      "pyqs": [
+       {
+        "id": "2022-gs-087",
+        "year": 2022,
+        "format": "pairs-how-many",
+        "stem": "Consider the following pairs:\n\n|  | Country | Important reason for being in the news recently |\n| --- | --- | --- |\n| 1. | Chad | Setting up of permanent military base by China |\n| 2. | Guinea | Suspension of Constitution and Government by military |\n| 3. | Lebanon | Severe and prolonged economic depression |\n| 4. | Tunisia | Suspension of Parliament by President |\n\nHow many pairs given above are correctly matched?",
+        "options": {
+         "a": "Only one pair",
+         "b": "Only two pairs",
+         "c": "Only three pairs",
+         "d": "All four pairs"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-098",
+        "year": 2023,
+        "format": "direct",
+        "stem": "In the recent years Chad, Guinea, Mali and Sudan caught the international attention for which one of the following reasons common to all of them?",
+        "options": {
+         "a": "Discovery of rich deposits of rare earth elements",
+         "b": "Establishment of Chinese military bases",
+         "c": "Southward expansion of Sahara Desert",
+         "d": "Successful coups"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-091",
+        "year": 2024,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement-I:**  \nThere is instability and worsening security situation in the Sahel region.\n\n**Statement-II:**  \nThere have been military takeovers/coups d’état in several countries of the Sahel region in the recent past.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+         "b": "Both Statement-I and Statement-II are correct, but Statement-II does ***not*** explain Statement-I",
+         "c": "Statement-I is correct, but Statement-II is incorrect",
+         "d": "Statement-I is incorrect, but Statement-II is correct"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-05",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "treaties-agreements",
+     "concept": {
+      "id": "current-ir--treaties-conventions-and-the-nuclear-regime--what-an-international-convention-or-declaration-covers",
+      "name": "What an international convention or declaration covers",
+      "theme": "Treaties, conventions and the nuclear regime",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2019,
+       2020,
+       2022
+      ],
+      "core": "Match the instrument to its subject: ILO 138 and 182 (child labour), UNCAC (corruption, asset recovery) vs UNTOC (organised crime, migrant-smuggling protocol), Alma-Ata (primary health care), Talanoa Dialogue (climate), Polar Code (IMO safety rules for ships in polar waters), UNCLOS (12 nm territorial sea, innocent passage, 200 nm EEZ).",
+      "twist": "2018 gave only convention numbers; 2019 swapped features between UNCAC and UNTOC; 2020 used pairs with decoys (Hague Convention, Under2 Coalition); 2022 asked for the best description of the Polar Code and quoted UNCLOS articles.",
+      "pyqs": [
+       {
+        "id": "2018-gs-030",
+        "year": 2018,
+        "format": "direct",
+        "stem": "International Labour Organization’s Conventions 138 and 182 are related to",
+        "options": {
+         "a": "Child labour",
+         "b": "Adaptation of agricultural practices to global climate change",
+         "c": "Regulation of food prices and food security",
+         "d": "Gender parity at the workplace"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2019-gs-054",
+        "year": 2019,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The United Nations Convention against Corruption (UNCAC) has a ‘Protocol against the Smuggling of Migrants by Land, Sea and Air’.\n2. The UNCAC is the ever-first legally binding global anti-corruption instrument.\n3. A highlight of the United Nations Convention against Transnational Organized Crime (UNTOC) is the inclusion of a specific chapter aimed at returning assets to their rightful owners from whom they had been taken illicitly.\n4. The United Nations Office on Drugs and Crime (UNODC) is mandated by its member States to assist in the implementation of both UNCAC and UNTOC.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 3 only",
+         "b": "2, 3 and 4 only",
+         "c": "2 and 4 only",
+         "d": "1, 2, 3 and 4"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2020-gs-010",
+        "year": 2020,
+        "format": "pairs-code",
+        "stem": "Consider the following pairs:\n\n|  | International agreement/set-up | Subject |\n| --- | --- | --- |\n| 1. | Alma-Ata Declaration | Healthcare of the people |\n| 2. | Hague Convention | Biological and chemical weapons |\n| 3. | Talanoa Dialogue | Global climate change |\n| 4. | Under2 Coalition | Child rights |\n\nWhich of the pairs given above is/are correctly matched?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "4 only",
+         "c": "1 and 3 only",
+         "d": "2, 3 and 4 only"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2022-gs-077",
+        "year": 2022,
+        "format": "direct",
+        "stem": "Which one of the following statements best describes the ‘Polar Code’?",
+        "options": {
+         "a": "It is the international code of safety for ships operating in polar waters.",
+         "b": "It is the agreement of the countries around the North Pole regarding the demarcation of their territories in the polar region.",
+         "c": "It is a set of norms to be followed by the countries whose scientists undertake research studies in the North Pole and South Pole.",
+         "d": "It is a trade and security agreement of the member countries of the Arctic Council."
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2022-gs-085",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "With reference to the United Nations Convention on the Law of Sea, consider the following statements:\n\n1. A coastal state has the right to establish the breadth of its territorial sea up to a limit not exceeding 12 nautical miles, measured from baseline determined in accordance with the convention.\n2. Ships of all states, whether coastal or land-locked, enjoy the right of innocent passage through the territorial sea.\n3. The Exclusive Economic Zone shall not extend beyond 200 nautical miles from the baseline from which the breadth of the territorial sea is measured.\n\nWhich of the statements given above are correct?",
+        "options": {
+         "a": "1 and 2 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-06",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "world-events-places",
+     "concept": {
+      "id": "current-ir--world-hotspots-and-countries-in-the-news--conflict-driven-famines-and-refugee-flows-in-africa-and-west",
+      "name": "Conflict-driven famines and refugee flows in Africa and West Asia",
+      "theme": "World hotspots and countries in the news",
+      "strength": "same-concept",
+      "askedIn": [
+       2018,
+       2022,
+       2023
+      ],
+      "core": "Famines caused mainly by war: Yemen and South Sudan (2017-18), Somalia (civil strife plus drought, 2021-23); people fleeing South Sudan live in Bidibidi (Uganda) and those fleeing Somalia in Dadaab (Kenya).",
+      "twist": "2018 asked which pair of countries faced war-driven famine; 2022 asked which refugee camps host people from these wars; 2023 asked for the single country with decades of strife and famine.",
+      "pyqs": [
+       {
+        "id": "2018-gs-018",
+        "year": 2018,
+        "format": "direct",
+        "stem": "Very recently, in which of the following countries have lakhs of people either suffered from severe famine/acute malnutrition or died due to starvation caused by war/ethnic conflicts?",
+        "options": {
+         "a": "Angola and Zambia",
+         "b": "Morocco and Tunisia",
+         "c": "Venezuela and Colombia",
+         "d": "Yemen and South Sudan"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2022-gs-082",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. Bidibidi is a large refugee settlement in north-western Kenya.\n2. Some people who fled from South Sudan civil war live in Bidibidi.\n3. Some people who fled from civil war in Somalia live in Dadaab refugee complex in Kenya.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 and 2",
+         "b": "2 only",
+         "c": "2 and 3",
+         "d": "3 only"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2023-gs-078",
+        "year": 2023,
+        "format": "direct",
+        "stem": "Which one of the following countries has been suffering from decades of civil strife and food shortages and was in news in the recent past for its very severe famine?",
+        "options": {
+         "a": "Angola",
+         "b": "Costa Rica",
+         "c": "Ecuador",
+         "d": "Somalia"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-07",
+     "kind": "concept",
+     "subject": "current-ir",
+     "topic": "international-organisations",
+     "concept": {
+      "id": "current-ir--international-organisations-nature-and-mandate--is-it-a-un-agency-an-intergovernmental-body-or-an-ngo",
+      "name": "Is it a UN agency, an intergovernmental body or an NGO?",
+      "theme": "International organisations: nature and mandate",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2022,
+       2024
+      ],
+      "core": "Many bodies in the news are not UN agencies: Doctors Without Borders and the World Toilet Organization are NGOs; OPCW is an independent intergovernmental body working with the UN; the Nuclear Security Summits were US-led; the International Panel on Fissile Materials is an independent expert group; the India Sanitation Coalition is a FICCI-hosted platform.",
+      "twist": "2016 asked what MSF is and whether OPCW is an EU body; 2017 tested whether summits and panels sit under the UN or IAEA and whether UN-Habitat works only with governments; 2022 and 2024 applied it to sanitation bodies (who funds the ISC, whether the World Toilet Organization is a UN agency).",
+      "pyqs": [
+       {
+        "id": "2016-gs-020",
+        "year": 2016,
+        "format": "statements-code",
+        "stem": "With reference to ‘Organization for the Prohibition of Chemical Weapons (OPCW)’, consider the following statements:\n\n1. It is an organization of European Union in working relation with NATO and WHO.\n2. It monitors chemical industry to prevent new weapons from emerging.\n3. It provides assistance and protection to States (Parties) against chemical weapons threats.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 and 3 only",
+         "c": "1 and 3 only",
+         "d": "1, 2 and 3"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2016-gs-051",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘Doctors Without Borders (Medecins Sans Frontieres)’, often in the news, is",
+        "options": {
+         "a": "a division of World Health Organization",
+         "b": "a non-governmental international organization",
+         "c": "an inter-governmental agency sponsored by European Union",
+         "d": "a specialized agency of the United Nations"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-028",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The Nuclear Security Summits are periodically held under the aegis of the United Nations.\n2. The International Panel on Fissile Materials is an organ of International Atomic Energy Agency.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-060",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "With reference to the role of UN-Habitat in the United Nations programme working towards a better urban future, which of the statements is/are correct?\n\n1. UN-Habitat has been mandated by the United Nations General Assembly to promote socially and environmentally sustainable towns and cities to provide adequate shelter for all.\n2. Its partners are either governments or local urban authorities only.\n3. UN-Habitat contributes to the overall objective of the United Nations system to reduce poverty and to promote access to safe drinking water and basic sanitation.\n\nSelect the correct answer using the code given below;",
+        "options": {
+         "a": "1, 2 and 3",
+         "b": "1 and 3 only",
+         "c": "2 and 3 only",
+         "d": "1 only"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2022-gs-074",
+        "year": 2022,
+        "format": "statements-code",
+        "stem": "Consider the following statements:\n\n1. The India Sanitation Coalition is a platform to promote sustainable sanitation and is funded by the Government of India and the World Health Organization.\n2. The National Institute of Urban Affairs is an apex body of the Ministry of Housing and Urban Affairs in Government of India and provides innovative solutions to address the challenges of Urban India.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "1 only",
+         "b": "2 only",
+         "c": "Both 1 and 2",
+         "d": "Neither 1 nor 2"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2024-gs-024",
+        "year": 2024,
+        "format": "statements-code",
+        "stem": "Consider the following statements regarding World Toilet Organization:\n\n1. It is one of the agencies of the United Nations.\n2. World Toilet Summit, World Toilet Day and World Toilet College are the initiatives of this organization, to inspire action to tackle the global sanitation crisis.\n3. The main focus of its function is to grant funds to the least developed countries and developing countries to achieve the end of open defecation.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+         "a": "2 only",
+         "b": "3 only",
+         "c": "1 and 2",
+         "d": "2 and 3"
+        },
+        "answer": "a"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-08",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "international-organisations"
+    },
+    {
+     "slot": "mk29-current-ir-09",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "awards-sports-misc"
+    },
+    {
+     "slot": "mk29-current-ir-10",
+     "kind": "new",
+     "subject": "current-ir",
+     "topicHint": "world-events-places"
+    },
+    {
+     "slot": "mk29-current-ir-11",
+     "kind": "concept",
+     "spare": true,
+     "subject": "current-ir",
+     "topic": "schemes-programmes",
+     "concept": {
+      "id": "current-ir--government-schemes-purpose-design-and-nodal-body--education-outreach-swayam-vidyanjali-unnat-bharat-abhiyan",
+      "name": "Education outreach: SWAYAM, Vidyanjali, Unnat Bharat Abhiyan",
+      "theme": "Government schemes: purpose, design and nodal body",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017
+      ],
+      "core": "SWAYAM offers free MOOCs from school to postgraduate level; Vidyanjali (as asked in 2017) brings volunteers into government schools; Unnat Bharat Abhiyan has higher-education institutions adopt villages and offer technology solutions.",
+      "twist": "2016 asked SWAYAM's aim directly; 2017 asked Unnat Bharat's aim and set Vidyanjali against false aims (foreign campuses, monetary donations for infrastructure).",
+      "pyqs": [
+       {
+        "id": "2016-gs-063",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘SWAYAM’, an initiative of the Government of India, aims at",
+        "options": {
+         "a": "promoting the Self Help Groups in rural areas",
+         "b": "providing financial and technical assistance to young start-up entrepreneurs",
+         "c": "promoting the education and health of adolescent girls",
+         "d": "providing affordable and quality education to the citizens for free"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2017-gs-088",
+        "year": 2017,
+        "format": "statements-code",
+        "stem": "What is the purpose of ‘Vidyanjali Yojana’?\n\n1. To enable the famous foreign educational institutions to open their campuses in India.\n2. To increase the quality of education provided in government schools by taking help from the private sector and the community.\n3. To encourage voluntary monetary contributions from private individuals and organizations so as to improve the infrastructure facilities for primary and secondary schools.\n\nSelect the correct answer using the code given below:",
+        "options": {
+         "a": "2 only",
+         "b": "3 only",
+         "c": "1 and 2 only",
+         "d": "2 and 3 only"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2017-gs-089",
+        "year": 2017,
+        "format": "direct",
+        "stem": "What is the aim of the programme ‘Unnat Bharat Abhiyan’?",
+        "options": {
+         "a": "Achieving 100% literacy by promoting collaboration between voluntary organizations and government’s education system and local communities.",
+         "b": "Connecting institutions of higher education with local communities to address development challenges through appropriate technologies.",
+         "c": "Strengthening India’s scientific research institutions in order to make India a scientific and technological power.",
+         "d": "Developing human capital by allocating special funds for health care and education of rural and urban poor, and organizing skill development programmes and vocational training for them."
+        },
+        "answer": "b"
+       }
+      ]
+     }
+    },
+    {
+     "slot": "mk29-current-ir-12",
+     "kind": "concept",
+     "spare": true,
+     "subject": "current-ir",
+     "topic": "reports-indices",
+     "concept": {
+      "id": "current-ir--reports-and-indices--which-body-publishes-which-index-or-confers-which-recognitio",
+      "name": "Which body publishes which index or confers which recognition",
+      "theme": "Reports and indices",
+      "strength": "same-concept",
+      "askedIn": [
+       2016,
+       2017,
+       2018,
+       2019,
+       2021
+      ],
+      "core": "World Bank: Ease of Doing Business (now discontinued); IMF: Global Financial Stability Report; World Economic Forum: Global Gender Gap and Global Competitiveness reports; World Justice Project: Rule of Law Index; Arbor Day Foundation with FAO: Tree City of the World.",
+      "twist": "2016-2019 asked it directly with near-miss options (OECD, WTO, UN Women, Amnesty, ICJ); 2021 hid it in a Statement 1-2 question by naming the wrong UN body (UNCDF instead of FAO).",
+      "pyqs": [
+       {
+        "id": "2016-gs-037",
+        "year": 2016,
+        "format": "direct",
+        "stem": "India’s ranking in the ‘Ease of Doing Business Index’ is sometimes seen in the news. Which of the following has declared that ranking?",
+        "options": {
+         "a": "Organization for Economic Cooperation and Development (OECD)",
+         "b": "World Economic Forum",
+         "c": "World Bank",
+         "d": "World Trade Organization (WTO)"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2016-gs-075",
+        "year": 2016,
+        "format": "direct",
+        "stem": "‘Global Financial Stability Report’ is prepared by the",
+        "options": {
+         "a": "European Central Bank",
+         "b": "International Monetary Fund",
+         "c": "International Bank for Reconstruction and Development",
+         "d": "Organization for Economic Cooperation and Development"
+        },
+        "answer": "b"
+       },
+       {
+        "id": "2017-gs-009",
+        "year": 2017,
+        "format": "direct",
+        "stem": "Which of the following gives ‘Global Gender Gap Index’ ranking to the countries of the world?",
+        "options": {
+         "a": "World Economic Forum",
+         "b": "UN Human Rights Council",
+         "c": "UN Women",
+         "d": "World Health Organization"
+        },
+        "answer": "a"
+       },
+       {
+        "id": "2018-gs-014",
+        "year": 2018,
+        "format": "direct",
+        "stem": "“Rule of Law Index” is released by which of the following?",
+        "options": {
+         "a": "Amnesty International",
+         "b": "International Court of Justice",
+         "c": "The Office of UN Commissioner for Human Rights",
+         "d": "World Justice Project"
+        },
+        "answer": "d"
+       },
+       {
+        "id": "2019-gs-003",
+        "year": 2019,
+        "format": "direct",
+        "stem": "The Global Competitiveness Report is published by the",
+        "options": {
+         "a": "International Monetary Fund",
+         "b": "United Nations Conference on Trade and Development",
+         "c": "World Economic Forum",
+         "d": "World Bank"
+        },
+        "answer": "c"
+       },
+       {
+        "id": "2021-gs-097",
+        "year": 2021,
+        "format": "statement-reason",
+        "stem": "Consider the following statements:\n\n**Statement 1:**  \nThe United Nations Capital Development Fund (UNCDF) and the Arbor Day Foundation have recently recognized Hyderabad as 2020 Tree City of the World.\n\n**Statement 2:**  \nHyderabad was selected for the recognition for a year following its commitment to grow and maintain the urban forests.\n\nWhich one of the following is correct in respect of the above statements?",
+        "options": {
+         "a": "Both Statement 1 and Statement 2 are correct and Statement 2 is the correct explanation for Statement 1",
+         "b": "Both Statement 1 and Statement 2 are correct but Statement 2 is not the correct explanation for Statement 1",
+         "c": "Statement 1 is correct but Statement 2 is not correct",
+         "d": "Statement 1 is not correct but Statement 2 is correct"
+        },
+        "answer": "d"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

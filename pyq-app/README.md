@@ -294,6 +294,66 @@ Every question has **View original page**, which shows the scanned page it came 
 - **Contrast**: text in both themes is at least 4.5:1, including struck-out options, the Trends grids and the
   "not UPSC" badge in the dark theme.
 
+## Mock papers for the coming exams (outside the app)
+
+`Mock papers/` holds three AI-written mock papers for GS Paper 1: **Mock for Prelims 2027**, **2028** and
+**2029**. Double-click a file to open it. Each is complete in itself (no server, no internet): 100 questions, a
+two-hour clock, UPSC marking, then the key, an explanation for every question and its sources. It prints as a
+question paper or as a key. Answers are kept in the browser under the paper's own name and never touch the
+app's progress, mocks, revision or statistics.
+
+**They do not predict UPSC's questions, and nothing can.** `pipeline/mock_pattern.py` forecasts each paper
+from 2021 on using only the papers before it. Out of 100 questions it gets the subject right for 87, the topic
+for 56 and the format for 77 (38 in 2023, when UPSC changed format). Only 2 to 5 questions a year re-ask a fact
+from an earlier paper; 57 to 77 return to a concept asked before with a new fact; 20 to 38 are new ground. A
+concept asked before comes back in about one paper in five, however often or recently it was asked. So the
+papers are built on concepts: each of about 79 questions per paper sits on a different repeated concept (237
+of the bank's 339 across the three) and asks a fact UPSC has not asked; the other 21 are new ground. In the
+backtest the 300 likeliest concepts covered 54 to 68 of the next paper's questions. Every explanation ends
+with **Also learn**: further unasked facts on the same concept.
+
+The three papers read the record differently on purpose: 2027 takes the forecast subject split and the 2026
+formats (answer codes, lists to match); 2028 leans to polity and modern history with formats midway; 2029
+leans to environment and geography with the 2023-2025 formats ("how many are correct", Statement I / II).
+**2028 and 2029 are early editions**: their new-ground questions rest on what was already scheduled in
+December 2026 and must be replaced with that year's news before the exam.
+
+How they are made (rules in `pipeline/MOCK-PAPERS-SPEC.md`; the request that started it in
+`../MOCK-PAPERS-PROMPT.md`):
+
+```sh
+pipeline/.venv/Scripts/python pipeline/mock_pattern.py        # the pattern and backtest -> data/mock-papers/pattern.json
+pipeline/.venv/Scripts/python pipeline/mock_papers.py plan    # slots for seven writers -> pipeline/work/mock-papers/plan/
+#   research agents -> pipeline/work/mock-papers/hooks/   (what was in the news, with sources)
+#   writer agents   -> pipeline/work/mock-papers/drafts/<group>.json
+pipeline/.venv/Scripts/python pipeline/mock_papers.py blind <group>   # after that group's writer has finished
+#   checker agents  -> pipeline/work/mock-papers/check/<group>-blind-answers.json, <group>-verdicts.json
+pipeline/.venv/Scripts/python pipeline/mock_papers.py accept  # -> data/mock-papers/mock-<year>.json
+node scripts/mock-build.mjs                                   # -> "Mock papers/*.html"
+node scripts/mock-check.mjs                                   # sits each paper in Chrome, phone and laptop
+```
+
+A question ships only if a second agent, on a different model from the writer, answered it blind with the
+same key and then found every claim true (`status`: `checked`, or `checked-web` when confirmed on a live
+page; `asOf` dates anything that can change). `accept` refuses a paper that is short of 100, has an answer
+letter above 30%, a give-away answer pattern, or a near-copy of a UPSC or From-the-options question.
+`mock_papers.py status` shows where each group stands; `accept --draft` builds what has passed so far.
+`check/overrides.json` (`{"<slot>": {"exclude": "reason"}}`) keeps a question out. The first round
+(6 December 2026): 342 written, 267 accepted as written, 68 corrected by the checker, 7 rejected (five for
+re-asking a fact UPSC had asked, two for facts that may go stale); blind answers matched the key on all 342.
+
+**Each spring before the exam:** add the last real paper to the bank and re-run `mock_pattern.py`; research
+the news since the last research date; replace that year's new-ground questions and any concept question the
+last real paper overtook; re-check every dated fact older than six months; rebuild.
+
+**After each exam:** with the real paper in the bank (and its questions added to `data/concepts.json`), run
+`pipeline/mock_score.py <year>`. It counts how many real questions fell on a subject, topic and concept the
+mock carried, and lists the closest pairs for judging whether a mock question or its explanation stated the
+fact the real question asked. That measured number, and no other, is what the next papers may claim.
+
+Not done: the bank starts at 2016, so a mock question can still echo a UPSC question from 2015 or earlier
+(the checkers caught three by search and one was rejected); no person has read all 300 questions.
+
 ## How sure the answers are
 
 Each answer carries a status, shown in the app whenever it is not an official final key:
