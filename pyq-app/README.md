@@ -443,9 +443,12 @@ The policy only allows scripts from the site itself. Anything loaded from anothe
 library, an analytics script) will be refused unless that address is added to `script-src`. The Supabase
 address in the policy is a placeholder until you put your own Project URL there (`supabase/SETUP.md`,
 step 1), and switching on the human check (Turnstile) needs two more additions to the policy (step 2).
-As of 6 December 2026 none of this had been deployed: the earlier Vercel project (upsc-prelims-pyq, at
-upsc-prelims-pyq-fawn.vercel.app) was deleted and that address answers DEPLOYMENT_NOT_FOUND. The address
-without "-fawn" belongs to another party's site, so do not send anyone there.
+**Where it is live:** https://upsc-ochre-delta.vercel.app/ (Vercel project `upsc`, connected to the GitHub
+repository). Every push to GitHub deploys: a push to `main` goes to that address within about a minute, and
+other branches get preview addresses. So pushing to `main` is putting the app online. The Supabase address
+in the policy is still the placeholder, so sign-in does not work there yet; everything else does. An
+earlier project's address, upsc-prelims-pyq-fawn.vercel.app, is gone, and the address without "-fawn"
+belongs to another party's site: send no one to either.
 
 ## Rebuilding the data
 
