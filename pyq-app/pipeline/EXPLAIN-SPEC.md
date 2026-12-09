@@ -4,7 +4,7 @@ You are writing the explanation a UPSC Prelims aspirant sees after answering a p
 study app. The app labels these as "AI-written study note, not an official solution". The student
 will revise from them, so a confident wrong fact does real harm. When unsure, say so plainly.
 
-All paths are relative to `c:\Users\ROG\Himanshu Design\websites\Shreshtha\UPSC\pyq-app\`.
+All paths are relative to `pyq-app/`.
 
 ## Inputs
 

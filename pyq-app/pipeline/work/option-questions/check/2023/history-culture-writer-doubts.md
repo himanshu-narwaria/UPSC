@@ -1,0 +1,30 @@
+# Writer doubts: 2023 history-culture
+
+- op-2023-gs-041-a-1: State locations of Bhattiprolu and Ghantasala (Andhra Pradesh) and Lalitgiri and Ratnagiri (Odisha) come from standard knowledge and Upinder Singh. No official ASI page was opened. The "early southern Brahmi" note on the Bhattiprolu caskets is also from memory.
+- op-2023-gs-041-b-1: The Gandhara and Mathura materials (grey schist and stucco; spotted red sandstone from the Sikri area) are cited to the NCERT Class 11 Fine Arts chapter from memory. The chapter wording was not re-read.
+- op-2023-gs-041-c-1: Sisupalgarh is used as a distractor and called "an excavated early historic fortified town". That is right, but the detail does not come from NCERT.
+- op-2023-gs-041-c-2: Statement 2 (Rock Edicts XI-XIII left out at Dhauli and Jaugada, with two Separate Edicts added) is grounded in Thapar and Upinder Singh, not NCERT. It is well established, but the level is above NCERT.
+- op-2023-gs-041-d-1: "The Shishunagas temporarily shifted the capital to Vaishali" and "first to use elephants on a large scale" follow R. S. Sharma's list of causes as I remember it. Please check the wording.
+- op-2023-gs-042-1-1: The Kankali Tila Jaina stupa is cited to V. A. Smith (ASI, 1901), not NCERT.
+- op-2023-gs-043-a-1: "Uraiyur, famous for cotton trade" is from R. S. Sharma as I remember it. Option (c), Satiyaputras, is accurate (Rock Edict II), but obscure.
+- op-2023-gs-043-d-1: The date of the Gommateshwara statue (about 983 CE) and its height (57 ft) are standard, but no official page was opened. The explanation also says Bahubali is not a tirthankara.
+- op-2023-gs-044-b-1: Tying a wrong option about "learned persons in royal courts discussing religion and philosophy" to the Sangam (an assembly of poets) is an interpretation. The critic should judge whether this stays on the item.
+- op-2023-gs-044-c-1: "Girls guarding millet fields from parrots is a typical kurinji scene" is from memory (Kurinjippattu and Kuruntokai). The Wikipedia page I opened confirms the five tinai and that millet grows in kurinji, but it does not mention the guarding scene. This assertion is in the stem.
+- op-2023-gs-045-1-1: The material (chloritic schist) and the stellate plan come from the UNESCO page I opened. The 1311 date of Malik Kafur's attack is from Satish Chandra, from memory.
+- op-2023-gs-045-2-1: Chandawar's location "in present-day Firozabad district" is from memory.
+- op-2023-gs-045-4-1: The Jnaneshwari's date (1290) and its writing under the Yadava king Ramachandra are from Britannica as I remember it; no page was opened. The key does not depend on the date, only on Marathi versus Kannada.
+- op-2023-gs-046-1-2: The claim that Devichandragupta survives only in quotations in later works (Natyadarpana and others) is from Upinder Singh and R. C. Majumdar, not NCERT.
+- op-2023-gs-046-2-1: The fall of Jalor (around 1311) in the explanation is from memory. Hammira-Mahakavya by Nayachandra Suri rests on the source question's key.
+- op-2023-gs-046-3-2: "Tradition links Nagarjuna with the Satavahanas" is in the explanation only and is hedged as tradition.
+- op-2023-gs-046-4-1: Somadeva Suri (Jaina, 10th century, Yashastilaka) and the Kashmiri Somadeva (11th century, Kathasaritsagara) are cited to Upinder Singh and Keith. That is standard, but not NCERT.
+- op-2023-gs-048-a-1: Nicolo de Conti's visit (around 1420) falls under Devaraya I; reign dates differ slightly between books (1406-22 or 1404-22). The claim that Devaraya II recruited Muslim soldiers is from Satish Chandra, from memory.
+- op-2023-gs-049-b-1: Almeida, not Albuquerque, at Diu in 1509 is cited to Britannica; that page was not opened. The fact is well established.
+- op-2023-gs-049-c-1: The claim that Humayun took Mandu and Champaner is from Satish Chandra, from memory.
+- op-2023-gs-050-c-1: Charter Act of 1793 (twenty-year renewal) is cited to Spectrum; Laxmikanth does not cover 1793.
+- op-2023-gs-081-a-1: James Burgess as Director-General (1886-89) rests on Wikipedia, which I opened; its infobox is inconsistent. The explanation says only "late nineteenth century".
+- op-2023-gs-081-b-1: The press facts are from Bipan Chandra and Spectrum, from memory: Hicky (Calcutta, 1780), Metcalfe (1835 repeal), and the Vernacular Press Act applying only to Indian-language papers, repealed by Ripon in 1882.
+- op-2023-gs-081-d-1: The guarantee system "usually 5 per cent" is from Bipan Chandra, from memory.
+- op-2023-gs-082-2-1: "Real wooden beams were also fitted" at Bhaja is in the explanation only, and is from memory.
+- op-2023-gs-082-3-1: Pudukkottai district and the lotus-pond ceiling come from the source note and from memory, not an official page. Statement 2 (Pandya patronage) follows NCERT Class 11 Fine Arts, "Later Mural Traditions", from memory.
+- op-2023-gs-083-1-1: Chennai and the India Handloom Brand launch were confirmed on pmindia.gov.in, opened December 2026. These are past events, so asOf is null.
+- op-2023-gs-083-2-1: The announcement date (19 July 1905, under Curzon) and the rakhi, fasting and Ganga-bathing details are from Bipan Chandra, from memory.

@@ -1,0 +1,692 @@
+{
+ "year": 2023,
+ "group": "economy",
+ "reviews": [
+  {
+   "id": "op-2023-gs-002-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-002-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Statements 2 and 3 rest on the operator's own page (re-opened today: 'two single point mooring capacity to evacuate imported crude oil', 'double stacked trains'); 'Kutch coast' in the explanation is general knowledge, not on that page."
+  },
+  {
+   "id": "op-2023-gs-021-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 2,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Statement 4 (listing required only for public InvITs, not privately placed ones) was keyed false on the old Arthapedia line 'both must be listed', but SEBI's own 2022 framework speaks of 'private unlisted InvITs' converting into private listed ones, so the statement is not cleanly false today. Replaced it with a false statement on SPVs grounded in the April 2026 SEBI memo (Reg. 18(4): 'directly or through holdcos or through SPVs'). The 80% rule is confirmed in the same memo; the 90% distribution rule is unchanged by it. Options reordered so the key (1, 2 and 3) is (d), for letter balance.",
+   "changes": {
+    "stem": "With reference to Infrastructure Investment Trusts (InvITs) in India, consider the following statements:\n\n1. An InvIT is set up as a trust and registered with the Securities and Exchange Board of India.\n\n2. A publicly listed InvIT must invest at least 80 per cent of the value of its assets in completed and revenue-generating infrastructure projects.\n\n3. An InvIT must distribute not less than 90 per cent of its net distributable cash flows to its unit-holders.\n\n4. An InvIT must hold its infrastructure projects directly, since it is not permitted to invest in them through special purpose vehicles.\n\nWhich of the statements given above are correct?",
+    "options": {
+     "a": "1 and 2 only",
+     "b": "2, 3 and 4 only",
+     "c": "1, 2, 3 and 4",
+     "d": "1, 2 and 3 only"
+    },
+    "answer": "d",
+    "explanation": "An InvIT pools investors' money into infrastructure assets and passes most of the income on to its unit-holders.\n\n- **1 is correct.** It is a trust registered with SEBI under the SEBI (InvIT) Regulations, 2014.\n- **2 is correct.** At least 80 per cent of a publicly listed InvIT's assets must be in completed, revenue-generating projects.\n- **3 is correct.** It must distribute not less than 90 per cent of its net distributable cash flows to unit-holders.\n- **4 is not correct.** An InvIT may invest directly or through holding companies and special purpose vehicles (SPVs); for PPP projects it must invest through an SPV.\n\nOn tax, UPSC's statement had it the wrong way round: in 2023 the interest an InvIT passed on was taxable in the unit-holders' hands, while dividends were generally exempt. Hence (d).\n\n*Made from Statement I (InvIT income) of UPSC 2023 GS Q21.*",
+    "facts": [
+     {
+      "claim": "InvITs are set up as trusts and registered with SEBI; they must distribute at least 90% of net distributable cash flows to investors; InvITs can invest directly or through an SPV, and for PPP projects investment must be through an SPV.",
+      "basis": "Ministry of Finance (Indian Economic Service), Arthapedia: Infrastructure Investment Trust, https://ies.gov.in/arthapedia/concept/infrastructure-investment-trust-invits (opened 9 December 2026)"
+     },
+     {
+      "claim": "As per the InvIT Regulations, at least 80% of the value of the InvIT assets shall be invested in completed and revenue generating infrastructure projects for publicly listed InvITs; Regulation 18(4) allows investment in eligible infrastructure projects 'either directly or through holdcos or through SPVs'; the memo does not change the distribution requirement.",
+      "basis": "SEBI Board memorandum, Measures towards Ease of Doing Business for InvITs and REITs (April 2026), paras 5.3.4, 7.1.2 and 7.4.2, https://www.sebi.gov.in/sebi_data/meetingfiles/apr-2026/1775545313668_1.pdf (opened 9 December 2026)"
+     },
+     {
+      "claim": "In 2023, interest distributed by InvITs was taxable for investors and dividend generally exempt (unless the SPV opted for the concessional tax regime).",
+      "basis": "Official explanation of UPSC 2023 GS Q21 (answer key (d)): Income-tax Act, 1961, ss. 10(23FC), 10(23FD), 115UA"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2023-gs-021-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Rests on the Finance Bill, 2021 text and Notes on Clauses (enacted as the Finance Act, 2021); the checker may confirm against the enacted Act. Both statements true (2-statement 'Both')."
+  },
+  {
+   "id": "op-2023-gs-022-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-022-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Partial leak only: the stem presupposes that India's monetary policy pursues an inflation target, which supports the source's Statement II but settles neither Statement I nor the 'explains' link. Target and 2026-31 retention confirmed today on the RBI Monetary Policy overview ('retained the inflation target and the tolerance band for the next 5-year period - April 1, 2026 to March 31, 2031'). Distinct from UPSC 2017 Q11 (MPC) and op-2026-gs-098-3-1 (Urjit Patel Committee)."
+  },
+  {
+   "id": "op-2023-gs-024-a-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "No leak: the lead-in names OMOs only and sterilisation appears only in the explanation. Statement 2's mechanism (buying securities injects liquidity) also appears in op-2025-gs-002-1-1 statement 1; one statement of three, kept."
+  },
+  {
+   "id": "op-2023-gs-024-b-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Statement 2 (NEFT owned and operated by the RBI) repeats the fact tested in accepted op-2025-gs-068-1-1 (RTGS/NEFT 'owned and operated by NPCI'), and the question was one of six all-correct code questions. Replaced statement 2 with a false statement on the Payments Regulatory Board (chaired by the RBI Governor, per the RBI's payment-systems page opened today), which is squarely on 'oversight of payment systems'. The PSS Act s.4 rule and non-bank operators were re-grounded on the same RBI page (they rested on memory). Key changes from (d) to 1 and 3 only; options reordered so it is (a).",
+   "changes": {
+    "stem": "With reference to payment systems in India, consider the following statements:\n\n1. Under the Payment and Settlement Systems Act, 2007, no person other than the Reserve Bank of India may operate a payment system without an authorisation from the Reserve Bank of India.\n\n2. The Payments Regulatory Board, through which the Reserve Bank of India exercises its powers over payment systems, is chaired by the Union Finance Secretary.\n\n3. Entities that are not banks can also be authorised to operate payment systems.\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 and 3 only",
+     "b": "2 and 3 only",
+     "c": "1 and 2 only",
+     "d": "1, 2 and 3"
+    },
+    "answer": "a",
+    "explanation": "Regulating and overseeing payment systems is one of the RBI's functions, but it is not a tool of sterilisation.\n\n- **1 is correct.** Under Section 4 of the Act, no person other than the RBI can commence or operate a payment system in India unless authorised by the RBI.\n- **2 is not correct.** The Payments Regulatory Board, through which the RBI exercises its powers under Section 3 of the Act, is chaired by the RBI Governor. Its members include the Secretaries of the Department of Financial Services and of the Ministry of Electronics and IT.\n- **3 is correct.** Authorisation is not limited to banks: card payment networks, prepaid payment instrument issuers and white label ATM operators are among the non-bank entities the RBI authorises.\n\nHence (a).\n\n*Made from option (b) of UPSC 2023 GS Q24.*",
+    "facts": [
+     {
+      "claim": "Under Section 4 of the PSS Act, 2007, no person other than RBI can commence or operate a payment system in India unless authorised by RBI.",
+      "basis": "RBI, Payment and Settlement Systems overview, https://rbi.org.in/scripts/FS_Overview.aspx?fn=9 (opened 9 December 2026); Payment and Settlement Systems Act, 2007, s.4"
+     },
+     {
+      "claim": "Through the Payments Regulatory Board the RBI exercises its powers under Section 3 of the PSS Act; the Governor is its Chairperson; members include the Deputy Governor and Executive Director in charge of payment systems and the Secretaries of DFS and MeitY.",
+      "basis": "RBI, Payment and Settlement Systems overview, https://rbi.org.in/scripts/FS_Overview.aspx?fn=9 (opened 9 December 2026)"
+     },
+     {
+      "claim": "Non-bank entities such as card payment networks, PPI issuers, payment aggregators and white label ATM operators are authorised by the RBI under the PSS Act.",
+      "basis": "RBI, Payment and Settlement Systems overview, https://rbi.org.in/scripts/FS_Overview.aspx?fn=9 (opened 9 December 2026)"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2023-gs-024-c-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-024-d-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 2,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Near-duplicate of accepted op-2026-gs-099-2-1 (Nidhi, chit fund, stock-broking companies exempt from RBI registration as NBFCs; three of its four items are the same), and the other NBFC angles (principal business, cheques) are taken by op-2026-gs-099-1-2 and -3-1. Re-angled onto the RBI's scale-based regulation of NBFCs, still on 'regulating NBFIs', grounded on the RBI circular of 22 October 2021. Kept the four-row 'Only one' shape so the four-row answers stay spread; the s.406 Nidhi line that rested on memory is gone.",
+   "changes": {
+    "stem": "With reference to the Reserve Bank of India's scale-based regulatory framework for Non-Banking Financial Companies (NBFCs), consider the following statements:\n\n1. NBFCs are placed in four layers: the Base, Middle, Upper and Top Layers.\n\n2. A deposit-taking NBFC can be placed in the Base Layer if its asset size is small.\n\n3. The Reserve Bank of India expects the Top Layer to be filled by the largest NBFCs by asset size.\n\n4. NBFCs identified for the Upper Layer are not required to list on a stock exchange.\n\nHow many of the above statements are correct?",
+    "options": {
+     "a": "Only one",
+     "b": "Only two",
+     "c": "Only three",
+     "d": "All four"
+    },
+    "answer": "a",
+    "explanation": "Regulating NBFCs is an RBI function, though not a tool of sterilisation. Under the scale-based framework announced in October 2021, the bigger and riskier an NBFC, the stricter its regulation.\n\n- **1 is correct.** NBFCs sit in four layers, Base, Middle, Upper and Top, according to size, activity and perceived riskiness.\n- **2 is not correct.** All deposit-taking NBFCs are placed at least in the Middle Layer, whatever their asset size; so are housing finance companies.\n- **3 is not correct.** The Top Layer is meant to remain empty. An Upper Layer NBFC moves there only if the RBI sees a substantial rise in the systemic risk it poses.\n- **4 is not correct.** An NBFC in the Upper Layer must be listed within three years of being identified as such.\n\nSo only one. Hence (a).\n\n*Made from option (d) of UPSC 2023 GS Q24.*",
+    "facts": [
+     {
+      "claim": "Scale Based Regulation: four layers (Base, Middle, Upper, Top) based on size, activity and perceived riskiness; all deposit-taking NBFCs irrespective of asset size, and HFCs, are in the Middle Layer; 'The Top Layer will ideally remain empty', populated only if the RBI sees substantial increase in potential systemic risk from an Upper Layer NBFC; 'NBFC-UL shall be mandatorily listed within 3 years of identification as NBFC-UL'.",
+      "basis": "RBI circular RBI/2021-22/112, Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021, https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179 (opened 9 December 2026)"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2023-gs-025-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "All four statements confirmed today on RBI FAQ Id=711 ('It has not issued zero coupon bonds after that'; SDL interest half-yearly; fixed or floating coupon; gilt-edged)."
+  },
+  {
+   "id": "op-2023-gs-025-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "WACR confirmed as the operating target after the liquidity-framework review: RBI press release 'Revised Liquidity Management Framework', 30 September 2025 ('The overnight weighted average call rate (WACR) will continue to be the operating target of the monetary policy'), https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61317. The RBI overview page's 'weighted average lending rate' is a slip on that page."
+  },
+  {
+   "id": "op-2023-gs-025-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "'Presently issued in three tenors' is time-bound but asOf was null; re-confirmed today on RBI FAQ Id=711 and dated. Statement 1 (issued at a discount) shares a fact with UPSC 2018 GS Q56 statement 3; one of two statements, not a recreation, so left.",
+   "changes": {
+    "asOf": "December 2026",
+    "facts": [
+     {
+      "claim": "T-bills are money market instruments, short term debt instruments issued by the GoI and presently issued in three tenors (91, 182, 364 days); zero coupon, issued at a discount and redeemed at face value; CMBs have maturities of less than 91 days.",
+      "basis": "RBI FAQs on Government Securities Market, https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=711 (opened 9 December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-025-4-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Statement 2 (demat shares kept in accounts with the RBI) was an implausible distractor and touches the depository function already asked in accepted op-2024-gs-040-d-1; replaced with a false statement on who regulates depositories (SEBI, not the RBI). The NCERT chapter cited for all three statements is no longer in the rationalised Class 12 book (lebs201/202 checked today); re-grounded on SEBI's own pages.",
+   "changes": {
+    "stem": "With reference to the stock market in India, consider the following statements:\n\n1. The Securities and Exchange Board of India has been a statutory body ever since it was set up in 1988.\n\n2. Depositories such as NSDL and CDSL, in which shares are held in dematerialised form, are regulated by the Reserve Bank of India.\n\n3. The primary market is the market in which shares already issued by companies are bought and sold among investors.\n\nHow many of the above statements are correct?",
+    "explanation": "The stock market is a capital market institution, regulated by SEBI.\n\n- **1 is not correct.** SEBI was constituted on 12 April 1988 as a non-statutory body; it became a statutory body in 1992, under the SEBI Act, 1992.\n- **2 is not correct.** NSDL and CDSL are depositories registered with and regulated by SEBI, not the RBI; investors reach them through depository participants.\n- **3 is not correct.** That describes the secondary market (stock exchanges). The primary market is where new securities are issued for the first time, as in an initial public offer.\n\nSo none is correct. Hence (d).\n\n*Made from item 4 (stock market) of UPSC 2023 GS Q25.*",
+    "facts": [
+     {
+      "claim": "SEBI was constituted as a non-statutory body on 12 April 1988 and established as a statutory body in 1992 (SEBI Act, 1992).",
+      "basis": "SEBI, About SEBI, https://www.sebi.gov.in/about-sebi.html (opened 9 December 2026)"
+     },
+     {
+      "claim": "Two depositories, NSDL and CDSL, are registered with SEBI; investors deal with them through depository participants; depositories are governed by the SEBI (Depositories and Participants) Regulations, 2018.",
+      "basis": "SEBI, FAQs on Depository System, https://www.sebi.gov.in/sebi_data/faqfiles/sep-2018/1537857391391.pdf; SEBI investor site, https://investor.sebi.gov.in/differencedp.html"
+     },
+     {
+      "claim": "The primary market deals with new securities issued for the first time; the secondary market (stock exchange) deals with existing securities.",
+      "basis": "Standard definition: NCERT Class 12 Business Studies Part II, Chapter 'Financial Markets' (pre-2023 edition; the chapter was dropped from the rationalised book)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-026-b-1",
+   "scores": {
+    "onItem": 3,
+    "upscLike": 3,
+    "distractors": 3,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "drop",
+   "problems": "Statement II is the source's keyed option (b) reworded and Statement I is its option (c), so this is the source fact again, not a different fact; the only basis is UPSC's own key. No groundable, standard-preparation angle on 'Small Farmer Large Field' was found."
+  },
+  {
+   "id": "op-2023-gs-026-c-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Not a duplicate: op-2025-gs-066-3-1 only names the NITI model land law as an FC incentive area."
+  },
+  {
+   "id": "op-2023-gs-026-d-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-027-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-028-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "The GCF = GFCF + change in stocks + valuables split rested on memory of MoSPI; re-grounded on MoSPI's Sources and Methods. Facts only.",
+   "changes": {
+    "facts": [
+     {
+      "claim": "Change in inventories (unsold output added to stock) is treated as part of investment in national income accounting.",
+      "basis": "NCERT Class 12, Introductory Macroeconomics, Chapter 2 (National Income Accounting)"
+     },
+     {
+      "claim": "Gross Capital Formation has three components: Gross Fixed Capital Formation (GFCF), Change in Stock (CIS) and Valuables.",
+      "basis": "MoSPI, Sources and Methods for Compilation of National Accounts Statistics, https://www.mospi.gov.in/uploads/publications_reports/publications_reports1789988729498_6ef580c8-813f-444a-aa56-dcab2b1aa850_Sources_and_Methods_for_compilation_of_National_Accounts_Statistics_(1).pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-028-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "The four terms rested on memory of the Acts; re-grounded on IP India's own pages and the Designs Act text. Facts only; the pairs and key stand.",
+   "changes": {
+    "facts": [
+     {
+      "claim": "The term of every patent granted is 20 years from the date of filing of the application.",
+      "basis": "IP India, Frequently Asked Questions - Patents, https://www.ipindia.gov.in/writereaddata/Portal/Images/pdf/Final_FREQUENTLY_ASKED_QUESTIONS_-PATENT.pdf; Patents Act, 1970, s.53"
+     },
+     {
+      "claim": "Copyright in literary works published within the lifetime of the author subsists until 60 years from the beginning of the calendar year following the author's death.",
+      "basis": "Copyright Act, 1957, s.22"
+     },
+     {
+      "claim": "A trade mark registration is valid for ten years and may be renewed from time to time for further periods of ten years.",
+      "basis": "IP India, Basics of Trademarks, http://www.ipindia.gov.in/basics-of-trademarks; Trade Marks Act, 1999, s.25"
+     },
+     {
+      "claim": "Copyright in a registered design lasts ten years and may be extended once for a second period of five years.",
+      "basis": "Designs Act, 2000, s.11, https://www.indiacode.nic.in/bitstream/123456789/1917/1/A2000-16.pdf; IP India, Basics of Designs, https://ipindia.gov.in/basics-of-designs"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-029-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Distinct from op-2025-gs-066-4-1 (highest and lowest weights, 16th FC changes)."
+  },
+  {
+   "id": "op-2023-gs-029-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Partial leak only: the stem presupposes 'forest and ecology' was a 15th FC criterion, settling one of the source's five items; the count is still open."
+  },
+  {
+   "id": "op-2023-gs-066-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 3,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "The stem fixes the 2015 notification, so the key is clean, but the explanation taught the 2015 figures with no word that they were amended. Added the June 2018 amendment (new-plant limit raised to 3 m3/MWh, seawater-based once-through plants exempted from cooling towers) and the September 2022 timeline revision, both grounded on pages opened today; dated.",
+   "changes": {
+    "explanation": "Because many coal-based plants stand in water-short districts, the Environment Ministry capped their water use in December 2015.\n\n- **1 is correct.** As notified, all plants with once-through cooling were to install cooling towers and bring consumption to at most 3.5 cubic metres per MWh within two years.\n- **2 is not correct.** Existing plants were covered too: existing cooling-tower plants also had to cut consumption to 3.5 cubic metres per MWh.\n- **3 is correct.** New plants installed after 1 January 2017 had to keep consumption to 2.5 cubic metres per MWh and achieve zero waste-water discharge.\n\nSo two are correct. Hence (b). In June 2018 the limit for new plants was raised to 3 cubic metres per MWh and seawater-based once-through plants were exempted; compliance timelines were revised in September 2022.\n\n*Made from item 2 (thermal plants in water-stressed districts) of UPSC 2023 GS Q66.*",
+    "facts": [
+     {
+      "claim": "Entry 5A (Thermal Power Plant water consumption limit): I. all plants with Once Through Cooling shall install Cooling Tower and achieve specific water consumption up to 3.5 m3/MWh within two years; II. all existing CT-based plants reduce to 3.5 m3/MWh within two years; III. new plants installed after 1 January 2017 to meet 2.5 m3/MWh and achieve zero waste water discharge.",
+      "basis": "Environment (Protection) Amendment Rules, 2015, MoEFCC notification S.O. 3305(E), 7 December 2015, Schedule I entry 5A, https://egazette.gov.in/WriteReadData/2015/167141.pdf"
+     },
+     {
+      "claim": "The June 2018 amendment revised the limit for plants installed after 1 January 2017 from 2.5 to 3 m3/MWh (no change in zero discharge) and exempted seawater-based once-through plants; only freshwater-based once-through plants have to convert to cooling towers.",
+      "basis": "Centre for Science and Environment, Water-Inefficient Power (2021), Table 1.1, https://cseindia.org/content/downloadreports/10856 (opened 9 December 2026)"
+     },
+     {
+      "claim": "MoEFCC notification of 07.12.2015 was further amended on 28.06.2018; timelines to comply were revised by MoEFCC notification of 05.09.2022.",
+      "basis": "PIB (Ministry of Power), Water consumption in thermal power plants, 23 December 2023, https://pib.gov.in/PressReleasePage.aspx?PRID=1989804 (opened 9 December 2026)"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2023-gs-066-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Sections 7, 8 and 9 (and 2(8)) rested on memory; re-grounded on the Act's text as reproduced by the Puducherry Electricity Department. Facts only. Statement 3 (hydro) sits a step off the item (coal plants), but its contrast with delicensed thermal generation is taught in the explanation, so kept. Electricity (Amendment) proposals have been pending; the checker may confirm ss.7-9 are unchanged.",
+   "changes": {
+    "facts": [
+     {
+      "claim": "A generating company may establish, operate and maintain a generating station without obtaining a licence under this Act if it complies with the grid-connectivity technical standards in s.73(b).",
+      "basis": "Electricity Act, 2003, s.7, text at Electricity Department, Puducherry, https://electricity.py.gov.in/chapter-iii-indian-electricity-act-2003 (opened 9 December 2026)"
+     },
+     {
+      "claim": "A generating company intending to set up a hydro-generating station whose estimated capital expenditure exceeds the sum fixed by the Central Government shall prepare and submit a scheme to the Authority (CEA) for its concurrence.",
+      "basis": "Electricity Act, 2003, s.8, same page"
+     },
+     {
+      "claim": "A person may construct, maintain or operate a captive generating plant and dedicated transmission lines; a captive generating plant is set up by any person to generate electricity primarily for his own use.",
+      "basis": "Electricity Act, 2003, s.9 (same page) and s.2(8)"
+     },
+     {
+      "claim": "A large share of coal-based capacity is privately owned (e.g. Adani Power, Tata Power, JSW Energy).",
+      "basis": "Official explanation of UPSC 2023 GS Q66 (answer key (d): none of the statements correct)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-071-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-071-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 3,
+    "distractors": 3,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Option (d) ('10 per cent of total deposits') was of a different kind from the others and easy to strike out; replaced with the real 10 per cent small and marginal farmers sub-target, so every option is a genuine PSL figure. The 40 and 18 per cent targets rested on memory; all four figures now confirmed on the PSL Master Directions page (updated to September 2026). RBI's term is CEOBSE, not CEOBE: corrected in the options.",
+   "changes": {
+    "options": {
+     "a": "18 per cent of ANBC or CEOBSE, whichever is higher",
+     "b": "40 per cent of ANBC or CEOBSE, whichever is higher",
+     "c": "7.5 per cent of ANBC or CEOBSE, whichever is higher",
+     "d": "10 per cent of ANBC or CEOBSE, whichever is higher"
+    },
+    "explanation": "All bank loans to MSMEs (classified on the basis of Udyam registration) count as priority sector lending, and within it there is a separate sub-target for the smallest units.\n\n- **(c) is right.** The sub-target for micro enterprises is 7.5 per cent of Adjusted Net Bank Credit (ANBC) or Credit Equivalent of Off-Balance Sheet Exposures (CEOBSE), whichever is higher.\n- **(a) is wrong.** 18 per cent is the target for agriculture.\n- **(b) is wrong.** 40 per cent is the overall priority sector target.\n- **(d) is wrong.** 10 per cent is the sub-target for small and marginal farmers, within the agriculture target.\n\nThese figures apply to domestic commercial banks and to foreign banks with 20 or more branches.\n\n*Made from item 2 (MSME loans as priority sector) of UPSC 2023 GS Q71.*",
+    "facts": [
+     {
+      "claim": "For domestic commercial banks (excluding RRBs and SFBs) and foreign banks with 20 branches and above: total priority sector 40% of ANBC or CEOBSE, whichever is higher; agriculture 18% (within it 14% non-corporate farmers, of which 10% small and marginal farmers); micro enterprises 7.5%; weaker sections 12%.",
+      "basis": "RBI Master Directions - Priority Sector Lending (Targets and Classification) Directions, 2025 (24 March 2025, updated to 11 September 2026), https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799 (opened 9 December 2026)"
+     },
+     {
+      "claim": "All bank loans to MSMEs conforming to the MSMED Act definitions qualify for priority sector lending.",
+      "basis": "RBI FAQs, Master Direction on lending to the MSME sector (updated 29 July 2025), https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=966"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2023-gs-072-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-072-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 3,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Statement I (programmable CBDC tied to end use) was the source item's own fact reworded (a condition programmed into the money). Replaced it with a different, India-specific fact about programmability: the RBI's February 2024 proposal to add it to the retail e-rupee pilot, grounded on the RBI statement opened today. Statement II and the key (b) stand.",
+   "changes": {
+    "stem": "Consider the following statements:\n\n**Statement I:**  \nIn February 2024, the Reserve Bank of India proposed to introduce programmability in its pilot of the retail digital rupee, so that, for example, a government agency could ensure that a payment is used for a defined benefit.\n\n**Statement II:**  \nA central bank digital currency is a liability of the central bank and not of a commercial bank.\n\nWhich one of the following is correct in respect of the above statements?",
+    "explanation": "Both statements are about CBDCs, but they describe different features.\n\n- **Statement I is correct.** The RBI's Statement on Developmental and Regulatory Policies of 8 February 2024 proposed adding programmability and offline functionality to the CBDC pilot. Programmability would let government agencies ensure payments go to defined benefits, and let companies set rules for expenses such as business travel.\n- **Statement II is correct.** A CBDC is legal tender issued by the central bank in digital form and is a liability of the central bank, unlike a bank deposit, which is a liability of the commercial bank.\n- **No explanation.** Who owes the money does not make it programmable; programmability comes from how the digital token is designed.\n\nHence (b).\n\n*Made from item 2 (programmable digital currency) of UPSC 2023 GS Q72.*",
+    "facts": [
+     {
+      "claim": "On 8 February 2024 the RBI proposed to enable additional use cases using programmability and offline functionality in the CBDC pilot; programmability would permit users such as government agencies to ensure payments are made for defined benefits, and corporates to define expenses such as business travel; to be introduced gradually through pilots.",
+      "basis": "RBI, Statement on Developmental and Regulatory Policies, 8 February 2024, para 6, https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=57276 (opened 9 December 2026)"
+     },
+     {
+      "claim": "A CBDC would be a liability of the Reserve Bank and not of a commercial bank; RBI defines CBDC as legal tender issued by a central bank in digital form.",
+      "basis": "RBI, Concept Note on Central Bank Digital Currency, 7 October 2022, https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1218"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-073-a-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-073-c-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Partial leak only: the stem says imperfect hedges come from 'basis risk', which helps rule out the source's option (c); beta itself is not stated."
+  },
+  {
+   "id": "op-2023-gs-073-d-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 3,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Outright leak: the stem 'The beta of a stock is 1.5 ... if the overall stock market rises by 10 per cent' presupposes that beta measures a stock's movement against the market, which is the source's key (d); it was also the source fact applied, not a different one. Re-angled to a statements question with a neutral lead-in, adding a different fact (beta is systematic, non-diversifiable risk). Format changes from direct to statements-how-many; key becomes (b), Only two.",
+   "changes": {
+    "format": "statements-how-many",
+    "stem": "With reference to the 'beta' of a stock, consider the following statements:\n\n1. A stock with a beta of 1.5 is expected to rise by about 15 per cent when the market as a whole rises by 10 per cent.\n\n2. The market as a whole has a beta of 1.\n\n3. Beta measures the part of a stock's risk that can be removed by holding a well-diversified portfolio.\n\nHow many of the above statements are correct?",
+    "options": {
+     "a": "Only one",
+     "b": "Only two",
+     "c": "All three",
+     "d": "None"
+    },
+    "answer": "b",
+    "explanation": "Beta compares a stock's swings with those of the market as a whole.\n\n- **1 is correct.** A beta of 1.5 means the stock tends to move 1.5 times as much as the market, in the same direction: about 15 per cent when the market moves 10 per cent.\n- **2 is correct.** The market is the yardstick, so its beta is 1. A stock with beta above 1 swings more than the market; one below 1 swings less.\n- **3 is not correct.** Beta measures systematic (market) risk, which diversification cannot remove. The risk specific to one company, which diversification can remove, is unsystematic risk.\n\nSo two are correct. Hence (b).\n\n*Made from option (d) of UPSC 2023 GS Q73.*",
+    "facts": [
+     {
+      "claim": "Beta measures the sensitivity of a stock's returns to market returns; the market portfolio has beta 1; beta 1.5 implies about 1.5 times the market's movement in the same direction; beta measures systematic (non-diversifiable) risk, while unsystematic (firm-specific) risk can be diversified away.",
+      "basis": "Standard finance texts (capital asset pricing model; e.g. J.C. Hull, Options, Futures and Other Derivatives; any standard investments text)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-074-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-074-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-075-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-075-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Entry numbers appear only in the explanation and are standard constitutional text (List I-28, List II-6, List III-20A and 29); the Constitution's Seventh Schedule could not be opened today (MEA and India Code PDFs refused), so the checker should confirm them. Pair 1 shares a subject with op-2025-gs-058-1-1 (item 3); one pair of four, kept."
+  },
+  {
+   "id": "op-2023-gs-088-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "Statement 2 ('rose from about 1 per cent to about 2 per cent') turned on the 1.8 vs 2 per cent rounding. Replaced with 'less than 3 per cent in 2024', true on either figure and still the corrected truth behind UPSC's 3.2 per cent. NITI figures re-confirmed today (PDF opened). Key (b) stands.",
+   "changes": {
+    "stem": "With reference to India's share in world trade, consider the following statements:\n\n1. In 2024, India's share in world exports of commercial services was lower than its share in world merchandise exports.\n\n2. In 2024, India accounted for less than 3 per cent of world merchandise exports.\n\nWhich of the statements given above is/are correct?",
+    "explanation": "India is a much bigger exporter of services than of goods, relative to the world.\n\n- **1 is not correct.** India's share in world exports of commercial services rose from 3.1 per cent in 2015 to 4.3 per cent in 2024, roughly double its share in goods. IT, telecom and other business services make up most of it.\n- **2 is correct.** NITI Aayog puts India's share in world merchandise exports at about 2 per cent in 2024, up from 1 per cent in 2005 (China's rose from 7 to 15 per cent).\n\nSo the 3.2 per cent share of world goods exports in UPSC's statement was too high. Hence (b).\n\n*Made from Statement I (India's share of world goods exports) of UPSC 2023 GS Q88.*",
+    "facts": [
+     {
+      "claim": "Between 2005 and 2024, India's share in world merchandise exports increased from 1% to 2%, China's from 7% to 15%; India's share in world commercial services exports rose from 3.1% (2015) to 4.3% (2024).",
+      "basis": "NITI Aayog, Trade Watch Quarterly, Q4 FY25 (published October 2025), https://niti.gov.in/sites/default/files/2025-10/Trade_Watch_Report_Q4_FY25_V4.pdf (opened 9 December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-088-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-089-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  }
+ ],
+ "summary": "Weakest: keys resting on memory or on contested lines (InvIT listing now muddied by SEBI's private unlisted InvITs; NCERT's Financial Markets chapter no longer in the book), two questions that restated their source's own fact (026-b-1, 072-2-1), one outright leak (073-d-1), and two near-repeats of accepted questions (024-d-1 of op-2026-gs-099-2-1; 024-b-1 statement 2 of op-2025-gs-068-1-1). Done: 1 dropped, 13 improved (re-angled 024-d-1 to RBI scale-based regulation, 073-d-1 to a neutral statements question; new false statements in 021-1-1, 024-b-1, 025-4-1; 088-1-1 no longer turns on 1.8 vs 2 per cent; WACR confirmed by RBI's 30 Sep 2025 framework; memory-based keys re-grounded on pages opened today), 24 kept. Pattern after changes (37 questions): letters a 8, b 10, c 11, d 8; code questions 16: all-correct 5 (31%), only-one 4 (25%), shapes (3,2) 5, (2,2) 3, (3,3) 2, (3,1) 2, (2,1) 2, (4,3) 2, max 31%; 2/3/4-statement 5/9/2; how-many 3-row None 1, One 1, Two 2, All 1; 4-row (incl. pairs) One 1, Two 2, Three 2, All 2; Statement I/II 2 (b, c), none on (a); formats direct 7, code 16, how-many 9, pairs 3, S-R 2."
+}

@@ -1,0 +1,18 @@
+# 2022 polity: writer's doubts
+
+- op-2022-gs-011-1-1: The Contempt of Courts Act text comes from the High Court of Punjab and Haryana copy, which is older than the 2006 amendment, because India Code timed out (504). I believe sections 12 and 20 were not touched by the 2006 amendment, which replaced section 13 only. Confirm on India Code.
+- op-2022-gs-011-3-1: The definitions in section 2(b) and 2(c) come from the same pre-2006 High Court copy. I believe they are unchanged.
+- op-2022-gs-011-2-1: Statement 3 follows the wording of Article 142(2) ("subject to ... any law made ... by Parliament"). The Supreme Court Bar Association case (1998) said a statute cannot take away the Article 129 power. The statement is tied to Article 142 on purpose; a critic may still find it close to the line.
+- op-2022-gs-012-1-1: The Advocates Act (sections 16, 24 and 29) was read from a Bar Council of Rajasthan copy with poor OCR, because the India Code PDF would not open. I believe these sections are current: designation of seniors by the Supreme Court or a High Court, minimum age 21, and section 29.
+- op-2022-gs-012-2-1: Section 4(1) and 4(2) come from the same Bar Council of Rajasthan copy (Attorney-General and Solicitor-General are ex officio members; the Chairman is elected by the Council). Confirm on India Code.
+- op-2022-gs-013-2-1: Statement 1 rests on the position of footnote 4 in Article 368(2) of the Legislative Department text ("Subs. by s. 3, ibid."). The footnote does not quote the original 1950 wording, so the explanation does not state it.
+- op-2022-gs-013-3-1: "Effective majority" in the explanation is a textbook label, not a constitutional term. The stem points to "the same majority as Article 368 requires" without stating it; a checker may judge this a partial leak on statement 3 of the source question.
+- op-2022-gs-014-1-1: "The word 'Cabinet' occurs only in Article 352(3)" comes from a full-text search of the English text extracted from the Legislative Department PDF (as on 1 May 2026).
+- op-2022-gs-016-2-1: I read the *Kihoto Hollohan* and *Keisham Meghachandra Singh* holdings as quoted in *Padi Kaushik Reddy* (Supreme Court, 31 July 2025), not in the original judgments. *Keisham* was decided in January 2020 and reported at (2021) 16 SCC 503. As far as I know, the Tenth Schedule still sets no time limit (text as on 1 May 2026).
+- op-2022-gs-017-2-1: Statement 4 (the Attorney-General is not a member of the Union Cabinet) is inferred from Articles 75, 76 and 352(3). No text says it in so many words.
+- op-2022-gs-018-1-1: Apart from Article 361(1), the scope of mandamus (it lies against officials, public corporations and tribunals) rests on a standard textbook (Laxmikanth), not on a page I opened.
+- op-2022-gs-018-2-1: I read Ajay Hasia (decided 13 November 1980, reported 1981) through a WebFetch summary of the Indian Kanoon text.
+- op-2022-gs-018-3-1: I read the Govinda Rao (1963) passages through a WebFetch summary of the Indian Kanoon text. "Not in respect of a private office" is the standard reading of "substantive public office".
+- op-2022-gs-020-3-1: Statement 2 rests on rule 5 of the Parliament (Joint Sittings and Communications) Rules, 1952, as printed in the appendix of the Lok Sabha Rules (17th edition, 2024).
+- op-2022-gs-073-b-1: The PESA section 4(g) text comes from the FAOLEX copy, because the India Code PDF did not load. It is the Act as enacted; I know of no amendment.
+- op-2022-gs-073-d-1: The question rests on a 2015 PIB written reply and a 2018 PIB release. It is worded in the past tense because the NDC is defunct, so asOf is left null.

@@ -1,0 +1,548 @@
+{
+ "year": 2023,
+ "group": "sci-tech",
+ "reviews": [
+  {
+   "id": "op-2023-gs-011-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "UCIL facts re-checked on uraniumcorp.in About UCIL (Hindi text read in full, December 2026): PSU under DAE, six underground mines and Banduhurang open-cast in Jharkhand, plants at Jaduguda and Turamdih, mine and plant at Tummalapalle (AP). Nothing to change."
+  },
+  {
+   "id": "op-2023-gs-011-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Statement 3 is false on the NPCIL plant list alone (Kudankulam units are PWRs, not PHWRs); the VVER and imported-fuel lines in the explanation rest on World Nuclear Association but are standard knowledge, and BWRs need enriched fuel by design. Kept."
+  },
+  {
+   "id": "op-2023-gs-018-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Thermus aquaticus is a thermophile, not a microbe growing above 100°C, but the stem frames it as heat-loving and the key is NCERT. Kept."
+  },
+  {
+   "id": "op-2023-gs-018-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "teaching: the explanation proved Statement I false only by pointing at UPSC's key and named sea-ice brine and permafrost without a source; rewrote it on a review opened today (Planococcus halocryophilus dividing at −15°C; sea-ice brine veins liquid to −35°C). Stem, options and key unchanged.",
+   "changes": {
+    "explanation": "Life needs liquid water, and water need not freeze at 0°C if it contains dissolved salts.\n\n- **Statement I is not correct.** Cold-loving microbes (psychrophiles) grow below 0°C. *Planococcus halocryophilus*, a bacterium from Arctic permafrost, has been seen dividing at −15°C, and microbes live in the liquid brine veins of sea ice.\n- **Statement II is correct.** Dissolved substances lower the freezing point of water (depression of freezing point, a colligative property). The concentrated sea salt in the brine veins of sea ice keeps them liquid down to about −35°C; salt is spread on icy roads for the same reason.\n\nStatement II in fact shows why Statement I fails. Hence (d).\n\n*Made from statement 2 of UPSC 2023 GS Q18.*",
+    "facts": [
+     {
+      "claim": "Some microorganisms can grow in environments with temperature below the freezing point of water.",
+      "basis": "UPSC CSE Prelims 2023 GS Paper 1, Q18, official answer key (all three statements correct)"
+     },
+     {
+      "claim": "The permafrost bacterium Planococcus halocryophilus 'was found to divide at −15 °C and to remain metabolically active at −25 °C'; in sea ice, 'the concentrated sea salts allows these brine veins to remain liquid to −35 °C', giving microbes a habitat.",
+      "basis": "Cryosphere and Psychrophiles: Insights into a Cold Origin of Life? (review, PMC, US National Library of Medicine), https://pmc.ncbi.nlm.nih.gov/articles/PMC5492147/ (opened December 2026)"
+     },
+     {
+      "claim": "The freezing point of a solvent is lowered when a non-volatile solute is dissolved in it (depression of freezing point).",
+      "basis": "NCERT Chemistry Class 12, chapter 'Solutions' (colligative properties: depression of freezing point)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-018-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "teaching: 'works best at about pH 2' came from search summaries of two papers; re-grounded on a review opened today (A. ferrooxidans thrives at pH 1-2; bioleaching especially important for low-grade copper ores) and reworded the line to match. Stem, options and key unchanged.",
+   "changes": {
+    "explanation": "Some microbes not only survive strong acid but use it, in the body and in industry.\n\n- **1 is correct.** HCl in gastric juice gives the stomach an acidic pH of about 1.8, the best pH for the enzyme pepsin.\n- **2 is correct.** Barry Marshall and Robin Warren (Nobel Prize, 2005) showed that gastritis and peptic ulcers are caused by infection with *Helicobacter pylori*; it causes more than 90 per cent of duodenal ulcers, and the ulcers can be cured with antibiotics.\n- **3 is correct.** *Acidithiobacillus ferrooxidans* thrives at extremely low pH (about 1 to 2). In bioleaching it helps dissolve copper from ores with too little copper to be worth extracting by ordinary means.\n\nHence (c).\n\n*Made from statement 3 of UPSC 2023 GS Q18.*",
+    "facts": [
+     {
+      "claim": "Hydrochloric acid in gastric juice provides an acidic pH (pH 1.8) optimal for pepsins.",
+      "basis": "NCERT Biology Class 11, chapter 'Digestion and Absorption' (digestion in the stomach)"
+     },
+     {
+      "claim": "Marshall and Warren (Nobel Prize 2005) discovered Helicobacter pylori and its role in gastritis and peptic ulcer disease; it causes more than 90% of duodenal ulcers and up to 80% of gastric ulcers; peptic ulcer can be cured with antibiotics and acid secretion inhibitors.",
+      "basis": "Nobel Prize in Physiology or Medicine 2005, press release, https://www.nobelprize.org/prizes/medicine/2005/press-release/"
+     },
+     {
+      "claim": "Acidithiobacillus ferrooxidans 'thrives at extremely low pH (pH 1–2)'; bioleaching is 'especially important as a technology for ores with a low percentage of copper' that are otherwise uneconomical to extract.",
+      "basis": "Valdés et al., 'Acidithiobacillus ferrooxidans metabolism: from genome sequence to industrial applications', BMC Genomics 2008, https://pmc.ncbi.nlm.nih.gov/articles/PMC2621215/ (opened December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-053-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "teaching: the 90 per cent figure came from papers seen only in a search summary, and 'most of the rest from pitch' is not what the opened source says (rayon or pitch); re-grounded on a US DOE assessment opened today. Stem, options and key unchanged.",
+   "changes": {
+    "explanation": "Carbon fibre is made from a 'precursor' fibre that is heated in stages until almost only carbon is left.\n\n- **(a) is right.** Polyacrylonitrile (PAN) is the most common precursor: roughly 90 per cent of precursors used are PAN, and the rest are rayon or petroleum pitch. The PAN fibre is stretched and oxidised at 200-300°C, then carbonised at higher temperatures.\n- **(b)** PET is the polyester of drink bottles and textile fibres.\n- **(c)** PVC is used for pipes, cables and flooring.\n- **(d)** Polystyrene is used for packaging and disposable cups (expanded as 'thermocol').\n\nNone of (b) to (d) is a commercial precursor of carbon fibre.\n\n*Made from statement 1 of UPSC 2023 GS Q53.*",
+    "facts": [
+     {
+      "claim": "PAN is 'the most common precursor used today'; 'Roughly 90% of precursors used today are derived from PAN. The remaining 10% are made from rayon or petroleum pitch'; the PAN precursor is stretched and oxidised at 200-300°C and then carbonised.",
+      "basis": "US Department of Energy, Quadrennial Technology Review 2015, Technology Assessment 6.E 'Composite Materials', https://www.energy.gov/sites/default/files/2015/12/f27/QTR2015-6E-Composite-Materials.pdf (opened December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-053-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "teaching: 'recovered fibres keep much of their strength' rested on a paper not opened, and the opened DOE source says the high temperatures degrade the fibres; rewrote the explanation on the DOE assessment (thermosets cross-link irreversibly and cannot be remelted; pyrolysis at 300-800°C without oxygen; first commercial continuous recycled-carbon-fibre plant, UK, 2009). Stem, options and key unchanged.",
+   "changes": {
+    "explanation": "Carbon fibres can be recycled, but the resin around them makes it harder than for metals.\n\n- **1 is correct.** CFRP is a composite: strong carbon fibres bound in a polymer matrix, most often a thermosetting epoxy.\n- **2 is not correct.** Thermoset resins set by irreversible cross-linking and cannot be remelted; it is thermoplastics that can be remelted and remoulded. That is why recovering the fibres needs special processes.\n- **3 is correct.** Pyrolysis heats the composite to 300-800°C without oxygen, breaking the resin down so the fibres can be recovered; the first commercial-scale continuous plant for recycled carbon fibre, opened in the UK in 2009, uses it. Solvents can also break the resin down chemically.\n\nHence (b).\n\n*Made from statement 2 of UPSC 2023 GS Q53.*",
+    "facts": [
+     {
+      "claim": "Thermosets polymerize via irreversible cross-linking; unlike thermosets, thermoplastic polymers can be re-melted; pyrolysis is thermal depolymerization at 300-800°C in the absence of oxygen; the world's first commercial-scale continuous recycled carbon fibre operation was developed by Recycled Carbon Fibre Ltd in 2009 in the UK using pyrolysis; chemical recycling uses solvents to depolymerise the resin.",
+      "basis": "US Department of Energy, Quadrennial Technology Review 2015, Technology Assessment 6.E 'Composite Materials', https://www.energy.gov/sites/default/files/2015/12/f27/QTR2015-6E-Composite-Materials.pdf (opened December 2026)"
+     },
+     {
+      "claim": "Carbon fibres can be recycled; the UPSC statement that they cannot was keyed false.",
+      "basis": "UPSC CSE Prelims 2023 GS Paper 1, Q53, official answer key (1 only)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-054-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Many current airbags use non-azide propellants, but the stem says 'if the chemical is sodium azide', so the key holds. Kept."
+  },
+  {
+   "id": "op-2023-gs-054-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-054-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-056-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Leavitt and Hubble lines re-checked on the NASA Cosmic Times page (opened December 2026): brighter Cepheids have longer periods; Hubble used Cepheids with Shapley's calibration to put Andromeda outside the Milky Way. Kept."
+  },
+  {
+   "id": "op-2023-gs-056-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-056-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "answerClean/teaching: statement 2 rested on arXiv papers seen in a summary, and the closing line about a 2023 InPTA result was not grounded; re-grounded statement 2 on the NCRA-TIFR InPTA page (opened today) and removed the 2023 line. Stem, options and key unchanged.",
+   "changes": {
+    "explanation": "Pulsars are rotating neutron stars whose beams sweep past the Earth like a lighthouse, so they are seen as extremely regular pulses.\n\n- **1 is correct.** Observations begun by Antony Hewish in the summer of 1967 found radio sources sending pulses repeated with great regularity; they were named pulsars and shown to be neutron stars. Hewish shared the 1974 Nobel Prize in Physics with Martin Ryle.\n- **2 is correct.** The Indian Pulsar Timing Array (InPTA) uses the uGMRT, run by NCRA-TIFR at Khodad, about 80 km north of Pune, to time a sample of nearby millisecond pulsars. Nanohertz gravitational waves passing between the Earth and the pulsars would slightly change when the pulses arrive.\n\nHence (c).\n\n*Made from pair 3 of UPSC 2023 GS Q56.*",
+    "facts": [
+     {
+      "claim": "In the summer of 1967 Antony Hewish started observations that led to the discovery of radio sources, later named pulsars, emitting pulses repeated extremely regularly; pulsars are neutron stars; Hewish shared the 1974 Nobel Prize in Physics with Ryle for his decisive role in the discovery of pulsars.",
+      "basis": "Nobel Prize in Physics 1974, press release, https://www.nobelprize.org/prizes/physics/1974/press-release/"
+     },
+     {
+      "claim": "InPTA is 'a pulsar timing experiment searching for low frequency nanoHz Gravitational Waves', using the 'upgraded Giant Meterwave Radio Telescope (uGMRT)' to monitor 'a sample of nearby millisecond pulsars'.",
+      "basis": "NCRA-TIFR, InPTA page, https://www.ncra.tifr.res.in/gmrt/gmrtusers/inpta (opened December 2026)"
+     },
+     {
+      "claim": "The GMRT is at Khodad, about 80 km north of Pune; it was built and is operated by NCRA-TIFR and has been upgraded (uGMRT).",
+      "basis": "GMRT official site, https://www.gmrt.ncra.tifr.res.in/ (opened December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-057-a-1",
+   "scores": {
+    "onItem": 3,
+    "upscLike": 2,
+    "distractors": 2,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "drop",
+   "problems": "near-trivia outside standard preparation (who runs SouthPAN), and guessable from the stem: 'Southern Hemisphere' rules out (a) and points to (b); the Australia item has no stable standard fact of its own to ask instead."
+  },
+  {
+   "id": "op-2023-gs-057-b-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 2,
+    "distractors": 3,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "drop",
+   "problems": "near-trivia: the launcher of Alouette 1 and Israel's Shavit rocket are not standard preparation, and the Shavit line rests only on Wikipedia; without them only Canadarm2 is left, too thin for a question."
+  },
+  {
+   "id": "op-2023-gs-057-d-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Re-checked on gps.gov (opened December 2026): BeiDou and Galileo are global, BDS formally commissioned in 2020, QZSS and NavIC regional. Kept."
+  },
+  {
+   "id": "op-2023-gs-058-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Not a duplicate of accepted op-2025-gs-046-c-1: that one tests BrahMos's stages and speed and that Nirbhay is subsonic; this one tests ballistic flight phases, rocket vs air-breathing propulsion and where cruise missiles fly. Nirbhay appears only in the explanation. Kept."
+  },
+  {
+   "id": "op-2023-gs-058-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "The key does not turn on IRBM vs ICBM: statement 2 is false because Agni-5 is ballistic, not a cruise missile, and the explanation quotes both PIB labels. Mission Divyastra and the Kalam Island launch re-checked on PIB PRID 2013549 (opened December 2026). Kept."
+  },
+  {
+   "id": "op-2023-gs-058-2-2",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Statement 4's 'only' is a mild tell, but UPSC uses the same device. Different facts from accepted op-2025-gs-046-c-1 (JV, 1998 agreement, export, platforms). Kept."
+  },
+  {
+   "id": "op-2023-gs-060-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-060-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 3,
+    "distractors": 2,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "distractors/upscLike: Statement II (NOx from burning hydrogen) had nothing to do with blending, so (b) was guessable without knowing either fact, and it repeated the NOx point of op-2023-gs-060-1-1. Replaced Statement II with a true statement about blending itself that does not explain Statement I (blend limits depend on pipeline materials, US DOE HyBlend, opened today). Key stays (b).",
+   "changes": {
+    "stem": "Consider the following statements:\n\n**Statement I:**  \nHydrogen can be injected into natural gas pipelines, and the blend can be burnt to generate heat and power.\n\n**Statement II:**  \nThe share of hydrogen that can be blended into an existing natural gas pipeline depends on the design and condition of the pipeline's materials.\n\nWhich one of the following is correct in respect of the above statements?",
+    "explanation": "Both statements are true, but the second is a limit on blending, not the reason a blend can be used as fuel.\n\n- **Statement I is correct.** Hydrogen can be injected into natural gas pipelines, and the blend can be used to generate heat and power, with a smaller environmental footprint than natural gas alone.\n- **Statement II is correct.** Hydrogen can promote fracture and fatigue in some pipeline steels, so how much can be blended depends on the design and condition of the pipeline materials, and also on the equipment and appliances that use the gas.\n\nStatement II says how much hydrogen can be blended, not why the blend can be burnt; that is simply because hydrogen, like methane, is a combustible gas. Hence (b).\n\n*Made from statement 2 of UPSC 2023 GS Q60.*",
+    "facts": [
+     {
+      "claim": "'Hydrogen produced through affordable pathways can be injected into natural gas pipelines, and the resulting blends can be used to generate heat and power' with a smaller environmental footprint; 'Blend limits depend on the design and condition of current pipeline materials', as well as pipeline equipment and end-use applications; HyBlend tests pipeline materials for 'susceptibility to hydrogen effects' (hydrogen-assisted fracture, fatigue of pipeline steels).",
+      "basis": "US Department of Energy, HyBlend: Opportunities for Hydrogen Blending in Natural Gas Pipelines, https://www.energy.gov/eere/fuelcells/hyblend-opportunities-hydrogen-blending-natural-gas-pipelines (opened December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-060-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Statement 3 (water, not CO2) touches the fact of UPSC 2024 Q37 but the question tests the anode/electrolyte/external-circuit path; different from accepted 2024 and 2025 fuel-cell questions. Kept."
+  },
+  {
+   "id": "op-2023-gs-067-a-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-067-c-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-067-d-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-069-a-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Statement 3 is close to the source's keyed option (DNA from air), but it is a judged statement, so no leak, and it adds a concrete study. Kept."
+  },
+  {
+   "id": "op-2023-gs-070-a-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-070-b-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-070-c-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2023-gs-070-d-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "improve",
+   "problems": "pattern: all-correct was 5 of 14 code questions; made statement 1 false for a checkable reason (wrong Act: the Rules were made under the Drugs and Cosmetics Act, 1940, re-checked today in the CDSCO text) so the key changes from (d) to (c), and changed option (b) so that knowing statement 1 alone does not settle it. All-correct is now 4 of 13.",
+   "changes": {
+    "stem": "With reference to clinical trials of new drugs in India, consider the following statements:\n\n1. The New Drugs and Clinical Trials Rules, 2019 were made under the Clinical Establishments (Registration and Regulation) Act, 2010.\n\n2. Under these Rules, the Central Licencing Authority, whose permission is needed for a clinical trial of a new drug, is the Drugs Controller, India.\n\n3. Phase I studies mainly estimate safety and tolerability when a new drug is first given to humans.\n\n4. Phase III studies are designed to confirm the therapeutic benefit of a drug and to provide a basis for marketing approval.\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 and 2 only",
+     "b": "2 and 3 only",
+     "c": "2, 3 and 4 only",
+     "d": "1, 2, 3 and 4"
+    },
+    "answer": "c",
+    "explanation": "A new drug is tested in humans in phases, and in India the process is governed by rules under the Drugs and Cosmetics Act.\n\n- **1 is not correct.** The New Drugs and Clinical Trials Rules, 2019 (GSR 227(E), 19 March 2019) were made under sections 12 and 33 of the Drugs and Cosmetics Act, 1940, not under the Clinical Establishments Act, 2010.\n- **2 is correct.** The Rules define the Central Licencing Authority as the Drugs Controller, India (commonly called the DCGI), and no clinical trial of a new drug may be held without its permission.\n- **3 is correct.** Phase I estimates safety and tolerability on the drug's first use in humans, often in healthy subjects (toxic drugs such as cancer drugs are tried in patients).\n- **4 is correct.** Phase III confirms the therapeutic benefit and provides a basis for marketing approval.\n\nHence (c).\n\n*Made from option (d) of UPSC 2023 GS Q70.*",
+    "facts": [
+     {
+      "claim": "The New Drugs and Clinical Trials Rules, 2019 [GSR 227(E), dt. 19-3-2019] were made 'in exercise of the powers conferred by section 12 and section 33 of the Drugs and Cosmetics Act, 1940' (so not under the Clinical Establishments (Registration and Regulation) Act, 2010).",
+      "basis": "CDSCO, New Drugs and Clinical Trials Rules, 2019 (as amended), https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/new_DC_rules/New%20Drugs%20and%20Clinical%20Trials%20Rules%2C%202019.pdf (opened December 2026), preamble"
+     },
+     {
+      "claim": "Rule 2(i): 'Central Licencing Authority' means the Drugs Controller, India as referred to in rule 3; no person shall conduct a clinical trial of a new drug or investigational new drug except with permission granted by the Central Licencing Authority.",
+      "basis": "CDSCO, New Drugs and Clinical Trials Rules, 2019 (as amended), https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/new_DC_rules/New%20Drugs%20and%20Clinical%20Trials%20Rules%2C%202019.pdf (opened December 2026), rule 2(i) and Chapter V"
+     },
+     {
+      "claim": "Phase I: 'estimation of safety and tolerability with the initial administration of an investigational new drug into humans'; drugs with significant toxicity usually tried in patients; Phase III: demonstration or confirmation of therapeutic benefits, intended to provide an adequate basis for marketing approval.",
+      "basis": "CDSCO, New Drugs and Clinical Trials Rules, 2019 (as amended), https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/new_DC_rules/New%20Drugs%20and%20Clinical%20Trials%20Rules%2C%202019.pdf (opened December 2026), Second Schedule (phases of clinical trial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2023-gs-099-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Haber-process chemistry is standard NCERT (Class 11 Equilibrium); the link to its item (hydrogen as the feedstock of fertiliser plants) is in statement 1 and the explanation. Kept."
+  },
+  {
+   "id": "op-2023-gs-099-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "answerClean: Statement II's 'most hydrogen in Indian refineries is made from natural gas' and the 9-12 t CO2 figure rested on Oil & Gas Journal (non-official); re-grounded on NITI Aayog's 'Harnessing Green Hydrogen' (opened today: refinery hydrogen is primarily for desulphurisation and mostly comes from on-site SMR plants) and the DOE SMR reactions, dropped the figure and hydrocracking. Key stays (a).",
+   "changes": {
+    "stem": "Consider the following statements:\n\n**Statement I:**  \nReplacing grey hydrogen with green hydrogen can reduce the carbon dioxide emissions of Indian oil refineries.\n\n**Statement II:**  \nRefineries use hydrogen mainly to remove sulphur from fuels such as diesel and petrol, and most of the hydrogen used in Indian refineries is made on site by steam methane reforming, which releases carbon dioxide.\n\nWhich one of the following is correct in respect of the above statements?",
+    "explanation": "Refineries are already big users of hydrogen; the question is how that hydrogen is made.\n\n- **Statement I is correct.** Green hydrogen is made by electrolysis of water using electricity from renewable sources, so using it in place of grey hydrogen removes the emissions of making the hydrogen. NITI Aayog counts refining and ammonia as the sectors ripe for early use of green hydrogen.\n- **Statement II is correct.** Hydrogen is essential to refining, chiefly for desulphurisation of products such as diesel and petrol; the stricter the sulphur limits, the more hydrogen is needed. Most of it comes from on-site steam methane reforming (grey hydrogen), whose reactions (CH₄ + H₂O → CO + 3H₂, then CO + H₂O → CO₂ + H₂) give off carbon dioxide.\n\nStatement II explains why the switch in Statement I cuts emissions. Hence (a).\n\n*Made from item 2 of UPSC 2023 GS Q99.*",
+    "facts": [
+     {
+      "claim": "Hydrogen 'is essential to the petroleum refining industry and is primarily used for desulphurisation of products such as diesel and petrol'; the more stringent the sulphur standards, the higher the hydrogen requirement; the refinery sector's hydrogen demand: 'The majority of this hydrogen is generated from on-site SMR plants'; grey hydrogen is produced by steam methane reformation of natural gas or methane; green hydrogen is produced using electrolysis of water with electricity generated by renewable energy; refining and ammonia are the two sectors ripe for near-term use of green hydrogen.",
+      "basis": "NITI Aayog and RMI, 'Harnessing Green Hydrogen' (June 2022), https://www.niti.gov.in/sites/default/files/2022-06/Harnessing-Green-Hydrogen_V21_DIGITAL_29_06.pdf (opened December 2026)"
+     },
+     {
+      "claim": "Steam-methane reforming: CH4 + H2O (+ heat) → CO + 3H2; water-gas shift: CO + H2O → CO2 + H2.",
+      "basis": "US Department of Energy, Hydrogen Production: Natural Gas Reforming, https://www.energy.gov/eere/fuelcells/hydrogen-production-natural-gas-reforming (opened December 2026)"
+     },
+     {
+      "claim": "Refinery hydrogen in India is still largely grey: in 2024 BPCL was 'exploring alternatives to replace the use of grey hydrogen in refineries with Green Hydrogen'; NITI Aayog's 2022 scenario had green hydrogen at about 1% of refinery hydrogen from 2024, rising to 24% by 2030.",
+      "basis": "PIB, 'India's Green Hydrogen Revolution: An Ambitious Approach' (May 2024), https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/may/doc2024510336301.pdf (opened December 2026); NITI Aayog 2022, Appendix B, same report as above"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2023-gs-099-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "teaching/answerClean: 'India is a leading producer of sponge iron' rested on the 2019-20 Annual Report and is removed; the DRI definition and the hydrogen pilot projects were not opened by the writer and are now grounded on the Ministry of Steel guidelines and PIB PRID 2088827 (both opened today). Stem, options and key unchanged.",
+   "changes": {
+    "explanation": "Steelmaking emits so much CO₂ because carbon is used to remove oxygen from iron ore; hydrogen can do the same job.\n\n- **1 is correct.** In the blast furnace, coke burns to carbon monoxide, which reduces the oxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂.\n- **2 is not correct.** Direct reduced iron is made by reducing iron ore in the solid state, below the melting point of iron, using non-coking coal or natural gas; the reducing agents are carbon monoxide and hydrogen. Its porous, sponge-like structure gives it the name sponge iron.\n- **3 is correct.** With hydrogen as the reducing agent, Fe₂O₃ + 3H₂ → 2Fe + 3H₂O, so the by-product is water.\n\nOnly two, hence (b). Under the National Green Hydrogen Mission, the Ministry of Steel awarded pilot projects in October 2024, two of them to make DRI with 100 per cent hydrogen in a vertical shaft.\n\n*Made from item 3 of UPSC 2023 GS Q99.*",
+    "facts": [
+     {
+      "claim": "In the blast furnace, iron oxide is reduced by carbon monoxide produced from coke (Fe2O3 + 3CO → 2Fe + 3CO2).",
+      "basis": "NCERT Chemistry Class 12 (pre-2023 edition), chapter 'General Principles and Processes of Isolation of Elements', extraction of iron"
+     },
+     {
+      "claim": "DRI 'is produced by the direct reduction of iron ore or other iron bearing materials in the solid state by using non-coking coal or natural gas'; processes 'which produce DRI by reduction of iron ore below the melting point of the iron' are direct reduction processes; 'The reducing agents are carbon monoxide (CO) and hydrogen (H2)'; DRI 'is also known as sponge iron since its structure is just like sponge'.",
+      "basis": "Ministry of Steel, Process Based Safety Guidelines for Iron & Steel Sector (2024), chapter on Direct Reduced Iron, https://steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf (opened December 2026)"
+     },
+     {
+      "claim": "Under the National Green Hydrogen Mission, the Ministry of Steel awarded two pilot projects to produce DRI using 100% hydrogen in vertical shaft and one to use hydrogen in an existing blast furnace, on 19.10.2024.",
+      "basis": "PIB (Ministry of Steel), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088827 (opened December 2026)"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  }
+ ],
+ "summary": "Weakest: two near-trivia questions on the wrong options of Q57 (SouthPAN; Alouette 1 and Shavit), dropped; a Statement I/II pair (060-2) whose Statement II had no bearing on Statement I, re-paired; and several explanations resting on search summaries, Wikipedia or a 2019-20 rank, re-grounded on pages opened today (DOE, NITI Aayog, Ministry of Steel, PIB, NCRA, CDSCO, PMC reviews) or cut. After changes (31 questions): letters a 8, b 7, c 8, d 8; formats direct 6, statements-code 13, how-many 8 (incl. 2 pairs), statement-reason 4 (a, b, c, d once each). Code: 2-statement 3, 3-statement 8, 4-statement 2; all correct 4 of 13 (31%), one correct 3 of 13 (23%), largest shape 3 of 13 (23%). How-many with 3 rows: All three 2, Only two 2, Only one 1, None 1; with 4 rows: Only three 1, Only two 1."
+}

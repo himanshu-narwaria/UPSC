@@ -4,7 +4,7 @@ New practice questions made from the **options UPSC printed** in GS Paper 1, 201
 They live in a separate section of the app, labelled "AI-written, not a UPSC question". A student will
 revise from them with no answer key behind them, so **a wrong fact here does real harm**. When unsure, leave it out.
 
-All paths are relative to `c:\Users\ROG\Himanshu Design\websites\Shreshtha\UPSC\pyq-app\`.
+All paths are relative to `pyq-app/`.
 
 ## Why
 
@@ -160,6 +160,31 @@ and why tempting wrong ones are wrong. End with one line naming the UPSC source,
 Id: `op-<source qid>-<item label>-<n>`, e.g. `op-2026-gs-014-2-1` for statement 2.
 Valid JSON, UTF-8. Final reply: counts (items, questions, skipped), format mix, answer-letter counts, and any
 doubts, one line each. Do not paste the questions back.
+
+## Critic (a second agent, before the checker)
+
+From 2023 on, a critic reviews each writer's draft before the checker sees it. Its job is quality, not a second
+fact check (the checker does that, for the critic's lines too).
+
+- **Scores.** Each question is scored 1 to 5 on `onItem` (about its item), `upscLike` (UPSC's wording and level,
+  answerable from standard preparation), `distractors` (plausible, same kind, false for a checkable reason, the key
+  not the longest), `answerClean` (one defensible answer, nothing overtaken since the source year) and `teaching`
+  (the explanation teaches the corrected fact).
+- **Verdict.** `keep` (all 4 or 5; nothing changed, no rewriting for taste); `improve` (only the fields replaced, in
+  full, each new claim with a basis, web-checked and dated if time-sensitive; the id stays); `drop` (cannot be made
+  good honestly). The critic also looks across the file for duplicates (inside it, in accepted years, in the
+  bank), the answer pattern after its changes, and outright leaks with an honest other angle.
+- **Files.** The critic writes `critic/<year>/<group>.json` (`{"reviews": [{"id", "scores", "verdict", "problems",
+  "changes"}], "summary"}`). `python option_critic.py <year> [<group>]` keeps the writer's draft as
+  `critic/<year>/<group>-writer.json`, writes the improved draft to `drafts/<year>/<group>.json` (a dropped question
+  goes to `skipped`), writes `check/<year>/<group>-critic-changes.md` for the checker's pass 2, and prints the
+  verdicts, the draft's average scores and the year's answer pattern. Rerunning starts again from the writer's
+  draft. Then `option_blind.py` and the checker, as below.
+- **After the checker (learnt in 2022).** A checker's fix may correct a word, a figure, a date, the explanation,
+  sources or `asOf`, but not write a whole new statement or option: nobody else would check it. If a statement
+  must be replaced, the checker rejects, or a second checker answers the fixed version blind before it goes in.
+  A blind miss the checker then resolves in favour of the key goes to a second blind checker too: if that one also
+  misses, the question misleads and stays rejected; if it agrees, record it in `check/<year>/overrides.json`.
 
 ## Revising an accepted year (a reviser agent)
 
@@ -322,4 +347,6 @@ the item exists.
 
 The December 2026 audit of all 570 questions: 102 flagged (14 outright, 88 partial); list in
 `work/option-questions/leak-report.json`. The 2024 questions (added 6 December 2026) were judged by their checkers
-instead: of the 274 accepted, 3 outright and 28 partial leaks were recorded (`leak` in each verdict).
+instead: of the 274 accepted, 3 outright and 28 partial leaks were recorded (`leak` in each verdict). The 2023 questions
+(added 9 December 2026, the first year through the critic): of the 260 accepted, 0 outright and 20 partial. The 2022 questions (added 9 December 2026): of the 253 accepted,
+0 outright and 14 partial (the checkers removed 3 outright leaks by trimming stems).

@@ -196,8 +196,8 @@ For whoever maintains it:
   again"), on its own page (Trends → All repeated concepts), and under any answered question that
   belongs to one. Papers kept back for mocks stay out of concept practice.
 - **From the options** (Today → From the options): new practice questions made from the options, statements and
-  pairs UPSC printed in GS Paper 1: 844 questions so far, from the 2024 (274), 2025 (304) and 2026 (266)
-  papers. Each is AI-written, answered blind and fact-checked by a second AI
+  pairs UPSC printed in GS Paper 1: 1,357 questions so far, from the 2022 (253), 2023 (260), 2024 (274), 2025 (304) and 2026 (266)
+  papers. Each is AI-written, answered blind and fact-checked by a second AI (from 2022 and 2023, a critic AI also reviews each draft first)
   (web-checked for anything time-sensitive), and labelled "not a UPSC question", with its sources and the UPSC
   question it came from. **Every year can be practised.** From 5 to 6 December 2026 a year was locked until
   its GS paper had been sat as a mock; the owner asked for them all to be open. A year whose GS paper is still

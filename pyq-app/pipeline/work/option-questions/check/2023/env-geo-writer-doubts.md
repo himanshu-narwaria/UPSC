@@ -1,0 +1,49 @@
+# Writer doubts: 2023 env-geo
+
+One line per claim I am less than sure of, or that rests on a non-official source.
+
+- op-2023-gs-001-2-1: Kolleru fed by Budameru/Tammileru and draining via the Upputeru (explanation only) is from the source note and memory, not a page I opened; the keyed statements (between the deltas, natural lake, Ramsar 2002) are checked.
+- op-2023-gs-001-3-1: Kabartal's Ramsar sheet places it in a depression between the Burhi Gandak and a Bagmati palaeochannel, fed by Burhi Gandak floods; it does not itself say "oxbow of the Burhi Gandak". I keyed "floodplain of the Burhi Gandak" for that reason. Partial leak: the stem names the river, which a student could use against source statement 3.
+- op-2023-gs-003-1-1: Jackfruit's native range (Western Ghats) and family (Moraceae) are from standard botany, not an official page. The Kerala State fruit date (21 March 2018) comes from news reports (Onmanorama), not a government page.
+- op-2023-gs-003-2-1: Mahua oil being used for cooking and soap is standard economic botany; no official page opened.
+- op-2023-gs-003-3-1: Nilambur/Conolly's Plot (explanation only) is from memory (Kerala Forest Department page not opened).
+- op-2023-gs-005-a-1: "India's largest population of saltwater crocodiles" (explanation) and the Brahmani-Baitarani delta location are standard but not from a page I opened (the Odisha Forest page did not load usefully). The Ramsar date is checked.
+- op-2023-gs-005-c-1: The locations of Naupada (Srikakulam, AP) and Marakkanam (Villupuram, TN) were confirmed only on Wikipedia; "Naupada swamp" as a named wetland is not described there (it calls Naupada the salt bowl of AP).
+- op-2023-gs-005-d-1: The UNESCO Dholavira page refused the fetch; "Khadir Bet" and the 2021 inscription are from memory. The wild-ass statement is standard (Gujarat Forest Department page not opened).
+- op-2023-gs-006-d-1: The titanium uses and density figures are standard (USGS summary not opened).
+- op-2023-gs-007-c-1: The Copperbelt spanning Katanga (DRC) and Zambia is standard. Britannica's Zambia page mentions the Copperbelt but I saw no explicit "shared with DRC" sentence.
+- op-2023-gs-008-c-1: Britannica's Nile page confirms Al-Sudd on the Al-Jabal (White Nile) but I did not see the word "South Sudan" in the extract; location is standard.
+- op-2023-gs-009-1-1: Sihawa is now in Dhamtari district (NCERT says Raipur district); the explanation says "Dhamtari (formerly Raipur)". This is from memory.
+- op-2023-gs-009-2-1: The Soligas' 2011 forest-rights recognition comes from news sources (Down To Earth etc.), not an official page; the BR Hills as a Western-Eastern Ghats link is standard (the source note says the same).
+- op-2023-gs-009-3-1: Seshachalam BR (2010) and red sanders' endemism were not checked on an official page (MoEFCC BR list not opened).
+- op-2023-gs-012-1-1 / op-2023-gs-012-2-1: Marsupial facts are standard zoology; no page opened.
+- op-2023-gs-013-b-1: UNEP's 1972 founding and Nairobi headquarters are from memory (UNEP page not opened); stable facts.
+- op-2023-gs-013-c-1, op-2023-gs-013-d-1: The Brundtland Report and the WWF/ZSL Living Planet Report are from memory; stable facts.
+- op-2023-gs-014-1-1: Silent Valley and the lion-tailed macaque campaign were checked on Wikipedia only (the Kerala Forest site refused the connection).
+- op-2023-gs-014-2-1: The Malabar civet's taxonomic status is debated in the literature (some treat it as a form of the large-spotted civet); it is still treated as a Western Ghats endemic by IUCN.
+- op-2023-gs-014-3-1: "Sambar is the largest Indian deer" is a standard-text claim (Prater/WII); no page opened. The barasingha is the closest rival.
+- op-2023-gs-015-a-1, op-2023-gs-015-b-1: Insect metamorphosis and dragonfly facts are standard entomology; no page opened.
+- op-2023-gs-016-1-1: The identity of keeda jadi (Ophiocordyceps sinensis on ghost moth larvae) is standard mycology; no page opened. Partial leak: the stem says it is used in traditional medicine, which hints at source statement 1.
+- op-2023-gs-016-3-1: Beauveria bassiana as a registered biopesticide is from memory (CIB&RC list not opened).
+- op-2023-gs-016-4-1: Bioluminescence and Noctiluca facts are standard (NOAA page not opened).
+- op-2023-gs-017-1-1: "State animal of Maharashtra" and Bhimashankar's link to the shekru come from BirdLife/KBA factsheets and news, not a Maharashtra government page.
+- op-2023-gs-019-b-1: The orangutans' Critically Endangered status (explanation, asOf December 2026) was not checked on the IUCN site; the WWF species page was not opened either.
+- op-2023-gs-019-a-1: The fishing cat as West Bengal's State animal is from memory (WB Forest site refused the connection).
+- op-2023-gs-019-c-1, op-2023-gs-019-d-1: The three Indian otter species and the sloth bear facts are standard; no page opened.
+- op-2023-gs-020-3-1: Halons in Annex A Group II and HFC-227ea as a fire suppressant are standard; the Ozone Secretariat page was not opened.
+- op-2023-gs-023-1-1: The 28 June 2023 notification date and "Energy Conservation Act, section 14(w)" come from search summaries (UNEP LEAP/PwC); the institutional roles are from the PIB release of 5 Feb 2026, which I opened.
+- op-2023-gs-055-1-1: The RAS water and land advantages are standard aquaculture (FAO guide not opened).
+- op-2023-gs-055-2-1: NCERT's nitrogen-cycle section was in Class XI Ch. 12 'Mineral Nutrition', which the 2023 rationalised edition dropped; cited as the 2006 edition.
+- op-2023-gs-055-3-1: Phosphorus as the limiting nutrient in fresh water (explanation) is standard limnology, not NCERT.
+- op-2023-gs-059-1-1: The Article 7 wording ("reduce and, where feasible, eliminate"; national action plan) is from memory of the Convention text; the treaty dates were checked on UN Treaty Collection.
+- op-2023-gs-059-3-1: Partial leak: the key (lead) tells a student that the "no safe level" line is not WHO's line for mercury, which settles source statement 3. The WHO fluoride and nitrate guideline values are from memory.
+- op-2023-gs-061-6-1: "Most of the Danube delta lies in Romania" and "Bucharest on the Dâmbovița, about 60 km from the Danube" are standard, but the Britannica extracts I saw did not state them explicitly.
+- op-2023-gs-062-a-1: The NCERT figures of about 320 W/m² (tropics) and 70 W/m² (poles) are from memory of NCERT Ch. 8; the angle-of-rays reasoning is certain.
+- op-2023-gs-064-1-1: The Mumbai vs Delhi annual-range contrast is standard; NCERT may not name these two cities.
+- op-2023-gs-068-1-1, op-2023-gs-068-2-1: The ERW and OAE mechanisms are cited to IPCC AR6 WGIII Ch. 12 from memory; the report was not opened.
+- op-2023-gs-068-3-1: The Carbfix figures come from Southampton and Eos pages via search; carbfix.com did not resolve. Partial leak: the stem describes CO2 dissolved in water being injected underground, close to source statement 3.
+- op-2023-gs-076-1-1: The UNESCO page did not give a launch day; the statement says only that the theme is "aligned with" World Water Day, which the page supports.
+- op-2023-gs-079-2-1: The 2023 amendment text comes from indiankanoon.org (Act 10 of 2023), not India Code, which refused the fetch. Section 41(3) on collection fees was not shown as amended, so I assumed it is unchanged.
+- op-2023-gs-086-2-1: I could not open the World Gold Council country table (it is in a spreadsheet the site would not serve). The US-first, Germany-second ranking and the tonnages rest on consistent secondary reports (2026) and long-standing fact.
+- op-2023-gs-097-2-1: Kachin State bordering Arunachal Pradesh (not Mizoram) and China is standard; Britannica's Kachin people page and the Myitkyina page support it only indirectly.
+- op-2023-gs-097-3-1: Tigray bordering Eritrea (explanation) is standard; the Pretoria signing is from the South African government statement, and the 2 November 2022 date is inferred from its "first anniversary" statement dated 2 November 2023.

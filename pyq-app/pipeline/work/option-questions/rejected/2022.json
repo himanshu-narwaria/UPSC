@@ -1,0 +1,71 @@
+[
+ {
+  "id": "op-2022-gs-010-2-1",
+  "reason": "checker answered b, key is c: Blind answer disagreed (b): I took statement 1 to be false. Pass 2 shows the key (c) is right and my blind answer was wrong: RBI press release of 26 Mar 1997 (opened 9 Dec 2026) says 'Thirdly, WMA will be charged at market related interest rate' (the rate was set from the implicit yield of 91-day Treasury Bill auctions, overdraft 2 percentage points more). Nothing in the question needs changing; it fails only the blind-agreement rule.",
+  "question": {
+   "id": "op-2022-gs-010-2-1",
+   "primary": "2022-gs-010:2",
+   "role": "true-statement",
+   "itemText": "Dated securities issued at market-related rates in auctions form a large component of internal debt.",
+   "alsoUses": [],
+   "subject": "economy",
+   "topic": "public-finance",
+   "format": "statements-code",
+   "stem": "With reference to the borrowing of the Central Government from the market and from the Reserve Bank of India, consider the following statements:\n\n1. Under the 1997 agreement between the Government and the Reserve Bank of India, Ways and Means Advances were to be charged at a market-related rate of interest.\n\n2. The system of ad hoc Treasury Bills, through which the Government's deficit was automatically monetised, was replaced by Ways and Means Advances from 1 April 1997.\n\n3. Ways and Means Advances are meant to cover temporary mismatches between the Government's receipts and payments.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 3",
+    "d": "1 and 3 only"
+   },
+   "answer": "c",
+   "explanation": "Until 1997 the Government could cover its deficit by issuing **ad hoc Treasury Bills** to RBI, which amounted to automatic creation of money.\n\n- **1 is correct.** The agreement of 26 March 1997 provided that WMA would be charged at a market-related rate of interest, with a higher rate on any overdraft beyond the agreed limit.\n- **2 is correct.** Under that agreement ad hoc bills gave way to WMA from 1 April 1997, ending automatic monetisation of fiscal deficits.\n- **3 is correct.** WMA only bridge temporary mismatches in receipts and payments; RBI said they would not be a permanent source of financing the deficit.\n\nWith that channel closed, the deficit is financed by borrowing from the market at market-related rates, mainly through dated securities auctioned by RBI.\n\nHence 1, 2 and 3.\n\n*Made from statement 2 of UPSC 2022 GS Q10.*",
+   "facts": [
+    {
+     "claim": "From 1 April 1997 a scheme of WMA by RBI replaced ad hoc Treasury Bills; WMA are to accommodate temporary mismatches in Government receipts and payments and will not be a permanent source of financing the deficit; WMA will be charged at market related interest rate; overdraft beyond the limit at a higher rate.",
+     "basis": "RBI press release, 'System of Ways and Means Advances: Agreement signed between the Government of India and the Reserve Bank of India', 26 Mar 1997, https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=18542 (opened 9 Dec 2026)"
+    },
+    {
+     "claim": "1 April 1997: RBI and Government agree to replace ad hoc Treasury Bills with WMA, ending automatic monetisation of fiscal deficits.",
+     "basis": "RBI History, Chronology 1991-2000, https://rbi.org.in/history/Brief_Chro1991to2000.html (opened 9 Dec 2026)"
+    },
+    {
+     "claim": "Dated securities issued at market-related rates in auctions form a large component of the Centre's internal debt.",
+     "basis": "Statement 2 of UPSC 2022 GS Q10, true in UPSC's key (answer c)"
+    }
+   ],
+   "asOf": null
+  }
+ },
+ {
+  "id": "op-2022-gs-026-d-1",
+  "reason": "too close to op-2022-gs-026-c-1",
+  "question": {
+   "id": "op-2022-gs-026-d-1",
+   "primary": "2022-gs-026:d",
+   "role": "wrong-option",
+   "itemText": "The entire coastal areas of Mediterranean Sea",
+   "alsoUses": [],
+   "subject": "geography",
+   "topic": "world-places",
+   "format": "statements-how-many",
+   "stem": "Consider the following countries:\n\n1. Portugal\n\n2. Bulgaria\n\n3. Serbia\n\n4. Montenegro\n\nHow many of the above countries have a coastline on the Mediterranean Sea?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "Twenty-one sovereign countries have a Mediterranean coast; the Adriatic and the Aegean are arms of the Mediterranean.\n\n- **Portugal: no.** Its coast is entirely on the Atlantic Ocean.\n- **Bulgaria: no.** Its coast is on the Black Sea, which joins the Mediterranean only through the Bosporus, the Sea of Marmara and the Dardanelles.\n- **Serbia: no.** It is landlocked.\n- **Montenegro: yes.** It lies on the Adriatic Sea.\n\nHence only one. The Levant is just the eastern shore of this sea (Syria, Lebanon, Israel, Palestine), not the whole coastline.\n\n*Made from option (d) of UPSC 2022 GS Q26.*",
+   "facts": [
+    {
+     "claim": "The 21 sovereign countries with Mediterranean coastlines include Montenegro; Bulgaria and Serbia lie in the drainage basin without a Mediterranean coastline; Portugal is not a Mediterranean coastal country.",
+     "basis": "Wikipedia, 'Mediterranean Sea', https://en.wikipedia.org/wiki/Mediterranean_Sea (opened 9 December 2026)"
+    }
+   ],
+   "asOf": null,
+   "_web": false
+  }
+ }
+]

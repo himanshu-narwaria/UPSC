@@ -4,7 +4,7 @@ You are adding the correct answer to every question of one UPSC Civil Services P
 study app. A wrong answer in a study app teaches the student a wrong fact and costs them marks, so
 being honest about how sure each answer is matters as much as finding it.
 
-All paths are relative to `c:\Users\ROG\Himanshu Design\websites\Shreshtha\UPSC\pyq-app\`.
+All paths are relative to `pyq-app/`.
 
 ## Input
 

@@ -1,0 +1,520 @@
+{
+ "year": 2022,
+ "group": "sci-tech",
+ "reviews": [
+  {
+   "id": "op-2022-gs-031-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-031-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Time-bound key re-checked 9 December 2026: NeGD's DigiLocker article (negd.gov.in) still calls DigiLocker 'a flagship initiative of MeitY', written by the National e-Governance Division, so statement 3 stays false; the at-par rule for DL/RC (MoRTH SOP, PIB 1585679) and the NAD route are unchanged. Kept as written."
+  },
+  {
+   "id": "op-2022-gs-031-4-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 2,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "distractors: every wrong option contained statement 4 ('only in English and Hindi'), an easy absolute, so knowing 4 was false gave the key without judging 1-3; options reset so the student must still judge statement 3 (QR codes). Explanation no longer rests on the changeable '135 languages' count. QR mechanism now grounded in words on DIKSHA's own help page (opened 9 December 2026). Key unchanged (d), same shape (4 statements, 3 correct).",
+   "changes": {
+    "options": {
+     "a": "1 and 2 only",
+     "b": "2, 3 and 4 only",
+     "c": "1, 2, 3 and 4",
+     "d": "1, 2 and 3 only"
+    },
+    "explanation": "DIKSHA, launched in 2017, is the national digital platform for school education, described as 'One Nation, One Digital Platform'.\n\n- **1 is correct.** DIKSHA is short for Digital Infrastructure for Knowledge Sharing.\n- **2 is correct.** It is an initiative of NCERT, which works under the Ministry of Education.\n- **3 is correct.** QR codes are printed in 'energised' textbooks; scanning one with the DIKSHA app opens the lessons, videos and practice linked to that page, and works offline once the content is downloaded.\n- **4 is not correct.** Its content is offered in a large number of Indian languages, and some foreign ones, not just English and Hindi.\n\n*Made from item 4 of UPSC 2022 GS Q31.*",
+    "facts": [
+     {
+      "claim": "DIKSHA (Digital Infrastructure for Knowledge Sharing) is an initiative of NCERT, which works under the Ministry of Education; launched in 2017; 'One Nation, One Digital Platform'; features include Energized Textbook; content in 128 Indian and 7 foreign languages (135 in all) when checked.",
+      "basis": "DIKSHA official site, About, https://diksha.gov.in/about/ (opened 9 December 2026)"
+     },
+     {
+      "claim": "QR codes are attached to (printed on) physical textbooks; scanning one with the DIKSHA app opens the linked content (a content details page or a list of courses, textbooks and resources), and downloaded content opens whether online or offline.",
+      "basis": "DIKSHA help, 'Understanding the QR Code', https://diksha.gov.in/help/getting-started/explore-diksha/understanding-qr-code.html (opened 9 December 2026)"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2022-gs-032-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-032-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "On the item through 'blockchain-based applications' (the item is blockchain social networks); a lead-in naming social networks would have settled the source's statement 2, so left as is. Statement 2 stays clearly false: ethereum.org says contract code cannot be changed once created; upgrade patterns deploy new code rather than editing it 'as with ordinary software'."
+  },
+  {
+   "id": "op-2022-gs-032-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-033-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Shares the IaaS-runs-its-own-OS fact with 033-3-1, but each is on a different item (SaaS customisation limits vs. web mail as SaaS); both kept."
+  },
+  {
+   "id": "op-2022-gs-033-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "answerClean: statement 3 ('customers pay a fixed fee, whatever the amount ... they use') is not clearly false: many SaaS products are sold on fixed monthly subscriptions (033-3-1 itself describes one), and NIST says only 'typically' pay-per-use. Replaced with a clean false statement on resource pooling (NIST: multi-tenant model). Answer unchanged (Only one, four rows).",
+   "changes": {
+    "stem": "With reference to the essential characteristics of cloud computing, consider the following statements:\n\n1. Its services can be reached over the network from many kinds of devices, such as mobile phones, tablets and laptops.\n\n2. Each time a customer needs more storage or server time, a member of the provider's staff has to approve the request.\n\n3. A cloud provider must run each customer's applications on physical servers that no other customer uses.\n\n4. The capacity a customer gets is fixed for the term of the contract and cannot be scaled up or down with demand.\n\nHow many of the above statements are correct?",
+    "explanation": "The standard (NIST) definition of cloud computing lists five essential characteristics.\n\n- **1 is correct.** 'Broad network access': services are used over the network from many kinds of devices, including phones, tablets and laptops.\n- **2 is not correct.** 'On-demand self-service': the customer can obtain server time or storage automatically, without human interaction with the provider.\n- **3 is not correct.** 'Resource pooling': the provider serves many customers from a shared pool of physical and virtual resources (a multi-tenant model), assigning them as demand changes.\n- **4 is not correct.** 'Rapid elasticity': capacity can be scaled out and in quickly as demand changes.\n\nThe fifth is measured service: use of storage, processing and bandwidth is metered and reported, typically on a pay-per-use basis.\n\n*Made from statement 2 of UPSC 2022 GS Q33.*",
+    "facts": [
+     {
+      "claim": "Essential characteristics: on-demand self-service (provision computing capabilities automatically without requiring human interaction with each service provider); broad network access (through standard mechanisms used by thin or thick clients, e.g. mobile phones, tablets, laptops, workstations); resource pooling (the provider's computing resources are pooled to serve multiple consumers using a multi-tenant model, with physical and virtual resources dynamically assigned and reassigned according to consumer demand); rapid elasticity (capabilities elastically provisioned and released to scale outward and inward with demand); measured service (metering, typically pay-per-use; usage monitored, controlled and reported).",
+      "basis": "NIST Special Publication 800-145, The NIST Definition of Cloud Computing (2011), https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2022-gs-033-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-034-a-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 3,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "improve",
+   "problems": "upscLike: the stem said DART 'struck' Dimorphos, which gives away the key ('crashing a spacecraft into it'); now 'reached'. Nothing else changed.",
+   "changes": {
+    "stem": "NASA's DART mission, which reached the asteroid moonlet Dimorphos in September 2022, was designed to test which method of protecting the Earth from an asteroid?"
+   }
+  },
+  {
+   "id": "op-2022-gs-034-c-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "FOBS facts rest on FAS, not a government page, but the statements are coarse (any direction; Soviet deployment 'in the 1960s'; OST Article IV from UNOOSA) and widely reported around the 2021 Chinese test. Lead-in does not state FOBS's meaning: no leak of the source key."
+  },
+  {
+   "id": "op-2022-gs-034-d-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-035-b-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-035-c-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "distractors: (c) infrared from mobile towers and (d) tilting mirrors were not plausible; (c) now the Wi-Fi radio mechanism Li-Fi is set against, (d) sound from the fittings, each false for a checkable reason. Basis is still Wikipedia (no official page could be opened; physicsworld and IEEE Spectrum refused or did not cover it), but intensity modulation of LEDs is textbook-level VLC; the checker should confirm. Key unchanged (a).",
+   "changes": {
+    "options": {
+     "a": "varying the brightness of LED lights faster than the eye can notice",
+     "b": "sending radio waves along the electric wiring that powers the lights",
+     "c": "emitting radio waves from a chip in the light fitting, as Wi-Fi does",
+     "d": "giving out sound too high-pitched for the ear from the light fittings"
+    },
+    "explanation": "Li-Fi (light fidelity) uses ordinary LED lighting as a data transmitter, where Wi-Fi uses radio waves.\n\n- **(a) is right.** The current to the LEDs is switched, varying their intensity, very fast to encode the ones and zeros; the changes are too quick for the eye, so the light does not seem to flicker.\n- **(b)** Sending data over the electric wiring is power-line communication, not Li-Fi.\n- **(c)** Radio waves are what Wi-Fi uses; Li-Fi carries the data in the light itself.\n- **(d)** No sound is involved; the light source itself is modulated.\n\nBecause light does not pass through walls, a Li-Fi signal stays inside the room: good for security, but each room needs its own transmitter.\n\n*Made from option (c) of UPSC 2022 GS Q35.*",
+    "facts": [
+     {
+      "claim": "Li-Fi uses the modulation of light intensity to transmit data, whereas Wi-Fi uses radio frequency; VLC works by switching the current to the LEDs off and on at a very high speed, beyond the human eye's ability to notice; Li-Fi is a form of optical wireless / visible light communication; light waves cannot penetrate walls, giving lower potential of interception than Wi-Fi but needing transmitters in each room.",
+      "basis": "Wikipedia, Li-Fi, https://en.wikipedia.org/wiki/Li-Fi (opened by the writer, December 2026); intensity modulation of LEDs is the standard VLC mechanism (see also UPSC 2020 GS Q39 on VLC)"
+     },
+     {
+      "claim": "Sending data over electric power wiring is power-line communication, a different technology from Li-Fi.",
+      "basis": "Standard definition of power-line communication; Wikipedia, Li-Fi (Li-Fi carries data in the light, not the wiring)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2022-gs-036-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "FASTag statement re-checked 9 December 2026 on IHMCL's FASTag user page: RFID, toll paid 'while the vehicle is in motion', 'detected by the RFID readers installed at the toll lanes', EPC Gen-2 / ISO 18000-6C. Still holds."
+  },
+  {
+   "id": "op-2022-gs-037-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Single PMC review as basis, but dental plaque as a biofilm and quorum sensing are standard biology. Kept."
+  },
+  {
+   "id": "op-2022-gs-037-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 3,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "upscLike: Statement I was the source's tested fact (biofilms resist antibiotics) merely reversed; the spec asks for a different fact for a true-statement item. Re-angled onto two different facts from the same review: who makes the matrix (false) and why antibiotics fail inside a biofilm (dormant/slow-growing cells, true). Answer stays (d), so the Statement-I/II pattern is unchanged.",
+   "changes": {
+    "stem": "Consider the following statements:\n\n**Statement I:**  \nThe slimy matrix around the microbes of a biofilm is not made by the microbes; it comes from the surface on which they grow.\n\n**Statement II:**  \nAntibiotics that act on actively growing cells work poorly against the slow-growing or dormant cells found deep inside a biofilm.\n\nWhich one of the following is correct in respect of the above statements?",
+    "explanation": "A biofilm is a community of microbes stuck to a surface and wrapped in a slimy matrix; it is a major reason why infections on implants and catheters keep coming back despite treatment.\n\n- **Statement I is not correct.** The matrix is the microbes' own product: extracellular polymeric substances (EPS) made of polysaccharides, proteins, nucleic acids and cell debris. It shields the cells and slows the diffusion of drugs into the deeper layers.\n- **Statement II is correct.** Many cells deep in a biofilm grow slowly or lie dormant, and some become tolerant 'persisters'; drugs that act on growing cells therefore work poorly. This is one reason biofilms are far harder to clear with antibiotics than free-floating bacteria.\n\nHence (d).\n\n*Made from statement 3 of UPSC 2022 GS Q37.*",
+    "facts": [
+     {
+      "claim": "The self-produced covering of biofilm cells consists of extracellular polysaccharides, structural proteins, cell debris and nucleic acids and shields bacteria from mechanical stress and antimicrobials; diffusion of drugs into the deeper layer of biofilm is prohibited; dormant bacteria are less vulnerable to antimicrobial drugs; tolerant 'persister' cells cause severe chronic infections.",
+      "basis": "Review 'Oral Biofilm: Development Mechanism, Multidrug Resistance, and Their Effective Management with Novel Techniques' (NIH PubMed Central), https://pmc.ncbi.nlm.nih.gov/articles/PMC7835112/ (opened by the writer, December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2022-gs-038-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-038-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Probiotics are not named in the stem, but 'digestion of milk sugar' is the item's subject and the explanation ties lactase back to probiotics; asking directly whether live cultures help lactose digestion would restate the tested fact. Kept."
+  },
+  {
+   "id": "op-2022-gs-039-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "The 'world's first' claims are the Ministry's (PIB) and are not tested; pairs test only each vaccine's platform."
+  },
+  {
+   "id": "op-2022-gs-039-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Both Sputnik statements are to be judged, so they assert nothing for the leak check: at most partial (a student who answers learns Sputnik is a vector vaccine). Ad26/Ad5 was widely reported. Kept."
+  },
+  {
+   "id": "op-2022-gs-039-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-040-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "teaching: the line rejecting (a) ('GPS satellites fly far higher') had no basis; now grounded on NASA's Catalog of Earth Satellite Orbits (GPS in semi-synchronous orbit, about 20,200 km, opened 9 December 2026) with the figure in the explanation. Lead-in asserts that storms degrade GPS: partial leak of source statement 1 (rules out only option b), not outright. Stem, options and key unchanged.",
+   "changes": {
+    "explanation": "GPS signals pass through the ionosphere, the layer of charged particles in the upper atmosphere, on their way to the receiver.\n\n- **(b) is right.** The ionosphere bends the signal's path, rather as a lens bends light. Receivers correct for this with models, but a storm adds energy and electrons that the models do not capture, so errors grow from about a metre to tens of metres. Dual-frequency receivers measure the ionosphere directly and do better, but can still lose lock.\n- **(a)** Storm-driven drag matters for satellites in low Earth orbit, below about 2,000 km; GPS satellites orbit far higher, at about 20,200 km.\n- **(c)** and **(d)** are not how storms degrade GPS; the error arises in the signal's path through the ionosphere.\n\n*Made from statement 1 of UPSC 2022 GS Q40.*",
+    "facts": [
+     {
+      "claim": "The charged plasma of the ionosphere bends the path of the GPS signal; when it is disturbed by a space weather event, the models used by receivers are no longer accurate; single-frequency errors can increase to tens of meters or more during a severe storm (about a metre or less in calm conditions); dual-frequency systems can be accurate to a few centimetres but can lose lock when the ionosphere is highly disturbed.",
+      "basis": "NOAA Space Weather Prediction Center, Space Weather and GPS Systems, https://www.spaceweather.gov/impacts/space-weather-and-gps-systems (opened by the writer, December 2026)"
+     },
+     {
+      "claim": "Increased drag during solar activity affects satellites in low Earth orbit (below about 2,000 km).",
+      "basis": "NOAA Space Weather Prediction Center, Satellite Drag, https://www.spaceweather.gov/impacts/satellite-drag (opened by the writer, December 2026)"
+     },
+     {
+      "claim": "GPS satellites use the semi-synchronous (medium Earth) orbit, about 20,200 kilometres above the surface.",
+      "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits, https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits (opened 9 December 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2022-gs-040-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "INCOIS line re-checked 9 December 2026: the ITEWS About page says 'Tsunami Early Warning Centre is a part of ... INCOIS' under a 'Ministry of Earth Sciences - Government of India' header. Not part of the key. Kept."
+  },
+  {
+   "id": "op-2022-gs-040-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "Lead-in asserts storms cause grid blackouts: partial leak of source statement 3 (rules out only option a), not outright."
+  },
+  {
+   "id": "op-2022-gs-040-4-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-040-6-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-040-7-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "'Polar flight routes are affected' follows from the cited NOAA HF page (HF blocked at high latitudes in radiation storms; airlines are HF users); NOAA's radiation-storm page (opened 9 December 2026) adds that the particles enter near the poles. Statement 2 is answerable from NCERT-level reasoning (X-rays ionise, so the D layer strengthens). Kept."
+  },
+  {
+   "id": "op-2022-gs-069-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "answerClean: bitcoin's fungibility is contested (each coin carries a traceable history) and had no source; replaced with ether (ETH), which ethereum.org itself names as a fungible token. Answer unchanged (Only one, three rows).",
+   "changes": {
+    "stem": "Consider the following:\n\n1. A ₹500 currency note\n\n2. One ether (ETH), the cryptocurrency of the Ethereum network\n\n3. A particular plot of land\n\nHow many of the above are non-fungible?",
+    "explanation": "An asset is **fungible** when any one unit can be swapped for another of the same kind at equal value; **non-fungible** when each item is unique.\n\n- **1 is fungible.** Any ₹500 note settles a ₹500 debt as well as any other, which is what makes money usable as a medium of exchange.\n- **2 is fungible.** Any one ether is interchangeable with any other; ethereum.org itself gives ETH as its example of a fungible token, in contrast to NFTs.\n- **3 is non-fungible.** Each plot has its own location, size and title; one cannot be swapped for another as equal.\n\nNon-Fungible Tokens (NFTs) are digital tokens built to be unique in this way, so you care which specific one you own. Hence only one.\n\n*Made from statement 3 of UPSC 2022 GS Q69.*",
+    "facts": [
+     {
+      "claim": "NFTs are individually unique tokens; unlike fungible tokens such as ETH, where any unit is interchangeable with another, you care which specific NFT you own.",
+      "basis": "ethereum.org, Non-fungible tokens (NFT), https://ethereum.org/en/nft/ (opened by the writer, December 2026)"
+     },
+     {
+      "claim": "Units of a currency are interchangeable (fungible); a specific plot of land is unique (non-fungible).",
+      "basis": "Standard economic definition of fungibility; UPSC 2022 GS Q69 note (rupees are interchangeable unit for unit)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2022-gs-097-d-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-097-a-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-097-c-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-098-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2022-gs-098-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "Statement II is false on the face of Statement I and standard physics (a cream that strongly absorbed visible light would not look invisible; the oxides are UV filters). Kept."
+  },
+  {
+   "id": "op-2022-gs-099-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "COI for animals and rbcL+matK for plants is the standard barcoding fact in current-affairs notes; at the upper edge of UPSC level but fair."
+  }
+ ],
+ "summary": "A clean draft on the whole: on its items, mostly NCERT/official-site level, no trivia worth dropping. Weakest points: a DIKSHA code question where every wrong option held the give-away 'English and Hindi only' statement; a cloud statement (fixed fee) and a crypto example (bitcoin) not clearly true/false; a DART stem that said 'struck'; a biofilm S-R that only reversed the source's tested fact; weak Li-Fi distractors; one unsourced GPS line. 28 keep, 7 improve, 0 drop; time-bound keys (DigiLocker, DIKSHA, FASTag, INCOIS) re-checked on official pages 9 Dec 2026. Pattern unchanged by the fixes: letters a9 b9 c9 d8; code 13 (3-stmt 7, 2-stmt 4, 4-stmt 2; all correct 4, one correct 3; top shape 3-stmt/2-correct 4 of 13); how-many 3-row None 1 / One 2 / Two 1 / All 1, 4-row One 1 / Two 2 / Three 1 / All 1; Statement I/II b1 c2 d2, none on (a)."
+}

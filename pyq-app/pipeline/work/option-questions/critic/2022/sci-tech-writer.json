@@ -1,0 +1,1051 @@
+{
+ "year": 2022,
+ "group": "sci-tech",
+ "questions": [
+  {
+   "id": "op-2022-gs-031-1-1",
+   "primary": "2022-gs-031:1",
+   "role": "true-statement",
+   "itemText": "Aarogya Setu",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "direct",
+   "stem": "The Aarogya Setu app, used in India for COVID-19 contact tracing, found out whether two of its users had been near each other mainly by",
+   "options": {
+    "a": "reading the Aadhaar-linked biometric data of each user",
+    "b": "letting nearby phones detect each other over Bluetooth",
+    "c": "tracking every phone through records of mobile towers",
+    "d": "making users scan QR codes displayed at shops and offices"
+   },
+   "answer": "b",
+   "explanation": "Contact tracing needs to know who was close to whom, which a phone can sense directly from other phones nearby.\n\n- **(b) is right.** The app's published code lists a Bluetooth LE scanner that detects nearby Aarogya Setu users and a Bluetooth LE server that advertises the phone to them. Location services were used only to update the user about activity nearby.\n- **(a)** Biometric data identify a person; they say nothing about who stood next to whom.\n- **(c)** Tower records place a phone only within a large cell area and were not how the app detected contacts.\n- **(d)** The app did not ask users to scan codes at places; detection happened in the background, phone to phone.\n\n*Made from item 1 of UPSC 2022 GS Q31.*",
+   "facts": [
+    {
+     "claim": "Aarogya Setu scans for nearby Aarogya Setu users with a Bluetooth LE scanner, advertises itself to them with a Bluetooth LE GATT server, and uses location service to update the user about nearby activity.",
+     "basis": "Aarogya Setu Android source code README (Government of India), https://github.com/nic-delhi/AarogyaSetu_Android (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-031-3-1",
+   "primary": "2022-gs-031:3",
+   "role": "true-statement",
+   "itemText": "DigiLocker",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to DigiLocker, consider the following statements:\n\n1. A driving licence or vehicle registration certificate available on DigiLocker is treated as legally recognised at par with the original document.\n\n2. Academic records that universities and boards lodge with the National Academic Depository can be accessed by students through DigiLocker.\n\n3. DigiLocker is run by the Unique Identification Authority of India (UIDAI).\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "DigiLocker, launched on 1 July 2015 under Digital India, holds documents that issuing agencies push into it from their own records.\n\n- **1 is correct.** The Road Transport Ministry told enforcement agencies that a driving licence or registration certificate available on DigiLocker or mParivahan is legally recognised at par with the original under the Information Technology Act, 2000; a photo or scan on a phone is not.\n- **2 is correct.** Mark sheets and degrees appear once the board or university has uploaded them to the National Academic Depository (NAD); only the authorised issuer can upload them.\n- **3 is not correct.** DigiLocker is an initiative of the Ministry of Electronics and IT, run by its National e-Governance Division (NeGD). UIDAI issues Aadhaar, which DigiLocker uses to sign users in.\n\n*Made from item 3 of UPSC 2022 GS Q31.*",
+   "facts": [
+    {
+     "claim": "For electronic documents (DL, RC) to be treated as legally recognised at par with the original documents under the IT Act, 2000, they must be available on DigiLocker or mParivahan; DigiLocker is a platform of MeitY that pulls the DL/RC from VAHAN.",
+     "basis": "PIB, Ministry of Road Transport and Highways, Standard Operating Procedure for Acceptance of Transport Related Information in Electronic Form, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1585679 (opened December 2026)"
+    },
+    {
+     "claim": "Only the authorised board or university can upload data on DigiLocker; academic records are available on DigiLocker only if the institution has uploaded them to the National Academic Depository (NAD).",
+     "basis": "NeGD, DigiLocker 'Ask our Experts' answers, https://negd.gov.in/wp-content/uploads/2024/12/DIGILOCKER-ASK-EXPERT-.pdf (opened December 2026)"
+    },
+    {
+     "claim": "DigiLocker is a flagship initiative of MeitY (article by National e-Governance Division, MeitY); launched on 1 July 2015 under the Digital India programme.",
+     "basis": "NeGD blog, 'DigiLocker: The Digital Briefcase for India's Authentic E-Documents', https://negd.gov.in/blog/digilocker-the-digital-briefcase-for-indias-authentic-e-documents/ (opened December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2022-gs-031-4-1",
+   "primary": "2022-gs-031:4",
+   "role": "true-statement",
+   "itemText": "DIKSHA",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to DIKSHA, consider the following statements:\n\n1. Its name stands for Digital Infrastructure for Knowledge Sharing.\n\n2. It is an initiative of the National Council of Educational Research and Training (NCERT) under the Ministry of Education.\n\n3. QR codes printed in 'energised textbooks' link the printed pages to learning material on the platform.\n\n4. Its content is available only in English and Hindi.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 4 only",
+    "b": "2, 3 and 4 only",
+    "c": "1, 2 and 4 only",
+    "d": "1, 2 and 3 only"
+   },
+   "answer": "d",
+   "explanation": "DIKSHA, launched in 2017, is the national digital platform for school education, described as 'One Nation, One Digital Platform'.\n\n- **1 is correct.** DIKSHA is short for Digital Infrastructure for Knowledge Sharing.\n- **2 is correct.** It is an initiative of NCERT, under the aegis of the Ministry of Education.\n- **3 is correct.** 'Energised textbooks' carry printed QR codes; scanning one opens the matching lessons, videos and practice on DIKSHA.\n- **4 is not correct.** The platform supports well over a hundred languages: 135 when checked (128 Indian and 7 foreign), not just English and Hindi.\n\n*Made from item 4 of UPSC 2022 GS Q31.*",
+   "facts": [
+    {
+     "claim": "DIKSHA (Digital Infrastructure for Knowledge Sharing) is an initiative of NCERT under the aegis of the Ministry of Education; launched in 2017; 'One Nation, One Digital Platform'; features include Energized Textbook (QR code); supports 135 languages (128 Indian, 7 foreign).",
+     "basis": "DIKSHA official site, About, https://diksha.gov.in/about/ (opened December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2022-gs-032-1-1",
+   "primary": "2022-gs-032:1",
+   "role": "true-statement",
+   "itemText": "Web 3.0 technology enables people to control their own data.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "direct",
+   "stem": "In Web 3.0 applications built on blockchains, a user normally shows that they control an account and the digital assets in it by",
+   "options": {
+    "a": "logging in with a password that the platform keeps on its central server",
+    "b": "entering a one-time password sent by the mobile network operator",
+    "c": "signing transactions with a private key kept in the user's own wallet",
+    "d": "registering the device's IP address with the blockchain network"
+   },
+   "answer": "c",
+   "explanation": "Web 3.0 is described as 'read-write-own': users control their own accounts with cryptographic keys instead of a company holding the account for them.\n\n- **(c) is right.** A wallet holds a pair of keys: one gives the public address that can be shared, the other is kept secret and used to sign. Wallet providers do not hold custody of the funds, and losing the key or its recovery phrase can mean losing the account, since there is no customer support to restore it.\n- **(a)** A password checked against a company's server is the Web 2.0 model, where the platform controls the account.\n- **(b)** An OTP from a telecom operator is a way to verify a phone number, not proof of ownership on a blockchain.\n- **(d)** An IP address identifies a network connection and changes often; it proves nothing about ownership.\n\n*Made from statement 1 of UPSC 2022 GS Q32.*",
+   "facts": [
+    {
+     "claim": "Web1 was read-only, web2 is read-write, web3 is read-write-own; in web3 people control their own accounts with keys.",
+     "basis": "ethereum.org, 'What is Web3 and why is it important?', https://ethereum.org/en/web3/ (opened December 2026)"
+    },
+    {
+     "claim": "A wallet gives control over the account; one key creates a shareable address, the other must be kept secret because it is used to sign; wallet providers don't have custody of funds; the seed phrase is the only way to recover the wallet; there is no customer support in crypto.",
+     "basis": "ethereum.org, Ethereum wallets, https://ethereum.org/en/wallets/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-032-2-1",
+   "primary": "2022-gs-032:2",
+   "role": "true-statement",
+   "itemText": "In Web 3.0 world, there can be blockchain based social networks.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to smart contracts, on which blockchain-based applications run, consider the following statements:\n\n1. A smart contract is a program stored on a blockchain that runs automatically when the conditions written into it are met.\n\n2. After a smart contract has been deployed, its developer can edit its code at any time, as with ordinary software.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "Decentralised applications, such as blockchain-based social networks, keep their rules in smart contracts on the blockchain instead of on one company's servers.\n\n- **1 is correct.** Smart contracts are programs stored on the blockchain that follow 'if this, then that' logic and execute automatically when the set conditions are met.\n- **2 is not correct.** Once created, a smart contract's code cannot be changed; it is guaranteed to run according to the rules written into it. This is why users need not trust a company to keep its word, and also why bugs in a contract are hard to fix.\n\nThe term 'smart contract' was coined by Nick Szabo in the 1990s; Ethereum made them its basic building block.\n\n*Made from statement 2 of UPSC 2022 GS Q32.*",
+   "facts": [
+    {
+     "claim": "Smart contracts are the fundamental building blocks of Ethereum's application layer: computer programs stored on the blockchain that follow 'if this then that' logic and are guaranteed to execute according to rules defined by their code, which cannot be changed once created; the term was coined by Nick Szabo (concept introduced in 1994).",
+     "basis": "ethereum.org, Introduction to smart contracts, https://ethereum.org/en/smart-contracts/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-032-3-1",
+   "primary": "2022-gs-032:3",
+   "role": "true-statement",
+   "itemText": "Web 3.0 is operated by users collectively rather than a corporation.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "stem": "With reference to a Decentralised Autonomous Organisation (DAO), consider the following statements:\n\n1. It is a member-owned community without a central leadership.\n\n2. The rules on how it works and how its funds are spent are written in code on a blockchain.\n\n3. In a token-based DAO, holding its token gives a member the right to vote on proposals.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "c",
+   "explanation": "A DAO is the Web 3.0 way of running an organisation collectively, without a company at the top.\n\n- **1 is correct.** DAOs are member-owned communities without centralised leadership.\n- **2 is correct.** Blockchain-based rules written into code (smart contracts) define how the organisation works and how its money is spent; its treasury cannot be used without the group's approval.\n- **3 is correct.** Decisions are made through proposals and voting; in token-based DAOs, simply holding the token gives voting rights.\n\n*Made from statement 3 of UPSC 2022 GS Q32.*",
+   "facts": [
+    {
+     "claim": "DAOs are member-owned communities without centralized leadership; blockchain-based rules baked into code define how the organization works and how funds are spent; decisions through proposals and voting; in token-based DAOs holding the token grants voting access; built-in treasuries no one can access without group approval.",
+     "basis": "ethereum.org, Decentralized autonomous organizations (DAOs), https://ethereum.org/en/dao/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-033-1-1",
+   "primary": "2022-gs-033:1",
+   "role": "true-statement",
+   "itemText": "SaaS buyers can customise the user interface and can change data fields.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder Software as a Service (SaaS), the customer manages the operating system and the servers on which the application runs.\n\n**Statement II:**  \nUnder Infrastructure as a Service (IaaS), the customer can deploy and run its own software, including operating systems.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "Cloud service models differ in how much the customer controls.\n\n- **Statement I is not correct.** In SaaS the customer simply uses the provider's application. It does not manage the network, servers, operating systems or storage, nor even the application's capabilities, except for limited user-specific settings. That is why SaaS customisation stays within options the provider offers.\n- **Statement II is correct.** In IaaS the customer rents processing, storage and networks and can run any software on them, including operating systems, which it then controls.\n\nBetween the two lies PaaS: the customer deploys its own applications using the provider's tools, but does not manage servers or operating systems.\n\n*Made from statement 1 of UPSC 2022 GS Q33.*",
+   "facts": [
+    {
+     "claim": "SaaS: the consumer uses the provider's applications; does not manage or control the underlying cloud infrastructure including network, servers, operating systems, storage, or even individual application capabilities, with the possible exception of limited user-specific application configuration settings. PaaS: consumer deploys its own applications using the provider's languages and tools; does not manage servers, OS or storage. IaaS: consumer can deploy and run arbitrary software, including operating systems and applications, and controls operating systems, storage and deployed applications.",
+     "basis": "NIST Special Publication 800-145, The NIST Definition of Cloud Computing (2011), https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-033-2-1",
+   "primary": "2022-gs-033:2",
+   "role": "true-statement",
+   "itemText": "SaaS users can access their data through their mobile devices.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "stem": "With reference to the essential characteristics of cloud computing, consider the following statements:\n\n1. Its services can be reached over the network from many kinds of devices, such as mobile phones, tablets and laptops.\n\n2. Each time a customer needs more storage or server time, a member of the provider's staff has to approve the request.\n\n3. Customers pay a fixed fee, whatever the amount of storage, processing or bandwidth they actually use.\n\n4. The capacity a customer gets is fixed for the term of the contract and cannot be scaled up or down with demand.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "The standard (NIST) definition of cloud computing lists five essential characteristics.\n\n- **1 is correct.** 'Broad network access': services are used over the network from many kinds of devices, including phones, tablets and laptops.\n- **2 is not correct.** 'On-demand self-service': the customer can obtain server time or storage automatically, without human interaction with the provider.\n- **3 is not correct.** 'Measured service': use of storage, processing and bandwidth is metered, monitored and reported, typically on a pay-per-use basis.\n- **4 is not correct.** 'Rapid elasticity': capacity can be scaled out and in quickly as demand changes.\n\nThe fifth is resource pooling: one provider serves many customers from shared resources (multi-tenancy).\n\n*Made from statement 2 of UPSC 2022 GS Q33.*",
+   "facts": [
+    {
+     "claim": "Essential characteristics: on-demand self-service (provision computing capabilities automatically without requiring human interaction with each service provider); broad network access (through standard mechanisms used by thin or thick clients, e.g. mobile phones, tablets, laptops, workstations); resource pooling (multi-tenant model); rapid elasticity (capabilities elastically provisioned and released to scale outward and inward with demand); measured service (metering, typically pay-per-use; usage monitored, controlled and reported).",
+     "basis": "NIST Special Publication 800-145, The NIST Definition of Cloud Computing (2011), https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-033-3-1",
+   "primary": "2022-gs-033:3",
+   "role": "true-statement",
+   "itemText": "Outlook, Hotmail and Yahoo! Mail are forms of SaaS.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Cloud service | Service model |\n|---|---|---|\n| 1. | Renting virtual servers and storage on which the customer installs its own operating system | Platform as a Service (PaaS) |\n| 2. | A platform on which developers deploy their own applications with the provider's programming tools, without managing servers | Platform as a Service (PaaS) |\n| 3. | An office suite used through a web browser on a monthly subscription | Infrastructure as a Service (IaaS) |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "The three cloud service models differ in what the provider hands over.\n\n- **1 is not correctly matched.** Renting raw computing, storage and networks and running one's own operating system on them is **Infrastructure as a Service (IaaS)**.\n- **2 is correctly matched.** In **PaaS** the customer deploys its own applications using the provider's languages and tools; the provider manages servers, operating systems and storage.\n- **3 is not correctly matched.** Using the provider's finished application through a browser, as with web-based e-mail or an online office suite, is **Software as a Service (SaaS)**.\n\n*Made from statement 3 of UPSC 2022 GS Q33.*",
+   "facts": [
+    {
+     "claim": "SaaS: use of the provider's applications, accessible from client devices through a thin client interface such as a web browser (e.g., web-based email). PaaS: deploy consumer-created applications using the provider's programming languages, libraries, services and tools, without managing servers/OS/storage. IaaS: provision processing, storage, networks; deploy and run arbitrary software including operating systems.",
+     "basis": "NIST Special Publication 800-145, The NIST Definition of Cloud Computing (2011), https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-034-a-1",
+   "primary": "2022-gs-034:a",
+   "role": "wrong-option",
+   "itemText": "A hypersonic missile is launched into space to counter the asteroid approaching the Earth and explode it in space.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "NASA's DART mission, which struck the asteroid moonlet Dimorphos in September 2022, was designed to test which method of protecting the Earth from an asteroid?",
+   "options": {
+    "a": "Blowing the asteroid apart with a nuclear explosive",
+    "b": "Pulling the asteroid aside with the gravity of a spacecraft flying alongside",
+    "c": "Burning off the asteroid's surface with a laser to push it",
+    "d": "Changing the asteroid's path by crashing a spacecraft into it"
+   },
+   "answer": "d",
+   "explanation": "DART (Double Asteroid Redirection Test) was the first mission built to test a way of deflecting an asteroid.\n\n- **(d) is right.** DART was a **kinetic impactor**: on 26 September 2022 the spacecraft deliberately crashed into Dimorphos, a moonlet about 160 m across that orbits the larger asteroid Didymos, to see how much the impact would change its motion.\n- **(a)** DART carried no explosive; the idea was to nudge an asteroid's path, not to shatter it.\n- **(b)** and **(c)** describe other ideas for moving an asteroid; DART tested only the impact method.\n\nDeflection needs years of warning, which is why surveys that find near-Earth objects early matter.\n\n*Made from option (a) of UPSC 2022 GS Q34.*",
+   "facts": [
+    {
+     "claim": "DART was the first-ever mission dedicated to investigating and demonstrating one method of asteroid deflection; goal: demonstrate asteroid deflection with a kinetic impactor; on 26 September 2022 DART impacted the asteroid moonlet Dimorphos (about 160 m), which orbits Didymos.",
+     "basis": "NASA Science, DART mission page, https://science.nasa.gov/mission/dart/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-034-c-1",
+   "primary": "2022-gs-034:c",
+   "role": "correct-option",
+   "itemText": "A missile is put into a stable orbit around the Earth and deorbits over a target on the Earth.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-code",
+   "stem": "With reference to the Fractional Orbital Bombardment System (FOBS), consider the following statements:\n\n1. It can approach its target from unexpected directions, avoiding early-warning radars that watch the usual missile routes.\n\n2. The Soviet Union developed such a system and deployed it in the 1960s.\n\n3. The Outer Space Treaty of 1967 forbids placing in orbit around the Earth any object carrying nuclear weapons.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1 and 3 only"
+   },
+   "answer": "a",
+   "explanation": "FOBS was a Cold War idea revived in the news in 2021 after reports of a Chinese test.\n\n- **1 is correct.** Because the warhead travels part of an orbit, it has no fixed range limit and can come at a target from any direction, for example from the south, away from radars facing the expected northern routes.\n- **2 is correct.** The Soviet R-36 orbital missile was tested in 1967, first deployed in November 1968 and put on alert in 1969; it was phased out in 1983 under the SALT II arrangements.\n- **3 is correct.** Article IV of the Outer Space Treaty bars placing nuclear weapons in orbit around the Earth. The Soviet argument was that a warhead coming down before completing one orbit was not 'in orbit'.\n\n*Made from option (c) of UPSC 2022 GS Q34.*",
+   "facts": [
+    {
+     "claim": "The R-36 orbital (FOBS) reentry vehicle came down in less than one revolution; low-Earth orbit gave unlimited range and allowed it to approach the US from any direction, avoiding US northern-looking detection radars; tested in 1967 (nine launches), initially deployed 19 November 1968, first regiment on alert 25 August 1969; phased out January 1983 in compliance with SALT-2; under the 1967 Outer Space Treaty the Soviets could orbit everything but the nuclear warhead.",
+     "basis": "Federation of American Scientists, R-36O / FOBS, https://nuke.fas.org/guide/russia/icbm/r-36o.htm (opened December 2026)"
+    },
+    {
+     "claim": "Outer Space Treaty, Article IV: States Parties undertake not to place in orbit around the earth any objects carrying nuclear weapons or any other kinds of weapons of mass destruction; opened for signature January 1967, entered into force October 1967.",
+     "basis": "UNOOSA, Outer Space Treaty text and introduction, https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-034-d-1",
+   "primary": "2022-gs-034:d",
+   "role": "wrong-option",
+   "itemText": "A spacecraft moves along a comet with the same speed and places a probe on its surface.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to the Rosetta mission, consider the following statements:\n\n1. It was a mission of the European Space Agency.\n\n2. Its lander, Philae, was put down on the surface of comet 67P/Churyumov–Gerasimenko in November 2014.\n\n3. The mission ended with Rosetta bringing samples of the comet back to the Earth.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1 and 2 only"
+   },
+   "answer": "d",
+   "explanation": "Rosetta is the mission that UPSC's option (d) describes: a spacecraft that travelled alongside a comet and put a lander on it.\n\n- **1 is correct.** Rosetta was an ESA mission, with contributions from its member states and NASA. Launched in 2004, it reached the comet in August 2014 and became the first spacecraft to orbit a comet and escort it around the Sun.\n- **2 is correct.** Its lander Philae was deployed onto comet 67P/Churyumov–Gerasimenko in November 2014.\n- **3 is not correct.** Rosetta brought nothing back. On 30 September 2016 it was steered into a controlled impact on the comet itself, ending the mission.\n\n*Made from option (d) of UPSC 2022 GS Q34.*",
+   "facts": [
+    {
+     "claim": "Rosetta was an ESA mission with contributions from its Member States and NASA; launched 2004; arrived at comet 67P in August 2014; first spacecraft to orbit a comet and escort it; Philae deployed in November 2014; mission ended on 30 September 2016 with a controlled impact on the comet.",
+     "basis": "ESA press release, 'Mission complete: Rosetta's journey ends in daring descent to comet', https://www.esa.int/Newsroom/Press_Releases/Mission_complete_Rosetta_s_journey_ends_in_daring_descent_to_comet (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-035-b-1",
+   "primary": "2022-gs-035:b",
+   "role": "correct-option",
+   "itemText": "Quantum Computing",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to quantum computers and the security of data, consider the following statements:\n\n1. A sufficiently capable quantum computer could break much of the encryption that now protects data sent over the internet.\n\n2. The post-quantum encryption standards released by the USA's National Institute of Standards and Technology (NIST) in 2024 can be run only on quantum computers.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "Today's public-key encryption rests on maths problems that ordinary computers cannot solve in any practical time; quantum computers, working with qubits, could solve some of them quickly.\n\n- **1 is correct.** NIST warns that a sufficiently capable quantum computer could break the encryption that protects almost everything done online; some experts expect such a machine within a decade.\n- **2 is not correct.** Post-quantum cryptography is new mathematics, not new hardware. NIST's three standards of August 2024 (FIPS 203, 204 and 205) were declared ready for immediate use, and administrators were urged to switch to them in today's systems, so that data stay safe once such quantum computers arrive.\n\n*Made from option (b) of UPSC 2022 GS Q35.*",
+   "facts": [
+    {
+     "claim": "Quantum computers could break the current encryption that provides security and privacy for just about everything we do online; some experts predict such a device could appear within a decade. NIST released its first three finalized post-quantum encryption standards (FIPS 203 ML-KEM, FIPS 204 ML-DSA, FIPS 205 SLH-DSA) on 13 August 2024; they are 'ready for immediate use' and NIST encourages system administrators to begin transitioning as soon as possible; they are built on math problems that would stymie both conventional and quantum computers.",
+     "basis": "NIST news release, 13 August 2024, https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-035-c-1",
+   "primary": "2022-gs-035:c",
+   "role": "wrong-option",
+   "itemText": "Visible Light Communication Technologies",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "direct",
+   "stem": "Li-Fi, a form of visible light communication, carries data by",
+   "options": {
+    "a": "varying the brightness of LED lights faster than the eye can notice",
+    "b": "sending radio waves along the electric wiring that powers the lights",
+    "c": "beaming infrared signals from mobile towers to receivers indoors",
+    "d": "reflecting sunlight off mirrors that tilt once for each bit sent"
+   },
+   "answer": "a",
+   "explanation": "Li-Fi uses ordinary LED lighting as a data transmitter.\n\n- **(a) is right.** The LED's intensity is switched up and down very fast to encode the ones and zeros; the changes are too quick for the eye, so the light does not seem to flicker.\n- **(b)** Sending data over electric wiring is power-line communication, not Li-Fi.\n- **(c)** Mobile towers use radio waves, not light.\n- **(d)** No mirrors are involved; the light source itself is modulated.\n\nBecause light does not pass through walls, a Li-Fi signal stays inside the room: good for security, but each room needs its own transmitter.\n\n*Made from option (c) of UPSC 2022 GS Q35.*",
+   "facts": [
+    {
+     "claim": "Li-Fi uses the modulation of light intensity; VLC works by switching the current to the LEDs off and on at a very high speed, beyond the human eye's ability to notice; Li-Fi is a form of optical wireless / visible light communication; light waves cannot penetrate walls, giving lower potential of interception than Wi-Fi but needing transmitters in each room.",
+     "basis": "Wikipedia, Li-Fi, https://en.wikipedia.org/wiki/Li-Fi (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-036-2-1",
+   "primary": "2022-gs-036:2",
+   "role": "true-statement",
+   "itemText": "Radio Frequency Identification",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to Radio Frequency Identification (RFID), consider the following statements:\n\n1. Passive RFID tags have no battery; they are powered by the radio waves sent out by the reader.\n\n2. Active RFID tags carry batteries of their own.\n\n3. FASTag uses RFID to pay toll while the vehicle is moving, the tag being read by readers installed in the toll lanes.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1, 2 and 3",
+    "c": "2 and 3 only",
+    "d": "1 and 3 only"
+   },
+   "answer": "b",
+   "explanation": "An RFID system has two parts: tags, and readers whose antennas send out radio waves and pick up the tags' replies.\n\n- **1 is correct.** A passive tag has no battery; it draws its power from the reader's radio signal.\n- **2 is correct.** Active tags are powered by batteries of their own.\n- **3 is correct.** FASTag is an RFID tag fixed on the vehicle's windscreen; readers in the toll lanes detect it and the toll is deducted from the linked account without the vehicle stopping. India's electronic toll system follows the EPC Gen-2 (ISO 18000-6C) RFID standard.\n\n*Made from item 2 of UPSC 2022 GS Q36.*",
+   "facts": [
+    {
+     "claim": "RFID is a wireless system of tags and readers; the reader emits radio waves and receives signals back from the tag; passive RFID tags are powered by the reader and do not have a battery; active RFID tags are powered by batteries.",
+     "basis": "US FDA, Radio Frequency Identification (RFID), https://www.fda.gov/radiation-emitting-products/electromagnetic-compatibility-emc/radio-frequency-identification-rfid (opened December 2026)"
+    },
+    {
+     "claim": "FASTag employs RFID technology for making toll payments directly while the vehicle is in motion; it is affixed on the windscreen; the tag is detected by RFID readers installed at toll lanes; the ETC programme is based on RFID conforming to EPC Gen-2, ISO 18000-6C.",
+     "basis": "Indian Highways Management Company Ltd (NHAI), FASTag user page, https://ihmcl.co.in/fastag-user/ (opened December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2022-gs-037-1-1",
+   "primary": "2022-gs-037:1",
+   "role": "true-statement",
+   "itemText": "Biofilms can form on medical implants within human tissues.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to biofilms, consider the following statements:\n\n1. Dental plaque is an example of a biofilm.\n\n2. Bacteria in a biofilm can co-ordinate their behaviour through chemical signals, a process called quorum sensing.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "A biofilm is a community of microbes stuck to a surface and wrapped in a slimy matrix that they produce themselves. Teeth, catheters, artificial joints and pipes can all carry one.\n\n- **1 is correct.** Dental plaque is a prime example of a biofilm: bacteria attached to the tooth surface inside a covering of polysaccharides, proteins and nucleic acids that they make themselves.\n- **2 is correct.** Bacteria release and sense diffusible signal molecules; when enough cells are present (a 'quorum'), they switch on shared behaviour such as building the biofilm.\n\nThe same shield makes biofilms on catheters, artificial joints and other implants hard to clear with antibiotics.\n\n*Made from statement 1 of UPSC 2022 GS Q37.*",
+   "facts": [
+    {
+     "claim": "Dental plaque is a biofilm ('One of the prime examples is oral biofilm or dental plaque'); in quorum sensing 'the individual bacteria communicate with each other by releasing diffusible components', coordinating behaviour.",
+     "basis": "Review 'Oral Biofilm: Development Mechanism, Multidrug Resistance, and Their Effective Management with Novel Techniques' (NIH PubMed Central), https://pmc.ncbi.nlm.nih.gov/articles/PMC7835112/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-037-3-1",
+   "primary": "2022-gs-037:3",
+   "role": "true-statement",
+   "itemText": "Biofilms can exhibit antibiotic resistance.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nBacteria living in a biofilm are generally killed more easily by antibiotics than the same bacteria living free (planktonic).\n\n**Statement II:**  \nIn a biofilm, the microbes are enclosed in a matrix of extracellular polymeric substances that they themselves produce.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "Biofilms are a major reason why some infections keep coming back despite treatment.\n\n- **Statement I is not correct.** The reverse is true: bacteria in a biofilm are much harder to kill with antibiotics than free-floating bacteria of the same kind.\n- **Statement II is correct.** The cells sit in a self-made matrix of extracellular polymeric substances (EPS): polysaccharides, proteins, nucleic acids and cell debris. The matrix keeps drugs from diffusing into the deeper layers, and many cells inside lie dormant or become tolerant 'persisters', so antibiotics that act on growing cells work poorly.\n\n*Made from statement 3 of UPSC 2022 GS Q37.*",
+   "facts": [
+    {
+     "claim": "The self-produced covering of biofilm cells consists of extracellular polysaccharides, structural proteins, cell debris and nucleic acids and shields bacteria from mechanical stress and antimicrobials; diffusion of drugs into the deeper layer of biofilm is prohibited; dormant bacteria are less vulnerable to antimicrobial drugs; tolerant 'persister' cells cause severe chronic infections.",
+     "basis": "Review 'Oral Biofilm: Development Mechanism, Multidrug Resistance, and Their Effective Management with Novel Techniques' (NIH PubMed Central), https://pmc.ncbi.nlm.nih.gov/articles/PMC7835112/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-038-2-1",
+   "primary": "2022-gs-038:2",
+   "role": "false-statement",
+   "itemText": "The organisms in probiotics are found in foods we ingest but they do not naturally occur in our gut.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to probiotics and prebiotics, consider the following statements:\n\n1. Many of the microorganisms used as probiotics are the same as, or similar to, those that naturally live in the human body.\n\n2. Prebiotics are live bacteria added to foods so that they settle in the gut.\n\n3. A product that combines probiotics and prebiotics is called a synbiotic.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "Probiotics are live microorganisms meant to give a health benefit when consumed or applied to the body.\n\n- **1 is correct.** Many are the same as, or similar to, microbes that already live in our bodies, such as *Lactobacillus* and *Bifidobacterium* in the gut.\n- **2 is not correct.** Prebiotics are not organisms at all: they are non-digestible food components (certain fibres) that selectively feed the growth or activity of desirable microbes.\n- **3 is correct.** Products that combine the two are called synbiotics.\n\nNCERT notes that lactic acid bacteria in our stomach help check disease-causing microbes.\n\n*Made from statement 2 of UPSC 2022 GS Q38.*",
+   "facts": [
+    {
+     "claim": "Probiotics are live microorganisms intended to have health benefits; they may contain microorganisms that are the same as or similar to microorganisms that naturally live in our bodies; most common are Lactobacillus and Bifidobacterium; prebiotics are nondigestible food components that selectively stimulate the growth or activity of desirable microorganisms; synbiotics combine probiotics and prebiotics.",
+     "basis": "NIH National Center for Complementary and Integrative Health, 'Probiotics: What You Need To Know', https://www.nccih.nih.gov/health/probiotics-what-you-need-to-know (opened December 2026)"
+    },
+    {
+     "claim": "In our stomach, lactic acid bacteria (LAB) play a very beneficial role in checking disease-causing microbes.",
+     "basis": "NCERT Biology Class XII, chapter 'Microbes in Human Welfare' (Microbes in household products)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-038-3-1",
+   "primary": "2022-gs-038:3",
+   "role": "true-statement",
+   "itemText": "Probiotics help in the digestion of milk sugars.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about the digestion of milk sugar:\n\n1. Lactose is a disaccharide made up of glucose and galactose.\n\n2. Lactase, the enzyme that breaks down lactose, is made in the small intestine.\n\n3. In most people who cannot digest lactose well, the small intestine makes less lactase after infancy.\n\n4. Lactose is digested mainly in the stomach by the enzyme pepsin.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "Milk sugar (lactose) must be split into simple sugars before it can be absorbed.\n\n- **1 is correct.** Lactose, the sugar of milk, is a disaccharide of galactose and glucose.\n- **2 is correct.** Lactase is made in the small intestine; when it is short, lactose cannot all be digested (lactose malabsorption), causing bloating, gas or diarrhoea.\n- **3 is correct.** The commonest cause, lactase non-persistence, is the small intestine making less lactase after infancy.\n- **4 is not correct.** Pepsin in the stomach digests proteins, not sugars.\n\nSome probiotic bacteria make lactase of their own, which is why they can ease lactose intolerance.\n\n*Made from statement 3 of UPSC 2022 GS Q38.*",
+   "facts": [
+    {
+     "claim": "Lactose (milk sugar) is a disaccharide composed of beta-D-galactose and beta-D-glucose.",
+     "basis": "NCERT Chemistry Class XII, chapter 'Biomolecules' (Disaccharides: lactose)"
+    },
+    {
+     "claim": "In lactose malabsorption the small intestine makes low levels of lactase, the enzyme that breaks down lactose; lactase nonpersistence (small intestine makes less lactase after infancy) is the most common cause of low lactase levels.",
+     "basis": "NIH NIDDK, Symptoms and Causes of Lactose Intolerance, https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes (opened December 2026)"
+    },
+    {
+     "claim": "Gastric juice contains pepsin, a protein-digesting enzyme.",
+     "basis": "NCERT Science Class X, chapter 'Life Processes' (Nutrition in human beings)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-039-1-1",
+   "primary": "2022-gs-039:1",
+   "role": "false-statement",
+   "itemText": "The Serum Institute of India produced COVID-19 vaccine named Covishield using mRNA platform.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | COVID-19 vaccine | Platform |\n|---|---|---|\n| 1. | Covishield | Inactivated whole virus |\n| 2. | ZyCoV-D | DNA vaccine |\n| 3. | CORBEVAX | mRNA vaccine |\n| 4. | GEMCOVAC-19 | mRNA vaccine |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "India's COVID-19 vaccines used almost every platform there is.\n\n- **1 is not correctly matched.** Covishield (Serum Institute of India; the same ChAdOx1 vaccine as AstraZeneca's) is a **viral vector** vaccine: a replication-deficient chimpanzee adenovirus carrying the gene for the spike protein. Neither mRNA nor inactivated.\n- **2 is correctly matched.** ZyCoV-D (Zydus) was the world's first DNA vaccine against COVID-19.\n- **3 is not correctly matched.** CORBEVAX (Biological E) is a **protein subunit** vaccine.\n- **4 is correctly matched.** GEMCOVAC-19 (Gennova, Pune) was India's indigenously developed mRNA vaccine.\n\n*Made from statement 1 of UPSC 2022 GS Q39.*",
+   "facts": [
+    {
+     "claim": "Covishield: recombinant, replication-deficient chimpanzee adenovirus vector encoding the SARS-CoV-2 spike glycoprotein; COVISHIELD and COVID-19 Vaccine AstraZeneca are both ChAdOx1 nCoV-19 vaccines.",
+     "basis": "Serum Institute of India, Covishield product page, https://www.seruminstitute.com/product_covishield.php (opened December 2026)"
+    },
+    {
+     "claim": "ZyCoV-D: world's first and India's indigenously developed DNA vaccine; CORBEVAX: India's first protein subunit vaccine; GEMCOVAC-19: world's first and India's indigenously developed mRNA vaccine (as stated by the Ministry).",
+     "basis": "PIB, Ministry of Science and Technology, 'India has developed four indigenous Vaccines in just two years', https://www.pib.gov.in/PressReleasePage.aspx?PRID=1894167 (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-039-2-1",
+   "primary": "2022-gs-039:2",
+   "role": "true-statement",
+   "itemText": "Sputnik V vaccine is manufactured using vector based platform.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nThe first and second doses of Sputnik V use two different adenoviruses, Ad26 and Ad5.\n\n**Statement II:**  \nIn the adenoviruses used in Sputnik V, the gene that makes the adenovirus cause infection is removed and a gene of the coronavirus is inserted.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "b",
+   "explanation": "Sputnik V was developed by Russia's Gamaleya Center on a human adenovirus vector platform.\n\n- **Statement I is correct.** It is a two-dose vaccine whose doses use two different vectors, rAd26 for the first and rAd5 for the second. The developers say this gives a more lasting immunity than using the same vector for both shots, since the body may react against a vector it has already met.\n- **Statement II is correct.** The adenovirus's own infection-causing gene is removed and the gene for the coronavirus spike protein is inserted, so the vector only delivers instructions and does not cause disease.\n- But Statement II describes how each vector is built; it does **not** explain why two different vectors are used. Hence (b).\n\n*Made from statement 2 of UPSC 2022 GS Q39.*",
+   "facts": [
+    {
+     "claim": "Sputnik V is based on a human adenovirus vector platform; uses two different types of adenovirus vectors (rAd26 and rAd5) for the first and second doses, boosting the effect and generating more sustainable immunity than the same delivery mechanism for both shots; the gene from adenovirus which causes the infection is removed and replaced by the coronavirus spike protein gene; developed by the Gamaleya Center.",
+     "basis": "Sputnik V official site, About vaccine, https://sputnikvaccine.com/about-vaccine/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-039-3-1",
+   "primary": "2022-gs-039:3",
+   "role": "true-statement",
+   "itemText": "COVAXIN is an inactivated pathogen based vaccine.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to Covaxin, consider the following statements:\n\n1. It was developed by Bharat Biotech in collaboration with the Indian Council of Medical Research and its National Institute of Virology.\n\n2. It is stored at 2–8 °C and does not need ultra-cold freezers.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "Covaxin is a whole-virion vaccine made in India and used widely in its COVID-19 vaccination drive.\n\n- **1 is correct.** Bharat Biotech developed it in collaboration with ICMR and its National Institute of Virology (NIV), Pune.\n- **2 is correct.** It is stable at 2–8 °C, an ordinary refrigerator temperature that India's existing cold chain could handle. It is given as two doses 28 days apart, and contains an adjuvant to boost the immune response.\n\nBy contrast, the early mRNA vaccines needed ultra-cold storage; India's Omicron-specific mRNA booster GEMCOVAC-OM was announced as thermostable for that reason.\n\n*Made from statement 3 of UPSC 2022 GS Q39.*",
+   "facts": [
+    {
+     "claim": "Covaxin was developed in collaboration with ICMR and its National Institute of Virology; it is stable at 2-8 °C; 2-dose regimen given 28 days apart; contains immune-potentiators (adjuvants).",
+     "basis": "Bharat Biotech, COVAXIN product page, https://www.bharatbiotech.com/covaxin.html (opened December 2026)"
+    },
+    {
+     "claim": "GEMCOVAC-OM, launched June 2023, is thermostable and does not require the ultra-cold chain infrastructure used for other approved mRNA-based vaccines.",
+     "basis": "PIB, 'Dr Jitendra Singh launches the GEMCOVAC-OM', https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1935001 (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-040-1-1",
+   "primary": "2022-gs-040:1",
+   "role": "true-statement",
+   "itemText": "GPS and navigation systems could fail.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "During a strong geomagnetic storm, positions given by ordinary single-frequency GPS receivers can be off by tens of metres. This happens mainly because the storm",
+   "options": {
+    "a": "pushes the GPS satellites out of their planned orbital paths",
+    "b": "disturbs the ionosphere, which bends the satellites' signals",
+    "c": "stops the atomic clocks carried on board the GPS satellites",
+    "d": "heats the lower atmosphere, which then blocks radio waves"
+   },
+   "answer": "b",
+   "explanation": "GPS signals pass through the ionosphere, the layer of charged particles in the upper atmosphere, on their way to the receiver.\n\n- **(b) is right.** The ionosphere bends the signal's path, rather as a lens bends light. Receivers correct for this with models, but a storm adds energy and electrons that the models do not capture, so errors grow from about a metre to tens of metres. Dual-frequency receivers measure the ionosphere directly and do better, but can still lose lock.\n- **(a)** Storm-driven drag matters for satellites in low Earth orbit; GPS satellites fly far higher.\n- **(c)** and **(d)** are not how storms degrade GPS; the error arises in the signal's path through the ionosphere.\n\n*Made from statement 1 of UPSC 2022 GS Q40.*",
+   "facts": [
+    {
+     "claim": "The charged plasma of the ionosphere bends the path of the GPS signal; when it is disturbed by a space weather event, the models used by receivers are no longer accurate; storm-driven enhancement adds position errors; single-frequency errors can increase to tens of meters or more during a severe storm (about a metre or less in calm conditions); dual-frequency systems can be accurate to a few centimetres but can lose lock when the ionosphere is highly disturbed.",
+     "basis": "NOAA Space Weather Prediction Center, Space Weather and GPS Systems, https://www.spaceweather.gov/impacts/space-weather-and-gps-systems (opened December 2026)"
+    },
+    {
+     "claim": "Increased drag during solar activity affects satellites in low Earth orbit (below about 2,000 km).",
+     "basis": "NOAA Space Weather Prediction Center, Satellite Drag, https://www.spaceweather.gov/impacts/satellite-drag (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-040-2-1",
+   "primary": "2022-gs-040:2",
+   "role": "false-statement",
+   "itemText": "Tsunamis could occur at equatorial regions.",
+   "alsoUses": [],
+   "subject": "geography",
+   "topic": "oceanography",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about tsunamis:\n\n1. Large earthquakes below or near the ocean floor are their most common cause.\n\n2. Landslides and volcanic activity can also set them off.\n\n3. In the deep ocean a tsunami may be barely noticeable, but it can grow much higher as it reaches the coast.\n\n4. A tsunami moves through the entire depth of the water, unlike wind waves, which affect only the surface.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "d",
+   "explanation": "Tsunamis are set off by sudden movements of the sea floor or of large masses of earth or water, not by the Sun.\n\n- **1 is correct.** Large undersea or near-shore earthquakes are the most common cause.\n- **2 is correct.** Landslides and volcanic activity can also cause them.\n- **3 is correct.** In deep water the waves are rarely more than about a metre high, though they travel as fast as a jet plane; near the shore they slow down and pile up.\n- **4 is correct.** A tsunami moves the whole water column and has wavelengths of many kilometres, while wind waves stir only the surface.\n\nIndia's tsunami early warning centre is part of INCOIS, Hyderabad.\n\n*Made from statement 2 of UPSC 2022 GS Q40.*",
+   "facts": [
+    {
+     "claim": "Large earthquakes below or near the ocean floor are the most common cause of tsunamis; others include landslides, volcanic activity, certain types of weather and near-earth objects; in the deep ocean tsunami waves may be barely noticeable and are rarely more than three feet high, and can move over 500 mph; they can grow to much greater heights at the coast; tsunamis move through the entire water column while wind waves affect only the surface.",
+     "basis": "NOAA/NWS U.S. Tsunami Warning System, Tsunami FAQ, https://www.tsunami.gov/?page=tsunamiFAQ (opened December 2026)"
+    },
+    {
+     "claim": "The Tsunami Early Warning Centre is part of the Indian National Centre for Ocean Information Services (INCOIS), Hyderabad, under the Ministry of Earth Sciences.",
+     "basis": "INCOIS, Indian Tsunami Early Warning System, About, https://tsunami.incois.gov.in/TEWS/about.jsp (opened December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2022-gs-040-3-1",
+   "primary": "2022-gs-040:3",
+   "role": "true-statement",
+   "itemText": "Power grids could be damaged.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "Strong geomagnetic storms can cause blackouts in electricity grids mainly because they",
+   "options": {
+    "a": "induce currents in power lines that can overheat transformers",
+    "b": "heat the air until overhead power lines sag onto nearby trees",
+    "c": "set off lightning strikes on power stations and substations",
+    "d": "suddenly cool the Earth's surface and raise power demand"
+   },
+   "answer": "a",
+   "explanation": "A geomagnetic storm makes the Earth's magnetic field vary, and a changing magnetic field induces currents in long conductors.\n\n- **(a) is right.** Geomagnetically induced currents, slowly varying and almost direct current, flow into the grid through power lines. They push transformers into saturation, which heats and can damage them, and a saturated transformer draws extra power that can trip parts of the grid or the whole of it. The storm of 13 March 1989 caused a nine-hour blackout in Canada and destroyed a transformer.\n- **(b)**, **(c)** and **(d)** describe weather effects; a geomagnetic storm acts through the magnetic field, not through heat, lightning or cold at the surface.\n\nEarlier, the same effect disrupted telegraph lines.\n\n*Made from statement 3 of UPSC 2022 GS Q40.*",
+   "facts": [
+    {
+     "claim": "Geomagnetic storms drive quasi-DC geomagnetically induced currents (periods of 10 s to tens of minutes) through power lines; these push transformers out of their design range into core saturation, causing heating that can damage the transformer; saturated transformers act as a large inductive load that can cause partial or system-wide blackouts; the 13 March 1989 storm caused a nine-hour blackout in Canada and a transformer loss; the same effect hit telegraph lines earlier.",
+     "basis": "NOAA Space Weather Prediction Center, Electric Power Transmission, https://www.spaceweather.gov/impacts/electric-power-transmission (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-040-4-1",
+   "primary": "2022-gs-040:4",
+   "role": "true-statement",
+   "itemText": "Intense auroras could occur over much of the Earth.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to auroras, consider the following statements:\n\n1. They are caused by electrons colliding with oxygen and nitrogen in the upper atmosphere.\n\n2. They occur only in the Northern Hemisphere.\n\n3. They normally appear in two oval-shaped zones centred on the Earth's geographic poles.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 only",
+    "c": "2 and 3 only",
+    "d": "1 and 3 only"
+   },
+   "answer": "b",
+   "explanation": "Auroras are the glow of the upper atmosphere when energetic particles from space strike it.\n\n- **1 is correct.** Electrons accelerated in the Earth's magnetic tail follow magnetic field lines towards the poles and collide with oxygen and nitrogen high in the atmosphere; the energy is given out as light, much as in a neon sign.\n- **2 is not correct.** There are two: the Aurora Borealis (Northern Lights) and the Aurora Australis (Southern Lights).\n- **3 is not correct.** The two ovals are centred on the **magnetic** poles, usually between about 60° and 75° latitude. In strong geomagnetic storms they spread towards the equator.\n\n*Made from statement 4 of UPSC 2022 GS Q40.*",
+   "facts": [
+    {
+     "claim": "Aurora results from electrons colliding with the upper reaches of Earth's atmosphere (oxygen and nitrogen), the electrons following the magnetic field towards the poles, the light released like a neon sign; Aurora Borealis and Aurora Australis; the field shapes the aurora into two ovals centred on the magnetic poles, best seen between about 60 and 75 degrees latitude; in stronger space weather it extends equatorward.",
+     "basis": "NOAA Space Weather Prediction Center, Aurora, https://www.spaceweather.gov/phenomena/aurora (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-040-6-1",
+   "primary": "2022-gs-040:6",
+   "role": "true-statement",
+   "itemText": "Orbits of the satellites could be disturbed.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nA strong geomagnetic storm can make satellites in low Earth orbit lose height faster than usual.\n\n**Statement II:**  \nDuring a geomagnetic storm the upper atmosphere cools and contracts, so the air at satellite altitudes becomes thinner.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "Satellites in low Earth orbit (below about 2,000 km, like the International Space Station and Hubble) still fly through a thin upper atmosphere, which slows them down by drag.\n\n- **Statement I is correct.** When the Sun is active, drag on such satellites increases, so they sink faster and need more frequent boosts: every two or three weeks near the peak of the solar cycle, against about four a year when the Sun is quiet.\n- **Statement II is not correct.** It is the reverse. A geomagnetic storm adds energy that **heats** the upper atmosphere, which expands; denser air rises to satellite altitudes, so drag increases.\n\n*Made from statement 6 of UPSC 2022 GS Q40.*",
+   "facts": [
+    {
+     "claim": "When the Sun adds extra energy, low-density layers at LEO altitudes rise and are replaced by denser air; geomagnetic storms can produce large short-term increases in upper-atmosphere temperature and density; drag on satellites increases when the Sun is active; manoeuvres every 2-3 weeks at solar maximum versus about four boosts a year when quiet; LEO is below about 2,000 km (ISS and Hubble are examples).",
+     "basis": "NOAA Space Weather Prediction Center, Satellite Drag, https://www.spaceweather.gov/impacts/satellite-drag (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-040-7-1",
+   "primary": "2022-gs-040:7",
+   "role": "true-statement",
+   "itemText": "Shortwave radio communication of the aircraft flying over polar regions could be interrupted.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about the effects of solar activity on high-frequency (HF) radio communication:\n\n1. Radio blackouts caused by solar flares occur on the side of the Earth facing the Sun.\n\n2. They occur because X-rays from the flare weaken the lowest layer (D layer) of the ionosphere.\n\n3. Energetic protons from a solar radiation storm can block HF radio at high latitudes.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "HF (shortwave) radio, used by airlines among others, travels long distances by bouncing off the ionosphere, so anything that changes the ionosphere affects it.\n\n- **1 is correct.** A flare's radio blackout occurs on the dayside of the Earth and is strongest where the Sun is overhead.\n- **2 is not correct.** The X-rays reach down to about 80 km and **strengthen** (ionise) the D layer, which then absorbs HF waves instead of letting them be reflected.\n- **3 is correct.** In a radiation storm, energetic protons create an enhanced D layer at high latitudes, blocking HF radio there; this is why polar flight routes are affected.\n\n*Made from statement 7 of UPSC 2022 GS Q40.*",
+   "facts": [
+    {
+     "claim": "Solar X-rays penetrate to the bottom of the ionosphere (around 80 km), ionize the atmosphere and enhance the D layer, which reflects some radio frequencies and absorbs others; the radio blackout associated with flares occurs on the dayside of Earth and is strongest when the sun is overhead; in a radiation storm, energetic protons create an enhanced D layer blocking HF radio at high latitudes; HF is used by many industries such as commercial airlines.",
+     "basis": "NOAA Space Weather Prediction Center, HF Radio Communications, https://www.spaceweather.gov/impacts/hf-radio-communications (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-069-3-1",
+   "primary": "2022-gs-069:3",
+   "role": "false-statement",
+   "itemText": "They can be traded or exchanged at equivalency and therefore can be used as a medium of commercial transactions.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "stem": "Consider the following:\n\n1. A ₹500 currency note\n\n2. One bitcoin\n\n3. A particular plot of land\n\nHow many of the above are non-fungible?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "An asset is **fungible** when any one unit can be swapped for another of the same kind at equal value; **non-fungible** when each item is unique.\n\n- **1 is fungible.** Any ₹500 note settles a ₹500 debt as well as any other, which is what makes money usable as a medium of exchange.\n- **2 is fungible.** One bitcoin, like one unit of ether, is interchangeable with any other.\n- **3 is non-fungible.** Each plot has its own location, size and title; one cannot be swapped for another as equal.\n\nNon-Fungible Tokens (NFTs) are digital tokens built to be unique in this way, so you care which specific one you own. Hence only one.\n\n*Made from statement 3 of UPSC 2022 GS Q69.*",
+   "facts": [
+    {
+     "claim": "NFTs are individually unique tokens; unlike fungible tokens such as ETH, where any unit is interchangeable with another, you care which specific NFT you own.",
+     "basis": "ethereum.org, Non-fungible tokens (NFT), https://ethereum.org/en/nft/ (opened December 2026)"
+    },
+    {
+     "claim": "Currency units and units of a cryptocurrency such as bitcoin are interchangeable (fungible); a specific plot of land is unique (non-fungible).",
+     "basis": "Standard definition of fungibility (economics); UPSC 2022 GS Q69 note: fungible assets like rupees or Bitcoin are interchangeable unit for unit"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-097-d-1",
+   "primary": "2022-gs-097:d",
+   "role": "correct-option",
+   "itemText": "They protect the body from the diseases caused by pathogens.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to lymphocytes and lymphoid organs in the human body, consider the following statements:\n\n1. T-lymphocytes mature in the thymus.\n\n2. The thymus keeps growing larger throughout adult life.\n\n3. The rejection of a transplanted organ is due mainly to the cell-mediated immune response.\n\n4. HIV enters and destroys helper T-lymphocytes.\n\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2, 3 and 4 only",
+    "c": "1, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "c",
+   "explanation": "B- and T-lymphocytes carry out the body's acquired (adaptive) immunity.\n\n- **1 is correct.** Bone marrow and thymus are the primary lymphoid organs; the thymus provides the micro-environment in which T-lymphocytes develop and mature.\n- **2 is not correct.** The thymus is quite large at birth but shrinks with age, and by puberty is very small.\n- **3 is correct.** The body tells 'self' from 'non-self', and the cell-mediated response (by T-lymphocytes) rejects grafts; hence tissue matching and immunosuppressants after transplants.\n- **4 is correct.** HIV enters helper T-lymphocytes, multiplies and kills them; as their number falls, immunity collapses (AIDS).\n\n*Made from option (d) of UPSC 2022 GS Q97.*",
+   "facts": [
+    {
+     "claim": "Primary lymphoid organs are bone marrow and thymus, where immature lymphocytes differentiate into antigen-sensitive lymphocytes; the thymus is quite large at birth but keeps reducing in size with age and by puberty is very small; bone marrow and thymus provide micro-environments for development and maturation of T-lymphocytes.",
+     "basis": "NCERT Biology Class XII, chapter 'Human Health and Disease' (Immunity; Allergies; AIDS) (Lymphoid organs)"
+    },
+    {
+     "claim": "The body differentiates self and non-self, and the cell-mediated immune response is responsible for graft rejection; patients take immunosuppressants after transplant.",
+     "basis": "NCERT Biology Class XII, chapter 'Human Health and Disease' (Immunity; Allergies; AIDS) (Active and passive immunity; organ transplantation)"
+    },
+    {
+     "claim": "HIV enters helper T-lymphocytes (TH), replicates and produces progeny viruses that attack other helper T-lymphocytes, progressively decreasing their number.",
+     "basis": "NCERT Biology Class XII, chapter 'Human Health and Disease' (Immunity; Allergies; AIDS) (AIDS)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-097-a-1",
+   "primary": "2022-gs-097:a",
+   "role": "wrong-option",
+   "itemText": "They protect the body from environmental allergens.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about allergy:\n\n1. The antibodies produced in an allergic reaction are mainly of the IgG type.\n\n2. The symptoms of allergy are caused by chemicals such as histamine released from red blood cells.\n\n3. Antibiotics are the drugs used to quickly reduce the symptoms of allergy.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "An allergy is the immune system over-reacting to harmless substances in the environment, such as dust mites, pollen or animal dander; it is not protection against them.\n\n- **1 is not correct.** The antibodies produced in allergy are of the **IgE** type.\n- **2 is not correct.** Histamine and serotonin are released from **mast cells**, causing sneezing, watery eyes, a running nose and difficulty in breathing.\n- **3 is not correct.** Allergy symptoms are relieved quickly by **anti-histamines, adrenalin and steroids**; antibiotics act on bacteria.\n\nAllergies are thought to be more common where children grow up in over-protected environments.\n\n*Made from option (a) of UPSC 2022 GS Q97.*",
+   "facts": [
+    {
+     "claim": "Allergy is the exaggerated response of the immune system to certain antigens present in the environment (mites in dust, pollens, animal dander); antibodies produced are of IgE type; allergy is due to release of chemicals like histamine and serotonin from mast cells; anti-histamine, adrenalin and steroids quickly reduce the symptoms; the modern lifestyle has lowered immunity and increased sensitivity to allergens (more protected environment early in life).",
+     "basis": "NCERT Biology Class XII, chapter 'Human Health and Disease' (Immunity; Allergies; AIDS) (Allergies)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-097-c-1",
+   "primary": "2022-gs-097:c",
+   "role": "wrong-option",
+   "itemText": "They act as immunosuppressants in the body.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "stem": "Cyclosporin A, given to organ-transplant patients to suppress their immune response, is produced by",
+   "options": {
+    "a": "the yeast Monascus purpureus",
+    "b": "the bacterium Streptococcus",
+    "c": "the mould Penicillium notatum",
+    "d": "the fungus Trichoderma polysporum"
+   },
+   "answer": "d",
+   "explanation": "An immunosuppressant damps down the immune system, so that T-cell attack does not reject a transplanted organ. B and T cells themselves are the opposite: they are the immune system.\n\n- **(d) is right.** Cyclosporin A, used as an immunosuppressive agent in organ-transplant patients, comes from the fungus *Trichoderma polysporum*.\n- **(a)** *Monascus purpureus*, a yeast, gives statins, which lower blood cholesterol.\n- **(b)** *Streptococcus* gives streptokinase, a 'clot buster' for heart-attack patients.\n- **(c)** *Penicillium notatum* gave penicillin, the antibiotic found by Alexander Fleming.\n\n*Made from option (c) of UPSC 2022 GS Q97.*",
+   "facts": [
+    {
+     "claim": "Cyclosporin A, used as an immunosuppressive agent in organ-transplant patients, is produced by the fungus Trichoderma polysporum; statins from the yeast Monascus purpureus lower blood cholesterol; streptokinase from Streptococcus is a clot buster; penicillin was discovered by Alexander Fleming from the mould Penicillium notatum.",
+     "basis": "NCERT Biology Class XII, chapter 'Microbes in Human Welfare' (Microbes in industrial products: antibiotics; bioactive molecules)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-098-1-1",
+   "primary": "2022-gs-098:1",
+   "role": "false-statement",
+   "itemText": "Other than those made by humans, nanoparticles do not exist in nature.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about nanomaterials:\n\n1. One nanometre is one-billionth of a metre.\n\n2. Nanotechnology deals with matter at dimensions of roughly 1 to 100 micrometres.\n\n3. A substance broken down to the nanoscale keeps exactly the same colour, conductivity and chemical reactivity as it has in bulk.\n\n4. Some nanomaterials, such as certain proteins and lipids in the blood, occur naturally.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "Nanotechnology is the understanding and control of matter at the nanoscale.\n\n- **1 is correct.** One nanometre is one-billionth (10⁻⁹) of a metre.\n- **2 is not correct.** The nanoscale is roughly 1 to 100 **nanometres**, a thousand times smaller than micrometres.\n- **3 is not correct.** At the nanoscale, strength, magnetism, electrical and heat conductivity, chemical reactivity, light reflection and colour can all differ from the bulk material. That is the whole point of nanotechnology.\n- **4 is correct.** Nanomaterials are not only made by humans; some occur naturally, including proteins and lipids in the blood. Engineered nanomaterials are now found in sunscreens, cosmetics and tyres.\n\n*Made from statement 1 of UPSC 2022 GS Q98.*",
+   "facts": [
+    {
+     "claim": "Nanotechnology is the understanding and control of matter at dimensions between approximately 1 and 100 nanometers; one nanometer is one-billionth of a meter; at the nanoscale matter can show properties differing from bulk materials (strength, magnetism, electrical and heat conductivity, chemical reactivity, light reflection, color).",
+     "basis": "US National Nanotechnology Initiative, About Nanotechnology, https://www.nano.gov/about-nanotechnology (opened December 2026)"
+    },
+    {
+     "claim": "Some nanomaterials can occur naturally, such as blood-borne proteins and lipids found in the blood and body fat; engineered nanomaterials are used in sunscreens, cosmetics, sporting goods, tires and electronics.",
+     "basis": "NIH NIEHS, Nanomaterials, https://www.niehs.nih.gov/health/topics/agents/sya-nano (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-098-2-1",
+   "primary": "2022-gs-098:2",
+   "role": "true-statement",
+   "itemText": "Nanoparticles of some metallic oxides are used in the manufacture of some cosmetics.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nSunscreens containing nanoscale titanium dioxide or zinc oxide can protect the skin from the Sun while appearing invisible on it.\n\n**Statement II:**  \nNanoscale titanium dioxide and zinc oxide protect the skin by strongly absorbing visible light.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "Titanium dioxide and zinc oxide are mineral sunscreen ingredients.\n\n- **Statement I is correct.** Nanoscale titanium dioxide and zinc oxide have been used for years in sunscreens to protect against the Sun while appearing invisible on the skin.\n- **Statement II is not correct.** What they block is **ultraviolet** radiation, the cause of sunburn. If they strongly absorbed visible light, the cream would look coloured or white, not invisible. Making the particles nanoscale changes how they interact with visible light, which is why a nano-sunscreen spreads clear.\n\n*Made from statement 2 of UPSC 2022 GS Q98.*",
+   "facts": [
+    {
+     "claim": "Nanoscale titanium dioxide and zinc oxide have been used for years in sunscreen to provide protection from the sun while appearing invisible on the skin.",
+     "basis": "US National Nanotechnology Initiative, Applications of Nanotechnology, https://www.nano.gov/about-nanotechnology/applications-nanotechnology (opened December 2026)"
+    },
+    {
+     "claim": "At the nanoscale, properties such as light reflection and colour can differ from those of the bulk material.",
+     "basis": "US National Nanotechnology Initiative, About Nanotechnology, https://www.nano.gov/about-nanotechnology (opened December 2026)"
+    },
+    {
+     "claim": "Sunburn is caused by ultraviolet radiation; sunscreen minerals such as zinc oxide and titanium dioxide block UV.",
+     "basis": "Standard physics/biology (UV radiation causes sunburn); NNI applications page (sun protection)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2022-gs-099-1-1",
+   "primary": "2022-gs-099:1",
+   "role": "false-statement",
+   "itemText": "assess the age of a plant or animal.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to DNA barcoding, consider the following statements:\n\n1. It identifies species from a short, standardised stretch of DNA instead of the whole genome.\n\n2. For animals, the usual barcode is a part of the mitochondrial gene for cytochrome c oxidase I (COI).\n\n3. The same COI region is the standard barcode for land plants.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "DNA barcoding works like a supermarket barcode: a short, fixed stretch of DNA that differs between species identifies the species. The sequence does not change as an organism grows, so it tells nothing about age.\n\n- **1 is correct.** It uses a short, standardised DNA sequence from the same place in the genome, not the whole genome.\n- **2 is correct.** For animals the standard barcode is part of the mitochondrial COI gene, which identifies the species in most cases.\n- **3 is not correct.** Plant mitochondrial COI changes too slowly to tell species apart, so for land plants the standard barcode is a pair of chloroplast (plastid) genes, **rbcL and matK**.\n\n*Made from statement 1 of UPSC 2022 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Barcoding uses a short, standardized DNA sequence from a uniform locality on the genome; COI succeeds in delivering species identification in 95% or more cases in animals; the mitochondrial COI sequence suffers from low substitution rates in plants, so plastid genes were sought; the CBOL Plant Working Group proposed the two-locus barcode of rbcL and matK.",
+     "basis": "Commentary on the CBOL plant barcode, 'A botanical macroscope', PNAS 2009 (NIH PubMed Central), https://pmc.ncbi.nlm.nih.gov/articles/PMC2722277/ (opened December 2026)"
+    }
+   ],
+   "asOf": null
+  }
+ ],
+ "skipped": [
+  {
+   "key": "2022-gs-031:2",
+   "reason": "CoWIN: the source tested its open-source build; no other standard, groundable fact about CoWIN itself could be confirmed (its official site no longer serves readable text), and its successor U-WIN would drift off the item."
+  },
+  {
+   "key": "2022-gs-034:b",
+   "reason": "Vague distractor (a spacecraft landing on a planet after several orbits); no specific mission or fact to ask without launch trivia."
+  },
+  {
+   "key": "2022-gs-035:a",
+   "reason": "Cloud services are already asked in three questions made from Q33 (service models and essential characteristics); a fourth would repeat them."
+  },
+  {
+   "key": "2022-gs-035:d",
+   "reason": "'Wireless Communication Technologies' is too broad a category to ask fairly; short-range wireless devices are covered from Q36."
+  },
+  {
+   "key": "2022-gs-036:1",
+   "reason": "CCTV: no standard-preparation fact about it as a short-range device beyond the source's own point."
+  },
+  {
+   "key": "2022-gs-036:3",
+   "reason": "Wireless LAN: the licence-exempt Wi-Fi bands could not be confirmed on an official page in this run; other angles (IEEE standard numbers) are trivia."
+  },
+  {
+   "key": "2022-gs-037:2",
+   "reason": "Biofilms on food surfaces: the two biofilm questions written cover the general facts; a food-industry question would need species-level detail beyond standard preparation."
+  },
+  {
+   "key": "2022-gs-038:1",
+   "reason": "Probiotics include bacteria and yeasts: any further fact (which yeast, which genera) restates the tested fact."
+  },
+  {
+   "key": "2022-gs-040:5",
+   "reason": "Forest fires: a give-away distractor with no link to solar storms; a general forest-fire question would drift from the item's point."
+  },
+  {
+   "key": "2022-gs-069:1",
+   "reason": "Digital representation of physical assets is what UPSC 2026 GS Q91 (real-world asset tokenisation) asks; a question would recreate it."
+  },
+  {
+   "key": "2022-gs-069:2",
+   "reason": "NFTs as unique tokens on a blockchain is the tested fact; further angles (ERC-721 token standard, copyright on purchase) are trivia or could not be grounded on an official page."
+  },
+  {
+   "key": "2022-gs-097:b",
+   "reason": "Vague distractor (relieving pain and inflammation) with no nameable subject linked to B and T cells."
+  },
+  {
+   "key": "2022-gs-098:3",
+   "reason": "A judgement ('unsafe for humans') with no specific product, body or fact to ask."
+  },
+  {
+   "key": "2022-gs-099:2",
+   "reason": "Distinguishing look-alike species is the tested use itself; what barcoding is and how it works is asked from statement 1; no different groundable angle remained."
+  },
+  {
+   "key": "2022-gs-099:3",
+   "reason": "Detecting undeclared material in processed foods is the tested use itself; no different groundable angle without trivia."
+  }
+ ],
+ "splitItems": []
+}

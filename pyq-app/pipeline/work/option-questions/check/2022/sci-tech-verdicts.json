@@ -1,0 +1,340 @@
+[
+ {
+  "id": "op-2022-gs-031-1-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": false,
+  "problems": "Explanation says location services were used 'only' to update the user about nearby activity. The README says location service is used for that, not that it was its only use; the app also collected location data (e.g. for hotspot mapping). 'only' removed; stem, options and key unchanged.",
+  "leak": "none",
+  "why": "",
+  "fixed": {
+   "explanation": "Contact tracing needs to know who was close to whom, which a phone can sense directly from other phones nearby.\n\n- **(b) is right.** The app's published code lists a Bluetooth LE scanner that detects nearby Aarogya Setu users and a Bluetooth LE server that advertises the phone to them. The app also used location services, for example to tell the user about activity nearby, but contacts were detected phone to phone over Bluetooth.\n- **(a)** Biometric data identify a person; they say nothing about who stood next to whom.\n- **(c)** Tower records place a phone only within a large cell area and were not how the app detected contacts.\n- **(d)** The app did not ask users to scan codes at places; detection happened in the background, phone to phone.\n\n*Made from item 1 of UPSC 2022 GS Q31.*"
+  }
+ },
+ {
+  "id": "op-2022-gs-031-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-031-4-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-032-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "Stem presupposes that in Web 3.0 a user controls the account (source statement 1 true), ruling out option (b) of Q32; (a), (c), (d) remain."
+ },
+ {
+  "id": "op-2022-gs-032-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-032-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-033-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-033-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-033-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-034-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-034-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-034-d-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-035-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-035-c-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Writer's only basis was Wikipedia. Checker confirmed the mechanism on better sources (IEEE TechNav 'Light Fidelity' and Physics World, both opened 9 Dec 2026): Li-Fi varies the intensity of an LED at rates imperceptible to the eye, uses modulated light rather than radio waves, and light does not pass through walls. Key (a) is right; facts updated to these sources.",
+  "leak": "none",
+  "why": "",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Li-Fi is an optical wireless communication technology that uses modulated light rather than radio waves; by rapidly varying the intensity of a light source, typically an LED, at rates imperceptible to human vision, the transmitter encodes data that a photodetector decodes (intensity modulation with direct detection).",
+     "basis": "IEEE TechNav, 'Light Fidelity (Li-Fi)', https://technav.ieee.org/topic/light-fidelity/ (opened 9 December 2026)"
+    },
+    {
+     "claim": "Instead of using RF signals, a LiFi network modulates the intensity of visible light to send and receive data; the lowest modulation frequency (about 1 MHz) is far too quick for human or animal eyes to perceive as flicker.",
+     "basis": "Physics World, 'A light-connected world' (Harald Haas), https://physicsworld.com/a/a-light-connected-world/ (opened 9 December 2026)"
+    },
+    {
+     "claim": "Light waves do not pass through walls, so a Li-Fi signal stays in the room (less interception, but a transmitter is needed in each room).",
+     "basis": "Standard physics of visible light; Wikipedia, Li-Fi, https://en.wikipedia.org/wiki/Li-Fi (opened by the writer, December 2026)"
+    },
+    {
+     "claim": "Sending data over electric power wiring is power-line communication, a different technology from Li-Fi.",
+     "basis": "Standard definition of power-line communication; IEEE TechNav (Li-Fi carries data in modulated light, not in wiring or radio)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2022-gs-036-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-037-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-037-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-038-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-038-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-039-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-039-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-039-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-040-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "Lead-in asserts that storms throw GPS positions off (source statement 1 true), ruling out option (b) of Q40; (a), (c), (d) remain."
+ },
+ {
+  "id": "op-2022-gs-040-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-040-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "Stem asserts that geomagnetic storms can black out power grids (source statement 3 true), ruling out option (a) of Q40; (b), (c), (d) remain."
+ },
+ {
+  "id": "op-2022-gs-040-4-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-040-6-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-040-7-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "Lead-in presupposes that solar activity affects HF radio (source statement 7 true), ruling out option (a) of Q40; (b), (c), (d) remain."
+ },
+ {
+  "id": "op-2022-gs-069-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-097-d-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-097-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-097-c-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-098-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-098-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-099-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ }
+]

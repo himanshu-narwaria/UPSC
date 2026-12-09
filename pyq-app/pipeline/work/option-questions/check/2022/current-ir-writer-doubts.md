@@ -1,0 +1,20 @@
+# Writer doubts: 2022 current-ir
+
+- op-2022-gs-019-1-1: statement 2 rests on the NHA's ABDM building-blocks guide (PDF, undated version 8.3); the wording "need to register" paraphrases its "it is essential for all the healthcare professionals ... to register in HPR".
+- op-2022-gs-019-3-1: "ABDM does not store health records / federated architecture" rests on the NHA guide and the PIB ABHA explainer (April 2024); abdm.gov.in pages are script-rendered and could not be read directly.
+- op-2022-gs-066-2-1: statement 3 combines the MTCR FAQ's "greatest restraint is applied to Category I items" with its 500 kg / 300 km focus; that Category I includes complete rocket systems and UAVs of that capability is from my knowledge of the MTCR Annex, not quoted from the page I opened.
+- op-2022-gs-066-3-1: the explanation's "Iran and Belarus have joined since" rests on the SCO Secretariat page (member list and "In 2024, the Republic of Belarus joined"); Iran's joining year is not stated there, so no year is given.
+- op-2022-gs-067-1-1: the July 2026 World Bank reclassification and the 2045 target come only from the World Bank's Viet Nam overview page as read today.
+- op-2022-gs-067-2-1: statements quote the 2013 Constitution text at constituteproject.org; Viet Nam amended its Constitution in 2025 (local government, Fatherland Front). I believe Articles 4 and 69 and the election of the President by the National Assembly were not changed, but I did not open an amended official text.
+- op-2022-gs-067-3-1: Viet Nam's signature rests on MFAT's statement that the 10 ASEAN members signed in 2020 (Viet Nam not named on the page); the ASEAN page listing the first ratifying states would not load.
+- op-2022-gs-074-1-1: "ISC at FICCI" is from the coalition's own site; its 2015 launch date is not stated clearly there, so the question avoids the date.
+- op-2022-gs-078-1-1: Kosovo's status (not a non-member observer State) is inferred from the UN Non-Member States page listing only the Holy See and Palestine.
+- op-2022-gs-078-2-1: the key relies on the UN listing the ICRC under "Other entities", not under intergovernmental organisations; that the ICRC is a private Swiss association is general knowledge, not quoted.
+- op-2022-gs-082-1-1: the refugee figure (about 1.8 million, largest in Africa, 57% South Sudanese) is UNHCR's end-2024 figure on its Uganda page; "West Nile" in the explanation comes from a search snippet of a UNHCR data-portal document, while the statement itself only says "near the town of Yumbe in northern Uganda" (UNHCR story).
+- op-2022-gs-082-2-1, op-2022-gs-083-1-1, op-2022-gs-087-1-1, op-2022-gs-087-2-1, op-2022-gs-087-3-1: country facts rest on Encyclopaedia Britannica (the CIA World Factbook was discontinued in February 2026); not an official government page.
+- op-2022-gs-082-3-1: "Garissa County" in the explanation is inferred from UNHCR's mention of the Garissa Integrated Socio-Economic Development Program covering Dadaab; the statement itself only says north-eastern Kenya, which UNHCR states.
+- op-2022-gs-086-b-1: the facts come from the Government of Japan's pamphlet (Japan's official position); the San Francisco Treaty / Okinawa Reversion sequence is not disputed, but the framing is Japan's.
+- op-2022-gs-086-c-1: the US "no position on sovereignty" line is from a 2021 CRS report (Congressional Research Service, via everycrsreport.com mirror); the Article V reaffirmation is from the February 2025 White House statement. I did not find a 2026 restatement.
+- op-2022-gs-086-d-1: that only Japan, China and Taiwan claim the islands rests on the CRS report's statement that these three claim sovereignty; that the Philippines, South Korea and Viet Nam make no claim is general knowledge.
+- op-2022-gs-087-1-1: statement 4 rests on Britannica's line that the military dissolved the government in April 2021 following Déby's death.
+- op-2022-gs-087-4-1: the explanation's line that Kais Saied suspended parliament in 2021 comes from the UPSC study note (Britannica only confirms his 2019 election and an autocratic turn).

@@ -1,0 +1,52 @@
+# env-geo (2022): writer's doubts
+
+One line per question where a claim is less than certain or rests on a non-official source.
+
+- op-2022-gs-022-1-1: SRI facts are from Wikipedia only.
+- op-2022-gs-023-a-1, 023-b-1, 023-d-1: lake facts (Victoria, Faguibine fed by the Niger, Volta in Ghana) are from Wikipedia only. Possible partial leak: 023-b-1 and 023-d-1 show the lakes are in West Africa or are a reservoir.
+- op-2022-gs-024-c-1: Penna (Pennar) course and States are from Wikipedia only.
+- op-2022-gs-025-1-1: Namcha Barwa facts are from Wikipedia only.
+- op-2022-gs-025-2-1: Nanda Devi's height (7,816 m) is from memory, not read on a page.
+- op-2022-gs-025-3-1: Nokrek facts are from Wikipedia ('Biosphere reserves of India', 'Nokrek Biosphere Reserve').
+- op-2022-gs-026-b-1: Arab Maghreb Union membership (Egypt not a member) is from Wikipedia; time-bound (asOf December 2026).
+- op-2022-gs-026-c-1: Persian Gulf coasts are from Wikipedia. That Yemen and Jordan have no Persian Gulf coast is from atlas memory.
+- op-2022-gs-026-d-1: Mediterranean coasts (Portugal, Bulgaria and Serbia not on it; Montenegro on the Adriatic) are from Wikipedia and atlas memory.
+- op-2022-gs-027-2-1, 027-3-1, 027-4-1, 027-5-1: Central Asia facts (Kyrgyzstan, the Pamirs in Tajikistan, the Karakum in Turkmenistan, Uzbekistan doubly landlocked) are from Wikipedia and atlas memory.
+- op-2022-gs-028-2-1: three-stage nuclear programme facts are from Wikipedia only.
+- op-2022-gs-028-3-1: the IREL unit pairs; OSCOM at Chatrapur, Ganjam district, Odisha, is from memory.
+- op-2022-gs-028-4-1: possible partial leak: it shows that a government undertaking processes these minerals.
+- op-2022-gs-030-1-1 to 030-4-1: Ramsar site facts are from Wikipedia lake pages and the Ramsar list PDF.
+- op-2022-gs-041-b-1: IPCC facts are from Wikipedia; ipcc.ch refused the fetch.
+- op-2022-gs-041-c-1: UNFCCC facts are from Wikipedia; unfccc.int failed.
+- op-2022-gs-042-1-1: the Climate Group pairs. The headquarters of the IEA, IRENA and ISA and the line on the Powering Past Coal Alliance are from memory.
+- op-2022-gs-042-2-1: EP100's launch partners are not confirmed on a page, and EP100 now sits inside the Climate Group's Smart Energy Coalition.
+- op-2022-gs-043-b-1: algae facts; the NCERT chapters cited for phytoplankton and algal blooms are cited from memory.
+- op-2022-gs-043-d-1: phytoremediation facts are from Wikipedia only.
+- op-2022-gs-044-2-1, 044-4-1: ozone facts are from Wikipedia ('Tropospheric ozone', 'Ozone layer').
+- op-2022-gs-044-3-1: the PM size definitions follow the CPCB NAAQS 2009 from memory, not read this session.
+- op-2022-gs-045-1-1: gucchi (Morchella esculenta) facts are from Wikipedia only.
+- op-2022-gs-046-1-1, 046-3-1: PET facts are from Wikipedia only.
+- op-2022-gs-046-4-1: PET facts are from Wikipedia. That PVC releases HCl when burnt is from memory and standard chemistry.
+- op-2022-gs-047-a-1: golden mahseer (Tor putitora) status and range are from Wikipedia; its IUCN status is time-bound.
+- op-2022-gs-048-2-1: amaranth facts (pseudocereal, C4) are from Wikipedia only.
+- op-2022-gs-048-3-1: alfalfa and berseem facts are from Wikipedia. The Wikipedia page does not state that berseem is a winter (rabi) fodder in north India.
+- op-2022-gs-049-a-1: biorock facts are from Wikipedia only.
+- op-2022-gs-049-c-1: shale gas facts are from Wikipedia only.
+- op-2022-gs-050-c-1: Miyawaki method facts are from Wikipedia only.
+- op-2022-gs-062-3-1: the GI registration years (2004-05 and 2008-09) are from Wikipedia's GI list. Kangra tea's EU GI was not confirmed, so it is not used.
+- op-2022-gs-070-1-1: that Jog Falls is on the Sharavati rests on accepted op-2024-gs-009-3-1 and standard geography.
+- op-2022-gs-070-2-1, 070-3-1: dam facts are from Wikipedia. The Kuno cheetah release is from All India Radio.
+- op-2022-gs-070-4-1: DVC facts are from Wikipedia and the DVC website.
+- op-2022-gs-075-a-1, 075-b-1: CWC and CGWB functions are time-bound (asOf December 2026).
+- op-2022-gs-075-c-1: CGWA facts are from the CAG Report No. 9 of 2021 and may be out of date; cgwa-noc.gov.in did not resolve.
+- op-2022-gs-075-d-1: that the Ken-Betwa link carries water from the Ken to the Betwa is standard but was not read on the NWDA page.
+- op-2022-gs-080-a-1: the CCPA greenwashing guidelines (October 2024) rest on Mongabay-India, a non-official source; consumeraffairs.nic.in refused the connection.
+- op-2022-gs-080-b-1: SEEA facts are from Wikipedia; seea.un.org refused the fetch.
+- op-2022-gs-088-1-1: Anatolia facts are from Wikipedia only.
+- op-2022-gs-088-2-1: facts are from Wikipedia ('Amhara Region', 'Oromia Region', 'Grand Ethiopian Renaissance Dam'). The Amhara page lists the GERD among Amhara's sites, but the GERD page puts it in Benishangul-Gumuz, so the question does not name a region for the GERD. That the Tigray war began in 2020 and that Darfur is in Sudan are standard, not read on a page.
+- op-2022-gs-088-3-1: Cabo Delgado facts are from Wikipedia only. "Indian Ocean coast" is inferred from "shoreline to the east" and Vamizi Island in the Indian Ocean.
+- op-2022-gs-088-4-1: Catalonia facts are from Wikipedia. That Valencia city is the capital of the Valencian Community is standard, not read on a page.
+- op-2022-gs-089-1-1, 089-3-1: Wild Life (Protection) Act sections 39 and 11 were read in an unofficial Delhi forest department copy. It may not show the 2022 amendment's wording (for example, how Schedule I is named in s.11(1)(a)). It does not contain the "capture/tranquillise first" proviso, so that proviso is not used.
+- op-2022-gs-090-a-1: leafcutter ant facts are from Wikipedia's 'Ant' page (the 'Leafcutter ant' page refused the fetch). That beetles form the order Coleoptera is standard, not read on a page.
+- op-2022-gs-100-1-1, 100-2-1: carbon monoxide and smog facts are cited to NCERT Class XI Chemistry 'Environmental Chemistry' from memory; the chapter was not opened this session.
+- op-2022-gs-100-4-1: the Kyoto Protocol Annex A gas list (CO2, CH4, N2O, HFCs, PFCs and SF6, with NF3 added by the Doha Amendment) is from memory. The SO2 sources are from the US EPA page.

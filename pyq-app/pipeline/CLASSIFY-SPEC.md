@@ -5,7 +5,7 @@ a time and to see which topics UPSC asks about most, year by year. Consistency m
 cleverness: the same kind of question must get the same tag in every year, or the year-by-year
 trends become noise.
 
-All paths are relative to `c:\Users\ROG\Himanshu Design\websites\Shreshtha\UPSC\pyq-app\`.
+All paths are relative to `pyq-app/`.
 
 ## The fixed lists
 

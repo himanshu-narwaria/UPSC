@@ -1,0 +1,25 @@
+# Writer doubts: 2023 polity
+
+- op-2023-gs-031-a-1: The maxims (nemo judex / audi alteram partem) are from standard texts, not a primary source. Article 311 text was checked on the Legislative Department copy.
+- op-2023-gs-031-b-1: The Gopalan holding (Article 21 protects against executive action only; due process rejected) is from Laxmikanth. I did not open the judgment.
+- op-2023-gs-031-d-1: "British origin" for 'equality before law' rests on Laxmikanth's framing (Dicey). Other texts say the same, but it is a textbook classification, not a legal text.
+- op-2023-gs-032-2-1: That the Model Act has not replaced the 1894 Act "throughout India" rests on PIB (May 2023, and an August 2025 Rajya Sabha reply saying no State had confirmed adoption). I found nothing newer, so a State may have adopted it since. Statement I stays false either way, because the model works only through State enactment. asOf December 2026.
+- op-2023-gs-033-a-1: "II does not explain I" is a judgement. Both statements come from Article 37. The reason the Directive Principles are non-justiciable (lack of resources) is from Laxmikanth.
+- op-2023-gs-033-d-1: "Justice ... taken from the Russian Revolution" is Laxmikanth's attribution, a textbook claim rather than a primary source.
+- op-2023-gs-034-a-1: The First Amendment's added grounds (public order, friendly relations with foreign States, incitement to an offence) and its passage by the Provisional Parliament are from Laxmikanth. The Constitution footnotes confirm only that 19(2) was substituted, not the exact words added.
+- op-2023-gs-034-b-1: The footnotes show the entries inserted by 42nd Amendment s. 57. That five subjects were "transferred from the State List" is Laxmikanth's description. I did not open the deleted State List entries.
+- op-2023-gs-034-d-1: The 1 April 2010 date comes from the Constitution footnote. Its link to the RTE Act's commencement (explanation only) is from memory.
+- op-2023-gs-035-2-1: The NHRC text is NHRC's own compiled PDF (amended up to 2023), not India Code.
+- op-2023-gs-035-3-1: The official Law Commission pages I opened give 1955 and Setalvad but not the "non-statutory" wording. That came from a search snippet of the official site. Macaulay is called "First Law Member", not chairman: the explanation says "leading member".
+- op-2023-gs-035-4-1: The ₹50 lakh / ₹2 crore limits come from the PIB December 2025 backgrounder, which I opened. The earlier ₹1 crore / ₹10 crore limits come from the PIB December 2021 release, seen only in search results. asOf December 2026.
+- op-2023-gs-036-3-1: Statement 3 says the Constitution sets no time limit for the President on reserved State Bills. That is right on the text. In 2025, though, the Supreme Court first set timelines (State of Tamil Nadu v. Governor, April 2025), and then said in a Presidential Reference opinion (November 2025) that courts cannot impose them. The checker may want to confirm the statement still reads as cleanly false and does not invite a court-timeline argument.
+- op-2023-gs-037-2-1: Statement 1 is worded as what the Article "states", to avoid the Aadhaar / Rojer Mathew debate on whether the Speaker's certification can be reviewed by courts.
+- op-2023-gs-037-3-1: The list of three joint sittings comes from search snippets of the Rajya Sabha FAQ and from Laxmikanth. The explanation does not claim "only three ever" as of today.
+- op-2023-gs-039-1-1: The ten-State list comes from search snippets of the Ministry of Tribal Affairs Annual Report 2024-25 and a 2021 PIB release. I did not open the PDFs. asOf December 2026.
+- op-2023-gs-040-1-1: The Nagaraj and Jarnail Singh holdings are from standard texts and memory. I did not open the judgments. SCC citations are given from memory.
+- op-2023-gs-077-3-1: The POTA s. 32 wording (SP rank) is from Supreme Court judgments quoted in search results, not the Act text. The 2004 repeal date was confirmed only via search snippets (repealed in 2004, ordinance September, Act December). That UAPA was amended in 2004 to take in anti-terror provisions is from memory (explanation only).
+- op-2023-gs-080-3-1: Assembly strengths (Jharkhand 81, Tamil Nadu 234) are from memory (explanation only).
+- op-2023-gs-084-1-1 / -084-2-1: The MHA FAQ says "the Flag can be of any size" as long as the ratio is 3:2, which sits oddly with the source question's "standard sizes" key. Neither question tests sizes. The flag's adoption date (22 July 1947) comes from a PIB 2024 explainer whose other history (1931 chakra) looks wrong, and from Laxmikanth. I relied on the date only.
+- op-2023-gs-085-1-1: The 19 November 2015 notification comes from PIB search snippets. I did not open the release itself.
+- op-2023-gs-092-1-1: The RTI text is the India Code PDF. The DPDP Act, 2023 amended RTI s. 8(1)(j) only. To my knowledge, ss. 8(2) and 22 are unchanged, but I did not check a post-2025 consolidated text. asOf December 2026.
+- op-2023-gs-092-2-1: The 1 July 2024 commencement and the repeal section come from PIB and MHA search snippets.

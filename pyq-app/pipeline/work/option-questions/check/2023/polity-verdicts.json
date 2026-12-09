@@ -1,0 +1,361 @@
+[
+ {
+  "id": "op-2023-gs-031-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-031-b-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-031-d-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-032-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-032-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-033-d-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-034-a-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-034-b-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-034-c-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-034-d-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-035-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-035-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-035-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-035-4-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (b) is right as of December 2026: the 2021 Jurisdiction Rules limits (District up to Rs 50 lakh, State to Rs 2 crore, National above Rs 2 crore) are confirmed by the PIB National Consumer Day backgrounder (Dec 2025, opened) and no amending notification was found. But the limits are under live review: in Avon Elastomers v. Bajaj Allianz (order of 13 Aug 2026, listed 8 Oct 2026) the Supreme Court asked the Union to file an affidavit on anomalies in pecuniary jurisdiction and to explain the cut of the National Commission threshold from Rs 10 crore to Rs 2 crore (LiveLaw and SCC Online reports, opened 9 Dec 2026). Explanation gains one line saying so; stem, options and key unchanged; asOf December 2026 stays, and this question should be re-checked first at the next asOf scan.",
+  "leak": "none",
+  "why": "",
+  "fixed": {
+   "explanation": "Under the Consumer Protection Act, 2019, three tiers of commissions hear consumer complaints. Their pecuniary limits were revised by rules notified in December 2021:\n\n- **District Commission:** consideration paid up to ₹50 lakh.\n- **State Commission:** above ₹50 lakh and up to ₹2 crore.\n- **National Commission:** above **₹2 crore** (answer b).\n\n₹1 crore and ₹10 crore were the District and State limits when the 2019 Act first came into force. The National Commission also hears appeals from State Commissions. It is a statutory body, first set up under the Consumer Protection Act, 1986. These limits are under review: in August 2026 the Supreme Court asked the Centre to explain, among other things, why the National Commission's threshold was cut from ₹10 crore to ₹2 crore, so check the current figure before relying on it.\n\n*Made from statement 4 of UPSC 2023 GS Q35.*",
+   "facts": [
+    {
+     "claim": "Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021: District up to ₹50 lakh, State above ₹50 lakh to ₹2 crore, National above ₹2 crore; earlier District limit ₹1 crore and State limit ₹10 crore.",
+     "basis": "PIB (Department of Consumer Affairs), 30 December 2021, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1786342 (seen in search December 2026)"
+    },
+    {
+     "claim": "The same three-tier limits (up to ₹50 lakh; ₹50 lakh to ₹2 crore; above ₹2 crore) are in force; the National Commission is established by the Central Government under the Consumer Protection Act, 2019.",
+     "basis": "PIB backgrounder, National Consumer Day, December 2025, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251223743001.pdf (opened December 2026)"
+    },
+    {
+     "claim": "On 13 August 2026 the Supreme Court (Avon Elastomers (India) v. Bajaj Allianz General Insurance) directed the Union to file an affidavit on anomalies in fixing consumer fora pecuniary jurisdiction and to explain the reduction of the National Commission's pecuniary jurisdiction from Rs 10 crore under the 2019 Act to Rs 2 crore by the notification of 30 December 2021; matter listed for 8 October 2026.",
+     "basis": "LiveLaw, https://www.livelaw.in/supreme-court/supreme-court-flags-anomalies-in-fixing-consumer-fora-jurisdiction-based-on-consideration-paid-seeks-centres-response-546226 ; SCC Online blog, 24 August 2026, https://www.scconline.com/blog/post/2026/08/24/sc-on-determination-of-pecuniary-jurisdiction-of-consumer-fora/ (both opened 9 December 2026)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "op-2023-gs-036-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-036-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-036-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-037-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-037-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-037-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-039-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-039-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-040-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-040-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-077-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-077-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-077-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-080-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-080-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-080-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-080-4-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-084-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-084-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-085-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-085-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-092-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-092-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-092-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ }
+]

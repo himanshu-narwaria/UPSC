@@ -1,0 +1,387 @@
+[
+ {
+  "id": "op-2022-gs-001-b-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Explanation says the PRGT 'currently lends at zero interest'. The IMF Lending factsheet (opened 9 Dec 2026, last updated April 2025) says that from 1 May 2025 new PRGT lending is at zero interest only for the poorest PRGT-eligible members and at small subsidised rates for the others. Explanation line and fact reworded; stem, options and key (b) unchanged.",
+  "fixed": {
+   "explanation": "The IMF lends to members that face balance of payments problems. Its **concessional** window for low-income countries is the **Poverty Reduction and Growth Trust (PRGT)**, which lends at zero interest to the poorest eligible members and at small, subsidised rates to the others.\n\n- **(a)** The General Resources Account finances the IMF's non-concessional lending, such as the Extended Fund Facility and the Rapid Financing Instrument.\n- **(c)** The International Development Association is the World Bank Group's arm for the poorest countries, not a part of the IMF.\n- **(d)** The SDR Department deals with allocations of Special Drawing Rights; it does not make concessional loans.\n\nThe Rapid Credit Facility, the IMF's concessional emergency window, is also financed through the PRGT.\n\n*Made from option (b) of UPSC 2022 GS Q1.*",
+   "facts": [
+    {
+     "claim": "IMF concessional support is provided through the Poverty Reduction and Growth Trust, tailored to low-income countries; from 1 May 2025 new PRGT lending is at zero interest for the poorest PRGT-eligible members and at small subsidised rates for others; the RCF is PRGT-financed, while the RFI, EFF and SBA are financed from the General Resources Account.",
+     "basis": "IMF Factsheet 'IMF Lending' (last updated April 2025), https://www.imf.org/en/About/Factsheets/IMF-Lending (opened 9 Dec 2026)"
+    },
+    {
+     "claim": "The International Development Association is the World Bank Group institution for the poorest countries.",
+     "basis": "World Bank Group structure (standard text); also op-2025-gs-067-2-1 in the accepted 2025 set"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-001-c-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-002-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-002-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-003-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-003-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-004-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-004-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in 'debt relief for poor countries' places the G20 Common Framework under that heading, which settles source statement 2 (support for low-income countries with unsustainable debt); options b and c both stay possible."
+ },
+ {
+  "id": "op-2022-gs-005-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-005-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-006-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-006-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-007-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-007-4-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Statement II says interest and principal 'are paid in Indian rupees'. RBI's ECB directions (opened 9 Dec 2026) say that for these bonds 'for conversion to Rupee, the exchange rate shall be the rate prevailing on the date of settlement', i.e. the bonds are rupee-denominated but may be settled in foreign currency; a careful student could call II wrong. Reworded to 'fixed in Indian rupees' (true, and still explains I); explanation adjusted to match. Key (a) unchanged.",
+  "fixed": {
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nAn Indian company that raises money abroad by issuing rupee-denominated ('Masala') bonds does not face a larger repayment burden, in rupees, if the rupee depreciates.\n\n**Statement II:**  \nInterest and principal on such bonds are fixed in Indian rupees, so the exchange-rate risk is borne by the overseas investors.\n\nWhich one of the following is correct in respect of the above statements?",
+   "explanation": "**Masala bonds** are bonds issued **outside India but denominated in Indian rupees**.\n\n**Both statements are correct, and II explains I.** Because interest and principal are fixed in rupees, the issuer's liability in rupees does not change with the exchange rate; any conversion into foreign currency is made at the rate on the date of settlement. The overseas investor, who counts its return in its own currency, gets back less if the rupee falls, so it is the investor who bears the currency risk. That is why RBI's rules let overseas investors in such bonds hedge their rupee exposure.\n\nWith a dollar loan, by contrast, a rupee depreciation raises the rupee cost of repayment for the Indian borrower.\n\n*Made from statement 4 of UPSC 2022 GS Q7.*",
+   "facts": [
+    {
+     "claim": "Rupee-denominated bonds issued overseas are a permitted form of external borrowing by Indian entities; for conversion to Rupee the exchange rate is the rate prevailing on the date of settlement; overseas investors in them are eligible to hedge their exposure in Rupee through permitted derivative products.",
+     "basis": "RBI Master Direction - External Commercial Borrowings, Trade Credits and Structured Obligations, 26 Mar 2019, https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11510 (opened 9 Dec 2026; text as before the February 2026 revision of the ECB framework)"
+    },
+    {
+     "claim": "When the debt is fixed in the issuer's own currency, the exchange-rate risk falls on the foreign investor; a depreciation raises the domestic-currency cost of foreign-currency debt.",
+     "basis": "Exchange-rate arithmetic; NCERT Class XII Introductory Macroeconomics, Ch. 6 'Open Economy Macroeconomics' (exchange rate, depreciation)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-008-d-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-008-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-009-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-009-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-010-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-010-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "Blind answer disagreed (b): I took statement 1 to be false. Pass 2 shows the key (c) is right and my blind answer was wrong: RBI press release of 26 Mar 1997 (opened 9 Dec 2026) says 'Thirdly, WMA will be charged at market related interest rate' (the rate was set from the implicit yield of 91-day Treasury Bill auctions, overdraft 2 percentage points more). Nothing in the question needs changing; it fails only the blind-agreement rule.",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-061-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-063-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-063-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-064-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "All four statements checked on fsib.org.in/bureau-profile (opened 9 Dec 2026): 'constituted effective from July 01, 2022', functions (a), (d), (h). The explanation's line that the FSIB took over the Banks Board Bureau's work has no PIB or Parliament page found in two searches; judged true (the FSIB site keeps the Bureau's web theme and lists former Bureau members; widely reported) and it carries no part of the key."
+ },
+ {
+  "id": "op-2022-gs-065-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-065-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-068-d-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-068-a-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-068-b-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-068-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-071-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-071-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "CPI-IW base 2016 confirmed on an official page: RBI Bulletin Current Statistics table 'Other Consumer Price Indices' (Aug 2026, data to June 2026; source Labour Bureau) lists CPI-IW base 2016 and CPI-AL/RL base 2019; labourbureau.gov.in renders only by script. PLFS by NSO is standard."
+ },
+ {
+  "id": "op-2022-gs-071-b-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "Stem names the Office of the Economic Adviser, DPIIT as the WPI publisher, which settles pair 2 of op-2022-gs-071-a-1; judged acceptable: DPIIT is this question's item, and 071-a-1 still needs pairs 1 and 3. PIB 2267963 (3 Jun 2026) and 2272872 (15 Jun 2026) opened: base 2022-23, OPPI, trial IPPI and seven service PPIs, WPI released for five years then discontinued."
+ },
+ {
+  "id": "op-2022-gs-072-4-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "Blind answer disagreed (b): I took statement 2 (approves mining plans and mine closure plans) to be false. Pass 2 shows the key (c) is right and my blind answer was wrong: the CCO's own Functions page (opened 9 Dec 2026) says 'The CCO gives approval on Mining Plan and Mine Closure Plan under MMDR Act, 1957'; its Overview page confirms distribution and pricing were deregulated in 1996. Nothing in the question needs changing; it fails only the blind-agreement rule.",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-072-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem presupposes that the CCO brings out a statistical publication, which settles source statement 1 (CCO a major source of coal statistics) and rules out option (b); (a), (c) and (d) stay possible."
+ },
+ {
+  "id": "op-2022-gs-079-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-084-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2022-gs-084-3-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Ramagundam fact rested on an NTPC page blocked by a captcha plus a newspaper; re-grounded on PIB 1 Jul 2022 (opened). The explanation's line 'The large floating projects are in these States' is too broad (PIB names NTPC floating plants at Kayamkulam, Kerala and Simhadri, Andhra Pradesh too); reworded. Stem, options and key (c) unchanged.",
+  "fixed": {
+   "explanation": "Floating solar panels are set on reservoirs and lakes. They save land and reduce evaporation from the water they cover.\n\n- **1 is correct.** NTPC's 100 MW floating solar plant on a reservoir at Ramagundam, **Telangana**, became fully operational on 1 July 2022, then the largest in India.\n- **2 is correct.** The Omkareshwar floating solar park is in Khandwa district of **Madhya Pradesh**. In January 2025 the Government described it, with a capacity of 600 MW, as the largest floating solar park in India.\n\nNeither of these record projects is in Goa. Hence both.\n\n*Made from statement 3 of UPSC 2022 GS Q84.*",
+   "facts": [
+    {
+     "claim": "The Omkareshwar Floating Solar Park is located in Khandwa district of Madhya Pradesh; recognised as the largest floating solar park in India, with a 600 MW capacity project.",
+     "basis": "PIB (MNRE), 'Omkareshwar Floating Solar Park showcases scale and ambition of India's clean energy goals', 4 Jan 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2090177 (opened 9 Dec 2026)"
+    },
+    {
+     "claim": "NTPC declared commercial operation of the final 20 MW of the 100 MW Ramagundam Floating Solar PV Project at Ramagundam, Telangana with effect from 1 July 2022, then India's largest floating solar project, spread over 500 acres of its reservoir; NTPC also runs floating solar at Kayamkulam (Kerala) and Simhadri (Andhra Pradesh).",
+     "basis": "PIB (Ministry of Power), 'India's largest floating solar power project commissioned', 1 Jul 2022, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1838489 (opened 9 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ }
+]

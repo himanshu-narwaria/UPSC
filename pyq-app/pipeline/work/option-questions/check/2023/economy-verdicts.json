@@ -1,0 +1,357 @@
+[
+ {
+  "id": "op-2023-gs-002-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-002-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-021-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-021-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-022-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-022-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem presupposes that India's monetary policy pursues an inflation target, which settles UPSC Q22's Statement II (central banks believe monetary policy can counter rising prices) as correct and rules out option (c)."
+ },
+ {
+  "id": "op-2023-gs-024-a-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-024-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-024-c-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-024-d-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key and text are right, but every fact was grounded on the October 2021 circular, which the November 2025 consolidated Directions have replaced. Facts re-grounded on the 2025 SBR Directions (as updated to 1 July 2026; the April 2026 amendment touched only Type I NBFCs) and the 2025 Governance Directions para 43 (Upper Layer listing within three years). Facts only; stem, options and key unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Scale Based Regulation: four layers (Base, Middle, Upper, Top) by size, activity and perceived riskiness; the Middle Layer consists of all deposit taking NBFCs (NBFCs-D), irrespective of asset size, non-deposit taking NBFCs with assets of ₹1,000 crore and above, and NBFCs in specified activities including HFCs; 'The Top Layer will ideally remain empty' and is populated only if the RBI sees a substantial increase in potential systemic risk from specific Upper Layer NBFCs.",
+     "basis": "RBI, Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 (28 November 2025, updated as on 1 July 2026), paras 8-14, https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12965 (opened 9 December 2026); framework first announced in RBI circular RBI/2021-22/112 of 22 October 2021"
+    },
+    {
+     "claim": "An NBFC-UL shall be mandatorily listed within three years of its identification by the RBI in the Upper Layer.",
+     "basis": "RBI, Reserve Bank of India (Non-Banking Financial Companies – Governance) Directions, 2025 (updated as on 24 June 2026), para 43, https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=12960 (opened 9 December 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-025-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key right (RBI FAQ Id=711 opened 9 Dec 2026: fixed or floating coupon, half-yearly, gilt-edged, ZCBs issued in 1996 and not after). But 'has not issued them since' is an 'only so far' claim with asOf null, and the non-interest-bearing recapitalisation bonds of 2020-22 were widely reported as 'zero coupon': attribute the line to the RBI and date it. Explanation and asOf only.",
+  "fixed": {
+   "explanation": "Dated Government securities, with original maturities of one year or more, are long-term borrowing and so belong to the capital market.\n\n- **1 is correct.** Most dated G-Secs carry a fixed coupon, but Floating Rate Bonds, first issued in 1995, have a coupon reset at set intervals.\n- **2 is correct.** State Development Loans, the dated securities of State Governments, pay interest half-yearly, as Central dated securities do.\n- **3 is correct.** Because default risk is practically nil they are called risk-free, gilt-edged instruments.\n- **4 is not correct.** According to the RBI, the Government of India issued zero coupon bonds in 1996 and has not issued them since.\n\nHence (c).\n\n*Made from item 1 (Government bond market) of UPSC 2023 GS Q25.*",
+   "asOf": "December 2026"
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-025-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-025-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-025-4-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-026-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-026-d-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-027-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-028-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-028-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-029-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-029-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem presupposes that 'forest and ecology' was a criterion of the Fifteenth Finance Commission, which settles item 2 of UPSC Q29."
+ },
+ {
+  "id": "op-2023-gs-066-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-066-3-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Statements and key right (ss.7, 8, 9 and 2(8) of the Electricity Act, 2003). But the Act is under active amendment (draft Electricity (Amendment) Bill, 2025 released October 2025, which among other things lets governments set eligibility criteria for captive generation; no report found of it being passed as of the latest news I could open, February 2026), so the question is time-bound and needs a date. asOf only.",
+  "fixed": {
+   "asOf": "December 2026"
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-071-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-071-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem presupposes that lending to micro enterprises is a priority-sector sub-target, which points to (but does not by itself settle) statement 2 of UPSC Q71 that all MSME loans are priority sector."
+ },
+ {
+  "id": "op-2023-gs-072-1-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key right (BIS mBridge page opened 9 Dec 2026). The BIS lists the RBI among the observing members only 'as of' the October 2024 handover; the present-tense 'is among the observers' is not confirmed after that. Explanation only.",
+  "fixed": {
+   "explanation": "mBridge shows how central bank digital currencies can settle payments across borders directly between participants, without routing them through correspondent banks in another currency.\n\n- **1 is correct.** It is a multi-CBDC platform shared among participating central banks and commercial banks, for instant cross-border payments and settlement; it reached the minimum viable product stage in mid-2024.\n- **2 is not correct.** The founding participants are the Hong Kong Monetary Authority, the Bank of Thailand, the Digital Currency Institute of the People's Bank of China and the Central Bank of the UAE; the Saudi Central Bank joined in 2024. The RBI was only among its observing members when the BIS handed the project over in October 2024.\n- **3 is not correct.** It was a project of the Bank for International Settlements (BIS) Innovation Hub, which announced in October 2024 that it was handing it over to its partners.\n\nHence (b).\n\n*Made from item 1 (payments without the dollar or SWIFT) of UPSC 2023 GS Q72.*"
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-072-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-073-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-073-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-073-d-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in 'the beta of a stock' presupposes that beta is a measure attached to a stock, which rules out UPSC Q73's options (a) and (b) (a trading process and a portfolio strategy)."
+ },
+ {
+  "id": "op-2023-gs-074-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-074-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-075-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-075-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-088-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-088-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2023-gs-089-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ }
+]

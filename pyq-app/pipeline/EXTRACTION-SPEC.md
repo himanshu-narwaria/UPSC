@@ -4,7 +4,7 @@ You are transcribing one UPSC Civil Services Prelims question paper from page im
 The result feeds a study app. A mistyped word in a statement can change the correct answer, so
 accuracy of the text matters more than anything else here. Transcribe; do not tidy, correct or paraphrase.
 
-All paths below are relative to `c:\Users\ROG\Himanshu Design\websites\Shreshtha\UPSC\pyq-app\`.
+All paths below are relative to `pyq-app/`.
 Run every script from inside the `pipeline/` folder with `.venv/Scripts/python <script> ...`.
 
 Several papers are being transcribed at the same time by other agents. Keep every temporary file

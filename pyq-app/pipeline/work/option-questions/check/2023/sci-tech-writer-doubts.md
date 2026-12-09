@@ -1,0 +1,23 @@
+# sci-tech 2023: writer's doubts
+
+- op-2023-gs-011-1-1: The UCIL facts (PSU under the DAE, plants at Jaduguda and Turamdih, Tummalapalle in Andhra Pradesh) come from the Hindi text of uraniumcorp.in, which I translated myself. The English pages would not load.
+- op-2023-gs-011-2-1: That Kudankulam has Russian VVER-1000 reactors and that Tarapur 1 and 2 use imported enriched uranium rests on World Nuclear Association, which is not official. The NPCIL page confirms only the types: Kudankulam PWR, Tarapur 1 and 2 BWR.
+- op-2023-gs-018-2-1: That Statement I is false rests on UPSC's key and on standard knowledge of psychrophiles. I opened no primary page on microbes growing in sea-ice brine below 0°C.
+- op-2023-gs-018-3-1: The Acidithiobacillus bioleaching facts (about pH 2, low-grade copper ore) come from research papers seen only in search summaries (SciELO, PMC), not opened in full. The stomach pH of 1.8 is from NCERT Class 11, from memory.
+- op-2023-gs-053-1-1: The figure "about 90 per cent of carbon fibre is from PAN" comes from academic papers seen in a search summary, not opened.
+- op-2023-gs-053-2-1: The pyrolysis and thermoset recycling facts come from academic and PNNL sources seen in a search summary, not opened.
+- op-2023-gs-054-1-1: Many modern airbags use non-azide propellants. The stem is framed "if the chemical is sodium azide", so the key holds, but the critic may want a note on this.
+- op-2023-gs-056-1-1: The Leavitt period-luminosity relation and Hubble's use of it on Andromeda come from a NASA Cosmic Times page seen in a search summary, not opened directly.
+- op-2023-gs-056-3-1: That InPTA uses the uGMRT comes from arXiv papers seen in a search summary. Jocelyn Bell is deliberately not named; the Nobel release credits only Hewish. "Near Pune" means Khodad, about 80 km north.
+- op-2023-gs-057-a-1: SouthPAN is current-affairs material and may be judged near-trivia. Its status (early services since September 2022, certified services planned for 2028) is time-bound and dated December 2026.
+- op-2023-gs-057-b-1: The Shavit facts (first flight 1988, Palmachim) rest on Wikipedia; the press sites refused fetches. It is open to question whether Canadarm2 and Alouette 1 count as standard preparation.
+- op-2023-gs-057-d-1: That BeiDou went global in 2020 and Galileo is global comes from the gps.gov page, which may be dated; beidou.gov.cn refused the connection.
+- op-2023-gs-058-1-1: The Nirbhay claims (turbofan, 100 m cruise altitude) reuse the PIB sources of accepted question op-2025-gs-046-c-1; I did not reopen them.
+- op-2023-gs-058-2-1: PIB calls Agni-5 a "long range ballistic missile" (2018) and an "Intermediate Range Ballistic Missile" (August 2025). So the question avoids "ICBM" and range figures, though UPSC's own note calls it intercontinental-range.
+- op-2023-gs-058-2-2: The platforms (land, ship, air, submarine) are taken from the names of the BrahMos site's platform pages. The Philippines export contract is from the BrahMos site; delivery status is not asserted.
+- op-2023-gs-060-2-1: The key (b) depends on judging that the NOx statement does not explain blending. I think that is sound, but the critic may find the pairing weak.
+- op-2023-gs-070-b-1: The hybridoma distractor is grounded on accepted question op-2025-gs-048-1-1, not on a primary page.
+- op-2023-gs-070-c-1: The NCERT tissue-culture section ('Strategies for Enhancement in Food Production') was removed from the rationalised Class 12 book. It is still standard text, cited from memory.
+- op-2023-gs-099-1-1: The Haber process facts are cited from memory: NCERT Class 11 'Equilibrium' and the pre-2023 Class 12 p-block chapter (about 200 atm).
+- op-2023-gs-099-2-1: That most hydrogen used by Indian refineries is grey hydrogen from steam methane reforming (9 to 12 t CO₂ per t H₂) rests on Oil & Gas Journal, which is not official. Dated December 2026.
+- op-2023-gs-099-3-1: The blast-furnace chemistry is from the pre-2023 NCERT Class 12 metallurgy chapter, from memory. The Steel Ministry hydrogen-DRI pilots (PIB PRID 2088827) and the DRI definition were seen in search summaries, not opened. "India is a leading producer of sponge iron" rests on the 2019-20 Annual Report.
