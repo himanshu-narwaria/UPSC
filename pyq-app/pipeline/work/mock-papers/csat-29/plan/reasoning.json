@@ -1,0 +1,242 @@
+{
+ "group": "reasoning",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2029-csat",
+ "questions": 26,
+ "slots": [
+  {
+   "slot": "cs29-reasoning-01",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a two-digit number, from facts about its digits"
+  },
+  {
+   "slot": "cs29-reasoning-02",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the direction, or the distance, of one place from another"
+  },
+  {
+   "slot": "cs29-reasoning-03",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "how many in a group like both of two things"
+  },
+  {
+   "slot": "cs29-reasoning-04",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the time two workers, or two pipes, take together"
+  },
+  {
+   "slot": "cs29-reasoning-05",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the value of an expression in x and y, where x and y themselves may not be fixed"
+  },
+  {
+   "slot": "cs29-reasoning-06",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "what a word or a sign stands for in a code"
+  },
+  {
+   "slot": "cs29-reasoning-07",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the rank of a student in a class"
+  },
+  {
+   "slot": "cs29-reasoning-08",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the amount of one ingredient in a mixture"
+  },
+  {
+   "slot": "cs29-reasoning-09",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "how many items of each of two kinds were bought, where only whole numbers are possible"
+  },
+  {
+   "slot": "cs29-reasoning-10",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "a series of fractions, or of pairs, in which two sequences run together"
+  },
+  {
+   "slot": "cs29-reasoning-11",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a word turned into a number by a rule on the places of its letters in the alphabet"
+  },
+  {
+   "slot": "cs29-reasoning-12",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the group of numbers that does not follow the rule the others follow"
+  },
+  {
+   "slot": "cs29-reasoning-13",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a series in which letters and numbers move together"
+  },
+  {
+   "slot": "cs29-reasoning-14",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a pair of numbers related by a rule: which other pair follows the same rule"
+  },
+  {
+   "slot": "cs29-reasoning-15",
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "how many times in a day, or the first time after a given hour, the hands of a clock are together, opposite or at right angles"
+  },
+  {
+   "slot": "cs29-reasoning-16",
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a month that has five of one weekday: the weekday of a given date"
+  },
+  {
+   "slot": "cs29-reasoning-17",
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the next year that has the same calendar as a given year"
+  },
+  {
+   "slot": "cs29-reasoning-18",
+   "subject": "reasoning",
+   "topic": "directions",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "which way a person faces after a series of turns given in degrees, clockwise and anticlockwise"
+  },
+  {
+   "slot": "cs29-reasoning-19",
+   "subject": "reasoning",
+   "topic": "directions",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a shadow at sunrise or sunset used to fix a direction, or four houses placed by clues"
+  },
+  {
+   "slot": "cs29-reasoning-20",
+   "subject": "reasoning",
+   "topic": "sets-venn",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the least possible number who have all three of three things, from the numbers who have each"
+  },
+  {
+   "slot": "cs29-reasoning-21",
+   "subject": "reasoning",
+   "topic": "syllogism-statements",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "statements and two conclusions, one of which is only possible and not certain"
+  },
+  {
+   "slot": "cs29-reasoning-22",
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "three persons, one of whom always lies, or three statements of which exactly one is false: what follows"
+  },
+  {
+   "slot": "cs29-reasoning-23",
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "six persons at a round table facing the centre, placed by clues about their neighbours"
+  },
+  {
+   "slot": "cs29-reasoning-24",
+   "subject": "reasoning",
+   "topic": "blood-relations",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a relation stated in a roundabout way ('the only son of my father's sister'): how the two are related"
+  },
+  {
+   "slot": "cs29-reasoning-25",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "pairs-code",
+   "angle": "four kinds of listening (for example appreciative, empathetic, critical, comprehensive) matched with a situation each"
+  },
+  {
+   "slot": "cs29-reasoning-26",
+   "subject": "data-interpretation",
+   "topic": "tables",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "a small table with rows and columns of counts (for example departments by year): a question on a share or a rate of growth needing two or three steps"
+  },
+  {
+   "slot": "cs29-reasoning-s1",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the speed of a train, or the length of a platform"
+  },
+  {
+   "slot": "cs29-reasoning-s2",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "a letter series in which the gap between letters grows"
+  },
+  {
+   "slot": "cs29-reasoning-s3",
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the weekday of a date in another month of the same year"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Writer's doubts: csat-28, reasoning
+
+- cs28-reasoning-04: departs a little from the angle. The value of the expression is asked through four options that are themselves short expressions in the same code (only "6 + 4" decodes to 24), so that the slot is hard without a doubtful stem. Please check that all-at-once replacement and the stated order of operations leave only (d), and say if the level should be "medium".
+- cs28-reasoning-05: only two rows of the table are complete, and in principle many rules fit two rows. The stem therefore says that the third number comes from the first two by one rule, and a program found "square minus square" to be the only one of 12,393 simple rules that fits both rows. A checker who finds another natural rule that gives 14, 48 or 70 should reject it.
+- cs28-reasoning-08: the key (a) depends on Statement II leaving B's sex open, so that B may be A's mother herself. If a checker holds that Statement II also answers "how is B related to A", the question fails; I do not think that reading is fair, since "mother" and "maternal uncle" are different answers.
+- cs28-reasoning-09: sure of the key (c); the doubt is only the level, set as hard (three sign cases and a trap that reverses the answer).
+- cs28-reasoning-13 and cs28-reasoning-17: the option "It cannot be determined" has four words against one-letter options, as UPSC does in 2025-csat-049; it is a wrong option in both.
+- cs28-reasoning-15: a third day (Wednesday) is added to the angle so that each wrong option is a different mistake; "below the danger mark" is used to mean "not above".
+- cs28-reasoning-16: no doubt about the key (Monday, by Python's calendar). The stem was worded away from the first mock's calendar question (mk-2027-csat-028), which used the same sentence pattern and 26 January.
+- cs28-reasoning-19: a definition match on four of the "seven Cs"; the honest level may be easy rather than medium.
+- cs28-reasoning-20: the one question here that neither a program nor a bare definition settles. It matches four ways of taking a decision with situations, and each situation carries one phrase that points the wrong way. I checked each row against all four ways and found one fit each (row 4 says the head's time is needed elsewhere, to shut out "consult the member and decide"), but the key rests on the textbook account of decision styles. If any row seems arguable, reject it and use spare s3. Level set as hard, as the slot asks; it may be medium.
+- cs28-reasoning-s3: a definition match; the honest level may be easy rather than medium.
+- Data sufficiency (07 to 11 and s1): UPSC's 2026 options are used word for word, so the option lengths differ; (d) is read as "not even with both statements together".

@@ -1,0 +1,153 @@
+{
+ "group": "compB",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2027-csat-2",
+ "passageWords": "90-160 words, as in 2026",
+ "questions": 12,
+ "slots": [
+  {
+   "slot": "cs27b-compB-p01-q1",
+   "passage": "cs27b-compB-p01",
+   "theme": "Rising prices and who bears them",
+   "subject": "comprehension",
+   "topic": "statement-check",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p01-q2",
+   "passage": "cs27b-compB-p01",
+   "theme": "Rising prices and who bears them",
+   "subject": "comprehension",
+   "topic": "inference",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "spare": false,
+   "ask": "As 2024 and 2026 ask it: two to four numbered inferences or conclusions and an answer code (see 'inference-code' in the spec)."
+  },
+  {
+   "slot": "cs27b-compB-p02-q1",
+   "passage": "cs27b-compB-p02",
+   "theme": "Power to local governments: funds, functions and staff",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "easy",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p02-q2",
+   "passage": "cs27b-compB-p02",
+   "theme": "Power to local governments: funds, functions and staff",
+   "subject": "comprehension",
+   "topic": "statement-check",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p03-q1",
+   "passage": "cs27b-compB-p03",
+   "theme": "Basic research and the demand for quick results",
+   "subject": "comprehension",
+   "topic": "inference",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false,
+   "ask": "As 2024 and 2026 ask it: two to four numbered inferences or conclusions and an answer code (see 'inference-code' in the spec)."
+  },
+  {
+   "slot": "cs27b-compB-p03-q2",
+   "passage": "cs27b-compB-p03",
+   "theme": "Basic research and the demand for quick results",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p04-q1",
+   "passage": "cs27b-compB-p04",
+   "theme": "Hidden hunger: enough food but poor nutrition",
+   "subject": "comprehension",
+   "topic": "statement-check",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p04-q2",
+   "passage": "cs27b-compB-p04",
+   "theme": "Hidden hunger: enough food but poor nutrition",
+   "subject": "comprehension",
+   "topic": "inference",
+   "format": "direct",
+   "difficulty": "easy",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p05-q1",
+   "passage": "cs27b-compB-p05",
+   "theme": "Disasters: natural hazards and human choices",
+   "subject": "comprehension",
+   "topic": "inference",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false,
+   "ask": "As 2024 and 2026 ask it: two to four numbered inferences or conclusions and an answer code (see 'inference-code' in the spec)."
+  },
+  {
+   "slot": "cs27b-compB-p05-q2",
+   "passage": "cs27b-compB-p05",
+   "theme": "Disasters: natural hazards and human choices",
+   "subject": "comprehension",
+   "topic": "statement-check",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p06-q1",
+   "passage": "cs27b-compB-p06",
+   "theme": "Examinations and what they measure",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "hard",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p06-q2",
+   "passage": "cs27b-compB-p06",
+   "theme": "Examinations and what they measure",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs27b-compB-p07-q1",
+   "passage": "cs27b-compB-p07",
+   "theme": "Tourism and the places it changes",
+   "subject": "comprehension",
+   "topic": "inference",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "spare": true,
+   "ask": "As 2024 and 2026 ask it: two to four numbered inferences or conclusions and an answer code (see 'inference-code' in the spec)."
+  },
+  {
+   "slot": "cs27b-compB-p07-q2",
+   "passage": "cs27b-compB-p07",
+   "theme": "Tourism and the places it changes",
+   "subject": "comprehension",
+   "topic": "statement-check",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": true
+  }
+ ]
+}

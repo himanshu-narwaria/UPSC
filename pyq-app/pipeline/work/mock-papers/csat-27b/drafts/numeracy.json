@@ -1,0 +1,644 @@
+{
+ "group": "numeracy",
+ "passages": [],
+ "questions": [
+  {
+   "slot": "cs27b-numeracy-01",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "interest",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "On a certain sum of money, the simple interest for 2 years at a certain rate per annum is ₹2,400. The compound interest on the same sum for 2 years at the same rate, compounded annually, is ₹2,544. What is the sum?",
+   "options": {
+    "a": "₹5,000",
+    "b": "₹10,000",
+    "c": "₹20,000",
+    "d": "₹40,000"
+   },
+   "answer": "b",
+   "explanation": "Simple interest is the same every year, so it is ₹2,400 ÷ 2 = ₹1,200 a year. Compound interest also gives ₹1,200 in the first year; in the second year it gives ₹1,200 plus interest on the first year's ₹1,200.\n\n- Extra = 2,544 − 2,400 = ₹144. This is one year's interest on ₹1,200.\n- Rate = 144 ÷ 1,200 = 12% per annum.\n- Sum = one year's interest ÷ rate = 1,200 ÷ 0.12 = ₹10,000.\n\nCheck: 10,000 × 1.12 × 1.12 = 12,544, so the compound interest is ₹2,544.\n\n₹20,000 takes the rate as 144 ÷ 2,400 = 6% and then divides 1,200 by it. ₹40,000 also divides the whole ₹2,400 by 6%. ₹5,000 divides one year's interest by two years' rate (24%).\n\n**Method:** for two years, compound interest minus simple interest is one year's interest on the first year's interest.",
+   "working": "Solved by hand as in the explanation (2Pr = 2,400 and 2Pr + Pr² = 2,544 give r = 0.12, P = 10,000). Program (verify1.py, block 01) tried every sum from ₹100 to ₹1,00,000 in steps of ₹100 with every rate from 0.5% to 50% in steps of 0.5%, in exact fractions, and kept those with SI = 2,400 and CI = 2,544: it printed only (10000, 12.0)."
+  },
+  {
+   "slot": "cs27b-numeracy-02",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In the six-digit number 7A31B6, A and B are digits. If the number is divisible by 88, what is the value of A × B?",
+   "options": {
+    "a": "4",
+    "b": "6",
+    "c": "9",
+    "d": "18"
+   },
+   "answer": "d",
+   "explanation": "88 = 8 × 11, and 8 and 11 share no factor, so the number must pass both tests.\n\n- Test for 8: the last three digits, 1B6, must be divisible by 8. Only 136 and 176 are, so B = 3 or 7.\n- Test for 11: (7 + 3 + B) − (A + 1 + 6) = B − A + 3 must be 0 or a multiple of 11.\n- B = 3 gives A = 6. B = 7 would need A = 10 or −1: not digits.\n\nSo A × B = 6 × 3 = 18 (the number is 763136).\n\n6 wrongly makes the sum of all the digits a multiple of 11 (A = 2, B = 3). 4 and 9 check only the last two digits (the test for 4), which lets in B = 1 and B = 9.\n\n**Method:** for a divisor made of two co-prime factors, apply both tests: for 8 the last three digits, for 11 the difference of the sums of alternate digits.",
+   "working": "Solved by hand with the two tests. Program (verify1.py, block 02) tried all 100 pairs (A, B) from 0-9 and kept those with 7A31B6 % 88 == 0: it printed only (6, 3, 763136), product 18. It also printed the values of B that pass the test for 8 ([3, 7]) and the pairs the two wrong routes give: digit-sum route (2, 3) and (9, 7); test-for-4 route (4, 1), (6, 3), (8, 5), (1, 9)."
+  },
+  {
+   "slot": "cs27b-numeracy-03",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A motorist has to cover a distance of 210 km. He covers the first 90 km at a uniform speed of 45 km per hour. At what uniform speed must he cover the remaining 120 km so that his average speed for the whole journey is 60 km per hour?",
+   "options": {
+    "a": "71.25 km per hour",
+    "b": "75 km per hour",
+    "c": "80 km per hour",
+    "d": "90 km per hour"
+   },
+   "answer": "c",
+   "explanation": "Average speed is total distance ÷ total time, so first find the time the whole journey may take.\n\n- Whole journey at an average of 60 km per hour: 210 ÷ 60 = 3.5 hours.\n- First 90 km at 45 km per hour: 2 hours.\n- Time left for the last 120 km: 1.5 hours.\n- Speed needed = 120 ÷ 1.5 = 80 km per hour.\n\n75 comes from averaging the two speeds, (45 + 75) ÷ 2 = 60; that would be right only if he drove for equal times at each speed. 90 comes from the formula for two equal distances, 2 × 45 × 90 ÷ (45 + 90) = 60, but the two parts here are 90 km and 120 km. 71.25 weights the speeds by distance, which is not how speeds average either.\n\n**Method:** never average speeds directly; work with total distance and total time.",
+   "working": "Solved by hand: time allowed 3.5 h, used 2 h, so 120 km in 1.5 h. Program (verify1.py, block 03) computed 120 ÷ (210/60 − 90/45) in exact fractions and printed 80; it then put each option (71.25, 75, 80, 90) back into total distance ÷ total time and printed averages 57.0, 58.33, 60.0 and 63.0, so only 80 gives 60. It also printed the three mistakes: 75 (simple mean of the speeds), 90 (formula for two equal distances) and 285/4 = 71.25 (speeds weighted by distance)."
+  },
+  {
+   "slot": "cs27b-numeracy-04",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "sequences",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A pump is used to empty a pond that holds 4,000 kilolitres of water. On the first day the pump removes 400 kilolitres. As the water level falls, on each later day it removes 20 kilolitres less than it did on the day before. No water enters or leaves the pond in any other way. After how many days of pumping will the pond be empty?",
+   "options": {
+    "a": "10",
+    "b": "16",
+    "c": "21",
+    "d": "25"
+   },
+   "answer": "b",
+   "explanation": "The daily amounts form an arithmetic progression: 400, 380, 360, ... (first term 400, common difference −20).\n\n- Sum of the first n terms = n/2 × [2 × 400 − 20(n − 1)] = n(410 − 10n).\n- Set it equal to 4,000: n<sup>2</sup> − 41n + 400 = 0, so (n − 16)(n − 25) = 0.\n- The pond is empty as soon as the total first reaches 4,000, which is at n = 16. (The 16th day removes the last 100 kilolitres.)\n\n25 is the trap. It satisfies the equation, but only because after the 21st day the formula makes the daily amount negative, as if water were poured back. 21 is the day on which the daily amount would fall to zero. 10 ignores the daily fall (4,000 ÷ 400).\n\n**Method:** when the sum of a decreasing arithmetic progression gives two roots, take the first one reached and check that every term used is positive.",
+   "working": "Solved by hand with the sum formula (roots 16 and 25). Program (verify1.py, block 04) pumped day by day, subtracting 400, 380, 360, ... from 4,000 and checking that each day's amount is positive: it printed 220 left after day 14, 100 after day 15 and 0 after day 16, so 'empty at the end of day 16'. It also printed the roots [16, 25] and the day [21] on which the daily amount would be zero."
+  },
+  {
+   "slot": "cs27b-numeracy-05",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "geometry-mensuration",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A rectangular lawn is 30 m long and 20 m wide. A path of uniform width 2 m runs all around the lawn, on the outside. What is the area of the path?",
+   "options": {
+    "a": "104 sq m",
+    "b": "184 sq m",
+    "c": "200 sq m",
+    "d": "216 sq m"
+   },
+   "answer": "d",
+   "explanation": "Area of the path = area of the outer rectangle (lawn with path) − area of the lawn.\n\n- The path adds 2 m at both ends of each side, so the outer rectangle is (30 + 4) m by (20 + 4) m, that is 34 m × 24 m = 816 sq m.\n- Lawn: 30 × 20 = 600 sq m.\n- Path: 816 − 600 = 216 sq m.\n\n200 sq m is perimeter × width (100 × 2); it leaves out the four corner squares of 2 m × 2 m. 184 sq m is the answer for a path laid inside the lawn (600 − 26 × 16). 104 sq m adds the width at only one end of each side (32 × 22 − 600).\n\n**Method:** for a border of even width w, add 2w to each dimension (outside) or take 2w from each (inside), then subtract the two areas.",
+   "working": "Solved by hand: 34 × 24 − 30 × 20 = 216. Program (verify1.py, block 05) counted the unit squares of the 34 × 24 outer rectangle that lie outside the 30 × 20 lawn: it printed 216. It also printed the three mistakes: 200 (no corners), 184 (path inside), 104 (1 m each side)."
+  },
+  {
+   "slot": "cs27b-numeracy-06",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A motorboat takes 4 hours to travel downstream from P to Q and 6 hours to return upstream from Q to P. The speed of the boat in still water and the speed of the stream are both constant. How long would a raft, drifting with the stream, take to float from P to Q?",
+   "options": {
+    "a": "5 hours",
+    "b": "10 hours",
+    "c": "12 hours",
+    "d": "24 hours"
+   },
+   "answer": "d",
+   "explanation": "Call the distance from P to Q d. No actual distance is needed.\n\n- Downstream speed = boat + stream = d/4.\n- Upstream speed = boat − stream = d/6.\n- Subtract: 2 × stream = d/4 − d/6 = d/12, so the speed of the stream is d/24.\n\nA raft has no speed of its own; it moves at the speed of the stream, so it takes d ÷ (d/24) = 24 hours. (Try d = 24 km: 6 km per hour down, 4 km per hour up, stream 1 km per hour.)\n\n12 hours forgets to halve the difference of the two speeds. 10 hours adds the two times and 5 hours averages them; neither has any basis.\n\n**Method:** speed of the stream = (downstream speed − upstream speed) ÷ 2; speed of the boat in still water = (their sum) ÷ 2.",
+   "working": "Solved by hand as in the explanation. Program (verify1.py, block 06) took four different distances (12, 24, 60 and 120 km), worked out the boat and stream speeds from the two times in exact fractions, and divided the distance by the stream speed: it printed 24 hours for every distance."
+  },
+  {
+   "slot": "cs27b-numeracy-07",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many integers from 1 to 250 (both inclusive) are divisible by none of the numbers 2, 3 and 7?",
+   "options": {
+    "a": "7",
+    "b": "71",
+    "c": "76",
+    "d": "179"
+   },
+   "answer": "b",
+   "explanation": "Count the numbers divisible by at least one of 2, 3 and 7, then take that from 250.\n\n- Divisible by 2: 125; by 3: 83; by 7: 35. Total 243.\n- Counted twice: multiples of 6 (41), of 14 (17) and of 21 (11). Take away 69.\n- Multiples of 42 (5 of them) were added three times and taken away three times, so add them back: 243 − 69 + 5 = 179.\n- Divisible by none: 250 − 179 = 71.\n\n179 answers the opposite question. 76 forgets to add back the multiples of 42. 7 takes away 243 without correcting for any overlap.\n\n**Method:** inclusion and exclusion for three sets: add the singles, subtract the pairs (using LCMs), add the triple; 'none' is the total minus this.",
+   "working": "Solved by hand by inclusion and exclusion. Program (verify1.py, block 07) tested every integer from 1 to 250 for n % 2, n % 3 and n % 7 all non-zero: it printed 71 (and 179 divisible by at least one). It also printed the terms 125, 83, 35, 41, 17, 11, 5 and the two mistakes: 76 without the triple term, 7 without any overlap."
+  },
+  {
+   "slot": "cs27b-numeracy-08",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Two trains P and Q run on parallel tracks, each at a constant speed, and P is the faster. Train P is 240 m long and passes a signal pole in 8 seconds. When the two trains run in opposite directions, they cross each other completely in 10 seconds. When they run in the same direction, P takes 50 seconds to pass Q completely. What is the length of train Q?",
+   "options": {
+    "a": "200 m",
+    "b": "240 m",
+    "c": "260 m",
+    "d": "500 m"
+   },
+   "answer": "c",
+   "explanation": "To pass each other completely, two trains must cover the sum of their lengths at their relative speed.\n\n- Speed of P = 240 ÷ 8 = 30 m per second. Let Q's speed be q m per second and the sum of the two lengths S metres.\n- Opposite directions: S = (30 + q) × 10.\n- Same direction: S = (30 − q) × 50.\n- Equate: 300 + 10q = 1,500 − 50q, so q = 20 and S = 500 m.\n- Length of Q = 500 − 240 = 260 m.\n\n500 m is the sum of the two lengths, not the length of Q. 240 m assumes the trains are equally long. 200 m is only the distance Q itself travels in the 10 seconds.\n\n**Method:** relative speed is the sum of the speeds in opposite directions and their difference in the same direction; the distance to cover is always the sum of the two lengths.",
+   "working": "Solved by hand with the two equations. Program (verify1.py, block 08) tried every speed of Q from 0.1 to 29.9 m/s in steps of 0.1 and every length of Q from 1 to 2,000 m, in exact fractions, keeping those with (30 + q) × 10 = 240 + L and (30 − q) × 50 = 240 + L: it printed only (20.0, 260)."
+  },
+  {
+   "slot": "cs27b-numeracy-09",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A trader mixes tea costing ₹320 per kg with tea costing ₹400 per kg. He sells the mixture at ₹420 per kg and makes a profit of 20% on his cost. In what ratio, by weight, did he mix the two (cheaper tea : dearer tea)?",
+   "options": {
+    "a": "5 : 3",
+    "b": "3 : 5",
+    "c": "4 : 1",
+    "d": "1 : 4"
+   },
+   "answer": "a",
+   "explanation": "First find what a kilogram of the mixture cost him, then use alligation.\n\n- The selling price, ₹420, is 120% of the cost, so the mixture cost 420 ÷ 1.2 = ₹350 per kg.\n- The cheaper tea is 350 − 320 = 30 below this; the dearer tea is 400 − 350 = 50 above it.\n- The quantities are in the inverse ratio of these gaps: cheaper : dearer = 50 : 30 = 5 : 3.\n\nCheck: (5 × 320 + 3 × 400) ÷ 8 = 2,800 ÷ 8 = 350.\n\n3 : 5 puts the gaps the wrong way round; more of the cheaper tea is needed because 350 is nearer to 320. 4 : 1 comes from taking 20% off the selling price (₹336) instead of dividing by 1.2, and 1 : 4 reverses that.\n\n**Method:** alligation: the two quantities are in the inverse ratio of the distances of their prices from the mean price; find the mean cost price first.",
+   "working": "Solved by hand by alligation and checked by the weighted mean. Program (verify1.py, block 09) computed the cost 420 ÷ 1.2 = 350 in exact fractions and the gaps 50 : 30, then for each of the four option ratios worked out the cost per kg of the mixture and the profit at ₹420: 5:3 gives cost 350 and profit exactly 20.0%; 3:5 gives 13.5%, 4:1 gives 25.0% and 1:4 gives 9.4%."
+  },
+  {
+   "slot": "cs27b-numeracy-10",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A two-digit number is added to the number obtained by reversing its digits. Which one of the following cannot be the sum?",
+   "options": {
+    "a": "77",
+    "b": "121",
+    "c": "187",
+    "d": "209"
+   },
+   "answer": "d",
+   "explanation": "Write the number as 10a + b, where a and b are its digits. The reversed number is 10b + a.\n\n- Sum = 11a + 11b = 11 × (a + b): always a multiple of 11.\n- a + b is the sum of two digits, so it cannot be more than 9 + 9 = 18. The largest possible sum is 11 × 18 = 198 (99 + 99).\n- 77 = 11 × 7 (for example 25 + 52); 121 = 11 × 11 (38 + 83); 187 = 11 × 17 (89 + 98).\n- 209 = 11 × 19 would need two digits adding up to 19, which is impossible.\n\nAll four options are multiples of 11, so that test alone does not settle the question; the limit on a + b does.\n\n**Method:** a two-digit number plus its reverse is 11 × (sum of the digits); their difference is 9 × (difference of the digits).",
+   "working": "Solved by hand: sum = 11(a + b) with a + b at most 18. Program (verify1.py, block 10) added every two-digit number from 10 to 99 to its reverse and listed the distinct sums: 11, 22, ..., 198 (every multiple of 11 up to 198). It printed 77, 121 and 187 as possible (with examples 16 + 61, 29 + 92, 89 + 98) and 209 as not possible; the result is the same if numbers ending in 0 are left out."
+  },
+  {
+   "slot": "cs27b-numeracy-11",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the smallest positive integer which leaves remainders 7, 9 and 13 when divided by 10, 12 and 16, respectively?",
+   "options": {
+    "a": "117",
+    "b": "237",
+    "c": "243",
+    "d": "477"
+   },
+   "answer": "b",
+   "explanation": "Look at how far each remainder falls short of its divisor.\n\n- 10 − 7 = 3, 12 − 9 = 3 and 16 − 13 = 3. So the number is 3 less than a multiple of 10, of 12 and of 16.\n- It is therefore 3 less than a common multiple of the three. The least common multiple of 10, 12 and 16 is 240.\n- Smallest number = 240 − 3 = 237.\n\nCheck: 237 = 23 × 10 + 7 = 19 × 12 + 9 = 14 × 16 + 13.\n\n477 (= 480 − 3) leaves the same remainders but is not the smallest. 243 adds 3 instead of subtracting it and leaves remainder 3 each time. 117 takes the LCM as 120, but 120 is not a multiple of 16.\n\n**Method:** when divisor − remainder is the same number k for every divisor, the number is (a common multiple of the divisors) − k; the smallest is LCM − k.",
+   "working": "Solved by hand: LCM(10, 12, 16) = 240, less 3. Program (verify1.py, block 11) tested every integer from 1 to 999 for n % 10 == 7, n % 12 == 9 and n % 16 == 13: it printed [237, 477, 717, 957], so the smallest is 237. It also printed the remainders of each option: 117 gives 7, 9, 5; 243 gives 3, 3, 3; 477 gives 7, 9, 13 (fits but is not the smallest)."
+  },
+  {
+   "slot": "cs27b-numeracy-12",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Meena pays exactly ₹97 using only ₹5 coins and ₹2 coins, with at least one coin of each kind. In how many different ways (different numbers of the two kinds of coin) can she do this if she uses more ₹2 coins than ₹5 coins?",
+   "options": {
+    "a": "7",
+    "b": "8",
+    "c": "10",
+    "d": "13"
+   },
+   "answer": "a",
+   "explanation": "Let x be the number of ₹5 coins and y the number of ₹2 coins: 5x + 2y = 97.\n\n- 2y is even and 97 is odd, so 5x is odd: x must be odd.\n- x = 1, 3, 5, 7, 9, 11, 13, 15, 17, 19 give y = 46, 41, 36, 31, 26, 21, 16, 11, 6, 1. That is 10 ways in all.\n- More ₹2 coins than ₹5 coins means y > x. This holds up to x = 13 (with y = 16) and fails from x = 15 (with y = 11) onwards.\n- So x = 1, 3, 5, 7, 9, 11, 13: 7 ways.\n\n10 forgets the last condition. 13 counts every x from 1 to 13 without noticing that x must be odd. 8 lets in x = 15, where there are only 11 ₹2 coins.\n\n**Method:** for ax + by = c in whole numbers, use odd and even (or divisibility) to find the step between solutions, list them, then apply any further condition.",
+   "working": "Solved by hand by listing. Program (verify1.py, block 12) tried every x from 1 to 19 and y from 1 to 48 with 5x + 2y = 97: it printed the 10 pairs (1,46), (3,41), (5,36), (7,31), (9,26), (11,21), (13,16), (15,11), (17,6), (19,1), and 7 of them with y > x. It also confirmed there is no way with only one kind of coin, so 'at least one of each' does not change the count."
+  },
+  {
+   "slot": "cs27b-numeracy-13",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "The price of cooking gas rose by 25%. A family then cut its monthly use of gas by 4 kg and found that its monthly spending on gas was only 5% more than before the price rise. How many kilograms of gas does the family now use in a month?",
+   "options": {
+    "a": "16",
+    "b": "20",
+    "c": "21",
+    "d": "25"
+   },
+   "answer": "c",
+   "explanation": "Spending = price × quantity, so the two changes multiply.\n\n- New price = 1.25 × old price. New spending = 1.05 × old spending.\n- So new quantity = 1.05 ÷ 1.25 = 0.84 of the old quantity: a cut of 16%.\n- The cut is 4 kg, so 16% of the old quantity is 4 kg and the old quantity was 25 kg.\n- The family now uses 25 − 4 = 21 kg.\n\nCheck: 21 × 1.25 = 26.25, which is 1.05 × 25.\n\n25 is the earlier use; the question asks for the present use. 20 treats the cut as 25% − 5% = 20% of the earlier use (4 ÷ 0.20), and 16 is what would then be left.\n\n**Method:** for price × quantity, divide the factor for spending by the factor for price to get the factor for quantity; the percentages are not simply subtracted.",
+   "working": "Solved by hand: quantity factor 1.05/1.25 = 0.84, so 0.16q = 4. Program (verify1.py, block 13) tried every earlier use from 4.1 kg to 200 kg in steps of 0.1 kg, in exact fractions, keeping those with 1.25 × (q − 4) = 1.05 × q: it printed only q = 25, present use 21. It also printed the result of the 'spending unchanged' mistake: earlier use 20."
+  },
+  {
+   "slot": "cs27b-numeracy-14",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many zeros are there at the end of the product of all the even numbers from 2 to 100, that is, of 2 × 4 × 6 × ... × 100?",
+   "options": {
+    "a": "10",
+    "b": "11",
+    "c": "12",
+    "d": "24"
+   },
+   "answer": "c",
+   "explanation": "Each zero at the end needs one 2 and one 5. Take a 2 out of each of the 50 numbers: the product is 2<sup>50</sup> × (1 × 2 × 3 × ... × 50).\n\n- Factors of 2 are plentiful, so count the factors of 5 in 1 × 2 × ... × 50.\n- Multiples of 5 up to 50: ten of them (5, 10, ..., 50), one 5 each.\n- 25 and 50 are multiples of 25 and give one more 5 each: 2 more.\n- Total 12 fives, so 12 zeros.\n\n11 counts the zeros that can be seen (one each in 10, 20, ..., 90 and two in 100) and misses the second 5 hidden in 50 = 2 × 5 × 5. 10 counts only the numbers ending in 0. 24 is the answer for 1 × 2 × 3 × ... × 100.\n\n**Method:** zeros at the end = the smaller of the numbers of 2s and 5s among the prime factors; count the 5s through multiples of 5, then of 25.",
+   "working": "Solved by hand: 2^50 × 50!, and 50! has 10 + 2 = 12 factors of 5. Program (verify1.py, block 14) multiplied 2 × 4 × ... × 100 exactly as a whole number and counted the zeros at the end of its digits: it printed 12. It also printed the ten factors that end in 0 and 24 for the zeros of 100!."
+  },
+  {
+   "slot": "cs27b-numeracy-15",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "averages-ages",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A committee has 9 members. When a member aged 58 years retires and a new member takes his place, the average age of the committee falls by 2 years. What is the age of the new member?",
+   "options": {
+    "a": "40 years",
+    "b": "49 years",
+    "c": "56 years",
+    "d": "76 years"
+   },
+   "answer": "a",
+   "explanation": "A change in the average, multiplied by the number of members, gives the change in the total.\n\n- The average age of 9 members falls by 2 years, so the total of their ages falls by 9 × 2 = 18 years.\n- The other eight members are the same people, so the whole fall comes from the swap: the new member is 18 years younger than the one who left.\n- Age of the new member = 58 − 18 = 40 years.\n\n56 subtracts the 2 years only once, as if the average were one person's age. 76 adds the 18 years instead of subtracting them, although the average fell. 49 subtracts 9, the number of members, without multiplying by the 2 years.\n\n**Method:** when one member of a group is replaced, new value = old value ± (number of members × change in the average).",
+   "working": "Solved by hand: 58 − 9 × 2 = 40. Program (verify1.py, block 15) tried every age from 1 to 99 for the new member and kept those for which the total falls by exactly 9 × 2, that is (58 − x)/9 = 2: it printed [40]. Second method: let the eight others total T; (T + 58)/9 − (T + x)/9 = 2 gives x = 40 whatever T is."
+  },
+  {
+   "slot": "cs27b-numeracy-16",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Three alarms X, Y and Z beep at regular intervals of 18 seconds, 24 seconds and 40 seconds, respectively. All three beep together at 10:00:00 a.m. On how many occasions between 10:00:00 a.m. and 11:00:00 a.m. do X and Y beep at the same instant while Z does not?",
+   "options": {
+    "a": "10",
+    "b": "40",
+    "c": "50",
+    "d": "60"
+   },
+   "answer": "b",
+   "explanation": "X and Y beep together at every common multiple of 18 and 24 seconds; all three beep together at every common multiple of 18, 24 and 40 seconds.\n\n- LCM of 18 and 24 = 72 seconds. In the hour (3,600 seconds) X and Y beep together 3,600 ÷ 72 = 50 times after 10:00:00.\n- LCM of 18, 24 and 40 = 360 seconds. On 3,600 ÷ 360 = 10 of those occasions Z beeps as well.\n- X and Y without Z: 50 − 10 = 40.\n\nAt 10:00:00 and at 11:00:00 all three beep, so it makes no difference whether the two ends of the hour are counted.\n\n50 forgets to remove the occasions on which Z joins in. 10 counts only those occasions. 60 adds them instead of taking them away.\n\n**Method:** events that repeat every a and b units coincide every LCM(a, b) units; 'these two but not the third' is one count minus the other.",
+   "working": "Solved by hand with the two LCMs (72 and 360). Program (verify1.py, block 16) stepped through every second from 0 to 3,600 and counted the instants at which t is a multiple of 18 and of 24 but not of 40: it printed 40 (X and Y together 50 times after the start, all three 10 times). It also confirmed that all three beep at t = 0 and at t = 3,600, so the count is the same whether or not the ends are included."
+  },
+  {
+   "slot": "cs27b-numeracy-17",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Let n be any positive integer. Which of the following statements is/are always correct?\n\nI. n<sup>3</sup> + 5n is divisible by 6.\n\nII. n<sup>2</sup> + n + 2 is divisible by 4.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "a",
+   "explanation": "'Always' needs a reason that covers every n; a single value of n that fails is enough to reject a statement.\n\n**Statement I:** n<sup>3</sup> + 5n = (n<sup>3</sup> − n) + 6n = (n − 1) × n × (n + 1) + 6n. Three consecutive integers always include an even number and a multiple of 3, so their product is divisible by 6, and 6n is too. I is always correct.\n\n**Statement II:** n<sup>2</sup> + n + 2 = n(n + 1) + 2. For n = 1 and n = 2 it gives 4 and 8, which looks promising, but n = 3 gives 14, which is not divisible by 4. II is not always correct.\n\nThe answer is **(a) I only**. The trap is to stop after trying n = 1 and n = 2.\n\n**Method:** split the expression into a product of consecutive integers plus a multiple of the divisor; to disprove a claim, try a few more values than seem necessary.",
+   "working": "Solved by hand: I by the product of three consecutive integers, II by the counter-example n = 3. Program (verify2.py, block 17) tested both statements for every n from 1 to 100,000: Statement I had no counter-example (and gives remainder 0 for each of the six residues of n modulo 6, which proves it for all n); Statement II failed first at n = 3, 4, 7, 8, 11, 12 (values 4, 8, 14, 22, 32, 44 for n = 1 to 6), and by residues modulo 4 it holds only when n leaves remainder 1 or 2."
+  },
+  {
+   "slot": "cs27b-numeracy-18",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "What is the digit in the units place of the sum 2<sup>47</sup> + 3<sup>58</sup> + 7<sup>69</sup>?",
+   "options": {
+    "a": "2",
+    "b": "4",
+    "c": "6",
+    "d": "8"
+   },
+   "answer": "b",
+   "explanation": "The unit digits of powers repeat in cycles of four, so divide each power by 4 and use the remainder.\n\n- Powers of 2 end in 2, 4, 8, 6. 47 leaves remainder 3, so 2<sup>47</sup> ends in 8.\n- Powers of 3 end in 3, 9, 7, 1. 58 leaves remainder 2, so 3<sup>58</sup> ends in 9.\n- Powers of 7 end in 7, 9, 3, 1. 69 leaves remainder 1, so 7<sup>69</sup> ends in 7.\n- 8 + 9 + 7 = 24, so the unit digit of the sum is 4.\n\n2 comes from reading each cycle one place too far (6 + 7 + 9 = 22). 8 comes from taking 2<sup>47</sup> to end in 2 (2 + 9 + 7 = 18), and 6 from taking 3<sup>58</sup> to end in 1 (8 + 1 + 7 = 16).\n\n**Method:** unit digits of powers repeat in cycles of 4: reduce the power to its remainder on division by 4 (remainder 0 means the fourth digit of the cycle).",
+   "working": "Solved by hand with the cycles. Program (verify2.py, block 18) computed the three powers exactly as whole numbers: unit digits 8, 9 and 7, and (2^47 + 3^58 + 7^69) % 10 = 4. It also printed 2 for the slip of reading each cycle one place on."
+  },
+  {
+   "slot": "cs27b-numeracy-19",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "At a fair, an adult's ticket costs ₹50 and a child's ticket costs ₹30. The total collection on a day was ₹9,200. Had the number of adults' tickets and the number of children's tickets sold been interchanged, the collection would have been ₹8,400. How many adults' tickets were sold that day?",
+   "options": {
+    "a": "90",
+    "b": "110",
+    "c": "130",
+    "d": "220"
+   },
+   "answer": "c",
+   "explanation": "Let a adults' tickets and c children's tickets be sold.\n\n- Actual: 50a + 30c = 9,200.\n- Interchanged: 30a + 50c = 8,400.\n- Add: 80(a + c) = 17,600, so a + c = 220.\n- Subtract: 20(a − c) = 800, so a − c = 40.\n- Hence a = (220 + 40) ÷ 2 = 130 and c = 90.\n\nCheck: 50 × 130 + 30 × 90 = 6,500 + 2,700 = 9,200.\n\n220 is the total number of tickets and 90 is the number of children's tickets: each answers a different question. 110 simply halves the total, which would make the two collections equal.\n\n**Method:** when two equations have their coefficients interchanged, add them and subtract them to get the sum and the difference of the unknowns.",
+   "working": "Solved by hand by adding and subtracting the equations. Program (verify2.py, block 19) tried every pair (adults, children) from 0 to 399 each and kept those with 50a + 30c = 9,200 and 30a + 50c = 8,400: it printed only (130, 90), total 220."
+  },
+  {
+   "slot": "cs27b-numeracy-20",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "The monthly incomes of A and B are in the ratio 4 : 3 and their monthly expenditures are in the ratio 3 : 2. Each saves whatever part of his income he does not spend, and their monthly savings are in the ratio 2 : 3. If the two together save ₹10,000 a month, what is A's monthly expenditure?",
+   "options": {
+    "a": "₹24,000",
+    "b": "₹30,000",
+    "c": "₹36,000",
+    "d": "₹40,000"
+   },
+   "answer": "c",
+   "explanation": "Use one unknown for the incomes and another for the expenditures.\n\n- Incomes: 4k and 3k. Expenditures: 3m and 2m. Savings: 4k − 3m and 3k − 2m.\n- Savings are as 2 : 3, so 3(4k − 3m) = 2(3k − 2m), which gives 6k = 5m.\n- Total savings: 7k − 5m = 7k − 6k = k, so k = 10,000 and m = 12,000.\n- A's expenditure = 3m = ₹36,000.\n\nCheck: A earns 40,000, spends 36,000 and saves 4,000; B earns 30,000, spends 24,000 and saves 6,000; 4,000 : 6,000 = 2 : 3.\n\n₹40,000 is A's income, ₹30,000 is B's income and ₹24,000 is B's expenditure. Note that A earns more but saves less.\n\n**Method:** give each ratio its own multiplier, write savings as income minus expenditure, and let the third ratio link the two multipliers.",
+   "working": "Solved by hand as in the explanation. Program (verify2.py, block 20) tried every whole-rupee multiplier k from 1 to 1,00,000 (incomes 4k and 3k), took the multiplier m (expenditures 3m and 2m) that makes the total savings 10,000, and kept the cases with positive savings in the ratio 2 : 3: it printed only (40000, 30000, 36000, 24000, 4000, 6000), so A's expenditure is 36,000."
+  },
+  {
+   "slot": "cs27b-numeracy-21",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A sum of ₹7,000 is divided among A, B and C so that A's share is to B's share as 2 : 3, and B's share is to C's share as 4 : 5. What is C's share?",
+   "options": {
+    "a": "₹1,600",
+    "b": "₹2,400",
+    "c": "₹2,500",
+    "d": "₹3,000"
+   },
+   "answer": "d",
+   "explanation": "B appears in both ratios, so make B's number the same in each.\n\n- A : B = 2 : 3 = 8 : 12 (multiply by 4).\n- B : C = 4 : 5 = 12 : 15 (multiply by 3).\n- A : B : C = 8 : 12 : 15, a total of 35 parts.\n- One part = 7,000 ÷ 35 = ₹200, so C gets 15 × 200 = ₹3,000.\n\nCheck: 1,600 + 2,400 + 3,000 = 7,000.\n\n₹2,400 is B's share and ₹1,600 is A's share. ₹2,500 comes from joining the ratios as 2 : (3 + 4) : 5, which adds B's two numbers instead of making them equal.\n\n**Method:** to chain two ratios, scale them so that the common term has the same value in both (the LCM of its two values).",
+   "working": "Solved by hand: 8 : 12 : 15 of ₹7,000. Program (verify2.py, block 21) tried every whole-rupee split (A, B, C) of 7,000 and kept those with 3A = 2B and 5B = 4C: it printed only (1600, 2400, 3000). It also printed the two mistakes: 3,500 for 2 : 3 : 5 and 2,500 for 2 : 7 : 5."
+  },
+  {
+   "slot": "cs27b-numeracy-22",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Vessel P contains 20 litres of a mixture of milk and water in the ratio 3 : 2. Vessel Q contains 30 litres of a mixture of milk and water in the ratio 7 : 3. The contents of both vessels are poured into an empty vessel R. What is the ratio of milk to water in R?",
+   "options": {
+    "a": "2 : 1",
+    "b": "13 : 7",
+    "c": "16 : 9",
+    "d": "33 : 17"
+   },
+   "answer": "d",
+   "explanation": "Ratios cannot be added as they stand; first find the litres of milk and of water in each vessel.\n\n- P: milk = 3/5 of 20 = 12 litres, water = 8 litres.\n- Q: milk = 7/10 of 30 = 21 litres, water = 9 litres.\n- R: milk = 12 + 21 = 33 litres, water = 8 + 9 = 17 litres.\n- Milk : water = 33 : 17.\n\n2 : 1 adds the ratio numbers, (3 + 7) : (2 + 3), ignoring that one ratio is in fifths of 20 litres and the other in tenths of 30 litres. 13 : 7 averages the milk fractions 60% and 70% as if the vessels held equal amounts. 16 : 9 swaps the volumes, taking 30 litres at 3 : 2 and 20 litres at 7 : 3.\n\n**Method:** turn each ratio into actual quantities using the volume of its vessel, add like to like, then form the ratio.",
+   "working": "Solved by hand: 12 + 21 = 33 litres of milk and 8 + 9 = 17 litres of water. Program (verify2.py, block 22) did the same in exact fractions and printed milk 33, water 17, ratio 33/17. It also printed the three mistakes: 2 (ratio terms added), 13/20 milk, that is 13 : 7 (fractions averaged), and 32 litres of milk in 50, that is 16 : 9 (volumes swapped)."
+  },
+  {
+   "slot": "cs27b-numeracy-23",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the smallest positive integer by which 14,400 must be multiplied so that the product is a perfect cube?",
+   "options": {
+    "a": "15",
+    "b": "30",
+    "c": "60",
+    "d": "120"
+   },
+   "answer": "a",
+   "explanation": "In a perfect cube every prime factor appears a multiple of 3 times.\n\n- 14,400 = 144 × 100 = 2<sup>6</sup> × 3<sup>2</sup> × 5<sup>2</sup>.\n- 2<sup>6</sup> is already complete, since 6 is a multiple of 3. 3<sup>2</sup> needs one more 3 and 5<sup>2</sup> needs one more 5.\n- Smallest multiplier = 3 × 5 = 15. The product is 216,000 = 60<sup>3</sup>.\n\n120 is the tempting shortcut: 14,400 = 120<sup>2</sup>, so multiplying by 120 does give a cube (120<sup>3</sup>), but 120 is not the smallest multiplier that does. 30 and 60 bring in factors of 2 that are not needed; neither product is a cube.\n\n**Method:** write the prime factorisation and raise each power to the next multiple of 3 (for a perfect square, to the next even number).",
+   "working": "Solved by hand from 14,400 = 2^6 × 3^2 × 5^2. Program (verify2.py, block 23) tried every multiplier k from 1 upwards and stopped at the first for which 14,400 × k is a perfect cube: it printed k = 15, product 216,000, cube root 60. For the options it printed 15: cube, 30: not, 60: not, 120: cube (but larger than 15)."
+  },
+  {
+   "slot": "cs27b-numeracy-24",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A bag contains 4 red balls and some blue balls, and no other balls. Two balls are drawn at random, one after the other, and the first ball is not put back. The probability that both balls are red is 1/6. What is the probability that the two balls drawn are of different colours?",
+   "options": {
+    "a": "5/18",
+    "b": "4/9",
+    "c": "40/81",
+    "d": "5/9"
+   },
+   "answer": "d",
+   "explanation": "First find how many balls there are, then count the mixed draws.\n\n- Let there be n balls in all. P(both red) = (4/n) × (3/(n − 1)) = 1/6, so n(n − 1) = 72 and n = 9. There are 5 blue balls.\n- P(red, then blue) = (4/9) × (5/8) = 5/18.\n- P(blue, then red) = (5/9) × (4/8) = 5/18.\n- P(different colours) = 5/18 + 5/18 = 5/9.\n\nCheck: both red 1/6, both blue (5/9) × (4/8) = 5/18, and 1 − 1/6 − 5/18 = 5/9.\n\n5/18 counts only one of the two orders. 4/9 is the probability that the two colours are the same. 40/81 puts the first ball back before the second draw.\n\n**Method:** without replacement, the second fraction has one ball fewer; 'one of each' can happen in two orders, so add both.",
+   "working": "Solved by hand: n(n − 1) = 72 gives 9 balls, then 2 × (4/9) × (5/8). Program (verify2.py, block 24) tried every number of blue balls from 1 to 59 and, for each, listed every ordered pair of two different balls; only 5 blue balls give P(both red) = 1/6, and for that bag it printed P(different) = 5/9, P(both blue) = 5/18, P(same) = 4/9, one order only 5/18, with replacement 40/81."
+  },
+  {
+   "slot": "cs27b-numeracy-25",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A man driving to a meeting works out that at a uniform speed of 30 km per hour he will arrive 10 minutes late, and at a uniform speed of 40 km per hour he will arrive 5 minutes early. How many minutes does he have for the journey if he is to arrive exactly on time?",
+   "options": {
+    "a": "45",
+    "b": "50",
+    "c": "55",
+    "d": "60"
+   },
+   "answer": "b",
+   "explanation": "For a fixed distance, the time taken is inversely proportional to the speed.\n\n- The speeds are as 30 : 40 = 3 : 4, so the times taken are as 4 : 3.\n- The two times differ by 10 + 5 = 15 minutes (one is 10 minutes over the time allowed, the other 5 minutes under it).\n- So one part is 15 minutes: at 30 km per hour he takes 60 minutes, at 40 km per hour 45 minutes.\n- Time allowed = 60 − 10 = 50 minutes (also 45 + 5).\n\nThe distance is 30 km, so he should drive at 36 km per hour.\n\n60 and 45 are the times taken at the two speeds, not the time allowed. 55 takes the 5 minutes off the slower journey, mixing up the two margins.\n\n**Method:** the same distance at speeds in the ratio a : b takes times in the ratio b : a; the gap between a 'late' and an 'early' arrival is the sum of the two margins.",
+   "working": "Solved by hand by the ratio of times, and again by the equation d/30 − d/40 = 15/60 (d = 30 km, times 60 and 45 minutes). Program (verify2.py, block 25) tried every distance from 1 to 300 km and every allowed time from 1 to 300 minutes, in exact fractions, keeping those where 30 km/h takes T + 10 minutes and 40 km/h takes T − 5 minutes: it printed only (30, 50), and 36 km/h as the speed that arrives on time."
+  },
+  {
+   "slot": "cs27b-numeracy-26",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The sum of two positive real numbers is 18. The two numbers need not be whole numbers and need not be different. What is the least possible value of the sum of their squares?",
+   "options": {
+    "a": "162",
+    "b": "164",
+    "c": "180",
+    "d": "324"
+   },
+   "answer": "a",
+   "explanation": "Write the numbers as 9 + d and 9 − d. They add up to 18 for any d from 0 up to (but not including) 9.\n\n- Sum of squares = (9 + d)<sup>2</sup> + (9 − d)<sup>2</sup> = 162 + 2d<sup>2</sup>.\n- 2d<sup>2</sup> is never negative, and it is zero only when d = 0.\n- So the least value is 162, reached when both numbers are 9.\n\n164 is the value for 8 and 10; it would be the answer only if the numbers had to be different whole numbers, which the question rules out. 180 is the value for 6 and 12. 324 = 18<sup>2</sup> is what the sum of squares approaches when one number is almost 18: the greatest end, not the least.\n\n**Method:** for a fixed sum, the sum of the squares is least (and the product greatest) when the two numbers are equal.",
+   "working": "Solved by hand: (9 + d)² + (9 − d)² = 162 + 2d², least at d = 0. Program (verify2.py, block 26) evaluated x² + (18 − x)² in exact fractions for every x from 0.01 to 17.99 in steps of 0.01 and took the least: it printed x = 9, value 162. It also printed 164 for 8 and 10, and 180 for 6 and 12."
+  },
+  {
+   "slot": "cs27b-numeracy-27",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The sum of two real numbers is 6 and their product is 7. What is the sum of their cubes?",
+   "options": {
+    "a": "90",
+    "b": "174",
+    "c": "195",
+    "d": "216"
+   },
+   "answer": "a",
+   "explanation": "The numbers themselves are not whole (they are 3 + √2 and 3 − √2), so use an identity instead of finding them.\n\n- (x + y)<sup>3</sup> = x<sup>3</sup> + y<sup>3</sup> + 3xy(x + y).\n- So x<sup>3</sup> + y<sup>3</sup> = (x + y)<sup>3</sup> − 3xy(x + y) = 6<sup>3</sup> − 3 × 7 × 6 = 216 − 126 = 90.\n\n216 is the cube of the sum, which is not the sum of the cubes. 195 subtracts only 3xy (216 − 21), and 174 subtracts only xy(x + y) (216 − 42): each drops a factor from the middle term.\n\n**Method:** write a symmetric expression in terms of the sum s and the product p: x<sup>3</sup> + y<sup>3</sup> = s<sup>3</sup> − 3sp, x<sup>2</sup> + y<sup>2</sup> = s<sup>2</sup> − 2p, 1/x + 1/y = s/p.",
+   "working": "Solved by hand with the identity: 216 − 126 = 90. Second method, by program (verify2.py, block 27): the numbers are the roots of t² − 6t + 7 = 0, that is 3 ± √2 (real, since 36 − 28 > 0); it computed them as 4.41421... and 1.58578..., confirmed sum 6 and product 7, and printed the sum of their cubes as 90.0. It also printed the slips 195, 174 and 216."
+  },
+  {
+   "slot": "cs27b-numeracy-28",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many four-digit even numbers greater than 5000 can be formed using the digits 2, 3, 5, 6 and 8, if no digit is used more than once in a number?",
+   "options": {
+    "a": "24",
+    "b": "36",
+    "c": "42",
+    "d": "54"
+   },
+   "answer": "c",
+   "explanation": "The first digit must be 5, 6 or 8 (to exceed 5000) and the last digit 2, 6 or 8 (to be even). Both conditions want 6 and 8, so split by the first digit.\n\n- First digit 5: last digit 2, 6 or 8 (3 ways); the two middle places are filled from the 3 digits left in 3 × 2 = 6 ways: 18 numbers.\n- First digit 6: last digit 2 or 8 (2 ways) × 6 = 12 numbers.\n- First digit 8: last digit 2 or 6 (2 ways) × 6 = 12 numbers.\n- Total = 18 + 12 + 12 = 42.\n\n54 is 3 × 3 × 6: it lets 6 or 8 stand in both the first and the last place. 36 allows only two last digits in every case. 24 forgets that a number beginning with 5 is also above 5000.\n\n**Method:** when two restricted places compete for the same digits, split into cases on one of them, fill the restricted places first and the free places last.",
+   "working": "Solved by hand by cases on the first digit. Program (verify2.py, block 28) formed all 120 four-digit arrangements of the digits 2, 3, 5, 6, 8 without repetition and counted those above 5000 and even: it printed 42 (18 beginning with 5, 12 with 6, 12 with 8). It also printed the slips 24 (first digit 6 or 8 only) and 54 (overlap ignored)."
+  },
+  {
+   "slot": "cs27b-numeracy-29",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-work",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Pipe A alone can fill an empty tank in 12 hours and pipe B alone can fill it in 24 hours. There is a small hole in the side of the tank, at the level the water reaches when the tank is exactly half full. Whenever the water stands above the hole, water leaks out through it at a steady rate of one twenty-fourth of the tank's capacity per hour; when the water is below the hole, nothing leaks. Both pipes are opened together when the tank is empty. In how many hours will the tank be full?",
+   "options": {
+    "a": "6 hours",
+    "b": "8 hours",
+    "c": "10 hours",
+    "d": "12 hours"
+   },
+   "answer": "c",
+   "explanation": "The hole matters only for the upper half of the tank, so treat the two halves separately.\n\n- A and B together fill 1/12 + 1/24 = 1/8 of the tank per hour.\n- Lower half (no leak): (1/2) ÷ (1/8) = 4 hours.\n- Upper half: net rate = 1/8 − 1/24 = 1/12 of the tank per hour, so it takes (1/2) ÷ (1/12) = 6 hours.\n- Total = 4 + 6 = 10 hours.\n\n12 hours applies the leak from the start (1 ÷ 1/12), though nothing leaks until the water reaches the hole. 8 hours ignores the leak altogether. 6 hours is the time for the upper half alone.\n\n**Method:** when the rate of filling changes at some level, split the job at that level and add the times for the parts.",
+   "working": "Solved by hand in two stages: 4 hours + 6 hours. Program (verify2.py, block 29) filled the tank minute by minute in exact fractions, adding 1/12 + 1/24 of the tank per hour and taking off 1/24 per hour only once the tank was half full: it printed 'half full at 4 hours' and 'full at 10 hours'. It also printed 8 hours with no hole and 12 hours if the leak ran from the start."
+  },
+  {
+   "slot": "cs27b-numeracy-30",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Seven persons, two of whom are P and Q, are to be seated around a round table. Two seatings are counted as the same if in both of them every person has the same neighbour on the left and the same neighbour on the right. In how many different ways can the seven be seated so that P and Q do not sit next to each other?",
+   "options": {
+    "a": "480",
+    "b": "600",
+    "c": "720",
+    "d": "3600"
+   },
+   "answer": "a",
+   "explanation": "Count all the seatings, then remove those in which P and Q sit together.\n\n- Around a round table n persons can be seated in (n − 1)! ways, because turning the whole table does not give a new seating. All seatings: 6! = 720.\n- P and Q together: treat them as one block. The block and the other 5 persons make 6 units around the table: 5! = 120 ways, and inside the block P and Q can sit in 2 orders: 240 ways.\n- P and Q apart: 720 − 240 = 480.\n\n600 forgets the two orders inside the block (720 − 120). 720 is the count with no condition. 3600 is the answer for a straight row (7! − 2 × 6!), where turning does not arise.\n\n**Method:** around a round table fix one person to remove rotations, giving (n − 1)!; for 'not together', subtract the 'together' count from the total.",
+   "working": "Solved by hand two ways: 720 − 240 = 480, and directly (seat P; Q has 4 of the 6 remaining seats that are not next to P; the other five in 5! ways: 4 × 120 = 480). Program (verify2.py, block 30) fixed P in one seat to remove rotations, listed all 720 arrangements of the other six and counted those in which Q is not in either seat next to P: it printed 480 (and 240 with P and Q together)."
+  },
+  {
+   "slot": "cs27b-numeracy-31",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "stem": "For real numbers x and y such that −1 < x < y < 1, which of the following statements is/are always correct?\n\nI. x<sup>2</sup> < y<sup>2</sup>\n\nII. x<sup>3</sup> < y<sup>3</sup>\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "b",
+   "explanation": "The range includes negative numbers, and that is where squares and cubes behave differently.\n\n**Statement I:** squaring removes the sign, so a number well below zero has a large square. Take x = −0.5 and y = 0.2: x < y, but x<sup>2</sup> = 0.25 is greater than y<sup>2</sup> = 0.04. I is not always correct.\n\n**Statement II:** cubing keeps the sign and keeps the order. A negative number has a negative cube and a positive number a positive cube; and of two numbers with the same sign, the greater has the greater cube. So x < y always gives x<sup>3</sup> < y<sup>3</sup>. II is always correct.\n\nThe answer is **(b) II only**. Testing only positive values, such as 0.2 and 0.5, makes both statements look right.\n\n**Method:** when a range crosses zero, test a negative value: an even power can reverse an inequality, an odd power never does.",
+   "working": "Solved by hand: counter-example x = −0.5, y = 0.2 for I; for II, y³ − x³ = (y − x)(y² + xy + x²) and both factors are positive when x < y (the second is (y + x/2)² + 3x²/4 > 0). Program (verify2.py, block 31) tested both statements on every pair x < y of multiples of 1/40 strictly between −1 and 1 (3,081 pairs, exact fractions): Statement I failed for 1,560 pairs (for example x = −39/40, y = −19/20) and Statement II for none."
+  },
+  {
+   "slot": "cs27b-numeracy-s1",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The pages of a book are numbered 1, 2, 3 and so on, one number on each page. The total number of digits printed in numbering the pages is exactly twice the number of pages. How many pages does the book have?",
+   "options": {
+    "a": "99",
+    "b": "108",
+    "c": "117",
+    "d": "189"
+   },
+   "answer": "b",
+   "explanation": "Compare each page number with two digits: some numbers are short of two digits and some are over.\n\n- Pages 1 to 9 have 1 digit each: together they fall 9 short of two digits a page.\n- Pages 10 to 99 have exactly 2 digits each: no change.\n- Each page from 100 onwards has 3 digits, one extra. Nine such pages make up the shortfall: pages 100 to 108.\n- So the book has 108 pages.\n\nCheck: 9 + 180 + 9 × 3 = 216 = 2 × 108.\n\nWith 99 pages there are 189 digits, 9 short of 198. With 117 pages there are 243 digits, 9 more than 234. 189 is the number of digits up to page 99, not a number of pages.\n\n**Method:** count digits in blocks: 9 one-digit numbers, 90 two-digit numbers, then three digits each from 100 onwards.",
+   "working": "Solved by hand by balancing the 9 one-digit pages against 9 three-digit pages. Program (verify2.py, block s1) kept a running total of the digits for every book of 1 to 2,00,000 pages and listed those where the total is exactly twice the number of pages: it printed [108] only. For the options it printed the digit totals 99: 189, 108: 216, 117: 243, 189: 459."
+  },
+  {
+   "slot": "cs27b-numeracy-s2",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "If 9<sup>x</sup> × 27<sup>x − 1</sup> = 81<sup>x + 1</sup>, then what is the value of x?",
+   "options": {
+    "a": "2",
+    "b": "4",
+    "c": "5",
+    "d": "7"
+   },
+   "answer": "d",
+   "explanation": "Write every term as a power of the same base, 3, and compare the exponents.\n\n- 9<sup>x</sup> = 3<sup>2x</sup>.\n- 27<sup>x − 1</sup> = 3<sup>3(x − 1)</sup> = 3<sup>3x − 3</sup>.\n- 81<sup>x + 1</sup> = 3<sup>4(x + 1)</sup> = 3<sup>4x + 4</sup>.\n- Multiplying powers of the same base adds the exponents: 2x + 3x − 3 = 4x + 4, so x = 7.\n\nCheck: 9<sup>7</sup> × 27<sup>6</sup> = 3<sup>14</sup> × 3<sup>18</sup> = 3<sup>32</sup> = 81<sup>8</sup>.\n\n5 comes from writing 27<sup>x − 1</sup> as 3<sup>3x − 1</sup>, multiplying only the x by 3. 4 makes the same slip on the right-hand side (3<sup>4x + 1</sup>), and 2 makes it on both sides.\n\n**Method:** reduce every term to one prime base, multiply the whole exponent by the power of that base, then equate the exponents.",
+   "working": "Solved by hand by equating exponents of 3: 5x − 3 = 4x + 4. Program (verify2.py, block s2) checked the exponent equation for every multiple of 1/4 from −20 to 40 and found only x = 7; it also compared 9^x × 27^(x−1) with 81^(x+1) as exact whole numbers for x = 1 to 30 and found only x = 7. (3^t takes each value once, so there is no other real solution.) It printed the slips: 5 (3x − 1 on the left), 4 (4x + 1 on the right), 2 (both)."
+  },
+  {
+   "slot": "cs27b-numeracy-s3",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A and B start together from the same point on a circular track 600 m long and run in opposite directions at uniform speeds of 4 m per second and 6 m per second, respectively. At what distance from the starting point, measured along the track in the direction in which A runs, do they meet for the third time after the start?",
+   "options": {
+    "a": "120 m",
+    "b": "240 m",
+    "c": "360 m",
+    "d": "480 m"
+   },
+   "answer": "a",
+   "explanation": "Running in opposite directions, the two close the gap at 4 + 6 = 10 m per second, so they meet each time they have covered one full round between them.\n\n- Time between meetings = 600 ÷ 10 = 60 seconds.\n- In each 60 seconds A runs 4 × 60 = 240 m.\n- First meeting: 240 m from the start in A's direction. Second: 480 m. Third: 720 m, which is one full round and 120 m more.\n- So the third meeting is 120 m from the starting point.\n\n240 m is the place of the first meeting and 480 m that of the second; 480 m is also where the third meeting lies if the distance is measured in B's direction. 360 m is what B runs between two meetings.\n\n**Method:** on a circular track in opposite directions, time between meetings = track length ÷ sum of the speeds; place a meeting by one runner's distance, less whole rounds.",
+   "working": "Solved by hand: meetings every 60 s, A at 240, 480, 720 m. Program (verify2.py, block s3) computed the first five meeting times exactly (60, 120, 180, 240, 300 s) and each runner's distance modulo 600: the third meeting is 120 m from the start along A's direction and 480 m along B's. The shorter way round the track to that point is also 120 m."
+  },
+  {
+   "slot": "cs27b-numeracy-s4",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "12 men working 8 hours a day lay 180 m of a road in 15 days. Working at the same rate, in how many days will 20 men working 6 hours a day lay 240 m of the road?",
+   "options": {
+    "a": "9",
+    "b": "12",
+    "c": "16",
+    "d": "25"
+   },
+   "answer": "c",
+   "explanation": "Measure the work in man-hours.\n\n- 12 men × 8 hours × 15 days = 1,440 man-hours lay 180 m, so 1 m takes 8 man-hours.\n- 240 m needs 240 × 8 = 1,920 man-hours.\n- 20 men working 6 hours give 120 man-hours a day, so the work takes 1,920 ÷ 120 = 16 days.\n\nAs a chain: 15 × (12/20) × (8/6) × (240/180) = 16. More men means fewer days (inverse), fewer hours a day means more days (inverse), and more road means more days (direct).\n\n12 leaves out the longer road. 9 turns the road factor upside down (180/240). 25 treats men and hours as direct, multiplying by 20/12 and 6/8.\n\n**Method:** men × hours × days ÷ work is constant; or decide for each quantity whether more of it means more days (direct) or fewer days (inverse).",
+   "working": "Solved by hand two ways: by man-hours (1,920 ÷ 120 = 16) and by the chain of ratios. Program (verify2.py, block s4) computed 8 man-hours per metre and 16 days in exact fractions. It also printed the slips: 25 (all factors direct), 12 (length ignored), 9 (length factor inverted)."
+  }
+ ],
+ "notes": [
+  "cs27b-numeracy-12: the first CSAT mock already asks the plain count of solutions of 7p + 4q = 140 (pens and pencils). To keep to the angle without repeating it, this one adds a further condition (more ₹2 coins than ₹5 coins), which changes the answer from 10 to 7.",
+  "cs27b-numeracy-14: UPSC 2020 (2020-csat-007) asked the zeros at the end of 1 × 5 × 10 × ... × 60, so the product here is of even numbers (2 × 4 × ... × 100), where the 5s are the scarce factor and the trap is the hidden second 5 in 50.",
+  "cs27b-numeracy-29: the leak is set halfway up the tank (it acts only on the upper half) to make a hard question from the angle; the stem gives the leak as a steady rate while the water is above the hole.",
+  "cs27b-numeracy-24: 'hard' rests on two steps (find the number of balls from P(both red) = 1/6, then the mixed draw); the arithmetic is short.",
+  "cs27b-numeracy-s1: UPSC 2019 (2019-csat-053) asked the pages from a given number of digits, so this spare asks a different thing: digits exactly twice the pages (108 is the only such book, checked up to 2,00,000 pages).",
+  "cs27b-numeracy-s2: the angle's 'find the exponent' is set with three bases that are powers of 3; the wrong options are the results of the distribution slips named in the explanation."
+ ]
+}

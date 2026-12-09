@@ -298,9 +298,9 @@ Every question has **View original page**, which shows the scanned page it came 
 
 ## Mock papers for the coming exams (outside the app)
 
-Five AI-written mock papers. For GS Paper 1: **Mock for Prelims 2027**, a **Second mock for Prelims 2027**,
-**2028** and **2029**, 100 questions each. For CSAT (GS Paper II): **Mock for Prelims 2027 - CSAT**, 80
-questions. Each has a two-hour clock, UPSC marking, then the key, an explanation for every question and its sources, and
+Eight AI-written mock papers. For GS Paper 1: **Mock for Prelims 2027**, a **Second mock for Prelims 2027**,
+**2028** and **2029**, 100 questions each. For CSAT (GS Paper II) the same four: **Mock for Prelims 2027**, a
+**Second mock for Prelims 2027**, **2028** and **2029**, 80 questions each. Each has a two-hour clock, UPSC marking, then the key, an explanation for every question and its sources, and
 prints as a question paper or as a key. Answers are kept in the browser under the paper's own name and never
 touch the app's progress, mocks, revision or statistics. Each paper exists twice:
 
@@ -364,17 +364,37 @@ on review (a statement a careful candidate could read either way); blind answers
 how-many questions were turned into answer codes so that "Only three" did not answer 6 of 8, and were
 answered blind again by a fresh checker (`check/recheck-*.json`).
 
-**The CSAT paper** (`mock-2027-csat`) follows `pipeline/MOCK-CSAT-SPEC.md`: 26 comprehension questions on 13
-passages written for it, 31 numeracy, 20 reasoning, 2 decision making, 1 data interpretation, as measured in
-the 2022-2026 papers; 2.5 marks a question, 0.83 off for a wrong answer, and the result read against the
-qualifying 66.67. Every numeracy and reasoning key was solved twice or by listing every case, and each
-explanation ends with **Method**, the reusable technique. A passage prints once, before its questions.
+**The CSAT papers** follow `pipeline/MOCK-CSAT-SPEC.md`: 2.5 marks a question, 0.83 off for a wrong answer,
+and the result read against the qualifying 66.67. Every numeracy and reasoning key was solved twice or by
+listing every case, and each explanation ends with **Method**, the reusable technique. A passage prints once,
+before its questions. The cover line of each paper (its parts and the number of passages) is counted from the
+accepted paper, not from the plan.
+
+| Paper | `--paper` | Shape | What it holds |
+|---|---|---|---|
+| `mock-2027-csat` | (none) | the 2022-2026 average | 26 comprehension on 14 passages, 31 numeracy, 20 reasoning, 2 decision making, 1 data interpretation |
+| `mock-2027-csat-2` | `27b` | the 2026 paper | 24 comprehension on 12 passages (19 as statements with an answer code), 31 numeracy, 19 reasoning, 5 communication and decision making, 1 data interpretation |
+| `mock-2028-csat` | `28` | 2023 and 2025, number-heavy | 34 numeracy (16 number system), 26 comprehension on 16 passages, 18 reasoning, 2 communication |
+| `mock-2029-csat` | `29` | 2024, reasoning-heavy | 24 reasoning (9 data sufficiency), 28 numeracy, 26 comprehension on 18 passages, 1 communication, 1 data interpretation |
 
 ```sh
-pipeline/.venv/Scripts/python pipeline/mock_csat.py plan           # -> pipeline/work/mock-papers/csat/plan/
-pipeline/.venv/Scripts/python pipeline/mock_csat.py blind <group>  # after that group's writer has finished
-pipeline/.venv/Scripts/python pipeline/mock_csat.py accept         # -> data/mock-papers/mock-2027-csat.json
+pipeline/.venv/Scripts/python pipeline/mock_csat.py [--paper 27b|28|29] plan           # -> pipeline/work/mock-papers/<csat|csat-27b|csat-28|csat-29>/plan/
+pipeline/.venv/Scripts/python pipeline/mock_csat.py [--paper ...] blind <group>  # after that group's writer has finished
+pipeline/.venv/Scripts/python pipeline/mock_csat.py [--paper ...] accept         # -> data/mock-papers/<mock>.json
 ```
+
+The three later papers are laid out in `pipeline/mock_csat_papers.py` (9 December 2026). Each slot names its
+own kind of question (`angle`) and each passage its own theme, so no paper repeats another, and `accept` also
+refuses a near-copy of a question or passage in another CSAT mock. 274 questions were written for them: 264
+accepted as written, 5 corrected by the checker, 5 rejected (three assumption questions whose key a careful
+candidate could argue with, one too close to a question in another of these papers, and one list to match
+with two defensible pairings) and 1 left out on review; blind answers matched the key on all 274. A separate review of
+every passage's facts then corrected four passages, and the eight questions on them were answered blind again
+by a fresh checker (`check/<group>-recheck-*.json`).
+
+**Powers and subscripts.** A paper may use `<sup>` and `<sub>` (7<sup>2027</sup>, CO<sub>2</sub>) and no
+other HTML. `mock-build.mjs` once dropped every tag, so 7<sup>2027</sup> read as "72027" in five questions of
+the first CSAT mock; it now keeps those two and stops the build, naming the paper, if any other tag appears.
 
 In one comprehension writer's first draft the key was the longest option in 7 of its 8 direct questions, a tell UPSC's papers
 do not have (the key is the longest option in 11% of their CSAT and 14% of their GS direct questions). The spec

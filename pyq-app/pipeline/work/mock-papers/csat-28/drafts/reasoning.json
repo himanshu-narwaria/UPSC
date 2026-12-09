@@ -1,0 +1,430 @@
+{
+ "group": "reasoning",
+ "questions": [
+  {
+   "slot": "cs28-reasoning-01",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Which number should come in place of the question mark in the following series?\n\n4, 7, 13, 22, 34, 49, ?, 88",
+   "options": {
+    "a": "70",
+    "b": "68",
+    "c": "67",
+    "d": "64"
+   },
+   "answer": "c",
+   "explanation": "Look at the gaps between neighbouring terms.\n\n- 7 − 4 = 3, 13 − 7 = 6, 22 − 13 = 9, 34 − 22 = 12, 49 − 34 = 15.\n\nThe gaps are the multiples of 3 in order, so the gap itself grows by 3 each time: the differences of the differences are all 3. The next two gaps are 18 and 21.\n\n- Missing term = 49 + 18 = **67**.\n- Check with the last term: 67 + 21 = 88, as given.\n\n64 adds the last gap, 15, once more instead of the next one (it is also the square after 49, which tempts). 70 adds 21, skipping a gap; then 88 − 70 = 18 breaks the pattern. 68 is a guess at the half-way point of 49 and 88, but the gaps on the two sides of the missing term are not equal.\n\n**Method:** when a series is not obvious, write the differences and then the differences of those; a constant second difference fixes every term.",
+   "working": "Program (q01.py) put every whole number from −200 to 399 in place of the missing term (X in the program) and tested the eight terms against a family of simple rules: a polynomial in n up to degree 3; a(n) = p·a(n−1) + q; a(n) = p·a(n−1) + q·a(n−2) + r; a(n) = p·a(n−1) + q·n + r; differences in geometric progression; differences that are consecutive primes, squares or cubes; two interleaved series; ratios in arithmetic progression. It printed 'values of X that fit any rule in the family: [67]', so no rival rule gives 64, 68 or 70. With 67 the terms are 4 + 3n(n−1)/2 for n = 1 to 8: [4, 7, 13, 22, 34, 49, 67, 88]. By hand: gaps 3, 6, 9, 12, 15, then 18 and 21; 49 + 18 = 67 and 67 + 21 = 88."
+  },
+  {
+   "slot": "cs28-reasoning-02",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Which group of letters should come in place of the question mark in the following series?\n\nCXD, FVI, ITN, ?, OPX, RNC",
+   "options": {
+    "a": "LRS",
+    "b": "LVT",
+    "c": "KRT",
+    "d": "KVS"
+   },
+   "answer": "a",
+   "explanation": "Read the first, second and third letters of the groups as three separate series.\n\n- **First letters:** C, F, I, ?, O, R. Each is 3 letters after the one before, so the missing letter is L (and L to O, O to R keep the step).\n- **Second letters:** X, V, T, ?, P, N. Each is 2 letters before the one before: R.\n- **Third letters:** D, I, N, ?, X, C. Each is 5 letters after the one before: S. Then S + 5 = X, and X + 5 goes past Z to C.\n\nThe missing group is **LRS**.\n\nThe options with V move the second letter forward (T to V), though that series runs backward. Those with K take a step of 2 from I, counting I itself as the first letter. T in the third place comes from a step of 6.\n\n**Method:** in a series of letter groups, follow each position on its own; a missing group in the middle must fit the groups on both sides.",
+   "working": "Program (q02.py) tried every constant step from 0 to 25 for each of the three positions, with the alphabet taken in a circle: only the steps (+3, −2, +5) reproduce the five given groups, and the missing group is LRS. It also tried, for each position, every rule in which the step itself grows by a constant (26 × 26 cases): the only fit has growth 0, giving L, R and S again. Printed: a LRS fits; b LVT, c KRT, d KVS do not fit. The wrong letters are single slips (K = I + 2, V = T + 2, T = N + 6), and each position offers its two letters twice, so the options do not point to the key."
+  },
+  {
+   "slot": "cs28-reasoning-03",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a certain code, MARKET is written as NYUGJN. How is BRIDGE written in that code?",
+   "options": {
+    "a": "CTLHLK",
+    "b": "CPLALY",
+    "c": "CPLZLK",
+    "d": "CPLZLY"
+   },
+   "answer": "d",
+   "explanation": "Write under each letter of MARKET how far its code letter is from it, and in which direction.\n\n- M to N: 1 forward. A to Y: 2 back. R to U: 3 forward. K to G: 4 back. E to J: 5 forward. T to N: 6 back.\n\nSo letters in the odd places move forward, letters in the even places move back, and the size of each move is the number of the place. For BRIDGE:\n\n- B + 1 = C, R − 2 = P, I + 3 = L, D − 4 = Z (C, B, A, then round to Z), G + 5 = L, E − 6 = Y.\n\nThe code is **CPLZLY**.\n\nCTLHLK moves every letter forward, which would not even turn MARKET into NYUGJN. CPLALY stops at A instead of going round to Z. CPLZLK moves the last letter forward.\n\n**Method:** in a letter code, write every letter's move with its direction before looking for the rule; a move back past A goes round to Z.",
+   "working": "Program (q03.py) computed the moves from MARKET to NYUGJN as [+1, −2, +3, −4, +5, −6], confirmed that this rule re-codes MARKET as NYUGJN, and coded BRIDGE as CPLZLY. Both words have six letters, so no move has to be guessed beyond what the example shows. Moves from BRIDGE to each option: (a) [1, 2, 3, 4, 5, 6]; (b) [1, −2, 3, −3, 5, −6]; (c) [1, −2, 3, −4, 5, 6]; (d) [1, −2, 3, −4, 5, −6], the key. Rival readings tested: plain +1 to +6 turns MARKET into NCUOJZ, not NYUGJN; a letter-for-letter table can code only R and E of BRIDGE (as U and J), which matches no option; a single shift with the letters rearranged fits for none of the 26 shifts; reversing the word first gives the untidy moves [−6, −6, 10, −11, 9, 1]."
+  },
+  {
+   "slot": "cs28-reasoning-04",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "In a certain code, ‘+’ means ‘×’, ‘×’ means ‘−’, ‘−’ means ‘÷’ and ‘÷’ means ‘+’. To find the value of an expression written in this code, all its signs are replaced at the same time by what they mean, and the expression is then worked out in the usual order (division and multiplication before addition and subtraction).\n\nWhich one of the following expressions, written in the same code, has the same value as\n\n20 ÷ 5 + 8 − 4 × 3 + 2 ?",
+   "options": {
+    "a": "26 × 7",
+    "b": "28 − 4",
+    "c": "40 ÷ 4",
+    "d": "6 + 4"
+   },
+   "answer": "d",
+   "explanation": "Decode the long expression, then each option; no sign here has its ordinary meaning.\n\n- 20 ÷ 5 + 8 − 4 × 3 + 2 means 20 + 5 × 8 ÷ 4 − 3 × 2.\n- Multiplication and division first: 5 × 8 ÷ 4 = 10 and 3 × 2 = 6. Then 20 + 10 − 6 = 24.\n\nThe options, decoded:\n\n- (a) 26 × 7 means 26 − 7 = 19.\n- (b) 28 − 4 means 28 ÷ 4 = 7.\n- (c) 40 ÷ 4 means 40 + 4 = 44.\n- (d) 6 + 4 means 6 × 4 = **24**.\n\nOption (b) is the trap: it is 24 only with ordinary signs. The long expression gives 19 if the code is read backwards (‘×’ taken as ‘+’, and so on), and 44 if 20 + 5 is added before multiplying.\n\n**Method:** rewrite a coded expression in real signs first, then apply the order of operations; decode the options too if they are in code.",
+   "working": "Program (q04.py) replaced the signs (÷ → +, + → ×, − → ÷, × → −) to get 20 + 5 × 8 ÷ 4 − 3 × 2 and evaluated it as 24 in the usual order; it is also 24 if every division is done before every multiplication and every addition before every subtraction (the strict BODMAS reading), because the expression has × before ÷ and + before −. Each option decoded: (a) 26 − 7 = 19, (b) 28 ÷ 4 = 7, (c) 40 + 4 = 44, (d) 6 × 4 = 24; only (d) equals 24. Slips printed: code read the wrong way round gives 20 − 5 ÷ 8 × 4 + 3 ÷ 2 = 19 (option a); (20 + 5) × 8 ÷ 4 − 3 × 2 = 44 (option c); option (b) read with ordinary signs is 24; strict left-to-right working gives 94 and unchanged signs give 2, which no option matches."
+  },
+  {
+   "slot": "cs28-reasoning-05",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In the table below, the third number of each row is obtained from the first two numbers of that row by the same rule.\n\n| First number | Second number | Third number |\n|---|---|---|\n| 10 | 9 | 19 |\n| 7 | 2 | 45 |\n| 8 | 6 | ? |\n\nWhich number should replace the question mark?",
+   "options": {
+    "a": "14",
+    "b": "28",
+    "c": "48",
+    "d": "70"
+   },
+   "answer": "b",
+   "explanation": "Test a guess on both complete rows before using it.\n\n- Row 1 suggests adding: 10 + 9 = 19. But row 2 gives 7 + 2 = 9, not 45.\n- Row 2: 45 = 49 − 4 = 7<sup>2</sup> − 2<sup>2</sup>. Row 1 agrees: 10<sup>2</sup> − 9<sup>2</sup> = 100 − 81 = 19.\n\nThe rule is: square of the first number minus square of the second (the same as sum × difference: 19 × 1 and 9 × 5). For the third row, 8<sup>2</sup> − 6<sup>2</sup> = 64 − 36 = **28**.\n\n14 is the sum, the rule that fits the first row only. 48 is the product 8 × 6, which fits neither row (it would give 90 and 14). 70 is (8 + 6) × 5, taken from 9 × 5 = 45 in the second row alone; the first row would then be 95.\n\n**Method:** in a table puzzle a rule must fit every complete row; a first row that fits a simpler rule by accident is the usual trap.",
+   "working": "Program (q05.py) tried 12,393 simple rules c = f(a, b) on the two complete rows: every p·a + q·b + r with p, q from −6 to 6 and r from −20 to 20; k·ab + p·a + q·b + r; p·a² + q·b² + r; (a ± b)² + r; a² + q·b + r; q·a + b² + r; multiples of (a + b), (a − b), ab; cubes; a(a ± b), b(a ± b), a²b, ab², powers, digit sums, LCM and HCF. Only a² − b² fits both rows (10² − 9² = 19, 7² − 2² = 45), and it gives 28 for the third row; no other rule in the family fits, so none can give 14, 48 or 70. Wrong rules printed: a + b gives 19 and 9 for the rows (third row 14); a × b gives 90 and 14 (third row 48); (a + b) × 5 gives 95 and 45 (third row 70)."
+  },
+  {
+   "slot": "cs28-reasoning-06",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The letters of the word GRAIN are arranged in all possible ways, and the 120 arrangements so formed, with or without meaning, are listed in the order of a dictionary. Which arrangement is at the 50th place in the list?",
+   "options": {
+    "a": "IAGNR",
+    "b": "IAGRN",
+    "c": "IANGR",
+    "d": "GRNIA"
+   },
+   "answer": "b",
+   "explanation": "In alphabetical order the letters are A, G, I, N, R. Once the first letter is fixed, the other four letters can be arranged in 4 × 3 × 2 × 1 = 24 ways.\n\n- Places 1 to 24: arrangements beginning with A.\n- Places 25 to 48: arrangements beginning with G.\n- Place 49 onwards: arrangements beginning with I.\n\nThe first arrangement beginning with I has its other letters in alphabetical order: IAGNR, at place 49. The next one changes only the last two letters: **IAGRN**, at place 50.\n\nIAGNR is one place too early. GRNIA is the last arrangement beginning with G, the 48th. IANGR is the 51st.\n\n**Method:** in a dictionary listing, count in blocks: each choice of first letter covers (n − 1)! arrangements; skip whole blocks, then list the few arrangements that remain.",
+   "working": "Program (q06.py) generated all 120 arrangements of G, R, A, I, N (all different, as no letter repeats), sorted them, and printed: place 24 ARNIG, 25 GAINR, 48 GRNIA, 49 IAGNR, 50 IAGRN, 51 IANGR. So the options sit at places 49 (a), 50 (b), 51 (c) and 48 (d). By hand: 24 arrangements begin with A and 24 with G, so the 49th is the first beginning with I (IAGNR) and the 50th is IAGRN."
+  },
+  {
+   "slot": "cs28-reasoning-07",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nOn which day of the week was a new library opened?\n\n**Statement I:**  \nThe library held its first book fair exactly 100 days after the day of its opening, and the fair was on a Friday.\n\n**Statement II:**  \nThe library was opened on the 30th of a month, and the 2nd of that month was a Wednesday.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "b",
+   "explanation": "Test each statement alone.\n\n- **Statement I alone is enough.** 100 days = 14 weeks + 2 days. So the fair fell two weekdays after the weekday of the opening, and the opening was two days before a Friday: a Wednesday.\n- **Statement II alone is enough.** The 2nd, 9th, 16th, 23rd and 30th of a month are 7 days apart and fall on the same weekday. The 2nd was a Wednesday, so the 30th was a Wednesday. Neither the name of the month nor the year is needed.\n\nEach statement by itself gives Wednesday, so the answer is **(b)**. Option (c) tempts those who feel that Statement I lacks a date and Statement II lacks the month; a day of the week needs neither.\n\n**Method:** for a day of the week, only the number of days between the two dates matters, and of that only the remainder after division by 7.",
+   "working": "Program (q07.py) went through every date from 1990 to 2039. Statement I alone: the dates whose 100th day after is a Friday are all Wednesdays (100 mod 7 = 2); printed {'Wednesday'}. Statement II alone: in every month whose 2nd is a Wednesday and which has a 30th (all months except February occur), the 30th is a Wednesday; printed {'Wednesday'}. Both together: 78 dates in those years satisfy both statements (for example 30 May 1990), so the statements can be true at once, and both give Wednesday. Verdict printed: b (either alone)."
+  },
+  {
+   "slot": "cs28-reasoning-08",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA and B are two members of a family. How is B related to A?\n\n**Statement I:**  \nB is the only son of the father of A's mother.\n\n**Statement II:**  \nA's mother is the only daughter of B's father.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "a",
+   "explanation": "- **Statement I alone is enough.** The father of A's mother is A's maternal grandfather. His only son, B, is a brother of A's mother. So B is A's maternal uncle.\n- **Statement II alone is not enough.** It says that B's father has exactly one daughter and that she is A's mother. It does not say whether B is a man or a woman. If B is a woman, B is that only daughter, that is, B is A's mother herself. If B is a man, B is the brother of A's mother, A's maternal uncle. Two different answers remain.\n\nOne statement alone answers the question and the other does not: **(a)**. The statements do not clash: Statement I calls B a son, which is the second case of Statement II.\n\n(b) is the trap. Statement II looks like Statement I turned round, but it never gives B's sex.\n\n**Method:** in a blood-relation question, note for each person whether the sex is given; where it is not, try both.",
+   "working": "Program (q08.py, with the family-tree engine kin.py) listed every family of six persons over three generations that fits the usual conventions (husband and wife of one generation; parents who are both members are a married couple; no step-children; brother and sister do not marry) and read off how B is related to A. Statement I alone: 414 families fit, and in every one B is A's maternal uncle (in 44 of them B is also A's father-in-law or the husband of A's paternal aunt through a second link, but 'mother's brother' always holds). Statement II alone: 5,602 families fit; in 4,360 B is A's mother and in 1,242 B is A's maternal uncle, so there is no single answer. Both together: 352 families fit, B is A's maternal uncle in all, so the two statements can be true at once. By hand: under II, a female B must be the only daughter herself (mother); a male B is the mother's brother."
+  },
+  {
+   "slot": "cs28-reasoning-09",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \np and q are non-zero real numbers. Which of the two is the greater?\n\n**Statement I:**  \n1/p is greater than 1/q.\n\n**Statement II:**  \np × q is less than zero.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "- **Statement I alone is not enough.** If p and q have the same sign, the greater number has the smaller reciprocal, so q is the greater: p = 2, q = 3 (1/2 > 1/3), or p = −3, q = −2 (−1/3 > −1/2). But if the signs differ, 1/p > 1/q makes p positive and q negative, and then p is the greater: p = 2, q = −3.\n- **Statement II alone is not enough.** One number is positive and the other negative, but it does not say which.\n- **Both together are enough.** By II the signs differ. Then 1/p > 1/q means that 1/p is the positive one, so p is positive and q is negative: p is the greater.\n\nThe answer is **(c)**. The trap is to say “reciprocals reverse the order, so Statement I alone makes q the greater”. That holds only when both numbers have the same sign; with Statement II the truth is the opposite.\n\n**Method:** before taking reciprocals, or multiplying across an inequality, split the cases by sign.",
+   "working": "Program (q09.py) tested all 5,112 ordered pairs of different non-zero fractions with numerators from −12 to 12 and denominators 1, 2, 3, 5. Statement I alone: both 'p greater' and 'q greater' occur (for example p = 1/5, q = −12 and p = −12, q = −11). Statement II alone: both occur (1/5, −12 and −12, 1/5). Both together: only 'p greater' occurs, and pairs satisfying both exist, so the statements can be true at once. By sign: I with both positive gives only 'q greater', I with both negative gives only 'q greater', I with opposite signs gives only 'p greater'. Proof by hand: for pq > 0, multiplying 1/p > 1/q by pq keeps the direction, giving q > p; for pq < 0, 1/p > 1/q forces 1/p > 0 > 1/q, so p > 0 > q."
+  },
+  {
+   "slot": "cs28-reasoning-10",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nFive students took a test of 100 marks and scored five different whole numbers of marks. What is the average of their five scores?\n\n**Statement I:**  \nThe average of the three highest scores is 80, and the average of the three lowest scores is 60.\n\n**Statement II:**  \nThe highest score is 90 and the lowest score is 50.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "d",
+   "explanation": "Call the scores, in rising order, a, b, c, d, e; c is the middle score.\n\n- **Statement I alone:** c + d + e = 240 and a + b + c = 180. Adding, total + c = 420, so the total is 420 − c. The middle score is not known. Not enough.\n- **Statement II alone:** only a = 50 and e = 90 are known. Not enough.\n- **Both together:** d = 150 − c and b = 130 − c. For the five scores to stay in rising order between 50 and 90, c may be anything from 66 to 74: both 50, 60, 70, 80, 90 (total 350) and 50, 62, 68, 82, 90 (total 352) fit. The average is still not fixed.\n\nThe answer is **(d)**. Adding 240 and 180 to get 420 counts the middle score twice, and neither statement gives that score.\n\n**Method:** when two groups overlap, sum of the two groups = total + the shared part; ask whether the shared part is known.",
+   "working": "Program (q10.py) listed every set of five different whole-number scores from 0 to 100. Statement I alone: 19 different totals are possible (341 to 359). Statement II alone: 109 different totals (296 to 404). Both together: 9 totals remain, 346 to 354, for example (50, 56, 74, 76, 90) with average 69.2, (50, 60, 70, 80, 90) with average 70 and (50, 64, 66, 84, 90) with average 70.8; so the statements can be true at once but do not fix the average. Printed verdict: d (not even both). By hand: total = 420 − c, with c from 66 to 74."
+  },
+  {
+   "slot": "cs28-reasoning-11",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nSome students stand in a single row. How many students are there in the row?\n\n**Statement I:**  \nAsha is 12th from the left end of the row and Bina is 9th from the right end.\n\n**Statement II:**  \nAsha and Bina stand next to each other, and Bina is the one nearer to the right end.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "- **Statement I alone is not enough.** It gives Asha's place from one end and Bina's place from the other, but not how far apart the two stand. The row could have 21 students, or 25, or 40.\n- **Statement II alone is not enough.** It gives no numbers at all.\n- **Both together are enough.** Bina stands just beyond Asha on the side of the right end. From the left end up to Asha there are 12 students, and from Bina to the right end there are 9. Nobody is counted twice and nobody is left out, so the row has 12 + 9 = 21 students.\n\nThe answer is **(c)**. Had Statement II said only that the two stand next to each other, Bina could also be on Asha's other side, which gives 12 + 9 − 2 = 19 students, and the question could not have been answered.\n\n**Method:** students in a row = (place of one from the left) + (place of another from the right), corrected for those standing between the two or counted twice.",
+   "working": "Program (q11.py) tried every row of 1 to 79 students and every pair of places for Asha and Bina. Statement I alone allows 67 different sizes (12, 13, 14, ...). Statement II alone allows 78 sizes (2, 3, 4, ...). Both together allow exactly one size: [21]. The same program shows that if Statement II said only 'next to each other', the sizes [19, 21] would both be possible, which is why the side is stated."
+  },
+  {
+   "slot": "cs28-reasoning-12",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Six persons G, H, J, K, L and M live on the six floors of a building, one on each floor. The floors are numbered 1 to 6 from the lowest to the topmost. H lives exactly three floors above J. L lives on the floor just above M. There is exactly one floor between the floors of H and K. G lives on a floor above that of L. M lives neither on the lowest nor on the topmost floor. Who lives on the fifth floor?",
+   "options": {
+    "a": "G",
+    "b": "K",
+    "c": "L",
+    "d": "M"
+   },
+   "answer": "a",
+   "explanation": "Start with the most rigid condition. H is exactly three floors above J, so (J, H) is (1, 4), (2, 5) or (3, 6).\n\n- **J on 2, H on 5:** K must be on 3. Floors 1, 4 and 6 are left, and no two of them are next to each other for M and L. Impossible.\n- **J on 3, H on 6:** K is on 4. Floors 1, 2 and 5 are left, so M would be on 1 and L on 2; but M is not on the lowest floor. Impossible.\n- **J on 1, H on 4:** K is on 2 or 6. If K is on 2, M and L take 5 and 6 and G gets 3, below L: not allowed. If K is on 6, M and L take 2 and 3 and G takes 5. This works.\n\nFrom floor 1 upwards: J, M, L, H, G, K. The fifth floor is **G**'s.\n\n**Method:** fix the condition with the fewest possible cases first and test each case against the rest.",
+   "working": "Program (q12.py) tested all 720 ways of placing the six persons on the six floors against the five conditions: exactly one fits, J, M, L, H, G, K from floor 1 to floor 6, so G is on the fifth floor. By cases: J on 1 and H on 4 gives 1 arrangement; J on 2 and H on 5 gives none; J on 3 and H on 6 gives none. Dropping any one condition leaves 2 to 8 arrangements, so every condition is used. 'Exactly one floor between the floors of H and K' was coded as a difference of 2 in floor numbers, 'just above' as a difference of 1."
+  },
+  {
+   "slot": "cs28-reasoning-13",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Six friends P, Q, R, S, T and U are all of different ages. Neither Q nor R is as old as P. S is older than P. T is younger than both Q and R, but older than U. Nothing else is known about their ages. Who among them is certainly the second youngest?",
+   "options": {
+    "a": "Q",
+    "b": "R",
+    "c": "T",
+    "d": "It cannot be determined"
+   },
+   "answer": "c",
+   "explanation": "Turn each sentence into “older than” links.\n\n- P is older than Q, and P is older than R.\n- S is older than P.\n- Q and R are both older than T, and T is older than U.\n\nSo S is the oldest and P comes next; then Q and R, in an order that is not known; then T; then U:\n\nS > P > (Q, R in either order) > T > U.\n\nThe one comparison left open is between Q and R, and it affects only the third and fourth places. U is younger than everyone else, and T is younger than everyone except U. So the second youngest is certainly **T**.\n\n“It cannot be determined” is the trap: one open comparison does not make every place uncertain. Q and R can each be third or fourth, so neither is certain of any place.\n\n**Method:** join the comparisons into a chain; a place is certain when the persons known to be older and the persons known to be younger together account for all the others.",
+   "working": "Program (q13.py) tested all 720 orders of the six friends against the comparisons (P > Q, P > R, S > P, Q > T, R > T, T > U in age): exactly two orders fit, S P Q R T U and S P R Q T U from the oldest. Place by place: 1st S (certain), 2nd P (certain), 3rd Q or R, 4th Q or R, 5th T (certain), 6th U (certain). So the second youngest is T in every case; Q and R are never second youngest."
+  },
+  {
+   "slot": "cs28-reasoning-14",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A team of four is to be chosen from seven officers A, B, C, D, E, F and G, subject to the following conditions:\n\n1. If A is chosen, B must also be chosen.\n2. C and D cannot both be chosen.\n3. If E is chosen, F cannot be chosen.\n4. G can be chosen only if C is chosen.\n\nWhich one of the following teams is possible?",
+   "options": {
+    "a": "A, C, E and G",
+    "b": "B, C, D and F",
+    "c": "B, D, F and G",
+    "d": "A, B, C and E"
+   },
+   "answer": "d",
+   "explanation": "Check each team against the four conditions; one broken condition is enough to reject a team.\n\n- **(a) A, C, E and G:** A is in the team but B is not. Condition 1 is broken.\n- **(b) B, C, D and F:** C and D are both in the team. Condition 2 is broken.\n- **(c) B, D, F and G:** G is in the team but C is not. Condition 4 is broken, since “G only if C” means that G needs C.\n- **(d) A, B, C and E:** A comes with B; C is in and D is out; E is in and F is out; G is not chosen, so condition 4 does not arise. **Possible.**\n\nTeam (c) looks right only if condition 4 is read the wrong way round, as “if C is chosen, G must be chosen”.\n\n**Method:** “X only if Y” means X cannot be there without Y; it does not mean that Y brings X. Test each option by looking for one broken rule.",
+   "working": "Program (q14.py) listed all 35 teams of four from seven and kept those that obey the four conditions: 7 teams are possible (ABCE, ABCF, ABCG, ABDE, ABDF, BCEG, BCFG). Of the options only (d) ABCE is among them. Printed for the others: (a) ACEG breaks 'if A then B'; (b) BCDF breaks 'not both C and D'; (c) BDFG breaks 'G only if C'. Each wrong option breaks exactly one condition. With condition 4 misread as 'if C then G', (c) would be the only option left standing, which is the mistake it is built on."
+  },
+  {
+   "slot": "cs28-reasoning-15",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A town follows this rule without exception: on any day when the river is above the danger mark, the school is closed.\n\nThe following facts are known about three days of one week: on Monday the school was open; on Tuesday the school was closed; on Wednesday the river was below the danger mark.\n\nWhich one of the following must be true?",
+   "options": {
+    "a": "The river was above the danger mark on Tuesday.",
+    "b": "The river was not above the danger mark on Monday.",
+    "c": "The school was open on Wednesday as well as on Monday.",
+    "d": "The river was below the danger mark on all three days."
+   },
+   "answer": "b",
+   "explanation": "The rule works one way only: river above the mark, so school closed. It does not say that a closed school means a high river; a school may be closed for other reasons.\n\n- **Monday.** The school was open. Had the river been above the mark, the school would have been closed. So the river was not above the mark on Monday: **(b) must be true**.\n- **Tuesday.** The school was closed. That fits a high river, but equally a holiday. So (a) need not be true; and since the river may have been high on Tuesday, (d) need not be true either.\n- **Wednesday.** The river was below the mark, so the rule does not come into play; the school may have been open or closed. (c) need not be true.\n\n**Method:** from “if P then Q” only two things follow: P gives Q, and not-Q gives not-P. Q does not give P, and not-P does not give not-Q.",
+   "working": "Program (q15.py) listed all 64 combinations of 'river above the mark' and 'school closed' for the three days and kept those that obey the rule and the three facts: 4 cases remain (river above on Tuesday or not; school closed on Wednesday or not; on Monday the river is not above the mark in all four). Printed: (a) true in some cases, false in others; (b) true in every case, so it must be true; (c) true in some cases, false in others; (d) fails in the two cases where the river is above the mark on Tuesday, so it need not be true."
+  },
+  {
+   "slot": "cs28-reasoning-16",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "If 2 October 2029 is a Tuesday, which day of the week is 30 January 2040?",
+   "options": {
+    "a": "Monday",
+    "b": "Tuesday",
+    "c": "Saturday",
+    "d": "Sunday"
+   },
+   "answer": "a",
+   "explanation": "Go first to the same date ten years later, then count on.\n\n- **2 October 2029 to 2 October 2039:** an ordinary year moves a date forward by 1 weekday, and each 29 February lying in between adds 1 more. The 29 Februaries in this stretch are those of 2032 and 2036, so the shift is 10 + 2 = 12 days, that is 5 after dropping a full week. Tuesday + 5 = Sunday.\n- **2 October 2039 to 30 January 2040:** 29 days left in October + 30 + 31 + 30 = 120 days = 17 weeks + 1 day. Sunday + 1 = **Monday**.\n\n2040 is a leap year, but its 29 February comes after 30 January and is not counted; counting it gives Tuesday. Leaving out the leap days altogether gives Saturday, and counting only one of them gives Sunday.\n\n**Method:** odd days = years + the 29 Februaries that actually lie between the two dates, then the days of the part-year; keep the remainder on dividing by 7.",
+   "working": "Program (q16.py) used Python's calendar: 2 October 2029 is a Tuesday, 2 October 2039 is a Sunday and 30 January 2040 is a Monday. Days from 2 October 2029 to 2 October 2039: 3,652 = 10 × 365 + 2 (29 February 2032 and 2036), 5 odd days. Days from 2 October 2039 to 30 January 2040: 120 = 29 + 30 + 31 + 30, 1 odd day. Total 3,772 days, 6 odd days, Tuesday + 6 = Monday. Slips printed: counting 2040's leap day as well gives Tuesday; counting no leap day gives Saturday; counting one leap day, or stopping at 2 October 2039, gives Sunday."
+  },
+  {
+   "slot": "cs28-reasoning-17",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Three neighbours P, Q and R own a car, a scooter and a bicycle, one vehicle each. Of the following three statements, exactly one is true:\n\n1. P owns the car.\n2. Q does not own the car.\n3. R does not own the scooter.\n\nWho owns the bicycle?",
+   "options": {
+    "a": "P",
+    "b": "Q",
+    "c": "R",
+    "d": "It cannot be determined"
+   },
+   "answer": "c",
+   "explanation": "Suppose each statement in turn to be the one true statement.\n\n- **If statement 1 is true,** P owns the car. Then Q does not own the car, so statement 2 is true as well. Two true statements are not allowed. So statement 1 is false: P does not own the car.\n- **If statement 2 is true,** Q does not own the car. P does not own it either, so R owns the car. Then R does not own the scooter, and statement 3 is true as well. Not allowed. So statement 2 is false: Q owns the car.\n- Statement 3 must then be the true one: R does not own the scooter. R does not own the car either, so **R owns the bicycle**, and P owns the scooter.\n\nCheck: P scooter, Q car, R bicycle makes statements 1 and 2 false and statement 3 true.\n\n**Method:** with “exactly one statement is true”, assume each statement true in turn and see whether it forces a second one to be true.",
+   "working": "Program (q17.py) listed all 6 ways of giving the three vehicles to P, Q and R and counted the true statements in each: (car, scooter, bicycle) for (P, Q, R) makes 3 true; (car, bicycle, scooter) 2; (scooter, car, bicycle) 1; (scooter, bicycle, car) 2; (bicycle, car, scooter) 0; (bicycle, scooter, car) 2. Exactly one statement is true only when P has the scooter, Q the car and R the bicycle. So R owns the bicycle and the answer is fixed."
+  },
+  {
+   "slot": "cs28-reasoning-18",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "blood-relations",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A family has six members A, B, C, D, E and F, who belong to three generations, and there are two married couples among them. A is the father of C. C is the mother of E. F is the brother of E. B is the mother-in-law of D. How is B related to F?",
+   "options": {
+    "a": "Paternal grandmother",
+    "b": "Maternal grandmother",
+    "c": "Paternal aunt",
+    "d": "Maternal aunt"
+   },
+   "answer": "b",
+   "explanation": "Build the tree from the plain statements, then place B and D.\n\n- A is the father of C, and C is the mother of E. F is E's brother, so C is F's mother too. The three generations are A; C; E and F.\n- B is the mother-in-law of D, so D is married to a child of B. D cannot be married to E or F, whose mother is C. D cannot be A's wife either, for then B would be A's mother, a fourth generation. So D is married to C: D is C's husband and the father of E and F.\n- B is therefore C's mother, and so A's wife. The two couples are A and B, C and D.\n\nB is the mother of F's mother: F's **maternal grandmother**.\n\n“Paternal grandmother” comes from taking B to be D's own mother. A mother-in-law is the mother of one's husband or wife.\n\n**Method:** draw the family tree generation by generation, and place an in-law through the marriage, not through birth.",
+   "working": "Program (q18.py, with the family-tree engine kin.py) listed every family of six over three generations under the usual conventions (husband and wife of one generation; parents who are both members are a married couple; no step-children; brother and sister do not marry) and kept those that satisfy all six statements: 2 families fit, differing only in whether E is male or female. In both, A and B are a couple, C is their daughter, D is C's husband, and E and F are the children of C and D; B is F's maternal grandmother in both, and never a paternal grandmother or an aunt. Dropping 'A is the father of C', 'C is the mother of E', 'F is the brother of E' or 'B is the mother-in-law of D' lets in other answers (wife, mother, sister and so on), so each of those is needed; either 'three generations' or 'two married couples' alone already rules out D being A's wife."
+  },
+  {
+   "slot": "cs28-reasoning-19",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Quality of a good message) |  | List II (Fault that it removes) |\n|---|---|---|---|\n| A. | Clarity | 1. | The notice of a meeting does not give its time and place |\n| B. | Conciseness | 2. | A circular gives last year's rate of an allowance as the present rate |\n| C. | Completeness | 3. | An instruction can be understood in two different ways |\n| D. | Correctness | 4. | Three paragraphs are used to say what one sentence could |\n\nCode:",
+   "options": {
+    "a": "A-4, B-3, C-1, D-2",
+    "b": "A-3, B-4, C-2, D-1",
+    "c": "A-4, B-3, C-2, D-1",
+    "d": "A-3, B-4, C-1, D-2"
+   },
+   "answer": "d",
+   "explanation": "These are four of the “seven Cs” of good communication. Ask of each fault what exactly is wrong with the message.\n\n- **A-3.** Clarity means that the message can be understood in one way only. An instruction that can be read in two ways lacks clarity.\n- **B-4.** Conciseness means using no more words than the matter needs. Three paragraphs for one sentence's worth is wordiness.\n- **C-1.** Completeness means giving everything the reader needs in order to act. A notice of a meeting without time and place is incomplete, however clear and brief it is.\n- **D-2.** Correctness means that the facts, figures and language are right. Last year's rate given as the present one is an error of fact.\n\nOnly A-3, B-4, C-1, D-2 matches every row. The options with C-2 and D-1 mix up a missing fact with a wrong fact; those with A-4 and B-3 mix up being hard to understand with being long.\n\n**Method:** name each fault in one word (ambiguous, wordy, missing, wrong) and match it with the quality that is its opposite.",
+   "working": "No calculation: each pair is the standard definition of the quality in the 'seven Cs' of communication found in business-communication texts (clarity: one meaning only, no ambiguity; conciseness: no needless words; completeness: all the facts the reader needs, the who, what, when and where; correctness: accurate facts, figures and language). Checked that each fault fits one quality only: fault 1 is nothing wrong or unclear but something missing; fault 2 is nothing missing but something wrong; fault 3 is ambiguity; fault 4 is wordiness. Program (qpairs.py) confirmed that only option (d) equals the key in all four rows ((a) fails at A and B, (b) at C and D, (c) at all four) and that each pairing appears in exactly two options, so the code gives nothing away."
+  },
+  {
+   "slot": "cs28-reasoning-20",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "decision-making",
+   "format": "pairs-code",
+   "difficulty": "hard",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Way of taking a decision in a team) |  | List II (Situation that it suits best) |\n|---|---|---|---|\n| A. | By the head alone, without asking the members | 1. | The members hold facts that the head lacks, but their interests clash and they will not agree among themselves |\n| B. | By the head, after hearing the views of the members | 2. | The head could decide alone, but the step will work only if every member backs it willingly |\n| C. | By consensus among all the members | 3. | The members are willing to discuss, but delay would do harm and the head has all the facts needed |\n| D. | By one member, to whom the head hands the matter over | 4. | The matter is routine; one trusted member knows it best, and the head's time is needed elsewhere |\n\nCode:",
+   "options": {
+    "a": "A-3, B-1, C-2, D-4",
+    "b": "A-3, B-2, C-1, D-4",
+    "c": "A-4, B-1, C-2, D-3",
+    "d": "A-4, B-2, C-1, D-3"
+   },
+   "answer": "a",
+   "explanation": "Three things decide the way: the time available, who has the knowledge, and whose willing support the step needs. Each situation also carries a phrase that points the wrong way.\n\n- **A-3.** Delay would do harm and the head has the facts. Willing members do not change this: the head decides alone.\n- **B-1.** The members hold the facts, so they must be heard; but their interests clash and they will not agree, so the head hears them and then decides.\n- **C-2.** The step depends on every member backing it willingly. That the head could decide alone is beside the point: the members must decide together.\n- **D-4.** A routine matter that a trusted member knows best is handed over to that member.\n\nOnly A-3, B-1, C-2, D-4 fits every row. Consensus cannot suit members who will not agree (C-1), and handing over does not suit an emergency in which the head has the facts (D-3).\n\n**Method:** choose the way of deciding by the time available, where the knowledge lies, and how far the members' acceptance matters.",
+   "working": "No calculation: the pairs follow the standard account of decision styles in management texts (the leader decides alone when time is short and the leader has the information; consults and then decides when subordinates hold the information but their goals clash, so the decision cannot be left to them; uses group consensus when the decision will be carried out only if all accept it; delegates a routine matter to a competent, trusted subordinate). Checked every row against all four ways: situation 1 rules out A (the head lacks facts), C (they will not agree) and D (no neutral member is named); situation 2 states the defining feature of consensus; situation 3 rules out B and C (delay does harm) and D (the head has the facts); situation 4 rules out A and B (the head's time is needed elsewhere) and C (routine). If any row were moved, another way would be left with a situation it cannot fit. Program (qpairs.py): only option (a) equals the key in all four rows ((b) fails at B and C, (c) at A and D, (d) at all four); each pairing appears in exactly two options."
+  },
+  {
+   "slot": "cs28-reasoning-s1",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA boat moves at a constant speed in still water, on a river that flows at a steady speed. What is the speed of the boat in still water?\n\n**Statement I:**  \nThe boat covers 36 km downstream in 2 hours and 36 km upstream in 3 hours.\n\n**Statement II:**  \nThe speed of the boat downstream is 1.5 times its speed upstream, and the river flows at 3 km per hour.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "b",
+   "explanation": "Let the speed of the boat in still water be b km per hour and that of the river s km per hour. The downstream speed is b + s and the upstream speed is b − s.\n\n- **Statement I alone is enough.** b + s = 36 ÷ 2 = 18 and b − s = 36 ÷ 3 = 12. Adding, 2b = 30, so b = 15 km per hour.\n- **Statement II alone is enough.** With s = 3: b + 3 = 1.5 × (b − 3) = 1.5b − 4.5, so 0.5b = 7.5 and b = 15 km per hour.\n\nEach statement by itself gives 15 km per hour, so the answer is **(b)**. Statement II looks short of data because it gives no distance and no time; but the ratio of the two speeds together with the river's speed is one equation in the one unknown b.\n\n**Method:** still-water speed = (downstream speed + upstream speed) ÷ 2; and count equations against unknowns before calling a statement insufficient.",
+   "working": "Program (qs1.py) tried every pair of boat and river speeds from 0.25 to 49.75 km per hour in steps of 0.25 (boat faster than river). Statement I alone: only boat 15, river 3 fits. Statement II alone: only boat 15, river 3 fits. Both together: boat 15, river 3, so the statements can be true at once. Without the river's speed, Statement II would leave 39 boat speeds on the grid, which shows that the 3 km per hour is what makes it sufficient. By hand: I gives 18 and 12, mean 15; II gives b + 3 = 1.5(b − 3), b = 15."
+  },
+  {
+   "slot": "cs28-reasoning-s2",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Exactly one term of the following series is wrong:\n\n3, 4, 7, 11, 18, 29, 48, 76\n\nWhich term is it?",
+   "options": {
+    "a": "18",
+    "b": "29",
+    "c": "48",
+    "d": "76"
+   },
+   "answer": "c",
+   "explanation": "Find the rule in the early terms and see where it breaks.\n\n- 3 + 4 = 7, 4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29. Each term is the sum of the two terms before it.\n- 18 + 29 = 47, but the series has 48. The rule breaks here.\n- 29 + 48 = 77, but the series has 76. It breaks here too.\n\nTwo checks fail, yet only one term is wrong, so the wrong term is the one that takes part in both checks: **48**. Put 47 in its place and everything fits: 18 + 29 = 47 and 29 + 47 = 76.\n\n76 is the trap. Its own check fails only because 48 is wrong; if 76 were changed to 77, the check 18 + 29 = 48 would still fail, and two terms would be wrong.\n\n**Method:** a single wrong term spoils every check it enters; look for the term common to all the failed checks.",
+   "working": "Program (qs2.py) changed each of the eight terms in turn to every whole number from −50 to 399 and tested the result against a family of simple rules (polynomial in n up to degree 3; a(n) = p·a(n−1) + q; a(n) = p·a(n−1) + q·a(n−2) + r; a(n) = p·a(n−1) + q·n + r; differences in GP; differences that are consecutive primes, squares or cubes; interleaved series; ratios in AP). Exactly one single change gives a series that obeys any rule: term 7, from 48 to 47, under a(n) = a(n−1) + a(n−2). Sums of the two terms before, against the series: (7, 7), (11, 11), (18, 18), (29, 29), (47, 48), (77, 76). So 48 is the only possible wrong term."
+  },
+  {
+   "slot": "cs28-reasoning-s3",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Kind of report) |  | List II (Its purpose) |\n|---|---|---|---|\n| A. | Progress report | 1. | To judge whether a proposed project can be done and is worth doing |\n| B. | Feasibility report | 2. | To give an account of the working of an organisation over the past year |\n| C. | Inquiry report | 3. | To tell how far a piece of work in hand has gone and what remains |\n| D. | Annual report | 4. | To establish the facts and causes of something that has gone wrong |\n\nCode:",
+   "options": {
+    "a": "A-2, B-1, C-4, D-3",
+    "b": "A-3, B-4, C-1, D-2",
+    "c": "A-2, B-4, C-1, D-3",
+    "d": "A-3, B-1, C-4, D-2"
+   },
+   "answer": "d",
+   "explanation": "The name of each report tells what it is for.\n\n- **A-3.** A progress report is written while a piece of work is still going on: how much is done and how much remains.\n- **B-1.** A feasibility report comes before a project is taken up: can it be done, and is it worth the cost?\n- **C-4.** An inquiry report follows an accident, a loss or a complaint: it sets out what happened and why.\n- **D-2.** An annual report looks back over the year and gives an account of the working of the organisation as a whole.\n\nOnly A-3, B-1, C-4, D-2 matches every row. The options with A-2 and D-3 confuse the two reports that describe work done: a progress report is about one unfinished task, an annual report about a whole year of the whole organisation. Those with B-4 and C-1 confuse looking ahead (feasibility) with looking back (inquiry).\n\n**Method:** sort reports by time: before the work (feasibility), during it (progress), after an incident (inquiry), at fixed intervals (annual).",
+   "working": "No calculation: each pair is the standard definition of the report in texts on business communication and office procedure (progress report: the state of work in hand; feasibility report: whether a proposal is practicable and worth its cost; inquiry or investigation report: the facts and causes of an incident; annual report: a yearly account of an organisation's working). Checked that no purpose fits two reports: purpose 2 speaks of the whole organisation over a year (not one task in hand), purpose 3 of work still unfinished and what remains (an annual report looks back), purpose 1 of a project only proposed, purpose 4 of something that has already gone wrong. Program (qpairs.py): only option (d) equals the key in all four rows ((a) fails at A and D, (b) at B and C, (c) at all four); each pairing appears in exactly two options."
+  }
+ ],
+ "notes": [
+  "All six data-sufficiency questions (07-11 and spare s1) use the four options of 2026-csat-001 word for word under the one-line lead-in of the first CSAT mock; option (d) is read as 'not even with both statements together'. Keys: a 1, b 2, c 2, d 1.",
+  "cs28-reasoning-04: the options are four short expressions written in the same sign code, not four numbers; the long expression is worth 24 and only (d) decodes to 24. This was done to make the slot hard without a doubtful stem. The stem states that all signs are replaced at the same time and gives the order of operations.",
+  "cs28-reasoning-05: only two rows are complete, so the stem says that the third number of each row comes from the first two by one rule; a family of 12,393 simple rules was tried and only 'square minus square' fits both rows.",
+  "cs28-reasoning-08: the key (a) rests on Statement II not giving B's sex, so that B may be A's mother herself. Usual conventions assumed: no step or half relations.",
+  "cs28-reasoning-13 and cs28-reasoning-17: the fourth option is 'It cannot be determined' against three one-letter options, as in 2025-csat-049; it is not the key in either.",
+  "cs28-reasoning-15: a third day was added so that the three wrong options are three different mistakes; 'below the danger mark' is used as 'not above'.",
+  "cs28-reasoning-16: the given weekday is real (2 October 2029 is a Tuesday; 30 January 2040 is a Monday).",
+  "cs28-reasoning-19, cs28-reasoning-20 and spare s3: no program can settle these. 19 and s3 are definition matches. 20 matches ways of deciding with situations and rests on the standard account of decision styles; see the doubts file.",
+  "Key length: no key is the longest option by word count in any question of this file; in the data-sufficiency questions (a) and (c) have 22 words each."
+ ]
+}

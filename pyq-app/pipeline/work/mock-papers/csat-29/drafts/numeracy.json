@@ -1,0 +1,598 @@
+{
+ "group": "numeracy",
+ "passages": [],
+ "questions": [
+  {
+   "slot": "cs29-numeracy-01",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-work",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A alone can do a piece of work in 15 days and B alone can do it in 10 days. A starts the work and works alone for 5 days; then B joins him, and the two work together until the work is finished. For the whole work they are paid ₹4,500, which they share in proportion to the work each has done. What is B's share?",
+   "options": {
+    "a": "₹1,500",
+    "b": "₹1,800",
+    "c": "₹2,700",
+    "d": "₹3,000"
+   },
+   "answer": "b",
+   "explanation": "Find how much of the work each person did; the money is shared in the same ratio. Take the work as 30 units (the LCM of 15 and 10), so A does 2 units a day and B does 3.\n\n- A alone for 5 days: 10 units, leaving 20 units.\n- Together they do 5 units a day, so the rest takes 4 days.\n- A worked 9 days: 18 units. B worked 4 days: 12 units.\n- B's share = 12/30 of ₹4,500 = ₹1,800.\n\n₹2,700 is A's share. ₹3,000 is the pay for the whole of the part done jointly, and ₹1,500 is half of it; but in those 4 days B did 12 of the 20 units and A did 8.\n\n**Method:** wages follow the work done, not the days worked: turn each person's days into units of work and share the money in that ratio.",
+   "working": "Program verify_a.py (q01) took the work as 30 units with exact fractions: A alone for 5 days, then both together. It printed: days together 4, A's work 3/5, B's work 2/5, B's share of 4500 = 1800, A's share 2700. A second method in the same program stepped through time in hundredths of a day and printed the work ending at day 9 and B's share 1800. The wrong options were reproduced: 1500 (joint part split equally), 2700 (A's share), 3000 (whole joint part)."
+  },
+  {
+   "slot": "cs29-numeracy-02",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A relief camp of 240 persons has a stock of food that will last exactly 30 days if every person gets the same fixed daily ration. At the end of 6 days, 120 more persons join the camp, and from the next day the daily ration of every person is reduced by one-fifth. For how many more days will the food last?",
+   "options": {
+    "a": "20",
+    "b": "24",
+    "c": "25",
+    "d": "30"
+   },
+   "answer": "a",
+   "explanation": "The number of days the food lasts rises with the stock and falls with the number of persons and with the size of the ration. Count the stock in full daily rations.\n\n- Stock at the start: 240 × 30 = 7,200 rations.\n- Eaten in 6 days: 240 × 6 = 1,440, leaving 5,760.\n- Now 360 persons each get 4/5 of a ration: 360 × 4/5 = 288 rations a day.\n- 5,760 ÷ 288 = 20 days.\n\n24 is what was left on the first plan, with neither change counted. 25 = 7,200 ÷ 288 forgets the 6 days already eaten. 30 = 5,760 ÷ 192 cuts the ration but leaves out the newcomers.\n\n**Method:** in problems of provisions, work in person-days of ration: days = stock ÷ (persons × ration a day).",
+   "working": "Program verify_a.py (q02) counted the stock in fifths of a ration and went day by day: 240 full rations a day for 6 days, then 360 persons at four-fifths of a ration each day until nothing was left. It printed: stock after 6 days 5760 rations, more days 20, stock left at the end 0 (so the 20 days are exact). It also printed the wrong options: 24 (no change), 25 (the 6 days forgotten), 30 (newcomers ignored), 16 (ration cut ignored; not offered)."
+  },
+  {
+   "slot": "cs29-numeracy-03",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The four digits 2029 are written one after another 20 times to make the 80-digit number 20292029…2029. What is the remainder when this 80-digit number is divided by 9?",
+   "options": {
+    "a": "2",
+    "b": "4",
+    "c": "6",
+    "d": "8"
+   },
+   "answer": "d",
+   "explanation": "A number leaves the same remainder on division by 9 as the sum of its digits does.\n\n- One block 2029 has digit sum 2 + 0 + 2 + 9 = 13.\n- Twenty blocks: 13 × 20 = 260.\n- 260 = 9 × 28 + 8, so the remainder is 8. (Or add the digits once more: 2 + 6 + 0 = 8.)\n\n4 is the remainder of a single block (13 = 9 + 4), forgetting that the block is written 20 times. 2 is the remainder of 20 alone. 6 comes from adding these two remainders, 4 + 2, when they should be multiplied: 4 × 2 = 8.\n\n**Method:** for division by 9, replace the number by the sum of its digits; for a repeated block, multiply the block's digit sum by the number of blocks.",
+   "working": "Program verify_a.py (q03) built the 80-digit integer (the text 2029 repeated 20 times) and divided it exactly: it printed digits 80, digit sum 260, remainder on division by 9 = 8. It also printed the pieces behind the wrong options: one block mod 9 = 4, and 20 mod 9 = 2. By hand: 260 = 9 × 28 + 8."
+  },
+  {
+   "slot": "cs29-numeracy-04",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "If one root of the equation 2x<sup>2</sup> − 15x + k = 0 is four times the other, what is the value of k?",
+   "options": {
+    "a": "9",
+    "b": "18",
+    "c": "36",
+    "d": "72"
+   },
+   "answer": "b",
+   "explanation": "Use the sum and the product of the roots: for ax<sup>2</sup> + bx + c = 0 the sum is −b/a and the product is c/a. Let the roots be r and 4r.\n\n- Sum: r + 4r = 15/2, so r = 3/2, and the roots are 3/2 and 6.\n- Product: (3/2) × 6 = 9 = k/2, so k = 18.\n\nCheck: 2x<sup>2</sup> − 15x + 18 = (2x − 3)(x − 6).\n\nThe traps forget the coefficient 2. Taking the product of the roots as k itself gives 9. Taking the sum as 15 gives roots 3 and 12 with product 36, and so k = 36 or, doubled, 72; with either of those values the equation has no real roots at all.\n\n**Method:** when the roots are related, call them r and mr and use sum = −b/a and product = c/a, dividing by the leading coefficient first.",
+   "working": "Program verify_a.py (q04) tried every k from −1000 to 1000 in steps of 1/4 with exact fractions, kept those with real roots in which one root is four times the other (tested as 25 × product − 4 × sum × sum = 0), and printed the single value k = 18. For the four options it printed the roots: k = 9 gives 6.8423 and 0.6577 (ratio 10.4), k = 18 gives 6 and 1.5 (ratio 4), k = 36 and k = 72 give no real roots. By hand: 5r = 15/2, r = 3/2, k = 2 × 4r<sup>2</sup> = 18."
+  },
+  {
+   "slot": "cs29-numeracy-05",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The fifth powers of the first 47 natural numbers are added: 1<sup>5</sup> + 2<sup>5</sup> + 3<sup>5</sup> + … + 47<sup>5</sup>. What is the unit digit of the sum?",
+   "options": {
+    "a": "0",
+    "b": "5",
+    "c": "6",
+    "d": "8"
+   },
+   "answer": "d",
+   "explanation": "Unit digits of powers repeat in cycles of 4, so the fifth power of a number ends in the same digit as the number itself (2<sup>5</sup> = 32, 3<sup>5</sup> = 243, 7<sup>5</sup> = 16807). The sum therefore ends in the same digit as 1 + 2 + 3 + … + 47.\n\n- 1 + 2 + … + 47 = 47 × 48/2 = 1128.\n- Unit digit: 8.\n\nAnother way: 1 to 40 is four full blocks of ten, each adding 45 to the unit-digit total, in all 180, which ends in 0; then 41 to 47 add 1 + 2 + … + 7 = 28, which ends in 8.\n\n0 stops at the full blocks and leaves out 41 to 47. 5 is the unit digit of one block (45). 6 comes from 47 × 48 without halving.\n\n**Method:** n<sup>5</sup> ends in the same digit as n (the cycle of 4), so a sum of fifth powers ends like the plain sum.",
+   "working": "Program verify_a.py (q05) added the 47 fifth powers exactly: sum 1913241408, unit digit 8. It confirmed that n<sup>5</sup> − n is divisible by 10 for every n from 1 to 47 (printed True) and that 1 + 2 + … + 47 = 1128. Wrong options reproduced: 6 (47 × 48 not halved), 5 (one block 1 to 9 = 45), 0 (1 to 40 only)."
+  },
+  {
+   "slot": "cs29-numeracy-06",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Every candidate in an examination wrote both Paper I and Paper II, and in each paper a candidate either passed or failed. 30% of the candidates failed in Paper I and 40% failed in Paper II. Of those who failed in Paper I, exactly half failed in Paper II also. Of the candidates who passed in Paper II, what percentage passed in Paper I as well?",
+   "options": {
+    "a": "45%",
+    "b": "70%",
+    "c": "75%",
+    "d": "85%"
+   },
+   "answer": "c",
+   "explanation": "Take 100 candidates, sort them into groups, and then watch the base of the percentage asked.\n\n- Failed in Paper I: 30. Half of them, 15, failed in Paper II also.\n- Failed in Paper II: 40, so 40 − 15 = 25 failed in Paper II only.\n- Failed in at least one paper: 15 + 15 + 25 = 55, so 45 passed in both.\n- Passed in Paper II: 100 − 40 = 60. Of these, 45 passed in Paper I: 45/60 = 75%.\n\n45% is the right group on the wrong base: those who passed both, as a share of all candidates. 70% is the pass rate of Paper I among everybody. 85% is the share who passed at least one paper.\n\n**Method:** with two overlapping results, fill a two-by-two table for 100 people, then divide by the group the question names, not by the total.",
+   "working": "Program verify_a.py (q06) listed every way of splitting 20, 40, 100 and 200 candidates into four groups (fail both, fail I only, fail II only, pass both) and kept the splits with 30% failing Paper I, 40% failing Paper II and half of the Paper I failures failing both. For 100 candidates the only split is: fail both 15, fail I only 15, fail II only 25, pass both 45, passed II 60. Over all sizes the answer set printed was {75}. By hand: 45/60 = 75%."
+  },
+  {
+   "slot": "cs29-numeracy-07",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "N is a three-digit number. When its first and last digits change places (the middle digit staying where it is), the result is again a three-digit number, and it is less than N by 396. How many values can N take?",
+   "options": {
+    "a": "5",
+    "b": "6",
+    "c": "50",
+    "d": "60"
+   },
+   "answer": "c",
+   "explanation": "Write N with digits a, b, c, so that N = 100a + 10b + c. The new number is 100c + 10b + a, and the difference is 99(a − c), whatever the middle digit.\n\n- 99(a − c) = 396, so a − c = 4.\n- The new number has three digits, so c is not 0: c = 1, 2, 3, 4, 5 with a = 5, 6, 7, 8, 9. That is 5 pairs.\n- The middle digit b can be any of the 10 digits: 5 × 10 = 50 numbers.\n\n60 lets c be 0 (with a = 4), but then the new number, such as 004 from 400, is not a three-digit number. 5 and 6 count the pairs (a, c) and forget the ten choices of the middle digit.\n\n**Method:** a three-digit number and its reverse differ by 99 × (first digit − last digit); the middle digit is free.",
+   "working": "Program verify_a.py (q07) tested all numbers from 100 to 999: swap first and last digits, require the last digit to be at least 1 (so the result has three digits) and the difference to be 396. It printed count 50 (501, 511, …), with (first, last) pairs (5,1), (6,2), (7,3), (8,4), (9,5); if a leading zero were allowed the count would be 60. By hand: a − c = 4, 5 pairs × 10 middle digits = 50."
+  },
+  {
+   "slot": "cs29-numeracy-08",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "How many two-digit numbers are equal to 7 times the sum of their digits?",
+   "options": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "answer": "d",
+   "explanation": "Write the number as 10a + b, where a is the tens digit (1 to 9) and b is the units digit (0 to 9).\n\n- 10a + b = 7(a + b) gives 3a = 6b, so a = 2b.\n- b = 1, 2, 3, 4 give a = 2, 4, 6, 8: the numbers 21, 42, 63 and 84. (b = 0 would give a = 0, which is not a two-digit number, and b = 5 would need a = 10.)\n- Check one: 84 = 7 × (8 + 4).\n\nSo there are 4 such numbers. A candidate who finds 21 by trial and stops there answers 1; the equation shows that every number whose tens digit is twice its units digit works.\n\n**Method:** write a two-digit number as 10a + b, turn the condition into a relation between the digits, and list the digits that fit.",
+   "working": "Program verify_a.py (q08) tested every number from 10 to 99 against n = 7 × (tens digit + units digit) and printed [21, 42, 63, 84], count 4. By hand: 3a = 6b, so a = 2b with b = 1 to 4."
+  },
+  {
+   "slot": "cs29-numeracy-09",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a test of 80 questions, a correct answer earns 2.5 marks, one-third of the marks of a question (that is, 2.5 ÷ 3 marks) is deducted for a wrong answer, and a question left unanswered earns nothing. A candidate answers 68 questions and scores exactly 100 marks. How many of her answers are wrong?",
+   "options": {
+    "a": "12",
+    "b": "21",
+    "c": "28",
+    "d": "47"
+   },
+   "answer": "b",
+   "explanation": "Let r answers be right and w wrong. Two facts give two equations.\n\n- Answered: r + w = 68.\n- Marks: 2.5r − (2.5/3)w = 100. Multiply by 6 and divide by 5: 3r − w = 120.\n- Add the two: 4r = 188, so r = 47 and w = 21.\n\nCheck: 47 × 2.5 = 117.5, and 21 wrong answers cost 21 × 2.5/3 = 17.5; 117.5 − 17.5 = 100.\n\n28 ignores the deduction: 100 ÷ 2.5 = 40 right answers, and so 68 − 40 = 28 wrong. 47 is the number of right answers, not of wrong ones. 12 is the number of questions left unanswered.\n\n**Method:** with negative marking, write one equation for the questions answered and one for the marks, clear the fractions, and add or subtract the two.",
+   "working": "Program verify_a.py (q09) tried every split of the 68 answered questions into right and wrong (0 to 68 right) and scored each with exact fractions, 5/2 for a right answer and −5/6 for a wrong one. Only one split scores 100: it printed [(47, 21)], that is 47 right and 21 wrong. Wrong options printed: 12 (unanswered), 28 (no negative marking), 47 (number right). By hand: 3r − w = 120 and r + w = 68 give r = 47."
+  },
+  {
+   "slot": "cs29-numeracy-10",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many whole numbers from 1 to 1000 (both included) are perfect squares but not perfect cubes?",
+   "options": {
+    "a": "21",
+    "b": "28",
+    "c": "31",
+    "d": "38"
+   },
+   "answer": "b",
+   "explanation": "Count the perfect squares, then take away those that are perfect cubes as well.\n\n- Squares: 31<sup>2</sup> = 961 and 32<sup>2</sup> = 1024, so there are 31 squares from 1 to 1000.\n- A number that is both a square and a cube is a sixth power: 1<sup>6</sup> = 1, 2<sup>6</sup> = 64, 3<sup>6</sup> = 729 (4<sup>6</sup> = 4096 is too big). That is 3 numbers.\n- Squares that are not cubes: 31 − 3 = 28.\n\n31 counts all the squares. 21 takes away all 10 cubes (1<sup>3</sup> to 10<sup>3</sup>), though only 3 of them are squares. 38 = 31 + 10 − 3 is the count of numbers that are squares or cubes, which is a different question.\n\n**Method:** numbers that are both squares and cubes are sixth powers; count one set and subtract the overlap.",
+   "working": "Program verify_a.py (q10) built the set of squares and the set of cubes from 1 to 1000 and printed: squares 31, cubes 10, both [1, 64, 729], squares that are not cubes 28. Wrong options printed: 31 (all squares), 21 (squares minus all cubes), 38 (squares or cubes). By hand: 31 − 3 = 28."
+  },
+  {
+   "slot": "cs29-numeracy-11",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "In how many ways can 720 be written as a product of two even positive whole numbers? (The order of the two numbers does not matter: 2 × 360 and 360 × 2 are the same way.)",
+   "options": {
+    "a": "9",
+    "b": "12",
+    "c": "15",
+    "d": "18"
+   },
+   "answer": "a",
+   "explanation": "If both numbers are even, write them as 2p and 2q. Then 4pq = 720, so pq = 180: each way of writing 180 as a product of two whole numbers gives one way for 720.\n\n- 180 = 2<sup>2</sup> × 3<sup>2</sup> × 5 has (2 + 1)(2 + 1)(1 + 1) = 18 divisors.\n- 180 is not a perfect square, so the divisors pair off: 18 ÷ 2 = 9 ways.\n- They are 2 × 360, 4 × 180, 6 × 120, 8 × 90, 10 × 72, 12 × 60, 18 × 40, 20 × 36 and 24 × 30.\n\n18 counts each pair in both orders. 15 counts all the pairs for 720 (30 divisors), including six with an odd number, such as 5 × 144. 12 takes out a single 2 and pairs the 24 divisors of 360.\n\n**Method:** to make both factors even, take a 2 out of each and count the factor pairs of what is left: half its number of divisors, when it is not a square.",
+   "working": "Program verify_a.py (q11) listed every pair a ≤ b with a × b = 720 and kept those with both numbers even. It printed: all pairs 15; both even 9, namely (2, 360), (4, 180), (6, 120), (8, 90), (10, 72), (12, 60), (18, 40), (20, 36), (24, 30); ordered both-even pairs 18. Wrong options printed: 12 (the 24 divisors of 360 halved), 15 (all pairs). Second method: pq = 180 has 18 divisors, so 9 pairs; or 15 pairs less the 6 pairs with an odd divisor (1, 3, 5, 9, 15, 45)."
+  },
+  {
+   "slot": "cs29-numeracy-12",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A whole number is divided by 4; the quotient is divided by 5; and the quotient so obtained is divided by 6. The remainders in the three divisions are 1, 4 and 5 respectively. What is the remainder when the number is divided by 120?",
+   "options": {
+    "a": "29",
+    "b": "59",
+    "c": "89",
+    "d": "117"
+   },
+   "answer": "d",
+   "explanation": "Work backwards from the last division. Let the last quotient be k.\n\n- The second quotient is 6k + 5.\n- The first quotient is 5(6k + 5) + 4 = 30k + 29.\n- The number is 4(30k + 29) + 1 = 120k + 117.\n\nSo the number leaves 117 on division by 120, whatever k is. The smallest such number is 117 itself: 117 = 4 × 29 + 1, then 29 = 5 × 5 + 4, then 5 = 6 × 0 + 5.\n\n29 and 89 come from reading all three remainders as remainders of the number itself (a number that leaves 1, 4 and 5 on division by 4, 5 and 6); here only the first remainder is of that kind. 59 comes from using the divisors in the reverse order, 6 first and 4 last.\n\n**Method:** in successive division, rebuild the number from the last step: number = d<sub>1</sub>(d<sub>2</sub>(d<sub>3</sub>k + r<sub>3</sub>) + r<sub>2</sub>) + r<sub>1</sub>.",
+   "working": "Program verify_a.py (q12) carried out the three divisions on every number from 1 to 200,000 and kept those with remainders (1, 4, 5). It printed the first such numbers 117, 237, 357, 477, 597 and the set of their remainders on division by 120: {117}. Wrong options printed: [29, 89] (numbers that themselves leave 1, 4, 5 on division by 4, 5, 6) and {59} (divisors used in the reverse order). By hand: 4(5(6k + 5) + 4) + 1 = 120k + 117."
+  },
+  {
+   "slot": "cs29-numeracy-13",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A clerk spends 30% of her monthly salary on house rent, 40% of what remains on food, and 25% of what then remains on travel. She saves the rest. What percentage of her salary does she save?",
+   "options": {
+    "a": "5%",
+    "b": "17%",
+    "c": "22.5%",
+    "d": "31.5%"
+   },
+   "answer": "d",
+   "explanation": "Each percentage is taken of what is left, so follow the money stage by stage. Take the salary as 100.\n\n- After rent: 70 left.\n- Food takes 40% of 70 = 28: 42 left.\n- Travel takes 25% of 42 = 10.5: 31.5 left.\n\nShe saves 31.5% of her salary; in one line, 0.7 × 0.6 × 0.75 = 0.315.\n\n5% adds the three percentages (30 + 40 + 25 = 95) as if each were a share of the whole salary. 22.5% takes food as 40% of the whole salary and only travel from the remainder. 17% takes food correctly but travel as 25% of the whole salary.\n\n**Method:** for successive percentages of a remainder, multiply the fractions that remain: (1 − a)(1 − b)(1 − c).",
+   "working": "Program verify_a.py (q13) started from the whole salary as 1 and removed 30%, then 40% of the remainder, then 25% of the remainder with exact fractions: it printed saved 63/2 %, that is 31.5%. Wrong options printed: 5 (all three taken of the salary), 45/2 = 22.5 (food taken of the salary), 17 (travel taken of the salary). By hand: 0.7 × 0.6 × 0.75 = 0.315."
+  },
+  {
+   "slot": "cs29-numeracy-14",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In the sum 1/(2 × 5) + 1/(5 × 8) + 1/(8 × 11) + … + 1/(29 × 32), each denominator is the product of two numbers that differ by 3, and the first numbers 2, 5, 8, …, 29 rise by 3 from one term to the next. What is the value of the sum?",
+   "options": {
+    "a": "5/32",
+    "b": "1/6",
+    "c": "31/96",
+    "d": "15/32"
+   },
+   "answer": "a",
+   "explanation": "In every term the two numbers differ by 3, so each term can be split into a difference: 1/(n(n + 3)) = (1/3)(1/n − 1/(n + 3)). For example, 1/(2 × 5) = (1/3)(1/2 − 1/5).\n\n- Sum = (1/3)[(1/2 − 1/5) + (1/5 − 1/8) + (1/8 − 1/11) + … + (1/29 − 1/32)].\n- Everything in the middle cancels in pairs, leaving (1/3)(1/2 − 1/32).\n- 1/2 − 1/32 = 15/32, and a third of that is 5/32.\n\n15/32 forgets the factor 1/3. 1/6 keeps only (1/3)(1/2) and drops the last piece, 1/32. 31/96 starts the bracket from 1 in place of 1/2.\n\n**Method:** when the two factors in each denominator differ by d, write each term as (1/d) × (a difference of two reciprocals); the series collapses to its first and last pieces.",
+   "working": "Program verify_a.py (q14) listed the terms (2, 5), (5, 8), (8, 11), (11, 14), (14, 17), (17, 20), (20, 23), (23, 26), (26, 29), (29, 32), ten in all, and added 1/(a × b) with exact fractions: it printed sum 5/32. Wrong options printed: 15/32 (no factor 1/3), 1/6 (last piece dropped), 31/96 (bracket started from 1). By hand: (1/3)(1/2 − 1/32) = (1/3)(15/32) = 5/32."
+  },
+  {
+   "slot": "cs29-numeracy-15",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "geometry-mensuration",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The front wheel of a cart has a circumference of 2.5 m and the rear wheel has a circumference of 3 m. The cart moves along a straight road and the wheels do not slip. How far has the cart gone when the front wheel has made exactly 100 turns more than the rear wheel?",
+   "options": {
+    "a": "50 m",
+    "b": "300 m",
+    "c": "750 m",
+    "d": "1,500 m"
+   },
+   "answer": "d",
+   "explanation": "A wheel that rolls without slipping moves forward one circumference in each turn, so turns = distance ÷ circumference. Let the distance be d metres.\n\n- Front wheel: d/2.5 turns. Rear wheel: d/3 turns.\n- d/2.5 − d/3 = 100. Multiply by 15: 6d − 5d = 1,500, so d = 1,500 m.\n\nCheck: 1,500 ÷ 2.5 = 600 turns and 1,500 ÷ 3 = 500 turns. Another way: in every 15 m the front wheel turns 6 times and the rear wheel 5 times, one turn more; 100 extra turns need 100 × 15 m.\n\n50 m = 100 × (3 − 2.5) multiplies by the difference of the circumferences. 300 m = 100 × 3 and 750 m = 100 × 2.5 × 3 also multiply the given numbers without comparing the turns.\n\n**Method:** turns = distance ÷ circumference; set the difference of the two counts equal to the number given.",
+   "working": "Program verify_a.py (q15) tried every distance from 1 mm to 5,000,000 mm (5 km) and kept those where distance/2500 − distance/3000 is exactly 100 (exact fractions). It printed the single distance 1500000 mm, that is 1500 m, with 600 front turns and 500 rear turns. By hand: d/2.5 − d/3 = d/15 = 100, so d = 1500."
+  },
+  {
+   "slot": "cs29-numeracy-16",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Leaving out its halts, a train covers a route at an average speed of 80 km per hour. Counting its halts, its average speed over the same route is 64 km per hour. Out of each hour of the journey, halts included, for how many minutes on average is the train halted?",
+   "options": {
+    "a": "12",
+    "b": "15",
+    "c": "16",
+    "d": "20"
+   },
+   "answer": "a",
+   "explanation": "Look at one hour of the journey, halts included.\n\n- In that hour the train covers 64 km.\n- While it is moving it runs at 80 km per hour, so 64 km take 64/80 of an hour = 48 minutes.\n- The other 60 − 48 = 12 minutes are halts.\n\nIn short: time halted in an hour = (80 − 64)/80 of an hour = 1/5 of 60 minutes = 12 minutes.\n\n15 divides the loss of 16 km per hour by the slower speed, 64, in place of the running speed, 80. 16 is just the difference of the two speeds, and 20 is the percentage fall in speed, not a number of minutes.\n\n**Method:** halt in an hour = (speed without halts − speed with halts) ÷ speed without halts, as a fraction of the hour.",
+   "working": "Program verify_a.py (q16) tried every whole number of halted minutes m from 0 to 60 and kept those for which 80 km per hour for the remaining (60 − m) minutes covers exactly 64 km: it printed [12]. Wrong options printed: 15 (16/64 of an hour), 16 (the difference of speeds), 20 (the percentage fall). By hand: 64/80 of an hour = 48 minutes moving, 12 halted."
+  },
+  {
+   "slot": "cs29-numeracy-17",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-work",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Forty men, all working at the same rate, can finish a job in 30 days. They start the job together, but at the end of the 10th day 8 of the men leave and are not replaced. By how many days is the job delayed beyond the 30 days?",
+   "options": {
+    "a": "5",
+    "b": "7.5",
+    "c": "25",
+    "d": "35"
+   },
+   "answer": "a",
+   "explanation": "Measure the job in man-days: the work one man does in one day.\n\n- The whole job: 40 × 30 = 1,200 man-days.\n- Done in the first 10 days: 40 × 10 = 400, leaving 800.\n- The 32 men who stay need 800 ÷ 32 = 25 days.\n- The job takes 10 + 25 = 35 days, which is 5 days more than planned.\n\n25 is the number of days worked after the men leave, and 35 is the whole time taken; the question asks for the delay. 7.5 comes from 1,200 ÷ 32 = 37.5 days, as if only 32 men had worked from the first day.\n\n**Method:** work = men × days; take away the man-days already done before dividing by the new number of men.",
+   "working": "Program verify_b.py (q17) took the job as 40 × 30 = 1200 man-days and went day by day, 40 men a day for days 1 to 10 and 32 men a day from day 11. It printed: job finished at the end of day 35, work left over 0 (so the day count is exact), delay 5. Wrong options printed: 15/2 = 7.5 (32 men from the start), 25 (days after the men left), 35 (whole time). By hand: 800 ÷ 32 = 25, and 10 + 25 − 30 = 5."
+  },
+  {
+   "slot": "cs29-numeracy-18",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "sequences",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "The natural numbers are written in groups so that the first group has one number, the second group has two numbers, the third group has three numbers, and so on: (1), (2, 3), (4, 5, 6), (7, 8, 9, 10), … What is the sum of the numbers in the group that contains 100?",
+   "options": {
+    "a": "1105",
+    "b": "1365",
+    "c": "1379",
+    "d": "1393"
+   },
+   "answer": "c",
+   "explanation": "First find which group holds 100, then where that group begins and ends.\n\n- The first n groups together hold 1 + 2 + … + n = n(n + 1)/2 numbers, so the nth group ends at n(n + 1)/2.\n- The 13th group ends at 13 × 14/2 = 91 and the 14th at 14 × 15/2 = 105. So 100 lies in the 14th group, which runs from 92 to 105.\n- Sum of these 14 numbers = 14 × (92 + 105)/2 = 7 × 197 = 1379.\n\n1365 is the sum of 91 to 104 and 1393 is the sum of 93 to 106: each misplaces the group by one number. 1105 is the sum of the 13th group, 79 to 91.\n\n**Method:** the last number of the nth group is n(n + 1)/2; the sum of consecutive numbers is their count × the average of the first and the last.",
+   "working": "Program verify_b.py (q18) wrote out the groups one by one, found the group containing 100 and added its numbers. It printed: group 14, 92 to 105, sum 1379. Wrong options printed: 1105 (group 13), 1365 (91 to 104), 1393 (93 to 106). By hand: 14 × (92 + 105)/2 = 7 × 197 = 1379."
+  },
+  {
+   "slot": "cs29-numeracy-19",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Three lamps on a signboard flash at regular intervals: the first once every 1.5 seconds, the second once every 2.5 seconds and the third once every 3.75 seconds. At a certain moment all three flash together. After how many seconds will they next flash together?",
+   "options": {
+    "a": "7.5",
+    "b": "15",
+    "c": "30",
+    "d": "60"
+   },
+   "answer": "a",
+   "explanation": "The lamps flash together again after the smallest time that is a whole number of intervals for each lamp: the LCM of 3/2, 5/2 and 15/4 seconds.\n\n- LCM of fractions = LCM of the numerators ÷ HCF of the denominators.\n- LCM of 3, 5 and 15 is 15; HCF of 2, 2 and 4 is 2.\n- So the time is 15/2 = 7.5 seconds.\n\nCheck: in 7.5 seconds the lamps flash 5, 3 and 2 times. Or work in quarter-seconds: the intervals are 6, 10 and 15 quarter-seconds, whose LCM is 30 quarter-seconds, that is, 7.5 seconds.\n\n15 is the LCM of the numerators alone. 30 and 60 are also moments when all three flash together, but not the next one after the start.\n\n**Method:** LCM of fractions = LCM of numerators ÷ HCF of denominators, with each fraction in its lowest terms.",
+   "working": "Program verify_b.py (q19) measured time in quarter-seconds, so that the lamps flash every 6, 10 and 15 quarter-seconds, and listed every moment up to 100 seconds at which all three flash. It printed the times 7.5, 15.0, 22.5, 30.0, 37.5, 45.0 seconds, so the next one is 7.5 seconds. Formula check printed: LCM(3, 5, 15) / HCF(2, 2, 4) = 15/2."
+  },
+  {
+   "slot": "cs29-numeracy-20",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A fair coin is tossed 6 times. What is the probability that heads appear more often than tails?",
+   "options": {
+    "a": "5/16",
+    "b": "11/32",
+    "c": "1/2",
+    "d": "21/32"
+   },
+   "answer": "b",
+   "explanation": "There are 2<sup>6</sup> = 64 equally likely outcomes. Heads beat tails when there are 4, 5 or 6 heads.\n\n- 4 heads: 15 outcomes; 5 heads: 6 outcomes; 6 heads: 1 outcome. Total 22.\n- Probability = 22/64 = 11/32.\n\nA shorter way: 'more heads' and 'more tails' are equally likely, and the only other case is a tie, 3 heads and 3 tails, which has 20 outcomes. So 'more heads' has (64 − 20)/2 = 22 outcomes.\n\n1/2 forgets that a tie is possible. 5/16 = 20/64 is the probability of the tie itself. 21/32 = 42/64 counts 3 heads as well, that is, 'at least as many heads as tails'.\n\n**Method:** for a fair coin, P(more heads) = P(more tails) = (1 − P(tie))/2; a tie is possible only when the number of tosses is even.",
+   "working": "Program verify_b.py (q20) listed all 64 sequences of H and T of length 6 and counted: heads more than tails 22 = 11/32, ties 20 = 5/16, at least 3 heads 42 = 21/32. Second method printed: C(6,4) + C(6,5) + C(6,6) = 15 + 6 + 1 = 22."
+  },
+  {
+   "slot": "cs29-numeracy-21",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "An alloy weighing 60 kg is made of copper and tin only, and copper forms 70% of its weight. How many kilograms of tin must be melted into it so that copper forms 60% of the weight of the new alloy?",
+   "options": {
+    "a": "6",
+    "b": "10",
+    "c": "18",
+    "d": "45"
+   },
+   "answer": "b",
+   "explanation": "Adding tin does not change the amount of copper, so fix on the copper.\n\n- Copper = 70% of 60 kg = 42 kg; tin = 18 kg.\n- In the new alloy these 42 kg are to be 60% of the weight, so the new weight is 42 ÷ 0.6 = 70 kg.\n- Tin to add = 70 − 60 = 10 kg.\n\nCheck: copper is 42 kg out of 70 kg, which is 60%.\n\n6 is 10% of the old weight of 60 kg: it treats the fall from 70% to 60% as a share of a weight that does not change. 18 doubles the tin, which takes copper down to 42/78, about 54%. 45 would make tin, not copper, 60% of the new alloy.\n\n**Method:** when only one part is added, the other part stays fixed: new total = fixed part ÷ its new share.",
+   "working": "Program verify_b.py (q21) tried every amount of tin from 0 to 200 kg in steps of 0.1 kg and kept those for which 42 kg of copper is exactly 60% of the new weight (exact fractions): it printed the single value 10, with the new alloy 70 kg and copper share 3/5. Wrong options printed: 6 (10% of 60), 18 (tin doubled), 45 (tin made 60%). By hand: 42 ÷ 0.6 = 70, and 70 − 60 = 10."
+  },
+  {
+   "slot": "cs29-numeracy-22",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "sequences",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "The number of bacteria in a dish doubles every 20 minutes. A dish that is started with a single bacterium at 8:00 a.m. becomes full exactly at 12 noon. If an identical dish is started with 8 bacteria at 8:00 a.m., at what time will it be one-quarter full?",
+   "options": {
+    "a": "10:20 a.m.",
+    "b": "11:00 a.m.",
+    "c": "11:20 a.m.",
+    "d": "11:40 a.m."
+   },
+   "answer": "a",
+   "explanation": "Count in doublings of 20 minutes each, not in hours.\n\n- Starting with 8 bacteria is the same as being three doublings ahead (1, 2, 4, 8), that is, 60 minutes ahead. So the second dish is full at 11:00 a.m.\n- One-quarter full is two doublings before full (quarter, half, full), that is, 40 minutes earlier: 10:20 a.m.\n\nCheck with numbers: the first dish takes 12 doublings in 4 hours, so a full dish holds 2<sup>12</sup> = 4096 bacteria and a quarter of it is 1024. From 8 bacteria, seven doublings give 1024: 140 minutes after 8:00 a.m.\n\n11:00 a.m. is when the second dish is full. 11:20 a.m. is when the first dish, started with one bacterium, is one-quarter full. 11:40 a.m. is when the first dish is half full.\n\n**Method:** with doubling, multiplying or dividing the amount by 2<sup>k</sup> shifts the time by k periods.",
+   "working": "Program verify_b.py (q22) doubled the count every 20 minutes. From 1 bacterium, 240 minutes (8:00 a.m. to 12 noon) give a full dish of 4096. From 8 bacteria it counted the minutes needed to reach a quarter of that, 1024: it printed 140 minutes, exactly 1024 bacteria, time 10:20. Wrong options printed: second dish full after 180 minutes (11:00), first dish a quarter full after 200 minutes (11:20), first dish half full after 220 minutes (11:40). By hand: 8 × 2<sup>k</sup> = 2<sup>10</sup> gives k = 7."
+  },
+  {
+   "slot": "cs29-numeracy-23",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Two tanks hold water in the ratio 7 : 4. When 30 litres of water is drawn from each tank, the ratio becomes 2 : 1. How many litres of water did the larger tank hold at first?",
+   "options": {
+    "a": "120",
+    "b": "180",
+    "c": "210",
+    "d": "330"
+   },
+   "answer": "c",
+   "explanation": "Let the tanks hold 7x and 4x litres at first.\n\n- After 30 litres is drawn from each: (7x − 30) : (4x − 30) = 2 : 1.\n- So 7x − 30 = 2(4x − 30) = 8x − 60, which gives x = 30.\n- The tanks held 210 and 120 litres; the larger held 210 litres.\n\nCheck: 210 − 30 = 180 and 120 − 30 = 90, and 180 : 90 = 2 : 1.\n\nA quicker way: drawing the same amount from both leaves the difference unchanged. The difference is 3x at first and, in a ratio of 2 : 1, it equals the smaller amount: 3x = 4x − 30.\n\n120 is the smaller tank at first, 180 is the larger tank after the water is drawn, and 330 is the two tanks together.\n\n**Method:** write the terms as 7x and 4x, take the same quantity from each and equate to the new ratio; the difference of the two terms does not change.",
+   "working": "Program verify_b.py (q23) tried every pair of amounts in the ratio 7 : 4 with the unit of the ratio running from 0.25 to 2000 litres in steps of 0.25, and kept the pairs for which (larger − 30) is exactly twice (smaller − 30), with more than 30 litres in the smaller tank. It printed the single pair (210, 120); after drawing 180 and 90; together at first 330. By hand: 7x − 30 = 8x − 60, x = 30."
+  },
+  {
+   "slot": "cs29-numeracy-24",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "averages-ages",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The average of 30 readings was worked out as 45. It was then found that one reading had been wrongly entered as 27. When this entry was corrected, the average of the 30 readings became 46.5. What was the correct value of that reading?",
+   "options": {
+    "a": "28.5",
+    "b": "45",
+    "c": "72",
+    "d": "73.5"
+   },
+   "answer": "c",
+   "explanation": "A change in one value changes the total, and the total is the average × the number of values.\n\n- The average rose by 46.5 − 45 = 1.5.\n- So the total of the 30 readings rose by 1.5 × 30 = 45.\n- That rise came from one reading only: correct value = 27 + 45 = 72.\n\nCheck: the wrong total was 45 × 30 = 1350; the right total is 1350 − 27 + 72 = 1395, and 1395 ÷ 30 = 46.5.\n\n45 is the amount by which the entry was short, not the reading itself. 28.5 adds the rise in the average (1.5) to the wrong entry, forgetting that the rise is spread over 30 readings. 73.5 adds the new average to the wrong entry.\n\n**Method:** correction to one value = change in the average × number of values.",
+   "working": "Program verify_b.py (q24) took the wrong total 45 × 30 = 1350, removed the entry 27 and tried every value from 0 to 200 in steps of 0.5 in its place, keeping those that make the average exactly 46.5 (exact fractions): it printed the single value 72. Wrong options printed: 45 (rise in the total only), 28.5 (27 + 1.5), 73.5 (27 + 46.5). By hand: 27 + 1.5 × 30 = 72."
+  },
+  {
+   "slot": "cs29-numeracy-25",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In how many ways can 45 be written as a sum of two or more consecutive positive whole numbers? (22 + 23 is one such way.)",
+   "options": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "6"
+   },
+   "answer": "c",
+   "explanation": "A sum of k consecutive numbers is k × their average; the average is the middle number when k is odd and a 'half' number (such as 22.5) when k is even. Try each k.\n\n- 2 terms: average 22.5: 22 + 23.\n- 3 terms: middle 15: 14 + 15 + 16.\n- 5 terms: middle 9: 7 + 8 + 9 + 10 + 11.\n- 6 terms: average 7.5: 5 + 6 + 7 + 8 + 9 + 10.\n- 9 terms: middle 5: 1 + 2 + … + 9.\n- 4, 7 and 8 terms do not fit, and 10 or more terms add up to at least 55.\n\nSo there are 5 ways. 3 counts only the sums with an odd number of terms. 6 is the number of odd divisors of 45 (1, 3, 5, 9, 15, 45), but the divisor 1 stands for 45 alone, which is not a sum.\n\n**Method:** the number of such ways for a number N is (the number of odd divisors of N) − 1.",
+   "working": "Program verify_b.py (q25) started a run at every whole number from 1 to 45, kept adding the next number until the total reached or passed 45, and kept the runs of two or more terms that hit 45 exactly. It printed five runs: 1 + 2 + … + 9; 5 + 6 + 7 + 8 + 9 + 10; 7 + 8 + 9 + 10 + 11; 14 + 15 + 16; 22 + 23. Ways: 5. It also printed the odd divisors of 45: 1, 3, 5, 9, 15, 45 (six, so 6 − 1 = 5)."
+  },
+  {
+   "slot": "cs29-numeracy-26",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the sum of all the odd positive divisors (factors) of 360?",
+   "options": {
+    "a": "24",
+    "b": "33",
+    "c": "77",
+    "d": "78"
+   },
+   "answer": "d",
+   "explanation": "An odd divisor cannot use the factor 2, so first take all the 2s out of the number.\n\n- 360 = 2<sup>3</sup> × 3<sup>2</sup> × 5. Without the 2s, 3<sup>2</sup> × 5 = 45 is left.\n- The odd divisors of 360 are exactly the divisors of 45: 1, 3, 5, 9, 15 and 45.\n- Sum = 1 + 3 + 5 + 9 + 15 + 45 = 78. By the formula: (1 + 3 + 9)(1 + 5) = 13 × 6 = 78.\n\n77 leaves out 1, which is a divisor of every number. 33 leaves out 45, the largest odd divisor. 24 = (1 + 3)(1 + 5) uses 3 only once and so gives the divisors of 15, missing 9 and 45.\n\n**Method:** the odd divisors of a number are the divisors of its odd part; the sum of the divisors of p<sup>a</sup> × q<sup>b</sup> is (1 + p + … + p<sup>a</sup>)(1 + q + … + q<sup>b</sup>).",
+   "working": "Program verify_b.py (q26) tested every number from 1 to 360 and kept the odd ones that divide 360: it printed [1, 3, 5, 9, 15, 45], sum 78. Wrong options printed: 77 (without 1), 33 (without 45), 24 (the divisors of 15). Second method: (1 + 3 + 9)(1 + 5) = 78."
+  },
+  {
+   "slot": "cs29-numeracy-27",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "For how many positive whole numbers n is (n<sup>2</sup> + 5n + 30)/(n + 2) a whole number?",
+   "options": {
+    "a": "6",
+    "b": "7",
+    "c": "8",
+    "d": "16"
+   },
+   "answer": "a",
+   "explanation": "Divide first, so that n is left only in a small remainder term.\n\n- n<sup>2</sup> + 5n + 30 = (n + 2)(n + 3) + 24, so the fraction equals (n + 3) + 24/(n + 2).\n- It is a whole number exactly when n + 2 divides 24.\n- The divisors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24. Since n is at least 1, n + 2 is at least 3, which rules out 1 and 2.\n- n + 2 = 3, 4, 6, 8, 12, 24 give n = 1, 2, 4, 6, 10, 22: six values.\n\nCheck: n = 22 gives 624/24 = 26.\n\n8 counts all the divisors of 24, though n + 2 = 1 and 2 would need n = −1 and 0. 7 lets n = 0 in. 16 counts the negative divisors as well.\n\n**Method:** write the fraction as a whole-number part plus constant/(n + a); then n + a must be a divisor of the constant, within the range n allows.",
+   "working": "Program verify_b.py (q27) tested every n from 1 to 1,000,000 for (n<sup>2</sup> + 5n + 30) divisible by (n + 2): it printed [1, 2, 4, 6, 10, 22], count 6. It confirmed the identity n<sup>2</sup> + 5n + 30 = (n + 2)(n + 3) + 24 for n = 1 to 1000 (printed True), which proves no n above 22 can work since n + 2 must divide 24. Divisors of 24 printed: 1, 2, 3, 4, 6, 8, 12, 24; those that are 3 or more: 3, 4, 6, 8, 12, 24."
+  },
+  {
+   "slot": "cs29-numeracy-28",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The marked price of an article is ₹6,000. A shop sells it after two successive discounts, the first of which is 20%. The buyer pays exactly what he would have paid after a single discount of 32% on the marked price. What is the second discount?",
+   "options": {
+    "a": "12%",
+    "b": "15%",
+    "c": "16%",
+    "d": "40%"
+   },
+   "answer": "b",
+   "explanation": "The second discount is taken on the price left after the first, not on the marked price.\n\n- After 20%: 80% of ₹6,000 = ₹4,800.\n- A single discount of 32% leaves 68% of ₹6,000 = ₹4,080, the price paid.\n- The second discount takes ₹4,800 down to ₹4,080: ₹720 off ₹4,800 = 15%.\n\nIn fractions: 0.8 × (1 − d) = 0.68, so 1 − d = 0.85.\n\n12% is 32 − 20: successive discounts do not add, because the second works on a smaller amount (₹720 is 12% of the marked price but 15% of ₹4,800). 16% halves the 32%. 40% comes from 0.8 × d = 0.32, which leaves out the first discount's own 20%.\n\n**Method:** successive discounts of a% and b% equal one discount of (a + b − ab/100)%; here 20 + b − b/5 = 32.",
+   "working": "Program verify_b.py (q28) tried every second discount from 0% to 100% in steps of 0.1% and kept those for which 0.8 × (1 − d) is exactly 0.68 (exact fractions): it printed the single value 15. It also printed the prices: 4800 after 20%, 4080 after the second discount, 4080 after a single 32%. Wrong options printed: 12 (32 − 20), 16 (half of 32), 40 (32 ÷ 0.8). By hand: 720/4800 = 15%."
+  },
+  {
+   "slot": "cs29-numeracy-s1",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the smallest whole number n for which the product 1 × 2 × 3 × … × n ends in exactly 18 zeros?",
+   "options": {
+    "a": "90",
+    "b": "80",
+    "c": "79",
+    "d": "75"
+   },
+   "answer": "d",
+   "explanation": "Each zero at the end needs a factor 10 = 2 × 5, and factors of 2 are plentiful, so count the factors of 5 in the product. Every multiple of 5 gives one, and every multiple of 25 gives one more.\n\n- n = 70 to 74: 14 + 2 = 16 zeros.\n- n = 75: 75 is a multiple of 25, so two factors of 5 arrive together: 15 + 3 = 18 zeros.\n- The count jumps from 16 to 18, so 75 is the first n with exactly 18 zeros.\n\n79 is the largest n with 18 zeros, not the smallest. 80 gives 16 + 3 = 19 zeros. 90 = 18 × 5 counts only the multiples of 5 and forgets the extra 5s in 25, 50 and 75; it gives 21 zeros.\n\n**Method:** the number of zeros at the end of 1 × 2 × … × n is [n/5] + [n/25] + [n/125] + …, where [ ] means the whole-number part.",
+   "working": "Program verify_b.py (s1) counted the zeros at the end of n! for n = 1 to 300 by the formula and printed the n with exactly 18 zeros: [75, 76, 77, 78, 79]; also zeros(74) = 16, zeros(80) = 19, zeros(90) = 21. A second method in the same program multiplied out n! for n = 1 to 100 and counted the zeros at the end of the actual number: the same list [75, 76, 77, 78, 79]. The smallest is 75."
+  },
+  {
+   "slot": "cs29-numeracy-s2",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "X opens a shop with ₹36,000 of his own money. After 3 months Y comes in as a partner with money of his own, and neither of them changes the amount he has put in. When the shop completes its first year, the profit is divided between X and Y in the ratio 4 : 5, in proportion to the amount each put in multiplied by the number of months it stayed in the shop. How much money did Y put in?",
+   "options": {
+    "a": "₹38,400",
+    "b": "₹45,000",
+    "c": "₹60,000",
+    "d": "₹1,80,000"
+   },
+   "answer": "c",
+   "explanation": "Shares follow money × time. X's money was in the shop for 12 months and Y's for 12 − 3 = 9 months. Let Y's money be ₹y.\n\n- X: 36,000 × 12 = 4,32,000.\n- Y: 9y.\n- 4,32,000 : 9y = 4 : 5, so 9y = 4,32,000 × 5/4 = 5,40,000 and y = 60,000.\n\nCheck: 36,000 × 12 : 60,000 × 9 = 432 : 540 = 4 : 5.\n\n₹45,000 ignores time and simply scales the money: 36,000 × 5/4. ₹1,80,000 takes Y's time as 3 months, the time he was absent, in place of 9. ₹38,400 turns the ratio round and gives Y the smaller share.\n\n**Method:** in a partnership, profit shares are in the ratio of capital × months; count each partner's months from the day the money came in.",
+   "working": "Program verify_b.py (s2) tried every amount for Y (called B in the program) from ₹100 to ₹10,00,000 in steps of ₹100 and kept those for which 36000 × 12 : amount × 9 is exactly 4 : 5 (exact fractions): it printed the single value 60000. Wrong options printed: 45000 (time ignored), 38400 (ratio turned round), 180000 (Y's time taken as 3 months). By hand: 9y = 540000, y = 60000."
+  },
+  {
+   "slot": "cs29-numeracy-s3",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "The radius of a circular field is measured as 10% less than its true value. By what percentage is the area worked out from this measurement less than the true area?",
+   "options": {
+    "a": "10%",
+    "b": "19%",
+    "c": "20%",
+    "d": "21%"
+   },
+   "answer": "b",
+   "explanation": "The area of a circle varies as the square of its radius (area = πr<sup>2</sup>), so an error in the radius is squared.\n\n- Measured radius = 0.9 of the true radius.\n- Calculated area = 0.9 × 0.9 = 0.81 of the true area.\n- The area is short by 1 − 0.81 = 0.19, that is, 19%.\n\n10% carries the error over unchanged, as if area varied directly as the radius. 20% doubles the error, which is close but leaves out the small term: −10 − 10 + (10 × 10)/100 = −19. 21% is the error when the radius is 10% too large (1.1 × 1.1 = 1.21), so it belongs to the opposite mistake.\n\n**Method:** an error of x% in a length gives an error of (2x + x<sup>2</sup>/100)% in an area, with x negative for a shortfall.",
+   "working": "Program verify_b.py (s3) squared 9/10 with exact fractions: it printed area ratio 81/100 and shortfall 19%. Wrong options printed: 10 (same as the radius), 20 (doubled), 21 (radius 10% too long: 1.21). Second method: −10 − 10 + 100/100 = −19."
+  },
+  {
+   "slot": "cs29-numeracy-s4",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A monthly electricity bill is made up of a fixed charge and a charge for each unit used, at the same rate for every unit. A household's bill is ₹860 in a month in which it uses 120 units, and ₹1,340 in a month in which it uses 200 units. What will its bill be in a month in which it uses 150 units?",
+   "options": {
+    "a": "₹900",
+    "b": "₹1,005",
+    "c": "₹1,040",
+    "d": "₹1,075"
+   },
+   "answer": "c",
+   "explanation": "Let the fixed charge be ₹F and the rate ₹r a unit. The two bills give two equations.\n\n- F + 120r = 860 and F + 200r = 1,340.\n- Subtract: 80r = 480, so r = 6.\n- Then F = 860 − 720 = 140.\n- For 150 units: 140 + 150 × 6 = ₹1,040.\n\nQuicker: 30 units more than 120 cost 30 × 6 = 180 more, and 860 + 180 = 1,040.\n\n₹1,075 = 860 × 150/120 and ₹1,005 = 1,340 × 150/200 treat the bill as proportional to the units, forgetting the fixed charge; the two disagree, which shows that the method is wrong. ₹900 = 150 × 6 leaves the fixed charge out.\n\n**Method:** with a fixed charge plus a rate, subtract the two bills to get the rate (extra money ÷ extra units), then find the fixed charge.",
+   "working": "Program verify_b.py (s4) tried every fixed charge from ₹0 to ₹1000 in steps of ₹0.50 with every rate from ₹0 to ₹20 a unit in steps of ₹0.25 and kept the pairs that give both bills exactly: it printed the single pair (140, 6), and the bill for 150 units 1040. Wrong options printed: 900 (no fixed charge), 1005 (in proportion to the 200-unit bill), 1075 (in proportion to the 120-unit bill)."
+  }
+ ],
+ "notes": [
+  "All 32 questions are direct questions: no numeracy slot of this paper carries a format.",
+  "cs29-numeracy-02: planned hard; it is three plain steps (stock left, new daily use, divide), so a checker may rate it medium.",
+  "cs29-numeracy-06: same family as UPSC 2024-csat-028 (pass and fail in two subjects) but asks a percentage on a different base (of those who passed Paper II), with different data.",
+  "cs29-numeracy-09: negative marking as in UPSC 2021-csat-058 and 2026-csat-038 in kind, but on CSAT's own scheme (2.5 marks, one-third deducted) and with questions left unanswered; the deduction 2.5 ÷ 3 is stated in the stem.",
+  "cs29-numeracy-11: the angle's 'product of two factors' is set with both factors even, to keep clear of the first mock's count of co-prime pairs (HCF 12, LCM 360).",
+  "cs29-numeracy-15: the turns of a wheel are not taken as whole numbers ('exactly 100 turns more'); at 1,500 m both counts are whole (600 and 500).",
+  "cs29-numeracy-18: set on natural numbers in groups (the sum of the group that contains 100), to keep clear of UPSC 2024-csat-046.",
+  "cs29-numeracy-19: the intervals are given as decimals (1.5, 2.5 and 3.75 seconds), not as fractions; the explanation uses the LCM of 3/2, 5/2 and 15/4.",
+  "cs29-numeracy-20: 'more heads than tails' needs 4, 5 or 6 heads, a step beyond the angle's 'exactly k' or 'at least one'.",
+  "cs29-numeracy-22: planned hard for its two traps (the head start of 8 bacteria, and a quarter being two doublings before full); the arithmetic is light, so a checker may rate it medium. The answer falls on a whole number of doublings, so it does not matter whether growth is read as stepwise or continuous.",
+  "cs29-numeracy-24: asked in reverse (find the correct reading from the corrected average) to keep clear of UPSC 2019-csat-040; two steps, kept as easy.",
+  "cs29-numeracy-28: the marked price of ₹6,000 is not needed for the answer (the percentages alone fix it); kept because the angle asks for a marked price and it lets a candidate work in rupees.",
+  "cs29-numeracy-s1: the options are in descending order (90, 80, 79, 75) so that the key letters balance.",
+  "cs29-numeracy-s3: a circle is used so that one measurement (the radius) fixes the area; paper 27b has a slot on a length and a breadth that both change."
+ ]
+}

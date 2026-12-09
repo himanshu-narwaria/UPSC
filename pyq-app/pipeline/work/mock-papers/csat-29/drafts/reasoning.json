@@ -1,0 +1,542 @@
+{
+ "group": "reasoning",
+ "passages": [],
+ "questions": [
+  {
+   "slot": "cs29-reasoning-01",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nRamesh writes down a two-digit number N on a slip of paper. What is the number N?\n\n**Statement I:**  \nThe product of the two digits of N is 28.\n\n**Statement II:**  \nThe tens digit of N is smaller than its units digit.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "List the two-digit numbers that each statement allows.\n\n- **Statement I alone is not enough.** The only way to write 28 as a product of two single digits is 4 × 7 (1 × 28 and 2 × 14 need a factor of two digits). So N is 47 or 74: two possibilities.\n- **Statement II alone is not enough.** Many numbers have the smaller digit in the tens place, from 12 and 13 up to 89: 36 numbers in all.\n- **Both together are enough.** Of 47 and 74, only 47 has the smaller digit in the tens place. So N = 47.\n\nSo the answer is **(c)**. Option (a) tempts those who stop at 4 × 7 and forget that the two digits can stand in either order.\n\n**Method:** in data sufficiency, list the cases each statement allows; a statement is sufficient only when exactly one case is left.",
+   "working": "Program (v_ds.py) tested all 90 two-digit numbers: Statement I alone allows 47 and 74; Statement II alone allows 36 numbers (12, 13, ... 89); both together allow only 47 (so the two statements can be true at once). Printed key: (c). By hand: 28 = 4 × 7 is the only product of two digits, and 4 < 7 puts 4 in the tens place."
+  },
+  {
+   "slot": "cs29-reasoning-02",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nThree villages P, Q and R stand on a level plain. What is the distance between P and R, measured in a straight line?\n\n**Statement I:**  \nQ is 6 km from P and 8 km from R, each distance measured in a straight line.\n\n**Statement II:**  \nQ is due North of P.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "d",
+   "explanation": "A distance is fixed only when the position of one place is fixed from the other. Here Q is the only link between P and R.\n\n- **Statement I alone is not enough.** It gives PQ = 6 km and QR = 8 km, but no directions. R may lie anywhere on a circle of radius 8 km around Q, so PR can be anything from 2 km to 14 km.\n- **Statement II alone is not enough.** It gives a direction and no distance.\n- **Both together are still not enough.** Nothing says in which direction R lies from Q. If R is due East of Q, PR = 10 km; if due North of Q, 14 km; if due South, 2 km.\n\nSo the answer is **(d)**. Option (c) is the trap: 6 and 8 suggest a right-angled triangle with PR = 10 km, but no right angle is given.\n\n**Method:** in a direction problem, draw only what is stated; a direction that is not given leaves a whole circle of possible positions.",
+   "working": "Program (v_ds.py) put P at the origin and moved R round Q in steps of 15°. With Statement I alone PR took 13 different values from 2 km to 14 km; with Statement II alone (distances not known) 69 different values; with both together (Q 6 km due North of P, R 8 km from Q) again 13 values from 2 km to 14 km, and 10 km only when R is due East or due West of Q. Printed key: (d). The two statements are true together in every one of these cases."
+  },
+  {
+   "slot": "cs29-reasoning-03",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nEach of the 60 members of a club was asked whether he or she likes tea and whether he or she likes coffee. How many members like both?\n\n**Statement I:**  \n36 members like tea and 30 members like coffee.\n\n**Statement II:**  \nThe number of members who like neither is half the number of members who like both.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "Split the 60 members into four groups: only tea, only coffee, both (b) and neither (n).\n\n- **Statement I alone is not enough.** Those who like at least one drink number 66 − b, so n = 60 − (66 − b) = b − 6. Any b from 6 to 30 is possible.\n- **Statement II alone is not enough.** n = b/2 fits many cases (b = 10 with n = 5, b = 20 with n = 10, and so on).\n- **Both together are enough.** b − 6 = b/2 gives b = 12, with n = 6. Check: 24 only tea, 18 only coffee, 12 both and 6 neither make 60.\n\nSo the answer is **(c)**. Those who assume that every member likes at least one drink get b = 6 from Statement I and mark (a); the question does not say so.\n\n**Method:** for two overlapping groups, total = A + B − both + neither; count the unknowns before judging what is sufficient.",
+   "working": "Program (v_ds.py) listed every split of the 60 members into only tea, only coffee, both and neither. Statement I alone allows 25 values of 'both' (6 to 30); Statement II alone allows 21 values (0, 2, 4, ... 40); both together allow only 12, with 6 members liking neither. Printed key: (c)."
+  },
+  {
+   "slot": "cs29-reasoning-04",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nTwo pipes A and B, each flowing at its own steady rate, are opened together to fill an empty tank. In how many hours will the tank be full?\n\n**Statement I:**  \nWorking alone, pipe A fills the tank in 20 hours and pipe B fills it in 30 hours.\n\n**Statement II:**  \nWorking alone, pipe A fills the tank 10 hours sooner than pipe B does.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "a",
+   "explanation": "Rates of work add up, so find the part of the tank that each pipe fills in one hour.\n\n- **Statement I alone is enough.** In one hour A fills 1/20 of the tank and B fills 1/30, together 1/20 + 1/30 = 5/60 = 1/12. So the tank is full in 12 hours.\n- **Statement II alone is not enough.** It gives only the gap between the two times. A and B could take 20 and 30 hours (12 hours together) or 10 and 20 hours (20/3, about 6.7 hours together).\n\nOne statement alone answers the question and the other does not, so the answer is **(a)**. Option (c) is wrong because Statement I needs no help from Statement II.\n\n**Method:** add the fractions of the job done in one unit of time; the time taken together is the reciprocal of that sum.",
+   "working": "Program (v_ds.py) tried every pair of whole-hour times from 1 to 60. Statement I alone (20 and 30 hours) gives one value, 12 hours. Statement II alone (A is 10 hours quicker than B) gives 50 different values, for example 20/3 hours for 10 and 20, 12 hours for 20 and 30, 120/7 hours for 30 and 40. Both together give 12 hours. Printed key: (a)."
+  },
+  {
+   "slot": "cs29-reasoning-05",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nFor two real numbers x and y, what is the value of x<sup>2</sup> + y<sup>2</sup>, the sum of their squares?\n\n**Statement I:**  \nThe sum x + y equals 7 and the product xy equals 12.\n\n**Statement II:**  \nThe difference x − y equals 1 and the product xy equals 12.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "b",
+   "explanation": "The question asks for x<sup>2</sup> + y<sup>2</sup>, not for x and y. Use (x + y)<sup>2</sup> = x<sup>2</sup> + y<sup>2</sup> + 2xy and (x − y)<sup>2</sup> = x<sup>2</sup> + y<sup>2</sup> − 2xy.\n\n- **Statement I alone is enough.** x<sup>2</sup> + y<sup>2</sup> = (x + y)<sup>2</sup> − 2xy = 49 − 24 = 25. (x and y may be 3 and 4, or 4 and 3; the value is 25 either way.)\n- **Statement II alone is enough.** x<sup>2</sup> + y<sup>2</sup> = (x − y)<sup>2</sup> + 2xy = 1 + 24 = 25. (Here x and y may be 4 and 3, or −3 and −4.)\n\nEach statement alone answers the question, so the answer is **(b)**. Option (d) tempts those who see that neither statement fixes x and y; the expression is fixed all the same. Both statements are true together for x = 4, y = 3.\n\n**Method:** when asked for the value of an expression, try to build it from what is given before trying to find each unknown.",
+   "working": "Program (v_ds.py) solved each statement: Statement I allows (x, y) = (3, 4) and (4, 3); Statement II allows (4, 3) and (−3, −4); in every one of these x² + y² = 25. Both statements are true together at (4, 3). Printed key: (b)."
+  },
+  {
+   "slot": "cs29-reasoning-06",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nIn a certain code language, every word has its own code word, which never changes, and no two words share a code word. The code words of a sentence may be written in any order. What is the code word for ‘river’?\n\n**Statement I:**  \n‘deep river flows’ is written as ‘nok ti sa’, and ‘river flows north’ is written as ‘ti lu nok’.\n\n**Statement II:**  \n‘river flows fast’ is written as ‘pe nok ti’, and ‘deep blue sea’ is written as ‘sa mu ro’.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "d",
+   "explanation": "A code word can be pinned to a word only when some sentence separates that word from every other word.\n\n- **Statement I alone is not enough.** The two sentences share ‘river’ and ‘flows’, and their codes share ‘nok’ and ‘ti’. So ‘deep’ is ‘sa’ and ‘north’ is ‘lu’, but ‘river’ may be ‘nok’ or ‘ti’.\n- **Statement II alone is not enough.** Its two sentences share no word, so ‘river’ may be ‘pe’, ‘nok’ or ‘ti’.\n- **Both together are still not enough.** Now ‘fast’ is ‘pe’ and ‘deep’ is ‘sa’. But in all three sentences that contain ‘river’, the word ‘flows’ is present too, and ‘nok’ and ‘ti’ always come together. Nothing tells which of the two is ‘river’.\n\nSo the answer is **(d)**. Option (c) tempts those who count three sentences with ‘river’ and expect one common code word; there are two.\n\n**Method:** in a sentence code, two words that never appear apart cannot be told apart.",
+   "working": "Program (v_ds.py) tried every one-to-one matching of words to code words that fits the sentences. Statement I alone: 2 matchings, ‘river’ = nok or ti. Statement II alone: 36 matchings, ‘river’ = nok, pe or ti. Both together: 4 matchings (river and flows interchange; blue and sea interchange), ‘river’ = nok or ti. Printed key: (d)."
+  },
+  {
+   "slot": "cs29-reasoning-07",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nIn a class of 45 students, no two students have the same rank. What is Kavita’s rank from the top?\n\n**Statement I:**  \nKavita’s rank from the bottom is 28th.\n\n**Statement II:**  \nArun’s rank from the top is 12th, and exactly five students are ranked between Arun and Kavita, who is ranked below him.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "b",
+   "explanation": "A rank from one end and the size of the class give the rank from the other end: rank from the top = total − rank from the bottom + 1.\n\n- **Statement I alone is enough.** Rank from the top = 45 − 28 + 1 = 18th.\n- **Statement II alone is enough.** Arun is 12th. The five students between them hold ranks 13 to 17, so Kavita, who is below Arun, is 18th.\n\nEach statement alone answers the question, and the two agree, so the answer is **(b)**. A common slip with Statement I is 45 − 28 = 17, which forgets that Kavita herself is counted from both ends; the slip changes the rank found, not the fact that the statement is sufficient.\n\n**Method:** rank from the top + rank from the bottom = number of students + 1.",
+   "working": "Program (v_ds.py) tried every rank from 1 to 45: Statement I alone leaves only rank 18; Statement II alone leaves only rank 18; both together give 18. Printed key: (b)."
+  },
+  {
+   "slot": "cs29-reasoning-08",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA vessel contains a mixture of milk and water only. How many litres of milk are there in the vessel?\n\n**Statement I:**  \nThe ratio of milk to water in the vessel is 5 : 3.\n\n**Statement II:**  \nWhen 8 litres of the mixture, well stirred, are drawn from the vessel, 5 litres of what is drawn is milk.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "d",
+   "explanation": "To find a quantity in litres, some statement must give an amount that does more than restate the ratio.\n\n- **Statement I alone is not enough.** A ratio of 5 : 3 fits 5 litres of milk in 8 litres of mixture, 10 in 16, 25 in 40, and so on.\n- **Statement II alone is not enough.** A well-stirred mixture has the same make-up in every part. So 5 litres of milk in the 8 litres drawn says only that milk is 5/8 of the mixture: the ratio 5 : 3 again.\n- **Both together are still not enough.** The two statements give the same fact. The vessel may hold 16 litres (10 of milk) or 40 litres (25 of milk).\n\nSo the answer is **(d)**. Option (c) tempts because Statement II speaks of litres, but those litres describe the sample drawn, not the vessel.\n\n**Method:** a ratio, however it is stated, never gives a quantity; look for one independent amount.",
+   "working": "Program (v_ds.py) tried every whole number of litres of milk and of water up to 200 each. Statement I alone allows 40 different amounts of milk (5, 10, 15, ... 200); Statement II alone allows the same 40 amounts (5 litres of milk in a vessel of exactly 8 litres, 10 in 16, and so on); both together still allow all 40. Printed key: (d)."
+  },
+  {
+   "slot": "cs29-reasoning-09",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA sports club bought some cricket bats at ₹900 each and some hockey sticks at ₹500 each, at least one of each. How many bats and how many sticks did it buy?\n\n**Statement I:**  \nThe club paid exactly ₹4,700 for them.\n\n**Statement II:**  \nThe club bought 7 items in all.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "a",
+   "explanation": "One equation in two unknowns can still have a single answer when the unknowns must be whole numbers.\n\n- **Statement I alone is enough.** 900b + 500s = 4,700 gives 9b + 5s = 47, with b and s at least 1. For b = 1, 2, 3, 4, the amount left, 47 − 9b, is 38, 29, 20, 11, and only 20 is a multiple of 5. So b = 3 and s = 4 is the only possibility (5 bats would leave ₹200, less than the price of one stick).\n- **Statement II alone is not enough.** 7 items may be 1 bat and 6 sticks, 2 and 5, and so on: six ways.\n\nOne statement alone answers the question and the other does not, so the answer is **(a)**. Option (c) tempts those who hold that two unknowns always need two equations.\n\n**Method:** when only whole numbers are allowed, test the few possible values before deciding that one equation is not enough.",
+   "working": "Program (v_ds.py) tried every purchase of 1 to 59 bats and 1 to 59 sticks. Statement I alone (₹4,700) leaves only 3 bats and 4 sticks; Statement II alone (7 items) leaves six purchases, from (1, 6) to (6, 1); both together leave (3, 4). Printed key: (a)."
+  },
+  {
+   "slot": "cs29-reasoning-10",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Which fraction comes next in the following series?\n\n3/2, 7/5, 17/12, 41/29, 99/70, ?",
+   "options": {
+    "a": "140/99",
+    "b": "198/140",
+    "c": "239/140",
+    "d": "239/169"
+   },
+   "answer": "d",
+   "explanation": "The numerators and the denominators are two sequences that feed each other.\n\n- Each new denominator is the sum of the numerator and the denominator before it: 3 + 2 = 5, 7 + 5 = 12, 17 + 12 = 29, 41 + 29 = 70. So the next denominator is 99 + 70 = **169**.\n- Each new numerator is the numerator before it plus twice the denominator before it: 3 + 4 = 7, 7 + 10 = 17, 17 + 24 = 41, 41 + 58 = 99. So the next numerator is 99 + 140 = **239**.\n\nThe next term is **239/169**. Check: each sequence alone follows ‘twice the last term plus the one before’ (2 × 99 + 41 = 239; 2 × 70 + 29 = 169).\n\nOption (a) adds the last two terms without doubling, option (b) doubles the last term, and option (c) puts the right numerator over a doubled denominator.\n\n**Method:** in a series of fractions, test whether each part is built from both parts of the term before it.",
+   "working": "Program (v_q10.py) searched for every rule with small whole-number multipliers that fits all five terms. Each sequence on its own, x(n+1) = p·x(n) + q·x(n−1) + r with p and q from −4 to 4 and r from −12 to 12: only p = 2, q = 1, r = 0 fits (next 239 and 169). Rules that use the previous numerator N and denominator D: only N + 2D for the numerator (239) and N + D for the denominator (169). No polynomial (constant differences) fits either sequence. Distinct predictions printed: 239/169 only. Distractors printed: 140/99 (sum of the last two terms), 198/140 (doubling), 239/140."
+  },
+  {
+   "slot": "cs29-reasoning-11",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a certain code, BED is written as 45 and ACID is written as 107. How is CHEF written in that code?",
+   "options": {
+    "a": "134",
+    "b": "147",
+    "c": "151",
+    "d": "720"
+   },
+   "answer": "a",
+   "explanation": "Number the letters by their places in the alphabet (A = 1, B = 2, ...) and look for one rule that gives both codes.\n\n- BED has the places 2, 5 and 4. Their sum (11) and product (40) are not 45, but their squares add up to 4 + 25 + 16 = **45**.\n- ACID has the places 1, 3, 9 and 4: 1 + 9 + 81 + 16 = **107**. The rule holds.\n- CHEF has the places 3, 8, 5 and 6: 9 + 64 + 25 + 36 = **134**.\n\nOption (d), 720, is the product 3 × 8 × 5 × 6; the product comes close for BED (40) and ACID (108) but matches neither. Options (b) and (c) come from miscounting a letter: F taken as the 7th letter gives 147, and H taken as the 9th gives 151.\n\n**Method:** in a letter-to-number code, try the sum, the product and the sum of the squares of the letters’ places on the first word, and confirm on the second.",
+   "working": "Program (v_misc.py with rules_word.py) applied a bank of 2,530 rules (sum, product, sum of squares or of cubes, number of letters, first and last places, weighted sums, vowel and consonant counts and others, alone, combined in pairs, or with a constant added or multiplied) to BED = 45 and ACID = 107. Only ‘sum of the squares of the places’ fits both; for CHEF (places 3, 8, 5, 6) it gives 9 + 64 + 25 + 36 = 134, the only prediction printed. Distractors printed: product 720; 147 with F taken as 7; 151 with H taken as 9."
+  },
+  {
+   "slot": "cs29-reasoning-12",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In three of the following four groups of numbers, the third number is obtained from the first two by the same rule. Which group does not follow that rule?",
+   "options": {
+    "a": "(3, 7, 81)",
+    "b": "(3, 5, 64)",
+    "c": "(7, 9, 256)",
+    "d": "(5, 9, 196)"
+   },
+   "answer": "a",
+   "explanation": "Every third number here is a perfect square, so compare its square root with the first two numbers.\n\n- (3, 5, 64): 64 is the square of 8, and 3 + 5 = 8.\n- (7, 9, 256): 256 is the square of 16, and 7 + 9 = 16.\n- (5, 9, 196): 196 is the square of 14, and 5 + 9 = 14.\n- (3, 7, 81): 81 is the square of 9, but 3 + 7 = 10. To follow the rule, the third number would have to be 100.\n\nSo the rule is ‘third number = square of the sum of the first two’, and **(3, 7, 81)** is the group that breaks it. It looks right at first glance because 81 is also a perfect square; the check has to be made on the root, not just on the kind of number.\n\n**Method:** to find the odd group, work out the rule on two of the groups, then test it exactly on each of the others.",
+   "working": "Program (v_q12.py) checked c = (a + b)² for each group: (3, 5, 64), (7, 9, 256) and (5, 9, 196) follow it; (3, 7, 81) does not (10² = 100). It then applied a bank of 54 rules and plain properties (c = ab, a² + b², ab ± 1, odd or even, primes, squares, divisibility, differences and so on) and listed every one that splits the four groups three against one: there are nine such splits and every one singles out (3, 7, 81), so no other group can be argued to be the odd one."
+  },
+  {
+   "slot": "cs29-reasoning-13",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Which term comes next in the following series?\n\nB2D, D8H, F18L, H32P, J50T, ?",
+   "options": {
+    "a": "L68X",
+    "b": "L72V",
+    "c": "K72X",
+    "d": "L72X"
+   },
+   "answer": "d",
+   "explanation": "Take the three parts of each term one at a time.\n\n- **First letters:** B, D, F, H, J are the 2nd, 4th, 6th, 8th and 10th letters, moving 2 places each time. Next is the 12th letter, **L**.\n- **Numbers:** 2, 8, 18, 32, 50 rise by 6, 10, 14, 18. The rise grows by 4 each time, so the next rise is 22 and the number is **72**. (They are also twice the squares: 2 × 1, 2 × 4, 2 × 9, 2 × 16, 2 × 25; next 2 × 36.)\n- **Last letters:** D, H, L, P, T are the 4th, 8th, 12th, 16th and 20th letters, moving 4 places each time. Next is the 24th letter, **X**.\n\nSo the next term is **L72X**. Option (a) repeats the last rise of 18 to get 68. Option (b) moves the last letter 2 places instead of 4, and option (c) moves the first letter only 1 place.\n\n**Method:** split a mixed series into its separate strands and continue each strand on its own.",
+   "working": "Program (v_final_13_17_26.py) took the places of the letters: first letters 2, 4, 6, 8, 10 (differences 2); last letters 4, 8, 12, 16, 20 (differences 4, each twice the place of the first letter); numbers 2, 8, 18, 32, 50 with differences 6, 10, 14, 18 and second differences 4, 4, 4. The numbers equal 2n² and also half the square of the first letter’s place. A search of rules x(n+1) = p·x(n) + q·x(n−1) + r with small whole numbers found only one that fits all five numbers (p = 2, q = −1, r = 4), and it gives 72. Next term printed: L72X."
+  },
+  {
+   "slot": "cs29-reasoning-14",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In each of the pairs (12, 36), (23, 115) and (31, 124), the second number is obtained from the first by the same rule. Which one of the following pairs follows that rule?",
+   "options": {
+    "a": "(14, 70)",
+    "b": "(21, 42)",
+    "c": "(25, 150)",
+    "d": "(32, 128)"
+   },
+   "answer": "a",
+   "explanation": "Divide the second number of each pair by the first: 36 ÷ 12 = 3, 115 ÷ 23 = 5 and 124 ÷ 31 = 4. The multipliers 3, 5 and 4 are the sums of the digits of the first numbers: 1 + 2, 2 + 3 and 3 + 1. So the rule is: second number = first number × the sum of its digits.\n\n- (14, 70): 14 × (1 + 4) = 14 × 5 = 70. **Follows the rule.**\n- (21, 42): 21 × 3 = 63, not 42. (42 uses the product of the digits, 2 × 1.)\n- (25, 150): 25 × 7 = 175, not 150.\n- (32, 128): 32 × 5 = 160, not 128. (128 copies the multiplier 4 of the pair (31, 124).)\n\nSo the answer is **(a)**.\n\n**Method:** when pairs of numbers hide a rule, find the ratio (or the difference) in each pair and ask what in the first number produces it.",
+   "working": "Program (v_q13_q14_s2.py) applied a bank of 228 rules (multiples, added constants, digit sum, digit product, tens or units digit, reverse, squares and others) to the three given pairs: only ‘n × digit sum’ fits all three (with its twin ‘n × remainder of n on division by 9’, which gives the same values for all these numbers). Of the options only (14, 70) follows it; for 21, 25 and 32 the rule gives 63, 175 and 160. A quadratic drawn through the three given pairs gives none of the options either."
+  },
+  {
+   "slot": "cs29-reasoning-15",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "The hour hand and the minute hand of a clock stand at right angles to each other many times in a day. How many such moments come after 2:00 p.m. and before 10:00 p.m. on the same day?",
+   "options": {
+    "a": "13",
+    "b": "14",
+    "c": "15",
+    "d": "16"
+   },
+   "answer": "b",
+   "explanation": "The minute hand gains 5.5° a minute on the hour hand, so it gains 180° in 180 ÷ 5.5 = 32 8/11 minutes. The hands are at right angles once in every such gap, which makes 22 times in 12 hours, not 24.\n\nBetween 2:00 and 10:00 the right angles come at about 2:27, 3:00, 3:33, 4:05, 4:38, 5:11, 5:44, 6:16, 6:49, 7:22, 7:55, 8:27, 9:00 and 9:33. That is **14** times; the next one, at about 10:05, is outside the period.\n\nA quicker count: ‘two in every hour’ would give 16. But the right angles at exactly 3:00 and 9:00 each serve the hour before and the hour after, so only three fall between 2:00 and 4:00 and three between 8:00 and 10:00. Hence 16 − 2 = 14.\n\nOption (d) is the ‘twice every hour’ trap; option (c) allows for only one of the two shared right angles.\n\n**Method:** right angles come 22 times in 12 hours, at equal gaps of 32 8/11 minutes; list them from a known one such as 3:00.",
+   "working": "Program (v_clock.py) solved 5.5t = 90 + 180k for t minutes after noon: 22 right angles in 12 hours. Those strictly between 2:00 and 10:00 are at 2:27.27, 3:00, 3:32.73, 4:05.45, 4:38.18, 5:10.91, 5:43.64, 6:16.36, 6:49.09, 7:21.82, 7:54.55, 8:27.27, 9:00 and 9:32.73: 14 in all. Neither 2:00 nor 10:00 is itself a right angle, so the ends of the period raise no doubt. A second, brute-force count of the times the angle passes through 90°, in steps of 3 seconds, also gave 14. Hour by hour (each hour taken up to and including its end): 2, 1, 2, 2, 2, 2, 2, 1."
+  },
+  {
+   "slot": "cs29-reasoning-16",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a certain month, Thursday is the only day of the week that occurs five times. On which day of the week does the 20th of that month fall?",
+   "options": {
+    "a": "Sunday",
+    "b": "Monday",
+    "c": "Tuesday",
+    "d": "Wednesday"
+   },
+   "answer": "c",
+   "explanation": "First find how long the month is. Every month has four full weeks (28 days), in which each day of the week occurs four times. Any extra days, the 29th, 30th and 31st, give a fifth occurrence to the weekdays of the 1st, 2nd and 3rd.\n\n- A 30-day month has two weekdays that occur five times and a 31-day month has three. A 28-day month has none.\n- Here only one weekday occurs five times, so the month has **29 days** (February of a leap year), and that weekday is the day of the 1st. So the 1st is a Thursday.\n- Thursdays fall on the 1st, 8th, 15th, 22nd and 29th. The 20th is five days after the 15th: **Tuesday**.\n\nOption (d), Wednesday, comes from counting six days from the 15th instead of five.\n\n**Method:** the weekdays of the 29th, 30th and 31st are the ones that occur five times; how many there are gives the length of the month.",
+   "working": "Program (v_clock.py) tried every length of month (28 to 31 days) with every weekday for the 1st, 28 cases in all. Exactly one weekday occurs five times only in a 29-day month (28 days: none; 30 days: two; 31 days: three), and that weekday is Thursday only when the 1st is a Thursday. In that single case the 20th is a Tuesday."
+  },
+  {
+   "slot": "cs29-reasoning-17",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Which is the first year after 2031 that has the same calendar as 2031, with every date falling on the same day of the week?",
+   "options": {
+    "a": "2036",
+    "b": "2037",
+    "c": "2038",
+    "d": "2042"
+   },
+   "answer": "d",
+   "explanation": "A calendar repeats when 1 January falls on the same weekday again and the year is of the same kind (leap or not). An ordinary year pushes 1 January forward by 1 day (365 = 52 weeks + 1 day) and a leap year by 2 days.\n\nCount the push from 1 January 2031, with 2032, 2036 and 2040 as leap years. By 1 January of each year it totals: 2032, 1; 2033, 3; 2034, 4; 2035, 5; 2036, 6; 2037, 8 (that is, 1); 2038, 2; 2039, 3; 2040, 4; 2041, 6; 2042, 7 (that is, **0**). And 2042, like 2031, is not a leap year. So the answer is **2042**.\n\nOption (b), 2037, uses the ‘6 years’ rule, which holds only for a year just after a leap year. Option (c), 2038, counts 7 years at one day each and forgets the leap years.\n\n**Method:** add the odd days year by year until they total a multiple of 7 in a year of the same kind; a year one short of a leap year repeats after 11 years.",
+   "working": "Program (v_clock.py and v_final_13_17_26.py) compared 2031 with every later year on the real calendar: 2042 is the first year that begins on the same weekday (Wednesday) and is also not a leap year. The years from 2032 to 2060 that share the calendar of 2031 are 2042, 2053 and 2059, and neither of the last two is an option. 1 January of 2036, 2037 and 2038 falls on Tuesday, Thursday and Friday, so the other options fail (2036 is also a leap year). Year-by-year shifts printed: 1, 3, 4, 5, 6, 1, 2, 3, 4, 6, 0."
+  },
+  {
+   "slot": "cs29-reasoning-18",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "directions",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A man stands facing North-West. Without leaving his place, he turns 225° clockwise, then 90° anticlockwise, then 315° clockwise and finally 180° anticlockwise. In which direction is he facing now?",
+   "options": {
+    "a": "South-West",
+    "b": "North-East",
+    "c": "South-East",
+    "d": "North-West"
+   },
+   "answer": "a",
+   "explanation": "Add the turns, taking clockwise as plus and anticlockwise as minus: +225° − 90° + 315° − 180° = +270°. A turn of 270° clockwise is the same as a turn of 90° anticlockwise.\n\nFrom North-West, 45° anticlockwise is West and another 45° is **South-West**.\n\nStep by step, as a check: from North-West, 225° clockwise brings him to South; 90° anticlockwise to East; 315° clockwise to North-East; 180° anticlockwise to South-West.\n\nOption (b), North-East, is where he faces before the last turn; it is also the result if all four turns are taken clockwise. Option (d), North-West, forgets the turns altogether.\n\n**Method:** net the clockwise and anticlockwise turns into one turn, drop full circles of 360°, and apply it once to the starting direction.",
+   "working": "Program (v_misc.py) kept the bearing in degrees clockwise from North: start 315° (North-West); +225 gives 180° (South); −90 gives 90° (East); +315 gives 45° (North-East); −180 gives 225° (South-West). Net turn: 270° clockwise. It also printed two slips: taking all four turns clockwise, or interchanging clockwise and anticlockwise, both give North-East."
+  },
+  {
+   "slot": "cs29-reasoning-19",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "directions",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "One evening, a little before sunset, Kiran and Lata stood facing each other in an open field. Lata’s shadow fell exactly to her left. Kiran then turned to his right and walked straight ahead. In which direction did Kiran walk? (Take the sun to set exactly in the West.)",
+   "options": {
+    "a": "North",
+    "b": "South",
+    "c": "East",
+    "d": "West"
+   },
+   "answer": "c",
+   "explanation": "A shadow falls on the side away from the sun. Before sunset the sun is in the West, so every shadow points to the East.\n\n- Lata’s shadow is to her left, so her left hand points East. A person whose left is East is facing **South**.\n- Kiran faces her, so he is facing **North**.\n- Turning to his right from North, Kiran faces **East** and walks that way.\n\nOption (d), West, is the answer if the scene is taken as morning (shadows pointing West), or if Kiran is made to turn left. Options (a) and (b) are the directions the two were facing, not the direction of the walk.\n\n**Method:** fix the direction of the shadow first (West in the morning, East in the evening), then turn the person until the shadow lies on the stated side.",
+   "working": "Program (v_misc.py) tried Lata facing each of the four directions with the shadow pointing East: her left hand points East only when she faces South, so Kiran faces North and after a right turn walks East. One case only: (Lata South, Kiran North, walk East). The slips were printed too: at sunrise (shadow to the West) the answer would be West, and with a left turn in place of a right turn it would be West."
+  },
+  {
+   "slot": "cs29-reasoning-20",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "sets-venn",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "In a village of 200 households, 150 own a bicycle, 160 own a television set and 170 own a mobile phone. What is the least possible number of households that own all three?",
+   "options": {
+    "a": "30",
+    "b": "50",
+    "c": "80",
+    "d": "110"
+   },
+   "answer": "c",
+   "explanation": "Count the households that lack something: 200 − 150 = 50 have no bicycle, 200 − 160 = 40 have no television set and 200 − 170 = 30 have no mobile phone.\n\nThe number owning all three is least when these three groups do not overlap, that is, when no household lacks two things. Then 50 + 40 + 30 = 120 households lack one thing each, and the other 200 − 120 = **80** own all three. It cannot be fewer, because at most 120 households can be missing something.\n\nThe same result comes from 150 + 160 + 170 − 2 × 200 = 80.\n\nOption (d), 110, is the least number owning both a bicycle and a television set (150 + 160 − 200); the phone has not yet been brought in. Options (a) and (b) are the numbers without a phone and without a bicycle.\n\n**Method:** least number having all of several things = total − (sum of the numbers lacking each thing), when that is positive.",
+   "working": "Program (v_misc.py) searched upward from 0 for the smallest number owning all three for which the other seven regions can be filled with whole numbers that are not negative: the least is 80, reached with 30 households owning only a bicycle and a television set, 40 only a bicycle and a phone, 50 only a television set and a phone, and no household owning fewer than two of the things. Formula check: 150 + 160 + 170 − 400 = 80. Distractors printed: 30 (no phone), 50 (no bicycle), 110 (least with bicycle and television)."
+  },
+  {
+   "slot": "cs29-reasoning-21",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "syllogism-statements",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Consider the following statements, taking them to be true even if they differ from commonly known facts:\n\nSome lamps are clocks. All clocks are boxes. No box is a pen.\n\nWhich of the following conclusions follow(s) logically from the statements?\n\nI. No lamp is a pen.\n\nII. Some lamps are not pens.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "b",
+   "explanation": "A conclusion follows only if it is true in every picture that fits the statements; being true in some pictures is not enough.\n\nChain the statements: the lamps that are clocks are boxes, and no box is a pen. So those lamps are not pens.\n\n- **II follows.** At least one lamp is a clock, hence a box, hence not a pen.\n- **I does not follow.** Nothing is said about the lamps that are not clocks; they may or may not be pens. ‘No lamp is a pen’ is possible (for example, if every lamp is a box) but not certain: a single lamp outside the boxes could be a pen.\n\nSo the answer is II only, **(b)**. Option (c) tempts those who stretch what is proved for some lamps to all lamps.\n\n**Method:** a chain that starts with ‘some’ can prove only a ‘some’ conclusion; test a ‘no’ or ‘all’ conclusion by trying to draw one diagram in which it fails.",
+   "working": "Program (v_misc.py) built every possible world from the 16 kinds of thing (lamp or not, clock or not, box or not, pen or not) and kept those in which the three statements hold: 128 worlds (96 if every class must have at least one member). Conclusion II is true in all of them. Conclusion I is true in 64 of the 128 and false in the other 64 (true in 32 and false in 64 of the 96), so it is possible but does not follow. Key: II only."
+  },
+  {
+   "slot": "cs29-reasoning-22",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Three officers P, Q and R are posted in three different towns, Agra, Bhopal and Cuttack, one in each. One of the three officers always lies and the other two always tell the truth. They make the following statements:\n\nP: Q is posted in Agra.\n\nQ: R is not posted in Agra.\n\nR: P is posted in Bhopal.\n\nWhich one of the following is correct?",
+   "options": {
+    "a": "P always lies, and Q is posted in Bhopal",
+    "b": "Q always lies, and R is posted in Agra",
+    "c": "R always lies, and P is posted in Bhopal",
+    "d": "R always lies, and P is posted in Cuttack"
+   },
+   "answer": "d",
+   "explanation": "Exactly one statement is false. Take each officer in turn as the liar and test the other two statements.\n\n- **P lies:** Q is not in Agra. Q tells the truth, so R is not in Agra either, and P must be there. But R, also truthful, says P is in Bhopal. Contradiction.\n- **Q lies:** R is in Agra. But P, truthful, says Q is in Agra, and two officers cannot be in one town. Contradiction.\n- **R lies:** Q is in Agra (P’s statement), which also makes Q’s statement true. R’s statement is false, so P is not in Bhopal: P is in Cuttack and R in Bhopal. No contradiction.\n\nSo R always lies and P is in Cuttack: **(d)**. Option (c) is the trap. P in Bhopal, Q in Agra and R in Cuttack makes all three statements true, which is ruled out because one officer must be lying.\n\n**Method:** with one liar among a few speakers, assume each in turn is the liar and discard every case that ends in a contradiction.",
+   "working": "Program (v_misc.py) listed all 6 postings (P, Q, R) and counted the false statements in each: (Agra, Bhopal, Cuttack) 2 false; (Agra, Cuttack, Bhopal) 2; (Bhopal, Agra, Cuttack) 0; (Bhopal, Cuttack, Agra) 2; (Cuttack, Agra, Bhopal) 1, namely R’s; (Cuttack, Bhopal, Agra) 3. Exactly one false statement occurs only with P in Cuttack, Q in Agra and R in Bhopal, and the liar is R. A separate search (q22_search_b.py) over all statements of this kind had picked this set as one with a single solution."
+  },
+  {
+   "slot": "cs29-reasoning-23",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Six friends A, B, C, D, E and F sit around a round table, evenly spaced and all facing the centre. B sits to the immediate right of A. C sits next to both B and D. E does not sit next to D. Who sits to the immediate left of F?",
+   "options": {
+    "a": "B",
+    "b": "C",
+    "c": "D",
+    "d": "E"
+   },
+   "answer": "c",
+   "explanation": "Place A first, then follow the chain of neighbours.\n\n- B is on A’s immediate right.\n- C sits next to B and cannot take A’s seat, so C is on B’s other side. D is next to C, away from B. Going round to the right from A, the order so far is A, B, C, D.\n- Two seats remain, between D and A, for E and F. E does not sit next to D, so E takes the seat beside A and F the seat beside D.\n\nGoing round to the right, the full circle is A, B, C, D, F, E and back to A. Each person in this list has the next one on his or her right, so F has E on the right and **D** on the immediate left.\n\nOption (d), E, is F’s right-hand neighbour: left and right mixed up at the last step.\n\n**Method:** in a circle, fix one person, build the chain from the firmest clues, and read left and right in one direction throughout.",
+   "working": "Program (v_misc.py) fixed A and tried all 120 ways of seating the other five, with seats numbered clockwise and ‘immediate right’ taken as the next seat anticlockwise (all face the centre). Only one arrangement fits the three clues: clockwise A, E, F, D, C, B. In it the immediate left of F is D (immediate right: E; opposite: B). Reading left and right the other way round throughout gives the mirror image and the same answer, D."
+  },
+  {
+   "slot": "cs29-reasoning-24",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "blood-relations",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Introducing a girl at a family gathering, Leela said, “Her father is the only son of my husband’s mother-in-law.” How is the girl related to Leela?",
+   "options": {
+    "a": "Daughter",
+    "b": "Niece",
+    "c": "Cousin",
+    "d": "Granddaughter"
+   },
+   "answer": "b",
+   "explanation": "Unwind the chain one link at a time, starting from ‘my’.\n\n- ‘My husband’s mother-in-law’ is the mother of his wife. His wife is Leela, so this is **Leela’s mother**.\n- ‘The only son’ of Leela’s mother is **Leela’s brother**. (Leela is her daughter, so the son is someone else.)\n- The girl’s father is Leela’s brother, so the girl is Leela’s **niece**.\n\nOption (a), daughter, is the trap. It comes from reading ‘my husband’s mother-in-law’ as ‘my mother-in-law’, whose only son would be Leela’s husband. A man’s mother-in-law is his wife’s mother, not his own. Option (c), cousin, would need the girl’s father to be Leela’s uncle, and option (d) would need him to be Leela’s son.\n\n**Method:** in a roundabout relation, replace one link at a time with a plain word and keep track of whose relative each link is.",
+   "working": "Program (v_misc.py) built the family (Leela, her husband, both pairs of parents, Leela’s brother, the girl) and followed the links: mother-in-law of the husband = mother of his wife = Leela’s mother; her sons = Leela’s brother only; his daughter is Leela’s niece. The misreading ‘Leela’s own mother-in-law’ gives the husband as the only son, and so ‘daughter’. Assumption, as usual in such questions: Leela is her husband’s only wife."
+  },
+  {
+   "slot": "cs29-reasoning-25",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List-I with List-II and select the answer using the code given below the Lists:\n\n|  | List-I (Kind of listening) |  | List-II (Situation) |\n|---|---|---|---|\n| A. | Appreciative listening | 1. | A new clerk attends a briefing on the revised leave rules so that she can understand them and remember them |\n| B. | Empathetic listening | 2. | A member of a purchase committee hears a supplier’s presentation in order to judge whether its claims are sound |\n| C. | Critical listening | 3. | An officer hears out a colleague who is in distress, in order to understand what he feels, without judging him |\n| D. | Comprehensive listening | 4. | An employee attends a sitar recital in the evening for the pleasure of the music |\n\nCode:",
+   "options": {
+    "a": "A-4, B-3, C-2, D-1",
+    "b": "A-4, B-1, C-2, D-3",
+    "c": "A-2, B-3, C-4, D-1",
+    "d": "A-2, B-1, C-4, D-3"
+   },
+   "answer": "a",
+   "explanation": "The kinds of listening are named after the listener’s purpose, so read each situation for its purpose.\n\n- **A-4.** Appreciative listening is listening for enjoyment, as at a music recital.\n- **B-3.** Empathetic listening tries to understand the speaker’s feelings and to give support, without judging: the officer with a colleague in distress.\n- **C-2.** Critical listening weighs a message, its evidence and its reasoning, in order to accept or reject it: the committee member judging a supplier’s claims.\n- **D-1.** Comprehensive listening aims to understand a message and retain it, as at a briefing on rules.\n\nOnly A-4, B-3, C-2, D-1 matches every row, so the answer is **(a)**. The options with A-2 confuse enjoying with evaluating; those with B-1 confuse understanding a person’s feelings with understanding information.\n\n**Method:** in a match question, settle the surest pair first, strike out the options that disagree, and decide the rest between the options left.",
+   "working": "No calculation. Each pair is the standard textbook definition of the kind of listening by its purpose: appreciative = for pleasure; empathetic (also called empathic or therapeutic) = to understand the speaker’s feelings, without judging; critical (evaluative) = to judge the soundness of a message; comprehensive (informational) = to understand and remember content. Each situation in List-II states its purpose in so many words (for the pleasure of the music; to understand what he feels, without judging him; to judge whether its claims are sound; to understand them and remember them). Checked every option row by row: (b) fails at B and D, (c) at A and C, (d) at all four; only (a) matches every row, and no situation fits two kinds."
+  },
+  {
+   "slot": "cs29-reasoning-26",
+   "passage": null,
+   "subject": "data-interpretation",
+   "topic": "tables",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "The table gives the number of students enrolled in the four departments of a college in three years.\n\n| Department | 2025 | 2026 | 2027 |\n|---|---|---|---|\n| Botany | 60 | 72 | 90 |\n| Commerce | 240 | 270 | 300 |\n| History | 100 | 90 | 62 |\n| Physics | 100 | 118 | 148 |\n\nConsider the department whose enrolment grew at the highest percentage rate from 2025 to 2027. By how many percentage points did that department’s share of the total enrolment of the four departments rise over the same period?",
+   "options": {
+    "a": "2",
+    "b": "3",
+    "c": "25",
+    "d": "50"
+   },
+   "answer": "b",
+   "explanation": "Three steps: find the department that grew fastest, then its share in each year, then the change in the share.\n\n- **Growth, 2025 to 2027:** Botany, 60 to 90, is +50%. Commerce, 240 to 300, is +25%. Physics, 100 to 148, is +48%. History fell. Botany grew at the highest rate, though Commerce added the most students (60).\n- **Totals:** 500 in 2025 and 600 in 2027.\n- **Botany’s share:** 60 ÷ 500 = 12% in 2025 and 90 ÷ 600 = 15% in 2027, a rise of **3 percentage points**.\n\nOption (a), 2, is the rise in the share of Commerce (48% to 50%), chosen by looking at students added instead of the rate. Option (c), 25, is the percentage by which Botany’s share grew (15 is 25% more than 12), not the points. Option (d), 50, is Botany’s own rate of growth.\n\n**Method:** a rate of growth is the rise divided by the starting figure; a change in share is counted in percentage points, new share minus old share.",
+   "working": "Program (v_final_13_17_26.py) computed from the table: totals 500, 550 and 600; growth from 2025 to 2027 of +50% (Botany), +25% (Commerce), −38% (History) and +48% (Physics); shares in 2025 and 2027 of 12% and 15% (Botany), 48% and 50% (Commerce), 20% and 10 1/3% (History), 20% and 24 2/3% (Physics). Fastest: Botany; rise in its share: 3 points. Distractors printed: Commerce +2 points; relative rise of Botany’s share 25%; Botany’s growth 50%."
+  },
+  {
+   "slot": "cs29-reasoning-s1",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA train runs at a uniform speed. What is the speed of the train?\n\n**Statement I:**  \nThe train takes 30 seconds to cross a bridge 300 m long, counted from the moment its engine enters the bridge to the moment its last coach leaves it.\n\n**Statement II:**  \nThe train takes 40 seconds to cross a tunnel 500 m long, counted from the moment its engine enters the tunnel to the moment its last coach leaves it.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "To cross a bridge or a tunnel completely, a train covers its own length plus the length of the structure. Let the train be L metres long and its speed v metres a second.\n\n- **Statement I alone is not enough.** L + 300 = 30v has two unknowns: a train of 150 m at 15 m/s fits, and so does a train of 300 m at 20 m/s.\n- **Statement II alone is not enough.** L + 500 = 40v, for the same reason.\n- **Both together are enough.** Subtract the first equation from the second: 200 = 10v, so v = 20 m/s, which is 72 km/h (and L = 300 m).\n\nSo the answer is **(c)**. Option (b) tempts those who divide 300 m by 30 seconds and 500 m by 40 seconds, forgetting the length of the train; the two results do not even agree.\n\n**Method:** distance covered in crossing = length of the train + length of what is crossed; two crossings at the same speed remove the unknown length.",
+   "working": "Program (v_ds.py) tried train lengths from 10 m to 1,000 m and speeds from 0.5 to 100 m/s in steps of 0.5. Statement I alone allows 33 different speeds and Statement II alone 50; both together allow only 20 m/s (with a train 300 m long). Printed key: (c)."
+  },
+  {
+   "slot": "cs29-reasoning-s2",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In the following series, the letters of the English alphabet are taken in a circle, so that A comes after Z. Which letter comes next?\n\nA, B, F, O, E, ?",
+   "options": {
+    "a": "B",
+    "b": "C",
+    "c": "D",
+    "d": "U"
+   },
+   "answer": "c",
+   "explanation": "Count the gap from each letter forward to the next, going past Z to A where needed.\n\n- A to B is 1 place, B to F is 4, F to O is 9.\n- O to E: from O (the 15th letter) to Z is 11 places, and 5 more reach E. That is 16.\n\nThe gaps are 1, 4, 9, 16: the squares of 1, 2, 3 and 4. The next gap is 5 × 5 = 25. From E (the 5th letter), 25 places forward is the 30th place, which after one full round of 26 is the 4th letter, **D**. (A gap of 25 forward is the same as one step back.)\n\nOption (d), U, repeats the gap of 16. Option (a), B, adds 7 to the last gap, as it grew last time, instead of taking the next square. Option (b), C, is a miscount by one place.\n\n**Method:** when the gaps in a letter series grow, write the gaps as numbers and find their rule; take away 26 when the count passes Z.",
+   "working": "Program (v_q13_q14_s2.py) took the places 1, 2, 6, 15, 5 and the forward gaps on a circle of 26 letters: 1, 4, 9, 16 (the backward gaps, 25, 22, 17, 10, show no pattern). Next gap 25: 5 + 25 = 30, which is place 4, the letter D. Distractors printed: the gap of 16 again gives U; a gap of 23 (16 + 7) gives B; a gap of 24 gives C."
+  },
+  {
+   "slot": "cs29-reasoning-s3",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a certain leap year, 12 January falls on a Wednesday. On which day of the week does 2 October of that year fall?",
+   "options": {
+    "a": "Sunday",
+    "b": "Monday",
+    "c": "Tuesday",
+    "d": "Wednesday"
+   },
+   "answer": "b",
+   "explanation": "Count the days from 12 January to 2 October and take the remainder on division by 7.\n\n- Days left in January after the 12th: 19. February in a leap year: 29. Then March 31, April 30, May 31, June 30, July 31, August 31, September 30, and 2 days of October.\n- Total: 19 + 29 + 31 + 30 + 31 + 30 + 31 + 31 + 30 + 2 = 264 days.\n- 264 = 7 × 37 + 5, so 2 October is 5 weekdays after Wednesday: **Monday**.\n\nA shortcut is to keep only what each of these ten numbers leaves on division by 7: 5, 1, 3, 2, 3, 2, 3, 3, 2 and 2 make 26, which leaves 5.\n\nOption (a), Sunday, forgets that February has 29 days in a leap year. Option (c), Tuesday, counts both 12 January and 2 October.\n\n**Method:** the weekday moves forward by the number of days between two dates, reduced by sevens; count 29 days for February only in a leap year.",
+   "working": "Program (v_clock.py) found every leap year from 2000 to 2099 in which 12 January is a Wednesday (2000, 2028, 2056 and 2084): in each of them 2 October is a Monday, 264 days later. By hand: 264 = 7 × 37 + 5, and Wednesday + 5 days = Monday. Slips printed: forgetting 29 February gives Sunday; counting both end dates gives Tuesday."
+  }
+ ],
+ "notes": [
+  "Every key was confirmed by a program in the writer's scratch folder (v_ds.py, v_q10.py, v_q12.py, v_q13_q14_s2.py, v_clock.py, v_misc.py, v_final_13_17_26.py); each question's working says what its program printed.",
+  "Data sufficiency (01-09, s1): lead-in as in the first CSAT mock and UPSC 2025; options word for word from 2026-csat-001. Keys: (a) 04, 09; (b) 05, 07; (c) 01, 03, s1; (d) 02, 06, 08.",
+  "cs29-reasoning-17: the slot is easy; the answer needs the '11 years' rule or a count of eleven yearly shifts, so it may be judged medium. 2053 and 2059 also share the calendar of 2031; the stem asks for the first such year and neither is an option.",
+  "cs29-reasoning-13: five terms are given, not four, so that only one simple rule fits the numbers.",
+  "cs29-reasoning-12: the odd group (3, 7, 81) also happens to be the only one with an odd third number; every three-against-one split found by the program points to the same group.",
+  "cs29-reasoning-21: set on a different chain (Some A are B, All B are C, No C is D) from the first mock's syllogism (All, Some, No), with nouns that carry no real-world meaning.",
+  "cs29-reasoning-22: the angle's first form is used (three persons, one of whom always lies). The posting in which all three statements are true is excluded by the condition that one officer lies; option (c) is built on it.",
+  "cs29-reasoning-25: laid out as 2026-csat-072 ('List-I', 'List-II', 'Code:'). Kinds of listening by purpose are the standard textbook four; each situation states its purpose outright.",
+  "cs29-reasoning-26: asks for a change in share in percentage points after picking the department by rate of growth (three steps); the 2026 column is not needed.",
+  "cs29-reasoning-s2: the series wraps past Z inside the given terms (O to E is a gap of 16); the stem says the alphabet is taken in a circle.",
+  "cs29-reasoning-s3: 12 January is used, not 26 January, because the first CSAT mock already asks for the weekday of 26 January.",
+  "cs29-reasoning-01, 04 and 08: numbers and devices were chosen after reading this paper's numeracy draft, so that no two questions of the paper share them (numeracy has a digit-reversal question, a 15-and-10-days work question and 7 : 4 and 70% mixtures)."
+ ]
+}

@@ -39,6 +39,9 @@ button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{o
 .md p{margin:0 0 .6rem}
 .md ol,.md ul{margin:0 0 .6rem;padding-left:1.4rem}
 .md li{margin:.25rem 0}
+sup,sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+sup{top:-.5em}
+sub{bottom:-.25em}
 .table-wrap{overflow-x:auto;margin:.3rem 0 .7rem}
 table{border-collapse:collapse}
 .md td,.md th{border:1px solid var(--line-strong);padding:.35rem .6rem;text-align:left;vertical-align:top}

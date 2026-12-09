@@ -1,0 +1,290 @@
+{
+ "group": "numeracy",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2027-csat-2",
+ "questions": 31,
+ "slots": [
+  {
+   "slot": "cs27b-numeracy-01",
+   "subject": "numeracy",
+   "topic": "interest",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the difference between compound and simple interest for two years, or the time in which a sum doubles at simple interest"
+  },
+  {
+   "slot": "cs27b-numeracy-02",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a number with two missing digits that must pass two divisibility tests at once (divisible by 72 or by 88)"
+  },
+  {
+   "slot": "cs27b-numeracy-03",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the average speed of a journey made in unequal parts"
+  },
+  {
+   "slot": "cs27b-numeracy-04",
+   "subject": "numeracy",
+   "topic": "sequences",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the number of terms, or a far term, of an arithmetic progression set in words"
+  },
+  {
+   "slot": "cs27b-numeracy-05",
+   "subject": "numeracy",
+   "topic": "geometry-mensuration",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a path of even width around or across a rectangular plot"
+  },
+  {
+   "slot": "cs27b-numeracy-06",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a boat upstream and downstream"
+  },
+  {
+   "slot": "cs27b-numeracy-07",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "how many numbers in a range are divisible by none of three given numbers"
+  },
+  {
+   "slot": "cs27b-numeracy-08",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "two trains passing each other, once in the same direction and once in opposite directions"
+  },
+  {
+   "slot": "cs27b-numeracy-09",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "two varieties at different prices mixed to reach a target price"
+  },
+  {
+   "slot": "cs27b-numeracy-10",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a two-digit number and the number made by reversing its digits: what their sum or difference forces"
+  },
+  {
+   "slot": "cs27b-numeracy-11",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the smallest number that leaves given remainders with three divisors"
+  },
+  {
+   "slot": "cs27b-numeracy-12",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the number of ways to pay an exact amount with two kinds of item (positive whole-number solutions of ax + by = c)"
+  },
+  {
+   "slot": "cs27b-numeracy-13",
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the net effect of two successive percentage changes (a price rises and use is cut; a length and a breadth change)"
+  },
+  {
+   "slot": "cs27b-numeracy-14",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the number of zeros at the end of a product that is not a plain factorial (a product of chosen numbers, or of the terms of a progression)"
+  },
+  {
+   "slot": "cs27b-numeracy-15",
+   "subject": "numeracy",
+   "topic": "averages-ages",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the average of a group when one member is replaced by another"
+  },
+  {
+   "slot": "cs27b-numeracy-16",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "HCF or LCM in a setting: bells or lights that repeat, tiles, or lengths cut without waste"
+  },
+  {
+   "slot": "cs27b-numeracy-17",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "which of two expressions in an integer n is always even, or always divisible by a given number"
+  },
+  {
+   "slot": "cs27b-numeracy-18",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the unit digit of a sum or product of large powers"
+  },
+  {
+   "slot": "cs27b-numeracy-19",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "two unknowns from a word problem (coins of two kinds, heads and legs, tickets at two prices)"
+  },
+  {
+   "slot": "cs27b-numeracy-20",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "incomes, spending and savings of two persons given as ratios"
+  },
+  {
+   "slot": "cs27b-numeracy-21",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a sum shared among three persons through a chain of ratios (A to B, and B to C)"
+  },
+  {
+   "slot": "cs27b-numeracy-22",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "two vessels holding the same two liquids in different ratios, poured together"
+  },
+  {
+   "slot": "cs27b-numeracy-23",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the smallest number to multiply or divide by to make a perfect square or a perfect cube"
+  },
+  {
+   "slot": "cs27b-numeracy-24",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the probability of an outcome when two things are drawn from a bag without putting the first back"
+  },
+  {
+   "slot": "cs27b-numeracy-25",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "arriving late or early: how a change of speed changes the time taken"
+  },
+  {
+   "slot": "cs27b-numeracy-26",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the greatest or least value of an expression under a condition (two positive numbers with a fixed sum, or a quadratic)"
+  },
+  {
+   "slot": "cs27b-numeracy-27",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the sum and the product of two numbers are given: find a symmetric expression such as the sum of their cubes or of their reciprocals"
+  },
+  {
+   "slot": "cs27b-numeracy-28",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "numbers formed from given digits under a restriction (even, above a value, no digit repeated)"
+  },
+  {
+   "slot": "cs27b-numeracy-29",
+   "subject": "numeracy",
+   "topic": "time-work",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "pipes filling a tank while an outlet or a leak empties it"
+  },
+  {
+   "slot": "cs27b-numeracy-30",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "seating around a round table with two particular persons together, or apart"
+  },
+  {
+   "slot": "cs27b-numeracy-31",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "easy",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "two statements about real numbers in a given range: which is always correct, as 2026-csat-021 asks"
+  },
+  {
+   "slot": "cs27b-numeracy-s1",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the number of digits written in numbering the pages of a book"
+  },
+  {
+   "slot": "cs27b-numeracy-s2",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "an equation in powers: find the exponent"
+  },
+  {
+   "slot": "cs27b-numeracy-s3",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "two runners on a circular track: when and where they meet"
+  },
+  {
+   "slot": "cs27b-numeracy-s4",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "men, days and hours of work a day (direct and inverse proportion together)"
+  }
+ ]
+}

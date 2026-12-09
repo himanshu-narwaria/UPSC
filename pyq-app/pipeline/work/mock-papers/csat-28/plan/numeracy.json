@@ -1,0 +1,312 @@
+{
+ "group": "numeracy",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2028-csat",
+ "questions": 34,
+ "slots": [
+  {
+   "slot": "cs28-numeracy-01",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the digit at a far place after the decimal point of a recurring decimal"
+  },
+  {
+   "slot": "cs28-numeracy-02",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "a chase with a head start (relative speed)"
+  },
+  {
+   "slot": "cs28-numeracy-03",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "how many three-digit numbers meet a condition on their digits (digits in arithmetic progression, the middle digit the largest, a fixed digit sum)"
+  },
+  {
+   "slot": "cs28-numeracy-04",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the whole-number solutions of an inequality, or of an equation with two absolute values"
+  },
+  {
+   "slot": "cs28-numeracy-05",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "letters standing for digits in a short addition or multiplication written in one line"
+  },
+  {
+   "slot": "cs28-numeracy-06",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the number of shortest routes on a grid of streets described in words"
+  },
+  {
+   "slot": "cs28-numeracy-07",
+   "subject": "numeracy",
+   "topic": "time-work",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "two workers who work on alternate days"
+  },
+  {
+   "slot": "cs28-numeracy-08",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "n leaves a known remainder with one divisor: what does 2n, n squared or n + k leave with that divisor or a factor of it"
+  },
+  {
+   "slot": "cs28-numeracy-09",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the remainder when a large power is divided by a small number (the remainders repeat in a cycle)"
+  },
+  {
+   "slot": "cs28-numeracy-10",
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a dealer who gives short weight, or goods sold partly at a profit and partly at a loss"
+  },
+  {
+   "slot": "cs28-numeracy-11",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "numbers with exactly three divisors in a range, or a count of primes of a given form"
+  },
+  {
+   "slot": "cs28-numeracy-12",
+   "subject": "numeracy",
+   "topic": "geometry-mensuration",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a painted cube cut into small cubes: how many have paint on exactly two faces, or on none"
+  },
+  {
+   "slot": "cs28-numeracy-13",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "arranging the letters of a word that has a repeated letter, with a condition on its vowels (not the word NATION)"
+  },
+  {
+   "slot": "cs28-numeracy-14",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "coins of three denominations in a given ratio that make up a sum"
+  },
+  {
+   "slot": "cs28-numeracy-15",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "three unknowns where only a combination, not each one, can be found from the equations"
+  },
+  {
+   "slot": "cs28-numeracy-16",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the highest power of a prime, or of a number such as 12, that divides a factorial"
+  },
+  {
+   "slot": "cs28-numeracy-17",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the last two digits of a power or of a product"
+  },
+  {
+   "slot": "cs28-numeracy-18",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "an operation defined by a rule (a * b = ...): work out a value, or solve for an unknown"
+  },
+  {
+   "slot": "cs28-numeracy-19",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "palindromic numbers: how many lie in a range, or are divisible by a given number"
+  },
+  {
+   "slot": "cs28-numeracy-20",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the sum of the digits of a number such as a power of 10 less a small number"
+  },
+  {
+   "slot": "cs28-numeracy-21",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the probability that a number picked from 1 to N has a given property (divisible by one number or another, or a property of its digits)"
+  },
+  {
+   "slot": "cs28-numeracy-22",
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "working back to the first value after successive percentage rises or falls"
+  },
+  {
+   "slot": "cs28-numeracy-23",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "choosing a team when two particular members cannot both be chosen, or one comes only with another"
+  },
+  {
+   "slot": "cs28-numeracy-24",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the greatest number that divides three given numbers leaving the same remainder each time"
+  },
+  {
+   "slot": "cs28-numeracy-25",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the number of divisors of a number, or how many of them are even, or perfect squares"
+  },
+  {
+   "slot": "cs28-numeracy-26",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a race in which one runner beats another by a distance or by a time"
+  },
+  {
+   "slot": "cs28-numeracy-27",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "which of several large powers or roots is the greatest"
+  },
+  {
+   "slot": "cs28-numeracy-28",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "what always divides a product of consecutive whole numbers"
+  },
+  {
+   "slot": "cs28-numeracy-29",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "how many times a given digit is written in numbering from 1 to N"
+  },
+  {
+   "slot": "cs28-numeracy-30",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the number of matches in a tournament (every team plays every other, or a knock-out), or of handshakes"
+  },
+  {
+   "slot": "cs28-numeracy-31",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "in how many ways a number can be written as the difference of two squares"
+  },
+  {
+   "slot": "cs28-numeracy-32",
+   "subject": "numeracy",
+   "topic": "averages-ages",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the average of two groups put together, or of one group found from the whole"
+  },
+  {
+   "slot": "cs28-numeracy-33",
+   "subject": "numeracy",
+   "topic": "time-work",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "men and women, or two kinds of machine, of different efficiency doing one job together"
+  },
+  {
+   "slot": "cs28-numeracy-34",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "sharing identical things among persons so that each gets at least one"
+  },
+  {
+   "slot": "cs28-numeracy-s1",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "pairs of numbers with a given sum and a given HCF: how many pairs"
+  },
+  {
+   "slot": "cs28-numeracy-s2",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the least number of draws that makes a pair or a set certain (the worst case)"
+  },
+  {
+   "slot": "cs28-numeracy-s3",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "ages now and some years ago or hence, set as equations"
+  },
+  {
+   "slot": "cs28-numeracy-s4",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the number of digits in a product such as a power of 2 times a power of 5"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+# Writer's doubts: csat-27b, group `reasoning`
+
+One line a slot. Slots not listed: no doubt. Every reasoning key was confirmed by a program that lists the cases; the decision-making keys rest on textbook definitions and office practice, with no program behind them.
+
+- cs27b-reasoning-24: the least sure of the set. The key "1 and 2" needs "tell the citizen where the complaint has gone" to be part of the most appropriate action, not an extra; a strict reader might stop at "1 only". The manual and the grievance guidelines named in `working` are from memory, not looked up.
+- cs27b-reasoning-22: the purpose given for an office order (internal instructions such as postings, leave, distribution of work) is as I remember it from the Central Secretariat Manual of Office Procedure; not looked up.
+- cs27b-reasoning-21: departed from the plan's difficulty. The slot asks for hard; a match of four basic terms (encoding, channel, decoding, feedback) is honestly medium, so it is marked medium. I did not add "message" or "noise" rows to make it harder, since those could be read two ways.
+- cs27b-reasoning-20: the "Diagonal" row is a clerk writing to a senior of another section "who is not his superior". A reader who calls any message to a senior "upward" is answered by that phrase and by row 1 (a clerk to the head of his own section), but check that the row cannot fairly be read as upward.
+- cs27b-reasoning-23: statement 4 is wrong because an executive summary is placed at the front; it is usually written last, which is why "1, 2 and 4" is the tempting option. Statement 2 is the stand-alone rule. Sure of both, flagged only because no program stands behind them.
+- cs27b-reasoning-09: departed from UPSC's manner. The stem names the two kinds of rule (multiply by a fixed whole number, subtract a fixed whole number); without that the key could not be proved. It joins the two halves of the angle: one term is wrong (the last, 126 for 124) and the next term is asked (372). The hard rating rests on that trap (378); it may be judged medium.
+- cs27b-reasoning-25: marked hard for the trap (the two highest totals, P and R, do not qualify) and the three steps; it may be judged medium. It is a qualifying rule and a rank, not a weighted cut-off.
+- cs27b-reasoning-07: for persons facing the centre I took right as anticlockwise. The key does not depend on it: the program gave "II only" under the mirror reading too.
+- cs27b-reasoning-17: the end point is exactly 60 m East and 60 m South so that "South-East" is beyond argument; the distance is then a surd, 60√2 m, which UPSC seldom prints in a direction question.
+- cs27b-reasoning-18: "angle" is the smaller angle between the hands (120° at 8:00, first 20° at 8:40, again at 8:47 3/11). Two options are mixed fractions (36 2/3, 47 3/11) beside 40 and 44.
+- cs27b-reasoning-19: the options 60, 70, 80, 90 are evenly spaced and the key is the largest; each wrong one is a real mistake, but the run may look made up.
+- cs27b-reasoning-02: Statement II fixes the son's age (16) without fixing the father's and the mother's ages. That is the point of the question (key b); a checker who wants every age fixed would wrongly mark (a).
+- cs27b-reasoning-05: Statement I leads to a quadratic with two roots that both fit (₹40 and ₹60), so the key is (c), not (a). Check the wording "loss per cent ... numerically equal to the cost price in rupees" reads one way only.
+- cs27b-reasoning-13: the lead-in says "necessarily follows/follow" where 2026-csat-048 says "are correct", and only Q follows (2026 had all three). Q is a contrapositive; all three are "every" statements, so the result is the same whether or not a class may be empty.
+- cs27b-reasoning-16: the stem adds "Brothers and sisters have the same two parents", so that K, the mother of L, is also the mother of L's brother M.
+- cs27b-reasoning-s2: only the culprit is fixed (Chetan, who is also the liar); which of Amar and Bala is the one who always tells the truth is not. Option (d) "Cannot be determined" is there for a reader who confuses the two.
+- cs27b-reasoning-s4: the stem gives the form of the rule (multiply the place by a fixed whole number, then add a fixed whole number); without it other rules could fit BED.
+- All six data-sufficiency slots (01 to 05, s1): `2026-csat-001` in the bank begins at "Question:", with no lead-in line, so I used the one-line lead-in of the first CSAT mock ("A Question is given followed by two Statements I and II. ..."); the four options are the bank's, word for word.
+- All four lists to match (20, 21, 22, s3): headed "List I" and "List II" as the spec's layout has it; the 2026 paper prints "List-I" and "List-II".

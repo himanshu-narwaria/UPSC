@@ -1,0 +1,17 @@
+# Writer's doubts: paper 28, group compA
+
+One line a slot. No slot departs from the plan (these slots carry no `angle` or `ask`; topics, formats and difficulties are as planned).
+
+- cs28-compA-p01-q2 (keyed b, II only): statement II (a policy should be judged not only by its total gain but also by what happens to those who lose by it) is the principle behind "correct and incomplete": the starting point of the argument, not a step inside it. Keyed valid because the passage applies it without stating it. Check that it does not read as a restatement.
+- cs28-compA-p02-q2 (keyed a, I only; planned hard): hard only through statement II, which reads "not water wasted" as "worth more"; a checker may fairly call it medium. Statement I (floods, fish and silt depend on water continuing to flow) is the unstated link to "Water left to flow"; check that it is not taken as already said by "can still destroy all of these".
+- cs28-compA-p04-q2 (keyed c, Both): the least certain key, as every "Both" is. Both statements are premises under the "therefore" of sentence 4: I joins the past ("have taken over") to "next", II joins "one procedure" to "fixed rules". II says "generally"; a reader who thinks some procedures need judgement might still answer "I only".
+- cs28-compA-p05-q1 (keyed d; planned hard): hard only through option (c), which is true to the passage but is one reason, not the whole argument; may be medium.
+- cs28-compA-p05-q2 (keyed b, II only): statement II (people who have heard a mistaken opinion can generally be persuaded by a sound argument against it) is what "better corrected by argument than by punishment" takes for granted; the passage speaks of argument and reply but not of the hearers' readiness to be persuaded.
+- cs28-compA-p06-q1 (keyed a): the key rests on "many children manage neither" and "are then judged slow"; the passage does not say outright that the judgement is mistaken, so the key says "may be".
+- cs28-compA-p07-q1 (keyed d): the passage argues from one example (a fisherman and species of fish) to "each generation", and the key speaks of "the loss of species" in general. The idea is the one known as the "shifting baseline", in my own words and example; it follows no particular text.
+- cs28-compA-p03-q2 (keyed d, Neither; planned easy): both statements are contradicted outright by the passage, not merely unneeded.
+- cs28-compA-p01 (passage): the same broad area as passage 11 of the first CSAT mock (a gain in the national total, a loss that falls on a few), but a different argument: there, plan the energy transition from the coal districts; here, the gains of trade justify it only when the compensation they allow is actually paid.
+- Passages state some general claims from general knowledge (open trade raises a country's total income; a child grounded in the home language learns a second language faster; most common illness can be treated at a small clinic; machines have so far taken over the rule-bound parts of jobs). None was looked up; no key should depend on them.
+- Lengths: passages are 120 to 127 words (p07, with one question, 96), the upper part of the 80-130 asked for.
+- Letters: with the two spare questions a4 b4 c3 d4; without them a3 b3 c3 d4, so d is 31% of the 13 (13 questions cannot be split more evenly). Two-statement questions: I only 2, II only 2, Both 1, Neither 1.
+- Direct questions (9): the key is the longest option in one (p06-q1, by one word) and the shortest in one (p06-q2, by one word); options are within 18% of each other in words in every question.

@@ -1,0 +1,195 @@
+{
+ "group": "reasoning",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2028-csat",
+ "questions": 20,
+ "slots": [
+  {
+   "slot": "cs28-reasoning-01",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a number series built on squares, cubes, or differences of differences"
+  },
+  {
+   "slot": "cs28-reasoning-02",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a series of letter groups with a skipping pattern: the missing group"
+  },
+  {
+   "slot": "cs28-reasoning-03",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a word coded by shifting its letters under a rule that changes with the letter's place (not a plain +1, +2, +3)"
+  },
+  {
+   "slot": "cs28-reasoning-04",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "arithmetic signs that change places (if + means x, and so on): the value of an expression"
+  },
+  {
+   "slot": "cs28-reasoning-05",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a 3 by 3 table of numbers with one entry missing, the same rule in every row"
+  },
+  {
+   "slot": "cs28-reasoning-06",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "words put in dictionary order, or the place of a word when all arrangements of its letters are listed in dictionary order"
+  },
+  {
+   "slot": "cs28-reasoning-07",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the day of the week, or the date, of an event"
+  },
+  {
+   "slot": "cs28-reasoning-08",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "how two persons are related"
+  },
+  {
+   "slot": "cs28-reasoning-09",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "which of two numbers is the greater, where a sign or a fraction can mislead"
+  },
+  {
+   "slot": "cs28-reasoning-10",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the average, or the total, of a small group"
+  },
+  {
+   "slot": "cs28-reasoning-11",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "how many persons stand in a row or a queue, from places counted from both ends"
+  },
+  {
+   "slot": "cs28-reasoning-12",
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "persons living on different floors of a building"
+  },
+  {
+   "slot": "cs28-reasoning-13",
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "an order built from 'heavier than' or 'older than' comparisons, with one comparison left open: who is certainly in a given place"
+  },
+  {
+   "slot": "cs28-reasoning-14",
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "conditions on who may be chosen (if A then B; not both C and D): which team is possible"
+  },
+  {
+   "slot": "cs28-reasoning-15",
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a conditional statement: which statement says the same thing, or what must then be true"
+  },
+  {
+   "slot": "cs28-reasoning-16",
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the day of the week of a date several years away, counting leap years (not a date in 2027 or 2028)"
+  },
+  {
+   "slot": "cs28-reasoning-17",
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "several statements of which exactly one is true: who owns what"
+  },
+  {
+   "slot": "cs28-reasoning-18",
+   "subject": "reasoning",
+   "topic": "blood-relations",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a family of six over three generations: how one member is related to another"
+  },
+  {
+   "slot": "cs28-reasoning-19",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "pairs-code",
+   "angle": "qualities of good communication (for example clarity, conciseness, courtesy, completeness) matched with the fault each one cures"
+  },
+  {
+   "slot": "cs28-reasoning-20",
+   "subject": "decision-making",
+   "topic": "decision-making",
+   "difficulty": "hard",
+   "spare": false,
+   "format": "pairs-code",
+   "angle": "ways of taking a decision in a team (for example by the head alone, after consultation, by consensus, by delegation) matched with the situation each suits; use it only if no row could fit two entries"
+  },
+  {
+   "slot": "cs28-reasoning-s1",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the speed of a boat in still water, or the length of a train"
+  },
+  {
+   "slot": "cs28-reasoning-s2",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the term that does not belong in a number series"
+  },
+  {
+   "slot": "cs28-reasoning-s3",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "medium",
+   "spare": true,
+   "format": "pairs-code",
+   "angle": "kinds of meeting or of report matched with their purpose"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "slot": "cs29-compA-p02-q2",
+  "why": "checker: Arguable key (writer's own doubt, and my blind answer was only medium-sure). Statement 2 ('the readings of the monitors can be relied upon on clear days') is an assumption about the reliability of the evidence. The passage states as fact 'the monitors show that ... the air is above the safe limit ... including days on which the sky looks clear'; a careful candidate can fairly say the author asserts the finding rather than assumes it, and answer (d) Neither. Statement 1 is clearly invalid, so the key turns wholly on whether an evidence-reliability premise counts, which UPSC practice does not settle. Two defensible answers: reject.",
+  "question": {
+   "slot": "cs29-compA-p02-q2",
+   "passage": "cs29-compA-p02",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "Based on the above passage, the following assumptions have been made:\n\n1. Air that is unsafe for only a few weeks in a year does no harm to those who breathe it.\n\n2. The readings of the monitors can be relied upon on days when the sky looks clear.\n\nWhich of the assumptions given above is/are valid?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "The argument: the monitors show unsafe air for most of the year; lasting sources cause it; and since most of the damage comes from years of breathing, the yearly average must fall.\n\n- **1 is not valid.** The trap lies in the last sentence: “most of the damage” comes from long exposure, which is not to say that a short spell does none; and the author wants the average brought down, “not only the winter peak”, so the peak matters too. The argument stands without statement 1.\n- **2 is valid.** That the air is unsafe on days when “the sky looks clear” rests wholly on the monitors, since the eye sees nothing. If they could not be trusted on such days, the case for year-round action would fall. The passage never says this; it takes it for granted.\n\nSo the answer is (b), 2 only.\n\n**Method:** ask what evidence the conclusion rests on; that the evidence can be trusted is usually an unstated assumption.",
+   "working": "Negation test. Deny 1 (a few weeks of unsafe air do some harm): the conclusion, that the yearly average and not only the peak must come down, is untouched, and “most of the damage” with “not only the winter peak” shows the author does not hold 1. Deny 2 (the monitors cannot be relied upon on clear days): sentence 3, the only evidence that the air is unsafe outside the visible smoke, collapses, and with it the conclusion. So 2 is assumed and 1 is not. Answer (b)."
+  }
+ },
+ {
+  "slot": "cs29-compA-p04-q2",
+  "why": "checker: Near-repeat of cs28-compB-p04-q2 in the 2028 CSAT mock: that question's valid assumption II ('People who can take no part in a decision may still have a just claim on those who make it') is the same idea as statement 2 here ('The interests of people who are not yet born deserve weight in decisions taken today'), with the same shape (statement 1 a wrong guess about future people, statement 2 valid) and the same key 'II only / 2 only', on a passage arguing the same duty to future people who cannot be asked. A student sitting both papers meets the same question twice. The key itself (b) is sound and matches my blind answer.",
+  "question": {
+   "slot": "cs29-compA-p04-q2",
+   "passage": "cs29-compA-p04",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Based on the above passage, the following assumptions have been made:\n\n1. Descendants who inherit an edited gene would have refused the change if they could have been asked.\n\n2. The interests of people who are not yet born deserve weight in decisions taken today.\n\nWhich of the assumptions given above is/are valid?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "The argument: an inherited change binds descendants who “had no say” and cannot undo it, so those who wish to proceed must bear the burden of proof.\n\n- **1 is not valid.** The argument turns on the fact that descendants cannot be asked and cannot reverse a mistake, not on any guess about what they would answer. It holds even if many of them would have agreed.\n- **2 is valid.** The whole objection is made on behalf of people who do not yet exist. If their interests counted for nothing today, their having no say would be no objection at all. The passage never states this; it relies on it.\n\nSo the answer is (b), 2 only.\n\n**Method:** negation test: deny the statement and see whether the argument falls; an argument from “they cannot consent” does not need “they would refuse”.",
+   "working": "Negation test. Deny 1 (some or many descendants would have agreed): the last sentence still applies, since the mistake cannot be reversed and those who bear it cannot be asked; 1 is not assumed. Deny 2 (the interests of the unborn deserve no weight today): then “descendants who had no say” is no objection and no burden of proof arises; 2 is assumed, and it is nowhere stated. Answer (b)."
+  }
+ },
+ {
+  "slot": "cs29-compB-p02-q2",
+  "why": "checker: Arguable key (the writer's own doubt). My blind answer agreed with 'Both', but only at medium confidence. Statement 1 is firmly assumed. Statement 2 is not: deny it ('effects beyond the guarded stretch should not count') and the author's conclusion still stands. It rests on the wall's endless repair and on the mangroves' own benefits (breaking waves, building the shore, sheltering fish). So under the test this same paper teaches in cs29-compB-p01-q2's Method line ('deny the statement; if the argument collapses it was assumed, and if the argument stands... it was not'), a careful candidate answers '1 only'. A candidate could also call 2 a near-restatement, since the passage itself names the sand stripped 'from the shore on either side' as a fault. Two defensible keys (c and a), so it should not ship.",
+  "question": {
+   "slot": "cs29-compB-p02-q2",
+   "passage": "cs29-compB-p02",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Based on the above passage, the following assumptions have been made:\n\n1. A defence that takes years to become effective may still be a better choice than one that can be built quickly.\n\n2. In judging a coastal defence, its effects on the shore beyond the stretch it guards should be taken into account.\n\nWhich of the assumptions given above is/are valid?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "The conclusion is that, where mangroves can grow, protecting and replanting them should come before a wall. 1. **Valid**: the author admits that concrete is 'quickly built' and that mangroves 'take years to establish', yet still puts mangroves first. That is possible only if a slow defence can be the better one; if speed settled the matter, the wall would always win. 2. **Valid**: the charge against the wall is that it 'guards only the stretch behind it' while its waves strip sand 'from the shore on either side'. This counts against the wall only if what a defence does to the neighbouring shore matters in judging it. Neither statement is made in the passage; the argument needs both. So both 1 and 2.\n\n**Method:** look for what the author concedes and still overrides, and for the yardstick by which the author finds fault; each hides an assumption.",
+   "working": "Negation test. Deny 1 (a defence that can be built quickly is always the better choice): the recommendation that mangroves 'should come first' cannot stand, since the passage itself says they take years; so 1 is assumed. Deny 2 (effects beyond the guarded stretch do not count): the complaint in sentence 3 about sand stripped from the shore on either side would be no fault of the wall, so the author is relying on 2. Neither is a restatement: the passage never says that slowness is acceptable or that neighbouring shores must be weighed. Both valid."
+  }
+ }
+]

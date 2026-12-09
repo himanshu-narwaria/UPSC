@@ -1,0 +1,535 @@
+{
+ "group": "reasoning",
+ "passages": [],
+ "questions": [
+  {
+   "slot": "cs27b-reasoning-01",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nIf n is an integer, is n positive?\n\n**Statement I:**  \nn<sup>3</sup> > n\n\n**Statement II:**  \nn<sup>2</sup> > n",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "a",
+   "explanation": "Test each statement on integers of every kind: negative, 0, 1 and larger.\n\n**Statement I.** n<sup>3</sup> > n means n(n − 1)(n + 1) > 0. For n = −1, 0 or 1 the product is 0. For any integer n ≤ −2 all three factors are negative, so the product is negative. For n ≥ 2 it is positive. So Statement I holds only when n ≥ 2, and n is certainly positive: sufficient.\n\n**Statement II.** n<sup>2</sup> > n means n(n − 1) > 0, which holds for n ≥ 2 and also for every negative integer (n = −3 gives 9 > −3). So n may be positive or negative: not sufficient.\n\nOnly one statement answers the question, so the answer is **(a)**. The trap is a fraction such as −1/2, for which n<sup>3</sup> > n; but n is an integer.\n\n**Method:** in a yes/no data-sufficiency question on integers, try negative numbers, 0, 1 and a larger number before deciding.",
+   "working": "Program verify.py q01 listed every integer from −300 to 300. Statement I (n^3 > n) holds only for n = 2, 3, 4, ... (smallest 2), so the answer is always 'yes'. Statement II (n^2 > n) holds for the negative integers (..., −3, −2, −1) and for 2, 3, 4, ..., so the answer can be 'no' or 'yes'. Both hold together for n ≥ 2, so they can be true at once. Printed: I alone sufficient, II alone not sufficient, KEY a. By hand: n^3 − n = (n − 1)n(n + 1), the product of three consecutive integers, is positive only when n ≥ 2."
+  },
+  {
+   "slot": "cs27b-reasoning-02",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nThe present ages of a father, a mother and their son add up to 100 years. What is the present age of the son?\n\n**Statement I:**  \nThe father is 4 years older than the mother, and the mother is 24 years older than the son.\n\n**Statement II:**  \nTen years from now, the ages of the father and the mother taken together will be four times the age of the son.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "b",
+   "explanation": "Let the son be S years old now. The father and the mother together are then 100 − S.\n\n**Statement I.** The mother is S + 24 and the father S + 28, so S + (S + 24) + (S + 28) = 100, which gives S = 16. Sufficient.\n\n**Statement II.** Ten years from now the parents together will be (100 − S) + 20 and the son S + 10. So 120 − S = 4(S + 10), which gives 5S = 80 and S = 16. Sufficient, even though this statement does not fix the father's and the mother's ages separately; the question asks only for the son's.\n\nEach statement alone answers the question, so the answer is **(b)**. The tempting mistake is to reject Statement II because it seems to leave three unknowns.\n\n**Method:** ask whether the quantity wanted is fixed, not whether every unknown is; treat a sum such as 'father + mother' as one unknown.",
+   "working": "Program verify.py q02 listed every triple of positive ages, in steps of half a year, adding up to 100. Statement I leaves one triple (father 44, mother 40, son 16). Statement II leaves 167 triples with different ages for the father and the mother, but the son is 16 in every one. Both together: (44, 40, 16), so they can be true at once (54 + 50 = 104 = 4 × 26). Printed KEY b."
+  },
+  {
+   "slot": "cs27b-reasoning-03",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nFive friends A, B, C, D and E are all of different heights. Who is the tallest of them?\n\n**Statement I:**  \nA is taller than both B and C, but shorter than D.\n\n**Statement II:**  \nE is taller than B, but shorter than A.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "**Statement I** gives D > A > B and D > A > C. Nothing is said of E, so the tallest is D or E: not sufficient.\n\n**Statement II** gives A > E > B. C and D are not placed, so the tallest could be A, C or D: not sufficient.\n\n**Together:** from I, D is taller than A, B and C; from II, E is shorter than A and so shorter than D. D is taller than all four others, so D is the tallest. The question is answered only with both statements, so the answer is **(c)**.\n\nA hasty reader stops at Statement I because D heads the chain there, forgetting that E has not been compared with anyone.\n\n**Method:** in an ordering question, check that every person has been placed before you name the top or the bottom.",
+   "working": "Program verify.py q03 listed all 120 orders of the five by height. Statement I leaves 10 orders, with D or E tallest. Statement II leaves 20 orders, with A, C or D tallest. Both leave 3 orders, and D is the tallest in each. Printed KEY c."
+  },
+  {
+   "slot": "cs27b-reasoning-04",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nWhat is the perimeter of a rectangular plot?\n\n**Statement I:**  \nThe area of the plot is 48 square metres.\n\n**Statement II:**  \nThe length and the breadth of the plot, measured in metres, are both even whole numbers.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "d",
+   "explanation": "**Statement I** fixes only the product: length × breadth = 48. A plot 8 m by 6 m has a perimeter of 28 m; one 16 m by 3 m has 38 m. Not sufficient.\n\n**Statement II** gives no measurement at all. Not sufficient.\n\n**Together:** the pairs of even whole numbers with product 48 are 24 × 2, 12 × 4 and 8 × 6. Their perimeters are 52 m, 32 m and 28 m, three different values. So the perimeter still cannot be found, and the answer is **(d)**.\n\nThe trap is to think of 8 × 6 at once, since it is the familiar pair, and to mark (c) without listing the other pairs.\n\n**Method:** when a statement says 'whole numbers', list every factor pair before deciding that the value is fixed.",
+   "working": "Program verify.py q04 listed every pair of whole numbers (length ≥ breadth) with product 48 and both even: (8, 6), (12, 4), (24, 2), with perimeters 28, 32 and 52. So both statements together still allow three perimeters. Statement I alone: breadths 1, 2, 2.5, 3 and 6 give five different perimeters. Statement II alone: any pair of even numbers. The two statements can be true at once (in three ways). Printed KEY d."
+  },
+  {
+   "slot": "cs27b-reasoning-05",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA trader sold an article at a loss. What was the cost price of the article?\n\n**Statement I:**  \nHe sold it for ₹24, and his loss per cent (reckoned on the cost price) was numerically equal to the cost price in rupees.\n\n**Statement II:**  \nHad he sold it for ₹50, he would have made a profit.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "c",
+   "explanation": "Let the cost price be ₹x.\n\n**Statement I.** The loss is x% of x, that is x<sup>2</sup>/100, so x − x<sup>2</sup>/100 = 24. This gives x<sup>2</sup> − 100x + 2400 = 0, or (x − 40)(x − 60) = 0. Both roots fit: at ₹40 the loss is 40% of 40 = ₹16, and at ₹60 it is 60% of 60 = ₹36; each leaves ₹24. Two possible cost prices: not sufficient.\n\n**Statement II** says only that the cost price is below ₹50: not sufficient.\n\n**Together:** of 40 and 60, only 40 is below 50. The cost price is ₹40, so the answer is **(c)**.\n\nThe trap is to find x = 40 by trial, see that it works, and mark Statement I as sufficient without looking for a second root.\n\n**Method:** when a condition leads to a quadratic, find both roots and test each before calling the statement sufficient.",
+   "working": "Program verify.py q05 tried every cost price from ₹0.01 to ₹300 in steps of one paisa, with exact fractions. Statement I (x − x²/100 = 24) holds for exactly two values, 40 and 60. Statement II allows any cost price below 50. Both together leave 40 only, so the two statements can be true at once. Printed: I alone not sufficient, II alone not sufficient, both sufficient, KEY c."
+  },
+  {
+   "slot": "cs27b-reasoning-06",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "stem": "Five candidates K, L, M, N and O are called for an interview one after another, in places 1 to 5 (not necessarily in that order). M is called third, K is not called first, L is not called fifth, N is not called second, and O is called neither first nor fourth. Then which of the following is/are correct?\n\nI. If K is called second, then O is called fifth.\n\nII. If L is called fourth, then N is called first.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "c",
+   "explanation": "Fix what is certain first. M is third. K and O cannot be first, so the first place goes to L or N.\n\n**Statement I.** If K is second, the second and third places are taken, and O cannot be first or fourth. Only the fifth place is left for O. **Correct.** (The orders are L K M N O and N K M L O.)\n\n**Statement II.** If L is fourth, L is not first, so N must be first. **Correct.** (The orders are N K M L O and N O M L K.)\n\nBoth statements hold in every order that the conditions allow, so the answer is **(c)**.\n\n**Method:** turn each 'is not' into the short list of places still open, then test an 'if ... then' statement by fixing the 'if' part and seeing what is forced.",
+   "working": "Program verify.py q06 listed all 120 orders and kept those meeting the five conditions. Six orders remain (1st to 5th): LKMNO, NKMLO, LOMKN, NLMKO, LOMNK, NOMLK. K is second in two of them and O is fifth in both, so I holds. L is fourth in two of them and N is first in both, so II holds. Printed KEY c (Both)."
+  },
+  {
+   "slot": "cs27b-reasoning-07",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Eight persons A, B, C, D, E, F, G and H sit around a round table on eight equally spaced chairs, all facing the centre. A sits opposite E. B sits to the immediate right of A. C sits second to the left of E. G sits next to E. D and F do not sit next to each other. Which of the following is/are possible?\n\nI. H sits next to E.\n\nII. F sits opposite B.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "b",
+   "explanation": "Number the chairs 1 to 8 clockwise, with A on chair 1 and so E on chair 5. For a person facing the centre, the right is the anticlockwise side: B is on chair 8, and C, second to the left of E, is on chair 7. D, F, G and H take chairs 2, 3, 4 and 6, with G (next to E) on 4 or 6.\n\n- G on 6: D and F, not neighbours, take 2 and 4; H takes 3.\n- G on 4: D and F cannot both sit on 2 and 3, so one of them is on 6; H is on 2 or 3.\n\n**I** needs H on chair 4 or 6, which never happens: not possible. **II** needs F on chair 4, opposite B; the first case allows it (D on 2, H on 3): possible. The answer is **(b)**.\n\n**Method:** fix one person, seat those whose places are forced, then split into the few cases left and test each statement against them.",
+   "working": "Program verify.py q07 fixed A and listed all 5,040 orders of the other seven, keeping those that meet the five conditions. Six seatings remain, read clockwise from A: ADHFEGCB, ADHGEFCB, AHDGEFCB, AFHDEGCB, AFHGEDCB, AHFGEDCB. H is next to E in none of them, so I is not possible. F is opposite B in one (ADHFEGCB), so II is possible. The program also ran the mirror reading of left and right: six mirror-image seatings and the same result, since 'next to' and 'opposite' do not depend on it. Printed KEY b (II only)."
+  },
+  {
+   "slot": "cs27b-reasoning-08",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a row of students facing North, Kiran is 11th from the left end and Latha is 15th from the right end. The two change places with each other, and Kiran is then 19th from the left end. What is Latha's place from the right end after the change?",
+   "options": {
+    "a": "22nd",
+    "b": "23rd",
+    "c": "25th",
+    "d": "26th"
+   },
+   "answer": "b",
+   "explanation": "After the change Kiran stands where Latha stood. That one spot is therefore 19th from the left end and 15th from the right end, so the row has 19 + 15 − 1 = 33 students (the spot itself is counted twice, hence the −1).\n\nLatha now stands on Kiran's old spot, 11th from the left end. Her place from the right end is 33 − 11 + 1 = **23rd**, option (b).\n\nWhy the others are wrong: 22nd comes from 33 − 11, which forgets to count her own spot; 26th from adding 11 and 15; 25th from 11 + 15 − 1, which treats the two first positions as one spot though they are different spots.\n\n**Method:** a spot that is p-th from one end and q-th from the other lies in a row of p + q − 1; use the spot for which both counts are known.",
+   "working": "Program verify.py q08 tried every length of row from 1 to 200: Latha's first spot is (n − 14)th from the left and must be the 19th, which happens only for n = 33. Latha's new spot, the 11th from the left, is then 33 − 11 + 1 = 23rd from the right. Printed (33, 23, 7): 33 students, 23rd from the right, 7 students between the two. Second method: Kiran moved 8 places to the right, so Latha moved 8 places to the left, from 15th to 15 + 8 = 23rd from the right."
+  },
+  {
+   "slot": "cs27b-reasoning-09",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "In the series given below, each term after the first is obtained from the term just before it. Two fixed rules are used in turn: one multiplies by a fixed whole number and the other subtracts a fixed whole number. Exactly one term of the series is wrong.\n\n4, 12, 7, 21, 16, 48, 43, 129, 126\n\nWhen the wrong term is corrected, which number comes next in the series?",
+   "options": {
+    "a": "119",
+    "b": "121",
+    "c": "372",
+    "d": "378"
+   },
+   "answer": "c",
+   "explanation": "Write the step between every pair of neighbours: 4 → 12 (×3), 12 → 7 (−5), 7 → 21 (×3), 21 → 16 (−5), 16 → 48 (×3), 48 → 43 (−5), 43 → 129 (×3). So the rules are 'multiply by 3' and 'subtract 5', in turn.\n\nThe last step, 129 → 126, subtracts only 3. The wrong term is therefore the last one, 126; it should be 129 − 5 = 124.\n\nAfter a subtraction comes a multiplication: 124 × 3 = **372**, option (c).\n\nWhy the others are wrong: 378 is 126 × 3, which carries the wrong term forward; 121 is 126 − 5 and 119 is 124 − 5, which subtract when it is the turn of the multiplication.\n\n**Method:** write the operation between every pair of neighbours; the rule is what the steps agree on, and the wrong term is where the agreement breaks.",
+   "working": "Program verify2.py q09 tried every multiplier from 0 to 30, every number subtracted from 0 to 200, either rule first, each of the nine terms as the wrong one, and every replacement for it (for the first term every value from −1,000 to 2,000; for a later term the value the rules give from the term before it). The series as printed fits no pair of rules, and exactly one correction makes it fit: multiply by 3 and subtract 5, multiplication first, the 9th term 126 replaced by 124. The next step is a multiplication, so the 10th term is 124 × 3 = 372. The other options: 126 × 3 = 378, 126 − 5 = 121, 124 − 5 = 119."
+  },
+  {
+   "slot": "cs27b-reasoning-10",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a certain code language, each word is always written as the same code word, different words have different code words, and the code words of a sentence may be in any order.\n\n'rivers feed green fields' is written as 'mu la ti so'.\n\n'green fields need rain' is written as 'ka la re mu'.\n\n'rain can feed rivers' is written as 'so re bi ti'.\n\nWhat is the code word for 'need'?",
+   "options": {
+    "a": "ka",
+    "b": "la",
+    "c": "mu",
+    "d": "re"
+   },
+   "answer": "a",
+   "explanation": "Compare sentences that share words.\n\nThe first and second sentences share 'green' and 'fields', and their codes share 'mu' and 'la'. So 'green' and 'fields' are 'mu' and 'la' in some order.\n\nThe second and third sentences share only 'rain', and their codes share only 're'. So 'rain' is 're'.\n\nThe second sentence is 'green fields need rain' = 'ka la re mu'. Taking away 'la' and 'mu' (green, fields) and 're' (rain) leaves **'ka'** for 'need', option (a).\n\nThe other options are all code words of the second sentence, but they belong to its other words. Note that the code for 'green' alone cannot be found: it is 'mu' or 'la'.\n\n**Method:** a word common to two sentences has the code word common to their codes; remove what is settled and see what is left.",
+   "working": "Program verify.py q10 tried all 5,040 ways of giving the seven code words to the seven words and kept those that fit the three sentences: four codings. In all four, 'need' is 'ka', 'rain' is 're' and 'can' is 'bi'; 'green' and 'fields' share 'mu' and 'la', and 'rivers' and 'feed' share 'so' and 'ti'. So the code word for 'need' is fixed as 'ka'."
+  },
+  {
+   "slot": "cs27b-reasoning-11",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "stem": "Six trainees K, L, M, N, P and Q are sent to three training centres X, Y and Z, two trainees to each centre. L is sent to Y. N and Q are sent to the same centre. K and M are not sent to the same centre. P is not sent to X. Then which of the following are correct?\n\nI. Neither K nor M is sent to X.\n\nII. P is sent to Z.\n\nIII. One of K and M is sent with L.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I and II only",
+    "b": "I and III only",
+    "c": "II and III only",
+    "d": "All the three"
+   },
+   "answer": "d",
+   "explanation": "N and Q fill one centre. The other four, K, L, M and P, fill the other two centres in pairs. K and M cannot be a pair, so each of them is paired with L or with P: the pairs are (K, L) and (M, P), or (M, L) and (K, P).\n\nL's pair is at Y. P's pair is not at X and cannot be at Y, so it is at Z. That leaves X for N and Q.\n\n- **I. Correct.** X holds N and Q, so neither K nor M is there.\n- **II. Correct.** P is at Z.\n- **III. Correct.** L's partner is K or M.\n\nAll three hold in both possible arrangements, so the answer is **(d)**. Who goes with L cannot be told, but none of the statements needs it.\n\n**Method:** find the pairs first, then place the pairs; a statement is correct only if it holds in every arrangement left.",
+   "working": "Program verify.py q11 listed all 90 ways of sending six trainees two to a centre and kept those meeting the four conditions. Two arrangements remain: X: N Q, Y: K L, Z: M P; and X: N Q, Y: L M, Z: K P. Statements I, II and III are true in both. Printed I True, II True, III True, so 'All the three'."
+  },
+  {
+   "slot": "cs27b-reasoning-12",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Farida, Gopal and Harsh are an architect, a banker and a chemist, not necessarily in that order. They live in Jaipur, Kochi and Lucknow, one in each city. The banker lives in Kochi. Farida does not live in Kochi and is not the architect. The architect does not live in Lucknow. Gopal does not live in Jaipur. Which one of the following is correct?",
+   "options": {
+    "a": "Farida is the chemist and lives in Jaipur",
+    "b": "Gopal is the architect and lives in Kochi",
+    "c": "Harsh is the architect and lives in Jaipur",
+    "d": "Harsh is the banker and lives in Kochi"
+   },
+   "answer": "c",
+   "explanation": "The banker lives in Kochi and Farida does not, so Farida is not the banker. She is not the architect either, so **Farida is the chemist**.\n\nThe architect lives neither in Kochi (the banker's city) nor in Lucknow, so **the architect lives in Jaipur**. The chemist, Farida, is left with Lucknow.\n\nGopal does not live in Jaipur, so he is not the architect; he is the banker, in Kochi. **Harsh is the architect and lives in Jaipur**, option (c).\n\n(a) is wrong because Farida lives in Lucknow; (b) because the architect lives in Jaipur and is not Gopal; (d) because the banker is Gopal.\n\n**Method:** link the clues that share a term (here 'banker' and 'Kochi'), settle the person about whom most is said, and let each result unlock the next.",
+   "working": "Program verify.py q12 tried all 36 ways of giving the three occupations and the three cities to the three persons. Only one fits the four clues: Farida, chemist, Lucknow; Gopal, banker, Kochi; Harsh, architect, Jaipur. Each clue is needed (leaving one out gives 8, 4, 3 or 2 solutions). Of the four options only (c) is true in that solution."
+  },
+  {
+   "slot": "cs27b-reasoning-13",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "syllogism-statements",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Consider the following statements, taking them to be true even if they differ from commonly known facts:\n\nEvery weaver is a potter. Every potter is a farmer. Every mason is a farmer.\n\nWhich of the following statements denoted by P, Q and R necessarily follows/follow from them?\n\nP. Every mason is a potter.\n\nQ. One who is not a farmer is not a weaver.\n\nR. Every farmer is either a potter or a mason.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "P and Q only",
+    "b": "Q only",
+    "c": "P and R only",
+    "d": "P, Q and R"
+   },
+   "answer": "b",
+   "explanation": "Draw the classes as circles. Weavers lie inside potters, and potters inside farmers. Masons also lie inside farmers, but nothing says where they lie with respect to potters.\n\n- **P does not follow.** A mason is a farmer, but a farmer need not be a potter. The statements run from potter to farmer, not back.\n- **Q follows.** Every weaver is a potter and every potter is a farmer, so every weaver is a farmer. Hence anyone who is not a farmer cannot be a weaver.\n- **R does not follow.** The farmers' circle may hold people who are neither potters nor masons; the statements tell us who is a farmer, not that farmers are only these.\n\nOnly Q follows, so the answer is **(b)**.\n\n**Method:** 'Every A is B' also gives 'not B means not A', but never 'every B is A'.",
+   "working": "Program verify.py q13 listed all 65,536 'worlds' (each of the 16 kinds of person, weaver or not, potter or not, farmer or not, mason or not, being present or absent) and kept the 128 in which the three statements are true. Q is true in all 128. P fails in a world that has a mason-farmer who is not a potter; R fails in a world that has a farmer who is neither a potter nor a mason. Printed P follows False, Q follows True, R follows False. The result is the same if every class must have at least one member (88 worlds)."
+  },
+  {
+   "slot": "cs27b-reasoning-14",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "syllogism-statements",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "Consider the following statements, taking them to be true even if they differ from commonly known facts:\n\nSome lamps are mirrors. No mirror is a clock. Some clocks are vases.\n\nWhich of the following conclusions necessarily follows/follow from the statements?\n\nI. Some vases are not mirrors.\n\nII. Some lamps are not vases.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "a",
+   "explanation": "**Conclusion I follows.** Some clocks are vases, so there is at least one vase that is a clock. No mirror is a clock, so that vase is not a mirror. Hence some vases are not mirrors.\n\n**Conclusion II does not follow.** It looks like the same argument run from the other end, but it is not. The lamps that are mirrors are certainly not clocks; nothing stops them from being vases. Picture a case in which every lamp is a mirror and also a vase, and the only clock is a vase too: all three statements are true, yet no lamp lies outside the vases.\n\nSo only I follows, and the answer is **(a)**.\n\n**Method:** 'Some A are B' with 'No B is C' gives 'Some A are not C' and nothing about A and any fourth class; to reject a conclusion, build one case in which the statements hold and it fails.",
+   "working": "Program verify.py q14 listed all 65,536 'worlds' (each of the 16 kinds of thing, lamp or not, mirror or not, clock or not, vase or not, being present or absent) and kept the 2,304 in which the three statements are true. 'Some vases are not mirrors' is true in all of them. 'Some lamps are not vases' fails in some; the smallest has just two things: a clock that is a vase, and a lamp that is a mirror and a vase. Printed I follows True, II follows False. Every class has a member in all 2,304 worlds, so the result does not depend on that rule."
+  },
+  {
+   "slot": "cs27b-reasoning-15",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Four lamps P, Q, R and S are each either ON or OFF. Their wiring is such that:\n\nIf P is ON, then Q is OFF; if Q is OFF, then R is ON; if S is ON, then R is OFF.\n\nWhich of the following is/are correct?\n\nI. If R is ON, then P is ON.\n\nII. If S is ON, then it is not necessary that Q is ON.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "d",
+   "explanation": "A rule 'if X, then Y' also means 'if not Y, then not X', but it does not mean 'if Y, then X'.\n\n**Statement I is not correct.** The rules lead from P to R (P ON, so Q OFF, so R ON), not from R back to P. For example P OFF, Q ON, R ON, S OFF breaks no rule, and there R is ON while P is OFF.\n\n**Statement II is not correct.** If S is ON, then R is OFF. The second rule, read backwards, says: if R is not ON, then Q is not OFF. So Q must be ON. It is therefore necessary that Q is ON, the opposite of what II says.\n\nNeither statement is correct, so the answer is **(d)**.\n\n**Method:** chain the rules forwards and their reverses ('not Y means not X') backwards; never run a rule from its result to its condition.",
+   "working": "Program verify.py q15 listed all 16 ON/OFF settings of the four lamps and kept the five that break no rule: P ON, Q OFF, R ON, S OFF; P OFF, Q ON, R ON, S OFF; P OFF, Q ON, R OFF, S ON; P OFF, Q ON, R OFF, S OFF; P OFF, Q OFF, R ON, S OFF. R is ON in three of them and P is OFF in two of those, so I fails. S is ON in only one, and Q is ON there, so Q must be ON and II is false. Printed KEY d (Neither)."
+  },
+  {
+   "slot": "cs27b-reasoning-16",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "blood-relations",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "'A + B' means A is the mother of B; 'A − B' means A is the brother of B; 'A × B' means A is the father of B; and 'A ÷ B' means A is the sister of B. Brothers and sisters have the same two parents. If K + L − M × N, then how is K related to N?",
+   "options": {
+    "a": "Father's mother",
+    "b": "Mother's mother",
+    "c": "Father's sister",
+    "d": "Mother's sister"
+   },
+   "answer": "a",
+   "explanation": "Read the expression one link at a time, from the left.\n\n- K + L: K is the mother of L.\n- L − M: L is the brother of M. So K, the mother of L, is also the mother of M.\n- M × N: M is the father of N.\n\nK is the mother of M, and M is N's father. So K is the mother of N's father: **father's mother** (paternal grandmother), option (a).\n\n(b) would need K's child M to be N's mother, but '×' makes M the father. (c) and (d) put K in the same generation as N's parents, as if '+' meant 'sister'; K is one generation above them.\n\n**Method:** break a coded chain into two-person links, write each as a plain sentence, and then join the links through the persons they share.",
+   "working": "Program verify2.py q16 built the family from the three links (K mother of L; L and M children of the same parents, so K mother of M; M father of N), once with N a boy and once with N a girl. In both, 'father's mother' holds and 'mother's mother', 'father's sister' and 'mother's sister' do not. By hand: K is a woman (a mother), M is a man (a father), and K is M's mother, so K is N's paternal grandmother whatever N's sex."
+  },
+  {
+   "slot": "cs27b-reasoning-17",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "directions",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Imran leaves his office facing South. He walks 50 m, turns left and walks 20 m, turns left again and walks 80 m, then turns right and walks 40 m, and finally turns right and walks 90 m. How far is he now from his office, and in which direction from it?",
+   "options": {
+    "a": "120 m, South-East",
+    "b": "60√2 m, South-West",
+    "c": "60√2 m, North-West",
+    "d": "60√2 m, South-East"
+   },
+   "answer": "d",
+   "explanation": "Track the East-West and the North-South movements separately.\n\nHe starts facing South: 50 m South. A left turn from South faces East: 20 m East. A left turn from East faces North: 80 m North. A right turn from North faces East: 40 m East. A right turn from East faces South: 90 m South.\n\nEast: 20 + 40 = 60 m. South: 50 − 80 + 90 = 60 m.\n\nHe is 60 m East and 60 m South of the office, so he is to its **South-East**, at a distance of √(60<sup>2</sup> + 60<sup>2</sup>) = **60√2 m** (about 85 m): option (d).\n\n120 m adds the two legs instead of using the right-angled triangle; South-West comes from turning the wrong way at every turn; North-West is the direction of the office from Imran, not of Imran from the office.\n\n**Method:** add up the East-West and the North-South distances separately, then use Pythagoras for the straight-line distance.",
+   "working": "Program verify.py q17 walked the five legs with the turns as given: the end point is 60 m East and 60 m South of the start, so the distance is √7200 = 60√2 m and the direction South-East. With every left and right turn swapped the end point is 60 m West and 60 m South (South-West, option b). North-West is the direction of the start from the end point (option c), and 120 m is 60 + 60 (option a)."
+  },
+  {
+   "slot": "cs27b-reasoning-18",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many minutes after 8 o'clock do the hour hand and the minute hand of a clock first make an angle of 20° with each other?",
+   "options": {
+    "a": "36 2/3",
+    "b": "40",
+    "c": "44",
+    "d": "47 3/11"
+   },
+   "answer": "b",
+   "explanation": "At 8 o'clock the hour hand is at the 8, which is 8 × 30° = 240° ahead of the minute hand at the 12. The minute hand moves 6° a minute and the hour hand 0.5° a minute, so the minute hand gains 5.5° a minute.\n\nThe angle between the hands is 120° at 8 o'clock, grows to 180° as the 240° gap falls to 180°, and then shrinks. It is first 20° when the gap has fallen from 240° to 20°, a gain of 220°: 220 ÷ 5.5 = **40 minutes**, option (b). Check: at 8:40 the minute hand is at 240° and the hour hand at 240° + 20° = 260°.\n\n36 2/3 (220 ÷ 6) forgets that the hour hand also moves; 44 (220 ÷ 5) uses a wrong rate; 47 3/11 is the second time, when the minute hand is 20° past the hour hand.\n\n**Method:** the minute hand gains 5.5° a minute on the hour hand; divide the angle to be gained by 5.5.",
+   "working": "Program verify.py q18 solved 240 + m/2 − 6m = ±20 (plus or minus whole turns) exactly for 0 < m ≤ 60: m = 40 and m = 520/11 = 47 3/11. A second scan of every 1/11 of a minute from 8:00 to 9:00 found the same two times and no other. So the first time is 40 minutes after 8. Mistakes printed: 220/6 = 36 2/3 and 220/5 = 44."
+  },
+  {
+   "slot": "cs27b-reasoning-19",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "sets-venn",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Of the 150 members of a club, 70 play chess, 60 play carrom and 50 play table tennis. 25 play both chess and carrom, 20 play both carrom and table tennis, 15 play both chess and table tennis, and 10 play all three games; these 10 are included in each of the three counts of two games. How many members play exactly one of the three games?",
+   "options": {
+    "a": "60",
+    "b": "70",
+    "c": "80",
+    "d": "90"
+   },
+   "answer": "d",
+   "explanation": "Work outwards from the middle of the three circles.\n\nAll three: 10. Chess and carrom only: 25 − 10 = 15. Carrom and table tennis only: 20 − 10 = 10. Chess and table tennis only: 15 − 10 = 5.\n\nChess only: 70 − 15 − 5 − 10 = 40. Carrom only: 60 − 15 − 10 − 10 = 25. Table tennis only: 50 − 10 − 5 − 10 = 25.\n\nExactly one game: 40 + 25 + 25 = **90**, option (d).\n\nBy formula: 70 + 60 + 50 − 2(25 + 20 + 15) + 3(10) = 90; a member who plays all three is counted three times in the first sum and six times in twice the pairs, so 3 × 10 is added back. Leaving out that term gives 60; adding 10 only once gives 70; 80 is 130 − 60 + 10, where 130 is the number who play at least one game.\n\n**Method:** in a three-circle problem fill the centre first, then the three two-game regions, then the single-game regions.",
+   "working": "Program verify.py q19 filled the seven regions: chess only 40, carrom only 25, table tennis only 25, chess and carrom only 15, carrom and table tennis only 10, chess and table tennis only 5, all three 10 (none negative); at least one game 130, none 20. Exactly one = 40 + 25 + 25 = 90, and the formula 'sum − 2 × pairs + 3 × triple' gives 90 as well. Mistakes printed: 60 (triple left out), 70 (triple added once) and 80 (130 − 60 + 10)."
+  },
+  {
+   "slot": "cs27b-reasoning-20",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Direction of communication) |  | List II (Example) |\n|---|---|---|---|\n| A. | Downward | 1. | A clerk sends his weekly progress report to the head of his own section |\n| B. | Upward | 2. | Two section heads of equal rank settle a billing query between themselves |\n| C. | Horizontal | 3. | A Director issues an order on office timings to the staff working under her |\n| D. | Diagonal | 4. | A clerk in Accounts writes to the Stores Manager, a senior who is not his superior, for stock figures |\n\nCode:",
+   "options": {
+    "a": "A-3, B-1, C-2, D-4",
+    "b": "A-1, B-3, C-2, D-4",
+    "c": "A-3, B-1, C-4, D-2",
+    "d": "A-1, B-3, C-4, D-2"
+   },
+   "answer": "a",
+   "explanation": "The direction of a message is named by the places of its sender and its receiver in the organisation.\n\n- **Downward (A-3):** from a superior to those below in the same line of authority: the Director's order to her staff.\n- **Upward (B-1):** from a subordinate to his own superior: the clerk's progress report to his section head.\n- **Horizontal (C-2):** between persons of the same level: the two section heads of equal rank.\n- **Diagonal (D-4):** between persons at different levels in different departments, with no reporting line between them: the Accounts clerk and the Stores Manager.\n\nSo the answer is **(a)**. Options (b) and (d) swap upward and downward; (c) and (d) swap horizontal and diagonal, missing that the two section heads are equals while the clerk and the manager are not.\n\n**Method:** ask two things of sender and receiver: are they at the same level, and are they in the same chain of command?",
+   "working": "No calculation. Standard textbook definitions: downward = superior to subordinate; upward = subordinate to superior; horizontal (lateral) = between people of the same rank; diagonal (crosswise) = between people of different ranks in different departments, outside the direct chain of command. Each example states the ranks and the reporting line, so each fits one definition only: 1 is a subordinate to his own superior (upward), 2 is equal ranks (horizontal), 3 is a head to her own staff (downward), 4 is a junior to a senior of another section who is not his superior (diagonal). Only option (a) matches all four rows."
+  },
+  {
+   "slot": "cs27b-reasoning-21",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Part of the communication process) |  | List II (What happens when an officer sends village health workers a note on storing a vaccine) |\n|---|---|---|---|\n| A. | Encoding | 1. | Each worker reads the note and makes out what she is expected to do |\n| B. | Channel | 2. | The officer puts the storage rules into short sentences and a labelled sketch |\n| C. | Decoding | 3. | A worker replies with a photograph of her cold box and asks whether it will do |\n| D. | Feedback | 4. | The mobile-phone messaging group through which the note reaches the workers |\n\nCode:",
+   "options": {
+    "a": "A-2, B-4, C-3, D-1",
+    "b": "A-4, B-2, C-1, D-3",
+    "c": "A-2, B-4, C-1, D-3",
+    "d": "A-4, B-2, C-3, D-1"
+   },
+   "answer": "c",
+   "explanation": "In the communication process a sender encodes an idea into a message, the message travels through a channel, the receiver decodes it, and the receiver's response comes back as feedback.\n\n- **Encoding (A-2):** turning the idea into words, pictures or other symbols: the officer puts the rules into sentences and a sketch.\n- **Channel (B-4):** the medium that carries the message: the messaging group.\n- **Decoding (C-1):** the receiver working out the meaning: each worker reads the note and makes out what to do.\n- **Feedback (D-3):** the receiver's response returning to the sender: the worker's reply and question.\n\nSo the answer is **(c)**. Reading the note is not feedback, because nothing has yet gone back to the sender; and choosing words is not the channel, which is only the route the message takes.\n\n**Method:** follow the message in order: idea, encoding, channel, decoding, feedback; ask who is acting at each step, the sender or the receiver.",
+   "working": "No calculation. The standard model of the communication process (sender, encoding, message, channel, receiver, decoding, feedback) settles each row: 2 is the sender turning an idea into symbols (encoding); 4 is the medium that carries the message (channel); 1 is the receiver interpreting the message (decoding); 3 is the receiver's response going back to the sender (feedback). Only option (c) matches all four rows; (a) swaps decoding and feedback, (b) swaps encoding and channel, (d) swaps both."
+  },
+  {
+   "slot": "cs27b-reasoning-22",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "easy",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Office document) |  | List II (Purpose) |\n|---|---|---|---|\n| A. | Notice of a meeting | 1. | To give information to newspapers and other media for publication |\n| B. | Agenda | 2. | To convey an internal instruction, such as a posting or the distribution of work |\n| C. | Office order | 3. | To tell the members the date, time and place of a meeting |\n| D. | Press release | 4. | To list the items of business to be taken up at a meeting |\n\nCode:",
+   "options": {
+    "a": "A-4, B-3, C-2, D-1",
+    "b": "A-3, B-4, C-1, D-2",
+    "c": "A-4, B-3, C-1, D-2",
+    "d": "A-3, B-4, C-2, D-1"
+   },
+   "answer": "d",
+   "explanation": "Each document has one plain job.\n\n- **Notice of a meeting (A-3):** it calls the meeting, telling the members its date, time and place.\n- **Agenda (B-4):** the list of items of business to be taken up at the meeting, in order. It often goes out with the notice, but it answers 'what will be discussed', not 'when and where'.\n- **Office order (C-2):** it conveys instructions for the internal working of an office, such as postings, leave or the distribution of work.\n- **Press release (D-1):** it gives information to the media for publication.\n\nSo the answer is **(d)**. Options (a) and (c) mix up the notice and the agenda; (b) and (c) mix up the office order, which is addressed inwards to the staff, and the press release, which is addressed outwards to the public.\n\n**Method:** ask whom the document is addressed to and what the reader is expected to do with it.",
+   "working": "No calculation. Accepted office practice settles each row: a notice of a meeting announces its date, time and place; the agenda is the list of business for the meeting; an office order is used for instructions meant for internal administration, such as grant of leave, postings and distribution of work (the use given for it in the Central Secretariat Manual of Office Procedure, cited from memory); a press release is information given to the media for publication. Only option (d) matches all four rows."
+  },
+  {
+   "slot": "cs27b-reasoning-23",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "With reference to the 'executive summary' of a report, which of the following statements is/are correct?\n\n1. It gives in brief the main findings, conclusions and recommendations of the report.\n\n2. It should make sense to a reader who does not read the rest of the report.\n\n3. It may present important findings that the body of the report leaves out.\n\n4. It is placed at the end of the report, after the appendices.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1, 3 and 4",
+    "d": "1, 2 and 4"
+   },
+   "answer": "a",
+   "explanation": "An executive summary is a short version of the whole report, written for a reader who may read nothing else.\n\n- **1 Correct.** It condenses the purpose, the main findings, the conclusions and the recommendations.\n- **2 Correct.** It is written to stand alone, so that a busy decision-maker can act on it without the full report.\n- **3 Wrong.** A summary can only summarise: everything in it must come from the body of the report. A finding that the body leaves out has no place in it.\n- **4 Wrong.** It is placed at the front, before the body of the report, because it is meant to be read first; the appendices come at the end.\n\nSo 1 and 2 only: option **(a)**. Option (d) is the tempting one, since the summary is usually *written* last; but it is *placed* first.\n\n**Method:** test each statement against the purpose of the tool: here, to let a reader grasp the report without reading it.",
+   "working": "No calculation. Standard textbook rules for an executive summary settle each statement: (1) it condenses the main findings, conclusions and recommendations: correct by definition; (2) it must be able to stand alone for a reader who does not read the report: correct; (3) it must contain nothing that is not in the report: so wrong; (4) it comes in the front matter, before the body, and not after the appendices: so wrong. Statements 1 and 2 only: option (a). Code check: 1 is in three options, 2 in three, 3 in two, 4 in two."
+  },
+  {
+   "slot": "cs27b-reasoning-24",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "decision-making",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "A written complaint from a citizen reaches your office, but the matter it raises is dealt with by another department. Which of the following actions would be the most appropriate?\n\n1. Send the complaint to the department that deals with the matter.\n\n2. Inform the citizen of the department to which the complaint has been sent.\n\n3. File the complaint in your own office, since the matter is not yours to decide.\n\nSelect the answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2",
+    "c": "2 and 3",
+    "d": "3 only"
+   },
+   "answer": "b",
+   "explanation": "A paper that reaches the wrong office must still be dealt with: the office that receives it sees that it gets to the right desk and that its sender knows where it has gone.\n\n- **1 Appropriate.** A wrongly addressed complaint is passed on to the department that deals with the matter; only that department can act on it.\n- **2 Appropriate.** The citizen is told where the complaint has been sent, so that he knows whom to approach and does not keep waiting on the wrong office.\n- **3 Not appropriate.** Filing it ends the matter with no action and no reply; the grievance is neither settled nor passed on.\n\nSo 1 and 2: option **(b)**. Option (a) leaves the citizen uninformed; (c) contradicts itself, since a complaint that has only been filed has not been sent anywhere.\n\n**Method:** a misdirected paper is forwarded and its sender is told; an office never simply sits on it.",
+   "working": "No calculation. Accepted office procedure settles each action: a receipt that belongs to another department is transferred to that department, and a public grievance passed on to another authority is forwarded with intimation to the complainant (the rules in the Central Secretariat Manual of Office Procedure and the Government's public-grievance guidelines, cited from memory, not looked up). So 1 and 2 are proper, and 3, filing without action, is not. Code check: each statement is in two of the four options; only (b) has 1 and 2 without 3."
+  },
+  {
+   "slot": "cs27b-reasoning-25",
+   "passage": null,
+   "subject": "data-interpretation",
+   "topic": "tables",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Five candidates P, Q, R, S and T took three tests that carried different maximum marks. A candidate qualifies only by scoring at least 40% of the maximum marks in each test, and the candidates who qualify are ranked by their total marks, the highest total first.\n\n| Candidate | Test I (maximum 50) | Test II (maximum 80) | Test III (maximum 120) |\n|---|---|---|---|\n| P | 42 | 30 | 100 |\n| Q | 24 | 60 | 76 |\n| R | 19 | 70 | 81 |\n| S | 30 | 48 | 85 |\n| T | 35 | 40 | 90 |\n\nWho stands second among the candidates who qualify?",
+   "options": {
+    "a": "Q",
+    "b": "R",
+    "c": "S",
+    "d": "T"
+   },
+   "answer": "c",
+   "explanation": "Step 1: the pass mark in each test is 40% of its maximum: 20 out of 50, 32 out of 80 and 48 out of 120.\n\nStep 2: check each candidate against all three. P has 30 in Test II, below 32: out. R has 19 in Test I, below 20: out. Q, S and T clear all three.\n\nStep 3: total the marks of those who qualify: Q = 24 + 60 + 76 = 160; S = 30 + 48 + 85 = 163; T = 35 + 40 + 90 = 165. The order is T, S, Q, so **S** stands second: option (c).\n\nThe trap is that P (172) and R (170) have the two highest totals, yet neither qualifies. Ranking all five by total makes R second; leaving out only one of P and R makes T second.\n\n**Method:** when tests have different maximum marks, turn the percentage rule into marks for each test first, and apply the qualifying rule before ranking.",
+   "working": "Program verify.py q25 worked out 40% of each maximum (20, 32, 48), tested every candidate and ranked those who qualify. P (42, 30, 100; total 172) fails Test II; R (19, 70, 81; total 170) fails Test I; Q 160, S 163 and T 165 qualify. Order among those who qualify: T, S, Q, so S is second. With the rule ignored the order is P, R, T, S, Q (R second). All five totals differ, so there is no tie."
+  },
+  {
+   "slot": "cs27b-reasoning-s1",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\n**Question:**  \nA car travels from town P to town Q at a uniform speed. How long does the journey take?\n\n**Statement I:**  \nHad its speed been 25% more, the journey would have taken 24 minutes less.\n\n**Statement II:**  \nHad its speed been 15 km/h more, the journey would have taken 24 minutes less.",
+   "options": {
+    "a": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+    "b": "Select this option if the question can be answered using either statement alone",
+    "c": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+    "d": "Select this option if the question cannot be answered even using any of the statements"
+   },
+   "answer": "a",
+   "explanation": "Let the usual time be t minutes.\n\n**Statement I.** For a fixed distance, time varies inversely as speed. If the speed becomes 5/4 of its value, the time becomes 4/5 of t. The saving is t/5 = 24 minutes, so t = 120 minutes. Sufficient, although neither the speed nor the distance is known.\n\n**Statement II.** An increase of 15 km/h is a different fraction of different speeds. A car at 60 km/h over 120 km takes 120 minutes and saves 24 minutes at 75 km/h; a car at 30 km/h over 36 km takes 72 minutes and also saves 24 minutes at 45 km/h. Two different answers: not sufficient.\n\nOnly one statement answers the question, so the answer is **(a)**. The mistake is to treat the two statements alike: a percentage change in speed fixes the ratio of the times; a change in km/h does not.\n\n**Method:** for a fixed distance, a speed ratio of a : b gives a time ratio of b : a; a difference in time then gives the time itself.",
+   "working": "Program verify.py s1: Statement I, t ÷ 1.25 = t − 24, was tested for every whole number of minutes from 1 to 1,440 and holds only for t = 120. Statement II, d/(v + 15) = d/v − 24/60, was tested for speeds of 5 to 150 km/h (in fives) and distances of 1 to 1,000 km: it holds for (15 km/h, 12 km, 48 min), (30, 36, 72), (45, 72, 96), (60, 120, 120) and more, so the time is not fixed. Both statements hold together for 60 km/h and 120 km. Printed KEY a."
+  },
+  {
+   "slot": "cs27b-reasoning-s2",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Exactly one of three boys, Amar, Bala and Chetan, broke a window pane. One of the three always tells the truth, one always lies, and the third sometimes tells the truth and sometimes lies. They say:\n\nAmar: \"I did not break it.\"\n\nBala: \"Amar did not break it.\"\n\nChetan: \"Bala broke it.\"\n\nWho broke the window pane?",
+   "options": {
+    "a": "Amar",
+    "b": "Bala",
+    "c": "Chetan",
+    "d": "Cannot be determined"
+   },
+   "answer": "c",
+   "explanation": "Try each boy as the culprit and see whether the three kinds of speaker can be fitted.\n\n**If Amar broke it:** Amar's and Bala's statements are both false, so Chetan must be the one who always tells the truth. But Chetan says Bala broke it, which is false. Impossible.\n\n**If Bala broke it:** all three statements are true. Then nobody has lied, yet one of the three always lies. Impossible.\n\n**If Chetan broke it:** Amar's and Bala's statements are true and Chetan's is false. Chetan is the one who always lies, and Amar and Bala are the truthful one and the unreliable one, in either order. This fits.\n\nSo **Chetan** broke it: option (c). It can be determined, even though we cannot tell which of Amar and Bala is the one who always tells the truth.\n\n**Method:** assume each suspect in turn, mark every statement true or false, and check that the required kinds of speaker can be assigned.",
+   "working": "Program verify.py s2 tried each of the three boys as the culprit with each of the six ways of making them the truthful one, the liar and the one who may do either (18 cases); the statement of the third kind may be true or false. Only two cases fit, and Chetan is the culprit and the liar in both (Amar truthful and Bala either, or the other way round). Printed culprits: ['Chetan']."
+  },
+  {
+   "slot": "cs27b-reasoning-s3",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "communication",
+   "format": "pairs-code",
+   "difficulty": "medium",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Kind of listening) |  | List II (Situation) |\n|---|---|---|---|\n| A. | Appreciative | 1. | An officer hears a contractor's presentation, weighing whether his claims about cost are sound |\n| B. | Empathetic | 2. | A new clerk attends a briefing to learn the steps for using the filing software |\n| C. | Critical | 3. | A supervisor hears out a colleague who is upset after a death in his family, to understand how he feels |\n| D. | Informational | 4. | The staff attend a concert of classical music at the annual day of the office, for the pleasure of it |\n\nCode:",
+   "options": {
+    "a": "A-3, B-4, C-1, D-2",
+    "b": "A-4, B-3, C-1, D-2",
+    "c": "A-4, B-3, C-2, D-1",
+    "d": "A-3, B-4, C-2, D-1"
+   },
+   "answer": "b",
+   "explanation": "Kinds of listening are told apart by the listener's purpose.\n\n- **Appreciative (A-4):** listening for enjoyment, as at a concert.\n- **Empathetic (B-3):** listening to understand the speaker's feelings and to give support, without judging: the supervisor and the upset colleague.\n- **Critical (C-1):** listening to judge the soundness of what is said before accepting it: the officer weighing the contractor's claims.\n- **Informational (D-2):** listening to learn and remember facts or instructions: the clerk at the briefing.\n\nSo the answer is **(b)**. Options (a) and (d) swap appreciative and empathetic, though the concert-goer seeks pleasure and the supervisor seeks to understand a person; (c) and (d) swap critical and informational, though the clerk is there to take in the steps, not to weigh them.\n\n**Method:** name the listener's aim: to enjoy, to understand a feeling, to judge, or to learn.",
+   "working": "No calculation. Standard textbook kinds of listening, by purpose: appreciative = for enjoyment; empathetic = to understand the speaker's feelings; critical (evaluative) = to judge the soundness of the message; informational (comprehensive) = to understand and retain information. Each situation states the listener's purpose ('for the pleasure of it', 'to understand how he feels', 'weighing whether his claims are sound', 'to learn the steps'), so each fits one kind only. Only option (b) matches all four rows."
+  },
+  {
+   "slot": "cs27b-reasoning-s4",
+   "passage": null,
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a certain code, each letter of a word is replaced by a number. The number is obtained from the place of the letter in the English alphabet (A = 1, B = 2, ..., Z = 26) by one fixed rule: multiply the place by a fixed whole number and then add a fixed whole number. In this code BED is written as 9, 18, 15. How is JUG written in the same code?",
+   "options": {
+    "a": "30, 63, 21",
+    "b": "33, 63, 24",
+    "c": "41, 85, 29",
+    "d": "33, 66, 24"
+   },
+   "answer": "d",
+   "explanation": "The places of B, E and D are 2, 5 and 4; their codes are 9, 18 and 15.\n\nFrom B to E the place rises by 3 and the code by 9, so the multiplier is 3. Then B gives 3 × 2 + k = 9, so the number added is 3. Check with D: 3 × 4 + 3 = 15. The rule is 'three times the place, plus 3'.\n\nJ, U and G are the 10th, 21st and 7th letters: 3 × 10 + 3 = 33, 3 × 21 + 3 = 66, 3 × 7 + 3 = 24. So JUG is **33, 66, 24**, option (d).\n\n(a) multiplies by 3 but forgets to add 3. (b) takes U as the 20th letter. (c) uses 'four times the place, plus 1', which fits B but not E (21, not 18).\n\n**Method:** compare two letters: the change in code divided by the change in place gives the multiplier; one letter then gives the number added; test on a third.",
+   "working": "Program verify.py s4 tried every multiplier from 1 to 29 and every number added from 0 to 59: only 'multiply by 3, add 3' turns B, E, D (places 2, 5, 4) into 9, 18, 15. With it J, U, G (places 10, 21, 7) become 33, 66, 24. The other options come from 3n (30, 63, 21), from taking U as the 20th letter (33, 63, 24) and from 4n + 1 (41, 85, 29)."
+  }
+ ],
+ "notes": [
+  "cs27b-reasoning-09: the stem names the two kinds of rule so that the key can be proved; the wrong term is the last one, which is the trap",
+  "cs27b-reasoning-17: the end point is made exactly South-East (60 m East, 60 m South) so that the direction is beyond argument; the distance is therefore a surd, 60√2 m",
+  "cs27b-reasoning-21: the plan asks for hard; a match of four basic terms is honestly medium, so it is marked medium",
+  "cs27b-reasoning-22: the use of an office order is as I remember it from the Central Secretariat Manual of Office Procedure; not looked up",
+  "cs27b-reasoning-24: rests on office procedure (pass a misdirected complaint on, and tell the complainant); the manual and guidelines named in working are from memory, not looked up"
+ ]
+}

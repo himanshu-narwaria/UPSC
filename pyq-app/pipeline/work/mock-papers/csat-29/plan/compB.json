@@ -1,0 +1,160 @@
+{
+ "group": "compB",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2029-csat",
+ "passageWords": "90-140 words for a passage with two questions and 60-100 for a passage with one, as in 2024",
+ "questions": 13,
+ "slots": [
+  {
+   "slot": "cs29-compB-p01-q1",
+   "passage": "cs29-compB-p01",
+   "theme": "Household savings and the understanding of risk",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "hard",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p01-q2",
+   "passage": "cs29-compB-p01",
+   "theme": "Household savings and the understanding of risk",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p02-q1",
+   "passage": "cs29-compB-p02",
+   "theme": "Mangroves, sea walls and the coast",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p02-q2",
+   "passage": "cs29-compB-p02",
+   "theme": "Mangroves, sea walls and the coast",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p03-q1",
+   "passage": "cs29-compB-p03",
+   "theme": "Openness in government and the quality of decisions",
+   "subject": "comprehension",
+   "topic": "inference",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "spare": false,
+   "ask": "As 2024 and 2026 ask it: two to four numbered inferences or conclusions and an answer code (see 'inference-code' in the spec)."
+  },
+  {
+   "slot": "cs29-compB-p03-q2",
+   "passage": "cs29-compB-p03",
+   "theme": "Openness in government and the quality of decisions",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p04-q1",
+   "passage": "cs29-compB-p04",
+   "theme": "Mental illness and the silence around it",
+   "subject": "comprehension",
+   "topic": "statement-check",
+   "format": "statements-code",
+   "difficulty": "easy",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p04-q2",
+   "passage": "cs29-compB-p04",
+   "theme": "Mental illness and the silence around it",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p05-q1",
+   "passage": "cs29-compB-p05",
+   "theme": "New technology on small farms",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p05-q2",
+   "passage": "cs29-compB-p05",
+   "theme": "New technology on small farms",
+   "subject": "comprehension",
+   "topic": "statement-check",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p06-q1",
+   "passage": "cs29-compB-p06",
+   "theme": "Fairness and sympathy in an official's work",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p07-q1",
+   "passage": "cs29-compB-p07",
+   "theme": "Space programmes: pride and use",
+   "subject": "comprehension",
+   "topic": "inference",
+   "format": "direct",
+   "difficulty": "easy",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p08-q1",
+   "passage": "cs29-compB-p08",
+   "theme": "The habit of reading and the span of attention",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "medium",
+   "spare": false
+  },
+  {
+   "slot": "cs29-compB-p09-q1",
+   "passage": "cs29-compB-p09",
+   "theme": "Newcomers to a city and the sense of belonging",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "spare": true
+  },
+  {
+   "slot": "cs29-compB-p09-q2",
+   "passage": "cs29-compB-p09",
+   "theme": "Newcomers to a city and the sense of belonging",
+   "subject": "comprehension",
+   "topic": "central-idea",
+   "format": "direct",
+   "difficulty": "easy",
+   "spare": true
+  }
+ ]
+}

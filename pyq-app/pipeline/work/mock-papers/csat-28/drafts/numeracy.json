@@ -1,0 +1,699 @@
+{
+ "group": "numeracy",
+ "passages": [],
+ "questions": [
+  {
+   "slot": "cs28-numeracy-01",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the 100th digit after the decimal point in the decimal form of 5/13?",
+   "options": {
+    "a": "1",
+    "b": "4",
+    "c": "6",
+    "d": "8"
+   },
+   "answer": "c",
+   "explanation": "Divide, and look for the block of digits that repeats.\n\n- 5 ÷ 13 = 0.384615384615..., so the six digits 384615 repeat for ever (in the long division the remainder comes back to 5 after six steps).\n- 100 = 6 × 16 + 4, so the 100th digit is the 4th digit of the block.\n- The 4th digit of 384615 is 6.\n\nThe 99th digit is 4 and the 101st is 1, which is what a count that is one place off gives. 8 is the 2nd digit of the block, the result of a slip in the remainder of 100 ÷ 6.\n\n**Method:** find the repeating block of the decimal, then divide the place number by the length of the block; the remainder gives the position inside the block (remainder 0 means the last digit of the block).",
+   "working": "Program did the long division of 5 by 13 for 120 places: the digits 3, 8, 4, 6, 1, 5 repeat with period 6, and it printed the 99th, 100th and 101st digits as 4, 6, 1. By hand: 100 mod 6 = 4, and the 4th digit of 384615 is 6."
+  },
+  {
+   "slot": "cs28-numeracy-02",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A leaves town P at 7:00 a.m. and walks at a constant speed along a straight road to town Q. B leaves P at 8:00 a.m. on a bicycle, rides along the same road at a constant speed and overtakes A at 8:30 a.m. B rides on to Q, turns back at once at the same speed and meets A at 10:00 a.m. At what time does A reach Q?",
+   "options": {
+    "a": "10:30 a.m.",
+    "b": "11:00 a.m.",
+    "c": "11:30 a.m.",
+    "d": "12:30 p.m."
+   },
+   "answer": "c",
+   "explanation": "Compare the two speeds first, then measure every distance in hours of A's walking.\n\n- At 8:30 a.m. A has walked for 1 1/2 hours and B has ridden for 1/2 hour over the same distance, so B is 3 times as fast as A.\n- By 10:00 a.m. A has walked for 3 hours. B has ridden for 2 hours, which is worth 6 hours of A's walking.\n- B has gone from P to Q and then back to where A is. If P to Q takes A t hours, then t + (t − 3) = 6, so t = 4 1/2 hours.\n- A left at 7:00 a.m., so A reaches Q at 11:30 a.m.\n\n12:30 p.m. comes from counting the 4 1/2 hours from 8:00 a.m., which is B's starting time, not A's.\n\n**Method:** in a chase the head start in time gives the ratio of the speeds; after that, express every distance in the slower one's hours.",
+   "working": "Program 1 took A's speed as 3, 4, 4.5 and 5 km/h, set B's speed from the overtaking at 8:30 (three times A's), found the distance PQ that puts B, after turning at Q, level with A at exactly 10:00, checked that the two positions are equal, and printed A's arrival at Q: 11:30 a.m. every time. Program 2 (A at 4 km/h, B at 12 km/h) tried every PQ from 6.5 km to 60 km in steps of 0.5 km and simulated the ride: only PQ = 18 km gives a meeting at 10:00, and A walks 18 km by 11:30 a.m."
+  },
+  {
+   "slot": "cs28-numeracy-03",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "How many three-digit numbers are there in which the middle digit is equal to the sum of the other two digits (for example, 253)?",
+   "options": {
+    "a": "45",
+    "b": "50",
+    "c": "54",
+    "d": "55"
+   },
+   "answer": "a",
+   "explanation": "Fix the first digit and count the choices for the last.\n\n- Let the number be ABC with B = A + C. A is from 1 to 9 (a three-digit number cannot begin with 0), C is from 0 to 9, and B = A + C must not be more than 9.\n- If A = 1, C can be 0 to 8: 9 numbers. If A = 2, C can be 0 to 7: 8 numbers. And so on, down to A = 9, where only C = 0 works: 1 number.\n- Total = 9 + 8 + 7 + ... + 1 = 45.\n\n55 is the count when A = 0 is also allowed (it adds 000, 011, 022, ..., 099), and 54 drops only 000 from those; neither counts three-digit numbers.\n\n**Method:** fix one digit, count the choices left for the others and add up; the first digit of a number cannot be 0.",
+   "working": "Program tested every number from 100 to 999 for (tens digit) = (hundreds digit) + (units digit): 45 numbers (110, 121, 132, 143, ...). Allowing a leading zero (000 to 999) gives 55, the distractor."
+  },
+  {
+   "slot": "cs28-numeracy-04",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many integers x satisfy |x − 4| + |x + 6| = 10?",
+   "options": {
+    "a": "2",
+    "b": "9",
+    "c": "10",
+    "d": "11"
+   },
+   "answer": "d",
+   "explanation": "Read each modulus as a distance on the number line.\n\n- |x − 4| is the distance of x from 4, and |x + 6| is the distance of x from −6.\n- The points −6 and 4 are 10 apart. For any x from −6 to 4 (both ends included) the two distances add up to exactly 10. For an x outside this stretch the sum is more than 10.\n- So every integer from −6 to 4 is a solution: −6, −5, ..., 3, 4. That is 4 − (−6) + 1 = 11 integers.\n\n10 forgets that both ends are counted, 9 leaves both ends out, and 2 assumes that an equation with a modulus has just two solutions.\n\n**Method:** |x − a| + |x − b| equals the gap between a and b for every x from a to b, and is larger everywhere else.",
+   "working": "Program tried every integer x from −1000 to 1000 in |x − 4| + |x + 6| = 10: the solutions are −6, −5, −4, −3, −2, −1, 0, 1, 2, 3, 4, which is 11 integers."
+  },
+  {
+   "slot": "cs28-numeracy-05",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "ABC is a three-digit number in which A, B and C are different non-zero digits. If ABC × 3 = BBB, where BBB is the three-digit number with every digit equal to B, what is the value of A + B + C?",
+   "options": {
+    "a": "13",
+    "b": "14",
+    "c": "16",
+    "d": "17"
+   },
+   "answer": "a",
+   "explanation": "Use the fact that BBB = 111 × B = 3 × 37 × B.\n\n- ABC × 3 = 3 × 37 × B, so ABC = 37 × B.\n- For B = 3, 4, 5, 6, 7, 8, 9 this gives 111, 148, 185, 222, 259, 296, 333 (B = 1 and 2 give 37 and 74, which are not three-digit numbers).\n- The middle digit of ABC must be B itself. Only 148 = 37 × 4 passes: its middle digit is 4.\n- Check: 148 × 3 = 444. So A + B + C = 1 + 4 + 8 = 13.\n\n185, 259 and 296 are also multiples of 37, but their middle digits (8, 5, 9) are not the B that produced them (5, 7, 8). Their digit sums, 14, 16 and 17, are the wrong options.\n\n**Method:** a number with three equal digits is 111 × digit = 3 × 37 × digit; factorise before trying digits.",
+   "working": "Program tried all 504 ordered choices of three different non-zero digits A, B, C in (100A + 10B + C) × 3 = 111B: one solution, (A, B, C) = (1, 4, 8), sum 13. Even without the condition that the digits differ, 148 is the only solution."
+  },
+  {
+   "slot": "cs28-numeracy-06",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "In a town, five parallel streets run east-west and six parallel avenues run north-south, and every street crosses every avenue. The streets are numbered First to Fifth from south to north, and the avenues First to Sixth from west to east. Meena has to walk along these roads from the crossing of First Street and First Avenue to the crossing of Fifth Street and Sixth Avenue by a shortest route, so she moves only north or east. The crossing of Third Street and Third Avenue is closed and she cannot pass through it. How many different routes can she take?",
+   "options": {
+    "a": "60",
+    "b": "66",
+    "c": "120",
+    "d": "126"
+   },
+   "answer": "b",
+   "explanation": "Count all the shortest routes, then take away those that pass through the closed crossing.\n\n- First Street to Fifth Street is 4 blocks north, and First Avenue to Sixth Avenue is 5 blocks east. A shortest route is an ordering of 4 north moves and 5 east moves: 9!/(4! × 5!) = 126 routes.\n- To reach the closed crossing: 2 north and 2 east, 4!/(2! × 2!) = 6 ways. From it to the end: 2 north and 3 east, 5!/(2! × 3!) = 10 ways. So 6 × 10 = 60 routes pass through it.\n- Routes she can take = 126 − 60 = 66.\n\n60 is the number of routes that are shut, 126 ignores the closure, and 120 takes away only the 6 ways of reaching the closed crossing.\n\n**Method:** shortest routes on a grid are arrangements of the moves (five streets make only four blocks); for a forbidden point, subtract (ways to it) × (ways from it).",
+   "working": "Program counted the routes two ways: by recursion over the crossings with only north and east moves, and by listing all 126 choices of which 4 of the 9 moves go north and tracing each route. Both printed 126 routes in all, 66 that avoid the crossing of Third Street and Third Avenue, and 60 through it."
+  },
+  {
+   "slot": "cs28-numeracy-07",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-work",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A alone can do a piece of work in 9 days and B alone can do it in 12 days. They work on alternate days, only one of them on any day, and A works on the first day. In how many days from the start is the work finished?",
+   "options": {
+    "a": "10 1/4 days",
+    "b": "10 2/7 days",
+    "c": "10 1/3 days",
+    "d": "11 days"
+   },
+   "answer": "a",
+   "explanation": "Work in units: let the job be 36 units (the LCM of 9 and 12).\n\n- A does 4 units a day and B does 3 units a day, so each pair of days (A, then B) adds 7 units.\n- After 5 pairs, that is 10 days, 35 units are done and 1 unit is left.\n- Day 11 is A's day. A does 4 units a day, so the last unit takes 1/4 of a day.\n- Total = 10 1/4 days.\n\n10 2/7 days comes from dividing 36 by the average of 3.5 units a day, which ignores whose turn it is at the end. 10 1/3 days is the answer if B had worked first. 11 days counts the last day as a full day.\n\n**Method:** for alternate days, find the work of one two-day cycle, take as many full cycles as fit, then finish the rest day by day with whoever's turn it is.",
+   "working": "Program simulated the days with exact fractions, A (1/9 a day) on days 1, 3, 5, ... and B (1/12 a day) on days 2, 4, 6, ...: the work stands at 35/36 after 10 days and is finished a quarter of the way through day 11, so 41/4 = 10 1/4 days. With B first it printed 31/3; the naive figure is 72/7 = 10 2/7."
+  },
+  {
+   "slot": "cs28-numeracy-08",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "When a natural number n is divided by 20, the remainder is 13. What is the remainder when n<sup>2</sup> is divided by 10?",
+   "options": {
+    "a": "1",
+    "b": "3",
+    "c": "6",
+    "d": "9"
+   },
+   "answer": "d",
+   "explanation": "Since 10 is a factor of 20, the remainder with 10 is fixed by the remainder with 20.\n\n- n = 20k + 13 for some whole number k. As 20k is a multiple of 10, n leaves the same remainder as 13 when divided by 10, which is 3.\n- So n ends in the digit 3, and n<sup>2</sup> ends in the last digit of 3 × 3, which is 9.\n- The remainder when n<sup>2</sup> is divided by 10 is 9. Check with n = 13: 169 = 16 × 10 + 9. Check with n = 33: 1089 = 108 × 10 + 9.\n\n3 is the remainder of n itself, and 6 is the remainder of 2n, the result of doubling in place of squaring.\n\n**Method:** when the new divisor is a factor of the old one, reduce the given remainder by it first; then square, double or add using remainders only.",
+   "working": "Program squared every n = 13, 33, 53, ... below 20,000 and collected n² mod 10: the only value is 9 (n mod 10 is always 3, and 2n mod 10 is always 6)."
+  },
+  {
+   "slot": "cs28-numeracy-09",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "If 2<sup>2028</sup> is divided by 11, what remainder is left?",
+   "options": {
+    "a": "1",
+    "b": "3",
+    "c": "5",
+    "d": "9"
+   },
+   "answer": "b",
+   "explanation": "The remainders of the powers of 2, on division by 11, repeat in a cycle.\n\n- 2<sup>1</sup>, 2<sup>2</sup>, 2<sup>3</sup>, ... leave 2, 4, 8, 5, 10, 9, 7, 3, 6, 1 and then start again: a cycle of length 10. (Each is twice the one before, less 11 when needed.)\n- 2028 = 10 × 202 + 8, so 2<sup>2028</sup> leaves the same remainder as 2<sup>8</sup>, the 8th in the cycle.\n- 2<sup>8</sup> = 256 = 11 × 23 + 3. The remainder is 3.\n\n1 is the remainder only when the power is a multiple of 10. 5 comes from using a cycle of 4, as for unit digits (2<sup>4</sup> = 16 leaves 5). 9 is the 6th in the cycle, not the 8th.\n\n**Method:** list the remainders of successive powers until 1 appears; the cycle then repeats, so reduce the power by the length of the cycle.",
+   "working": "Program listed 2^k mod 11 for k = 1 to 12: 2, 4, 8, 5, 10, 9, 7, 3, 6, 1, 2, 4 (a cycle of 10); 2028 mod 10 = 8; pow(2, 2028, 11) printed 3, and the full number 2^2028 reduced mod 11 also printed 3."
+  },
+  {
+   "slot": "cs28-numeracy-10",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A grocer sells sugar at a price per kilogram that is 4% below what a kilogram costs him. But the weight he uses in place of a 1 kg weight is really 800 g. What is his actual profit, as a percentage of his cost?",
+   "options": {
+    "a": "20%",
+    "b": "21%",
+    "c": "25%",
+    "d": "29%"
+   },
+   "answer": "a",
+   "explanation": "Compare the money he receives with the cost of what he actually hands over.\n\n- Let 1 kg cost him ₹100. For each 'kilogram' he sells he receives 4% less, that is ₹96.\n- What he hands over is only 800 g, which cost him ₹80.\n- Profit = 96 − 80 = ₹16 on a cost of ₹80, and 16/80 = 20%.\n\n25% is the gain from the short weight alone (200 g kept back for every 800 g given), with the price cut ignored. 21% takes the 4% away from that 25%, and 29% adds it; both are wrong because the two percentages are of different amounts.\n\n**Method:** with a false weight, profit % = (money received − cost of the quantity actually given) ÷ (cost of the quantity actually given) × 100.",
+   "working": "Program used exact fractions with a true kilogram costing 100: he receives 96 for 800 g that cost 80, a profit of 16 on 80, and it printed 20 (per cent). Measured on the cost of a full kilogram the figure would be 16, which is not what he supplied."
+  },
+  {
+   "slot": "cs28-numeracy-11",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "How many integers from 1 to 1000 have exactly three positive divisors?",
+   "options": {
+    "a": "10",
+    "b": "11",
+    "c": "25",
+    "d": "31"
+   },
+   "answer": "b",
+   "explanation": "Divisors come in pairs (d and n ÷ d), so a number has an odd number of divisors only if it is a perfect square.\n\n- For exactly three divisors the number must be p<sup>2</sup> with p prime: its divisors are 1, p and p<sup>2</sup>. Other squares have more (16 has five, 36 has nine).\n- p<sup>2</sup> ≤ 1000 means p ≤ 31, since 31<sup>2</sup> = 961 and 37<sup>2</sup> = 1369.\n- The primes up to 31 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 and 31: eleven of them.\n\nSo there are 11 such numbers: 4, 9, 25, 49, 121, 169, 289, 361, 529, 841 and 961. 31 counts every perfect square up to 1000, 25 is the number of primes below 100, and 10 misses 961.\n\n**Method:** a number has exactly three divisors only when it is the square of a prime; count the primes up to the square root of the limit.",
+   "working": "Program counted the divisors of every integer from 1 to 1000 by trial division and listed those with exactly three: 4, 9, 25, 49, 121, 169, 289, 361, 529, 841, 961, which is 11 numbers."
+  },
+  {
+   "slot": "cs28-numeracy-12",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "geometry-mensuration",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A wooden block measuring 6 cm × 5 cm × 4 cm is painted on all six faces and then cut into 120 cubes of side 1 cm. How many of these cubes have paint on exactly two faces?",
+   "options": {
+    "a": "36",
+    "b": "44",
+    "c": "48",
+    "d": "60"
+   },
+   "answer": "a",
+   "explanation": "Cubes with exactly two painted faces lie along the edges of the block, but not at its corners.\n\n- An edge n cm long carries n small cubes. The two at its ends are corner cubes with three painted faces, so n − 2 of them have exactly two.\n- The block has 4 edges of each length: 6 cm, 5 cm and 4 cm.\n- Count = 4 × (6 − 2) + 4 × (5 − 2) + 4 × (4 − 2) = 16 + 12 + 8 = 36.\n\nCheck with the whole block: 8 corner cubes (three faces), 36 (two faces), 52 (one face) and 4 × 3 × 2 = 24 inside (none) add up to 120.\n\n44 adds the 8 corner cubes, 48 takes only one cube off each edge, and 60 counts every cube along every edge.\n\n**Method:** corner cubes have three painted faces, the rest of each edge two, the rest of each face one, and the inner block none.",
+   "working": "Program placed the 120 unit cubes at whole-number coordinates in a 6 × 5 × 4 block and counted the outer faces of each: 8 cubes with three painted faces, 36 with two, 52 with one and 24 with none (total 120)."
+  },
+  {
+   "slot": "cs28-numeracy-13",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The six letters of the word KERALA are rearranged in every possible way. In how many of the distinct arrangements do the three vowels stand next to one another, as a block of three?",
+   "options": {
+    "a": "24",
+    "b": "36",
+    "c": "72",
+    "d": "144"
+   },
+   "answer": "c",
+   "explanation": "Tie the vowels into one block and arrange the block with the consonants.\n\n- KERALA has the vowels E, A, A and the consonants K, R, L.\n- Treat the three vowels as one block. The block and K, R, L are 4 different things: 4! = 24 arrangements.\n- Inside the block, E, A, A can be ordered in 3!/2! = 3 ways (EAA, AEA, AAE), because the two A's are alike.\n- Total = 24 × 3 = 72.\n\n144 takes the vowels as three different letters (24 × 3!), which counts every arrangement twice. 24 forgets to arrange the vowels inside the block. 36 is 3! × 3!, the consonants and the vowels each arranged among themselves with the place of the block forgotten.\n\n**Method:** for letters that must stay together, count the block as one item, then multiply by the arrangements inside it, dividing by the factorial of the count of any repeated letter.",
+   "working": "Program generated all distinct arrangements of K, E, R, A, L, A (360 of them) and counted those in which E, A, A occupy three consecutive places: 72."
+  },
+  {
+   "slot": "cs28-numeracy-14",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A box contains ₹1, ₹2 and ₹5 coins whose numbers are in the ratio 4 : 3 : 2 respectively. The coins in the box are worth ₹360 in all. How many ₹1 coins are there in the box?",
+   "options": {
+    "a": "36",
+    "b": "54",
+    "c": "72",
+    "d": "160"
+   },
+   "answer": "c",
+   "explanation": "The ratio is of the numbers of coins, so turn it into value before using the total.\n\n- Let the numbers of ₹1, ₹2 and ₹5 coins be 4x, 3x and 2x.\n- Their value is 4x × 1 + 3x × 2 + 2x × 5 = 4x + 6x + 10x = 20x rupees.\n- 20x = 360, so x = 18.\n- ₹1 coins = 4 × 18 = 72. (There are 54 ₹2 coins and 36 ₹5 coins: 72 + 108 + 180 = 360.)\n\n160 comes from dividing ₹360 itself in the ratio 4 : 3 : 2, which treats the ratio as one of values. 54 and 36 are the numbers of ₹2 and ₹5 coins.\n\n**Method:** when coins are in a ratio by number, multiply each term by its denomination to get the ratio by value, then use the total sum.",
+   "working": "Program tried x = 1 to 399 in 4x × 1 + 3x × 2 + 2x × 5 = 360: only x = 18 fits, giving 72 one-rupee, 54 two-rupee and 36 five-rupee coins."
+  },
+  {
+   "slot": "cs28-numeracy-15",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "At a fruit stall each kind of fruit has a fixed price. 2 apples, 3 bananas and 4 oranges cost ₹63 in all, and 3 apples, 5 bananas and 7 oranges cost ₹101 in all. Consider the following statements:\n\nI. The price of one apple can be found from this information.\n\nII. The total price of one apple, one banana and one orange can be found from this information.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "b",
+   "explanation": "Two equations in three unknowns cannot fix each unknown, but they may fix a combination.\n\n- Let the prices be a, b and c: 2a + 3b + 4c = 63 and 3a + 5b + 7c = 101.\n- **II is correct.** Twice the first minus the second: (4a + 6b + 8c) − (3a + 5b + 7c) = 126 − 101, so a + b + c = 25. One of each costs ₹25.\n- **I is not correct.** Different prices fit both bills. Apple ₹16, banana ₹5, orange ₹4: 32 + 15 + 16 = 63 and 48 + 25 + 28 = 101. Apple ₹14, banana ₹9, orange ₹2: 28 + 27 + 8 = 63 and 42 + 45 + 14 = 101. So the apple's price is not fixed.\n\nThe answer is II only.\n\n**Method:** with fewer equations than unknowns, look for a multiple of one equation minus another that gives the combination asked; a single unknown is not fixed if two different solutions exist.",
+   "working": "Program listed every solution in whole rupees (each price from 1 to 63): (apple, banana, orange) = (13, 11, 1), (14, 9, 2), (15, 7, 3), (16, 5, 4), (17, 3, 5), (18, 1, 6). The apple's price takes six values, so Statement I fails; the three prices add up to 25 in every solution, so Statement II holds. In steps of 50 paise it found 12 solutions, all with total 25. Algebra: 2 × (first) − (second) gives a + b + c = 25 for every solution."
+  },
+  {
+   "slot": "cs28-numeracy-16",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "Let 1 × 2 × 3 × ... × 45 = 3<sup>k</sup> × m, where k and m are natural numbers and m is not divisible by 3. What is the value of k?",
+   "options": {
+    "a": "15",
+    "b": "16",
+    "c": "20",
+    "d": "21"
+   },
+   "answer": "d",
+   "explanation": "Count how many factors of 3 the numbers from 1 to 45 supply.\n\n- Every multiple of 3 gives one factor: 45 ÷ 3 = 15 numbers.\n- Every multiple of 9 gives one more: 45 ÷ 9 = 5 numbers (9, 18, 27, 36, 45).\n- Every multiple of 27 gives yet another: only 27 itself, so 1 number.\n- k = 15 + 5 + 1 = 21.\n\n15 counts only the multiples of 3 and forgets that 9, 18, 27, 36 and 45 carry extra 3s. 20 stops at the multiples of 9 and misses the third 3 in 27.\n\n**Method:** the power of a prime p in the product 1 × 2 × ... × n is the sum of the whole-number parts of n/p, n/p<sup>2</sup>, n/p<sup>3</sup> and so on.",
+   "working": "Program divided 45! by 3 again and again until the quotient was no longer a multiple of 3: 21 divisions. By hand: 45//3 + 45//9 + 45//27 = 15 + 5 + 1 = 21."
+  },
+  {
+   "slot": "cs28-numeracy-17",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What are the last two digits of 7<sup>2030</sup>?",
+   "options": {
+    "a": "01",
+    "b": "07",
+    "c": "43",
+    "d": "49"
+   },
+   "answer": "d",
+   "explanation": "The last two digits of the powers of 7 repeat in a cycle of four.\n\n- 7<sup>1</sup> = 07, 7<sup>2</sup> = 49, 7<sup>3</sup> = 343 (ends in 43), 7<sup>4</sup> = 2401 (ends in 01).\n- As 7<sup>4</sup> ends in 01, every power of the form 7<sup>4k</sup> also ends in 01, and the pattern 07, 49, 43, 01 repeats.\n- 2030 = 4 × 507 + 2, so 7<sup>2030</sup> = (7<sup>4</sup>)<sup>507</sup> × 7<sup>2</sup>, which ends in the same two digits as 01 × 49 = 49.\n\nThe other options are the other members of the cycle: 01 if the power were a multiple of 4 (such as 2028), 07 for a remainder of 1 and 43 for a remainder of 3.\n\n**Method:** for the last two digits, find a power that ends in 01 (here 7<sup>4</sup> = 2401); after that only the remainder of the exponent on division by 4 matters.",
+   "working": "Program listed 7^k mod 100 for k = 1 to 8: 7, 49, 43, 1, 7, 49, 43, 1; 2030 mod 4 = 2; pow(7, 2030, 100) printed 49, and the last two characters of the full number 7^2030 are 49."
+  },
+  {
+   "slot": "cs28-numeracy-18",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "For positive integers a and b, an operation * is defined by a * b = ab + a + b. Let x<sub>2</sub> = 1 * 2, x<sub>3</sub> = x<sub>2</sub> * 3, x<sub>4</sub> = x<sub>3</sub> * 4, and so on up to x<sub>9</sub> = x<sub>8</sub> * 9. What is the value of x<sub>9</sub>? (Here n! = 1 × 2 × 3 × ... × n.)",
+   "options": {
+    "a": "9! − 1",
+    "b": "9! + 1",
+    "c": "10! − 1",
+    "d": "10! + 1"
+   },
+   "answer": "c",
+   "explanation": "Add 1 to the rule: a * b + 1 = ab + a + b + 1 = (a + 1)(b + 1).\n\n- So the operation multiplies the 'one more' values: (a * b) + 1 = (a + 1) × (b + 1).\n- x<sub>2</sub> + 1 = (1 + 1)(2 + 1) = 2 × 3. Then x<sub>3</sub> + 1 = (x<sub>2</sub> + 1)(3 + 1) = 2 × 3 × 4, and so on.\n- x<sub>9</sub> + 1 = 2 × 3 × 4 × ... × 10 = 10!, so x<sub>9</sub> = 10! − 1.\n\nCheck: 1 * 2 = 5 = 3! − 1, and 5 * 3 = 23 = 4! − 1.\n\n9! − 1 is x<sub>8</sub>, one step short. The options with + 1 have the correction the wrong way round.\n\n**Method:** when a rule has the shape ab + a + b, add 1 and factorise: it becomes (a + 1)(b + 1), and a chain of operations turns into a plain product.",
+   "working": "Program applied the rule step by step: 1 * 2 = 5, then 23, 119, 719, 5039, 40319, 362879 and finally x9 = 3628799, which equals 10! − 1 (10! = 3628800). 9! − 1 = 362879 is x8, the value one step earlier; 9! + 1 = 362881 and 10! + 1 = 3628801 do not occur."
+  },
+  {
+   "slot": "cs28-numeracy-19",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "A palindromic number reads the same from left to right and from right to left (for example, 363). How many three-digit palindromic numbers are even?",
+   "options": {
+    "a": "36",
+    "b": "40",
+    "c": "45",
+    "d": "50"
+   },
+   "answer": "b",
+   "explanation": "A three-digit palindrome has the form ABA, so it is fixed by its first two digits.\n\n- The number is even when its last digit A is even. But A is also the first digit, so it cannot be 0: A is 2, 4, 6 or 8, which is 4 choices.\n- The middle digit B can be any digit from 0 to 9: 10 choices.\n- Count = 4 × 10 = 40 (202, 212, ..., 898).\n\n50 allows A = 0, but 0B0 is not a three-digit number. 45 takes half of all 90 three-digit palindromes, though five of the nine possible first digits are odd. 36 wrongly keeps 0 out of the middle place.\n\n**Method:** a palindrome is decided by its first half; a condition on its last digit is also a condition on its first digit.",
+   "working": "Program listed every number from 100 to 999 that equals its own reverse (90 numbers) and counted the even ones: 40, starting 202, 212, 222, ..."
+  },
+  {
+   "slot": "cs28-numeracy-20",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "What is the sum of the digits of the number 10<sup>30</sup> − 58?",
+   "options": {
+    "a": "249",
+    "b": "252",
+    "c": "258",
+    "d": "270"
+   },
+   "answer": "c",
+   "explanation": "Write the number out in terms of 9s.\n\n- 10<sup>30</sup> is 1 followed by 30 zeros, so 10<sup>30</sup> − 1 is a row of 30 nines.\n- 10<sup>30</sup> − 58 = (10<sup>30</sup> − 1) − 57. Take 57 from the last two nines: 99 − 57 = 42.\n- So the number has 30 digits: 28 nines followed by 4 and 2.\n- Digit sum = 28 × 9 + 4 + 2 = 252 + 6 = 258.\n\n270 is the digit sum of thirty 9s, 252 forgets the last two digits, and 249 counts only 27 nines.\n\n**Method:** to subtract a small number from 10<sup>n</sup>, first write 10<sup>n</sup> − 1 as n nines and subtract one less than the number from its tail; then count the 9s with care and add the tail.",
+   "working": "Program computed 10^30 − 58 exactly: 999999999999999999999999999942, which has 30 digits, 28 of them nines, and digit sum 258."
+  },
+  {
+   "slot": "cs28-numeracy-21",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A number is picked at random from the natural numbers 1 to 100, each being equally likely. What is the probability that it is a perfect square or a perfect cube (or both)?",
+   "options": {
+    "a": "1/10",
+    "b": "3/25",
+    "c": "13/100",
+    "d": "7/50"
+   },
+   "answer": "b",
+   "explanation": "Count the squares, count the cubes, and take away the numbers counted twice.\n\n- Perfect squares from 1 to 100: 1<sup>2</sup> to 10<sup>2</sup>, so 10 numbers.\n- Perfect cubes: 1, 8, 27 and 64, so 4 numbers.\n- Numbers that are both: 1 and 64 (64 = 8<sup>2</sup> = 4<sup>3</sup>), so 2 numbers.\n- Squares or cubes = 10 + 4 − 2 = 12, and the probability is 12/100 = 3/25.\n\n7/50 (14 numbers) does not take away the overlap. 13/100 takes away only one of the two common numbers, usually forgetting that 1 is both a square and a cube. 1/10 counts the squares alone.\n\n**Method:** for 'A or B', count A, count B and subtract what is in both; a number is both a square and a cube when it is a sixth power.",
+   "working": "Program built the squares (10 of them) and the cubes (1, 8, 27, 64) up to 100 as sets: 2 numbers are in both (1 and 64), 12 are in either, probability 3/25. An independent listing of 1 to 100 gave 1, 4, 8, 9, 16, 25, 27, 36, 49, 64, 81, 100."
+  },
+  {
+   "slot": "cs28-numeracy-22",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "A village tank held a certain amount of water on Monday morning. On Monday 20% of this water was drawn out, and on Tuesday 25% of what remained was drawn out. On Wednesday a tanker added water equal to 10% of what the tank had held on Monday morning, and the tank then held 4,620 litres. No other water entered or left the tank. How many litres did it hold on Monday morning?",
+   "options": {
+    "a": "6,600",
+    "b": "7,000",
+    "c": "7,700",
+    "d": "8,400"
+   },
+   "answer": "a",
+   "explanation": "Follow the water as a fraction of the Monday-morning amount, and watch what each percentage is a percentage of.\n\n- After Monday: 80% of the first amount is left.\n- After Tuesday: 25% of that is drawn, so 75% of 80% = 60% of the first amount is left.\n- On Wednesday the tanker adds 10% of the first amount (not of what is in the tank), making 60% + 10% = 70%.\n- 70% of the first amount = 4,620 litres, so the first amount = 4,620 ÷ 0.7 = 6,600 litres.\n\nCheck: 6,600 falls to 5,280 and then to 3,960, and 3,960 + 660 = 4,620.\n\n7,000 takes the tanker's water as 10% of the water left in the tank. 7,700 forgets the tanker. 8,400 adds 20% and 25% to make 45% drawn, and forgets the tanker.\n\n**Method:** to work back, turn each change into a multiplier of the first value, keeping track of the base of every percentage.",
+   "working": "Program tried every whole number of litres x from 1 to 20,000 with exact fractions: only x = 6,600 gives 0.8 × 0.75 × x + 0.1 × x = 4,620. The wrong readings give the other options: 10% of the remainder gives 7,000; no tanker gives 7,700; 45% drawn and no tanker gives 8,400."
+  },
+  {
+   "slot": "cs28-numeracy-23",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A committee of 4 is to be chosen from 8 persons, two of whom are P and Q. P will serve on the committee only if Q is also chosen; Q is willing to serve whether or not P is chosen. In how many ways can the committee be chosen?",
+   "options": {
+    "a": "35",
+    "b": "50",
+    "c": "55",
+    "d": "70"
+   },
+   "answer": "b",
+   "explanation": "Split the committees by whether P is on them.\n\n- Without P: all 4 members come from the other 7 persons (Q may or may not be among them): 7C4 = 35 ways.\n- With P: Q must be there too, and the other 2 members come from the remaining 6 persons: 6C2 = 15 ways.\n- Total = 35 + 15 = 50.\n\nThe same answer comes from all 8C4 = 70 committees less the 6C3 = 20 that have P without Q.\n\n55 answers a different condition, 'P and Q cannot both be chosen' (70 − 15). 35 leaves P out altogether, and 70 ignores the condition.\n\n**Method:** when one member comes only with another, count the cases 'without the first' and 'with both' separately and add them.",
+   "working": "Program listed all 70 committees of 4 from P, Q, R, S, T, U, V, W and kept those that do not have P without Q: 50 (35 without P, 15 with both P and Q). The 'not both' reading gives 55."
+  },
+  {
+   "slot": "cs28-numeracy-24",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "What is the greatest number that divides 77, 149 and 233 leaving the same remainder in each case?",
+   "options": {
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "12"
+   },
+   "answer": "d",
+   "explanation": "If two numbers leave the same remainder on division by d, their difference is exactly divisible by d.\n\n- Differences: 149 − 77 = 72, 233 − 149 = 84 and 233 − 77 = 156.\n- The greatest number that divides all three differences is their HCF. 72 = 12 × 6, 84 = 12 × 7 and 156 = 12 × 13, and 6, 7 and 13 have no common factor, so the HCF is 12.\n- Check: 77 = 12 × 6 + 5, 149 = 12 × 12 + 5, 233 = 12 × 19 + 5. The remainder is 5 each time.\n\n4 and 6 also leave equal remainders (1 and 5), but they are not the greatest such number. 5 is the common remainder, not the divisor.\n\n**Method:** the greatest number that leaves the same remainder with several numbers is the HCF of their differences.",
+   "working": "Program tried every divisor d from 1 to 233 and kept those for which 77, 149 and 233 leave one and the same remainder: 1, 2, 3, 4, 6, 12. The greatest is 12, with remainder 5. (A divisor above 233 leaves 77, 149 and 233 themselves, which differ.)"
+  },
+  {
+   "slot": "cs28-numeracy-25",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many of the positive divisors of 3600 are perfect squares?",
+   "options": {
+    "a": "6",
+    "b": "8",
+    "c": "9",
+    "d": "12"
+   },
+   "answer": "d",
+   "explanation": "Factorise, then let each prime appear with an even power only.\n\n- 3600 = 36 × 100 = 2<sup>4</sup> × 3<sup>2</sup> × 5<sup>2</sup>.\n- A divisor has the form 2<sup>a</sup> × 3<sup>b</sup> × 5<sup>c</sup>, and it is a perfect square exactly when a, b and c are all even.\n- a can be 0, 2 or 4 (3 choices); b can be 0 or 2 (2 choices); c can be 0 or 2 (2 choices).\n- Count = 3 × 2 × 2 = 12. They are 1, 4, 9, 16, 25, 36, 100, 144, 225, 400, 900 and 3600.\n\nThe smaller options come from missing some of these choices, most often the power 0 (a prime left out altogether, as in 1, 4 or 9) or the power 4 of 2. In all, 3600 has 5 × 3 × 3 = 45 divisors.\n\n**Method:** a divisor is a perfect square when every prime in it has an even power; multiply the numbers of even choices (0 included) for each prime.",
+   "working": "Program listed the 45 divisors of 3600 and tested each for being a perfect square: 1, 4, 9, 16, 25, 36, 100, 144, 225, 400, 900, 3600, which is 12 divisors."
+  },
+  {
+   "slot": "cs28-numeracy-26",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a 400 m race, A beats B by 40 m. In another 400 m race, B beats C by 50 m. If each of them runs at the same constant speed in every race, by how many metres will A beat C in a 400 m race?",
+   "options": {
+    "a": "80 m",
+    "b": "85 m",
+    "c": "90 m",
+    "d": "95 m"
+   },
+   "answer": "b",
+   "explanation": "Use the ratios of the distances run in the same time.\n\n- When A finishes 400 m, B has run 360 m. So B covers 9/10 of what A covers in any given time.\n- When B finishes 400 m, C has run 350 m. So C covers 7/8 of what B covers.\n- When A finishes 400 m, B is at 360 m, and C is at 7/8 of 360 m = 315 m.\n- A beats C by 400 − 315 = 85 m.\n\n90 m simply adds 40 m and 50 m. That is wrong because C is 50 m behind B only when B has run the full 400 m; when B has run just 360 m, C is 45 m behind B, and 40 + 45 = 85.\n\n**Method:** 'beats by a distance' gives the ratio of the two speeds; multiply the ratios along the chain, do not add the margins.",
+   "working": "Program used exact fractions: when A has run 400 m, B has run 400 × 360/400 = 360 m and C has run 360 × 350/400 = 315 m, so A beats C by 85 m."
+  },
+  {
+   "slot": "cs28-numeracy-27",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "Which one of the following numbers is the greatest?",
+   "options": {
+    "a": "2<sup>55</sup>",
+    "b": "8<sup>18</sup>",
+    "c": "17<sup>14</sup>",
+    "d": "31<sup>11</sup>"
+   },
+   "answer": "c",
+   "explanation": "Compare every number with a power of 2.\n\n- 8<sup>18</sup> = (2<sup>3</sup>)<sup>18</sup> = 2<sup>54</sup>, which is less than 2<sup>55</sup>.\n- 31 is less than 32 = 2<sup>5</sup>, so 31<sup>11</sup> is less than (2<sup>5</sup>)<sup>11</sup> = 2<sup>55</sup>.\n- 17 is more than 16 = 2<sup>4</sup>, so 17<sup>14</sup> is more than (2<sup>4</sup>)<sup>14</sup> = 2<sup>56</sup>, which is more than 2<sup>55</sup>.\n\nSo 17<sup>14</sup> is greater than 2<sup>55</sup>, and 2<sup>55</sup> is greater than both 8<sup>18</sup> and 31<sup>11</sup>. The greatest is 17<sup>14</sup>.\n\nThe trap is to pick the largest base (31) or the largest exponent (55); neither settles the matter alone.\n\n**Method:** to compare powers with awkward bases, replace each base by a nearby power of one small number (16 for 17, 32 for 31) and compare the exponents.",
+   "working": "Program computed the four numbers exactly: 8^18 = 18014398509481984, 31^11 = 25408476896404831, 2^55 = 36028797018963968, 17^14 = 168377826559400929. The greatest is 17^14. It also confirmed 16^14 = 2^56, 32^11 = 2^55 and 8^18 = 2^54, the identities used by hand."
+  },
+  {
+   "slot": "cs28-numeracy-28",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Let P be the product of any three consecutive even positive integers (for example, 10 × 12 × 14). Consider the following statements:\n\nI. P is always divisible by 48.\n\nII. P is always divisible by 96.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "a",
+   "explanation": "Write the three numbers as 2k, 2k + 2 and 2k + 4, where k is a positive integer.\n\n- P = 2k × 2(k + 1) × 2(k + 2) = 8 × k(k + 1)(k + 2).\n- k(k + 1)(k + 2) is a product of three consecutive integers: one of them is a multiple of 3 and at least one is even, so it is always a multiple of 6.\n- **I is correct:** P is always a multiple of 8 × 6 = 48.\n- **II is not correct:** the smallest case is 2 × 4 × 6 = 48, which 96 does not divide. (Nor does it divide 10 × 12 × 14 = 1680 = 96 × 17 + 48.)\n\nThe answer is I only. An 'always' claim fails with a single counter-example, so test the smallest case first.\n\n**Method:** take the common factor out of consecutive even numbers, and use the fact that a product of n consecutive integers is divisible by n!.",
+   "working": "Program formed the product for the first 5,000 triples (2, 4, 6), (4, 6, 8), ...: every product is divisible by 48 (Statement I true) and the HCF of all the products is 48; Statement II fails, first for 2 × 4 × 6 = 48, then for (10, 12, 14) and (18, 20, 22). Proof for all cases: P = 8k(k + 1)(k + 2), and k(k + 1)(k + 2) is always a multiple of 6."
+  },
+  {
+   "slot": "cs28-numeracy-29",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The houses on a road are numbered from 1 to 130, and a painter paints each number on its door. How many times does he paint the digit 3?",
+   "options": {
+    "a": "13",
+    "b": "22",
+    "c": "23",
+    "d": "24"
+   },
+   "answer": "d",
+   "explanation": "Count the 3s place by place, not house by house.\n\n- Units place: houses 3, 13, 23, ..., 123. That is 13 houses, so 13 threes.\n- Tens place: houses 30 to 39 give 10 threes, and house 130 gives 1 more: 11 threes.\n- Hundreds place: no number up to 130 has a 3 there.\n- Total = 13 + 11 = 24.\n\n23 misses the tens digit of 130; it is also the number of houses whose number has a 3, because 33 is one house with two 3s. 22 makes both slips. 13 counts the units place only.\n\n**Method:** to count how often a digit is written, count its appearances in each place (units, tens, hundreds) separately and add; a number such as 33 is then counted twice, as it should be.",
+   "working": "Program wrote out the numbers 1 to 130 as one string and counted the character 3: 24 (13 in the units place, 11 in the tens place, none in the hundreds place). The number of house numbers that contain a 3 is 23."
+  },
+  {
+   "slot": "cs28-numeracy-30",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "In a tournament, 12 teams are placed in two groups of six. Within each group every team plays every other team exactly once. The top two teams of each group then play in the two semi-finals, the two winners of the semi-finals play the final, and there are no other matches. How many matches are played in the tournament?",
+   "options": {
+    "a": "30",
+    "b": "31",
+    "c": "32",
+    "d": "33"
+   },
+   "answer": "d",
+   "explanation": "Count the group matches, then the knock-out matches.\n\n- In a group of 6 where each pair of teams meets once, the number of matches is the number of pairs: 6 × 5 ÷ 2 = 15.\n- Two groups give 2 × 15 = 30 matches.\n- Four teams reach the semi-finals: 2 semi-finals and then 1 final. That is 3 more matches.\n- Total = 30 + 3 = 33.\n\n30 stops at the group stage, 31 adds only the final, and 32 adds the semi-finals but not the final.\n\n**Method:** a round in which every one of n teams plays every other once has n(n − 1)/2 matches; a knock-out among n teams has n − 1 matches, since each match removes one team.",
+   "working": "Program listed the pairs within a group of six (15), doubled the count for two groups (30) and added 2 semi-finals and 1 final: 33."
+  },
+  {
+   "slot": "cs28-numeracy-31",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "statements-code",
+   "difficulty": "medium",
+   "stem": "Consider the following statements:\n\nI. 96 can be written as the difference of the squares of two positive integers in exactly four ways.\n\nII. 98 cannot be written as the difference of the squares of two positive integers.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "c",
+   "explanation": "Use a<sup>2</sup> − b<sup>2</sup> = (a − b)(a + b). The two factors differ by 2b, an even number, so they are both even or both odd.\n\n- **I is correct.** 96 is even, so both factors must be even: 96 = 2 × 48 = 4 × 24 = 6 × 16 = 8 × 12. (1 × 96 and 3 × 32 pair an odd factor with an even one and fail.) These give 25<sup>2</sup> − 23<sup>2</sup>, 14<sup>2</sup> − 10<sup>2</sup>, 11<sup>2</sup> − 5<sup>2</sup> and 10<sup>2</sup> − 2<sup>2</sup>: four ways.\n- **II is correct.** 98 = 2 × 49 is even but not a multiple of 4. Two even factors would give a multiple of 4, and two odd factors an odd number, so no pair works.\n\nThe answer is both I and II.\n\n**Method:** a number is a difference of two squares only if it is odd or a multiple of 4; the number of ways is the number of its pairs of unequal factors in which both factors are even or both are odd.",
+   "working": "Program searched every pair a > b ≥ 1 with a up to 199: a² − b² = 96 for (a, b) = (10, 2), (11, 5), (14, 10) and (25, 23), exactly four pairs, so Statement I is true; no pair gives 98, so Statement II is true. (As a + b cannot exceed 98, the search covers every possible pair.)"
+  },
+  {
+   "slot": "cs28-numeracy-32",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "averages-ages",
+   "format": "direct",
+   "difficulty": "easy",
+   "stem": "The average weight of the 30 students of a class is 42 kg. The average weight of the 12 girls in the class is 36 kg. What is the average weight of the boys, who make up the rest of the class?",
+   "options": {
+    "a": "44 kg",
+    "b": "45 kg",
+    "c": "46 kg",
+    "d": "48 kg"
+   },
+   "answer": "c",
+   "explanation": "Work with totals, not with the averages themselves.\n\n- Total weight of the class = 30 × 42 = 1260 kg.\n- Total weight of the girls = 12 × 36 = 432 kg.\n- The boys number 30 − 12 = 18, and their total weight is 1260 − 432 = 828 kg.\n- Average weight of the boys = 828 ÷ 18 = 46 kg.\n\nA quick check by balance: the girls are 6 kg below the class average, a shortfall of 12 × 6 = 72 kg, which the 18 boys make up with 72 ÷ 18 = 4 kg each above 42 kg.\n\n48 kg puts the boys as far above 42 kg as the girls are below it, which would be right only if boys and girls were equal in number.\n\n**Method:** average × number = total; subtract the totals to find the missing group, then divide by its number.",
+   "working": "Program computed (30 × 42 − 12 × 36) ÷ (30 − 12) = 828 ÷ 18 = 46 exactly. Second method (deviations): 12 girls at 6 kg below the mean are balanced by 18 boys at 72 ÷ 18 = 4 kg above it, so 46 kg."
+  },
+  {
+   "slot": "cs28-numeracy-33",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "time-work",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A new loom weaves in 2 hours as much cloth as an old loom weaves in 3 hours. Working together, 4 new looms and 6 old looms complete an order in 15 hours. How long would 10 new looms take to complete the same order?",
+   "options": {
+    "a": "12 hours",
+    "b": "15 hours",
+    "c": "18 hours",
+    "d": "19 1/2 hours"
+   },
+   "answer": "a",
+   "explanation": "Turn every loom into the same unit.\n\n- A new loom does in 2 hours what an old loom does in 3 hours, so 1 new loom is worth 1.5 old looms.\n- 4 new and 6 old looms are worth 6 + 6 = 12 old looms.\n- The order is 12 × 15 = 180 old-loom hours of work.\n- 10 new looms are worth 15 old looms, so they take 180 ÷ 15 = 12 hours.\n\n15 hours assumes that any ten looms work like the ten looms of the first case. 18 hours is the time for 10 old looms (180 ÷ 10). 19 1/2 hours turns the ratio round and takes an old loom as worth 1.5 new ones.\n\n**Method:** when workers or machines differ in efficiency, convert all of them into units of one kind, measure the job in those unit-hours, then divide by the strength of the new team.",
+   "working": "Program used exact fractions with an old loom = 1 unit an hour and a new loom = 3/2 units an hour: the order is (4 × 3/2 + 6) × 15 = 180 units; 10 new looms weave 15 units an hour and take 180 ÷ 15 = 12 hours. Ten old looms would take 18 hours; the inverted ratio gives 39/2 hours."
+  },
+  {
+   "slot": "cs28-numeracy-34",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "hard",
+   "stem": "In how many ways can 10 identical coins be shared among three children, Asha, Bala and Chitra, so that each child gets at least one coin and no two children get the same number of coins?",
+   "options": {
+    "a": "4",
+    "b": "24",
+    "c": "32",
+    "d": "36"
+   },
+   "answer": "b",
+   "explanation": "Count all the sharings with at least one coin each, then remove those in which two children get equal numbers.\n\n- At least one each: lay the 10 coins in a row and cut the row at 2 of the 9 gaps: 9C2 = 36 ways.\n- Two children equal: the shares are x, x and y with 2x + y = 10, so (1, 1, 8), (2, 2, 6), (3, 3, 4) or (4, 4, 2). The odd share can go to any of the 3 children: 4 × 3 = 12 ways. (All three cannot be equal, as 10 is not a multiple of 3.)\n- All different: 36 − 12 = 24.\n\nCheck: the sets {1, 2, 7}, {1, 3, 6}, {1, 4, 5} and {2, 3, 5} can each be given out in 6 ways.\n\n4 counts the sets but not who gets which share; 32 removes the 4 patterns without multiplying by 3.\n\n**Method:** identical things to n persons with at least one each: (things − 1)C(n − 1); then subtract the cases a further condition forbids.",
+   "working": "Program listed every triple (Asha, Bala, Chitra) of positive whole numbers adding up to 10: 36 triples, of which 24 have three different numbers. The unordered sets among them are (1, 2, 7), (1, 3, 6), (1, 4, 5) and (2, 3, 5), each in 6 orders."
+  },
+  {
+   "slot": "cs28-numeracy-s1",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Two positive integers add up to 150 and their HCF is 10. How many such pairs of integers are there, if the pair (a, b) is counted as the same as the pair (b, a)?",
+   "options": {
+    "a": "4",
+    "b": "7",
+    "c": "8",
+    "d": "14"
+   },
+   "answer": "a",
+   "explanation": "Write the two numbers as 10x and 10y, where x and y have no common factor other than 1.\n\n- 10x + 10y = 150 gives x + y = 15.\n- The splits of 15 into two positive parts are (1, 14), (2, 13), (3, 12), (4, 11), (5, 10), (6, 9) and (7, 8).\n- Remove those with a common factor: (3, 12) and (6, 9) share 3, and (5, 10) shares 5.\n- Four remain: (1, 14), (2, 13), (4, 11) and (7, 8), which give the pairs (10, 140), (20, 130), (40, 110) and (70, 80).\n\n7 counts every split, including pairs such as (30, 120) whose HCF is 30, not 10. 8 counts each valid pair twice, once in each order, and 14 counts every split twice.\n\n**Method:** numbers with HCF h are h times two co-prime numbers; divide the sum by h and count the co-prime splits.",
+   "working": "Program tested every a from 1 to 75 with b = 150 − a for HCF(a, b) = 10: the pairs are (10, 140), (20, 130), (40, 110) and (70, 80), four in all."
+  },
+  {
+   "slot": "cs28-numeracy-s2",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "A bag contains 12 red, 9 blue, 7 green and 4 yellow balls. Balls are drawn one at a time without looking and are not put back. What is the least number of balls that must be drawn to be sure that at least 6 of them are of the same colour?",
+   "options": {
+    "a": "6",
+    "b": "19",
+    "c": "20",
+    "d": "21"
+   },
+   "answer": "c",
+   "explanation": "Think of the unluckiest draw: as many balls as possible with no colour reaching 6.\n\n- At most 5 red, 5 blue and 5 green balls can be drawn without any of these colours reaching 6.\n- Yellow has only 4 balls, so at most 4 yellow can be drawn; yellow can never reach 6.\n- So 5 + 5 + 5 + 4 = 19 balls can be drawn with no colour at 6.\n- The 20th ball must be red, blue or green, and it makes 6 of that colour. The least number is 20.\n\n21 comes from 4 colours × 5 + 1, forgetting that there are only 4 yellow balls. 19 is the worst case itself, without the one further ball. 6 is the luckiest case, not a sure one.\n\n**Method:** for 'to be sure', build the worst case (one short of the target in every group, but never more than the group holds) and add 1.",
+   "working": "Program tried every possible combination of numbers of red (0 to 12), blue (0 to 9), green (0 to 7) and yellow (0 to 4) balls with no colour above 5: the largest such draw has 19 balls (5, 5, 5, 4), so 19 draws are not enough and 20 are."
+  },
+  {
+   "slot": "cs28-numeracy-s3",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "algebra",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "Four years ago a mother was four times as old as her daughter. Eight years from now the mother will be twice as old as her daughter. How old was the mother when the daughter was born?",
+   "options": {
+    "a": "10 years",
+    "b": "18 years",
+    "c": "24 years",
+    "d": "28 years"
+   },
+   "answer": "b",
+   "explanation": "Let the mother be M years old now and the daughter D years old.\n\n- Four years ago: M − 4 = 4(D − 4), so M = 4D − 12.\n- Eight years from now: M + 8 = 2(D + 8), so M = 2D + 8.\n- Equating the two: 4D − 12 = 2D + 8, so D = 10 and M = 28.\n- Check: four years ago they were 24 and 6 (four times); in eight years they will be 36 and 18 (twice).\n- The mother's age when the daughter was born is the gap between their ages: 28 − 10 = 18 years.\n\n28 is the mother's present age and 10 is the daughter's; 24 is the mother's age four years ago. The question asks for none of these.\n\n**Method:** write one equation for each point of time, solve for the present ages, and remember that the difference of two ages never changes.",
+   "working": "Program tried every pair of whole-number ages (mother 1 to 119, daughter younger): only mother 28 and daughter 10 satisfy both conditions, and 28 − 10 = 18. The two linear equations have this single solution, so no fractional ages fit either."
+  },
+  {
+   "slot": "cs28-numeracy-s4",
+   "passage": null,
+   "subject": "numeracy",
+   "topic": "number-system",
+   "format": "direct",
+   "difficulty": "medium",
+   "stem": "How many digits are there in the number 4<sup>12</sup> × 5<sup>20</sup>?",
+   "options": {
+    "a": "18",
+    "b": "20",
+    "c": "21",
+    "d": "22"
+   },
+   "answer": "d",
+   "explanation": "Pair each 2 with a 5 to make a 10.\n\n- 4<sup>12</sup> = (2<sup>2</sup>)<sup>12</sup> = 2<sup>24</sup>.\n- 2<sup>24</sup> × 5<sup>20</sup> = 2<sup>4</sup> × (2<sup>20</sup> × 5<sup>20</sup>) = 16 × 10<sup>20</sup>.\n- That is 16 followed by 20 zeros: 2 + 20 = 22 digits.\n\n21 counts the 16 as a single digit, and 20 counts only the zeros. 18 comes from reading 4<sup>12</sup> as 2<sup>12</sup>: the number would then be 5<sup>8</sup> × 10<sup>12</sup>, that is 390625 followed by 12 zeros, which has 18 digits.\n\n**Method:** in a product of powers of 2 and 5, pair them into powers of 10; the number of digits is the digits of the leftover factor plus the number of zeros.",
+   "working": "Program computed 4^12 × 5^20 exactly: 1600000000000000000000, which has 22 digits. (2^12 × 5^20 has 18 digits, the distractor.)"
+  }
+ ],
+ "notes": [
+  "Every key was confirmed by a program that lists the cases (verify1.py and verify2.py in the writer's scratch folder); each question's `working` says what the program did and printed.",
+  "cs28-numeracy-15, -28 and -31 are set as two-statement questions (statements-code), as UPSC set several numeracy questions in 2023 and 2025; the plan gave no format for these slots. Their keys are II only, I only and Both.",
+  "cs28-numeracy-03: the condition used (middle digit = sum of the other two) is of the kind the angle names but is not one of its three examples.",
+  "cs28-numeracy-12: a 6 × 5 × 4 block, not a cube, to keep clear of 2018-csat-035 (a painted 3 cm cube).",
+  "cs28-numeracy-29: house numbers 1 to 130 and the digit 3, chosen to keep clear of 2017-csat-080 (pages 1 to 150) and 2019-csat-009 (digit 5, 1 to 1000).",
+  "cs28-numeracy-11 and -22: marked hard as the slots ask; each rests on one insight or one trap and may be judged medium.",
+  "cs28-numeracy-09, -13 and -16 share a method with a question of the first CSAT mock (078, 014, 016), as their angles require; the questions themselves differ."
+ ]
+}

@@ -1,7 +1,8 @@
 # CSAT mock paper: writing and checking spec
 
-A full mock of GS Paper II (CSAT), 80 questions, labelled for Prelims 2027. Every question and passage is
-AI-written and shown as "AI-written mock, not a UPSC question". Students sit it for two hours and learn from
+Full mocks of GS Paper II (CSAT), 80 questions each: one for Prelims 2027 (7 December 2026), then a second for
+2027 and one each for 2028 and 2029 (9 December 2026; see "The later papers"). Every question and passage is
+AI-written and shown as "AI-written mock, not a UPSC question". Students sit a paper for two hours and learn from
 the worked solutions, with no official key behind them, so **a wrong key here does real harm**: a student who
 solved it right is told they were wrong. When a question can be read two ways, it is not used.
 
@@ -15,6 +16,10 @@ python pipeline/mock_csat.py blind <group> # check/<group>-blind.json, after tha
 python pipeline/mock_csat.py accept        # data/mock-papers/mock-2027-csat.json, with every check
 node scripts/mock-build.mjs                # the paper a student opens
 ```
+
+For a later paper add `--paper 27b`, `--paper 28` or `--paper 29` to each `mock_csat.py` command. Its files are
+in `pipeline/work/mock-papers/csat-27b/` (or `csat-28/`, `csat-29/`) in place of `csat/`, and its slots begin
+`cs27b-`, `cs28-` or `cs29-`. Below, `<work>` stands for that folder.
 
 ## What the paper is
 
@@ -35,6 +40,25 @@ Measured from the 2022-2026 papers in `public/data/bank.json` (`paper == "csat"`
 Answer keys were spread over a-d (each 15-33% a year). Formats: mostly `direct`; `statements-code` (about 20-30%
 of a paper, chiefly "I only / II only / Both / Neither" assumption questions and statement checks); 2026 added
 `pairs-code` (lists to match).
+
+## The later papers
+
+A student may sit all four papers, so each later paper follows a different shape UPSC has set, and none repeats
+another. The shapes are in `pipeline/mock_csat_papers.py`:
+
+| Paper | Shape | Comprehension | Numeracy | Reasoning | Decision making | Data |
+|---|---|---|---|---|---|---|
+| `27b` Second mock for Prelims 2027 | the 2026 paper | 24 on 12 passages, mostly statements with a code | 31 (algebra, speed and ratios strong) | 19, six as statements with a code | 5 | 1 |
+| `28` Mock for Prelims 2028 | 2023 and 2025: number-heavy | 26 on 14 passages: central idea, assumptions | 34, number system 16 | 18, series and coding 6 | 2 | 0 |
+| `29` Mock for Prelims 2029 | 2024: reasoning-heavy | 26 on 16 passages, six with one question | 28 | 24, data sufficiency 9 | 1 | 1 |
+
+- **Nothing twice.** No passage theme of an earlier CSAT mock is used again. Every numeracy and reasoning slot
+  carries an `angle`, the kind of question to set, chosen so that the papers differ; keep to it, with your own
+  setting and numbers. If an angle cannot give a sound question at the slot's difficulty, set another question of
+  the same topic and say so in `notes`. Before writing, read the stems of your subject in
+  `data/mock-papers/mock-2027-csat.json` and set nothing that is one of them with the numbers changed.
+- A slot's `format`, when it has one, is the format to use; `ask` says how a comprehension question is put.
+- The plan's `passageWords` gives the length of that paper's passages in place of the 90-160 words below.
 
 ## Input (writer)
 
@@ -68,6 +92,17 @@ another of yours is rejected. Read twenty UPSC CSAT questions of your topics fro
     follows; the others go beyond the text.
   - `statement-check`: "Which of the following statements is/are correct on the basis of the passage?" with
     two or three statements and a code.
+  - `inference-code` (a slot with topic `inference` and format `statements-code`), as 2024 and 2026 ask it:
+    "Which of the following statements best reflects/reflect the most logical and rational inference/inferences
+    that can be made from the passage?" or "Which of the following conclusions are valid?", then two to four
+    numbered statements and "Select the answer using the code given below." With two statements the options are
+    exactly `"1 only"`, `"2 only"`, `"Both 1 and 2"`, `"Neither 1 nor 2"`; with three or four, codes such as
+    `"1 and 2 only"`, `"2 only"`, `"1, 2 and 3"`.
+- **A code must not give the answer away.** With three or four statements, no statement may be in all four
+  options or in none, and the number of valid statements must vary from question to question (one, two, three;
+  all of them sometimes). With two statements, each of the four answers must be right sometimes across your
+  questions. A statement is valid or not for a reason a candidate can point to in the passage; a statement that
+  is "probably" meant is not used.
 - **The key must not stand out by length.** In the first draft the key was the longest option in 7 of 8 direct
   questions, up to twice the others. Keep all four options of a direct question within about 25% of each other in
   word count, and the key the longest in no more than a quarter of them: make the distractors as specific and
@@ -91,6 +126,11 @@ another of yours is rejected. Read twenty UPSC CSAT questions of your topics fro
   Older papers use the phrasing "Statement 1 alone is sufficient..." with four options; either is fine, use
   one consistently within a question.
 - No figures: the paper is text only. A visual question must be fully stated in words or a small Markdown table.
+- A slot with format `statements-code` is set as 2026 sets it: the facts, then "Which of the following
+  statements is/are correct?" (or "is/are possible?", "is/are always correct?"), two statements I and II with
+  the options exactly `"I only"`, `"II only"`, `"Both I and II"`, `"Neither I nor II"`, or three statements with
+  codes such as `"I and II only"` and `"All the three"`, and "Select the answer using the code given below."
+  Check every statement by program. The answers must be spread as for comprehension codes.
 - Wrong options must be the answers of real mistakes (a missed case, an off-by-one, a wrong base for a
   percentage), not random numbers.
 
@@ -99,6 +139,10 @@ another of yours is rejected. Read twenty UPSC CSAT questions of your topics fro
 - Decision making as in 2026: "Match List I with List II" on communication or administrative situations
   (layout in `pipeline/MOCK-PAPERS-SPEC.md`, Formats). The match must follow from ordinary professional
   practice, not from opinion; if a reasonable official could pair two rows either way, do not use it.
+- Decision making as statements (2026-csat-074, 076, 077): a situation or a tool of official communication,
+  three or four numbered actions or statements, and a code. Use it only where a standard textbook of business
+  communication or office procedure settles every statement; a statement that rests on judgement or taste is
+  not used. Say in `working` which accepted rule or definition settles each one.
 - Data interpretation: one small Markdown table and a question needing two or three steps.
 
 ### Difficulty and balance
@@ -138,7 +182,8 @@ working in short steps, then why the tempting wrong option is wrong. End with on
 ```
 
 `passages` only for comprehension writers; a comprehension question's `passage` is its passage id (the passage
-slot id from the plan). Formats are the app's ids. Valid JSON, UTF-8. Final reply: questions per topic,
+slot id from the plan). For a later paper the file is `<work>/drafts/<group>.json`, and the writer also saves its
+doubts, one line a slot, as `<work>/check/<group>-writer-doubts.md` for the checker's second pass. Formats are the app's ids. Valid JSON, UTF-8. Final reply: questions per topic,
 answer-letter counts, difficulty counts, and doubts, one line each. Do not paste the questions back.
 
 ## Checking (a different agent)
@@ -174,4 +219,5 @@ verdicts for those slots.
 `mock_csat.py accept` takes a question only with verdict `accept` or `fix` and a blind answer equal to the
 final key. A passage ships only with the questions on it that passed; a passage left with none is dropped and a
 spare passage takes its place. The paper must have exactly 80 questions, the planned count per part, no answer
-letter above 30%, and no near-copy of a UPSC question. Spares stand in for rejected questions of the same writer.
+letter above 30%, and no near-copy of a UPSC question or of a question or passage in another CSAT mock. Spares
+stand in for rejected questions of the same writer.

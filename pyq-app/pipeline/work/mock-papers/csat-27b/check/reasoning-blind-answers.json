@@ -1,0 +1,176 @@
+[
+ {
+  "slot": "cs27b-reasoning-12",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "Banker in Kochi; Farida not in Kochi so not banker, and not architect, so chemist. Architect not in Lucknow nor Kochi, so Jaipur; Farida (chemist) in Lucknow. Gopal not in Jaipur, so Kochi = banker; Harsh architect in Jaipur. Program: exactly one assignment."
+ },
+ {
+  "slot": "cs27b-reasoning-24",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "Accepted office practice: a petition/complaint wrongly addressed is transferred to the department concerned and the petitioner is informed of the transfer. Filing it in your own office (3) leaves the citizen without redress."
+ },
+ {
+  "slot": "cs27b-reasoning-21",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "Encoding = sender puts message into words/symbols (2); channel = medium (4: messaging group); decoding = receiver interprets (1); feedback = receiver's response (3). A-2, B-4, C-1, D-3."
+ },
+ {
+  "slot": "cs27b-reasoning-06",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "Program lists 6 orders. K=2 occurs in 2 orders, both with O=5 (O must be 2 or 5). L=4 occurs in 2 orders, both with N=1 (place 1 cannot be K or O). Both conditionals true and their antecedents possible."
+ },
+ {
+  "slot": "cs27b-reasoning-07",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "A=0, E=4, B and C fixed; G next to E; the other neighbour of E is always D or F (D,F not adjacent), so H never next to E. F opposite B possible (G at 3, F at 5). Program under both readings of right/left: I impossible, II possible."
+ },
+ {
+  "slot": "cs27b-reasoning-17",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "S50 -> (0,-50); left=East 20 -> (20,-50); left=North 80 -> (20,30); right=East 40 -> (60,30); right=South 90 -> (60,-60). 60*sqrt2 m South-East. Program confirms."
+ },
+ {
+  "slot": "cs27b-reasoning-08",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "Kiran moves to Latha's place, which is 19th from left and 15th from right: N = 33. Latha moves to 11th from left = 33-11+1 = 23rd from right."
+ },
+ {
+  "slot": "cs27b-reasoning-11",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "N,Q cannot be in Z (then X would need K and M together, P barred from X), and Y has L, so N,Q in X. Y gets K or M, Z gets P and the other. Program: 2 cases, I, II, III true in both."
+ },
+ {
+  "slot": "cs27b-reasoning-23",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "Executive summary: brief main findings, conclusions, recommendations (1 true); must stand alone (2 true); must not contain material absent from the report (3 false); placed at the beginning, before the body (4 false)."
+ },
+ {
+  "slot": "cs27b-reasoning-20",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "Downward = superior to subordinates (3); upward = subordinate to own superior (1); horizontal = same level peers (2); diagonal = across departments and levels, not in the chain of command (4). A-3, B-1, C-2, D-4."
+ },
+ {
+  "slot": "cs27b-reasoning-03",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "I alone: D > A > B, C but E unplaced (tallest D or E). II alone: A > E > B, D unplaced (A, C or D). Together D > A > E, B, C: D tallest. Program over all 120 height orders."
+ },
+ {
+  "slot": "cs27b-reasoning-s3",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "Appreciative = for enjoyment (4, concert); empathetic = to understand feelings (3); critical = to evaluate claims (1); informational = to learn/understand content (2). A-4, B-3, C-1, D-2."
+ },
+ {
+  "slot": "cs27b-reasoning-s2",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "If Amar broke it, all three statements are false (no truth-teller possible); if Bala, all true (no liar possible); if Chetan, Amar and Bala true and Chetan false: consistent (Chetan liar, roles of Amar/Bala in two ways). Program: only culprit Chetan."
+ },
+ {
+  "slot": "cs27b-reasoning-04",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Both together: 2x24, 4x12, 6x8 give perimeters 52, 32, 28: still not unique. Neither alone either."
+ },
+ {
+  "slot": "cs27b-reasoning-18",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "At 8:00 the minute hand trails the hour hand by 240 deg (120 deg the other way); gap 240 - 5.5m reaches 20 at m = 40 (first), and 20 deg again at 47 3/11 (second). 36 2/3 gives 38.3 deg, 44 gives 2 deg. Program over m in elevenths."
+ },
+ {
+  "slot": "cs27b-reasoning-14",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "The vases that are clocks cannot be mirrors (no mirror is a clock), so some vases are not mirrors: I follows. All lamps could be vases: II does not. Venn program over all region patterns."
+ },
+ {
+  "slot": "cs27b-reasoning-16",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "K mother of L; L brother of M, same parents, so K mother of M; M father of N. K is N's father's mother."
+ },
+ {
+  "slot": "cs27b-reasoning-s4",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "B=2->9, E=5->18: 3a = 9, a = 3, b = 3; D=4 -> 15 checks. JUG = 10,21,7 -> 33, 66, 24. Program: only linear rule fitting is 3x+3."
+ },
+ {
+  "slot": "cs27b-reasoning-25",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "Cut-offs 20, 32, 48. P fails Test II (30), R fails Test I (19). Qualifiers: T 165, S 163, Q 160. Second is S. Trap: P (172) and R (170) have higher totals but do not qualify."
+ },
+ {
+  "slot": "cs27b-reasoning-05",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "I: C - C^2/100 = 24 gives C = 40 or 60 (both real losses). II alone: only C < 50. Together C = 40. Program confirms."
+ },
+ {
+  "slot": "cs27b-reasoning-22",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Notice of meeting: date, time, place (3); agenda: items of business (4); office order: internal instruction such as postings or distribution of work (2); press release: information to media (1). A-3, B-4, C-2, D-1."
+ },
+ {
+  "slot": "cs27b-reasoning-15",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "I false: P OFF, Q OFF, R ON, S OFF satisfies the wiring. II false: S ON forces R OFF, which forces Q ON (else R would be ON), so Q is necessarily ON. Program lists the 5 valid states."
+ },
+ {
+  "slot": "cs27b-reasoning-10",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "Sentences 1 and 2 share green, fields <-> mu, la; 2 and 3 share rain <-> re; so need = ka. Program over all 7! codings: need -> ka only."
+ },
+ {
+  "slot": "cs27b-reasoning-02",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "I: 3S + 52 = 100, S = 16. II: F + M + 20 = 4(S + 10) and F + M = 100 - S give S = 16. Each alone suffices and they agree (44, 40, 16). Program."
+ },
+ {
+  "slot": "cs27b-reasoning-s1",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "I: 25% more speed gives time x 4/5, so T/5 = 24 min, T = 2 h. II: D/v - D/(v+15) = 0.4 h has many solutions (T = 1.2 h, 1.6 h, 2 h, ...). Statement I alone."
+ },
+ {
+  "slot": "cs27b-reasoning-09",
+  "blindAnswer": "c",
+  "sure": "high",
+  "reason": "x3, -5 alternately from 4: 12, 7, 21, 16, 48, 43, 129, 124; 126 is wrong; next 124 x 3 = 372. Program over multipliers 2-9, subtrahends 1-59, either rule first, any start: only this rule fits with exactly one wrong term."
+ },
+ {
+  "slot": "cs27b-reasoning-19",
+  "blindAnswer": "d",
+  "sure": "high",
+  "reason": "Only chess 70-25-15+10 = 40, only carrom 60-25-20+10 = 25, only TT 50-20-15+10 = 25: 90. Union 130 <= 150, consistent."
+ },
+ {
+  "slot": "cs27b-reasoning-01",
+  "blindAnswer": "a",
+  "sure": "high",
+  "reason": "I: n^3 > n for integers means n >= 2: positive, sufficient. II: n^2 > n holds for n >= 2 and every negative n: not sufficient. Program over -50..50."
+ },
+ {
+  "slot": "cs27b-reasoning-13",
+  "blindAnswer": "b",
+  "sure": "high",
+  "reason": "Q is the contrapositive of every weaver is a farmer: follows. Masons need not be potters (P fails) and some farmers may be neither (R fails). Venn program."
+ }
+]

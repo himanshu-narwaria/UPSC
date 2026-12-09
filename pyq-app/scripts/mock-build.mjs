@@ -46,11 +46,18 @@ const md = new Marked({
       const text = this.parser.parseInline(tokens)
       return /^https?:/.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${text}</a>` : text
     },
-    html() {
-      return '' // the data is ours, but a paper has no use for raw HTML
+    html({ text }) {
+      // powers and subscripts (7<sup>2027</sup>, CO<sub>2</sub>) are part of a question: without them
+      // "7 to the power 2027" reads as 72027. Any other tag is left out, and the build stops and says so.
+      const tag = String(text).trim()
+      if (/^<\/?(sup|sub)>$/.test(tag)) return tag
+      dropped.add(tag.slice(0, 40))
+      return ''
     },
   },
 })
+/** tags the renderer left out of the paper being built: any at all stops the build */
+const dropped = new Set()
 const block = (t) => md.parse(String(t ?? ''), { async: false })
 const inline = (t) => md.parseInline(String(t ?? ''), { async: false })
 
@@ -191,6 +198,9 @@ button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{o
 .md p{margin:0 0 .6rem}
 .md ol,.md ul{margin:0 0 .6rem;padding-left:1.4rem}
 .md li{margin:.25rem 0}
+sup,sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+sup{top:-.5em}
+sub{bottom:-.25em}
 .table-wrap{overflow-x:auto;margin:.3rem 0 .7rem}
 table{border-collapse:collapse}
 .md td,.md th{border:1px solid var(--line-strong);padding:.35rem .6rem;text-align:left;vertical-align:top}
@@ -633,14 +643,25 @@ ${tail}
 }
 
 const only = process.argv[2]
-// mock-2027.json, mock-2027-2.json (a second paper for the same exam), mock-2027-csat.json
-const files = readdirSync(IN).filter((f) => /^mock-\d{4}(-[a-z0-9]+)?\.json$/.test(f) && (!only || f === only + '.json'))
+// mock-2027.json, mock-2027-2.json (a second paper for the same exam), mock-2027-csat.json, mock-2027-csat-2.json
+const files = readdirSync(IN).filter((f) => /^mock-\d{4}(-[a-z0-9]+)*\.json$/.test(f) && (!only || f === only + '.json'))
 if (!files.length) {
   console.error('no accepted papers in data/mock-papers/ yet: run pipeline/mock_papers.py accept first')
   process.exit(1)
 }
 mkdirSync(OUT, { recursive: true })
 const papers = files.map((f) => read(join(IN, f)))
+// build every page before writing any, so a paper with text that would be left out stops the build
+const lost = []
+for (const paper of papers) {
+  dropped.clear()
+  page(paper, false)
+  if (dropped.size) lost.push(`${paper.mock}: ${[...dropped].join(' ')}`)
+}
+if (lost.length) {
+  console.error('These papers use HTML the page does not show (only <sup> and <sub> are kept). Write it as Markdown:\n  ' + lost.join('\n  '))
+  process.exit(1)
+}
 for (const paper of papers) {
   const name = `${paper.label} - ${kindOf(paper).file}.html`
   const html = page(paper, false)
@@ -658,7 +679,8 @@ if (SITE_OUT) {
   console.log(`the app's copy: ${papers.map((p) => p.mock + '.html').join(', ')}, paper.js, paper.css, fonts -> ${SITE_OUT}`)
   if (LIST_OUT && !only) {
     const list = papers
-      .map((p) => ({ id: p.mock, paper: isCsat(p) ? 'csat' : 'gs', year: p.examYear, label: p.label, questions: p.questions.length, early: isEarly(p), factsCheckedOn: p.factsCheckedOn }))
+      // "early" is about questions on the news, which only a GS paper has
+      .map((p) => ({ id: p.mock, paper: isCsat(p) ? 'csat' : 'gs', year: p.examYear, label: p.label, questions: p.questions.length, early: !isCsat(p) && isEarly(p), factsCheckedOn: p.factsCheckedOn }))
       .sort((a, b) => a.year - b.year || a.id.localeCompare(b.id))
     mkdirSync(dirname(LIST_OUT), { recursive: true })
     writeFileSync(LIST_OUT, JSON.stringify(list, null, 2) + '\n', 'utf8')

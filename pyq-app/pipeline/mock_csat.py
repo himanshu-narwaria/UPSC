@@ -1,4 +1,4 @@
-"""A CSAT (GS Paper II) mock paper for coming Prelims: plan, blind files, acceptance.
+"""CSAT (GS Paper II) mock papers for coming Prelims: plan, blind files, acceptance.
 
     python mock_csat.py plan             # work/mock-papers/csat/plan/<group>.json, one per writer
     python mock_csat.py blind [group ...]  # check/<group>-blind.json: passages, stems, options, no keys;
@@ -6,9 +6,13 @@
     python mock_csat.py accept           # data/mock-papers/mock-2027-csat.json, with every check
     python mock_csat.py status           # what is written, checked and accepted so far
 
+    Add --paper 27b, --paper 28 or --paper 29 to any command for the later papers (December 2026): the second
+    mock for 2027 and the mocks for 2028 and 2029. Each keeps its plan, drafts and checks in its own folder
+    (work/mock-papers/csat-27b/ and so on) and is defined in mock_csat_papers.py.
+
 The rules the writers and checkers follow are in MOCK-CSAT-SPEC.md. The counts below are the 2022-2026 papers
-as the spec measures them. 80 questions: 26 on 13 passages, 31 numeracy, 20 reasoning, 2 decision making,
-1 data interpretation.
+as the spec measures them. The first paper, 80 questions: 26 on 13 passages, 31 numeracy, 20 reasoning,
+2 decision making, 1 data interpretation.
 """
 from __future__ import annotations
 
@@ -20,15 +24,18 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "pipeline"))
+from mock_csat_papers import KIND, MORE  # noqa: E402  (the papers after the first)
+
 BANK = ROOT / "public" / "data" / "bank.json"
 DATA = ROOT / "data" / "mock-papers"
-WORK = ROOT / "pipeline" / "work" / "mock-papers" / "csat"
 SEED = 20261207
 
 PAPER = {
     "mock": "mock-2027-csat", "paper": "csat", "label": "Mock for Prelims 2027", "examYear": 2027, "idPart": "2027",
-    "reading": "Parts as in 2022-2026: 26 comprehension questions on 13 short passages, 31 basic numeracy, "
-               "20 reasoning, and the decision-making questions that came in with 2026.",
+    "reading": "Parts as in 2022-2026: {comprehension} comprehension questions on {passages} short passages, "
+               "{numeracy} basic numeracy, {reasoning} reasoning, and the decision-making questions that came in "
+               "with 2026.",
     "parts": {"comprehension": 26, "numeracy": 31, "reasoning": 20, "decision-making": 2, "data-interpretation": 1},
 }
 
@@ -78,6 +85,40 @@ DIRECTIONS = ("Directions for the following {n} ({w}) item{s}:\n\nRead the follo
 WORDS = {1: "one", 2: "two", 3: "three", 4: "four"}
 GROUPS = ["compA", "compB", "numeracy", "reasoning"]
 
+# the first paper, as it was built on 7 December 2026, and the later ones
+PAPERS = {"27": {**PAPER, "work": "csat", "prefix": "cs27", "seed": SEED, "checkedOn": "7 December 2026",
+                 "comp": COMP, "numeracy": NUMERACY, "numeracySpare": NUMERACY_SPARE,
+                 "reasoning": REASONING, "reasoningSpare": REASONING_SPARE}, **MORE}
+ARGS = list(sys.argv[1:])
+KEY = "27"
+if "--paper" in ARGS:
+    _i = ARGS.index("--paper")
+    KEY = ARGS[_i + 1] if _i + 1 < len(ARGS) else ""
+    del ARGS[_i:_i + 2]
+if KEY not in PAPERS:
+    sys.exit(f"unknown paper {KEY!r}: one of {', '.join(PAPERS)}")
+PAPER = PAPERS[KEY]
+SEED = PAPER["seed"]
+WORK = ROOT / "pipeline" / "work" / "mock-papers" / PAPER["work"]
+
+
+def entry(e):
+    """A numeracy or reasoning entry as (subject, topic, angle, format): the first paper gives a topic or a
+    (subject, topic) pair, the later papers all four."""
+    if isinstance(e, str):
+        return ("numeracy", e, None, None)
+    return tuple(e) + (None,) * (4 - len(e))
+
+
+def single(slot, e, difficulty, spare):
+    subject, topic, angle, fmt = entry(e)
+    s = {"slot": slot, "subject": subject, "topic": topic, "difficulty": difficulty, "spare": spare}
+    if fmt:
+        s["format"] = fmt
+    if angle:
+        s["angle"] = angle
+    return s
+
 
 def read(p):
     return json.loads(Path(p).read_text(encoding="utf-8"))
@@ -93,31 +134,36 @@ def plan():
     rng = random.Random(SEED)
     d = iter(DIFF * 10)
     out = {}
-    for g, spec in COMP.items():
+    pre = PAPER["prefix"]
+    head = {"spec": "pipeline/MOCK-CSAT-SPEC.md", "paper": PAPER["mock"]}
+    if PAPER.get("passageWords"):
+        head["passageWords"] = PAPER["passageWords"]
+    for g, spec in PAPER["comp"].items():
         slots = []
         for i, (theme, kinds) in enumerate(spec["passages"] + [spec["spare"]], 1):
             spare = i > len(spec["passages"])
-            pid = f"cs27-{g}-p{i:02d}"
+            pid = f"{pre}-{g}-p{i:02d}"
             for j, k in enumerate(kinds, 1):
-                slots.append({"slot": f"{pid}-q{j}", "passage": pid, "theme": theme, "subject": "comprehension",
-                              "topic": k, "format": "statements-code" if k in ("assumption", "statement-check") else "direct",
-                              "difficulty": next(d), "spare": spare})
-        out[g] = {"group": g, "spec": "pipeline/MOCK-CSAT-SPEC.md", "paper": PAPER["mock"],
-                  "questions": sum(len(k) for _, k in spec["passages"]), "slots": slots}
-    nums = list(NUMERACY)
+                topic, fmt, ask = KIND[k]
+                s = {"slot": f"{pid}-q{j}", "passage": pid, "theme": theme, "subject": "comprehension",
+                     "topic": topic, "format": fmt, "difficulty": next(d), "spare": spare}
+                if ask:
+                    s["ask"] = ask
+                slots.append(s)
+        out[g] = {"group": g, **head, "questions": sum(len(k) for _, k in spec["passages"]), "slots": slots}
+    nums = list(PAPER["numeracy"])
     rng.shuffle(nums)
-    out["numeracy"] = {"group": "numeracy", "spec": "pipeline/MOCK-CSAT-SPEC.md", "paper": PAPER["mock"],
-                       "questions": len(NUMERACY),
-                       "slots": [{"slot": f"cs27-numeracy-{i:02d}", "subject": "numeracy", "topic": t, "difficulty": next(d),
-                                  "spare": False} for i, t in enumerate(nums, 1)]
-                       + [{"slot": f"cs27-numeracy-s{i}", "subject": "numeracy", "topic": t, "difficulty": "medium",
-                           "spare": True} for i, t in enumerate(NUMERACY_SPARE, 1)]}
-    out["reasoning"] = {"group": "reasoning", "spec": "pipeline/MOCK-CSAT-SPEC.md", "paper": PAPER["mock"],
-                        "questions": len(REASONING),
-                        "slots": [{"slot": f"cs27-reasoning-{i:02d}", "subject": s, "topic": t, "difficulty": next(d),
-                                   "spare": False} for i, (s, t) in enumerate(REASONING, 1)]
-                        + [{"slot": f"cs27-reasoning-s{i}", "subject": s, "topic": t, "difficulty": "medium",
-                            "spare": True} for i, (s, t) in enumerate(REASONING_SPARE, 1)]}
+    out["numeracy"] = {"group": "numeracy", "spec": head["spec"], "paper": head["paper"],
+                       "questions": len(nums),
+                       "slots": [single(f"{pre}-numeracy-{i:02d}", e, next(d), False) for i, e in enumerate(nums, 1)]
+                       + [single(f"{pre}-numeracy-s{i}", e, "medium", True)
+                          for i, e in enumerate(PAPER["numeracySpare"], 1)]}
+    out["reasoning"] = {"group": "reasoning", "spec": head["spec"], "paper": head["paper"],
+                        "questions": len(PAPER["reasoning"]),
+                        "slots": [single(f"{pre}-reasoning-{i:02d}", e, next(d), False)
+                                  for i, e in enumerate(PAPER["reasoning"], 1)]
+                        + [single(f"{pre}-reasoning-s{i}", e, "medium", True)
+                           for i, e in enumerate(PAPER["reasoningSpare"], 1)]}
     for g, p in out.items():
         write(WORK / "plan" / f"{g}.json", p)
         print(f"{g:10s} {p['questions']:3d} questions + {sum(1 for s in p['slots'] if s['spare'])} spares;",
@@ -136,7 +182,7 @@ def load_drafts():
 
 
 def blind():
-    only = [a for a in sys.argv[2:] if not a.startswith("--")]
+    only = [a for a in ARGS[1:] if not a.startswith("--")]
     for g, d in load_drafts().items():
         if only and g not in only:
             continue
@@ -229,7 +275,7 @@ def order_paper(units, rng):
 def accept():
     sys.path.insert(0, str(ROOT / "pipeline"))
     from mock_papers import near_copies  # same near-copy test as the GS papers
-    strict = "--draft" not in sys.argv
+    strict = "--draft" not in ARGS
     bank = read(BANK)
     tax = {(s["id"], t["id"]) for s in bank["taxonomy"]["subjects"] for t in s["topics"]}
     formats = {f["id"] for f in bank["taxonomy"]["formats"]}
@@ -294,25 +340,33 @@ def accept():
             problems.append(f"{g}: {len(take)} of {p['questions']} questions passed")
         chosen += [(g, q, t) for q, t in take]
 
-    # near-copies of UPSC CSAT questions and passages
+    # near-copies of UPSC CSAT questions and passages, and of the other CSAT mocks (a student may sit them all)
     cs = [q for q in bank["questions"] if q["paper"] == "csat"]
+    other_p = []
+    for f in sorted(DATA.glob("mock-*-csat*.json")):
+        if f.stem != PAPER["mock"]:
+            om = read(f)
+            cs += [{"id": q["id"], "stem": q["stem"], "options": q["options"]} for q in om["questions"]]
+            other_p += [(p["id"], p) for p in om.get("passages", [])]
     copies = near_copies([q for _, q, _ in chosen], cs)
     copy_slots = {c[0] for c in copies if not overrides.get(c[0], {}).get("allow")}
     for c in copies:
         print("near-copy to look at:", c)
     tok = lambda s: set(re.findall(r"[a-z]{4,}", (s or "").lower()))
-    bank_p = [(pid, tok(p.get("text"))) for pid, p in bank["passages"].items()]
+    bank_p = [(pid, tok(p.get("text"))) for pid, p in list(bank["passages"].items()) + other_p]
     for t in {t for _, _, t in chosen if t}:
         mine = tok(t)
         for pid, other in bank_p:
             if other and len(mine & other) / len(mine | other) > 0.45:
-                problems.append(f"a passage is close to UPSC passage {pid}")
+                problems.append(f"a passage is close to passage {pid}")
     chosen = [c for c in chosen if c[1]["slot"] not in copy_slots]
 
     parts = Counter(q["subject"] for _, q, _ in chosen)
     for s, n in PAPER["parts"].items():
         if parts[s] != n:
             print(f"  note: {s} has {parts[s]} questions, planned {n}")
+    for s in set(parts) - set(PAPER["parts"]):
+        print(f"  note: {s} has {parts[s]} questions, planned 0")
     if len(chosen) != 80:
         problems.append(f"{len(chosen)} questions, not 80")
 
@@ -385,10 +439,12 @@ def accept():
             print("  ", p)
         if strict:
             sys.exit(1)
-    pattern = read(DATA / "pattern.json")
+    # the cover line says what the accepted paper holds, not what was planned
+    # (a part's count wins where a topic has the same id, as "decision-making" does)
+    held = defaultdict(int, {**Counter(q["topic"] for q in recs), **parts, "passages": len(out_p)})
     write(DATA / f"{PAPER['mock']}.json", {
         "mock": PAPER["mock"], "paper": "csat", "label": PAPER["label"], "examYear": PAPER["examYear"],
-        "reading": PAPER["reading"], "factsCheckedOn": "7 December 2026",
+        "reading": PAPER["reading"].format_map(held), "factsCheckedOn": PAPER["checkedOn"],
         "builtFrom": "UPSC CSAT papers 2022-2026 (" + str(sum(1 for q in bank["questions"] if q["paper"] == "csat"
                                                               and q["year"] >= 2022)) + " questions)",
         "passages": [{k: v for k, v in p.items() if k != "slot"} for p in out_p],
@@ -398,9 +454,9 @@ def accept():
 
 
 if __name__ == "__main__":
-    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    cmd = ARGS[0] if ARGS else ""
     if cmd == "plan":
-        if (WORK / "drafts").exists() and any((WORK / "drafts").glob("*.json")) and "--force" not in sys.argv:
+        if (WORK / "drafts").exists() and any((WORK / "drafts").glob("*.json")) and "--force" not in ARGS:
             sys.exit("drafts exist: a new plan would orphan them. Use --force only for a fresh round.")
         plan()
     elif cmd == "blind":

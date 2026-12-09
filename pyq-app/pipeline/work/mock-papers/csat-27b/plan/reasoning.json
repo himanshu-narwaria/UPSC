@@ -1,0 +1,252 @@
+{
+ "group": "reasoning",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2027-csat-2",
+ "questions": 25,
+ "slots": [
+  {
+   "slot": "cs27b-reasoning-01",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a property of a whole number: is it even, positive, or a prime?"
+  },
+  {
+   "slot": "cs27b-reasoning-02",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the ages of two or three persons"
+  },
+  {
+   "slot": "cs27b-reasoning-03",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the order of five persons by height or weight: who is tallest, or who is in the middle?"
+  },
+  {
+   "slot": "cs27b-reasoning-04",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the area or perimeter of a rectangle or a right-angled triangle, stated in words"
+  },
+  {
+   "slot": "cs27b-reasoning-05",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the cost price of an article, or the percentage of profit made on it"
+  },
+  {
+   "slot": "cs27b-reasoning-06",
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "difficulty": "easy",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "ranks or places given through 'is not' conditions, with two 'if ... then' statements to judge, as 2026-csat-033 asks"
+  },
+  {
+   "slot": "cs27b-reasoning-07",
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "eight persons around a table facing the centre: which of two statements is possible"
+  },
+  {
+   "slot": "cs27b-reasoning-08",
+   "subject": "reasoning",
+   "topic": "arrangements-ranking",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a place counted from the top and from the bottom of a row or class, before and after two persons change places"
+  },
+  {
+   "slot": "cs27b-reasoning-09",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "a number series in which two rules run in turn: the next term, or the wrong term"
+  },
+  {
+   "slot": "cs27b-reasoning-10",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a code in which each word of a sentence has a code word: three coded sentences, and the code for one word"
+  },
+  {
+   "slot": "cs27b-reasoning-11",
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "difficulty": "easy",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "persons divided among cars, rooms or teams under conditions, with three statements to judge, as 2026-csat-035 asks"
+  },
+  {
+   "slot": "cs27b-reasoning-12",
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "three persons, three occupations and three cities: who does what"
+  },
+  {
+   "slot": "cs27b-reasoning-13",
+   "subject": "reasoning",
+   "topic": "syllogism-statements",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "three 'Every ... is ...' statements and three conclusions P, Q and R, as 2026-csat-048 asks"
+  },
+  {
+   "slot": "cs27b-reasoning-14",
+   "subject": "reasoning",
+   "topic": "syllogism-statements",
+   "difficulty": "hard",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "statements with 'Some' and 'No': which of two conclusions necessarily follows"
+  },
+  {
+   "slot": "cs27b-reasoning-15",
+   "subject": "reasoning",
+   "topic": "logical-deduction",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "'if ... then' links among four statements or events: which of two conclusions is correct, as 2026-csat-036 asks"
+  },
+  {
+   "slot": "cs27b-reasoning-16",
+   "subject": "reasoning",
+   "topic": "blood-relations",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "relations written with symbols (A + B means A is the mother of B, and so on): what a given expression says"
+  },
+  {
+   "slot": "cs27b-reasoning-17",
+   "subject": "reasoning",
+   "topic": "directions",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a walk with several turns that ends off the grid: how far, and in which direction, from the start"
+  },
+  {
+   "slot": "cs27b-reasoning-18",
+   "subject": "reasoning",
+   "topic": "clocks-calendars",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the angle between the two hands of a clock at a given time, or a time at which they make a given angle"
+  },
+  {
+   "slot": "cs27b-reasoning-19",
+   "subject": "reasoning",
+   "topic": "sets-venn",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "three overlapping groups, with the count of each pair and of all three: how many belong to exactly one, or to none"
+  },
+  {
+   "slot": "cs27b-reasoning-20",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "pairs-code",
+   "angle": "the direction of a message in an organisation (downward, upward, horizontal, diagonal) matched with an example of each"
+  },
+  {
+   "slot": "cs27b-reasoning-21",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "hard",
+   "spare": false,
+   "format": "pairs-code",
+   "angle": "parts of the communication process (for example encoding, channel, decoding, feedback) matched with what happens in a described exchange"
+  },
+  {
+   "slot": "cs27b-reasoning-22",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "easy",
+   "spare": false,
+   "format": "pairs-code",
+   "angle": "four office documents matched with their purpose (for example notice, agenda, office order, press release; not the memorandum, flyer, Bcc or minutes of 2026-csat-073)"
+  },
+  {
+   "slot": "cs27b-reasoning-23",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "three or four statements about one tool of official communication (for example the agenda of a meeting, or the executive summary of a report): which is/are correct, as 2026-csat-077 asks"
+  },
+  {
+   "slot": "cs27b-reasoning-24",
+   "subject": "decision-making",
+   "topic": "decision-making",
+   "difficulty": "medium",
+   "spare": false,
+   "format": "statements-code",
+   "angle": "an office situation with three numbered actions: which would be the most appropriate, as 2026-csat-074 asks; use it only where accepted practice settles every action"
+  },
+  {
+   "slot": "cs27b-reasoning-25",
+   "subject": "data-interpretation",
+   "topic": "tables",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "a small table of marks in tests with different maximum marks, or of output and sales: a question needing two or three steps (not a weighted cut-off as in 2026-csat-070)"
+  },
+  {
+   "slot": "cs27b-reasoning-s1",
+   "subject": "reasoning",
+   "topic": "data-sufficiency",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the time a journey takes, from facts about speed and distance"
+  },
+  {
+   "slot": "cs27b-reasoning-s2",
+   "subject": "reasoning",
+   "topic": "puzzles",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "one of three persons always tells the truth and one always lies: who did it"
+  },
+  {
+   "slot": "cs27b-reasoning-s3",
+   "subject": "decision-making",
+   "topic": "communication",
+   "difficulty": "medium",
+   "spare": true,
+   "format": "pairs-code",
+   "angle": "four kinds of listening matched with a situation each"
+  },
+  {
+   "slot": "cs27b-reasoning-s4",
+   "subject": "reasoning",
+   "topic": "series-coding",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "letters coded by their place in the alphabet with an arithmetic rule"
+  }
+ ]
+}

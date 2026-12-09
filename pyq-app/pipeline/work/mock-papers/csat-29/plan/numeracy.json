@@ -1,0 +1,264 @@
+{
+ "group": "numeracy",
+ "spec": "pipeline/MOCK-CSAT-SPEC.md",
+ "paper": "mock-2029-csat",
+ "questions": 28,
+ "slots": [
+  {
+   "slot": "cs29-numeracy-01",
+   "subject": "numeracy",
+   "topic": "time-work",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "wages shared in proportion to the work each person did"
+  },
+  {
+   "slot": "cs29-numeracy-02",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "a quantity that rises with one thing and falls with another (compound proportion in a setting)"
+  },
+  {
+   "slot": "cs29-numeracy-03",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the remainder when a long number built from a repeating block of digits is divided by 9, 11 or 37"
+  },
+  {
+   "slot": "cs29-numeracy-04",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a quadratic equation whose roots are related (one is twice the other, or they differ by a given number): find the constant"
+  },
+  {
+   "slot": "cs29-numeracy-05",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the unit digit of a long sum (powers, or factorials) with a pattern"
+  },
+  {
+   "slot": "cs29-numeracy-06",
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "candidates who pass or fail in two subjects, as percentages that overlap"
+  },
+  {
+   "slot": "cs29-numeracy-07",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a three-digit number that changes by a fixed amount when its first and last digits change places"
+  },
+  {
+   "slot": "cs29-numeracy-08",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a number equal to a fixed multiple of the sum of its digits: how many, or the largest"
+  },
+  {
+   "slot": "cs29-numeracy-09",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "marks with negative marking, or a result spoiled by a misread sign or digit, set as an equation"
+  },
+  {
+   "slot": "cs29-numeracy-10",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "perfect squares: how many lie between two numbers with a given property, or which digits a square can end in"
+  },
+  {
+   "slot": "cs29-numeracy-11",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the number of ways to write a number as a product of two factors, or of two factors with no common factor"
+  },
+  {
+   "slot": "cs29-numeracy-12",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a number divided by three divisors one after another (each quotient divided next) leaves given remainders"
+  },
+  {
+   "slot": "cs29-numeracy-13",
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "a salary spent in stages, each a percentage of what is left"
+  },
+  {
+   "slot": "cs29-numeracy-14",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a sum whose terms cancel in pairs or collapse (for example 1/(1x2) + 1/(2x3) + ..., or 1 - 2 + 3 - 4 ...)"
+  },
+  {
+   "slot": "cs29-numeracy-15",
+   "subject": "numeracy",
+   "topic": "geometry-mensuration",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a solid melted and recast into another shape, or the turns a wheel makes over a distance"
+  },
+  {
+   "slot": "cs29-numeracy-16",
+   "subject": "numeracy",
+   "topic": "time-speed-distance",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "speed with and without stoppages, or a journey with a breakdown part of the way"
+  },
+  {
+   "slot": "cs29-numeracy-17",
+   "subject": "numeracy",
+   "topic": "time-work",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a job begun by a team, some of whom leave after a few days"
+  },
+  {
+   "slot": "cs29-numeracy-18",
+   "subject": "numeracy",
+   "topic": "sequences",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "the sum of a series with a pattern (odd numbers, or terms that fall into groups)"
+  },
+  {
+   "slot": "cs29-numeracy-19",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "the LCM or HCF of fractions, set as events that repeat at fractional intervals"
+  },
+  {
+   "slot": "cs29-numeracy-20",
+   "subject": "numeracy",
+   "topic": "counting-probability",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the probability of at least one success, or of exactly k, in repeated throws of a coin or a die"
+  },
+  {
+   "slot": "cs29-numeracy-21",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "an alloy or a solution: how much of one part must be added to reach a new strength"
+  },
+  {
+   "slot": "cs29-numeracy-22",
+   "subject": "numeracy",
+   "topic": "sequences",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "a geometric progression in a setting (doubling or halving)"
+  },
+  {
+   "slot": "cs29-numeracy-23",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "a ratio that changes when the same quantity is added to, or taken from, both terms (not boys and girls in a class)"
+  },
+  {
+   "slot": "cs29-numeracy-24",
+   "subject": "numeracy",
+   "topic": "averages-ages",
+   "difficulty": "easy",
+   "spare": false,
+   "angle": "an average that came out wrong because one value was misread, and its correction"
+  },
+  {
+   "slot": "cs29-numeracy-25",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "in how many ways a number can be written as a sum of two or more consecutive positive whole numbers"
+  },
+  {
+   "slot": "cs29-numeracy-26",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "the sum of all the divisors, or of the odd divisors, of a number"
+  },
+  {
+   "slot": "cs29-numeracy-27",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "hard",
+   "spare": false,
+   "angle": "for how many positive whole numbers n is a given fraction in n a whole number"
+  },
+  {
+   "slot": "cs29-numeracy-28",
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "difficulty": "medium",
+   "spare": false,
+   "angle": "two successive discounts against one equal single discount, with a marked price"
+  },
+  {
+   "slot": "cs29-numeracy-s1",
+   "subject": "numeracy",
+   "topic": "number-system",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "the number of digits in a large product, or the first whole number whose factorial ends in a given number of zeros"
+  },
+  {
+   "slot": "cs29-numeracy-s2",
+   "subject": "numeracy",
+   "topic": "ratio-mixtures",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "a simple partnership with unequal times (nobody withdraws part of the way)"
+  },
+  {
+   "slot": "cs29-numeracy-s3",
+   "subject": "numeracy",
+   "topic": "percentage-profit",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "an error in a measurement and the percentage error it causes in an area"
+  },
+  {
+   "slot": "cs29-numeracy-s4",
+   "subject": "numeracy",
+   "topic": "algebra",
+   "difficulty": "medium",
+   "spare": true,
+   "angle": "a fixed charge plus a charge per unit, found from two bills"
+  }
+ ]
+}

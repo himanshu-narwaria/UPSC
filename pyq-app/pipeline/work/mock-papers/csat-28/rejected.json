@@ -1,0 +1,58 @@
+[
+ {
+  "slot": "cs28-compA-p05-q2",
+  "why": "excluded: left out on review: the checker accepted it but named it the one question a careful candidate might answer 'Neither' (statement II sits close to a sentence of the passage); a spare takes its place"
+ },
+ {
+  "slot": "cs28-compB-p05-q2",
+  "why": "checker: Arguable key. My blind answer matched (Both), but only with medium confidence, and the writer flags the same weakness. Statement II brings in grain stores, which the passage never discusses ('grain to spare' is said only of a normal year's output). A careful candidate who will not bring in matters outside the passage can defend 'I only': the author's case rests on the fact that fields under one crop fail together and that food security is tested by the worst year's harvest, and says nothing about whether reserves could cover it. Since a second answer is defensible from the text, the question cannot ship; use a spare (p08 questions).",
+  "question": {
+   "slot": "cs28-compB-p05-q2",
+   "passage": "cs28-compB-p05",
+   "subject": "comprehension",
+   "topic": "assumption",
+   "format": "statements-code",
+   "difficulty": "hard",
+   "stem": "With reference to the above passage, the following assumptions have been made:\n\nI. Different crops do not all need the same rain or fall to the same pests.\n\nII. The grain spared in good years cannot be relied upon to make good the loss in a year when the fields fail together.\n\nWhich of the above assumptions is/are valid?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "answer": "c",
+   "explanation": "The argument: fields under one crop fail together, a mixed farm does not lose everything at once, and food security is tested by the worst year, so diversity is worth its cost. I. **Valid**: the passage says only that fields under the same crop share the same needs and the same pest. That a mixed farm escapes total loss holds only if different crops differ in these respects, which is never said. II. **Valid**: the author grants that the few-cereal system leaves grain to spare in a normal year. If that grain could be relied upon to cover a failed harvest, the system would have no weakness even in the worst year, and the premium would not be worth paying. The conclusion needs II, though the passage never says what the spare grain can or cannot do. So both.\n\n**Method:** ask what else must be true for the conclusion to follow; an assumption may concern something the passage touches on only in passing.",
+   "working": "Negation test on each. Deny I (all crops need the same rain and fall to the same pests): then millets, pulses and oilseeds would fail along with the cereal, and 'neither will it lose everything at once' would be false; I is the unstated reason for that claim (the passage speaks only of fields under the same crop). Deny II (the grain spared in good years can be relied upon to make good a general failure): then the few-cereal country is fed even in its worst year, 'the weakness of such a system' disappears and the conclusion that 'the premium is worth paying' no longer follows; II is unstated (sentence 1 mentions 'grain to spare' but not what it can cover). The trap is to reject II because the passage does not discuss stores: an assumption is by definition unstated. Key: Both I and II."
+  }
+ },
+ {
+  "slot": "cs28-reasoning-20",
+  "why": "checker: A 'ways of deciding' vs 'situations' match where rows can fairly pair two ways. Row 2 ('the step will work only if every member backs it willingly') can reasonably call for 'head decides after hearing the members' as well as consensus: in the standard Vroom-Yetton account, group consensus is chosen only when members also share the goal, which row 2 does not state, and consultation is the usual way to win acceptance otherwise. Row 3 says the members are willing to discuss, which invites 'hear their views' unless one weighs 'delay would do harm' above it, a matter of judgement. The key is reachable by eliminating codes, not by settling each row on its own. Blind answer matched the key (a) but only at medium confidence; writer flagged the same doubt. Use spare s3.",
+  "question": {
+   "slot": "cs28-reasoning-20",
+   "passage": null,
+   "subject": "decision-making",
+   "topic": "decision-making",
+   "format": "pairs-code",
+   "difficulty": "hard",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists:\n\n|  | List I (Way of taking a decision in a team) |  | List II (Situation that it suits best) |\n|---|---|---|---|\n| A. | By the head alone, without asking the members | 1. | The members hold facts that the head lacks, but their interests clash and they will not agree among themselves |\n| B. | By the head, after hearing the views of the members | 2. | The head could decide alone, but the step will work only if every member backs it willingly |\n| C. | By consensus among all the members | 3. | The members are willing to discuss, but delay would do harm and the head has all the facts needed |\n| D. | By one member, to whom the head hands the matter over | 4. | The matter is routine; one trusted member knows it best, and the head's time is needed elsewhere |\n\nCode:",
+   "options": {
+    "a": "A-3, B-1, C-2, D-4",
+    "b": "A-3, B-2, C-1, D-4",
+    "c": "A-4, B-1, C-2, D-3",
+    "d": "A-4, B-2, C-1, D-3"
+   },
+   "answer": "a",
+   "explanation": "Three things decide the way: the time available, who has the knowledge, and whose willing support the step needs. Each situation also carries a phrase that points the wrong way.\n\n- **A-3.** Delay would do harm and the head has the facts. Willing members do not change this: the head decides alone.\n- **B-1.** The members hold the facts, so they must be heard; but their interests clash and they will not agree, so the head hears them and then decides.\n- **C-2.** The step depends on every member backing it willingly. That the head could decide alone is beside the point: the members must decide together.\n- **D-4.** A routine matter that a trusted member knows best is handed over to that member.\n\nOnly A-3, B-1, C-2, D-4 fits every row. Consensus cannot suit members who will not agree (C-1), and handing over does not suit an emergency in which the head has the facts (D-3).\n\n**Method:** choose the way of deciding by the time available, where the knowledge lies, and how far the members' acceptance matters.",
+   "working": "No calculation: the pairs follow the standard account of decision styles in management texts (the leader decides alone when time is short and the leader has the information; consults and then decides when subordinates hold the information but their goals clash, so the decision cannot be left to them; uses group consensus when the decision will be carried out only if all accept it; delegates a routine matter to a competent, trusted subordinate). Checked every row against all four ways: situation 1 rules out A (the head lacks facts), C (they will not agree) and D (no neutral member is named); situation 2 states the defining feature of consensus; situation 3 rules out B and C (delay does harm) and D (the head has the facts); situation 4 rules out A and B (the head's time is needed elsewhere) and C (routine). If any row were moved, another way would be left with a situation it cannot fit. Program (qpairs.py): only option (a) equals the key in all four rows ((b) fails at B and C, (c) at A and D, (d) at all four); each pairing appears in exactly two options."
+  }
+ },
+ {
+  "slot": "cs28-reasoning-s1",
+  "why": "excluded: spare not needed: the one rejected question of this group (cs28-reasoning-20) was a list to match, so the spare list to match (s3) takes its place and the paper keeps its two questions on communication"
+ },
+ {
+  "slot": "cs28-reasoning-s2",
+  "why": "excluded: spare not needed: see cs28-reasoning-s1"
+ }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "slot": "cs28-numeracy-01",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-02",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs28-numeracy-03",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs28-numeracy-04",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-05",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-06",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs28-numeracy-07",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "problems": "Key 10 1/4 proved, but as first worded \"In how many days from the start is the work finished?\" a candidate can fairly answer 11 days (the work ends on the 11th day), which is option d. Stem fixed to state steady work through the day and that the answer includes part of a day; key unchanged.",
+  "fixed": {
+   "stem": "A alone can do a piece of work in 9 days and B alone can do it in 12 days. They work on alternate days, only one of them on any day, and A works on the first day. Each works at a steady rate through his day. How long after the start, in days (including any part of a day), is the work finished?",
+   "options": {
+    "a": "10 1/4 days",
+    "b": "10 2/7 days",
+    "c": "10 1/3 days",
+    "d": "11 days"
+   },
+   "answer": "a",
+   "explanation": "Work in units: let the job be 36 units (the LCM of 9 and 12).\n\n- A does 4 units a day and B does 3 units a day, so each pair of days (A, then B) adds 7 units.\n- After 5 pairs, that is 10 days, 35 units are done and 1 unit is left.\n- Day 11 is A's day. A does 4 units a day, so the last unit takes 1/4 of a day.\n- Total = 10 1/4 days.\n\n10 2/7 days comes from dividing 36 by the average of 3.5 units a day, which ignores whose turn it is at the end. 10 1/3 days is the answer if B had worked first. 11 days counts the last day as a full day.\n\n**Method:** for alternate days, find the work of one two-day cycle, take as many full cycles as fit, then finish the rest day by day with whoever's turn it is.",
+   "working": "Program simulated the days with exact fractions, A (1/9 a day) on days 1, 3, 5, ... and B (1/12 a day) on days 2, 4, 6, ...: the work stands at 35/36 after 10 days and is finished a quarter of the way through day 11, so 41/4 = 10 1/4 days. With B first it printed 31/3; the naive figure is 72/7 = 10 2/7."
+  },
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-08",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs28-numeracy-09",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-10",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-11",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "Key proved. Difficulty: one insight (square of a prime), fairer as medium.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-12",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-13",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "Key proved. Difficulty: the repeated A inside the block makes it medium rather than easy.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-14",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "Key proved. Same coin-ratio family is common but not in the first CSAT mock.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-15",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-16",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs28-numeracy-17",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-18",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs28-numeracy-19",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs28-numeracy-20",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-21",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-22",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "Key proved. Difficulty: one trap (base of the 10%), fairer as medium.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-23",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-24",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs28-numeracy-25",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-26",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-27",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs28-numeracy-28",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-29",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs28-numeracy-30",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-31",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "Statement I is the same idea as 2020-csat-075 (pairs with difference of squares 63) with an even number; judged not a near-copy because it is set as a two-statement code with the parity twist and a second statement. Key proved by full search.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-32",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "easy"
+ },
+ {
+  "slot": "cs28-numeracy-33",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-34",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "hard"
+ },
+ {
+  "slot": "cs28-numeracy-s1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-s2",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-s3",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ },
+ {
+  "slot": "cs28-numeracy-s4",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "problems": "None. Key proved by brute-force program; one option right under every fair reading; explanation, distractor reasons and working checked; not a repeat of a first-mock question.",
+  "fixed": {},
+  "difficulty": "medium"
+ }
+]
