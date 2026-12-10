@@ -1,0 +1,174 @@
+{
+ "note": "Made by pipeline/quick_rules.py. A rough word match; a hint, never a proof.",
+ "lastFiveFrom": 2022,
+ "rules": [
+  {
+   "id": "base-false",
+   "rule": "Any one statement is false",
+   "all": {
+    "held": 737,
+    "of": 1858,
+    "pct": 40
+   },
+   "last5": {
+    "held": 330,
+    "of": 836,
+    "pct": 39
+   }
+  },
+  {
+   "id": "only",
+   "rule": "A statement with \"only\" is false",
+   "all": {
+    "held": 32,
+    "of": 45,
+    "pct": 71
+   },
+   "last5": {
+    "held": 8,
+    "of": 12,
+    "pct": 67
+   }
+  },
+  {
+   "id": "all",
+   "rule": "A statement with \"all\" is false",
+   "all": {
+    "held": 31,
+    "of": 52,
+    "pct": 60
+   },
+   "last5": {
+    "held": 12,
+    "of": 26,
+    "pct": 46
+   }
+  },
+  {
+   "id": "every-always-never",
+   "rule": "A statement with \"every\", \"always\" or \"never\" is false",
+   "all": {
+    "held": 5,
+    "of": 9,
+    "pct": 56
+   },
+   "last5": {
+    "held": 2,
+    "of": 3,
+    "pct": 67
+   }
+  },
+  {
+   "id": "cannot",
+   "rule": "A statement with \"cannot\" is false",
+   "all": {
+    "held": 14,
+    "of": 21,
+    "pct": 67
+   },
+   "last5": {
+    "held": 4,
+    "of": 8,
+    "pct": 50
+   }
+  },
+  {
+   "id": "no-none",
+   "rule": "A statement with \"no\" or \"none\" is false",
+   "all": {
+    "held": 18,
+    "of": 33,
+    "pct": 55
+   },
+   "last5": {
+    "held": 12,
+    "of": 20,
+    "pct": 60
+   }
+  },
+  {
+   "id": "must-shall",
+   "rule": "A statement with \"must\" or \"shall\" is false",
+   "all": {
+    "held": 14,
+    "of": 39,
+    "pct": 36
+   },
+   "last5": {
+    "held": 7,
+    "of": 20,
+    "pct": 35
+   }
+  },
+  {
+   "id": "can-may",
+   "rule": "A statement with \"can\" or \"may\" is true",
+   "all": {
+    "held": 92,
+    "of": 131,
+    "pct": 70
+   },
+   "last5": {
+    "held": 50,
+    "of": 72,
+    "pct": 69
+   }
+  },
+  {
+   "id": "first",
+   "rule": "A statement with \"first\" is false",
+   "all": {
+    "held": 10,
+    "of": 25,
+    "pct": 40
+   },
+   "last5": {
+    "held": 3,
+    "of": 9,
+    "pct": 33
+   }
+  },
+  {
+   "id": "number",
+   "rule": "A statement with a number or year in it is false",
+   "all": {
+    "held": 75,
+    "of": 160,
+    "pct": 47
+   },
+   "last5": {
+    "held": 29,
+    "of": 83,
+    "pct": 35
+   }
+  },
+  {
+   "id": "all-code",
+   "rule": "Where a code question offers \"all of them\", it is the answer (chance: 25%)",
+   "all": {
+    "held": 113,
+    "of": 386,
+    "pct": 29
+   },
+   "last5": {
+    "held": 49,
+    "of": 140,
+    "pct": 35
+   }
+  },
+  {
+   "id": "longest-option",
+   "rule": "In a direct GS question, a clearly longest option is the answer (chance: 25%)",
+   "all": {
+    "held": 20,
+    "of": 119,
+    "pct": 17
+   },
+   "last5": {
+    "held": 10,
+    "of": 41,
+    "pct": 24
+   }
+  }
+ ]
+}

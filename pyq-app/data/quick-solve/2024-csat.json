@@ -1,0 +1,1599 @@
+{
+ "key": "2024-csat",
+ "items": {
+  "1": {
+   "kind": "route",
+   "start": "Statement 1 and its word \"solely\".",
+   "steps": [
+    "The passage says food is lost throughout the supply chain, from the farm to the household. Distribution cannot be \"solely responsible\": 1 is wrong.",
+    "Every option except (b) includes 1, so 2 and 3 never have to be judged. Answer (b)."
+   ],
+   "needs": "An inference must follow from the passage; one that contradicts it is out, whatever the other statements say.",
+   "watch": "Statement 4 (no post-harvest technology exists) is not in the passage either: a second way out, not needed here.",
+   "moves": [
+    "stay-in-passage",
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "2": {
+   "kind": "route",
+   "start": "Assumption 1: loss happens \"throughout the supply chain\".",
+   "steps": [
+    "Loss runs along the chain and tackling it is critical, so the chain, distribution included, must work better. 1 is valid: (b) and (d) go.",
+    "The chain ends in \"household consumption\" and loss must be tackled \"in all forms\", so citizens share the task. 2 is valid: (a) goes. Answer (c)."
+   ],
+   "needs": "An assumption is what the author takes for granted, not what is stated.",
+   "watch": "Demanding that the passage state it leads to (d). \"Moral responsibility\" sounds added on; the official key reads household waste as putting every citizen inside \"all forms\".",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "3": {
+   "kind": "route",
+   "start": "Statement 2: the passage's whole argument links monetary to fiscal policy.",
+   "steps": [
+    "Higher rates cool prices only if governments cut spending or raise taxes; if they borrow more, rates turn inflationary. 2 is valid: (a) and (d) go.",
+    "1: the passage says that without fiscal backup monetary policy \"loses traction\". Valid too, so (b) goes. Answer (c)."
+   ],
+   "needs": "Without fiscal backup, monetary policy eventually loses traction.",
+   "watch": "The \"cannot\" in 1 looks extreme (such statements were false in 67% of 21 past cases), but here the passage itself says it.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "4": {
+   "kind": "route",
+   "start": "Assumption 1 and its word \"solely\".",
+   "steps": [
+    "The passage shows governments spending as inflation rises and borrowing that blunts monetary policy; it never makes fiscal policy the only cause of higher prices. 1 is invalid: (a) and (c) go.",
+    "2: bonds are never discussed, and rising debt-service costs suggest higher prices do matter for government debt. Invalid, so (b) goes. Answer (d)."
+   ],
+   "needs": "Neither assumption is needed for the passage's argument.",
+   "watch": "2 is not just unsupported: it leans against the passage's stress on rising borrowing costs.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "5": {
+   "kind": "route",
+   "start": "64 identical pieces means a 4 × 4 × 4 grid.",
+   "steps": [
+    "Cutting an edge into 4 equal parts takes 3 cuts; do it along length, breadth and height.",
+    "3 + 3 + 3 = 9. Answer (b)."
+   ],
+   "needs": "n × n × n identical pieces take 3(n − 1) straight cuts when the pieces stay in place.",
+   "watch": "Restacking between cuts would need only 6, not offered: the key counts cuts with the pieces left in place.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "6": {
+   "kind": "route",
+   "start": "0 is an option and nothing non-negative is smaller: see whether 0 can be reached.",
+   "steps": [
+    "Four signs are needed, so at least two kinds must be used.",
+    "5 − 4 − 3 + 2 × 1 = 5 − 4 − 3 + 2 = 0, using − twice, + once and × once. Allowed. Answer (d)."
+   ],
+   "needs": "One valid expression giving 0 settles it; × is done before + and −.",
+   "moves": [
+    "try-options"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "7": {
+   "kind": "route",
+   "start": "Work is men × days, so men go in the inverse ratio of days.",
+   "steps": [
+    "Days fall 6 : 5, so men must rise 5 : 6.",
+    "A rise of 1 on 5 is 1/5 = 20%. The k cancels. Answer (c)."
+   ],
+   "needs": "Fixed work: men × days stays the same.",
+   "watch": "(50/3)% is the fall in days, 1/6, measured on the larger number: the rise in men is measured on the smaller.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "8": {
+   "kind": "route",
+   "start": "Take the work as 24 units: X does 4 an hour, Y and Z 3 each.",
+   "steps": [
+    "X, the fastest, can work only every other hour, so alternate: X, Y, X, Z, X, Y.",
+    "Six hours give 3 × 4 + 3 × 3 = 21 units; no six-hour plan does more.",
+    "The last 3 units go to X in hour 7: 3/4 hour. Total 6 hours 45 minutes. Answer (c)."
+   ],
+   "needs": "The LCM of the times as total work turns rates into whole units.",
+   "watch": "Hour 7 can be X again because Y worked hour 6; giving it to Y or Z takes the full hour, 7 hours (d).",
+   "moves": [
+    "take-100"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "9": {
+   "kind": "route",
+   "start": "Zeros come from pairs of 2 and 5; there are far more 2s, so count the 5s.",
+   "steps": [
+    "The terms are n^(2n). Only 5, 10, 15, 20 and 25 carry a 5.",
+    "5¹⁰, 10²⁰, 15³⁰, 20⁴⁰ give 10 + 20 + 30 + 40 = 100.",
+    "25⁵⁰ = 5¹⁰⁰ gives 100 more. Total 200. Answer (d)."
+   ],
+   "needs": "25 holds two 5s.",
+   "watch": "Counting 25 as one 5 gives 150, which is not offered: recheck rather than pick the nearest option.",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "10": {
+   "kind": "route",
+   "start": "He saves 1, 3, 5, 7 and so on: the sum of the first n odd numbers is n².",
+   "steps": [
+    "So the total is always a square; it must also be a cube, so n² is a sixth power and n is a cube.",
+    "n = 8: 64 = 8² = 4³, at the end of 8 January. Answer (b)."
+   ],
+   "needs": "1 + 3 + 5 + … (n terms) = n².",
+   "watch": "Day 7 gives 49 and day 9 gives 81: squares, not cubes.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "11": {
+   "kind": "route",
+   "start": "Strike each option about something the passage never mentions.",
+   "steps": [
+    "(b) bureaucracy, (c) local finances and (d) density and poverty: none of these is in the passage. All three go.",
+    "(a) fits: the West's planners came from a curriculum mixing mathematical methods with social sciences, geography and architecture. Answer (a)."
+   ],
+   "needs": "The passage credits iconic cities to planners trained in a mixed, systems-based curriculum.",
+   "watch": "(b), (c) and (d) may be true of Indian cities, but true in life is not inferred from the passage.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "12": {
+   "kind": "route",
+   "start": "Assumption 2 and its words \"no capacity or potential\".",
+   "steps": [
+    "The passage says only that Indian planning education \"differs\" from the West. That is not having no capacity: 2 is invalid, so (b) and (c) go.",
+    "1: the passage praises planners trained in modern systems methods, then notes India differs; the premise is that India needs such professionals. Valid, so (d) goes. Answer (a)."
+   ],
+   "needs": "\"Differs\" is not \"cannot\".",
+   "watch": "2 stretches \"differs\" into \"no capacity or potential\", an absolute the passage never makes.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "13": {
+   "kind": "route",
+   "start": "Central idea: what money and engagement do to social media.",
+   "steps": [
+    "(c) goes: the passage says the quality of politics suffers. (a) goes: money buys a louder voice, so it is no fair marketplace. (d), inevitability, is never discussed.",
+    "Selling reach to whoever pays and promoting content for engagement, however inflammatory, is how a profit-making product behaves. Answer (b)."
+   ],
+   "needs": "Paid reach and engagement first: a business, not a public good.",
+   "watch": "The passage never says \"profit\"; (b) is its reading of paid space and engagement.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "14": {
+   "kind": "route",
+   "start": "Assumption 2: the passage says it almost outright.",
+   "steps": [
+    "\"The quality of politics suffers\" when online discourse becomes outshining an opponent. 2 is valid: (a) and (d) go.",
+    "1: not every voice gets the same audience, and money buys a louder one, so it is not inclusive enough. Valid, so (b) goes. Answer (c)."
+   ],
+   "needs": "Unequal audiences; politics suffers.",
+   "watch": "\"Inclusive\" is not the passage's word: unequal audience is what it means here.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "15": {
+   "kind": "route",
+   "start": "Test 2 first: it is the only divisor that needs no factoring.",
+   "steps": [
+    "222³³³ is even and 333²²² is odd, so the sum is odd: not divisible by 2.",
+    "Only (b) says \"not 2\": (a), (c) and (d) go. 3 and 37 never have to be checked. Answer (b)."
+   ],
+   "needs": "Any power of an odd number is odd; even + odd = odd.",
+   "watch": "111 = 3 × 37 makes every aaa number divisible by 3 and 37, which tempts (d) if parity is skipped.",
+   "moves": [
+    "unit-digit",
+    "one-decides"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "16": {
+   "kind": "route",
+   "start": "Take 100 litres of honey at ₹1 a litre; the mixture also sells at ₹1 a litre.",
+   "steps": [
+    "A 20% gain on the ₹100 cost means selling for ₹120, which is 120 litres: 20 litres of free water with 100 of honey.",
+    "Water is 20% of the honey. Answer (a)."
+   ],
+   "needs": "Water costs nothing, so the gain comes only from the water sold at honey's price.",
+   "watch": "The key reads the percent as water to honey; as a share of the mixture it is 20/120 = 16.67%, not offered.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "17": {
+   "kind": "route",
+   "start": "30³⁰ = 3³⁰ × 10³⁰: the digit before the zeros is the last digit of 3³⁰.",
+   "steps": [
+    "Powers of 3 end 3, 9, 7, 1, repeating.",
+    "30 ÷ 4 leaves 2, so the second: 9. Answer (d)."
+   ],
+   "needs": "Last digits of powers repeat in cycles of four.",
+   "watch": "Start the cycle at 3¹; starting at 3⁰ = 1 gives 3, option (b).",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "18": {
+   "kind": "route",
+   "start": "Remainder 1 means the divisor divides 420 and 426 exactly.",
+   "steps": [
+    "426 − 420 = 6, so the divisor divides 6: 1, 2, 3 or 6.",
+    "6 divides 420 (6 × 70), so 2, 3 and 6 each leave remainder 1 on both; 1 cannot. Three numbers. Answer (c)."
+   ],
+   "needs": "A common divisor of two numbers divides their difference; a remainder is always less than the divisor.",
+   "watch": "Counting 1 as a divisor gives 4, option (d).",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "19": {
+   "kind": "route",
+   "start": "The bottle size must divide both 399 and 532: find their HCF.",
+   "steps": [
+    "532 − 399 = 133, and 399 = 3 × 133, 532 = 4 × 133, so the HCF is 133.",
+    "133 = 7 × 19, with divisors 1, 7, 19 and 133: four sizes. Answer (b)."
+   ],
+   "needs": "Common divisors are exactly the divisors of the HCF.",
+   "watch": "The key counts the 1-litre bottle; leaving it out gives 3, option (a).",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "20": {
+   "kind": "route",
+   "start": "Only four primes are below 10: 2, 3, 5 and 7. List the sums.",
+   "steps": [
+    "Leave one out each time. All four add to 17, so the sums are 15, 14, 12 and 10.",
+    "Unit digits 5, 4, 2, 0: never 9, so 2 is wrong and (a), (b), (d) go. Answer (c)."
+   ],
+   "needs": "1 is not a prime.",
+   "watch": "Counting 1 as a prime gives 1 + 3 + 5 = 9 and makes statement 2 look right.",
+   "moves": [
+    "list-cases",
+    "one-decides"
+   ],
+   "time": 30,
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "21": {
+   "kind": "route",
+   "start": "Assumption 1: does the passage ever compare parents with governments?",
+   "steps": [
+    "It mentions parents' expectations, but never weighs their role against the government's. 1 is invalid: (a) and (c) go.",
+    "2: children fall short even of the existing class 8 curriculum; the passage proposes no new or uniform curriculum. Invalid, so (b) goes. Answer (d)."
+   ],
+   "needs": "The passage describes a gap between ability and expectation; it proposes no remedy.",
+   "watch": "2 sounds like a sensible reform, but a fix the passage never raises is not assumed by it.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "22": {
+   "kind": "route",
+   "start": "Central idea: the passage sets expectations beside ability.",
+   "steps": [
+    "Families expect high school and college and few want farming, yet many class 8 children cannot read simple texts or divide. The answer must carry that mismatch.",
+    "(a) poverty, (b) monetary incentives and (d) the demographic dividend are never mentioned. Answer (c)."
+   ],
+   "needs": "A central idea covers the whole passage: here, the gap between what children expect and what they can do.",
+   "watch": "(d) twists \"hardly anyone wants to go back to agriculture\" into a claim that some should.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "23": {
+   "kind": "route",
+   "start": "The author's view has two halves: truth, the old duty, and social responsibility, the modern one.",
+   "steps": [
+    "Newton and Galileo owed only the truth; the social sense began with the industrial revolution. The answer must keep both.",
+    "(a) scientists' commitment and (b) public awareness are never discussed. (c) reverses the link: the revolution started the social view of science, not the other way round. Answer (d)."
+   ],
+   "needs": "Old duty: truth. Modern addition: social responsibility.",
+   "watch": "(c) sounds like textbook history, but it is not what the passage says about science.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "24": {
+   "kind": "route",
+   "start": "The given letters show BBCD: try blocks of five.",
+   "steps": [
+    "Split the 20 places: A_BCD | _BBCD | ABC_D | ABC_D.",
+    "Block 2 must be ABBCD: each block is ABCD with one letter doubled, A in block 1, B in block 2.",
+    "The double moves on: ABCCD, ABCDD. Blanks A, A, C, D. Answer (c)."
+   ],
+   "needs": "Each block doubles one letter, one letter later each time.",
+   "watch": "(d) swaps the last two blanks, doubling D before C.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "25": {
+   "kind": "route",
+   "start": "Profit shares first: they add to 2,000 and differ by 400, so ₹1,200 and ₹800, a ratio of 3 : 2.",
+   "steps": [
+    "Shares go by capital × months: 8P : 10Q = 3 : 2, so 16P = 30Q and P : Q = 15 : 8.",
+    "The gap of 7 parts is ₹14,000, so a part is ₹2,000 and P = ₹30,000. Answer (a)."
+   ],
+   "needs": "Profit is shared in the ratio of capital × time.",
+   "watch": "Ignoring the months gives P : Q = 3 : 2 and P = ₹42,000, not offered: the months matter.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "26": {
+   "kind": "route",
+   "start": "Take R = 100.",
+   "steps": [
+    "Q = 80 and P = 64.",
+    "R is 36 more than P; as a share of P, 36/64 = 9/16 = 56.25%. Answer (b)."
+   ],
+   "needs": "\"More than P\" is measured on P.",
+   "watch": "36 is the fall from R measured on 100; measured on the smaller 64 it is bigger.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "27": {
+   "kind": "route",
+   "start": "Compare the two results: x/4 against the correct 4x.",
+   "steps": [
+    "x/4 is 1/16 of 4x, so the result loses 15/16 of itself.",
+    "15/16 = 93.75%. Answer (d)."
+   ],
+   "needs": "Percentage change is measured on the correct result.",
+   "watch": "Measured on the wrong result x/4, the gap would be 1500%.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "28": {
+   "kind": "route",
+   "start": "Turn passes into failures: 20% failed English, 30% failed Hindi, 15% failed both.",
+   "steps": [
+    "Failed only English = 20 − 15 = 5. Failed only Hindi = 30 − 15 = 15.",
+    "Failed exactly one = 5 + 15 = 20%. Answer (b)."
+   ],
+   "needs": "Only A = A − both.",
+   "watch": "35% (d) counts everyone who failed at least one subject.",
+   "moves": [
+    "draw-it",
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "29": {
+   "kind": "route",
+   "start": "\"n years back I was as old as you are now\": n is the age gap, F − S.",
+   "steps": [
+    "F = 4(S − n) = 4(S − F + S), so 5F = 8S and F : S = 8 : 5.",
+    "130 in 8 : 5 gives 80 and 50: a gap of 30. Answer (a)."
+   ],
+   "needs": "The son's age n years back is S − n.",
+   "watch": "Four times the son's age now (F = 4S) gives 104 and 26, not offered: it is his age n years back.",
+   "unsure": "Unsure? Try (a): ages 80 and 50; 30 years back the son was 20, and 4 × 20 = 80.",
+   "moves": [
+    "one-equation",
+    "ratios"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "30": {
+   "kind": "route",
+   "start": "Statement 2, the surest: a metric tonne is 1,000 kg.",
+   "steps": [
+    "2 right: (c) goes.",
+    "3: a hectare is 100 m × 100 m = 10,000 m². Right: (a) goes.",
+    "1: 1 m³ is 10⁶ cm³ and a litre is 1,000 cm³, so 1,000 litres. Right. Answer (d)."
+   ],
+   "needs": "1 litre = 1,000 cm³.",
+   "moves": [
+    "cut-twice"
+   ],
+   "time": 20,
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "31": {
+   "kind": "route",
+   "start": "Statement 1: is survival without science ever discussed?",
+   "steps": [
+    "It is not, so 1 is not conveyed: (a) and (c) go.",
+    "2: the passage ends by asking whether conflict comes from science or whether the fault lies elsewhere. A question is no emphatic claim that science decides our destiny. Not conveyed: (b) goes. Answer (d)."
+   ],
+   "needs": "\"Emphatically conveyed\" needs the author to say it, not just raise it.",
+   "watch": "2 echoes the epigram, but the author's point is that science and mankind cannot be separated, not that science rules.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "32": {
+   "kind": "route",
+   "start": "Assumption 1 and its word \"inevitable\".",
+   "steps": [
+    "The passage only asks whether conflict is the inevitable result of science, and hints the fault lies elsewhere. 1 is invalid: (a) and (c) go.",
+    "2: the overlooked truth is that science cannot be divorced from mankind, so it is what people make of it. Valid, so (d) goes. Answer (b)."
+   ],
+   "needs": "Science is not an abstract third party to praise or blame.",
+   "watch": "1 copies the passage's own words, but they sit in a question, not a claim.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "33": {
+   "kind": "route",
+   "start": "Find the pair of opposites in the passage: \"parochial\" and \"universal\".",
+   "steps": [
+    "The merchant learns what is parochial and what is universal in his goods: justice, love, honour, valid everywhere but locally moulded. Parochial means local.",
+    "(a), (b) and (d) are pairs the passage never contrasts. Answer (c)."
+   ],
+   "needs": "Parochial means local.",
+   "watch": "\"Foreign land\" may pull you to (b), but the contrast drawn is between values, not peoples.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "34": {
+   "kind": "route",
+   "start": "Assumption 3 and its words \"resolve differences\".",
+   "steps": [
+    "The passage speaks of the traveller learning to live at ease among others, never of settling other people's disputes. 3 is invalid.",
+    "(b), (c) and (d) all include 3 and go, so 1 and 2 never have to be judged. Answer (a)."
+   ],
+   "needs": "Travel's gain is learning common values, to live at ease among one's fellows.",
+   "watch": "\"At ease among their fellows\" is about the traveller's own comfort, not mediating between people.",
+   "moves": [
+    "stay-in-passage",
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "35": {
+   "kind": "route",
+   "start": "A number plus its reverse is 11 × (sum of digits).",
+   "steps": [
+    "X + Y = 99, the greatest two-digit number, so the digits add to 9.",
+    "Y must be two-digit too, so no digit is 0: 90 goes. X is 18, 27, 36, 45, 54, 63, 72 or 81: eight. Answer (d)."
+   ],
+   "needs": "10a + b + 10b + a = 11(a + b).",
+   "watch": "Counting 90 (reverse 09) gives 9, which is not offered.",
+   "moves": [
+    "one-equation",
+    "list-cases"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "36": {
+   "kind": "route",
+   "start": "Only women and boys matter: 4 women weigh as much as 6 boys.",
+   "steps": [
+    "4 × 63 = 252 kg.",
+    "252 ÷ 6 = 42 kg. Answer (b)."
+   ],
+   "needs": "Equal totals let you move between groups.",
+   "watch": "Girls and men are distractors.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "37": {
+   "kind": "route",
+   "start": "The hands meet about every 65 minutes, so roughly once an hour: list the times.",
+   "steps": [
+    "From 10:00: about 10:54, then 12:00 exactly (the meeting due between 11 and 12 falls at 12), then about 1:05.",
+    "The next is about 2:10, after 2 p.m. Three meetings. Answer (a)."
+   ],
+   "needs": "The hands coincide every 65 5/11 minutes: 11 times in 12 hours, not 12.",
+   "watch": "One meeting per hour for four hours gives 4, option (b).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "38": {
+   "kind": "route",
+   "start": "2025 is an ordinary year: find the next ordinary year starting on its weekday.",
+   "steps": [
+    "An ordinary year moves the start day by 1, a leap year by 2.",
+    "Running total: 2026: 1, 2027: 2, 2028: 3, 2029: 5 (2028 is a leap year), 2030: 6, 2031: 7, a full week.",
+    "2031 is not a leap year either. Answer (c)."
+   ],
+   "needs": "A calendar repeats when the year starts on the same weekday and has the same leap status.",
+   "watch": "Forget 2028's extra day and the count lands on 2032, which is not offered: a sign to recount.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "39": {
+   "kind": "route",
+   "start": "Think odd and even only: s is an even factor in statements 1 and 2.",
+   "steps": [
+    "1: a product with the even s in it is even. Right: (b) goes.",
+    "2: s is again a factor, so even. Right: (c) goes.",
+    "3: q + r and p + s are each odd + even, so odd, and odd × odd is odd. Right. Answer (d)."
+   ],
+   "needs": "Odd ± even is odd; one even factor makes a product even.",
+   "unsure": "Doubt a step? Put p = 1, q = 3, r = 2, s = 4: the three values are 12, −36 and 125.",
+   "moves": [
+    "unit-digit",
+    "cut-twice"
+   ],
+   "time": 45,
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "40": {
+   "kind": "route",
+   "start": "Use angle = |30H − 5.5M|.",
+   "steps": [
+    "H = 4, M = 25: |120 − 137.5| = 17.5°. Answer (c)."
+   ],
+   "needs": "The minute hand moves 6° a minute, the hour hand 0.5°, so 12.5° in 25 minutes.",
+   "watch": "12.5° (a) is only how far the hour hand has moved past 4.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "41": {
+   "kind": "route",
+   "start": "Statement 1: it restates the passage's opening line.",
+   "steps": [
+    "Classrooms put fixed duration over learning effectiveness. 1 is valid: (b) and (d) go.",
+    "2: every learner gets the same lectures, the same way, for the same time. That is one size for all. Valid, so (a) goes. Answer (c)."
+   ],
+   "needs": "Same lectures, same way, same duration for everyone.",
+   "watch": "\"Stamp out all differentiation\" sounds absolute while outcomes still differ; the key reads it as the teaching, which makes no allowance for different learners.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "42": {
+   "kind": "route",
+   "start": "Assumption 2 against the passage's figure: 10 percent employability.",
+   "steps": [
+    "A system that leaves most learners behind cannot be assumed to give enough skilled workers. 2 is invalid: (b) and (c) go.",
+    "1: the passage says repeating the classroom script will not work, so it wants change; the unorganized sector is never mentioned. Invalid, so (a) goes. Answer (d)."
+   ],
+   "needs": "An assumption cannot contradict the author's main point.",
+   "watch": "Both bring in outside ideas (unorganized sector, demographic dividend) to sound informed.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "43": {
+   "kind": "route",
+   "start": "Assumption 2: look for \"respect\" or \"modern times\" in the passage.",
+   "steps": [
+    "Neither is there; the passage is about conflict and not confiding. 2 is invalid: (b) and (c) go.",
+    "1: parents' solicitude hides love of power and their views are dogmatic, so the young seldom confide in them. Dominating and assertive fits. Valid, so (d) goes. Answer (a)."
+   ],
+   "needs": "Dogmatic parents; the young go their own way in secret.",
+   "watch": "Not confiding is not disrespect: 2 reads more into the secrecy than the passage says.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "44": {
+   "kind": "route",
+   "start": "Central idea: who does the passage fault, and how strongly?",
+   "steps": [
+    "(c) nuclear families are never mentioned. (d) blames adolescents, but the passage faults the parents. Both go.",
+    "(b) says parents' involvement is \"unnecessary\": too strong, since the passage criticises how they get involved, not whether. Answer (a)."
+   ],
+   "needs": "The young seldom confide in dogmatic parents, so parents are of little help then.",
+   "watch": "(a) and (b) are close: the cautious \"may not be of much help\" fits, the absolute \"unnecessary\" does not.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "45": {
+   "kind": "route",
+   "start": "Count 5s place by place: units, then tens.",
+   "steps": [
+    "Units: 5, 15, … 255, one in every ten: 26.",
+    "Tens: 50 to 59, 150 to 159 and 250 to 259: 30.",
+    "No page reaches 500, so no hundreds. 26 + 30 = 56. Answer (b)."
+   ],
+   "needs": "Pages like 55 have two fives, one counted in each place.",
+   "watch": "Stopping the units count at 245 gives 25 and 55, option (a): 255 is within 260.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "46": {
+   "kind": "route",
+   "start": "After a lone first 1, the terms come in falling blocks: (1), (2, 1), (3, 2, 1) and so on.",
+   "steps": [
+    "Blocks 1 to 6 hold 21 terms and add to 1 + 3 + 6 + 10 + 15 + 21 = 56. With the lone 1: 22 terms, 57.",
+    "Six more from (7, 6, 5, …): 7 + 6 + 5 + 4 + 3 + 2 = 27.",
+    "57 + 27 = 84. Answer (b)."
+   ],
+   "needs": "The block k, …, 1 has k terms and adds to k(k + 1)/2.",
+   "watch": "Taking the whole 7-block, with its last 1, gives 85, option (c): count terms before adding.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "47": {
+   "kind": "route",
+   "start": "Take Q = 100.",
+   "steps": [
+    "R is 20% more: 120. P is 25% more than R: 150.",
+    "370 units = ₹3,330, so a unit is ₹9 and P = ₹1,350. Answer (d)."
+   ],
+   "needs": "Chain the percentages from the article everything else is measured from.",
+   "watch": "P is 25% above R, not above Q.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "48": {
+   "kind": "route",
+   "start": "The tens column: A + C plus any carry must end in C and carry 1 into the hundreds.",
+   "steps": [
+    "So A + C + carry = 10 + C, which means A + carry = 10.",
+    "The carry from the units is 0 or 1 and A is one digit, so the carry is 1 and A = 9. Answer (a)."
+   ],
+   "needs": "A column carry is at most 1 when two numbers are added.",
+   "watch": "B, D and E stay unknown, but only A is asked: (d) is the trap. Example: 98 + 25 = 123.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "49": {
+   "kind": "route",
+   "start": "Fix z first: 3z is the smallest term and everything must stay at 7 or below.",
+   "steps": [
+    "z = 2 makes 2y > 6, so 2y is 8 or more and x cannot exceed it. Only z = 1.",
+    "z = 1: 2y > 3 and 2y < 7, so y is 2 or 3.",
+    "y = 2: x = 5, 6, 7. y = 3: x = 7. Four triplets. Answer (d)."
+   ],
+   "needs": "The signs are strict: x > 2y, not x ≥ 2y.",
+   "watch": "y = 3 gives 2y = 6, which still leaves x = 7: missing it gives three, option (c).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "50": {
+   "kind": "route",
+   "start": "Turn the condition into one equation in o, m and a.",
+   "steps": [
+    "4o + 6m + 8a = 2o + 4m + 10a, so o + m = a: statement 2, right. (a) and (d) go.",
+    "1: the second basket minus the first is a − o − m = 0, so they are equal. Right. Answer (c)."
+   ],
+   "needs": "Subtract one basket from the other instead of pricing each.",
+   "watch": "Prices cannot be found, which tempts (d); the statements need only o + m = a.",
+   "unsure": "Check: o = m = 1, a = 2 makes both sides of each equation 26.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 45,
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "51": {
+   "kind": "route",
+   "start": "The scientists' own summary: carbon dioxide is converted into stone.",
+   "steps": [
+    "The point is where the carbon dioxide ends up: locked in rock. Storing carbon away like that is carbon sequestration.",
+    "(a) cost and commercial limestone are never raised. (c) the calcium and magnesium are used up forming limestone, not extracted. (d) the acid is only a step on the way. Answer (b)."
+   ],
+   "needs": "Carbon dioxide reacts with basalt to form limestone: the gas becomes stone.",
+   "watch": "(a), (c) and (d) each seize a by-product or a step, not the result.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "52": {
+   "kind": "route",
+   "start": "Assumption 1: meltwater feeds phytoplankton.",
+   "steps": [
+    "Meltwater nutrients drive high phytoplankton growth, the productivity the passage measures. 1 is valid: (b) and (d) go.",
+    "2: icebergs store up to 20 percent of Southern Ocean carbon; the official key reads that as bearing on climate and fisheries. (a) goes. Answer (c)."
+   ],
+   "needs": "Meltwater boosts phytoplankton growth.",
+   "watch": "Contested: \"climate change\" and \"world fisheries\" are not in the passage; a strict reading keeps only 1, giving (a).",
+   "unsure": "Sure only of 1? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "53": {
+   "kind": "route",
+   "start": "Strike what the passage never raises, then test (b).",
+   "steps": [
+    "(a) weeds: the caterpillars eat corn, a crop. (d) genetic modification is never mentioned. Both go.",
+    "(b) \"clinically useful\" means human medicine; the passage is about plant responses to pathogens. It goes.",
+    "Learning which compounds switch off a plant's defences points to crop protection that works with the plant's own defences. Answer (c)."
+   ],
+   "needs": "Frass switches off corn's insect defence.",
+   "watch": "\"Fungi or bacteria\" pulls towards (b), but plants, not patients, are the subject.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "54": {
+   "kind": "route",
+   "start": "Write both as powers of 2: 32⁵ = 2²⁵.",
+   "steps": [
+    "2²⁵ + 2²⁷ = 2²⁵(1 + 4) = 2²⁵ × 5.",
+    "It holds 2 and 5, so 10 divides it. Answer (c)."
+   ],
+   "needs": "Its only prime factors are 2 and 5, so 3, 7 and 11 are out.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "55": {
+   "kind": "route",
+   "start": "Start from the smallest k and list pairs with p < q.",
+   "steps": [
+    "k = 3: (1, 2). k = 4: (1, 3) only.",
+    "k = 5: (1, 4) and (2, 3), two pairs. Answer (c)."
+   ],
+   "needs": "p < q is strict.",
+   "watch": "(2, 2) fails p < q, so k = 4 is still unique.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "56": {
+   "kind": "route",
+   "start": "Solve with a start facing North, then turn the answer round.",
+   "steps": [
+    "North 100, left (West) 100, left (South) 300, right (West) 100: the office ends 200 m West and 200 m South, exactly South-West.",
+    "The real office is North-East, the opposite way, so turn the whole path 180°: North becomes South. Answer (c)."
+   ],
+   "needs": "Turning the start direction turns the whole path by the same angle.",
+   "watch": "Facing South, a right turn is West, not East.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "57": {
+   "kind": "route",
+   "start": "Track only the facing direction; the distances do not matter.",
+   "steps": [
+    "Facing West, a left turn faces South.",
+    "Clockwise from South: 90° is West, 180° North, 225° North-East. Answer (d)."
+   ],
+   "needs": "Clockwise runs North, East, South, West; 45° is half a quarter-turn.",
+   "watch": "Turning 225° anticlockwise ends North-West, option (c).",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "58": {
+   "kind": "route",
+   "start": "Conclusion I: producing the most says nothing about selling abroad.",
+   "steps": [
+    "I does not follow: the milk may be used at home. (a) and (c) go.",
+    "II does not follow either: the statement is about production, not imports. Answer (d)."
+   ],
+   "needs": "A conclusion must follow from the statement alone; trade is not mentioned.",
+   "watch": "Whether a conclusion is true in real life is not the test: ask only whether the statement forces it.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "time": 20,
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "59": {
+   "kind": "route",
+   "start": "Statement I alone: m + n > mn for natural numbers.",
+   "steps": [
+    "That is (m − 1)(n − 1) < 1, so one of them is 1; with m > n, n = 1 and m is free. Not enough.",
+    "II alone: mn = 24 has several pairs. Not enough.",
+    "Together: n = 1 and m = 24. Both are needed. Answer (c)."
+   ],
+   "needs": "For natural numbers, m + n > mn only if one of them is 1.",
+   "watch": "I looks empty but fixes n = 1: test it before dismissing it.",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "60": {
+   "kind": "route",
+   "start": "Time = size ÷ rate: one fact sits in each statement.",
+   "steps": [
+    "I gives only the size, II only the rate: neither alone. (a) and (b) go.",
+    "Together, 12 MB ÷ 2.4 KB/s gives a definite time. Answer (c)."
+   ],
+   "needs": "In data sufficiency the value itself is not needed, only that a single one exists.",
+   "watch": "Megabytes against kilobytes is a unit conversion, not missing data: it does not make (d) right.",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "61": {
+   "kind": "route",
+   "start": "The last sentence: a responsible media circulates reality without distortion.",
+   "steps": [
+    "(b) calls fake news, a distortion, inherent: it contradicts that line. (c) restrictions on expression and (d) controlling media and leaders are never discussed. All three go.",
+    "(a) is the closing line in other words. Answer (a)."
+   ],
+   "needs": "The crux sits in the closing sentence: no distortion of the real.",
+   "watch": "(c) sounds like a democratic principle, but the passage is about media responsibility, not freedom without limits.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "62": {
+   "kind": "route",
+   "start": "The warning words: personal data gathered \"with or without our agreement\".",
+   "steps": [
+    "The passage is critical: connected devices let firms collect data without consent and turn the home into a storefront.",
+    "(a) capital expenditure is never discussed. (b) praises data gathering, against the passage's tone. (c) comfort is not mentioned, and is the opposite of its concern. Answer (d)."
+   ],
+   "needs": "Data taken without consent through home devices: a privacy risk.",
+   "watch": "(b) builds on the passage's own idea, knowing consumer behaviour, but flips a warning into praise.",
+   "moves": [
+    "stay-in-passage",
+    "widest-supported"
+   ],
+   "status": "checked"
+  },
+  "63": {
+   "kind": "route",
+   "start": "The \"if we are to avoid\" clause: the bad outcomes are avoidable.",
+   "steps": [
+    "Frugal strategies avoid an economic dead end and affluence for a small elite. (d) calls degradation and inequality inevitable: it goes.",
+    "(a) makes sustainability hostile to growth and (b) makes degradation the route out of poverty: both reverse the passage.",
+    "Sustainability as the condition for lasting, shared growth. Answer (c)."
+   ],
+   "needs": "Resource-frugal growth avoids a dead end and an elite-only affluence.",
+   "watch": "(d) reuses the passage's worries but drops its point that they can be avoided.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "64": {
+   "kind": "route",
+   "start": "Start from II: xy = 12 gives only six ordered pairs.",
+   "steps": [
+    "I alone: x/y odd fits (3, 1), (5, 1) and more. II alone: (1, 12), (2, 6), (3, 4) and their reverses. Neither enough.",
+    "Together, x/y must be an odd whole number: 12/1 = 12 is even; 4/3, 3/4, 2/6 and 1/12 are not whole; only 6/2 = 3. Answer (c)."
+   ],
+   "needs": "Odd and even apply only to whole numbers.",
+   "watch": "Missing that 12/1 = 12 is even leaves two pairs and points to (d).",
+   "moves": [
+    "alone-then-together",
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "65": {
+   "kind": "route",
+   "start": "\"X gets 4/5 of the others\" means X gets 4/9 of the total.",
+   "steps": [
+    "I alone: X = 4/9; Y and Z share 5/9 in any split. Not enough.",
+    "II alone: Y = 2/9; X could be 1/9, below Y, or more. Not enough.",
+    "Together: X = 4/9, Y = 2/9, Z = 3/9, so Y is least. Answer (c)."
+   ],
+   "needs": "A gets p/q of the rest means A gets p/(p + q) of the total.",
+   "moves": [
+    "alone-then-together",
+    "ratios"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "66": {
+   "kind": "route",
+   "start": "The question asks how many students: look for any count.",
+   "steps": [
+    "I gives the highest and lowest marks, not the class size.",
+    "II adds nothing: 70 and 50 average 60, so removing them leaves the average at 60 whatever the size.",
+    "A class of 3 (70, 60, 50) or 4 (70, 60, 60, 50) fits both. Answer (d)."
+   ],
+   "needs": "Removing two marks whose average equals the class average leaves the average unchanged.",
+   "watch": "II sounds like a new clue but follows from I: (c) is the trap.",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "67": {
+   "kind": "route",
+   "start": "A prime sum rules out 2: with it, three distinct primes add to an even number.",
+   "steps": [
+    "I alone (sum below 23): odd-prime sets give 15, 19, 21 and 21; only 19 is prime, so 3, 5, 11. Enough.",
+    "II alone: 3 + 5 + 11 = 19 and 5 + 7 + 11 = 23 both fit. Not enough. Answer (a)."
+   ],
+   "needs": "Three odd primes add to an odd number.",
+   "watch": "3 + 5 + 13 and 3 + 7 + 11 give 21, not prime: check each sum.",
+   "unsure": "Sure I alone gives 3, 5, 11 but no time to test II? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "alone-then-together",
+    "list-cases"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "68": {
+   "kind": "route",
+   "start": "Add the two statements: 3x + 3y is an integer.",
+   "steps": [
+    "I alone: x = 0.5, y = 0 gives x + y = 0.5; x = 1, y = 0 gives 1. Not enough. II alone, the same.",
+    "Together, x + y is a whole number or a third of one: x = y = 1/3 gives 2x + y = 1 and x + 2y = 1, but x + y = 2/3. Answer (d)."
+   ],
+   "needs": "3(x + y) an integer leaves x + y a whole number of thirds.",
+   "watch": "Adding gives 3(x + y), not x + y: do not stop at (c).",
+   "moves": [
+    "alone-then-together",
+    "take-100"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "69": {
+   "kind": "route",
+   "start": "p + r = 34 and both are above 16, so each lies between 16 and 18.",
+   "steps": [
+    "I alone: p ≤ r gives p ≤ 17, so 16.5 is possible. Not enough.",
+    "II alone: r ≤ p gives p ≥ 17, so 17.5 is possible. Not enough.",
+    "Together, p = r = 17. Answer (c)."
+   ],
+   "needs": "\"Not more than\" and \"not less than\" together mean equal.",
+   "watch": "The key does not assume whole-rupee prices; with whole rupees either statement alone gives p = 17, which is (b).",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "70": {
+   "kind": "route",
+   "start": "Add the two statements and see what is left.",
+   "steps": [
+    "I: P + Q = R + S. II: P + S > Q + R. Neither alone compares P with Q.",
+    "Adding them gives 2P > 2R: P beats R, not Q.",
+    "P, Q, R, S = 6, 4, 3, 7 fits both with P > Q; 5, 6, 4, 7 fits with P < Q. Answer (d)."
+   ],
+   "needs": "Two cases that fit every condition but answer differently show the data is not enough.",
+   "watch": "P > R looks like progress but answers a different question: (c) is the trap.",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "71": {
+   "kind": "route",
+   "start": "The ending: poetry sides with plural reality against tyranny and answers power with defiance.",
+   "steps": [
+    "(c) romance and feeling are never mentioned. (b) the passage never says science or religion reveal truth, only that absolute truth is of little use to poetry. Both go.",
+    "(a) speaks of human imperfection; the passage speaks of reality's contradictions. It goes. Defiance against tyranny and arrogant power is resistance. Answer (d)."
+   ],
+   "needs": "Absolute truth turns tyrannical; poetry proposes humility and defiance.",
+   "watch": "(a) borrows \"imperfections\" from the passage but moves it from reality to humans.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "72": {
+   "kind": "route",
+   "start": "Assumption 2 against the author's point: petals and perfume serve pollination.",
+   "steps": [
+    "The author calls beauty a by-product and stresses the flower's use in drawing insects. 2 reverses that: invalid, so (b) and (c) go.",
+    "1: \"Nature's luxury\" means made without purpose, but the author gives the flower a clear function. Invalid, so (a) goes. Answer (d)."
+   ],
+   "needs": "A flower's display is for the insect, so pollen is not wasted; beauty is incidental.",
+   "watch": "Both statements sound like praise of flowers, which the author pointedly declines to give.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "73": {
+   "kind": "route",
+   "start": "P = 10a + b, Q = 10b + a: the sum is 11(a + b), the difference 9 times the digit gap.",
+   "steps": [
+    "I alone says only a > b: the difference could be 9, 18, 27 or more. Not enough.",
+    "II alone, a the larger digit: 11(a + b) = (11/6) × 9(a − b) gives 2(a + b) = 3(a − b), so a = 5b: ages 51 and 15. Difference 36. Answer (a)."
+   ],
+   "needs": "Both ages are above 10, so neither digit is 0 and b = 1, a = 5 is the only fit.",
+   "watch": "I is needed only to say who is older, which is not asked: (c) is the trap.",
+   "moves": [
+    "alone-then-together",
+    "one-equation"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "74": {
+   "kind": "route",
+   "start": "Read the main statement as: at least one of Director and Producer.",
+   "steps": [
+    "SP: not a Producer, so he must be a Director. Valid.",
+    "RQ: not a Director, so he must be a Producer. Valid. Answer (c)."
+   ],
+   "needs": "With \"A or B\", ruling out one forces the other.",
+   "watch": "Going from one to the denial of the other (P to S) needs an exclusive \"either-or\"; SP and RQ hold on either reading.",
+   "moves": [
+    "cut-twice"
+   ],
+   "time": 30,
+   "judge": [
+    {
+     "label": "SP",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "RQ",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "75": {
+   "kind": "route",
+   "start": "Rewrite the whole expression first, all signs at once.",
+   "steps": [
+    "10 + 30 − 100 × 50 ÷ 25 becomes 10 − 30 × 100 ÷ 50 + 25.",
+    "BODMAS: 30 × 100 ÷ 50 = 60, and 10 − 60 + 25 = −25. Answer (d)."
+   ],
+   "needs": "Multiply and divide before adding and subtracting.",
+   "watch": "Working left to right without BODMAS gives −15, option (c).",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "76": {
+   "kind": "route",
+   "start": "Decode: P is >, Q is <, R is ≤ (not greater), S is ≥ (not less), T is =.",
+   "steps": [
+    "1: 2x ≥ 3y gives 6x ≥ 9y, and 3x = 4z gives 6x = 8z. So 9y ≤ 8z, and 9y > 8z is false. (a) and (c) go.",
+    "2: x < 2y and y ≤ z give only x < 2z. x = 8, y = z = 5 fits both, yet x > z. False. Answer (d)."
+   ],
+   "needs": "Scale both relations to a common term (6x here) before comparing.",
+   "watch": "In 2, the 2 in front of y is the catch: x < 2z is not x ≤ z.",
+   "moves": [
+    "one-equation",
+    "cut-twice"
+   ],
+   "time": 90,
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "77": {
+   "kind": "route",
+   "start": "Try the product of alphabet positions.",
+   "steps": [
+    "ABCD = 1 × 2 × 3 × 4 = 24; EFGH = 5 × 6 × 7 × 8 = 1680. It fits.",
+    "IJKL = 9 × 10 × 11 × 12 = 90 × 132 = 11880. Answer (a)."
+   ],
+   "needs": "I to L are letters 9 to 12.",
+   "watch": "Every option ends in 0: multiply.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "78": {
+   "kind": "route",
+   "start": "Compare POT with ATOP: TOP is POT reversed, with A in front.",
+   "steps": [
+    "Check TRAP: reversed it is PART, and with A, APART. The rule holds.",
+    "ARENA reversed is ANERA; with A in front, AANERA. Answer (d)."
+   ],
+   "needs": "Reverse the word, then put A in front.",
+   "watch": "(b) AANREA and (c) AANEAR scramble the middle: reverse letter by letter.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "79": {
+   "kind": "route",
+   "start": "Take differences: 11, 25, 45, then two unknown steps up to 258.",
+   "steps": [
+    "Second differences: 14, 20, rising by 6, so next 26 and then 32.",
+    "Next difference 45 + 26 = 71, so ∗ = 84 + 71 = 155.",
+    "Check: 155 + 71 + 32 = 258. Answer (b)."
+   ],
+   "needs": "The terms are n³ + n² + n: the 5th is 125 + 25 + 5 = 155.",
+   "watch": "Test the rule on 258 before marking: (a) 150 and (c) 160 sit close.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "80": {
+   "kind": "route",
+   "start": "Q − S = 2S means Q = 3S: only (S, Q) = (4, 12) or (5, 15).",
+   "steps": [
+    "S = 4: T = R + 7 from 5, 10, 15 gives 12 (Q's), 17 or 22. Fails.",
+    "S = 5: T = R + 8 from 4, 10, 12 gives R = 4, T = 12, so P = 10.",
+    "P + R − T = 10 + 4 − 12 = 2. Answer (b)."
+   ],
+   "needs": "Start from the condition with fewest fits.",
+   "watch": "Five letters and two equations look underdetermined, but only one assignment fits: (d) is the trap.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 75,
+   "status": "checked"
+  }
+ }
+}

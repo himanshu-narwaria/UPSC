@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { AnswerPanel } from '../components/AnswerPanel'
 import { PassageBlock, QuestionBody, QuestionMeta } from '../components/QuestionBody'
@@ -29,6 +29,9 @@ export default function Practice() {
   const [optionsShown, setOptionsShown] = useState(false)
   const [flash, setFlash] = useState<'' | 'right' | 'wrong'>('')
   const [marks, setMarks] = useState<Record<string, Mark>>({})
+  // how long this question took, for the Quick solve's time target (shown, not saved)
+  const shownAt = useRef(Date.now())
+  const [took, setTook] = useState<Record<string, number>>({})
 
   const update = useCallback((s: Session) => {
     saveSession(s)
@@ -51,6 +54,7 @@ export default function Practice() {
     setPeeked(false)
     setOptionsShown(false)
     setFlash('')
+    shownAt.current = Date.now()
     window.scrollTo(0, 0)
   }, [q?.id])
 
@@ -79,6 +83,8 @@ export default function Practice() {
       if (original) actions.answerTwin(q, original, selected, confidence, marks)
       else actions.answer(q, selected, confidence, session.kind === 'revision' ? 'revision' : 'practice', marks)
       const result = judge(q, selected)
+      const secs = Math.round((Date.now() - shownAt.current) / 1000)
+      setTook((t) => ({ ...t, [q.id]: secs }))
       setFlash(result === true ? 'right' : result === false ? 'wrong' : '')
       update({ ...session, answered: { ...session.answered, [q.id]: { choice: selected, confidence, marks } } })
       // on a phone the verdict lands below the screen: bring it into view, above the Next bar
@@ -352,7 +358,7 @@ export default function Practice() {
             </div>
           )}
 
-          {revealed && <AnswerPanel q={q} choice={shownChoice} />}
+          {revealed && <AnswerPanel q={q} choice={shownChoice} took={took[q.id]} />}
           {readOnly && !done && <p className="muted small">You left this one blank in the mock.</p>}
         </article>
       </div>

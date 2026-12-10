@@ -375,7 +375,9 @@ if (only.includes('C')) {
       for (let tries = 0; tries < 8; tries++) {
         const show = page.getByRole('button', { name: /^Show options/ })
         if (await show.count()) await show.click({ force: true }).catch(() => {})
-        await page.locator('.option').first().click({ force: true, timeout: 2000 }).catch(() => {})
+        // on a tall question the first option can sit under the docked options panel's header, where a click at its
+        // position lands on the header: send the click to the option itself
+        await page.locator('.option').first().dispatchEvent('click', {}, { timeout: 2000 }).catch(() => {})
         await page.locator('.conf-fair').click({ force: true, timeout: 1000 }).catch(() => {})
         if (await page.waitForSelector('.answer-panel', { timeout: 1500 }).then(() => true, () => false)) {
           await page.getByRole('button', { name: /Next|Finish/ }).click({ force: true })

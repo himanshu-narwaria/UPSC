@@ -15,6 +15,7 @@ import './styles/r3-sync.css'
 import './styles/r3-learning.css'
 import './styles/r3-phone.css'
 import './styles/r3-a11y.css'
+import './styles/quick-solve.css'
 
 /**
  * The app, around the first part of the question bank. Once it has drawn, the loading screen from index.html

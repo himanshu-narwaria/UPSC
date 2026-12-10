@@ -1,0 +1,1589 @@
+{
+ "key": "2025-csat",
+ "items": {
+  "1": {
+   "kind": "route",
+   "start": "Central-idea question: find the word the passage keeps returning to, \"conflict\".",
+   "steps": [
+    "Each use of the ecosystem (conservation, livelihoods, commerce) is shown harming another. The answer must carry that clash.",
+    "(a) calls biodiversity no worry, the opposite of the author's concern. (b) brings in fundamental rights, never mentioned. (d) wants commerce stopped, yet the passage credits it with boosting national income. Answer (c)."
+   ],
+   "needs": "A central idea covers the whole passage: here, competing uses of one ecosystem that worsen one another.",
+   "watch": "(b) and (d) sound like a pro-forest message, but the author takes no side among the uses.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "2": {
+   "kind": "route",
+   "start": "Assumption I and its words \"No country\".",
+   "steps": [
+    "The last line credits commercial use with boosting national income in developing countries. I contradicts it: (a) and (c) go.",
+    "II brings in rich countries sharing with poor ones, which the passage never raises. Answer (d)."
+   ],
+   "needs": "An assumption the passage contradicts, or never raises, is not valid.",
+   "watch": "II sounds like sensible policy, but true in life is not assumed here.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "3": {
+   "kind": "route",
+   "start": "Central idea: read where the passage ends up, early versus late transition.",
+   "steps": [
+    "The learning curve and path dependence are reasons; the conclusion is that moving early and gradually costs less than a late, chaotic switch. That is timing.",
+    "(a) economies of scale appear only as why costs fall, not as essential. (b) widens green innovation to all modern technology. (c) economy size is never discussed. Answer (d)."
+   ],
+   "needs": "The central idea is the conclusion the facts lead to, not one of the facts on the way.",
+   "watch": "(a) and (b) reuse the passage's own terms; each covers one sentence at most.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "4": {
+   "kind": "route",
+   "start": "Assumption II: it extends the solar example.",
+   "steps": [
+    "Solar got about 90% cheaper by learning by doing. If other green technologies follow that curve, the switch gets easier. II follows: (a) and (d) go.",
+    "I: early investment reaps benefits without much disruption; a late shift costs more. The key reads that as gains for growth and public finances in any economy, India included. Answer (c)."
+   ],
+   "needs": "An assumption may apply the passage's general claim to a case it does not name.",
+   "watch": "Dropping I because India and public finances are never named is the trap; \"most likely\" keeps both modest.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "5": {
+   "kind": "route",
+   "start": "Divide by N: 1 = 1/a + 1/b + 1/c, with a, b, c distinct and above 1.",
+   "steps": [
+    "The largest part is 1/2 (1/3 + 1/4 + 1/5 is under 1); then 1/b + 1/c = 1/2 needs 3 and 6.",
+    "So N = N/2 + N/3 + N/6: exactly the multiples of 6.",
+    "6 to 48: 8 numbers. Answer (c)."
+   ],
+   "needs": "p, q, r cannot include N itself, so they are proper factors.",
+   "watch": "1/2 + 1/4 + 1/4 fails: the factors must differ.",
+   "moves": [
+    "one-equation",
+    "list-cases"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "6": {
+   "kind": "route",
+   "start": "p − q = q − r means p + r = 2q, so p + q + r = 3q.",
+   "steps": [
+    "The question does not say the primes differ, so p = q = r is allowed and any of the 8 primes below 20 can be q.",
+    "That gives 8 different sums, 3 × 2 = 6 up to 3 × 19 = 57. More than 6. Answer (d)."
+   ],
+   "needs": "Primes below 20: 2, 3, 5, 7, 11, 13, 17, 19.",
+   "watch": "The answer is contested: read as three different primes, only 15, 21, 33 and 39 are possible, which is (a). The official answer allows equal primes.",
+   "moves": [
+    "one-equation",
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "7": {
+   "kind": "route",
+   "start": "Order them p ≤ q ≤ r; then 1/p is at least 1/3, so p is 2 or 3.",
+   "steps": [
+    "p = 3: only (3, 3, 3), sum 9.",
+    "p = 2: 1/q + 1/r = 1/2, so q is 3 or 4: (2, 3, 6) gives 11 and (2, 4, 4) gives 10.",
+    "Sums 9, 10 and 11: three values. Answer (c)."
+   ],
+   "needs": "The largest of three fractions that add to 1 is at least 1/3.",
+   "watch": "Count sums, not arrangements: (2, 3, 6) in any order is still the sum 11.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "8": {
+   "kind": "route",
+   "start": "Count months forward between terms: January to January is 12, to December 11, to October 10.",
+   "steps": [
+    "The steps shrink by one, so next is 9: October + 9 = July. (c) and (d) go.",
+    "Check July + 8 = March. Then October + 6 = April for Y, and April + 5 = September. Answer (b)."
+   ],
+   "needs": "Steps of 12, 11, 10 and so on, months forward.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "9": {
+   "kind": "route",
+   "start": "Y took 10% fewer overs, 18, so its rate is N/18.",
+   "steps": [
+    "50% higher is 1.5 × N/18 = N/12, which reaches N in exactly 12 overs whatever N is.",
+    "The last condition adds nothing, so N cannot be found. Answer (d)."
+   ],
+   "needs": "A condition that follows from the others gives no new equation.",
+   "watch": "72, 144 and 216 each fit every condition: that is the sign none of them is forced.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "10": {
+   "kind": "route",
+   "start": "Try k = 0: the price never changes, so q = p.",
+   "steps": [
+    "With k = 0, (b) gives q = 10⁴p and (d) gives q = p/10⁴: both go.",
+    "One rise and one fall multiply p by (1 + k/100)(1 − k/100) = (10⁴ − k²)/10⁴. Two rounds square it: q = p(10⁴ − k²)²/10⁸. Answer (a)."
+   ],
+   "needs": "Up k% then down k% leaves (1 − k²/10⁴) of the price.",
+   "watch": "(c) is one rise and one fall only; the question has two of each.",
+   "moves": [
+    "take-100",
+    "one-equation"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "11": {
+   "kind": "route",
+   "start": "Look for what the examples share: each State has its own challenges and its own chances to cut emissions.",
+   "steps": [
+    "Coasts, dry districts, the Himalayas, windy peninsular areas: the passage goes region by region and says these must shape the goals. So plan by State or region.",
+    "(a) turns region-level planning into each State's sole responsibility. (b) treats diversity as a bar, the opposite of planning around it. (c) the Union Government and net zero never appear. Answer (d)."
+   ],
+   "needs": "The message is region-specific planning, not who is responsible.",
+   "watch": "(a) and (d) both say State; only (d) is about where plans are shaped rather than whose job it is.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "12": {
+   "kind": "route",
+   "start": "Assumption II and its words \"much more severe\".",
+   "steps": [
+    "Coastal and Himalayan regions are examples of distinct challenges, beside dry districts; nothing ranks them worse. II goes beyond the passage: (b) and (c) go.",
+    "I: the passage sets warming's challenges beside chances to cut emissions, such as wind power, and wants both weighed in setting goals. So green energy fits into climate strategy. Answer (a)."
+   ],
+   "needs": "Distinct is not the same as worse.",
+   "watch": "Some read I as beyond the passage too; the official key reads pairing warming's challenges with wind-power chances as assuming I.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "13": {
+   "kind": "route",
+   "start": "The first sentence: insecurity, \"more than poverty\", is the most acutely felt economic problem.",
+   "steps": [
+    "The rest supports it: people just above the poverty line also face health, market and job risks, and many policies aim at those risks. (d) restates this.",
+    "(a) swaps categories. (b) is a causal link the passage never draws. (c) \"unmanageable\" is not there; policies are already at work. Answer (d)."
+   ],
+   "needs": "Inequality is the social problem; insecurity is the economic one.",
+   "watch": "(a) packs most of the passage's words into one sentence but mislabels them.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "14": {
+   "kind": "route",
+   "start": "Assumption I: the passage all but states it.",
+   "steps": [
+    "Even those just over the poverty line face several economic insecurities. I is valid: (b) and (d) go.",
+    "II: ending poverty brings peace and equality. The passage keeps inequality a separate problem and never links the two. Answer (a)."
+   ],
+   "needs": "Insecurity reaches beyond the poor; poverty is not said to cause inequality.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "15": {
+   "kind": "route",
+   "start": "Cuts for a × b × c pieces are (a − 1) + (b − 1) + (c − 1): split 60 into three close factors.",
+   "steps": [
+    "60 = 3 × 4 × 5 gives 2 + 3 + 4 = 9 cuts; 2 × 5 × 6 needs 10. I is right: (b) and (d) go.",
+    "Unpainted pieces are the inner block: (3 − 2)(4 − 2)(5 − 2) = 1 × 2 × 3 = 6. II is right. Answer (c)."
+   ],
+   "needs": "Cuts are fewest when the three factors are closest. Unpainted pieces = (a − 2)(b − 2)(c − 2).",
+   "watch": "60 is not a cube number, so the pieces are cuboids, not small cubes.",
+   "moves": [
+    "one-equation",
+    "cut-twice"
+   ],
+   "time": 60,
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "16": {
+   "kind": "route",
+   "start": "7-24-25 and 12-16-20 are Pythagorean triples: a ∗ b = √(a² + b²).",
+   "steps": [
+    "Test 65: 65² − 63² = 2 × 128 = 256 = 16². Answer (c)."
+   ],
+   "needs": "c² − b² = (c − b)(c + b).",
+   "moves": [
+    "find-pattern",
+    "try-options"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "17": {
+   "kind": "route",
+   "start": "Spending fixed: distance × price stays the same, and the mileage cancels.",
+   "steps": [
+    "New distance = 2200 ÷ 1.1 = 2000 km.",
+    "Cut = 2200 − 2000 = 200 km. Answer (b)."
+   ],
+   "needs": "A 10% price rise lets the same money buy 1/1.1 of the fuel: a cut of 1/11, not 10%.",
+   "watch": "Taking 10% of 2200 gives 220 km, option (c).",
+   "moves": [
+    "ratios"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "18": {
+   "kind": "route",
+   "start": "Remainder 3 on division by 5: N ends in 3 or 8.",
+   "steps": [
+    "Only 1068 and 1078 end in 8: (b) and (d) go.",
+    "Remainder 7 by 9: digit sums 15 and 16 leave 6 and 7. Answer (c)."
+   ],
+   "needs": "Divisor minus remainder is 2 each time, so N + 2 is a multiple of 90: 1078 is the smallest.",
+   "watch": "1082 = 1080 + 2 adds the 2 instead of subtracting it.",
+   "moves": [
+    "try-options",
+    "unit-digit"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "19": {
+   "kind": "route",
+   "start": "Follow the signs between the two letters asked about.",
+   "steps": [
+    "I: B > C < D > E turns round at C, so B and E cannot be compared. I is wrong: (a) and (c) go.",
+    "II: S = T ≤ U = V gives only S ≤ V; S may equal V. Answer (d)."
+   ],
+   "needs": "Terms compare only if every sign between them points one way; a ≤ allows equality.",
+   "watch": "In II the chain does run one way: the trap is the ≤.",
+   "moves": [
+    "cut-twice"
+   ],
+   "time": 30,
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "20": {
+   "kind": "route",
+   "start": "5 is one of the factors, and every factor is odd.",
+   "steps": [
+    "Odd × 5 ends in 5 (15, 35, 45), and each further odd factor keeps it at 5. Answer (c)."
+   ],
+   "needs": "Odd × (a number ending in 5) ends in 5; only an even factor gives 0.",
+   "watch": "No need to track unit-digit cycles: once 5 is in, nothing else matters.",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "21": {
+   "kind": "route",
+   "start": "Corollary: find the contrast the passage is built on, farm growth stalling while non-farm growth kept rising.",
+   "steps": [
+    "Whatever lifted the rest of the economy from the 1980s to the 2000s reached agriculture less. Only (a) speaks to that gap between sectors.",
+    "(b) the Green Revolution, (c) other countries and (d) migration are never mentioned, and the passage gives no cause for the stagnation. Answer (a)."
+   ],
+   "needs": "A corollary follows from what the passage shows: here, the gap between agricultural and non-agricultural growth.",
+   "watch": "\"Reforms\" is not in the passage either; (a) wins as the only option about the sector gap, not because the passage proves it.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "22": {
+   "kind": "route",
+   "start": "Both assumptions are remedies: first ask whether the passage discusses any remedy.",
+   "steps": [
+    "It only describes the gap between farm and non-farm growth; it gives no cause and no cure.",
+    "I, corporate farming and commercial crops, comes from outside: (a) and (c) go. II, free insurance and subsidies \"at par with developed countries\", is outside too, and extreme. Answer (d)."
+   ],
+   "needs": "A passage that only describes a trend assumes nothing about how it could have been fixed.",
+   "watch": "Both remedies are real policy debates, but arguable in life is not assumed in the passage.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "23": {
+   "kind": "route",
+   "start": "Follow the \"But\": tradition as a single, linear thing is now contested.",
+   "steps": [
+    "Handloom is promoted as tradition; many groups feel left out of that tradition; so many ignore handloom. The argument points to a framing wider than heritage alone.",
+    "(b) repeats the tradition case the author questions. (c) modernising units and (d) machine-made products are never discussed. Answer (a)."
+   ],
+   "needs": "The problem the author names is how handloom is framed, not the product or its economics.",
+   "watch": "(b) restates the passage's opening view, the one the author goes on to question.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "24": {
+   "kind": "route",
+   "start": "The sweeping words: \"in any manner\" in I, \"no longer appealing\" in II.",
+   "steps": [
+    "The author questions the basis of State support (tradition), not support itself. I goes too far: (a) and (c) go.",
+    "II: people ignore handloom because of how it is framed, not because the products lost appeal. Answer (d)."
+   ],
+   "needs": "The passage blames the framing, not the State's role or the products.",
+   "watch": "Questioning why the State helps is not saying it should stop.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "25": {
+   "kind": "route",
+   "start": "9 adds nothing (a multiple of 9 is a multiple of 3), so count numbers with no factor 2, 3, 5 or 7.",
+   "steps": [
+    "A composite such number has two prime factors of 11 or more, so it is at least 121: none up to 100.",
+    "So they are 1 and the primes from 11 to 97: 25 primes below 100, less 2, 3, 5 and 7, is 21.",
+    "21 + 1 = 22. Answer (c)."
+   ],
+   "needs": "There are 25 primes below 100.",
+   "watch": "Forgetting 1 gives 21, option (b).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 60,
+   "basis": [
+    {
+     "fact": "There are 25 primes below 100.",
+     "source": "Standard number fact, listable: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97."
+    }
+   ],
+   "status": "checked"
+  },
+  "26": {
+   "kind": "route",
+   "start": "Maximum of x + y: the largest of both, 8 + 7 = 15.",
+   "steps": [
+    "Minimum of x − y: the smallest x minus the largest y, 4 − 7 = −3.",
+    "15 ÷ (−3) = −5, not among (a) to (c). Answer (d)."
+   ],
+   "needs": "To make a difference small, subtract the largest value.",
+   "watch": "Taking 4 − 2 = 2 as the minimum gives 15/2, option (b).",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "27": {
+   "kind": "route",
+   "start": "Parity: if p and k are both odd, p² + k is even, so p = 2 or k = 2.",
+   "steps": [
+    "p = 2: 4 + k is a prime below 30 for k = 3, 7, 13, 19 (7, 11, 17, 23); not for 2, 5, 11, 17, 23 (6, 9, 15, 21, 27).",
+    "k = 2: p = 3 gives 11, a prime, so 2 counts too.",
+    "k can be 2, 3, 7, 13 or 19: five values. Answer (b)."
+   ],
+   "needs": "2 is the only even prime; odd + odd is even.",
+   "watch": "Stopping after p = 2 gives four values, option (a); k = 2 comes from p = 3.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "28": {
+   "kind": "route",
+   "start": "1001 = 7 × 11 × 13: each prime must appear in some number (LCM) but not in all three (HCF).",
+   "steps": [
+    "List sets: {7, 11, 13}; {1, 7, 143}, {1, 11, 91}, {1, 13, 77}; {1, 7, 1001}, {1, 11, 1001}, {1, 13, 1001}.",
+    "That is 7; {7, 11, 91} and {7, 13, 77} make 9. More than 8, so stop. Answer (d)."
+   ],
+   "needs": "Every number in the set divides 1001.",
+   "watch": "No full count is needed (it is 32 sets of three different numbers): passing 8 settles it.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "29": {
+   "kind": "route",
+   "start": "Write it out: (100P + 30 + R) − (10P + S) = 110P + T, so 30 + R − S − T = 20P.",
+   "steps": [
+    "The left side lies between 13 and 37, so P = 1 and S + T = R + 10.",
+    "Digits avoid 1 and 3, and T < 6, so T is 2, 4 or 5. T = 2 needs R = 1: no. T = 4: R = 2, S = 8.",
+    "T = 5: (R, S) = (2, 7) or (4, 9). Three pairs. Answer (b)."
+   ],
+   "needs": "All five digits are distinct and non-zero, so 1 (P) and 3 (Q) are used up.",
+   "watch": "T = 2 seems to give R = 1, S = 9, but 1 is already P; counting it gives 4, option (c).",
+   "moves": [
+    "one-equation",
+    "list-cases"
+   ],
+   "time": 120,
+   "status": "checked"
+  },
+  "30": {
+   "kind": "route",
+   "start": "The given letters A _ B C C C hint at a repeating block A B B C C C.",
+   "steps": [
+    "Lay ABBCCC ABBCCC ABBCCC over AB_CC_A_BCCC_BBC_C: blanks 1, 2 and 3 are B, C, B. (b) and (d) go.",
+    "Blank 4 starts the third block, so it is A, and blank 5 is C. (a) has C, A. Answer (c)."
+   ],
+   "needs": "Guess the block from the given letters, then check every given letter against it.",
+   "moves": [
+    "find-pattern",
+    "try-options"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "31": {
+   "kind": "route",
+   "start": "The closing lines: higher learning is about how to think, and teaching must be re-invented.",
+   "steps": [
+    "The passage faults exam-focused teaching and lists what learning now needs: critical thinking, doing, questioning, evidence. (d) carries that.",
+    "(a) resources are never mentioned. (b) the \"mere servant\" line asks for intellectual independence, not freedom from government control. (c) abolishing the classroom is too extreme. Answer (d)."
+   ],
+   "needs": "The passage wants teaching changed, not funding raised or classrooms abolished.",
+   "watch": "(b) borrows the quoted line about government policy and stretches it into a demand about control.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "32": {
+   "kind": "route",
+   "start": "Assumption II: funding, a word the passage never uses.",
+   "steps": [
+    "The passage faults how teaching is done, not how much is spent. II is beyond the passage: (b) and (c) go.",
+    "I: society's new demands call for re-invented teaching, which assumes higher education must keep changing with society. Answer (a)."
+   ],
+   "needs": "The problem named is the way of teaching, not the money behind it.",
+   "watch": "Underfunding may be true; the passage never says so.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "33": {
+   "kind": "route",
+   "start": "Crux: the numbers. Only 16% of calories fed to chickens come back, 5 to 7% for large animals.",
+   "steps": [
+    "Richer societies eat more animal products, so grain that could feed people goes to animals, at a large loss. The point is inefficiency: (b).",
+    "(a) a public policy and (c) a diet change are prescriptions the passage never makes. (d) inequality is mentioned; \"inevitable\" is not. Answer (b)."
+   ],
+   "needs": "The passage describes a loss; it does not prescribe a remedy.",
+   "watch": "(c) seems to follow in life, but the passage stops at describing inefficiency.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "34": {
+   "kind": "route",
+   "start": "Assumption I: food processing industries never appear in the passage.",
+   "steps": [
+    "I is beyond the passage: (a) and (c) go.",
+    "II: richer societies feed more grain to animals, and only 16% (chickens) or 5 to 7% (large animals) of those calories come back. A large loss through indirect use. Answer (b)."
+   ],
+   "needs": "Indirect use: grain fed to animals, not to people.",
+   "watch": "I prescribes; the passage only describes.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "35": {
+   "kind": "route",
+   "start": "35 = 5 × 7: count the scarcer prime, 5.",
+   "steps": [
+    "Only 385 (one 5) and 1000 (three 5s) contain 5; 7, 343, 2401 and 77777 do not end in 0 or 5.",
+    "Four 5s, and the 7s are plentiful. n = 4. Answer (b)."
+   ],
+   "needs": "Each 35 needs one 5 and one 7, so n is the smaller of the two counts.",
+   "watch": "343 and 2401 alone hold seven 7s, which is option (d); but each 35 also needs a 5, and there are only four.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "36": {
+   "kind": "route",
+   "start": "Work from the right, where the terms are complete: divide each by the one before.",
+   "steps": [
+    "90 ÷ 36 = 2.5, 36 ÷ 18 = 2, 18 ÷ 12 = 1.5: the multiplier drops by 0.5 each step leftward.",
+    "So X × 1 = 12 and 24 × 0.5 = X: both give 12. Answer (b)."
+   ],
+   "needs": "Multipliers ×0.5, ×1, ×1.5, ×2, ×2.5.",
+   "watch": "X = 12 repeats 12, which looks wrong but fits.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "37": {
+   "kind": "route",
+   "start": "Opposite directions: speeds add, 5 + 3 = 8 rounds an hour, so they meet every 7.5 minutes from 5:00.",
+   "steps": [
+    "5:20 is minute 20; the first meeting after it is at 22.5 minutes, the 3rd.",
+    "7:00 is minute 120 = 16 × 7.5, so the last meeting strictly before it is the 15th.",
+    "Meetings 3 to 15: 13 crossings. Answer (b)."
+   ],
+   "needs": "Opposite directions on a circle: one meeting per round of the combined speed.",
+   "watch": "Counting the meeting at exactly 7:00 gives 14, option (c).",
+   "moves": [
+    "one-equation",
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "38": {
+   "kind": "route",
+   "start": "Spot the clean pieces: 15 × 3 = 45 and 20 ÷ 4 = 5, and 60 − 45 + 5 = 20.",
+   "steps": [
+    "That is −, ×, +, ÷, or Q R P S. Check (b) with BODMAS: 60 − 15 × 3 + 20 ÷ 4 = 60 − 45 + 5 = 20. Answer (b)."
+   ],
+   "needs": "BODMAS: × and ÷ before + and −.",
+   "watch": "Worked left to right, no option gives 20.",
+   "moves": [
+    "try-options"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "39": {
+   "kind": "route",
+   "start": "Same length both times: (v − 3) × 8 = (v − 4) × 9.",
+   "steps": [
+    "8v − 24 = 9v − 36, so the tram does 12 km/h.",
+    "Relative to X it gains 9 km/h = 2.5 m/s; in 8 s that is 20 m. Answer (c)."
+   ],
+   "needs": "Overtaking: length = (difference of speeds) × time. 1 km/h = 5/18 m/s.",
+   "watch": "They move the same way, so use the difference of speeds, not the sum.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "40": {
+   "kind": "route",
+   "start": "Count the digits of N²: 17.",
+   "steps": [
+    "A d-digit number has a square of 2d − 1 or 2d digits. 17 is odd, so 2d − 1 = 17 and d = 9. Answer (b)."
+   ],
+   "needs": "111² = 12321: a string of n ones squared rises to n and falls back, so N = 111111111.",
+   "watch": "Halving 17 and rounding down gives 8, option (a).",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "41": {
+   "kind": "route",
+   "start": "Follow the chain to its last link: even the behaviour half needs incentives.",
+   "steps": [
+    "Net zero needs household emissions near zero; at best half can come from behaviour change, and that needs companies and governments to make low-carbon options cheaper and wider. Behaviour through incentives: (b).",
+    "(a) says \"only\" household cuts, yet behaviour gives half at best and supply-side action is needed too. (c) reverses cause and effect: investment makes low-carbon options cheap. (d) manufacturer subsidies are never named. Answer (b)."
+   ],
+   "needs": "The incentives are supply-side investments that make low-carbon choices cheaper and more available.",
+   "watch": "(c) reuses the passage's words with cause and effect swapped.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "42": {
+   "kind": "route",
+   "start": "Assumption II and its words \"not capable\".",
+   "steps": [
+    "The passage says behaviour change needs more incentives, not that people cannot change without them. II is too extreme: (b) and (c) go.",
+    "I: the passage relies on supply-side investment, making low-carbon options cheaper, to shift behaviour. Answer (a)."
+   ],
+   "needs": "Needing help to change is not being incapable of change.",
+   "watch": "II overstates the passage's \"would require\" into an inability.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "43": {
+   "kind": "route",
+   "start": "The conclusion: reusing materials \"makes sense\", with old batteries sent back to factories.",
+   "steps": [
+    "Rising use, under 9% reused, costly minerals, risky supply chains: all reasons for reuse. A measured option about circular use helping growth fits: (c).",
+    "(a) \"not possible without\", (b) \"every sector ... immediately\" and (d) \"only option\" each claim more than the passage's case, built on one battery example, supports. Answer (c)."
+   ],
+   "needs": "Sending old batteries back so their ingredients make new ones is the circular idea.",
+   "watch": "Three options carry absolute words here; they fail because the passage argues modestly, not because of the words themselves.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "44": {
+   "kind": "route",
+   "start": "Assumption I and its tense: factories \"are examples\".",
+   "steps": [
+    "The passage says old batteries should go back to a factory: a recommendation, not a claim that car factories already do it. I fails: (a) and (c) go.",
+    "II: reuse is offered as a sensible answer to rising material use and supply risks, not as a brake on the economy. Growth and reuse fit together. Answer (b)."
+   ],
+   "needs": "\"Should\" in a passage says what ought to be, not what already is.",
+   "watch": "Batteries from old vehicles do not make car factories circular.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "45": {
+   "kind": "route",
+   "start": "Work in % of the tank per minute, half of X against all of Z first.",
+   "steps": [
+    "All of X: 70% in 14 min = 5%/min, so half of X fills 2.5%/min. All of Z empties 50% in 20 min = 2.5%/min. They cancel.",
+    "Half of Y: 10 pipes fill 37.5% in 6 min, so 5 pipes fill 18.75% in 6 min = 3.125%/min.",
+    "50 ÷ 3.125 = 16 minutes. Answer (d)."
+   ],
+   "needs": "Halving the number of pipes halves the rate.",
+   "watch": "Using all of Y (6.25%/min) gives 8 minutes, option (a).",
+   "moves": [
+    "ratios"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "46": {
+   "kind": "route",
+   "start": "Try n = 1, then n ≥ 2.",
+   "steps": [
+    "n = 1: 3, remainder 3.",
+    "n ≥ 2: 2ⁿ is a multiple of 4, so remainder 1.",
+    "Two remainders. Answer (c)."
+   ],
+   "needs": "Powers of 2 from 4 on are multiples of 4.",
+   "watch": "Testing only n ≥ 2 gives (b).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "47": {
+   "kind": "route",
+   "start": "Take Q = 1: P = 111 = 3 × 37.",
+   "steps": [
+    "481 = 13 × 37, so the HCF of 111 and 481 is 37.",
+    "Any QQQ is Q × 111; Q (1 to 9) and 3 never supply a 13, so the HCF stays 37. Answer (c)."
+   ],
+   "needs": "111 = 3 × 37, so every QQQ is a multiple of 37.",
+   "watch": "481 looks prime but is 13 × 37; missing that gives (a).",
+   "moves": [
+    "take-100"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "48": {
+   "kind": "route",
+   "start": "Count digits in blocks: 1 to 9 use 9, 10 to 99 use 180; total 189.",
+   "steps": [
+    "489 − 189 = 300 digits: exactly 100 three-digit numbers, 100 to 199.",
+    "The 489th digit is the last digit of 199. Answer (d)."
+   ],
+   "needs": "One-digit numbers use 9 digits, two-digit numbers 180.",
+   "watch": "The 100th three-digit number is 199, not 200; 200 would give 0, option (a).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "49": {
+   "kind": "route",
+   "start": "The question says only that one is guilty: nothing says who tells the truth.",
+   "steps": [
+    "P as thief: only P's own two claims are false. Q as thief: only Q's \"I did not steal\" is false. Both fit.",
+    "R as thief: three claims are false, but no rule forbids lies, so this fits too.",
+    "Even if the innocent always told the truth, P and Q would both still fit. No single thief. Answer (d)."
+   ],
+   "needs": "With no rule about lying, test each suspect; if more than one fits, it cannot be concluded.",
+   "watch": "P and Q contradict each other; that alone does not name the thief.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "50": {
+   "kind": "route",
+   "start": "P's 3 points are a win and a draw; R's 1 a draw and a loss. Each team scores one goal.",
+   "steps": [
+    "P's one goal wins its win 1–0, so P's draw is 0–0.",
+    "If P beats Q: P–R is 0–0, R loses to Q 1–0, and R scores nothing. Impossible.",
+    "So P beats R and draws Q 0–0: I is right; (b) and (d) go.",
+    "Q's other draw is with R, where its one goal comes: 1–1. II is right. Answer (c)."
+   ],
+   "needs": "One goal per team: each win is 1–0, each draw 0–0 or 1–1.",
+   "moves": [
+    "list-cases",
+    "draw-it"
+   ],
+   "time": 120,
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "51": {
+   "kind": "route",
+   "start": "The turn in the middle: \"Part of the problem\" is selective breeding.",
+   "steps": [
+    "Breeding made high-value crops excellent today but stripped out the variation that helps them cope with change, so one disease could sweep through a crop. Relying on such crops risks the food supply: (b).",
+    "(a) is true in life but misses the point: the passage calls climate effects hard to predict and is about genetic narrowness. (c) other sources of food security never appear. (d) wild crops are never proposed. Answer (b)."
+   ],
+   "needs": "Good for yields, bad for coping with change: the passage's trade-off in one line.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "52": {
+   "kind": "route",
+   "start": "Assumption I and the phrase \"more common in all climatic zones\".",
+   "steps": [
+    "A disease turning common in zones where it was rare has spread there. I is valid: (b) and (d) go.",
+    "II: the passage blames breeding that removed genetic variation. Wild relatives of crops still carry that variation, so the key reads studying them as a way back to resilience and food security. Answer (c)."
+   ],
+   "needs": "The cause the passage names is lost genetic variety.",
+   "watch": "Wild relatives are never mentioned, so a strict reading stops at (a). The key accepts II only because it answers the cause the passage names; a remedy for an unnamed cause would fail.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "53": {
+   "kind": "route",
+   "start": "The last sentence: a free people's unity needs an even balance of political power.",
+   "steps": [
+    "Opponents show the statesman the dangers and keep him on the path of reason; the balance keeps government from being arbitrary. So opposition is essential to balance and good governance: (d).",
+    "(a) is the reverse: without opponents the ruler goes astray. (b) the passage rejects a revolutionary opposition. (c) opponents check the ruler; they do not keep him in power. Answer (d)."
+   ],
+   "needs": "Opposition checks and corrects; it should be neither absent nor revolutionary.",
+   "watch": "(b) takes \"revolutionary\" from the last line, where it is something to avoid.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "54": {
+   "kind": "route",
+   "start": "Assumption I and its words \"only if\".",
+   "steps": [
+    "The passage says every statesman, even a wise one, needs opponents, not only an indifferent one. I fails: (a) and (c) go.",
+    "II: the passage wants an even balance and warns against a revolutionary opposition. More aggressive is not better. Answer (d)."
+   ],
+   "needs": "Opposition is always needed, in balance, never as all-out hostility.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "55": {
+   "kind": "route",
+   "start": "Q's and R's genders are never given.",
+   "steps": [
+    "So II (Q is T's son) and V (R is T's daughter) are not definite. At most four: (d) goes.",
+    "Taking P, Q and R as full siblings, S and T parent all three: III, IV and VI (P is a brother) hold. (b) or (c) left.",
+    "I: parents of the same children are a couple. True, so four. Answer (c)."
+   ],
+   "needs": "Siblings are taken to share both parents; a brother is male.",
+   "watch": "The key rests on that full-sibling reading: if half-siblings were allowed, none would be definite and no option would fit.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 60,
+   "judge": [
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "V",
+     "truth": false,
+     "left": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "III",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "IV",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "VI",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "56": {
+   "kind": "route",
+   "start": "210 = 14 × 15, the alphabet places of N, O.",
+   "steps": [
+    "Each new letter multiplies: T (20) gives 4200, E (5) gives 21000.",
+    "S is 19: 21000 × 19 = 420000 − 21000 = 399000. Answer (a)."
+   ],
+   "needs": "N 14, O 15, T 20, E 5, S 19.",
+   "watch": "420000 (b) is × 20.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "57": {
+   "kind": "route",
+   "start": "Y appears only in GERMANY, as its last letter: Y = 7.",
+   "steps": [
+    "YEMEN starts with 7: (a) and (b) go.",
+    "M is GERMANY's fourth letter, 8; E is 1 and N is 3 in both words. 7 1 8 1 3. Answer (d)."
+   ],
+   "needs": "Each letter keeps one digit: read it from where the letter sits.",
+   "watch": "(c) 71913 puts 9, G's digit, in M's place.",
+   "moves": [
+    "find-pattern",
+    "cut-twice"
+   ],
+   "time": 25,
+   "status": "checked"
+  },
+  "58": {
+   "kind": "route",
+   "start": "S = Q + 4 = R + 7, so R is 0, 1 or 2: (R, Q, S) is (0, 3, 7), (1, 4, 8) or (2, 5, 9).",
+   "steps": [
+    "P = 3T with T not 0: (T, P) is (1, 3), (2, 6) or (3, 9).",
+    "Strike repeats: T = 1 keeps only R = 2 (35291); T = 2 keeps R = 0 and 1 (63072, 64182); T = 3 keeps only R = 1 (94183).",
+    "Four numbers. Answer (b)."
+   ],
+   "needs": "Only T must be non-zero; R may be 0.",
+   "watch": "Dropping R = 0 loses 63072 and gives 3, option (a).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "59": {
+   "kind": "route",
+   "start": "Whole job: X 18 days, Y 24, Z 16. Call the work 144 units (their LCM).",
+   "steps": [
+    "Per day: X 8, Y 6, Z 9; together 23 units.",
+    "Y alone for 26/3 days does 6 × 26/3 = 52 units, so all three did 144 − 52 = 92.",
+    "92 ÷ 23 = 4 days. Answer (b)."
+   ],
+   "needs": "1/3 in 6 days means 18 days for the whole; 3/4 in 12 days means 16.",
+   "watch": "Z's whole job is 12 ÷ 3/4 = 16 days; treating it like X and Y (× 3) gives 36.",
+   "moves": [
+    "take-100",
+    "one-equation"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "60": {
+   "kind": "route",
+   "start": "Take the differences: 2, 3, 5, 7, the primes in order.",
+   "steps": [
+    "Next difference 11: 18 + 11 = 29. Check 29 + 13 = 42. Answer (c)."
+   ],
+   "needs": "Primes: 2, 3, 5, 7, 11, 13.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 25,
+   "status": "checked"
+  },
+  "61": {
+   "kind": "route",
+   "start": "The opening sentence: no democracy has grown economically without corporate capitalism.",
+   "steps": [
+    "The rest lists its benefits: modernisation, jobs, competitive firms, revenue for welfare. The message is economic growth, in a democracy: (a).",
+    "(b) political objectives and (c) long-run economic survival are never discussed. (d) makes democracy necessary for capitalism too; the passage runs one way only. Answer (a)."
+   ],
+   "needs": "The passage ties corporate capitalism to economic growth in democracies, and no further.",
+   "watch": "(c) echoes the opening line but swaps growth for survival and democracies for any State.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "62": {
+   "kind": "route",
+   "start": "Assumption I: the passage says corporate capitalism \"generates jobs\".",
+   "steps": [
+    "Jobs, and the shift from farming to industry and services, mean more employment. I is valid: (b) and (d) go.",
+    "II: the corporate base brings the State revenue that can fund welfare for the marginalized, so the poor gain indirectly from corporate growth. The key counts that as trickle-down. Answer (c)."
+   ],
+   "needs": "Corporate growth, then State revenue, then welfare for the poor.",
+   "watch": "Here the gain passes through State welfare, so a strict reading of \"trickle-down\" picks (a); the key reads it broadly, as any indirect gain.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "63": {
+   "kind": "route",
+   "start": "The key image: a \"buffer\" between a powerless individual and a powerful State.",
+   "steps": [
+    "Alone, the individual is weak against the State; associations bring people together and give them a shared place to act. That is (c).",
+    "(a) goes too far: a buffer stands between the two sides; it does not make the State unable to enforce its will. (b) and (d) miss the individual and State relation. Answer (c)."
+   ],
+   "needs": "Associations join weak individuals together against the State's power.",
+   "watch": "(a) tempts because a buffer does limit the State, but \"inability\" overstates it. (c) covers only the individual's side: the best of four, not a perfect fit.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "64": {
+   "kind": "route",
+   "start": "\"There exists\": one example settles each statement; try small primes.",
+   "steps": [
+    "I: 2 increased by 50% is 3. Both prime, 2 factors each. True: (b) and (d) go.",
+    "II: 2 increased by 150% is 5. Both prime again. True: (a) goes. Answer (c)."
+   ],
+   "needs": "+50% multiplies by 1.5, +150% by 2.5. Every prime has exactly 2 factors.",
+   "watch": "+150% means × 2.5, not × 1.5.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 30,
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "65": {
+   "kind": "route",
+   "start": "Draw the map from A: B north, C east, F west of B, D south of C, E west of D.",
+   "steps": [
+    "Two road routes join D to F: D–C–A–B–F and D–E–G–F.",
+    "The first uses only given lengths: 6 + 10 + 6 + 9 = 31 km.",
+    "Check the other: E and G lie on one east-west line, 5 + 9 = 14 km apart, so 5 + 14 + 12 = 31 km. Same. Answer (c)."
+   ],
+   "needs": "Place each point from a clue that ties it to one already placed.",
+   "watch": "EG's length is not given: work it out, or take the route whose roads all have lengths.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "66": {
+   "kind": "route",
+   "start": "All three numbers are cubes: 64 = 4³, 216 = 6³, 512 = 8³.",
+   "steps": [
+    "The codes are cubes too: 343 = 7³, 729 = 9³. Each root goes up by 3.",
+    "8 + 3 = 11, and 11³ = 1331. Answer (b)."
+   ],
+   "needs": "Cubes from 7³ = 343 to 13³ = 2197.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "67": {
+   "kind": "route",
+   "start": "Every power of 9 leaves 3 when divided by 6 (9 = 6 + 3, 81 = 78 + 3).",
+   "steps": [
+    "From 9³ to 9¹⁰⁰ there are 100 − 3 + 1 = 98 terms.",
+    "98 × 3 = 294 = 6 × 49: remainder 0. Answer (a)."
+   ],
+   "needs": "9ᵏ is odd and a multiple of 3, so it is 3 more than a multiple of 6.",
+   "watch": "An odd count of terms (97 or 99) gives remainder 3, option (d).",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "68": {
+   "kind": "route",
+   "start": "Before reading the statements, ask whether the question answers itself.",
+   "steps": [
+    "Count factors: primes 2, 3, 5, 7 have two; 4 has three; 6 has four (1, 2, 3, 6).",
+    "6 is the smallest, fixed by the question alone. Answer (d)."
+   ],
+   "needs": "Option (d) here means the question needs no statement at all.",
+   "watch": "Both statements are true of 6, which tempts (b). 8 also has four factors but is larger.",
+   "moves": [
+    "alone-then-together",
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "69": {
+   "kind": "route",
+   "start": "Bound the product: with P ≤ 3 and Q ≤ 4, PP × PQ is at most 33 × 34 = 1122.",
+   "steps": [
+    "R is non-zero, so RRSS is at least 1100. Between 1100 and 1122 only 1111 and 1122 have the form RRSS.",
+    "1111 has R = S, but the digits are distinct. So RRSS = 1122 = 33 × 34, and Q = 4.",
+    "The question fixes Q alone; R = 1 and S = 2 are true but not needed. Answer (d)."
+   ],
+   "needs": "A bound on the product leaves very few numbers of the form RRSS.",
+   "watch": "True statements can still be unneeded: (d) beats (b) when the question settles itself.",
+   "moves": [
+    "alone-then-together",
+    "list-cases"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "70": {
+   "kind": "route",
+   "start": "I alone says nothing about Q; II alone says nothing about P.",
+   "steps": [
+    "Together: R is P's sister, so R's father is P's father, and Q is his sibling.",
+    "Q is P's uncle or aunt: Q's gender is never given, so the relation is not fixed. Answer (d)."
+   ],
+   "needs": "A father's sibling is an uncle or aunt; \"brother of Q\" says nothing of Q's gender.",
+   "watch": "\"Uncle\" tempts (c). Here (d) means not answerable even with both statements.",
+   "moves": [
+    "alone-then-together",
+    "draw-it"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "71": {
+   "kind": "route",
+   "start": "What the passage builds: one inflation number is a weighted average across items and baskets.",
+   "steps": [
+    "Prices rise at different rates for different items, and baskets differ for the poor, the middle classes and the rich. An average cannot show the rise for any one item: (b).",
+    "(a) scrapping CPI and (c) services under-represented are never said. (d) \"not of any use\" goes far beyond pointing out limits. Answer (b)."
+   ],
+   "needs": "An aggregate hides the spread of the parts it averages.",
+   "watch": "(d) overstates a limitation into uselessness.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "72": {
+   "kind": "route",
+   "start": "The definition at the start: trust means being vulnerable to others.",
+   "steps": [
+    "Entrepreneurship implies trust and exposure to betrayal, and trust is called the essence of globalizing behaviour. Important, yet risky: (d).",
+    "(a) contradicts \"implies trust\". (b) confuses the one who trusts, who is vulnerable, with a trustworthy person. (c) \"no economic activity\" overgeneralises from entrepreneurship. Answer (d)."
+   ],
+   "needs": "The one who trusts takes the risk; the passage still treats trust as central to economic life.",
+   "watch": "(b) swaps trusting for trustworthy, a one-word trap.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "73": {
+   "kind": "route",
+   "start": "Let Q have q goals with 10 minutes left; P has q − 3, so q is at least 3.",
+   "steps": [
+    "I alone: P scores 4 more, but Q may score too. II alone: says nothing of P's late goals.",
+    "Together: P ends on q + 1, Q on 4, so q is 3 or 4.",
+    "q = 4 gives 5–4, a P win; q = 3 gives 4–4, a draw. Not settled. Answer (d)."
+   ],
+   "needs": "\"A total of 4 goals in the match\" includes any Q scored in the last 10 minutes.",
+   "watch": "Reading II as Q's score with 10 minutes left gives 5–4 and the tempting (c).",
+   "moves": [
+    "alone-then-together",
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "74": {
+   "kind": "route",
+   "start": "Simplify first: (p + q)² − 4pq = (p − q)².",
+   "steps": [
+    "A square is positive unless it is 0, so the answer is yes exactly when p ≠ q.",
+    "I (p < q) and II (p > q) each give p ≠ q: either alone is enough. Answer (b)."
+   ],
+   "needs": "(p + q)² − 4pq = p² − 2pq + q² = (p − q)².",
+   "watch": "\"A square is always positive\" tempts (d), but p = q gives 0, so a statement is needed.",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "75": {
+   "kind": "route",
+   "start": "X : Y = Y : Z means Y² = XZ, which reads the same with X and Z swapped.",
+   "steps": [
+    "One fit: 9, 12, 16 (12² = 144 = 9 × 16, total 37).",
+    "Then 16, 12, 9 fits too, so X < Y < Z and Z < Y < X are both possible. Equal scores would need 37/3 each.",
+    "The order cannot be fixed. Answer (d)."
+   ],
+   "needs": "A condition that is the same with X and Z swapped cannot decide which is larger.",
+   "watch": "Finding 9, 12, 16 and choosing (a) forgets the reversed order.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "76": {
+   "kind": "route",
+   "start": "For a fixed sum, the product is largest when the two numbers are equal.",
+   "steps": [
+    "Value-I: 5 × 5 = 25.",
+    "Value-II: the new limits only add pairs with a 0 or a negative number, whose product is 0 or less (−6 × 16 = −96); 5 × 5 is still allowed, so 25.",
+    "Equal. Answer (c)."
+   ],
+   "needs": "With p + q fixed, p × q is greatest at p = q.",
+   "watch": "Wider limits do not mean a larger maximum.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "77": {
+   "kind": "route",
+   "start": "The average of 11 consecutive integers is the middle (6th) one.",
+   "steps": [
+    "Value-I: −5 to 5, middle 0, so the average is 0.",
+    "Value-II: 0 to 10 has product 0; non-negative numbers cannot give less.",
+    "Both 0. Answer (c)."
+   ],
+   "needs": "Average of consecutive integers = middle term. A product with 0 in it is 0.",
+   "watch": "0 is non-negative: starting Value-II at 1 gives (a).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "78": {
+   "kind": "route",
+   "start": "Write p = k + d and q = k − d.",
+   "steps": [
+    "The three add to 3k: (k + d) + (k − d) + r = 3k, so r = k. Answer (a)."
+   ],
+   "needs": "Gaps from the average add to zero; p's and q's cancel, so r has none.",
+   "watch": "Check with numbers: 4, 2, 3 has average 3, and r = 3.",
+   "moves": [
+    "one-equation",
+    "take-100"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "79": {
+   "kind": "route",
+   "start": "Between 0 and 1, multiplying by x shrinks a number and a square root enlarges it.",
+   "steps": [
+    "I: x³ = x² × x, smaller than x². True: (b) and (d) go.",
+    "II: take x = 0.25; √x = 0.5 is larger than x, so x > √x is false. (c) goes. Answer (a)."
+   ],
+   "needs": "For 0 < x < 1: x³ < x² < x < √x.",
+   "watch": "Habits from numbers above 1 run the other way here.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 30,
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "80": {
+   "kind": "route",
+   "start": "Try two pairs 10 apart: 5 and 15, then 6 and 16.",
+   "steps": [
+    "5 and 15: only 10 lies between. 6 and 16: 10 and 15. So the count is 1 or 2.",
+    "\"Only one\" (a) and \"only two\" (b) fail, and (d) fails since one always exists. Answer (c)."
+   ],
+   "needs": "Multiples of 5 come every 5 numbers, so 1 or 2 lie strictly inside a gap of 10.",
+   "watch": "Testing a single pair, such as 5 and 15, leads to (a).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  }
+ }
+}

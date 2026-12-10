@@ -212,6 +212,13 @@ For whoever maintains it:
   guesses. That revision comes ten a day, most urgent first (by how late each is relative to its gap), and
   shows on Today and on Revise as well as on its own page (*Due for revision*). A report you export from *Me*
   is read by `pipeline/option_flags.py`, checked, and answered: fixed, or left with the reason.
+- **Quick solve** (2023 to 2026 papers so far, 714 questions): after you answer, a short card above the explanation
+  gives the fastest sound route to the answer: what to judge first, what each step rules out, the facts it stands
+  on, the trap, what partial knowledge still buys under negative marking, and the named solving move (23 of them,
+  each with how it works and when it fails). CSAT maths, reasoning and data cards give a time target and, in
+  practice, the time you took. Labelled "AI-written, checked by a second AI. Not an official method." A question
+  without a card shows its explanation as before. Never shown before answering or in a running mock. Made by
+  `pipeline/QUICK-SOLVE-SPEC.md`; the brief is `QUICK-SOLVE-PROMPT.md` in the folder above.
 - **Repeated concepts in your plan**: Today shows the repeated concept to do next (one with a wrong answer
   first, otherwise the most repeated one you have not finished), and *What UPSC repeats* can be narrowed to
   *Same fact re-asked*, *Not started* or *Needs work*. The set leaves out any question answered today or
@@ -547,6 +554,13 @@ The source data lives in `data/`, one file per paper:
   - Leaks: `option_leak.py <year>` and `option_leak.py --report` record which questions give away the answer of
     the UPSC question they were made from (102 of 570 in December 2026). These mattered less while a year was
     locked until its mock; with every year open, a student who practises a kept year first meets them.
+- `data/quick-solve/<year>-<gs|csat>.json`: the checked Quick solve cards by question number; `data/solve-moves.json`
+  the fixed list of solving moves; `data/solve-rules.json` the measured record of each rule of thumb
+  (`pipeline/quick_rules.py`). Made by the steps in `pipeline/QUICK-SOLVE-SPEC.md`: `quick_prep.py <year>` (writer
+  inputs) → writer agents → `quick_prep.py <year> --blind <group>` → checker agents (blind answers, then verdicts)
+  → `quick_accept.py <year>` → `quick_check.py <year>-gs <year>-csat` (replays every elimination through the answer
+  codes) → `build_bank.py --strict`. The cards travel in `bank-more.js` with the explanations; their `judge` and
+  `basis` stay in `data/`. Working files, verdicts and the report are in `pipeline/work/quick-solve/<year>/`.
 - `supabase/schema.sql`: the database for recording progress (tables, access rules, sync functions);
   `supabase/access-test.sql` checks the access rules on the real database and also runs inside the database
   tests under `supabase/tests/`; `supabase/SETUP.md` has the steps.
@@ -586,7 +600,10 @@ subject practice); `node scripts/plan-check.mjs` (the plan line and reminders on
 the fix set, the "how many" drill, recall-first revision, the final weeks, the reserve setting);
 `node scripts/friction-check.mjs` (on a phone: Next in reach, page lengths, titles, search, the
 "leave this set?" question, pop-ups, tables, 200% text, contrast, the drill exit);
-`node scripts/concepts-check.mjs` (the repeated-concepts screens); `node scripts/options-check.mjs` (From the
+`node scripts/concepts-check.mjs` (the repeated-concepts screens); `node scripts/quick-check.mjs` (after
+`npm run build`: the Quick solve card hidden until an answer is locked in, then above the explanation with its label,
+moves and CSAT time; no empty card where there is none; none in a running mock; 320 px phone and dark theme; `node scripts/quick-check.mjs <outDir> <year>` checks one
+year's cards); `node scripts/options-check.mjs` (From the
 options: practice, separation from UPSC progress, backup round trip); `node scripts/offline-check.mjs` (after
 `npm run build`: the hosted app opens with no connection; each bank ships once); `node scripts/cloud-check.mjs`
 (recording progress end to end against an in-browser demo server: sign-in, consent, sync, sign-out and back, a

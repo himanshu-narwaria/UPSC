@@ -1,9 +1,9 @@
 """Assemble the app's question bank from the pipeline's data files.
 
 Reads   data/taxonomy.json, data/papers/, data/answers/, data/classification/, data/explanations/,
-        data/statements.json, data/concepts.json
+        data/statements.json, data/concepts.json, data/quick-solve/, data/solve-moves.json
 Writes  public/data/bank.json (everything; tests and the other pipeline scripts read this) and the two scripts
-        the app loads: bank.js (what the first screen needs) and bank-more.js (explanations and the long
+        the app loads: bank.js (what the first screen needs) and bank-more.js (explanations, Quick solve cards and the long
         concept notes, fetched once the first screen is up); public/figures/, public/pages/<key>/pNN.webp
 
 Usage: python build_bank.py [--strict] [--no-pages]
@@ -48,12 +48,14 @@ def split(bank):
     The app puts them back onto the same objects when the second file arrives (src/lib/bankMore.ts), and
     src/lib/bankMore.test.ts checks that the two parts add up to bank.json exactly.
     """
-    more = {"builtAt": bank["builtAt"], "explanations": {}, "why": {}, "concepts": {}, "themes": {}}
+    more = {"builtAt": bank["builtAt"], "explanations": {}, "why": {}, "concepts": {}, "themes": {}, "quick": {}}
     questions = []
     for q in bank["questions"]:
         q = dict(q)
         if "explanation" in q:
             more["explanations"][q["id"]] = q.pop("explanation")
+        if "quick" in q:
+            more["quick"][q["id"]] = q.pop("quick")
         st = q.get("statements")
         if st:
             more["why"][q["id"]] = [item["why"] for item in st["items"]]
@@ -97,6 +99,8 @@ def main():
         ans = load(DATA / "answers" / f"{key}.json", {}) or {}
         cls = (load(DATA / "classification" / f"{key}.json", {}) or {}).get("items", {})
         exp = (load(DATA / "explanations" / f"{key}.json", {}) or {}).get("items", {})
+        # Quick solve cards (pipeline/QUICK-SOLVE-SPEC.md): only checked ones ship; judge and basis stay in data/
+        quick = (load(DATA / "quick-solve" / f"{key}.json", {}) or {}).get("items", {})
         papers.append({
             "key": key, "year": p["year"], "paper": p["paper"], "series": p["series"],
             "bookletCode": p.get("bookletCode", ""), "questionCount": len(p["questions"]),
@@ -145,6 +149,19 @@ def main():
             out.update(subject=subject, topic=topic, format=fmt)
             if exp.get(n):
                 out["explanation"] = exp[n]
+            if n in quick:
+                card = quick[n]
+                if card.get("status") != "checked":
+                    problems.append(f"{q['id']}: quick solve with status {card.get('status')!r}")
+                elif out["answerStatus"] == "dropped":
+                    problems.append(f"{q['id']}: quick solve on a dropped question")
+                else:
+                    # a card must land on the key it was checked against; a changed key (final key, tribunal) fails here
+                    named = re.findall(r"\(([a-d])\)", (card.get("steps") or [""])[-1])
+                    if not named or named[-1] not in {out["answer"], *out.get("alsoAccepted", [])}:
+                        problems.append(f"{q['id']}: quick solve ends on {named[-1] if named else 'no answer'}, the key is "
+                                        f"{out['answer']}: redo the card (pipeline/QUICK-SOLVE-SPEC.md, 'When a key changes')")
+                    out["quick"] = {k: v for k, v in card.items() if k not in ("status", "judge", "basis")}
             if q["id"] in statements:
                 out["statements"] = statements[q["id"]]
             if q.get("needsReview"):
@@ -180,10 +197,17 @@ def main():
                 if i not in known:
                     problems.append(f"concepts: {c['id']}: unknown question {i}")
 
+    moves = (load(DATA / "solve-moves.json", {"moves": []}) or {"moves": []})["moves"]
+    move_ids = {m["id"] for m in moves}
+    for q in questions:
+        for m in (q.get("quick") or {}).get("moves", []):
+            if m not in move_ids:
+                problems.append(f"{q['id']}: quick solve names an unknown move {m!r}")
+
     bank = {
         "builtAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "taxonomy": taxonomy, "papers": papers, "passages": passages, "questions": questions,
-        "concepts": concepts["themes"],
+        "concepts": concepts["themes"], "solveMoves": moves,
     }
     out = PUBLIC / "data" / "bank.json"
     out.parent.mkdir(parents=True, exist_ok=True)

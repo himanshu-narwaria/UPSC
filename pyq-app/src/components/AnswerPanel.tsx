@@ -9,6 +9,7 @@ import { WHY_LABEL } from '../lib/insights'
 import { ConceptNote } from './Concepts'
 import { Markdown } from './Markdown'
 import { MorePending } from './MorePending'
+import { QuickSolveCard } from './QuickSolve'
 
 const STATUS_TEXT: Partial<Record<AnswerStatus, { label: string; detail: string }>> = {
   provisional: {
@@ -199,7 +200,7 @@ function WhyChips({ q }: { q: Question }) {
 }
 
 /** Everything shown once an answer is revealed. */
-export function AnswerPanel({ q, choice }: { q: Question; choice: Choice | null }) {
+export function AnswerPanel({ q, choice, took }: { q: Question; choice: Choice | null; took?: number }) {
   const progress = useProgress()
   const bank = useBank()
   const srs = progress.q[q.id]?.srs
@@ -230,6 +231,7 @@ export function AnswerPanel({ q, choice }: { q: Question; choice: Choice | null 
       {verdict.cls === 'bad' && <WhyChips q={q} />}
       <AnswerStatusBadge q={q} />
       {revisionLine && <p className="muted small">{revisionLine}</p>}
+      {q.quick && <QuickSolveCard q={q} took={took} />}
       {q.explanation && (
         <section className="explanation">
           <h3>

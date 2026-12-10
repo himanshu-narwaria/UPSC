@@ -30,6 +30,8 @@ export interface Question {
   topic: string
   format: string
   explanation?: string
+  /** the Quick solve card: the fastest sound route to the answer (arrives with the explanation, in bank-more.js) */
+  quick?: QuickSolve
   /** the question split into single statements (GS statement and pair questions only) */
   statements?: StatementSet
   needsReview?: boolean
@@ -100,11 +102,34 @@ export interface Bank {
   questions: Question[]
   /** repeated concepts, grouped by theme (absent in banks built before concepts existed) */
   concepts?: Theme[]
+  /** the named solving moves a Quick solve card points to (data/solve-moves.json) */
+  solveMoves?: SolveMove[]
   /**
    * Set in data/bank.js, the first download: it leaves out explanations, statement reasons and concept
    * notes, which arrive afterwards in data/bank-more.js (see lib/bankMore.ts). bank.json has everything.
    */
   lean?: boolean
+}
+
+/** A Quick solve card (pipeline/QUICK-SOLVE-SPEC.md): AI-written, checked by a second AI. */
+export interface QuickSolve {
+  kind: 'route' | 'recall'
+  start: string
+  steps: string[]
+  needs: string
+  watch?: string
+  unsure?: string
+  moves: string[]
+  /** CSAT maths, reasoning and data: a target in seconds, or best left for a second round */
+  time?: number | 'second-round'
+}
+
+export interface SolveMove {
+  id: string
+  paper: 'gs' | 'csat' | 'both'
+  name: string
+  how: string
+  fails: string
 }
 
 export type Confidence = 'sure' | 'fair' | 'guess'

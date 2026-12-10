@@ -1,0 +1,295 @@
+{
+ "note": "The twelve reference cards written before the pilot (QUICK-SOLVE-SPEC.md, 'Examples'). Not yet through a separate checker: they ship only when their year is done.",
+ "items": {
+  "2024-gs-011": {
+   "kind": "route",
+   "start": "Statement 3, Vijayawada: a long-established city airport.",
+   "steps": [
+    "Greenfield means built on a new site; upgrading an existing airport is brownfield.",
+    "Vijayawada International is the old Gannavaram airport, expanded. So 3 is wrong, and (b), (c) and (d), which all include 3, go. Donyi Polo and Kushinagar never had to be judged. Answer (a)."
+   ],
+   "needs": "Greenfield means a fresh site. Vijayawada International is the upgraded Gannavaram airport.",
+   "watch": "\"International\" in a name says nothing about whether the airport is new.",
+   "unsure": "Sure only that Donyi Polo (Itanagar, opened 2022) is new? Then (b) goes and three are left: a guess is worth +0.22 on average.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ]
+  },
+  "2024-gs-012": {
+   "kind": "route",
+   "start": "Statement 2: warm air holds more moisture, so ask where the air is coldest.",
+   "steps": [
+    "Polar air is cold and dry, so water vapour is at its lowest there, not its highest. 2 is wrong: (b) and (c) go.",
+    "Water vapour comes from evaporation at the surface, and air gets colder with height, so there is less of it higher up. 1 is right and (d) goes. Answer (a)."
+   ],
+   "needs": "Warm air holds more moisture: water vapour reaches about 4% of the air in the humid tropics and is under 1% in polar air.",
+   "moves": [
+    "principle",
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "unsure": "Sure only that polar air is dry? (a) or (d) left: attempt it, +0.67."
+  },
+  "2023-gs-001": {
+   "kind": "route",
+   "start": "Statement 1, Jhelum and Wular: the surest of the three.",
+   "steps": [
+    "1 right: the Jhelum flows through Wular. (d) goes.",
+    "2 wrong: Kolleru, between the Krishna and Godavari deltas, is fed by streams and drains, not directly by the Krishna. (c) goes.",
+    "3 decides: Kanwar Lake is an oxbow of the Burhi Gandak, not the Gandak. Wrong, so only one. Answer (a)."
+   ],
+   "needs": "Kanwar (Kabartal) Lake in Begusarai is a Burhi Gandak oxbow.",
+   "watch": "The Burhi Gandak and the Gandak are different rivers.",
+   "unsure": "Unsure of 3? It is (a) or (b): a guess is worth +0.67 on average, so attempt it.",
+   "moves": [
+    "judge-all",
+    "map"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ]
+  },
+  "2022-gs-030": {
+   "kind": "route",
+   "start": "Pair 4, Sasthamkotta: Kerala's largest freshwater lake.",
+   "steps": [
+    "4 wrong (Kerala, not Tamil Nadu): (d) goes.",
+    "2 and 3 right: Renuka is in Himachal Pradesh, Rudrasagar (Neermahal palace) in Tripura. Two or three: (b) or (c).",
+    "1 decides: Hokera (Hokersar) is near Srinagar in Jammu and Kashmir, not Punjab. Two pairs. Answer (b)."
+   ],
+   "needs": "Hokera: Jammu and Kashmir. Renuka: Himachal. Rudrasagar: Tripura. Sasthamkotta: Kerala.",
+   "watch": "Punjab's own Ramsar wetlands (Harike, Kanjli, Ropar) make \"Punjab\" look plausible.",
+   "moves": [
+    "judge-all",
+    "map"
+   ],
+   "judge": [
+    {
+     "label": "4",
+     "truth": false,
+     "left": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "unsure": "Sure of all but Hokera? (b) or (c): attempt it, +0.67."
+  },
+  "2023-gs-040": {
+   "kind": "route",
+   "start": "Statement II and its verb, \"defines\".",
+   "steps": [
+    "Article 335 says the claims of SCs and STs to posts shall be considered consistently with the maintenance of efficiency of administration. It uses the phrase but nowhere defines it: II is wrong.",
+    "Only one option has II wrong: (c). Statement I never had to be judged. Answer (c)."
+   ],
+   "needs": "Article 335 balances SC and ST claims with efficiency of administration; the courts, not the Article, have said what the phrase means.",
+   "watch": "A Constitution that uses a phrase does not always define it: check the verb (defines, provides, mentions).",
+   "moves": [
+    "alone-then-because",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "unsure": "Sure only that I is right? (a), (b) or (c): +0.22."
+  },
+  "2024-gs-005": {
+   "kind": "route",
+   "start": "The climate cocoa needs: hot and wet all year, near the equator.",
+   "steps": [
+    "Algeria and Morocco are Mediterranean or arid, and Botswana and Namibia are dry: (a) and (b) go.",
+    "Of the two left, the Gulf of Guinea coast of West Africa is the cocoa belt: Côte d'Ivoire and Ghana grow well over half the world's cocoa. Answer (c)."
+   ],
+   "needs": "Cocoa needs an equatorial climate with rain through the year; Côte d'Ivoire and Ghana are the two largest producers.",
+   "watch": "Madagascar is famous for vanilla, not cocoa.",
+   "unsure": "The climate alone leaves (c) and (d): a guess between two is worth +0.67 on average, so attempt it.",
+   "moves": [
+    "principle",
+    "map"
+   ]
+  },
+  "2024-gs-061": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "The oldest member, Dr. Sachchidananda Sinha, presided over the Assembly's first meeting on 9 December 1946, following the French practice. Rajendra Prasad was elected President on 11 December. Answer (d)."
+   ],
+   "needs": "Provisional President: Sachchidananda Sinha, the eldest member. President: Rajendra Prasad. Drafting Committee chair: B.R. Ambedkar.",
+   "watch": "Ambedkar and T.T. Krishnamachari belong to the Drafting Committee, a different role.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ]
+  },
+  "2024-gs-040": {
+   "kind": "route",
+   "start": "The words of the name: \"borrowing and lending\" against \"collateral\".",
+   "steps": [
+    "Borrowing and lending means loans of funds, not trading shares or currencies: (b) and (d) go.",
+    "Bonds or money market? CBLO was lending for overnight up to a year against government securities, much like a repo. Funds for up to a year are the money market. Answer (c)."
+   ],
+   "needs": "The money market is for funds of up to one year: call money, treasury bills, commercial paper, certificates of deposit, repo, and CBLO (since replaced by Tri-party Repo).",
+   "unsure": "The name alone leaves (a) and (c): a guess between two is worth +0.67 on average.",
+   "moves": [
+    "clue-in-term",
+    "sort-family"
+   ]
+  },
+  "2024-csat-020": {
+   "kind": "route",
+   "start": "Only four primes are below 10: 2, 3, 5 and 7. List the sums.",
+   "steps": [
+    "Leave one out each time. All four add to 17, so the sums are 15, 14, 12 and 10.",
+    "Unit digits 5, 4, 2, 0: never 9, so 2 is wrong and (a), (b), (d) go. Answer (c)."
+   ],
+   "needs": "1 is not a prime.",
+   "watch": "Counting 1 as a prime gives 1 + 3 + 5 = 9 and makes statement 2 look right.",
+   "moves": [
+    "list-cases",
+    "one-decides"
+   ],
+   "time": 30,
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ]
+  },
+  "2024-csat-028": {
+   "kind": "route",
+   "start": "Turn passes into failures: 20% failed English, 30% failed Hindi, 15% failed both.",
+   "steps": [
+    "Failed only English = 20 − 15 = 5. Failed only Hindi = 30 − 15 = 15.",
+    "Failed exactly one = 5 + 15 = 20%. Answer (b)."
+   ],
+   "needs": "Only A = A − both.",
+   "watch": "35% (d) counts everyone who failed at least one subject.",
+   "moves": [
+    "draw-it",
+    "one-equation"
+   ],
+   "time": 30
+  },
+  "2024-csat-059": {
+   "kind": "route",
+   "start": "Statement I alone: m + n > mn for natural numbers.",
+   "steps": [
+    "That is (m − 1)(n − 1) < 1, so one of them is 1; with m > n, n = 1 and m is free. Not enough.",
+    "II alone: mn = 24 has several pairs. Not enough.",
+    "Together: n = 1 and m = 24. Both are needed. Answer (c)."
+   ],
+   "needs": "For natural numbers, m + n > mn only if one of them is 1.",
+   "watch": "I looks empty but fixes n = 1: test it before dismissing it.",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 60
+  },
+  "2024-csat-001": {
+   "kind": "route",
+   "start": "Statement 1 and its word \"solely\".",
+   "steps": [
+    "The passage says food is lost throughout the supply chain, from the farm to the household. Distribution cannot be \"solely responsible\": 1 is wrong.",
+    "Every option except (b) includes 1, so 2 and 3 never have to be judged. Answer (b)."
+   ],
+   "needs": "An inference must follow from the passage; one that contradicts it is out, whatever the other statements say.",
+   "watch": "Statement 4 (no post-harvest technology exists) is not in the passage either: a second way out, not needed here.",
+   "moves": [
+    "stay-in-passage",
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ]
+  }
+ }
+}

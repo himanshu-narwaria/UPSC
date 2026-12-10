@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react'
-import type { Bank, Concept, Theme } from '../types'
+import type { Bank, Concept, QuickSolve, Theme } from '../types'
 import type { BankIndex } from './bank'
 
 /**
@@ -16,6 +16,8 @@ export interface BankMore {
   builtAt: string
   /** question id to its explanation */
   explanations: Record<string, string>
+  /** question id to its Quick solve card (absent in files built before Quick solve) */
+  quick?: Record<string, QuickSolve>
   /** statement-question id to the reason for each of its items, in the items' order */
   why: Record<string, string[]>
   /** concept id to [what UPSC keeps testing, how they changed it] */
@@ -45,6 +47,8 @@ export function applyMore(index: BankIndex, more: BankMore): void {
   for (const q of index.questions) {
     const explanation = more.explanations[q.id]
     if (typeof explanation === 'string') q.explanation = explanation
+    const quick = more.quick?.[q.id]
+    if (quick) q.quick = quick
     const why = more.why[q.id]
     if (why && q.statements) {
       q.statements.items.forEach((item, i) => {

@@ -23,7 +23,7 @@ describe('the question bank in two files', () => {
     expect(bank.lean).toBe(true)
     expect(bank.questions).toHaveLength(full.questions.length)
     const has = (o: object, ...keys: string[]) => keys.some((k) => k in o)
-    expect(bank.questions.some((q) => has(q, 'explanation'))).toBe(false)
+    expect(bank.questions.some((q) => has(q, 'explanation', 'quick'))).toBe(false)
     expect(bank.questions.some((q) => q.statements?.items.some((i) => has(i, 'why')))).toBe(false)
     expect(bank.concepts!.some((t) => has(t, 'summary') || t.concepts.some((c) => has(c, 'core', 'twist')))).toBe(false)
     // about half of everything; a file that creeps back up is a slower first visit
@@ -33,7 +33,7 @@ describe('the question bank in two files', () => {
   it('still has everything needed to show and mark a question, and to judge its statements', () => {
     const bank = first()
     const strip = (b: Bank) =>
-      b.questions.map(({ explanation: _e, statements, ...q }) => ({
+      b.questions.map(({ explanation: _e, quick: _k, statements, ...q }) => ({
         ...q,
         statements: statements && { ...statements, items: statements.items.map(({ why: _w, ...item }) => item) },
       }))
