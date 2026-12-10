@@ -11,7 +11,7 @@
 //
 // Both print as a question paper or as a key. Nothing here touches the app's own data or progress: a paper
 // keeps its answers under its own name in the browser. Run `npm run build` afterwards for the app's copy.
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { Marked } from 'marked'
@@ -65,6 +65,13 @@ const bank = read(join(ROOT, 'public', 'data', 'bank.json'))
 const pattern = read(join(DATA, 'pattern.json'))
 const SUBJECT = Object.fromEntries(bank.taxonomy.subjects.map((s) => [s.id, s.name]))
 const FORMAT = Object.fromEntries(bank.taxonomy.formats.map((f) => [f.id, f.short]))
+// Quick solve cards (pipeline/QUICK-SOLVE-SPEC.md, "Mock papers"): data/mock-papers/quick-solve/<mock>.json, by
+// question number, checked cards only; shown with the explanation, so never while the paper is being sat
+const MOVES = Object.fromEntries(read(join(ROOT, 'data', 'solve-moves.json')).moves.map((m) => [m.id, m]))
+const quickCards = (paper) => {
+  const f = join(IN, 'quick-solve', `${paper.mock}.json`)
+  return existsSync(f) ? read(f).items ?? {} : {}
+}
 const CONCEPT = {}
 for (const theme of bank.concepts) for (const c of theme.concepts ?? []) CONCEPT[c.id] = c
 
@@ -125,7 +132,28 @@ function passageHtml(p, numbers) {
 </section>`
 }
 
-function questionHtml(q) {
+/** "45 s", "1 min 20 s" */
+const secs = (n) => (n < 60 ? `${n} s` : `${Math.floor(n / 60)} min${n % 60 ? ` ${n % 60} s` : ''}`)
+
+function quickHtml(card) {
+  if (!card || card.status !== 'checked') return ''
+  const line = (label, t) => (t ? `<p><strong>${label}</strong> ${inline(t)}</p>` : '')
+  const time = card.time === undefined ? ''
+    : `<p><strong>Time:</strong> ${card.time === 'second-round' ? 'leave it for a second round, once the rest of the paper is done.' : `about ${secs(card.time)} with this method.`}</p>`
+  const moves = (card.moves ?? []).map((id) => MOVES[id]).filter(Boolean)
+    .map((m) => `<details class="qs-move"><summary><span class="muted">Move:</span> ${esc(m.name)}</summary><p>${esc(m.how)}</p><p class="muted">When it fails: ${esc(m.fails)}</p></details>`)
+    .join('')
+  return `<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+${line('Start with:', card.start)}
+<ul class="qs-steps">${card.steps.map((x) => `<li>${inline(x)}</li>`).join('')}</ul>
+${line('You need to know:', card.needs)}${line('Watch for:', card.watch)}${line('If you are not sure:', card.unsure)}${time}
+<div class="qs-moves">${moves}</div>
+</section>
+`
+}
+
+function questionHtml(q, card) {
   const opts = ['a', 'b', 'c', 'd']
     .map(
       (k) => `<label class="opt" data-k="${k}"><input type="radio" name="q${q.number}" value="${k}">` +
@@ -150,7 +178,7 @@ function questionHtml(q) {
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags">${tags}</div>
-<div class="expl md">${block(q.explanation)}</div>
+${quickHtml(card)}<div class="expl md">${block(q.explanation)}</div>
 ${q.whyLikely ? `<p class="why"><strong>Why this is here:</strong> ${inline(q.whyLikely)}${asked ? ` <span class="asked">UPSC asked this concept in ${esc(asked)}.</span>` : ''}</p>` : ''}
 ${q.facts?.length ? `<details class="src"><summary>Sources for this question</summary><ul>${sourceLinks(q.facts)}</ul></details>` : ''}
 </div>
@@ -230,6 +258,14 @@ table{border-collapse:collapse}
 .passage + .q{border-top:0}
 .why{margin:.6rem 0;font-size:.98rem}
 .asked{color:var(--muted)}
+.qs{margin:0 0 .8rem;padding:.7rem .9rem;background:#fff;border:1px solid var(--line-strong);border-radius:.55rem}
+.qs h3{font-size:.95rem;font-weight:600;margin:0 0 .4rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+.qs p{margin:.4rem 0}
+.qs-steps{margin:.4rem 0;padding-left:1.3rem}
+.qs-steps li{margin:.25rem 0}
+.qs-move summary{cursor:pointer;font:600 .92rem 'Lexend',sans-serif;min-height:2.75rem;display:flex;align-items:center;gap:.35rem}
+.qs-move p{font-size:.92rem;margin:.1rem 0 .5rem}
+.muted{color:var(--muted)}
 .src{font-size:.92rem;color:var(--ink-2)}
 .src summary{cursor:pointer;color:var(--accent)}
 .src li{margin:.35rem 0}
@@ -257,7 +293,7 @@ body[data-view=result] .qtools{display:none}
 .palette[hidden]{display:none}
 @media (max-width:30rem){.wrap{padding:1rem .8rem 5rem}h1{font-size:1.4rem}.palette{grid-template-columns:repeat(8,1fr)}}
 @media print{
- .bar,.palette,.btns,.filters,.qtools,.no-print,details.src,dialog{display:none!important}
+ .bar,.palette,.btns,.filters,.qtools,.no-print,details.src,.qs-moves,dialog{display:none!important}
  body{font-size:10.5pt;line-height:1.4}
  .wrap{max-width:none;padding:0}
  .q{break-inside:avoid;padding:.6rem 0}
@@ -515,6 +551,7 @@ const isEarly = (paper) => paper.examYear > pattern.years.at(-1) + 1
 function questionsHtml(paper) {
   const byId = Object.fromEntries((paper.passages ?? []).map((p) => [p.id, p]))
   const done = new Set()
+  const cards = quickCards(paper)
   return paper.questions
     .map((q) => {
       let pre = ''
@@ -522,10 +559,14 @@ function questionsHtml(paper) {
         done.add(q.passageId)
         pre = passageHtml(byId[q.passageId], paper.questions.filter((x) => x.passageId === q.passageId).map((x) => x.number)) + '\n'
       }
-      return pre + questionHtml(q)
+      return pre + questionHtml(q, cards[String(q.number)])
     })
     .join('\n')
 }
+
+const quickLine = (paper) => Object.keys(quickCards(paper)).length
+  ? ` Most questions also get a <strong>Quick solve</strong>: the fastest sound route to the answer, and what a partial guess is worth.`
+  : ''
 
 function gsCover(paper, m, early) {
   return ` <div class="notice"><strong>This is not a UPSC paper and it does not predict UPSC's questions.</strong> Nobody can: in ${pattern.years.length} years UPSC repeated one question out of ${Number(pattern.madeFrom.match(/(\\d+) questions/)?.[1] ?? 1100).toLocaleString('en-IN')}. It is built to match what can be measured in the real papers, and to cover the concepts UPSC returns to.${early ? ` <strong>Early edition:</strong> this paper is for an exam more than a year away. Its questions on new developments rest only on what was already scheduled in December 2026 and will be replaced with that year's news before the exam.` : ''}</div>
@@ -546,7 +587,7 @@ function gsCover(paper, m, early) {
   <tr><td>A concept asked before, a new fact about it</td><td>${esc(m.newFact)}</td></tr>
   <tr><td>Nothing like it in any earlier paper</td><td>${esc(m.fresh)}</td></tr>
  </table>
- <p>So learn the concept, not the question. After you finish, every explanation ends with <strong>Also learn</strong>: more facts on the same concept that UPSC has not asked yet. That line matters more than your score.</p>
+ <p>So learn the concept, not the question. After you finish, every explanation ends with <strong>Also learn</strong>: more facts on the same concept that UPSC has not asked yet. That line matters more than your score.${quickLine(paper)}</p>
  </div>
 `
 }
@@ -561,7 +602,7 @@ function csatCover(paper) {
   <li>Every passage was written for this paper. Every question was written by one AI and solved blind by another; every numeracy and reasoning answer was also checked by a program that tries every case. A question was kept only when the two agreed.</li>
   <li>CSAT is qualifying: 66.67 marks out of 200 (33%). Below that line your GS Paper I is not even marked, so know where you stand.</li>
  </ul>
- <p>After you finish, every solution ends with <strong>Method</strong>: the technique to reuse on the next question of that kind.</p>
+ <p>After you finish, every solution ends with <strong>Method</strong>: the technique to reuse on the next question of that kind.${quickLine(paper)}</p>
  </div>
 `
 }

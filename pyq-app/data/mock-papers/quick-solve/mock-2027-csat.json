@@ -1,0 +1,1513 @@
+{
+ "key": "mock-2027-csat",
+ "items": {
+  "1": {
+   "kind": "route",
+   "start": "Undo the steps in reverse order: Step 2 first, then Step 1.",
+   "steps": [
+    "Move each letter of DJRB three places back: D to A, J to G, R to O, and B back past A and Z to Y. That gives AGOY.",
+    "Now undo the swaps (first with fourth, second with third): AGOY becomes YOGA. Check forward: YOGA gives AGOY, then DJRB. Answer (b)."
+   ],
+   "needs": "A code made in steps opens by undoing the last step first.",
+   "watch": "(a) AGOY is only Step 2 undone: stopping halfway.",
+   "moves": [
+    "find-pattern",
+    "try-options"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "2": {
+   "kind": "route",
+   "start": "B, Proxemics: the word is proximity, nearness.",
+   "steps": [
+    "B-1 (the distance kept from the listener) is right: (b) and (d), which have B-3, go; (a) or (c) left.",
+    "A, Kinesics (as in kinetic, movement) is body language: A-4. (c) has A-2 and goes. C and D never had to be judged. Answer (a)."
+   ],
+   "needs": "Kinesics: body movement. Proxemics: space. Paralanguage: the voice beyond the words. Chronemics: time.",
+   "watch": "Tone of voice is heard, not seen: A-2 mixes up kinesics with paralanguage.",
+   "moves": [
+    "cut-twice"
+   ],
+   "time": 20,
+   "judge": [
+    {
+     "label": "B-1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "A-4",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "3": {
+   "kind": "route",
+   "start": "Before solving, reduce each statement to its simplest form.",
+   "steps": [
+    "I alone: 4 chairs + 6 stools = ₹5,400 fits many price pairs (₹600 and ₹500, ₹900 and ₹300). Not enough. II alone: the same. Not enough.",
+    "Together: I ÷ 2 and II ÷ 3 both give 2 chairs + 3 stools = ₹2,700. It is one equation written twice, so the chair price stays open. Answer (d)."
+   ],
+   "needs": "Two unknowns need two different equations; a multiple of one adds nothing.",
+   "watch": "(c) traps anyone who counts two equations without dividing them down.",
+   "moves": [
+    "alone-then-together",
+    "ratios"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "4": {
+   "kind": "route",
+   "start": "\"At least one woman\": count all committees and take away the all-men ones.",
+   "steps": [
+    "All committees: 7C3 = 35. All men: 4C3 = 4.",
+    "35 − 4 = 31. Answer (a)."
+   ],
+   "needs": "At least one = total − none.",
+   "watch": "45 picks a woman first and then any two others: it counts committees with two or three women more than once. 35 ignores the condition; 18 is only the one-woman case.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "5": {
+   "kind": "route",
+   "start": "Number the chairs 1 to 6 from the left and seat P and Q first: three sit between them.",
+   "steps": [
+    "So chairs 1 and 5, or 2 and 6. Q is off the ends and R is just right of P: P on 1, R on 2, Q on 5.",
+    "S beside Q: on 6, U and T would sit together on 3 and 4. So S on 4, U on 3, T on 6. Answer (c)."
+   ],
+   "needs": "Fix the widest gap first.",
+   "watch": "(a) puts S on chair 6, missing the U and T clue.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "6": {
+   "kind": "route",
+   "start": "Central idea: find the cause the passage gives and the remedy it ends on.",
+   "steps": [
+    "Cause: protection sells nothing, so private money goes to cutting emissions. Remedy, last sentence: grants and public funds, poorest places first.",
+    "(a) swaps that cause for investors not caring. (b) ranks urgency, never done. (c) wants more borrowing, but loans give little relief. Answer (d)."
+   ],
+   "needs": "The central idea carries both the author's reason and the remedy.",
+   "watch": "(c) sounds helpful, but it is the loan route the passage rules out.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "7": {
+   "kind": "route",
+   "start": "Statement 2: what does the passage say about the budgets of poor, exposed districts?",
+   "steps": [
+    "They have \"the thinnest budgets\": 2 reverses this. Every option but (a) includes 2, so (b), (c) and (d) go. Answer (a)."
+   ],
+   "needs": "A statement that turns a direction around is not a correct reading.",
+   "watch": "Statement 3 is reversed too: private finance flows to emissions projects, it does not avoid them.",
+   "unsure": "Sure only that 3 is reversed? (a) or (b) left: attempt it, +0.83.",
+   "moves": [
+    "one-decides",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "8": {
+   "kind": "route",
+   "start": "Who can be last? Settle that first.",
+   "steps": [
+    "Not T, Q, P (ahead of Q) or S (ahead of R); U last puts P fifth, leaving Q no place. So R is sixth, S fourth: I is true, (c) goes.",
+    "P and U on 2-3 would force T fifth and Q first, ahead of P. So P and U take 1-2; Q and T take 3 and 5.",
+    "U may be first: II fails, (d) goes. T third leaves Q fifth: III holds. Answer (b)."
+   ],
+   "needs": "\"Must be true\" means true in every order allowed.",
+   "watch": "(d) forgets that U may finish just ahead of P.",
+   "moves": [
+    "draw-it",
+    "list-cases"
+   ],
+   "time": 120,
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "III",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "9": {
+   "kind": "route",
+   "start": "The order is forced, so only the choice of the three digits matters.",
+   "steps": [
+    "0 cannot be used: in an increasing number it would have to stand first.",
+    "Choose 3 of the digits 1 to 9: 9C3 = (9 × 8 × 7)/6 = 84. Answer (a)."
+   ],
+   "needs": "When only one order is allowed, arrangements = selections.",
+   "watch": "120 = 10C3 lets 0 in; 504 = 9 × 8 × 7 counts every order of the three digits.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "10": {
+   "kind": "route",
+   "start": "72 = 8 × 9: test 8 on the last three digits, 9 on the digit sum.",
+   "steps": [
+    "By 8: B72 = 96B + 4B + 72; 96B and 72 are multiples of 8, so 4B must be: B even.",
+    "By 9: 17 + A + B is a multiple of 9, so A + B = 1 or 10.",
+    "With B even: (1, 0), then (2, 8), (4, 6), (6, 4), (8, 2). Five pairs. Answer (b)."
+   ],
+   "needs": "8 and 9 are co-prime, so passing both tests means divisible by 72.",
+   "watch": "Trying only A + B = 10 gives 4 (a): the sum 1 is easy to miss.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "11": {
+   "kind": "route",
+   "start": "Central idea: find the \"therefore\" sentence, the author's conclusion.",
+   "steps": [
+    "Spreading the gains is not charity but part of what keeps growth going: people left out distrust the reforms, which then get harder to continue.",
+    "(b) is the charity reading the author rejects. (c) is undone by the close: without growth there is little to spread. (a) compares with agriculture, never done. Answer (d)."
+   ],
+   "needs": "Right conclusion with the wrong reason is wrong.",
+   "watch": "(b) is a view many hold, but the passage says \"not an act of charity\".",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "12": {
+   "kind": "route",
+   "start": "Chain: left-out people distrust the reforms, reforms get harder to continue, so sharing gains keeps growth going.",
+   "steps": [
+    "I: harder reforms threaten growth only if growth needs the reforms. Deny I and the conclusion falls. Valid: (b) and (d) go.",
+    "II: the passage speaks only of those who did not gain; sharing helps only if gainers are less likely to turn. Valid. Answer (c)."
+   ],
+   "needs": "Deny a statement: if the argument breaks, it is assumed.",
+   "watch": "Neither is stated, which tempts (d); an assumption never is.",
+   "unsure": "Sure only of I? (a) or (c) left: attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "13": {
+   "kind": "route",
+   "start": "Inference: find the option that restates the passage without adding an absolute word.",
+   "steps": [
+    "The average goes up while the typical household stays where it was. (a) says just that: a higher national figure need not mean most are better off.",
+    "(b) turns \"barely move\" into \"nothing at all\"; (c) adds \"always\"; (d) clashes with the close: without growth there is little to spread. Answer (a)."
+   ],
+   "needs": "An inference keeps the passage's hedges.",
+   "watch": "(b) feels close to the text, but one strong phrase pushes it past what is said.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "14": {
+   "kind": "route",
+   "start": "Not together = all arrangements − arrangements with NN glued as one block.",
+   "steps": [
+    "All: 6!/2! = 360, since the two N's are alike.",
+    "NN as one block: 5 different units, 5! = 120.",
+    "360 − 120 = 240. Answer (a)."
+   ],
+   "needs": "Divide by 2! for a letter that appears twice.",
+   "watch": "600 = 720 − 120 forgets that swapping the two N's gives the same word; 120 (b) is the count with them together.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "15": {
+   "kind": "route",
+   "start": "Write the numbers as 12a and 12b with a and b co-prime: then ab = 360/12 = 30.",
+   "steps": [
+    "30 = 2 × 3 × 5. Co-prime splits: 1 × 30, 2 × 15, 3 × 10, 5 × 6.",
+    "Four pairs: (12, 360), (24, 180), (36, 120), (60, 72). Answer (c)."
+   ],
+   "needs": "With HCF 12, the LCM is 12ab.",
+   "watch": "8 (d) counts each pair in both orders, which the question rules out; forgetting (12, 360) gives 3 (b).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "16": {
+   "kind": "route",
+   "start": "6 = 2 × 3, and 30! has fewer 3s than 2s: count only the 3s.",
+   "steps": [
+    "Multiples of 3: 10. Multiples of 9 give 3 more, and 27 one more.",
+    "10 + 3 + 1 = 14. Answer (b)."
+   ],
+   "needs": "Power of a prime p in n! = [n/p] + [n/p²] + [n/p³] + ...; the scarcest prime decides.",
+   "watch": "10 (c) forgets the extra 3s in 9, 18 and 27; 26 (d) counts the 2s.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "17": {
+   "kind": "route",
+   "start": "The numbers are 10, 17, 24, ..., 94: steps of 7.",
+   "steps": [
+    "First 10 (7 + 3), last 94 (91 + 3). Terms: (94 − 10)/7 + 1 = 13.",
+    "Sum = 13 × (10 + 94)/2 = 13 × 52 = 676. Answer (a)."
+   ],
+   "needs": "Terms = (last − first)/difference + 1; sum = terms × average of first and last.",
+   "watch": "Dropping the + 1 gives 12 × 52 = 624 (b); starting at 17 misses 10 and gives 666 (c).",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "18": {
+   "kind": "route",
+   "start": "Square the given sum instead of solving for x.",
+   "steps": [
+    "(x + 1/x)² = x² + 2 + 1/x².",
+    "So x² + 1/x² = 16 − 2 = 14. Answer (c)."
+   ],
+   "needs": "x² + 1/x² = (x + 1/x)² − 2.",
+   "watch": "Forgetting the middle term 2 gives 16 (d).",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "19": {
+   "kind": "route",
+   "start": "Inference: test each option for a comparison, a ban or a cause the passage never gives.",
+   "steps": [
+    "(b) compares informal and formal workers: never done. (c) stops road widening: never proposed. (d) blames weak enforcement, but eviction only moves the work.",
+    "(a) serves both: workers avoid a worse, costlier place; the city keeps cheap supply and loses a recurring conflict for little space. Answer (a)."
+   ],
+   "needs": "A new comparison, ban or cause goes beyond the passage.",
+   "watch": "(d) explains why evictions fail, but with a cause the passage contradicts.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "20": {
+   "kind": "route",
+   "start": "Assumption I and its words \"can no longer earn a living\".",
+   "steps": [
+    "Eviction does not end the work; it moves it somewhere worse at greater cost. I contradicts that: (a) and (c) go.",
+    "II: planning removes \"a recurring source\" of conflict, not all conflict over public space. Deny II and the argument stands. Not valid. Answer (d)."
+   ],
+   "needs": "A stretched version of a modest claim is not an assumption.",
+   "watch": "Both follow the passage's drift; each overstates it.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "21": {
+   "kind": "route",
+   "start": "Ask only whether each statement fixes the capacity, not what it is.",
+   "steps": [
+    "I alone: 15 litres a minute for 40 minutes fills it, so it holds 15 × 40 = 600 litres. Enough.",
+    "II alone: three-fifths full means two-fifths is empty, and that two-fifths is 240 litres, so the tank holds 600. Enough too. Answer (b)."
+   ],
+   "needs": "Capacity = rate × time; if a fraction f of the tank is x litres, the tank holds x ÷ f.",
+   "watch": "(c) tempts those who assume a second fact is always needed.",
+   "moves": [
+    "alone-then-together"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "22": {
+   "kind": "route",
+   "start": "Year 2 to year 3: 6,655 − 6,050 = 605 is one year's interest on 6,050.",
+   "steps": [
+    "605 is 10% of 6,050: rate 10%, so each year multiplies the amount by 1.1.",
+    "Go back two years: 6,050 ÷ 1.1 = 5,500, then 5,500 ÷ 1.1 = 5,000. Answer (c)."
+   ],
+   "needs": "Under compound interest, each year's amount is the last one times the same factor (1 + r).",
+   "watch": "6,050 − 2 × 605 = 4,840 (a) treats the interest as simple; 5,500 (d) goes back only one year.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "23": {
+   "kind": "route",
+   "start": "No need for the sides: (l + b)² − (l² + b²) = 2lb.",
+   "steps": [
+    "Perimeter 34, so l + b = 17. Diagonal 13, so l² + b² = 169.",
+    "2lb = 289 − 169 = 120, so the area lb = 60. Answer (d)."
+   ],
+   "needs": "Diagonal² = l² + b² (Pythagoras). Check: sides 12 and 5 give 17 and 13.",
+   "watch": "120 (c) forgets to halve 2lb; 72.25 is the square with the same perimeter, whose diagonal is not 13.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "24": {
+   "kind": "route",
+   "start": "Take the cost price as ₹100.",
+   "steps": [
+    "Marked ₹125; 10% off ₹125 is ₹12.50, so sold at ₹112.50.",
+    "Profit ₹12.50 on ₹100: 12.5%. Answer (b)."
+   ],
+   "needs": "Successive changes multiply: 1.25 × 0.9 = 1.125.",
+   "watch": "25 − 10 = 15% (d) takes the discount on the cost price, not on the larger marked price.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "25": {
+   "kind": "route",
+   "start": "Percentages of blocks of different sizes cannot be averaged: turn each into schools.",
+   "steps": [
+    "2025: 48 + 40 + 60 + 52 = 200 schools.",
+    "2026: 66 + 52 + 72 + 60 = 250 schools.",
+    "Rise 50 on a base of 200 = 25%. Answer (d)."
+   ],
+   "needs": "Percentage change = (new − old) ÷ old.",
+   "watch": "The district's share went from 40% to 50% of its 500 schools: a rise of 10 percentage points, not 10% (a). 50 ÷ 250 = 20% (c) uses the new total as the base.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "26": {
+   "kind": "route",
+   "start": "Statement 3 and its words \"no cost\".",
+   "steps": [
+    "Openness has a cost at the start, only less than lost trust. 3 is wrong: (c) and (d) go.",
+    "1 is the \"usual explanation\" the author doubts: some of the most suspicious are well informed. Wrong, (a) goes. Answer (b)."
+   ],
+   "needs": "A reported view is not the author's; \"costs less\" is not \"costs nothing\".",
+   "watch": "Statement 1 opens the passage, so it looks like the author's claim.",
+   "unsure": "Sure only of 3? (a) or (b) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "27": {
+   "kind": "route",
+   "start": "Place B and D first: days in a row, B not on Monday or Friday.",
+   "steps": [
+    "B-D take Tue-Wed, Wed-Thu or Thu-Fri. E, A and C fill the other three days in that order, so A always takes the middle free day.",
+    "That is Thursday, Tuesday and Tuesday: never Wednesday, while D, B and C each get Wednesday once. Answer (a)."
+   ],
+   "needs": "For \"cannot be\", list every arrangement and pick the option found in none.",
+   "watch": "Finding one schedule and stopping: B, C and D each get Wednesday in some schedule.",
+   "moves": [
+    "list-cases",
+    "draw-it"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "28": {
+   "kind": "route",
+   "start": "Count odd days (what is left after full weeks) month by month.",
+   "steps": [
+    "August after the 15th: 16 days, 2 odd. September 2, October 3, November 2, December 3. January up to the 26th: 26 days, 5 odd.",
+    "2 + 2 + 3 + 2 + 3 + 5 = 17, which leaves 3. Three days after Sunday is Wednesday. Answer (b)."
+   ],
+   "needs": "A 30-day month gives 2 odd days, a 31-day month 3.",
+   "watch": "Counting 15 days in August gives (a); counting 15 August itself gives (c). February lies outside, so the leap year does not matter.",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "29": {
+   "kind": "route",
+   "start": "Take the work as 36 units (LCM of 12 and 18): A does 3 a day, B 2.",
+   "steps": [
+    "Together 5 a day; in 4 days 20 units, so 16 are left.",
+    "B alone: 16 ÷ 2 = 8 days. Answer (d)."
+   ],
+   "needs": "Total work = LCM of the days makes each daily output a whole number.",
+   "watch": "14 = 18 − 4 (c) forgets that A's work in those 4 days also counts.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "30": {
+   "kind": "route",
+   "start": "Central idea: the passage turns on \"a choice, not a fact of nature\".",
+   "steps": [
+    "Cost depends more on health and the ability to keep working than on age, and retirement rules, workplaces and health systems shape both. (a) states it.",
+    "(b) is the reading rejected. (c) is one of three arrangements. (d) says everyone; the last line says some need rest. Answer (a)."
+   ],
+   "needs": "One listed example is too narrow; ignoring the qualification is too extreme.",
+   "watch": "(c) is in the passage, but as one cause of three, not the point.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "31": {
+   "kind": "route",
+   "start": "Assumption I and its words \"every occupation\" and \"required\".",
+   "steps": [
+    "The last sentence says a long-time manual worker may need rest, not a second career; nobody is compelled. Not valid: (a) and (c) go.",
+    "II: the author objects to how the ratio is read, as a burden, not to the ratio itself. Deny II and the argument stands. Not valid. Answer (d)."
+   ],
+   "needs": "A stronger version of the author's view is not an assumption.",
+   "watch": "II sounds like the author's attack, but the target is the reading of the ratio.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "32": {
+   "kind": "route",
+   "start": "Inference: find the passage's conclusion in other words.",
+   "steps": [
+    "Uninformed consent is a fiction, so limits must come from rules that apply whatever the user clicks: (d).",
+    "(a) is the reading called mistaken. (b) turns limits into a total ban. (c) plainer terms cannot let anyone read every application or foresee data being combined. Answer (d)."
+   ],
+   "needs": "Binding rules replace consent because the user cannot know the cost.",
+   "watch": "(c) sounds a fair fix, but it meets neither difficulty the passage names.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "33": {
+   "kind": "route",
+   "start": "Assumption II and its word \"every\".",
+   "steps": [
+    "The author asks for limits, not an end to all exchanges, and says only that the choice is uninformed. II is not needed: (b) and (c) go.",
+    "I: \"not an informed bargain\" makes consent a fiction only if consent protects just when it is understood. Deny I and the conclusion falls. Valid. Answer (a)."
+   ],
+   "needs": "The valid assumption is the missing link to the conclusion.",
+   "watch": "\"Every exchange\" goes past what the argument needs.",
+   "unsure": "Sure only that II goes? (a) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "34": {
+   "kind": "route",
+   "start": "Write terms until one repeats: 2, 4, 16, 37, 58, 89, 145, 42, 20, 4.",
+   "steps": [
+    "The 10th term is 4, like the 2nd, so from term 2 a block of 8 repeats; the first term, 2, never comes back.",
+    "Term 1001 is the 1000th term of the repeating part. 1000 = 8 × 125, so it is the last term of a block: 20. Answer (c)."
+   ],
+   "needs": "Find where the cycle starts and its length, then reduce the position.",
+   "watch": "Starting the cycle at term 1 leaves remainder 1 and gives (a).",
+   "moves": [
+    "find-pattern",
+    "unit-digit"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "35": {
+   "kind": "route",
+   "start": "February lies between 1 January and 1 March, but not between 1 March and 31 December.",
+   "steps": [
+    "I alone: 59 days in an ordinary year gives Thursday, 60 in a leap year gives Friday. Not enough.",
+    "II alone: 1 March to 31 December is always 305 days, 43 weeks + 4. Four days before Tuesday is Friday, whatever the year. Enough. Answer (a)."
+   ],
+   "needs": "29 February matters only inside the stretch you count.",
+   "watch": "Forgetting the leap year makes I look enough and gives (b).",
+   "unsure": "Sure only that II works? (a) or (b): attempt it, +0.83.",
+   "moves": [
+    "alone-then-together",
+    "unit-digit"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "36": {
+   "kind": "route",
+   "start": "Each draw takes out one-fifth (8 of 40) of whatever milk is in the can.",
+   "steps": [
+    "After the first: 40 × 4/5 = 32 litres of milk.",
+    "After the second: 32 × 4/5 = 25.6 litres. Answer (d)."
+   ],
+   "needs": "Milk left after n draws of x litres from V, refilled with water each time: V × (1 − x/V)ⁿ.",
+   "watch": "24 (a) takes the second 8 litres as pure milk; by then they held only 6.4 litres of milk.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "37": {
+   "kind": "route",
+   "start": "Try the options from the smallest: each must leave 4 on division by 6, 8 and 10.",
+   "steps": [
+    "120 leaves 0 every time: out.",
+    "124 = 6 × 20 + 4 = 8 × 15 + 4 = 10 × 12 + 4. It works and is the smallest left. Answer (b)."
+   ],
+   "needs": "Same remainder r with several divisors: the number is (LCM) × k + r. LCM(6, 8, 10) = 120, so 4, 124, 244, ...",
+   "watch": "120 (a) is the LCM itself; 484 uses the product 480 in place of the LCM; 244 also works but is not the smallest.",
+   "moves": [
+    "try-options",
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "38": {
+   "kind": "route",
+   "start": "Visible steps = steps Ravi climbs + steps the escalator moves in the same time.",
+   "steps": [
+    "Day 2: 40 steps at double speed take 20/30 = 2/3 of day 1's time, so the escalator moves 2/3 as far.",
+    "Call day 1's escalator movement E: 30 + E = 40 + (2/3)E, so E/3 = 10 and E = 30.",
+    "Visible steps = 30 + 30 = 60. Answer (a)."
+   ],
+   "needs": "The escalator's movement is in proportion to the time each trip takes.",
+   "watch": "70 (30 + 40), 80 and 120 ignore the time each trip takes.",
+   "moves": [
+    "one-equation",
+    "ratios"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "39": {
+   "kind": "route",
+   "start": "Critical message: look for the option that carries both the problem and the remedy.",
+   "steps": [
+    "Problem: enrolled children are not learning, as the syllabus moves on regardless. Remedy: not more schooling but teaching from the child's own level. That is (b).",
+    "(a) says access did nothing, but the passage calls it remarkable. (c) invents a too-heavy syllabus. (d) is one cause, with \"mainly\" added and no remedy. Answer (b)."
+   ],
+   "needs": "The whole argument beats a supporting point.",
+   "watch": "(d) is nearly the passage's own words, yet only one step of it.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "40": {
+   "kind": "route",
+   "start": "Statement 1: how does the passage say teachers are judged?",
+   "steps": [
+    "By the portion covered, not by what is understood; 1 swaps the two. Wrong: (a) and (d) go.",
+    "3: more schools, or more years in them, will not repair this. Right, (b) goes. 2 never had to be judged. Answer (c)."
+   ],
+   "needs": "Swapping the halves of \"by X, not by Y\" says the opposite.",
+   "watch": "Statement 1 uses the passage's own words, so the swap is easy to miss.",
+   "unsure": "Sure only that 1 is wrong? (b) or (c) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "41": {
+   "kind": "route",
+   "start": "Try the smallest option first, 648: N/2 must be a square and N/3 a cube.",
+   "steps": [
+    "648/2 = 324 = 18², and 648/3 = 216 = 6³. Both hold.",
+    "No option is smaller, so nothing offered beats it. Answer (a)."
+   ],
+   "needs": "Directly: N = 2ᵃ × 3ᵇ with a odd and a multiple of 3 (a = 3), b even and one more than a multiple of 3 (b = 4): 8 × 81 = 648.",
+   "watch": "1296 = 36² is itself a square, which tempts, but 1296/3 = 432 is not a cube.",
+   "moves": [
+    "try-options"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "42": {
+   "kind": "route",
+   "start": "Clear the fractions: 12(x + y) = xy, so (x − 12)(y − 12) = 144.",
+   "steps": [
+    "x and y both exceed 12 (else 1/y would be zero or negative), so both factors are positive.",
+    "Each divisor d of 144 gives one ordered pair. 144 = 2⁴ × 3² has (4 + 1)(2 + 1) = 15 divisors. Answer (c)."
+   ],
+   "needs": "1/x + 1/y = 1/n becomes (x − n)(y − n) = n²; ordered pairs = divisors of n².",
+   "watch": "8 (a) counts unordered pairs; 14 (b) leaves out (24, 24), where 12 pairs with itself.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "43": {
+   "kind": "route",
+   "start": "Inference: find the line on what a rule can do.",
+   "steps": [
+    "A rule forbids only what was foreseen, and most of an official's day lies beyond any rulebook: a new rule alone cannot ensure honesty, (d).",
+    "(a) clashes with \"Rules are necessary\". (b) \"ended\" is too strong when most work lies beyond rules. (c) the causes of scandals are never discussed. Answer (d)."
+   ],
+   "needs": "An absolute (ended, more harm than good) goes past the passage.",
+   "watch": "(b) borrows the line on discretion and favouritism, then pushes it to \"ended\".",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "44": {
+   "kind": "route",
+   "start": "Statement 2 and its words \"only when\".",
+   "steps": [
+    "The officer is protected \"even when\" the outcome is plainly wrong; 2 reverses it: (b) and (d) go.",
+    "3: the last sentence calls an honest officer one who acts fairly where the rules are silent. Right, (a) goes. Answer (c)."
+   ],
+   "needs": "\"Only when\" and \"even when\" say opposite things.",
+   "watch": "1 can look overstated, but \"most\" is the passage's own word.",
+   "unsure": "Sure only that 2 is reversed? (a) or (c) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "45": {
+   "kind": "route",
+   "start": "7p + 4q = 140: 140 and 4q are multiples of 4, so 7p is, and p must be a multiple of 4.",
+   "steps": [
+    "p = 4, 8, 12, 16 give q = 28, 21, 14, 7.",
+    "p = 0 (q = 35) and p = 20 (q = 0) break \"at least one of each\". Four ways. Answer (d)."
+   ],
+   "needs": "In ax + by = c in whole numbers, divisibility fixes the step between solutions.",
+   "watch": "Counting one or both end cases gives 5 (b) or 6 (c).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "46": {
+   "kind": "route",
+   "start": "The loser got 42%, so the margin is 58 − 42 = 16% of the valid votes.",
+   "steps": [
+    "16% = 1,440, so 1% = 90 and all the valid votes = 90 × 100 = 9,000. Check: 5,220 − 3,780 = 1,440. Answer (a)."
+   ],
+   "needs": "In a two-way contest, margin = winner's % − loser's %.",
+   "watch": "Taking the margin as 58 − 50 = 8% gives 18,000 (d).",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "47": {
+   "kind": "route",
+   "start": "Central idea: join why farmers grow paddy to what the last sentence says will stop the fall.",
+   "steps": [
+    "Paddy is the safest crop (assured purchase, near-free power); the water table stops falling only when the low-water crop is also low-risk. (c) holds both.",
+    "(a) blames ignorance; the choice is called rational. (b) drip subsidies \"achieve little\". (d) \"sole cause\", yet cheap power is named too. Answer (c)."
+   ],
+   "needs": "Central idea = diagnosis plus conclusion.",
+   "watch": "(b) names a real remedy, one the passage says achieves little while paddy stays safest.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "48": {
+   "kind": "route",
+   "start": "Assumption II: why is the farmer's choice called rational?",
+   "steps": [
+    "Switching trades a certain income for an uncertain one; that reason works only if farmers prize certainty. Valid: (a) and (d) go.",
+    "I: risk, not lack of information, drives the choice, and appeals to save water achieve little. Not needed. Answer (b)."
+   ],
+   "needs": "If denying a statement breaks the argument, it is assumed.",
+   "watch": "I sounds kind to farmers, but the passage rules out ignorance as the reason.",
+   "unsure": "Sure only of II? (b) or (c) left: attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "49": {
+   "kind": "route",
+   "start": "Central idea: read the last two sentences.",
+   "steps": [
+    "New promises are paid for by quietly postponing roads, hospitals and irrigation; the remedy is stating what each gives up. (b) holds both.",
+    "(a) halts new schemes, which the author disclaims. (c) is only the premise. (d) Union transfers are never proposed. Answer (b)."
+   ],
+   "needs": "A true premise is too narrow; a remedy never proposed is beyond the text.",
+   "watch": "(c) is in the passage almost word for word, but it is a step, not the point.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "50": {
+   "kind": "route",
+   "start": "Assumption II: does the author rank welfare below public works?",
+   "steps": [
+    "No: welfare spending need not stop; the complaint is that the trade-off is hidden. Not valid: (b) and (c) go.",
+    "I: the passage rules out only an unused reserve, then says the money comes from postponed works. That holds only if taxing or borrowing more is not easy. Valid. Answer (a)."
+   ],
+   "needs": "An unstated bridge the conclusion needs is an assumption.",
+   "watch": "I is never said, which tempts \"Neither\".",
+   "unsure": "Sure only that II goes? (a) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "II",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "I",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "51": {
+   "kind": "route",
+   "start": "Statement I: two others between them means chairs 1 and 4, or 2 and 5.",
+   "steps": [
+    "I alone: A-B take one pair and C-D the other, so E is left the middle chair. Enough.",
+    "II alone: the block A-E-C can sit on chairs 1-3, 2-4 or 3-5, so the middle may be A, E or C. Not enough. Answer (a)."
+   ],
+   "needs": "List the chair pairs a gap clue allows; the chair left over often answers.",
+   "watch": "(c) misses that I alone fills every chair but the middle.",
+   "moves": [
+    "alone-then-together",
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "52": {
+   "kind": "route",
+   "start": "20 letters allow a block of 1, 2, 4, 5 or 10; the 4th and 8th letters differ (c, b), so not 1, 2 or 4: try 5.",
+   "steps": [
+    "Each letter then equals the one five places away. Blank 3 = letter 8, b: (c) goes. Blank 6 = letter 1, a: (d) goes.",
+    "Blank 10 = letter 5, a: (b) goes. (a) makes abbca four times. Answer (a)."
+   ],
+   "needs": "Stack the string in rows of the block length; every column must agree.",
+   "watch": "(b) swaps the 10th and 14th letters: right letters, wrong places.",
+   "moves": [
+    "find-pattern",
+    "try-options"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "53": {
+   "kind": "route",
+   "start": "Either but not both = n(4) + n(6) − 2 × n(both).",
+   "steps": [
+    "By 4: 75. By 6: 50. By both, that is by LCM 12: 25.",
+    "75 + 50 − 2 × 25 = 75. Answer (c)."
+   ],
+   "needs": "Divisible by both 4 and 6 means divisible by 12, not 24.",
+   "watch": "100 (d) takes the overlap away once, which still counts the numbers divisible by both; 25 (a) is the overlap itself.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "54": {
+   "kind": "route",
+   "start": "Central idea: \"It is often said\" is followed by a \"but\"; the point lies after it.",
+   "steps": [
+    "Totals may rise, but losses fall on a few coal districts, gains elsewhere and in other work; planning must start in those districts. (d) keeps all three.",
+    "(a) denies the net gain the passage allows. (b) and (c) are remedies never proposed. Answer (d)."
+   ],
+   "needs": "The central idea keeps the concession, the objection and the remedy.",
+   "watch": "(a) sounds like the author's worry, but the passage concedes the totals may show a gain.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "55": {
+   "kind": "route",
+   "start": "Work with totals, not averages.",
+   "steps": [
+    "Now: 20 × 40 = 800 runs. Needed after 22 innings: 22 × 42 = 924.",
+    "924 − 800 = 124. Answer (d)."
+   ],
+   "needs": "Total = average × number of innings, before and after.",
+   "watch": "84 (b), scoring 42 twice, forgets the 40 runs that lift each of the first 20 innings by 2.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "56": {
+   "kind": "route",
+   "start": "The prime sums two dice can show: 2, 3, 5, 7 and 11.",
+   "steps": [
+    "Ways: 1, 2, 4, 6 and 2, from the counts 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 for sums 2 to 12.",
+    "15 of 36 = 5/12. Answer (d)."
+   ],
+   "needs": "36 equally likely outcomes; the counts rise by one up to sum 7, then fall.",
+   "watch": "Forgetting that 2 is prime (1 + 1) gives 14/36 = 7/18 (b); missing 11 as well gives 1/3 (a).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "57": {
+   "kind": "route",
+   "start": "Track East-West and North-South separately, then read \"from\" with care.",
+   "steps": [
+    "Left turns from West face South, then East, then North.",
+    "East-West: 40 W then 70 E, net 30 E. North-South: 30 S then 60 N, net 30 N.",
+    "The temple is exactly North-East of the house, so the house is South-West of the temple. Answer (a)."
+   ],
+   "needs": "The direction of X from Y is the reverse of Y from X.",
+   "watch": "(b) North-East is the temple from the house: the reverse of what is asked.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "58": {
+   "kind": "route",
+   "start": "From 4! on, every term is a multiple of 24, so of 12.",
+   "steps": [
+    "Only 1! + 2! + 3! = 1 + 2 + 6 = 9 is left over.",
+    "9 is less than 12, so it is the remainder. Answer (c)."
+   ],
+   "needs": "4! = 24 = 2 × 12, and every later factorial contains 4!.",
+   "watch": "0 (a) assumes the sum divides because most terms do; 3 (b) drops 3! = 6 as well.",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "59": {
+   "kind": "route",
+   "start": "Try the options from the smallest, counting divisors as the product of (exponent + 1).",
+   "steps": [
+    "48 = 2⁴ × 3: 5 × 2 = 10 divisors. Out.",
+    "60 = 2² × 3 × 5: 3 × 2 × 2 = 12 divisors, and it is the smallest option left. Answer (b)."
+   ],
+   "needs": "pᵃ × qᵇ × rᶜ has (a + 1)(b + 1)(c + 1) divisors. Three small primes (2² × 3 × 5) beat two (2³ × 3² = 72).",
+   "watch": "72 and 96 also have exactly 12 divisors: checking from the top lands on one that qualifies but is not the smallest.",
+   "moves": [
+    "try-options"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "60": {
+   "kind": "route",
+   "start": "Central idea: the last sentence calls the people beside wildlife partners, not obstacles.",
+   "steps": [
+    "Many animals live outside parks, where survival rests on farmers putting up with losses; so policy must treat them as partners. (a) holds reason and conclusion.",
+    "(c) is the people-absent belief the passage rejects. (b) makes parks useless. (d) \"all that is needed\" ignores the share in income. Answer (a)."
+   ],
+   "needs": "Strike the opposite and the extreme first; prefer the option with the final recommendation.",
+   "watch": "(d) makes one support of tolerance, compensation, the whole answer.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "61": {
+   "kind": "route",
+   "start": "Statement 3 and its order: forest guard before farmer.",
+   "steps": [
+    "Survival outside parks depends less on the guard than on the farmer. 3 reverses it: (c) and (d) go.",
+    "1: many of these animals spend much of their lives outside protected areas, so \"almost entirely within\" is wrong. (a) goes. 2 never had to be judged. Answer (b)."
+   ],
+   "needs": "In \"less on A than on B\", check which one the statement puts first.",
+   "unsure": "Sure only that 3 is reversed? (a) or (b) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "62": {
+   "kind": "route",
+   "start": "Inference: what do the city's water plans count?",
+   "steps": [
+    "Only piped water; what households and builders pump appears in no account. So real use may exceed what the plans show: (c), hedged with \"may\".",
+    "(a) the author says a ban would leave new areas dry. (b) compares builders and households, never done. (d) \"by itself\" ignores lost recharge under roads and roofs. Answer (c)."
+   ],
+   "needs": "A hedged option joining two of the author's statements is the safe inference.",
+   "watch": "(a) reads like the obvious cure; the last sentence rules it out.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "63": {
+   "kind": "route",
+   "start": "Statement 3: what do the municipal plans count?",
+   "steps": [
+    "Only the city's piped water, leaving out private pumping. 3 reverses it: (c) and (d) go.",
+    "2 is nearly the passage's words: the loss stays hidden until wells fail. Right, (a) goes. 1 need not be judged. Answer (b)."
+   ],
+   "needs": "Plans count only piped water.",
+   "watch": "3 reuses \"the city's own pipes\" but swaps what is counted and what is left out.",
+   "unsure": "Sure only that 3 is reversed? (a) or (b) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "64": {
+   "kind": "route",
+   "start": "Write the score: 3 × correct − wrong = 36, with correct + wrong at most 20.",
+   "steps": [
+    "I alone: all 20 answered, so 3c − (20 − c) = 36 and c = 14. Enough.",
+    "II alone: c = 12, 13, 14 give 0, 3, 6 wrong; c = 15 needs 9 wrong, 24 questions. More than 4 wrong leaves c = 14. Enough. Answer (b)."
+   ],
+   "needs": "An inequality plus a whole-number cap often leaves one case: list them.",
+   "watch": "(a) tempts because II looks too loose; the 20-question cap does the rest.",
+   "moves": [
+    "alone-then-together",
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "65": {
+   "kind": "route",
+   "start": "n² + n = n(n + 1) is always even, so only the factor 3 matters.",
+   "steps": [
+    "n or n + 1 is a multiple of 3 unless n leaves remainder 1 on division by 3.",
+    "Those fail: 1, 4, ..., 100, that is 34 numbers. 100 − 34 = 66. Answer (d)."
+   ],
+   "needs": "Of two consecutive integers one is even; n(n + 1) misses 3 only when n = 3k + 1.",
+   "watch": "33 (a) counts only multiples of 3 and misses n = 2, 5, 8, ..., where n + 1 supplies the 3; 34 (b) is the count that fails.",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "66": {
+   "kind": "route",
+   "start": "Head-on meetings come when together they have run 1, 3, 5, ... track lengths.",
+   "steps": [
+    "Second meeting: 3 × 1200 = 3600 m at 8 m/s together, so after 450 s.",
+    "A runs 5 × 450 = 2250 m: 1200 m to B's end, then 1050 m back.",
+    "1200 − 1050 = 150 m from A's start. Answer (b)."
+   ],
+   "needs": "The rule counts head-on meetings only; here no catch-up from behind comes before 450 s.",
+   "watch": "750 m (d) is the first meeting; 450 m (c) is that point measured from B's end.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "67": {
+   "kind": "route",
+   "start": "Passing a pole the train covers its own length; passing a platform, its length plus the platform's.",
+   "steps": [
+    "240 m takes 12 s; 240 + 360 = 600 m is 2.5 times as far.",
+    "2.5 × 12 = 30 seconds. Answer (b)."
+   ],
+   "needs": "Same speed, so time goes in the ratio of distance.",
+   "watch": "18 s (a) times only the 360 m platform.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "68": {
+   "kind": "route",
+   "start": "Inference: what are the routine procedures the passage names?",
+   "steps": [
+    "A caesarean, a hip replacement, chemotherapy and premature-baby care are not treatments for infection, yet they become gambles if common antibiotics fail. That is (b).",
+    "(a) and (d) are recommendations never made. (c) ranks livestock above human misuse; the passage only lists both. Answer (b)."
+   ],
+   "needs": "An inference adds no ranking or recommendation of its own.",
+   "watch": "(d) twists \"Nor will new drugs rescue us\" into stopping research.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "69": {
+   "kind": "route",
+   "start": "J is a mother, so J is G's daughter and H is G's son.",
+   "steps": [
+    "H is the brother of L's mother, so H is L's maternal uncle in every case.",
+    "The rest are not definite: K may be a girl, G may be a grandmother, and M is H's brother-in-law. Answer (c)."
+   ],
+   "needs": "Mark someone male or female only when a word such as mother, son or husband fixes it.",
+   "watch": "(a) and (b) can be true, but K's and G's sex is never given.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "70": {
+   "kind": "route",
+   "start": "Pair the powers: 7²⁰²⁷ × 3²⁰²⁶ = (7 × 3)²⁰²⁶ × 7 = 21²⁰²⁶ × 7.",
+   "steps": [
+    "Every power of 21 ends in 1.",
+    "1 × 7 ends in 7. Answer (c)."
+   ],
+   "needs": "Cycle check: powers of 7 end 7, 9, 3, 1 and of 3 end 3, 9, 7, 1. 2027 leaves 3 and 2026 leaves 2 on division by 4: 3 × 9 = 27, also 7.",
+   "watch": "Taking the same place in both cycles gives 81 or 21, unit digit 1 (a).",
+   "moves": [
+    "unit-digit"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "71": {
+   "kind": "route",
+   "start": "Profit goes in the ratio of capital × months; work in thousands.",
+   "steps": [
+    "A, withdrawing at month 6: 40 × 6 + 30 × 6 = 420. B, from month 5: 60 × 8 = 480.",
+    "420 : 480 = 7 : 8, so B gets 8/15 of 33,000 = ₹17,600. Answer (c)."
+   ],
+   "needs": "When capital changes, add capital × months period by period.",
+   "watch": "Ignoring A's withdrawal gives 480 : 480 and ₹16,500 (b); ₹15,400 (a) is A's share.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "72": {
+   "kind": "route",
+   "start": "Conclusion I: poets and singers are linked only through teachers.",
+   "steps": [
+    "The singing teachers may all be non-poets, so I does not follow: (a), (b) and (c), which include I, go.",
+    "Check: III turns \"some teachers are singers\" round, and those singing teachers do not dance, so II holds. Answer (d)."
+   ],
+   "needs": "\"Some A are B\" gives \"some B are A\"; \"all poets\" and \"some teachers\" need not overlap.",
+   "watch": "(c) chains poets to singers through teachers, but they may be different teachers.",
+   "unsure": "Sure only that III follows? (c) or (d): attempt it, +0.83.",
+   "moves": [
+    "one-decides",
+    "draw-it"
+   ],
+   "time": 45,
+   "judge": [
+    {
+     "label": "I",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "73": {
+   "kind": "route",
+   "start": "C, Compromising: the word itself says each side gives up something.",
+   "steps": [
+    "C-1 is right: (a) and (d), which have C-3 and C-2, go; (b) or (c) left.",
+    "A, Competing: one side presses its claim and wins, A-4. (b) has A-3 and goes. B and D never had to be judged. Answer (c)."
+   ],
+   "needs": "Competing: one side wins. Accommodating: one gives way. Compromising: both give up a part. Collaborating: both get all.",
+   "watch": "(d) swaps compromise and collaboration: in a compromise each side loses something, in collaboration neither does.",
+   "moves": [
+    "cut-twice"
+   ],
+   "time": 25,
+   "judge": [
+    {
+     "label": "C-1",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "A-4",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "74": {
+   "kind": "route",
+   "start": "Six boys leave and six girls join: the total does not change.",
+   "steps": [
+    "Before: 5k boys and 3k girls. After, equal: 5k − 6 = 3k + 6, so k = 6.",
+    "Total 8k = 48, before and after. Answer (b)."
+   ],
+   "needs": "Write each count as a multiple of one k taken from the ratio.",
+   "watch": "24 (a) is the number of boys, or of girls, after the change, not the class.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "75": {
+   "kind": "route",
+   "start": "The clock shows 55 minutes for every 60 real ones: scale the time it shows.",
+   "steps": [
+    "From 6:00 a.m. to 5:00 p.m. the clock has moved 11 hours = 660 minutes.",
+    "Real time = 660 × 60/55 = 720 minutes = 12 hours, and 12 hours after 6:00 a.m. is 6:00 p.m. Answer (c)."
+   ],
+   "needs": "Real time = clock time × 60/55.",
+   "watch": "(b) 5:55 p.m. adds 5 minutes per hour shown; the loss is 5 minutes per real hour, and 12 have passed.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "76": {
+   "kind": "route",
+   "start": "Only the remainder by 12 is asked, so n itself need not be fixed.",
+   "steps": [
+    "I alone: n = 3, 7, 11 leave 3, 7, 11. Not enough. II alone: n = 5, 11 leave 5, 11. Not enough.",
+    "Together: n + 1 is a multiple of 4 and of 6, so of 12; the remainder is always 11. Answer (c)."
+   ],
+   "needs": "When each remainder is the same amount short of its divisor, add that amount and use the LCM.",
+   "watch": "(d) tempts because n still has many values (11, 23, 35, ...), but all leave 11.",
+   "moves": [
+    "alone-then-together",
+    "unit-digit"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "77": {
+   "kind": "route",
+   "start": "Write the shift under each letter of PLANT: +1, +2, +3, +4, +5.",
+   "steps": [
+    "Apply it to CROWN: D, T, R, then W + 4 runs past Z to A, and N + 5 = S.",
+    "The 4th letter A rules out (a), the 2nd letter T rules out (b), the 3rd letter R rules out (c). Answer (d)."
+   ],
+   "needs": "The shift grows with the position; counting past Z goes on from A.",
+   "watch": "(a) stops at Z for the fourth letter instead of going on to A.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "78": {
+   "kind": "route",
+   "start": "For odd n, aⁿ + bⁿ is divisible by a + b, and here 5 + 7 = 12.",
+   "steps": [
+    "2027 is odd, so 5²⁰²⁷ + 7²⁰²⁷ is a multiple of 12: remainder 0. Answer (a)."
+   ],
+   "needs": "Check: 5² = 25 and 7² = 49 both leave 1 on division by 12, so odd powers leave 5 and 7; 5 + 7 = 12.",
+   "watch": "Treating both powers as leaving 1, true only for even powers, gives 2 (c).",
+   "moves": [
+    "unit-digit",
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "79": {
+   "kind": "route",
+   "start": "Statement II: follow the chain from \"E does not attend\".",
+   "steps": [
+    "No E means D attends; the third rule read backwards: C is absent; the second read backwards: B attends. II holds: (a) and (c) go.",
+    "III: B, C and E attending breaks no rule, so III need not hold. Answer (b)."
+   ],
+   "needs": "From \"if X then Y\" conclude only \"if not Y then not X\".",
+   "watch": "(c) holds both classic slips: turning a rule round (I) and denying its first part (III).",
+   "unsure": "Sure only of II? (b) or (d): attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "list-cases"
+   ],
+   "time": 90,
+   "judge": [
+    {
+     "label": "II",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "III",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "80": {
+   "kind": "route",
+   "start": "Start from those taking at least one paper: 120 − 20 = 100.",
+   "steps": [
+    "75 + 60 = 135 counts the both-paper households twice, so both = 135 − 100 = 35.",
+    "X but not Y = 75 − 35 = 40. Answer (d)."
+   ],
+   "needs": "Both = sum of the two groups − those in at least one; one group alone = that group − both.",
+   "watch": "(c) 35 is the number taking both: one step short. (b) 25 is Y only.",
+   "moves": [
+    "draw-it",
+    "one-equation"
+   ],
+   "time": 30,
+   "status": "checked"
+  }
+ }
+}

@@ -7,6 +7,7 @@ standing must be the key). Where the bank stores a statement's truth, the card's
 
 Usage (from pyq-app/):
   python pipeline/quick_check.py 2025-gs 2025-csat        accepted files in data/quick-solve/ (coverage too)
+  python pipeline/quick_check.py mock-2027 mock-2027-csat a mock paper's, in data/mock-papers/quick-solve/
   python pipeline/quick_check.py --file <draft.json>      a draft or the samples: {"items": {"<question id>": card}}
 Exit code 1 if anything fails. Warnings (a judgement the script cannot replay) do not fail.
 """
@@ -63,9 +64,76 @@ def match_code(options):
     return out
 
 
+MOCKS = DATA / "mock-papers"
+TRUTH_LINE = re.compile(r"\*\*(?:Statement[\s-]*|Pair\s+)?(\d+|I{1,3}|IV)\b[^*\n]{0,40}?\b(?:is|are)\s+"
+                        r"(not correctly matched|incorrectly matched|correctly matched|not correct|incorrect|correct)\b", re.I)
+
+
+def mock_statements(q):
+    """A mock question stores no statement truths, but its explanation says "**1 is correct.**", "**Pair 2 is not
+    correctly matched.**", "**Statement II is correct.**". Read those, only when every statement is covered, so the
+    replay can hold a card to them as it does to the bank's stored truths."""
+    if q["format"] == "direct":
+        return None
+    said = {}
+    for m in TRUTH_LINE.finditer(q.get("explanation", "")):
+        lab = norm_label(m.group(1))
+        truth = not re.search(r"not|incorrect", m.group(2), re.I)
+        if said.get(lab, truth) != truth:
+            return None  # the explanation reads both ways: leave it to the checker
+        said[lab] = truth
+    if q["format"] == SR_FORMAT:
+        labels = sorted({norm_label(x) for x in re.findall(r"Statement[\s-]*(III|II|I)\b", q["stem"])})
+        text = {}
+    else:
+        rows = re.findall(r"(?m)^\s*(?:\|\s*)?(\d+|I{1,3}|IV)\.\s+(.*)$", q["stem"])
+        labels = [norm_label(l) for l, _ in rows]
+        text = {norm_label(l): t.replace("|", " ").strip() for l, t in rows}
+    if not labels or any(l not in said for l in labels):
+        return None
+    return {"items": [{"label": l, "text": text.get(l, ""), "truth": said[l], "why": "as the explanation says"}
+                      for l in labels]}
+
+
+def load_mocks(bank):
+    """Add the mock papers' questions (data/mock-papers/mock-<year>[-...].json) to the bank, shaped like UPSC
+    questions: paper, year, answerStatus, and `mock` (the paper, e.g. mock-2027-csat) and `set` (the mock pair a run
+    covers, e.g. mock-2027 = mock-2027 + mock-2027-csat; mock-2027-2 = mock-2027-2 + mock-2027-csat-2)."""
+    for path in sorted(MOCKS.glob("mock-*.json")):
+        if not re.fullmatch(r"mock-\d{4}(-[a-z0-9]+)*", path.stem):
+            continue
+        d = json.loads(path.read_text(encoding="utf-8"))
+        paper = "csat" if d.get("paper") == "csat" else "gs"
+        for p in d.get("passages") or []:
+            bank["passages"][p["id"]] = p
+        for q in d["questions"]:
+            q = dict(q, paper=paper, year=d["examYear"], mock=d["mock"], set=d["mock"].replace("-csat", ""),
+                     answerStatus="final")
+            st = mock_statements(q)
+            if st:
+                q["statements"] = st
+            bank["questions"].append(q)
+
+
 def load_bank():
     bank = json.loads((ROOT / "public" / "data" / "bank.json").read_text(encoding="utf-8"))
+    load_mocks(bank)
     return bank, {q["id"]: q for q in bank["questions"]}
+
+
+def paper_key(q):
+    """The file a question's card goes in: 2025-gs, or the mock paper (mock-2027-csat)."""
+    return q["mock"] if q.get("mock") else f"{q['year']}-{q['paper']}"
+
+
+def card_path(key):
+    """Accepted cards: data/quick-solve/<year>-<paper>.json; a mock paper's in data/mock-papers/quick-solve/."""
+    return (MOCKS / "quick-solve" if key.startswith("mock-") else DATA / "quick-solve") / f"{key}.json"
+
+
+def set_of(key):
+    """The working folder (work/quick-solve/<set>/) a paper's cards came from: the year, or the mock set."""
+    return key.replace("-csat", "") if key.startswith("mock-") else key.split("-")[0]
 
 
 def load_moves():
@@ -296,6 +364,12 @@ def check_card(q, card, moves, explanation_words=None):
         errors.append("'time' is only for CSAT maths, reasoning and data questions")
     if q["paper"] == "gs" and not (card.get("unsure") or "").strip():
         warnings.append("every GS card needs an 'unsure' line (If you are not sure)")
+    # what a guess is worth: GS 2 marks, a third off (+0.67 between two, +0.22 among three); CSAT 2.5 marks and 0.83
+    # off (+0.83 between two, +0.28 among three). December 2026: six CSAT cards had shipped with the GS figure.
+    wrong_paper = {"gs": r"\+\s*0?\.(83|28)\b", "csat": r"\+\s*0?\.(67|22)\b"}[q["paper"]]
+    if re.search(wrong_paper, card.get("unsure", "") + " " + " ".join(steps)):
+        right = "+0.67 between two, +0.22 among three" if q["paper"] == "gs" else "+0.83 between two, +0.28 among three"
+        errors.append(f"a guess on this paper is worth {right}")
     text = " ".join([card.get("start", ""), *steps, card.get("needs", ""), card.get("watch", ""), card.get("unsure", "")])
     for pat in FORBIDDEN:
         if re.search(pat, text, re.I):
@@ -355,9 +429,12 @@ def main():
             print(f"{path}: {len(items)} cards, {bad} failing, {warned} with warnings")
             failed += bad
         sys.exit(1 if failed else 0)
-    keys = args or sorted(p.stem for p in (DATA / "quick-solve").glob("*.json"))
+    keys = args or sorted(p.stem for d in (DATA / "quick-solve", MOCKS / "quick-solve") for p in d.glob("*.json"))
+    prefix = {}  # a mock paper's question ids: mk-2027b-csat-001, not <key>-001
+    for q in bank["questions"]:
+        prefix.setdefault(paper_key(q), q["id"].rsplit("-", 1)[0])
     for key in keys:
-        path = DATA / "quick-solve" / f"{key}.json"
+        path = card_path(key)
         data = json.loads(path.read_text(encoding="utf-8"))
         if data.get("key") != key:
             print(f"{key}: the file's key is {data.get('key')}")
@@ -367,14 +444,13 @@ def main():
             if card.get("status") != "checked":
                 print(f"  ✗ {key} Q{num}: status {card.get('status')!r}; only 'checked' ships")
                 failed += 1
-            items[f"{key}-{int(num):03d}"] = {k: v for k, v in card.items() if k not in ("status",)}
+            items[f"{prefix.get(key, key)}-{int(num):03d}"] = {k: v for k, v in card.items() if k not in ("status",)}
         bad, warned = check_items(items, byid, moves, key)
         failed += bad
         # every question has a checked card or a logged reason for having none
-        year = key.split("-")[0]
-        none_path = WORK / year / "none.json"
+        none_path = WORK / set_of(key) / "none.json"
         none = json.loads(none_path.read_text(encoding="utf-8")).get(key, {}) if none_path.exists() else {}
-        qs = [q for q in bank["questions"] if f"{q['year']}-{q['paper']}" == key]
+        qs = [q for q in bank["questions"] if paper_key(q) == key]
         missing = [q["number"] for q in qs if str(q["number"]) not in data["items"] and str(q["number"]) not in none]
         both = [n for n in data["items"] if n in none]
         if missing:

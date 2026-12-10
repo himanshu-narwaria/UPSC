@@ -4,6 +4,8 @@
   python pipeline/quick_prep.py <year> --blind [group ...]
                                                  checker blind files: work/quick-solve/<year>/<group>/blind.json
                                                  (run for a group only after its writer has finished)
+  python pipeline/quick_prep.py mock-2027        the same for a mock set: mock-2027 (GS) + mock-2027-csat;
+                                                 mock-2027-2 is the second 2027 GS and CSAT papers
 Dropped questions are left out: they get no card (quick_accept.py logs them).
 """
 import json
@@ -59,19 +61,32 @@ def statements_of(q):
     return out
 
 
+def questions_of(bank, run):
+    """A UPSC year ("2025"), or a mock set ("mock-2027": mock-2027 and mock-2027-csat; "mock-2027-2": the second
+    2027 GS and CSAT papers)."""
+    if run.isdigit():
+        return [q for q in bank["questions"] if not q.get("mock") and q["year"] == int(run)]
+    qs = [q for q in bank["questions"] if q.get("set") == run]
+    if not qs:
+        raise SystemExit(f"no year or mock set called {run}")
+    return qs
+
+
 def main():
-    year = int(sys.argv[1])
+    run = sys.argv[1]
     blind = "--blind" in sys.argv
     only = [a for a in sys.argv[2:] if not a.startswith("--")]
     bank, _ = qc.load_bank()
-    qs = [q for q in bank["questions"] if q["year"] == year and q["answerStatus"] != "dropped" and q["answer"]]
+    qs = [q for q in questions_of(bank, run) if q["answerStatus"] != "dropped" and q["answer"]]
     by_group = {g: [] for g in GROUPS}
     for q in qs:
         by_group[group_of(q)].append(q)
     for g, items in by_group.items():
         if only and g not in only:
             continue
-        folder = WORK / str(year) / g
+        if not items:
+            continue
+        folder = WORK / run / g
         folder.mkdir(parents=True, exist_ok=True)
         rows = []
         for q in items:
@@ -84,10 +99,12 @@ def main():
                     "explanation": q.get("explanation", ""), "maxWords": max(qc.words(q.get("explanation", "")), 45),
                     "statements": statements_of(q), "needsTime": q["paper"] == "csat" and q["subject"] != "comprehension",
                     "needsJudge": q["format"] in qc.CODE_FORMATS | qc.HOW_MANY_FORMATS | {qc.SR_FORMAT},
+                    # a mock question's checked facts with their sources, and a CSAT key's verified working
+                    "facts": q.get("facts"), "working": q.get("working"),
                 })
             rows.append({k: v for k, v in row.items() if v is not None})
         name = "blind.json" if blind else "input.json"
-        (folder / name).write_text(json.dumps({"group": g, "year": year, "questions": rows}, ensure_ascii=False, indent=1),
+        (folder / name).write_text(json.dumps({"group": g, "run": run, "questions": rows}, ensure_ascii=False, indent=1),
                                    encoding="utf-8")
         print(f"{g}: {len(rows)} questions -> {folder / name}")
 

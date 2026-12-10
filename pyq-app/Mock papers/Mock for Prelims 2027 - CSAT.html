@@ -80,6 +80,14 @@ table{border-collapse:collapse}
 .passage + .q{border-top:0}
 .why{margin:.6rem 0;font-size:.98rem}
 .asked{color:var(--muted)}
+.qs{margin:0 0 .8rem;padding:.7rem .9rem;background:#fff;border:1px solid var(--line-strong);border-radius:.55rem}
+.qs h3{font-size:.95rem;font-weight:600;margin:0 0 .4rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+.qs p{margin:.4rem 0}
+.qs-steps{margin:.4rem 0;padding-left:1.3rem}
+.qs-steps li{margin:.25rem 0}
+.qs-move summary{cursor:pointer;font:600 .92rem 'Lexend',sans-serif;min-height:2.75rem;display:flex;align-items:center;gap:.35rem}
+.qs-move p{font-size:.92rem;margin:.1rem 0 .5rem}
+.muted{color:var(--muted)}
 .src{font-size:.92rem;color:var(--ink-2)}
 .src summary{cursor:pointer;color:var(--accent)}
 .src li{margin:.35rem 0}
@@ -107,7 +115,7 @@ body[data-view=result] .qtools{display:none}
 .palette[hidden]{display:none}
 @media (max-width:30rem){.wrap{padding:1rem .8rem 5rem}h1{font-size:1.4rem}.palette{grid-template-columns:repeat(8,1fr)}}
 @media print{
- .bar,.palette,.btns,.filters,.qtools,.no-print,details.src,dialog{display:none!important}
+ .bar,.palette,.btns,.filters,.qtools,.no-print,details.src,.qs-moves,dialog{display:none!important}
  body{font-size:10.5pt;line-height:1.4}
  .wrap{max-width:none;padding:0}
  .q{break-inside:avoid;padding:.6rem 0}
@@ -151,7 +159,7 @@ body[data-view=result] .qtools{display:none}
   <li>Every passage was written for this paper. Every question was written by one AI and solved blind by another; every numeracy and reasoning answer was also checked by a program that tries every case. A question was kept only when the two agreed.</li>
   <li>CSAT is qualifying: 66.67 marks out of 200 (33%). Below that line your GS Paper I is not even marked, so know where you stand.</li>
  </ul>
- <p>After you finish, every solution ends with <strong>Method</strong>: the technique to reuse on the next question of that kind.</p>
+ <p>After you finish, every solution ends with <strong>Method</strong>: the technique to reuse on the next question of that kind. Most questions also get a <strong>Quick solve</strong>: the fastest sound route to the answer, and what a partial guess is worth.</p>
  </div>
 
  <div class="btns">
@@ -186,6 +194,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Undo the steps in reverse order: Step 2 first, then Step 1.</p>
+<ul class="qs-steps"><li>Move each letter of DJRB three places back: D to A, J to G, R to O, and B back past A and Z to Y. That gives AGOY.</li><li>Now undo the swaps (first with fourth, second with third): AGOY becomes YOGA. Check forward: YOGA gives AGOY, then DJRB. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> A code made in steps opens by undoing the last step first.</p><p><strong>Watch for:</strong> (a) AGOY is only Step 2 undone: stopping halfway.</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Find the pattern</summary><p>Look at differences, positions in the alphabet or repeats, and test the rule on two terms before trusting it.</p><p class="muted">When it fails: When two rules fit the terms given: check the rule on every term.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Work back from the options</summary><p>Put each option into the conditions, starting from the middle or the easiest number.</p><p class="muted">When it fails: When options are expressions or several fit: then solve directly.</p></details></div>
+</section>
 <div class="expl md"><p>To decode, undo the steps in reverse order: first Step 2, then Step 1.</p>
 <ul>
 <li>Undo Step 2 by moving each letter of DJRB three places back: D to A, J to G, R to O, and B to Y (back from B through A and Z to Y). This gives AGOY.</li>
@@ -209,6 +224,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Decision Making</span><span class="tag">Pairs, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> B, Proxemics: the word is proximity, nearness.</p>
+<ul class="qs-steps"><li>B-1 (the distance kept from the listener) is right: (b) and (d), which have B-3, go; (a) or (c) left.</li><li>A, Kinesics (as in kinetic, movement) is body language: A-4. (c) has A-2 and goes. C and D never had to be judged. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> Kinesics: body movement. Proxemics: space. Paralanguage: the voice beyond the words. Chronemics: time.</p><p><strong>Watch for:</strong> Tone of voice is heard, not seen: A-2 mixes up kinesics with paralanguage.</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>Each term names one channel through which a message is sent without words, and the root of the word is the clue.</p>
 <ul>
 <li><strong>A-4.</strong> Kinesics (from the Greek for movement) is body language: gestures, posture and facial expression.</li>
@@ -235,6 +257,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Before solving, reduce each statement to its simplest form.</p>
+<ul class="qs-steps"><li>I alone: 4 chairs + 6 stools = ₹5,400 fits many price pairs (₹600 and ₹500, ₹900 and ₹300). Not enough. II alone: the same. Not enough.</li><li>Together: I ÷ 2 and II ÷ 3 both give 2 chairs + 3 stools = ₹2,700. It is one equation written twice, so the chair price stays open. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Two unknowns need two different equations; a multiple of one adds nothing.</p><p><strong>Watch for:</strong> (c) traps anyone who counts two equations without dividing them down.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Each statement alone, then together</summary><p>In data sufficiency, test I alone, then II alone, then both; stop once it is settled. The value itself is not needed.</p><p class="muted">When it fails: When a statement seems enough but allows two answers: check for a second solution.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>Two unknown prices need two different facts. Check whether the statements really are different.</p>
 <ul>
 <li><strong>Statement I alone is not enough.</strong> 4 chairs + 6 stools = ₹5,400 has many solutions, such as chair ₹600 and stool ₹500, or chair ₹900 and stool ₹300.</li>
@@ -257,6 +286,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> &quot;At least one woman&quot;: count all committees and take away the all-men ones.</p>
+<ul class="qs-steps"><li>All committees: 7C3 = 35. All men: 4C3 = 4.</li><li>35 − 4 = 31. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> At least one = total − none.</p><p><strong>Watch for:</strong> 45 picks a woman first and then any two others: it counts committees with two or three women more than once. 35 ignores the condition; 18 is only the one-woman case.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Count all committees and subtract those with no woman.</p>
 <ul>
 <li>All committees of 3 from 7 people: 7C3 = 35.</li>
@@ -280,6 +316,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Number the chairs 1 to 6 from the left and seat P and Q first: three sit between them.</p>
+<ul class="qs-steps"><li>So chairs 1 and 5, or 2 and 6. Q is off the ends and R is just right of P: P on 1, R on 2, Q on 5.</li><li>S beside Q: on 6, U and T would sit together on 3 and 4. So S on 4, U on 3, T on 6. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Fix the widest gap first.</p><p><strong>Watch for:</strong> (a) puts S on chair 6, missing the U and T clue.</p><p><strong>Time:</strong> about 1 min 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Draw it</summary><p>A table, a line, a Venn diagram or a family tree; place the surest clue first, then the rest.</p><p class="muted">When it fails: When the clues allow several drawings: then test each option against the drawing.</p></details></div>
+</section>
 <div class="expl md"><p>Number the chairs 1 to 6 from the left and start with the tightest condition.</p>
 <ul>
 <li>Three persons between P and Q puts them on chairs 1 and 5, or on chairs 2 and 6. Q is not at an end, so either P is on 1 and Q on 5, or P is on 6 and Q on 2.</li>
@@ -309,6 +352,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Central idea: find the cause the passage gives and the remedy it ends on.</p>
+<ul class="qs-steps"><li>Cause: protection sells nothing, so private money goes to cutting emissions. Remedy, last sentence: grants and public funds, poorest places first.</li><li>(a) swaps that cause for investors not caring. (b) ranks urgency, never done. (c) wants more borrowing, but loans give little relief. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> The central idea carries both the author&#39;s reason and the remedy.</p><p><strong>Watch for:</strong> (c) sounds helpful, but it is the loan route the passage rules out.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that projects which cut emissions earn revenue and so attract private finance, whereas adaptation only prevents losses, earns nothing and falls on public budgets, which are thinnest where the danger is greatest. Hence grants and public funds must be set aside for it, poorest places first.</p>
 <ul>
 <li><strong>(a) Wrong.</strong> The reason given is that protection “sells nothing”, not that investors do not care.</li>
@@ -340,6 +390,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement 2: what does the passage say about the budgets of poor, exposed districts?</p>
+<ul class="qs-steps"><li>They have &quot;the thinnest budgets&quot;: 2 reverses this. Every option but (a) includes 2, so (b), (c) and (d) go. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> A statement that turns a direction around is not a correct reading.</p><p><strong>Watch for:</strong> Statement 3 is reversed too: private finance flows to emissions projects, it does not avoid them.</p><p><strong>If you are not sure:</strong> Sure only that 3 is reversed? (a) or (b) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One statement decides it</summary><p>Find the statement whose truth leaves only one code standing, and judge that one first.</p><p class="muted">When it fails: When you are not sure of that statement: then cut twice with two you are sure of.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage contrasts projects that cut emissions, which earn money, with protection against a changing climate, which earns none.</p>
 <ul>
 <li><strong>1 is correct.</strong> A sea wall or a heat shelter “sells nothing”, and a loan would have to be repaid “out of revenue that protection does not earn”.</li>
@@ -367,6 +424,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Statements, codes</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Who can be last? Settle that first.</p>
+<ul class="qs-steps"><li>Not T, Q, P (ahead of Q) or S (ahead of R); U last puts P fifth, leaving Q no place. So R is sixth, S fourth: I is true, (c) goes.</li><li>P and U on 2-3 would force T fifth and Q first, ahead of P. So P and U take 1-2; Q and T take 3 and 5.</li><li>U may be first: II fails, (d) goes. T third leaves Q fifth: III holds. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> &quot;Must be true&quot; means true in every order allowed.</p><p><strong>Watch for:</strong> (d) forgets that U may finish just ahead of P.</p><p><strong>Time:</strong> about 2 min with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Draw it</summary><p>A table, a line, a Venn diagram or a family tree; place the surest clue first, then the rest.</p><p class="muted">When it fails: When the clues allow several drawings: then test each option against the drawing.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>Find who can be last, then place the rest.</p>
 <ul>
 <li>Last cannot be T or Q (given), P (who is ahead of Q) or S (who is ahead of R). If U were last, P would be fifth, with no place left behind P for Q. So R is last, and S, two places ahead, is fourth.</li>
@@ -389,6 +453,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> The order is forced, so only the choice of the three digits matters.</p>
+<ul class="qs-steps"><li>0 cannot be used: in an increasing number it would have to stand first.</li><li>Choose 3 of the digits 1 to 9: 9C3 = (9 × 8 × 7)/6 = 84. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> When only one order is allowed, arrangements = selections.</p><p><strong>Watch for:</strong> 120 = 10C3 lets 0 in; 504 = 9 × 8 × 7 counts every order of the three digits.</p><p><strong>Time:</strong> about 40 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Once three different digits are chosen, there is exactly one way to write them in increasing order, so the count equals the number of ways of choosing the digits.</p>
 <ul>
 <li>The digit 0 can never appear: in an increasing number it would have to stand first, and a three-digit number cannot begin with 0.</li>
@@ -410,6 +481,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> 72 = 8 × 9: test 8 on the last three digits, 9 on the digit sum.</p>
+<ul class="qs-steps"><li>By 8: B72 = 96B + 4B + 72; 96B and 72 are multiples of 8, so 4B must be: B even.</li><li>By 9: 17 + A + B is a multiple of 9, so A + B = 1 or 10.</li><li>With B even: (1, 0), then (2, 8), (4, 6), (6, 4), (8, 2). Five pairs. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> 8 and 9 are co-prime, so passing both tests means divisible by 72.</p><p><strong>Watch for:</strong> Trying only A + B = 10 gives 4 (a): the sum 1 is easy to miss.</p><p><strong>Time:</strong> about 1 min 15 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>72 = 8 × 9, and 8 and 9 are co-prime, so test each.</p>
 <ul>
 <li>By 8: the last three digits B72 must be divisible by 8. B72 = 100B + 72, and 72 is a multiple of 8, so 100B must be: 100B = 96B + 4B, so 4B must be a multiple of 8, that is, B is even.</li>
@@ -439,6 +517,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Central idea: find the &quot;therefore&quot; sentence, the author&#39;s conclusion.</p>
+<ul class="qs-steps"><li>Spreading the gains is not charity but part of what keeps growth going: people left out distrust the reforms, which then get harder to continue.</li><li>(b) is the charity reading the author rejects. (c) is undone by the close: without growth there is little to spread. (a) compares with agriculture, never done. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Right conclusion with the wrong reason is wrong.</p><p><strong>Watch for:</strong> (b) is a view many hold, but the passage says &quot;not an act of charity&quot;.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that growth concentrated in a few industries or regions can leave most workers where they were; those people then distrust the reforms behind the boom, governments find it harder to continue them, and so spreading the gains &#39;is part of what keeps growth going&#39;. (a) <strong>Not argued</strong>: the passage says capital-heavy industries use &#39;few workers&#39; but makes no comparison with agriculture. (b) <strong>Wrong reason</strong>: the author says spreading the gains is &#39;not an act of charity&#39;; the case made is that it sustains growth, not that it is a moral debt. (c) <strong>Contradicted</strong>: the author ends &#39;None of this makes growth unimportant. Without it, there is little to spread.&#39; (d) <strong>Correct</strong>: it states the claim (sharing gains keeps growth going) and its mechanism (public support for reform).</p>
 <p><strong>Method:</strong> when two options both sound right, ask which one gives the author&#39;s own reason; an option with the right conclusion but a different reason is wrong.</p>
 </div>
@@ -458,6 +543,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Chain: left-out people distrust the reforms, reforms get harder to continue, so sharing gains keeps growth going.</p>
+<ul class="qs-steps"><li>I: harder reforms threaten growth only if growth needs the reforms. Deny I and the conclusion falls. Valid: (b) and (d) go.</li><li>II: the passage speaks only of those who did not gain; sharing helps only if gainers are less likely to turn. Valid. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Deny a statement: if the argument breaks, it is assumed.</p><p><strong>Watch for:</strong> Neither is stated, which tempts (d); an assumption never is.</p><p><strong>If you are not sure:</strong> Sure only of I? (a) or (c) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>The argument runs: when most people&#39;s earnings do not rise, they distrust the reforms; governments then find it harder to continue the reforms; therefore spreading the gains keeps growth going. I. <strong>Valid</strong>: the passage moves from &#39;harder to continue&#39; the reforms to a threat to growth itself; that step holds only if growth needs the reforms to go on. This link is never stated. II. <strong>Valid</strong>: the passage says only that people whose lives have not changed distrust the reforms; to conclude that spreading the gains will help, the author must take for granted that people who do gain are less likely to turn against them. Without this, spreading the gains would not protect the reforms. So both.</p>
 <p><strong>Method:</strong> list the steps of the argument and look for the gap between each step and the next; the unstated bridge is the assumption.</p>
 </div>
@@ -474,6 +566,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Inference: find the option that restates the passage without adding an absolute word.</p>
+<ul class="qs-steps"><li>The average goes up while the typical household stays where it was. (a) says just that: a higher national figure need not mean most are better off.</li><li>(b) turns &quot;barely move&quot; into &quot;nothing at all&quot;; (c) adds &quot;always&quot;; (d) clashes with the close: without growth there is little to spread. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> An inference keeps the passage&#39;s hedges.</p><p><strong>Watch for:</strong> (b) feels close to the text, but one strong phrase pushes it past what is said.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage says national income &#39;can rise for years while the earnings of most farm and informal workers barely move&#39;, and &#39;The average goes up; the typical household stays where it was.&#39; (a) <strong>Correct</strong>: this follows directly; a higher national figure can sit beside unchanged household earnings. (b) <strong>Too extreme</strong>: &#39;barely move&#39; is not &#39;nothing at all&#39;, and the passage describes only growth that comes mainly from capital-heavy industries or a few regions. (c) <strong>Too extreme</strong>: the passage says that when growth comes mainly from &#39;a handful of regions&#39; the earnings of most farm and informal workers may &#39;barely move&#39;; it never says that the other regions are &#39;always&#39; harmed. (d) <strong>Contradicted</strong>: the author says growth is not unimportant, since &#39;Without it, there is little to spread.&#39;</p>
 <p><strong>Method:</strong> watch for absolute words (&#39;nothing at all&#39;, &#39;always&#39;); they usually push a hedged statement in the passage beyond what it says.</p>
 </div>
@@ -490,6 +589,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Not together = all arrangements − arrangements with NN glued as one block.</p>
+<ul class="qs-steps"><li>All: 6!/2! = 360, since the two N&#39;s are alike.</li><li>NN as one block: 5 different units, 5! = 120.</li><li>360 − 120 = 240. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> Divide by 2! for a letter that appears twice.</p><p><strong>Watch for:</strong> 600 = 720 − 120 forgets that swapping the two N&#39;s gives the same word; 120 (b) is the count with them together.</p><p><strong>Time:</strong> about 40 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Count all arrangements, then subtract those with the N&#39;s together.</p>
 <ul>
 <li>NATION has 6 letters with N twice: 6!/2! = 720/2 = 360 distinct arrangements.</li>
@@ -512,6 +618,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Write the numbers as 12a and 12b with a and b co-prime: then ab = 360/12 = 30.</p>
+<ul class="qs-steps"><li>30 = 2 × 3 × 5. Co-prime splits: 1 × 30, 2 × 15, 3 × 10, 5 × 6.</li><li>Four pairs: (12, 360), (24, 180), (36, 120), (60, 72). Answer (c).</li></ul>
+<p><strong>You need to know:</strong> With HCF 12, the LCM is 12ab.</p><p><strong>Watch for:</strong> 8 (d) counts each pair in both orders, which the question rules out; forgetting (12, 360) gives 3 (b).</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>Write the numbers as 12a and 12b with a and b co-prime. Then the LCM is 12ab, so ab = 360/12 = 30.</p>
 <ul>
 <li>Co-prime pairs with product 30 = 2 × 3 × 5: (1, 30), (2, 15), (3, 10), (5, 6).</li>
@@ -533,6 +646,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> 6 = 2 × 3, and 30! has fewer 3s than 2s: count only the 3s.</p>
+<ul class="qs-steps"><li>Multiples of 3: 10. Multiples of 9 give 3 more, and 27 one more.</li><li>10 + 3 + 1 = 14. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> Power of a prime p in n! = [n/p] + [n/p²] + [n/p³] + ...; the scarcest prime decides.</p><p><strong>Watch for:</strong> 10 (c) forgets the extra 3s in 9, 18 and 27; 26 (d) counts the 2s.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>6 = 2 × 3, so count the 2s and 3s in 30! and take the smaller count.</p>
 <ul>
 <li>Factors of 3: [30/3] + [30/9] + [30/27] = 10 + 3 + 1 = 14.</li>
@@ -555,6 +675,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> The numbers are 10, 17, 24, ..., 94: steps of 7.</p>
+<ul class="qs-steps"><li>First 10 (7 + 3), last 94 (91 + 3). Terms: (94 − 10)/7 + 1 = 13.</li><li>Sum = 13 × (10 + 94)/2 = 13 × 52 = 676. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> Terms = (last − first)/difference + 1; sum = terms × average of first and last.</p><p><strong>Watch for:</strong> Dropping the + 1 gives 12 × 52 = 624 (b); starting at 17 misses 10 and gives 666 (c).</p><p><strong>Time:</strong> about 40 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>These numbers form an arithmetic progression with common difference 7.</p>
 <ul>
 <li>First: 10 (= 7 + 3). Last: 94 (= 91 + 3; the next, 101, has three digits).</li>
@@ -577,6 +704,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Square the given sum instead of solving for x.</p>
+<ul class="qs-steps"><li>(x + 1/x)² = x² + 2 + 1/x².</li><li>So x² + 1/x² = 16 − 2 = 14. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> x² + 1/x² = (x + 1/x)² − 2.</p><p><strong>Watch for:</strong> Forgetting the middle term 2 gives 16 (d).</p><p><strong>Time:</strong> about 15 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Square the given equation.</p>
 <ul>
 <li>(x + 1/x)² = x² + 2 × x × (1/x) + 1/x² = x² + 2 + 1/x².</li>
@@ -605,6 +739,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Inference: test each option for a comparison, a ban or a cause the passage never gives.</p>
+<ul class="qs-steps"><li>(b) compares informal and formal workers: never done. (c) stops road widening: never proposed. (d) blames weak enforcement, but eviction only moves the work.</li><li>(a) serves both: workers avoid a worse, costlier place; the city keeps cheap supply and loses a recurring conflict for little space. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> A new comparison, ban or cause goes beyond the passage.</p><p><strong>Watch for:</strong> (d) explains why evictions fail, but with a cause the passage contradicts.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage says city plans ignore informal workers, that evicting them only moves the work to a worse place while the city gains little, and that planned spaces would cost little room and remove a recurring conflict.</p>
 <ul>
 <li><strong>(a) Correct.</strong> Workers are spared the “worse location” and “greater cost”; the city keeps its supply of cheap food and goods and loses “a recurring source of conflict”.</li>
@@ -630,6 +771,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Assumption I and its words &quot;can no longer earn a living&quot;.</p>
+<ul class="qs-steps"><li>Eviction does not end the work; it moves it somewhere worse at greater cost. I contradicts that: (a) and (c) go.</li><li>II: planning removes &quot;a recurring source&quot; of conflict, not all conflict over public space. Deny II and the argument stands. Not valid. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> A stretched version of a modest claim is not an assumption.</p><p><strong>Watch for:</strong> Both follow the passage&#39;s drift; each overstates it.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>The argument: plans leave out informal workers, eviction merely displaces their work, and building space for them into plans would cost little and remove a recurring conflict.</p>
 <ul>
 <li><strong>I is not valid.</strong> A place “farther from customers” is a worse one for the worker, but the passage says plainly that eviction “does not end the work”: it goes on, at greater cost. The author needs distance to hurt the worker, not to end the worker’s living.</li>
@@ -654,6 +802,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Ask only whether each statement fixes the capacity, not what it is.</p>
+<ul class="qs-steps"><li>I alone: 15 litres a minute for 40 minutes fills it, so it holds 15 × 40 = 600 litres. Enough.</li><li>II alone: three-fifths full means two-fifths is empty, and that two-fifths is 240 litres, so the tank holds 600. Enough too. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> Capacity = rate × time; if a fraction f of the tank is x litres, the tank holds x ÷ f.</p><p><strong>Watch for:</strong> (c) tempts those who assume a second fact is always needed.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Each statement alone, then together</summary><p>In data sufficiency, test I alone, then II alone, then both; stop once it is settled. The value itself is not needed.</p><p class="muted">When it fails: When a statement seems enough but allows two answers: check for a second solution.</p></details></div>
+</section>
 <div class="expl md"><p>Test each statement on its own: does it fix one value for the capacity?</p>
 <ul>
 <li><strong>Statement I alone is enough.</strong> Capacity = rate × time = 15 × 40 = 600 litres.</li>
@@ -675,6 +830,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Year 2 to year 3: 6,655 − 6,050 = 605 is one year&#39;s interest on 6,050.</p>
+<ul class="qs-steps"><li>605 is 10% of 6,050: rate 10%, so each year multiplies the amount by 1.1.</li><li>Go back two years: 6,050 ÷ 1.1 = 5,500, then 5,500 ÷ 1.1 = 5,000. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Under compound interest, each year&#39;s amount is the last one times the same factor (1 + r).</p><p><strong>Watch for:</strong> 6,050 − 2 × 605 = 4,840 (a) treats the interest as simple; 5,500 (d) goes back only one year.</p><p><strong>Time:</strong> about 40 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>From year 2 to year 3 the amount grows by one year&#39;s interest on ₹6,050.</p>
 <ul>
 <li>Interest in the third year: 6,655 − 6,050 = ₹605, which is 10% of ₹6,050. So the rate is 10% a year.</li>
@@ -697,6 +859,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> No need for the sides: (l + b)² − (l² + b²) = 2lb.</p>
+<ul class="qs-steps"><li>Perimeter 34, so l + b = 17. Diagonal 13, so l² + b² = 169.</li><li>2lb = 289 − 169 = 120, so the area lb = 60. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Diagonal² = l² + b² (Pythagoras). Check: sides 12 and 5 give 17 and 13.</p><p><strong>Watch for:</strong> 120 (c) forgets to halve 2lb; 72.25 is the square with the same perimeter, whose diagonal is not 13.</p><p><strong>Time:</strong> about 40 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Let the sides be l and b. There is no need to find them: use the square of the sum.</p>
 <ul>
 <li>Perimeter 34, so l + b = 17.</li>
@@ -720,6 +889,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Take the cost price as ₹100.</p>
+<ul class="qs-steps"><li>Marked ₹125; 10% off ₹125 is ₹12.50, so sold at ₹112.50.</li><li>Profit ₹12.50 on ₹100: 12.5%. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> Successive changes multiply: 1.25 × 0.9 = 1.125.</p><p><strong>Watch for:</strong> 25 − 10 = 15% (d) takes the discount on the cost price, not on the larger marked price.</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Take a convenient number</summary><p>Give the unknown a handy value (100 for percentages, the LCM for work) and follow it through.</p><p class="muted">When it fails: When the answer depends on the actual value, not only the proportions.</p></details></div>
+</section>
 <div class="expl md"><p>Take the cost price as ₹100.</p>
 <ul>
 <li>Marked price: ₹125.</li>
@@ -743,6 +919,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Data Interpretation</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Percentages of blocks of different sizes cannot be averaged: turn each into schools.</p>
+<ul class="qs-steps"><li>2025: 48 + 40 + 60 + 52 = 200 schools.</li><li>2026: 66 + 52 + 72 + 60 = 250 schools.</li><li>Rise 50 on a base of 200 = 25%. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Percentage change = (new − old) ÷ old.</p><p><strong>Watch for:</strong> The district&#39;s share went from 40% to 50% of its 500 schools: a rise of 10 percentage points, not 10% (a). 50 ÷ 250 = 20% (c) uses the new total as the base.</p><p><strong>Time:</strong> about 1 min with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Percentages of blocks of different sizes cannot be added or averaged; turn them into numbers of schools first.</p>
 <ul>
 <li>2025: P 48, Q 40, R 60, S 52; total 200 schools.</li>
@@ -781,6 +964,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement 3 and its words &quot;no cost&quot;.</p>
+<ul class="qs-steps"><li>Openness has a cost at the start, only less than lost trust. 3 is wrong: (c) and (d) go.</li><li>1 is the &quot;usual explanation&quot; the author doubts: some of the most suspicious are well informed. Wrong, (a) goes. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> A reported view is not the author&#39;s; &quot;costs less&quot; is not &quot;costs nothing&quot;.</p><p><strong>Watch for:</strong> Statement 1 opens the passage, so it looks like the author&#39;s claim.</p><p><strong>If you are not sure:</strong> Sure only of 3? (a) or (b) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The author argues that trust in science depends less on knowledge than on whether people think experts are honest and on their side, and that admitting uncertainty early protects that trust. 1. <strong>Incorrect</strong>: this is the &#39;usual explanation&#39; the passage questions; the author notes that some of the most suspicious people are well informed and that trust depends &#39;less on what people know&#39;. 2. <strong>Correct</strong>: &#39;if it was first presented as certain, every revision looks like an admission that the public was misled.&#39; 3. <strong>Incorrect</strong>: the author says openness &#39;has a cost at the start&#39; and that critics &#39;will seize on it&#39;; the claim is only that this costs &#39;far less than lost trust&#39;. So 2 only.</p>
 <p><strong>Method:</strong> separate the view an author reports (&#39;the usual explanation&#39;) from the view the author holds, and do not turn &#39;costs less&#39; into &#39;costs nothing&#39;.</p>
 </div>
@@ -797,6 +987,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Place B and D first: days in a row, B not on Monday or Friday.</p>
+<ul class="qs-steps"><li>B-D take Tue-Wed, Wed-Thu or Thu-Fri. E, A and C fill the other three days in that order, so A always takes the middle free day.</li><li>That is Thursday, Tuesday and Tuesday: never Wednesday, while D, B and C each get Wednesday once. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> For &quot;cannot be&quot;, list every arrangement and pick the option found in none.</p><p><strong>Watch for:</strong> Finding one schedule and stopping: B, C and D each get Wednesday in some schedule.</p><p><strong>Time:</strong> about 1 min 15 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Draw it</summary><p>A table, a line, a Venn diagram or a family tree; place the surest clue first, then the rest.</p><p class="muted">When it fails: When the clues allow several drawings: then test each option against the drawing.</p></details></div>
+</section>
 <div class="expl md"><p>List the possible schedules, starting with B and D, who must take two days in a row.</p>
 <ul>
 <li>B is not on Monday or Friday, so B and D take Tuesday-Wednesday, Wednesday-Thursday or Thursday-Friday.</li>
@@ -825,6 +1022,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Count odd days (what is left after full weeks) month by month.</p>
+<ul class="qs-steps"><li>August after the 15th: 16 days, 2 odd. September 2, October 3, November 2, December 3. January up to the 26th: 26 days, 5 odd.</li><li>2 + 2 + 3 + 2 + 3 + 5 = 17, which leaves 3. Three days after Sunday is Wednesday. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> A 30-day month gives 2 odd days, a 31-day month 3.</p><p><strong>Watch for:</strong> Counting 15 days in August gives (a); counting 15 August itself gives (c). February lies outside, so the leap year does not matter.</p><p><strong>Time:</strong> about 1 min with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details></div>
+</section>
 <div class="expl md"><p>Count the days from one date to the other and keep only what is left over after full weeks.</p>
 <ul>
 <li>Days left in August after the 15th: 16</li>
@@ -849,6 +1053,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Take the work as 36 units (LCM of 12 and 18): A does 3 a day, B 2.</p>
+<ul class="qs-steps"><li>Together 5 a day; in 4 days 20 units, so 16 are left.</li><li>B alone: 16 ÷ 2 = 8 days. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Total work = LCM of the days makes each daily output a whole number.</p><p><strong>Watch for:</strong> 14 = 18 − 4 (c) forgets that A&#39;s work in those 4 days also counts.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Take a convenient number</summary><p>Give the unknown a handy value (100 for percentages, the LCM for work) and follow it through.</p><p class="muted">When it fails: When the answer depends on the actual value, not only the proportions.</p></details></div>
+</section>
 <div class="expl md"><p>Take the whole work as 36 units (the LCM of 12 and 18).</p>
 <ul>
 <li>A does 3 units a day and B does 2 units a day; together 5 units a day.</li>
@@ -878,6 +1089,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Central idea: the passage turns on &quot;a choice, not a fact of nature&quot;.</p>
+<ul class="qs-steps"><li>Cost depends more on health and the ability to keep working than on age, and retirement rules, workplaces and health systems shape both. (a) states it.</li><li>(b) is the reading rejected. (c) is one of three arrangements. (d) says everyone; the last line says some need rest. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> One listed example is too narrow; ignoring the qualification is too extreme.</p><p><strong>Watch for:</strong> (c) is in the passage, but as one cause of three, not the point.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The author attacks the habit of reading the old-age ratio as a measure of burden: the cost of an older population depends &#39;far more on its health, and on whether its members can go on working, than on their age&#39;, and retirement rules, workplaces and health systems decide that. (a) <strong>Correct</strong>: it states this claim and its reason. (b) <strong>Opposite</strong>: the author calls this reading &#39;a choice, not a fact of nature&#39;. (c) <strong>Too narrow</strong>: preventive health care is only one of three arrangements the passage names (with fixed retirement ages and workplaces built around the young); it is not the point of the passage. (d) <strong>Too extreme</strong>: the last sentence says a person worn out by forty years of heavy manual work &#39;may need rest, not a second career&#39;, so not everyone should keep working.</p>
 <p><strong>Method:</strong> check each option against the author&#39;s qualification; an option that ignores it (&#39;everyone&#39;) is too extreme, and one of several listed examples is too narrow.</p>
 </div>
@@ -897,6 +1115,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Assumption I and its words &quot;every occupation&quot; and &quot;required&quot;.</p>
+<ul class="qs-steps"><li>The last sentence says a long-time manual worker may need rest, not a second career; nobody is compelled. Not valid: (a) and (c) go.</li><li>II: the author objects to how the ratio is read, as a burden, not to the ratio itself. Deny II and the argument stands. Not valid. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> A stronger version of the author&#39;s view is not an assumption.</p><p><strong>Watch for:</strong> II sounds like the author&#39;s attack, but the target is the reading of the ratio.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that the old-age ratio is wrongly read as a measure of burden, because cost depends on health and on the ability to keep working, which retirement rules, workplaces and health systems shape. I. <strong>Not valid</strong>: the author does not take this for granted; on the contrary, the last sentence says someone who has done heavy manual work for forty years &#39;may need rest, not a second career&#39;, and nothing is said about requiring anyone to work. II. <strong>Not valid</strong>: the author objects to how the ratio is &#39;read&#39;, as though every older person were a dependant, not to the ratio itself; the argument needs no claim that the ratio is useless. So neither.</p>
 <p><strong>Method:</strong> an assumption must be needed by the argument; a statement the passage contradicts, or a stronger version of what the author says, is not one.</p>
 </div>
@@ -920,6 +1145,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Inference: find the passage&#39;s conclusion in other words.</p>
+<ul class="qs-steps"><li>Uninformed consent is a fiction, so limits must come from rules that apply whatever the user clicks: (d).</li><li>(a) is the reading called mistaken. (b) turns limits into a total ban. (c) plainer terms cannot let anyone read every application or foresee data being combined. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Binding rules replace consent because the user cannot know the cost.</p><p><strong>Watch for:</strong> (c) sounds a fair fix, but it meets neither difficulty the passage names.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that people give away data not because privacy is unimportant to them but because they cannot know the cost; consent given in such ignorance is a fiction, so limits must be set by rules that apply whatever the user clicks.</p>
 <ul>
 <li><strong>(a) Wrong.</strong> This is the very reading the passage calls “mistaken”.</li>
@@ -945,6 +1177,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Assumption II and its word &quot;every&quot;.</p>
+<ul class="qs-steps"><li>The author asks for limits, not an end to all exchanges, and says only that the choice is uninformed. II is not needed: (b) and (c) go.</li><li>I: &quot;not an informed bargain&quot; makes consent a fiction only if consent protects just when it is understood. Deny I and the conclusion falls. Valid. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> The valid assumption is the missing link to the conclusion.</p><p><strong>Watch for:</strong> &quot;Every exchange&quot; goes past what the argument needs.</p><p><strong>If you are not sure:</strong> Sure only that II goes? (a) or (d) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>The argument: people share data without being able to know the cost; such a choice is “not an informed bargain”; so consent cannot protect privacy and rules must.</p>
 <ul>
 <li><strong>I is valid.</strong> The step from “not an informed bargain” to consent being “a fiction” works only if consent protects a person only when it is informed. The author takes this for granted without saying it.</li>
@@ -966,6 +1205,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Write terms until one repeats: 2, 4, 16, 37, 58, 89, 145, 42, 20, 4.</p>
+<ul class="qs-steps"><li>The 10th term is 4, like the 2nd, so from term 2 a block of 8 repeats; the first term, 2, never comes back.</li><li>Term 1001 is the 1000th term of the repeating part. 1000 = 8 × 125, so it is the last term of a block: 20. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Find where the cycle starts and its length, then reduce the position.</p><p><strong>Watch for:</strong> Starting the cycle at term 1 leaves remainder 1 and gives (a).</p><p><strong>Time:</strong> about 1 min 15 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Find the pattern</summary><p>Look at differences, positions in the alphabet or repeats, and test the rule on two terms before trusting it.</p><p class="muted">When it fails: When two rules fit the terms given: check the rule on every term.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details></div>
+</section>
 <div class="expl md"><p>Write out terms until the sequence starts repeating.</p>
 <p>2, 4, 16, 37, 58, 89, 145, 42, 20, 4, ...</p>
 <p>The 10th term is 4 again, the same as the 2nd, so from the 2nd term onward a block of 8 terms (4, 16, 37, 58, 89, 145, 42, 20) repeats for ever. The first term, 2, stands outside the block and never returns.</p>
@@ -989,6 +1235,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> February lies between 1 January and 1 March, but not between 1 March and 31 December.</p>
+<ul class="qs-steps"><li>I alone: 59 days in an ordinary year gives Thursday, 60 in a leap year gives Friday. Not enough.</li><li>II alone: 1 March to 31 December is always 305 days, 43 weeks + 4. Four days before Tuesday is Friday, whatever the year. Enough. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> 29 February matters only inside the stretch you count.</p><p><strong>Watch for:</strong> Forgetting the leap year makes I look enough and gives (b).</p><p><strong>If you are not sure:</strong> Sure only that II works? (a) or (b): attempt it, +0.83.</p><p><strong>Time:</strong> about 1 min 15 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Each statement alone, then together</summary><p>In data sufficiency, test I alone, then II alone, then both; stop once it is settled. The value itself is not needed.</p><p class="muted">When it fails: When a statement seems enough but allows two answers: check for a second solution.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details></div>
+</section>
 <div class="expl md"><p>February lies between 1 January and 1 March, but not between 1 March and 31 December. That decides everything.</p>
 <ul>
 <li><strong>Statement I alone is not enough.</strong> From 1 January to 1 March is 59 days in an ordinary year (8 weeks + 3 days, giving Thursday) but 60 days in a leap year (giving Friday).</li>
@@ -1010,6 +1263,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Each draw takes out one-fifth (8 of 40) of whatever milk is in the can.</p>
+<ul class="qs-steps"><li>After the first: 40 × 4/5 = 32 litres of milk.</li><li>After the second: 32 × 4/5 = 25.6 litres. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Milk left after n draws of x litres from V, refilled with water each time: V × (1 − x/V)ⁿ.</p><p><strong>Watch for:</strong> 24 (a) takes the second 8 litres as pure milk; by then they held only 6.4 litres of milk.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>Each draw removes the same fraction of whatever milk is there.</p>
 <ul>
 <li>8 litres out of 40 is one-fifth, so each operation leaves four-fifths of the milk.</li>
@@ -1032,6 +1292,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Try the options from the smallest: each must leave 4 on division by 6, 8 and 10.</p>
+<ul class="qs-steps"><li>120 leaves 0 every time: out.</li><li>124 = 6 × 20 + 4 = 8 × 15 + 4 = 10 × 12 + 4. It works and is the smallest left. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> Same remainder r with several divisors: the number is (LCM) × k + r. LCM(6, 8, 10) = 120, so 4, 124, 244, ...</p><p><strong>Watch for:</strong> 120 (a) is the LCM itself; 484 uses the product 480 in place of the LCM; 244 also works but is not the smallest.</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Work back from the options</summary><p>Put each option into the conditions, starting from the middle or the easiest number.</p><p class="muted">When it fails: When options are expressions or several fit: then solve directly.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>A number that leaves the same remainder 4 on division by 6, 8 and 10 is 4 more than a common multiple of them.</p>
 <ul>
 <li>LCM of 6, 8 and 10: 6 = 2 × 3, 8 = 2³, 10 = 2 × 5, so LCM = 2³ × 3 × 5 = 120.</li>
@@ -1054,6 +1321,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Visible steps = steps Ravi climbs + steps the escalator moves in the same time.</p>
+<ul class="qs-steps"><li>Day 2: 40 steps at double speed take 20/30 = 2/3 of day 1&#39;s time, so the escalator moves 2/3 as far.</li><li>Call day 1&#39;s escalator movement E: 30 + E = 40 + (2/3)E, so E/3 = 10 and E = 30.</li><li>Visible steps = 30 + 30 = 60. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> The escalator&#39;s movement is in proportion to the time each trip takes.</p><p><strong>Watch for:</strong> 70 (30 + 40), 80 and 120 ignore the time each trip takes.</p><p><strong>Time:</strong> about 1 min 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>While Ravi climbs, the escalator also carries him up; the steps he climbs plus the steps the escalator moves equal the visible steps N.</p>
 <ul>
 <li>Let him climb m steps per second and the escalator move e steps per second.</li>
@@ -1084,6 +1358,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Critical message: look for the option that carries both the problem and the remedy.</p>
+<ul class="qs-steps"><li>Problem: enrolled children are not learning, as the syllabus moves on regardless. Remedy: not more schooling but teaching from the child&#39;s own level. That is (b).</li><li>(a) says access did nothing, but the passage calls it remarkable. (c) invents a too-heavy syllabus. (d) is one cause, with &quot;mainly&quot; added and no remedy. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> The whole argument beats a supporting point.</p><p><strong>Watch for:</strong> (d) is nearly the passage&#39;s own words, yet only one step of it.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage grants that schooling has spread remarkably, shows that many children in school are not learning, traces this to a syllabus that moves on regardless and to the way teachers are judged, and concludes that teaching must begin from the child’s actual level; more schooling will not help.</p>
 <ul>
 <li><strong>(a) Wrong.</strong> Too extreme: the passage calls the progress “remarkable”. It says access is not enough, not that it has done nothing.</li>
@@ -1115,6 +1396,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement 1: how does the passage say teachers are judged?</p>
+<ul class="qs-steps"><li>By the portion covered, not by what is understood; 1 swaps the two. Wrong: (a) and (d) go.</li><li>3: more schools, or more years in them, will not repair this. Right, (b) goes. 2 never had to be judged. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Swapping the halves of &quot;by X, not by Y&quot; says the opposite.</p><p><strong>Watch for:</strong> Statement 1 uses the passage&#39;s own words, so the swap is easy to miss.</p><p><strong>If you are not sure:</strong> Sure only that 1 is wrong? (b) or (c) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage says access to school is now nearly universal but learning is poor, because the syllabus and the way teachers are judged carry children forward untaught.</p>
 <ul>
 <li><strong>1 is not correct.</strong> The teacher “is judged by the portion covered, not by what is understood”.</li>
@@ -1137,6 +1425,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Try the smallest option first, 648: N/2 must be a square and N/3 a cube.</p>
+<ul class="qs-steps"><li>648/2 = 324 = 18², and 648/3 = 216 = 6³. Both hold.</li><li>No option is smaller, so nothing offered beats it. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> Directly: N = 2ᵃ × 3ᵇ with a odd and a multiple of 3 (a = 3), b even and one more than a multiple of 3 (b = 4): 8 × 81 = 648.</p><p><strong>Watch for:</strong> 1296 = 36² is itself a square, which tempts, but 1296/3 = 432 is not a cube.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Work back from the options</summary><p>Put each option into the conditions, starting from the middle or the easiest number.</p><p class="muted">When it fails: When options are expressions or several fit: then solve directly.</p></details></div>
+</section>
 <div class="expl md"><p>Both N/2 and N/3 are whole numbers, so N is a multiple of 6; minimal N uses only the primes 2 and 3: N = 2ᵃ × 3ᵇ.</p>
 <ul>
 <li>N/2 = 2ᵃ⁻¹ × 3ᵇ is a square: a − 1 and b are even.</li>
@@ -1160,6 +1455,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Clear the fractions: 12(x + y) = xy, so (x − 12)(y − 12) = 144.</p>
+<ul class="qs-steps"><li>x and y both exceed 12 (else 1/y would be zero or negative), so both factors are positive.</li><li>Each divisor d of 144 gives one ordered pair. 144 = 2⁴ × 3² has (4 + 1)(2 + 1) = 15 divisors. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> 1/x + 1/y = 1/n becomes (x − n)(y − n) = n²; ordered pairs = divisors of n².</p><p><strong>Watch for:</strong> 8 (a) counts unordered pairs; 14 (b) leaves out (24, 24), where 12 pairs with itself.</p><p><strong>Time:</strong> about 1 min 15 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Clear the fractions and factorise.</p>
 <ul>
 <li>12(x + y) = xy, so xy − 12x − 12y + 144 = 144, that is (x − 12)(y − 12) = 144.</li>
@@ -1189,6 +1491,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Inference: find the line on what a rule can do.</p>
+<ul class="qs-steps"><li>A rule forbids only what was foreseen, and most of an official&#39;s day lies beyond any rulebook: a new rule alone cannot ensure honesty, (d).</li><li>(a) clashes with &quot;Rules are necessary&quot;. (b) &quot;ended&quot; is too strong when most work lies beyond rules. (c) the causes of scandals are never discussed. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> An absolute (ended, more harm than good) goes past the passage.</p><p><strong>Watch for:</strong> (b) borrows the line on discretion and favouritism, then pushes it to &quot;ended&quot;.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage grants that rules are needed but argues that they cannot cover what their authors did not foresee, that most of an official&#39;s work lies there, and that a thick rulebook can even shelter wrong outcomes; honesty has to do the rest. (a) <strong>Too extreme</strong>: the author says &#39;Rules are necessary&#39;; a rulebook &#39;can become&#39; a shelter, which is not the same as doing more harm than good. (b) <strong>Beyond the text</strong>: rules check favouritism, but the passage says most situations are ones &#39;no rulebook describes&#39;, so discretion cannot be narrowed enough to end it. (c) <strong>Not argued</strong>: the passage says nothing about what causes scandals. (d) <strong>Correct</strong>: it follows from &#39;a rule can only forbid what its authors foresaw&#39; and &#39;there the only safeguard is the official&#39;s own honesty&#39;.</p>
 <p><strong>Method:</strong> an inference must follow from the author&#39;s own lines; reject options that turn a qualified claim into an absolute one.</p>
 </div>
@@ -1214,6 +1523,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement 2 and its words &quot;only when&quot;.</p>
+<ul class="qs-steps"><li>The officer is protected &quot;even when&quot; the outcome is plainly wrong; 2 reverses it: (b) and (d) go.</li><li>3: the last sentence calls an honest officer one who acts fairly where the rules are silent. Right, (a) goes. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> &quot;Only when&quot; and &quot;even when&quot; say opposite things.</p><p><strong>Watch for:</strong> 1 can look overstated, but &quot;most&quot; is the passage&#39;s own word.</p><p><strong>If you are not sure:</strong> Sure only that 2 is reversed? (a) or (c) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that rules, though necessary, reach only what their authors foresaw, so honest conduct cannot rest on rules alone. 1. <strong>Correct</strong>: the passage says a rule &#39;can only forbid what its authors foresaw&#39; and that most of an official&#39;s working day is spent in situations &#39;that no rulebook describes&#39;; so new rules, like all rules, leave most of the work uncovered. 2. <strong>Incorrect</strong>: this reverses the passage, which says an officer who has followed every procedure &#39;is protected even when the outcome is plainly wrong&#39;. That is exactly the author&#39;s complaint. 3. <strong>Correct</strong>: the last sentence defines an honest officer as one who &#39;acts fairly where the rules are silent&#39;. So 1 and 3 only.</p>
 <p><strong>Method:</strong> read qualifiers such as &#39;only when&#39; and &#39;even when&#39; word for word; a statement that swaps them says the opposite of the passage.</p>
 </div>
@@ -1230,6 +1546,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> 7p + 4q = 140: 140 and 4q are multiples of 4, so 7p is, and p must be a multiple of 4.</p>
+<ul class="qs-steps"><li>p = 4, 8, 12, 16 give q = 28, 21, 14, 7.</li><li>p = 0 (q = 35) and p = 20 (q = 0) break &quot;at least one of each&quot;. Four ways. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> In ax + by = c in whole numbers, divisibility fixes the step between solutions.</p><p><strong>Watch for:</strong> Counting one or both end cases gives 5 (b) or 6 (c).</p><p><strong>Time:</strong> about 40 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>Let p pens and q pencils be bought: 7p + 4q = 140, with p ≥ 1 and q ≥ 1.</p>
 <ul>
 <li>140 and 4q are multiples of 4, so 7p must be a multiple of 4, which means p is a multiple of 4.</li>
@@ -1252,6 +1575,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> The loser got 42%, so the margin is 58 − 42 = 16% of the valid votes.</p>
+<ul class="qs-steps"><li>16% = 1,440, so 1% = 90 and all the valid votes = 90 × 100 = 9,000. Check: 5,220 − 3,780 = 1,440. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> In a two-way contest, margin = winner&#39;s % − loser&#39;s %.</p><p><strong>Watch for:</strong> Taking the margin as 58 − 50 = 8% gives 18,000 (d).</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>The loser got 100% − 58% = 42%, so the margin is 58% − 42% = 16% of the valid votes.</p>
 <ul>
 <li>16% of the valid votes = 1,440.</li>
@@ -1281,6 +1611,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Central idea: join why farmers grow paddy to what the last sentence says will stop the fall.</p>
+<ul class="qs-steps"><li>Paddy is the safest crop (assured purchase, near-free power); the water table stops falling only when the low-water crop is also low-risk. (c) holds both.</li><li>(a) blames ignorance; the choice is called rational. (b) drip subsidies &quot;achieve little&quot;. (d) &quot;sole cause&quot;, yet cheap power is named too. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Central idea = diagnosis plus conclusion.</p><p><strong>Watch for:</strong> (b) names a real remedy, one the passage says achieves little while paddy stays safest.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that farmers in a dry region grow paddy because it is the safest crop to grow (assured purchase, almost free power), so water will be saved only when the less thirsty crop is also the less risky one.</p>
 <ul>
 <li><strong>(a) Wrong.</strong> The passage calls the choice “a rational one”: it is made for a certain income, not out of ignorance.</li>
@@ -1306,6 +1643,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Assumption II: why is the farmer&#39;s choice called rational?</p>
+<ul class="qs-steps"><li>Switching trades a certain income for an uncertain one; that reason works only if farmers prize certainty. Valid: (a) and (d) go.</li><li>I: risk, not lack of information, drives the choice, and appeals to save water achieve little. Not needed. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> If denying a statement breaks the argument, it is assumed.</p><p><strong>Watch for:</strong> I sounds kind to farmers, but the passage rules out ignorance as the reason.</p><p><strong>If you are not sure:</strong> Sure only of II? (b) or (c) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>The argument: farmers grow a thirsty crop because it gives a certain income, so appeals and subsidies achieve little until the water-saving crop is the less risky one.</p>
 <ul>
 <li><strong>I is not valid.</strong> The passage says appeals to save water “achieve little” so long as the thirsty crop remains the safest. The author holds that risk, not want of information, drives the choice, so more information would not by itself change it.</li>
@@ -1334,6 +1678,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Central idea: read the last two sentences.</p>
+<ul class="qs-steps"><li>New promises are paid for by quietly postponing roads, hospitals and irrigation; the remedy is stating what each gives up. (b) holds both.</li><li>(a) halts new schemes, which the author disclaims. (c) is only the premise. (d) Union transfers are never proposed. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> A true premise is too narrow; a remedy never proposed is beyond the text.</p><p><strong>Watch for:</strong> (c) is in the passage almost word for word, but it is a step, not the point.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that because salaries, pensions and interest are fixed, a new entitlement is in effect paid for by quietly postponing spending on roads, hospitals, school buildings and irrigation, and it ends by asking that every promise come with an honest statement of what it will cost. (a) <strong>Wrong</strong>: the author says &#39;None of this means that States should stop spending on welfare&#39;; the demand is for honest accounting, not a halt to new schemes until revenues match spending. (b) <strong>Correct</strong>: it gives the hidden effect (postponed public works) and the author&#39;s remedy (stating the cost openly). (c) <strong>Too narrow</strong>: the passage does say this, but it is only the premise of the argument, not its point. (d) <strong>Not argued</strong>: the passage notes the gap between what States spend and what they raise, but proposes nothing about transfers from the Union.</p>
 <p><strong>Method:</strong> the central idea must carry the author&#39;s claim and conclusion; a single true premise is too narrow, and a remedy the author never proposes is beyond the text.</p>
 </div>
@@ -1353,6 +1704,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Assumption II: does the author rank welfare below public works?</p>
+<ul class="qs-steps"><li>No: welfare spending need not stop; the complaint is that the trade-off is hidden. Not valid: (b) and (c) go.</li><li>I: the passage rules out only an unused reserve, then says the money comes from postponed works. That holds only if taxing or borrowing more is not easy. Valid. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> An unstated bridge the conclusion needs is an assumption.</p><p><strong>Watch for:</strong> I is never said, which tempts &quot;Neither&quot;.</p><p><strong>If you are not sure:</strong> Sure only that II goes? (a) or (d) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>The argument runs: much of the budget is committed, there is no unused reserve, so a new entitlement must be paid for by postponing spending on public works. I. <strong>Valid</strong>: the passage rules out an unused reserve, but says nothing about fresh taxes or extra borrowing; the conclusion that the money &#39;comes from&#39; public works holds only if the author takes for granted that these other sources are not readily available. If a State could simply raise or borrow the money, nothing would need to be postponed. II. <strong>Not valid</strong>: the author does not rank welfare below public works and says plainly that &#39;None of this means that States should stop spending on welfare&#39;. The complaint is that the trade-off is hidden, not that it is a bad one. So I only.</p>
 <p><strong>Method:</strong> to test an assumption, deny it: if denying it breaks the argument it is assumed; if the argument survives, it is not.</p>
 </div>
@@ -1372,6 +1730,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement I: two others between them means chairs 1 and 4, or 2 and 5.</p>
+<ul class="qs-steps"><li>I alone: A-B take one pair and C-D the other, so E is left the middle chair. Enough.</li><li>II alone: the block A-E-C can sit on chairs 1-3, 2-4 or 3-5, so the middle may be A, E or C. Not enough. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> List the chair pairs a gap clue allows; the chair left over often answers.</p><p><strong>Watch for:</strong> (c) misses that I alone fills every chair but the middle.</p><p><strong>Time:</strong> about 1 min with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Each statement alone, then together</summary><p>In data sufficiency, test I alone, then II alone, then both; stop once it is settled. The value itself is not needed.</p><p class="muted">When it fails: When a statement seems enough but allows two answers: check for a second solution.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>Number the chairs 1 to 5 and see where each statement can put the friends.</p>
 <ul>
 <li><strong>Statement I alone is enough.</strong> Two chairs with exactly two others between them must be chairs 1 and 4, or chairs 2 and 5. A and B take one of these pairs and C and D the other, so chairs 1, 2, 4 and 5 are all used up. E is left with chair 3.</li>
@@ -1395,6 +1760,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> 20 letters allow a block of 1, 2, 4, 5 or 10; the 4th and 8th letters differ (c, b), so not 1, 2 or 4: try 5.</p>
+<ul class="qs-steps"><li>Each letter then equals the one five places away. Blank 3 = letter 8, b: (c) goes. Blank 6 = letter 1, a: (d) goes.</li><li>Blank 10 = letter 5, a: (b) goes. (a) makes abbca four times. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> Stack the string in rows of the block length; every column must agree.</p><p><strong>Watch for:</strong> (b) swaps the 10th and 14th letters: right letters, wrong places.</p><p><strong>Time:</strong> about 1 min with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Find the pattern</summary><p>Look at differences, positions in the alphabet or repeats, and test the rule on two terms before trusting it.</p><p class="muted">When it fails: When two rules fit the terms given: check the rule on every term.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Work back from the options</summary><p>Put each option into the conditions, starting from the middle or the easiest number.</p><p class="muted">When it fails: When options are expressions or several fit: then solve directly.</p></details></div>
+</section>
 <div class="expl md"><p>The string has 20 letters, so the block is 1, 2, 4, 5 or 10 letters long. Blocks of 1, 2 or 4 would make the 4th and 8th letters the same, but they are c and b. So try 5 and write the string in rows of five:</p>
 <ul>
 <li>a b _ c a</li>
@@ -1419,6 +1791,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Either but not both = n(4) + n(6) − 2 × n(both).</p>
+<ul class="qs-steps"><li>By 4: 75. By 6: 50. By both, that is by LCM 12: 25.</li><li>75 + 50 − 2 × 25 = 75. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Divisible by both 4 and 6 means divisible by 12, not 24.</p><p><strong>Watch for:</strong> 100 (d) takes the overlap away once, which still counts the numbers divisible by both; 25 (a) is the overlap itself.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Count each set, then remove the overlap from both.</p>
 <ul>
 <li>Divisible by 4: 300/4 = 75. Divisible by 6: 300/6 = 50.</li>
@@ -1448,6 +1827,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Central idea: &quot;It is often said&quot; is followed by a &quot;but&quot;; the point lies after it.</p>
+<ul class="qs-steps"><li>Totals may rise, but losses fall on a few coal districts, gains elsewhere and in other work; planning must start in those districts. (d) keeps all three.</li><li>(a) denies the net gain the passage allows. (b) and (c) are remedies never proposed. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> The central idea keeps the concession, the objection and the remedy.</p><p><strong>Watch for:</strong> (a) sounds like the author&#39;s worry, but the passage concedes the totals may show a gain.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage grants that clean energy may add jobs in the national total, but shows that the jobs lost and the jobs gained lie in different places and are of different kinds, so planning must begin in the coal districts.</p>
 <ul>
 <li><strong>(a) Wrong.</strong> The passage allows that the national figures “may well bear this out”, that is, a net gain.</li>
@@ -1470,6 +1856,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Work with totals, not averages.</p>
+<ul class="qs-steps"><li>Now: 20 × 40 = 800 runs. Needed after 22 innings: 22 × 42 = 924.</li><li>924 − 800 = 124. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Total = average × number of innings, before and after.</p><p><strong>Watch for:</strong> 84 (b), scoring 42 twice, forgets the 40 runs that lift each of the first 20 innings by 2.</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Work with totals, not averages.</p>
 <ul>
 <li>Runs so far: 20 × 40 = 800.</li>
@@ -1492,6 +1885,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> The prime sums two dice can show: 2, 3, 5, 7 and 11.</p>
+<ul class="qs-steps"><li>Ways: 1, 2, 4, 6 and 2, from the counts 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 for sums 2 to 12.</li><li>15 of 36 = 5/12. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> 36 equally likely outcomes; the counts rise by one up to sum 7, then fall.</p><p><strong>Watch for:</strong> Forgetting that 2 is prime (1 + 1) gives 14/36 = 7/18 (b); missing 11 as well gives 1/3 (a).</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>There are 6 × 6 = 36 equally likely outcomes. The possible prime sums are 2, 3, 5, 7 and 11.</p>
 <ul>
 <li>Sum 2: 1 way; sum 3: 2 ways; sum 5: 4 ways; sum 7: 6 ways; sum 11: 2 ways.</li>
@@ -1513,6 +1913,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Track East-West and North-South separately, then read &quot;from&quot; with care.</p>
+<ul class="qs-steps"><li>Left turns from West face South, then East, then North.</li><li>East-West: 40 W then 70 E, net 30 E. North-South: 30 S then 60 N, net 30 N.</li><li>The temple is exactly North-East of the house, so the house is South-West of the temple. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> The direction of X from Y is the reverse of Y from X.</p><p><strong>Watch for:</strong> (b) North-East is the temple from the house: the reverse of what is asked.</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Draw it</summary><p>A table, a line, a Venn diagram or a family tree; place the surest clue first, then the rest.</p><p class="muted">When it fails: When the clues allow several drawings: then test each option against the drawing.</p></details></div>
+</section>
 <div class="expl md"><p>Keep track of how far East or West and how far North or South of the house she is after each leg.</p>
 <ul>
 <li>40 m West: she is 40 m west of the house.</li>
@@ -1537,6 +1944,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> From 4! on, every term is a multiple of 24, so of 12.</p>
+<ul class="qs-steps"><li>Only 1! + 2! + 3! = 1 + 2 + 6 = 9 is left over.</li><li>9 is less than 12, so it is the remainder. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> 4! = 24 = 2 × 12, and every later factorial contains 4!.</p><p><strong>Watch for:</strong> 0 (a) assumes the sum divides because most terms do; 3 (b) drops 3! = 6 as well.</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details></div>
+</section>
 <div class="expl md"><p>From 4! onwards every factorial contains 3 × 4 = 12 as a factor.</p>
 <ul>
 <li>4! = 24, and n! for n ≥ 4 is a multiple of 24, hence of 12: these terms leave remainder 0.</li>
@@ -1559,6 +1973,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Try the options from the smallest, counting divisors as the product of (exponent + 1).</p>
+<ul class="qs-steps"><li>48 = 2⁴ × 3: 5 × 2 = 10 divisors. Out.</li><li>60 = 2² × 3 × 5: 3 × 2 × 2 = 12 divisors, and it is the smallest option left. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> pᵃ × qᵇ × rᶜ has (a + 1)(b + 1)(c + 1) divisors. Three small primes (2² × 3 × 5) beat two (2³ × 3² = 72).</p><p><strong>Watch for:</strong> 72 and 96 also have exactly 12 divisors: checking from the top lands on one that qualifies but is not the smallest.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Work back from the options</summary><p>Put each option into the conditions, starting from the middle or the easiest number.</p><p class="muted">When it fails: When options are expressions or several fit: then solve directly.</p></details></div>
+</section>
 <div class="expl md"><p>If n = p^a × q^b × r^c..., the number of divisors is (a + 1)(b + 1)(c + 1)...</p>
 <ul>
 <li>12 can be written as 12, 6 × 2, 4 × 3 or 3 × 2 × 2, giving the shapes p¹¹, p⁵q, p³q², p²qr.</li>
@@ -1588,6 +2009,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Central idea: the last sentence calls the people beside wildlife partners, not obstacles.</p>
+<ul class="qs-steps"><li>Many animals live outside parks, where survival rests on farmers putting up with losses; so policy must treat them as partners. (a) holds reason and conclusion.</li><li>(c) is the people-absent belief the passage rejects. (b) makes parks useless. (d) &quot;all that is needed&quot; ignores the share in income. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> Strike the opposite and the extreme first; prefer the option with the final recommendation.</p><p><strong>Watch for:</strong> (d) makes one support of tolerance, compensation, the whole answer.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> The widest option the whole passage supports</summary><p>For the central idea or best summary, prefer the option that covers the whole passage, not one sentence of it, and no more than the passage.</p><p class="muted">When it fails: When an option is wider than the passage: wide is not the same as supported.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that keeping people away from wildlife does not work, because many animals live outside the parks, where their survival rests on whether villagers bear their losses; those villagers are therefore partners that conservation cannot do without.</p>
 <ul>
 <li><strong>(a) Correct.</strong> It carries both the dependence on villagers’ tolerance and the conclusion that policy should treat them as partners.</li>
@@ -1619,6 +2047,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement 3 and its order: forest guard before farmer.</p>
+<ul class="qs-steps"><li>Survival outside parks depends less on the guard than on the farmer. 3 reverses it: (c) and (d) go.</li><li>1: many of these animals spend much of their lives outside protected areas, so &quot;almost entirely within&quot; is wrong. (a) goes. 2 never had to be judged. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> In &quot;less on A than on B&quot;, check which one the statement puts first.</p><p><strong>If you are not sure:</strong> Sure only that 3 is reversed? (a) or (b) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage says many large animals live among fields and villages, where the farmer’s tolerance decides whether they survive.</p>
 <ul>
 <li><strong>1 is not correct.</strong> Many of these animals “spend much of their lives outside protected areas”.</li>
@@ -1648,6 +2083,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Inference: what do the city&#39;s water plans count?</p>
+<ul class="qs-steps"><li>Only piped water; what households and builders pump appears in no account. So real use may exceed what the plans show: (c), hedged with &quot;may&quot;.</li><li>(a) the author says a ban would leave new areas dry. (b) compares builders and households, never done. (d) &quot;by itself&quot; ignores lost recharge under roads and roofs. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> A hedged option joining two of the author&#39;s statements is the safe inference.</p><p><strong>Watch for:</strong> (a) reads like the obvious cure; the last sentence rules it out.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that unplanned borewells, together with paving that stops rain soaking in, are draining the ground under growing cities, and that plans which count only piped water leave the city ignorant of its real use. (a) <strong>Contradicted</strong>: the author says an outright ban &#39;would leave the new areas dry&#39; and proposes measurement first. (b) <strong>Beyond the text</strong>: households and builders are mentioned together; nothing compares them. (c) <strong>Correct</strong>: plans count &#39;only what flows through the city&#39;s own pipes&#39;, while the water pumped privately, drawn &#39;far faster than rain can replace it&#39;, &#39;appears in no account&#39;; so actual use can be above what the plans show. (d) <strong>Beyond the text</strong>: pipes might reduce new drilling, but the passage also blames roads and roofs for lost recharge, so piped supply alone cannot be said to restore the groundwater.</p>
 <p><strong>Method:</strong> an inference joins two of the author&#39;s statements; options that add a comparison or a cure the author never makes go beyond the text.</p>
 </div>
@@ -1673,6 +2115,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement 3: what do the municipal plans count?</p>
+<ul class="qs-steps"><li>Only the city&#39;s piped water, leaving out private pumping. 3 reverses it: (c) and (d) go.</li><li>2 is nearly the passage&#39;s words: the loss stays hidden until wells fail. Right, (a) goes. 1 need not be judged. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> Plans count only piped water.</p><p><strong>Watch for:</strong> 3 reuses &quot;the city&#39;s own pipes&quot; but swaps what is counted and what is left out.</p><p><strong>If you are not sure:</strong> Sure only that 3 is reversed? (a) or (b) left: attempt it, +0.83.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that a growing city drains its groundwater unseen, through private borewells and paving, while its water plans count only the piped supply. 1. <strong>Correct</strong>: new neighbourhoods beyond the pipes drill borewells (more water drawn), and &#39;the same expansion covers the soil with roads and roofs&#39;, so rain runs off &#39;instead of soaking in&#39; (less replenishment). 2. <strong>Correct</strong>: the passage says &#39;The loss stays hidden underground until wells begin to fail.&#39; 3. <strong>Incorrect</strong>: this reverses the passage; the plans count &#39;only what flows through the city&#39;s own pipes&#39; and leave out what households and builders pump for themselves. So 1 and 2 only.</p>
 <p><strong>Method:</strong> check each statement against the exact sentence it rests on; watch for statements that swap what is counted and what is left out.</p>
 </div>
@@ -1692,6 +2141,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Write the score: 3 × correct − wrong = 36, with correct + wrong at most 20.</p>
+<ul class="qs-steps"><li>I alone: all 20 answered, so 3c − (20 − c) = 36 and c = 14. Enough.</li><li>II alone: c = 12, 13, 14 give 0, 3, 6 wrong; c = 15 needs 9 wrong, 24 questions. More than 4 wrong leaves c = 14. Enough. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> An inequality plus a whole-number cap often leaves one case: list them.</p><p><strong>Watch for:</strong> (a) tempts because II looks too loose; the 20-question cap does the rest.</p><p><strong>Time:</strong> about 1 min with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Each statement alone, then together</summary><p>In data sufficiency, test I alone, then II alone, then both; stop once it is settled. The value itself is not needed.</p><p class="muted">When it fails: When a statement seems enough but allows two answers: check for a second solution.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>Let c be the number of correct answers and w the number of wrong ones. A score of 36 means 3c − w = 36, and c + w cannot be more than 20.</p>
 <ul>
 <li><strong>Statement I alone is enough.</strong> With c + w = 20: 3c − (20 − c) = 36, so c = 14.</li>
@@ -1713,6 +2169,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> n² + n = n(n + 1) is always even, so only the factor 3 matters.</p>
+<ul class="qs-steps"><li>n or n + 1 is a multiple of 3 unless n leaves remainder 1 on division by 3.</li><li>Those fail: 1, 4, ..., 100, that is 34 numbers. 100 − 34 = 66. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Of two consecutive integers one is even; n(n + 1) misses 3 only when n = 3k + 1.</p><p><strong>Watch for:</strong> 33 (a) counts only multiples of 3 and misses n = 2, 5, 8, ..., where n + 1 supplies the 3; 34 (b) is the count that fails.</p><p><strong>Time:</strong> about 40 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details></div>
+</section>
 <div class="expl md"><p>n² + n = n(n + 1), a product of two consecutive integers, so it is always even. It is divisible by 6 exactly when it is divisible by 3.</p>
 <ul>
 <li>n(n + 1) is divisible by 3 when n is a multiple of 3 or n + 1 is, that is, n leaves remainder 0 or 2 on division by 3.</li>
@@ -1735,6 +2198,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Head-on meetings come when together they have run 1, 3, 5, ... track lengths.</p>
+<ul class="qs-steps"><li>Second meeting: 3 × 1200 = 3600 m at 8 m/s together, so after 450 s.</li><li>A runs 5 × 450 = 2250 m: 1200 m to B&#39;s end, then 1050 m back.</li><li>1200 − 1050 = 150 m from A&#39;s start. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> The rule counts head-on meetings only; here no catch-up from behind comes before 450 s.</p><p><strong>Watch for:</strong> 750 m (d) is the first meeting; 450 m (c) is that point measured from B&#39;s end.</p><p><strong>Time:</strong> about 1 min 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Between meetings the two together cover twice the track.</p>
 <ul>
 <li>First meeting: together they cover 1200 m at 8 m/s, so after 150 s, 750 m from A&#39;s end.</li>
@@ -1759,6 +2229,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Passing a pole the train covers its own length; passing a platform, its length plus the platform&#39;s.</p>
+<ul class="qs-steps"><li>240 m takes 12 s; 240 + 360 = 600 m is 2.5 times as far.</li><li>2.5 × 12 = 30 seconds. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> Same speed, so time goes in the ratio of distance.</p><p><strong>Watch for:</strong> 18 s (a) times only the 360 m platform.</p><p><strong>Time:</strong> about 15 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>Passing a pole, the train covers its own length; passing a platform completely, it covers its own length plus the platform&#39;s.</p>
 <ul>
 <li>Speed: 240 m / 12 s = 20 m/s.</li>
@@ -1788,6 +2265,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Reading Comprehension</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Inference: what are the routine procedures the passage names?</p>
+<ul class="qs-steps"><li>A caesarean, a hip replacement, chemotherapy and premature-baby care are not treatments for infection, yet they become gambles if common antibiotics fail. That is (b).</li><li>(a) and (d) are recommendations never made. (c) ranks livestock above human misuse; the passage only lists both. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> An inference adds no ranking or recommendation of its own.</p><p><strong>Watch for:</strong> (d) twists &quot;Nor will new drugs rescue us&quot; into stopping research.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Stay inside the passage</summary><p>Accept only what the passage says or must assume; strike options that go beyond it, reverse it, or are true in life but not in the passage.</p><p class="muted">When it fails: When an option seems too obvious to need saying: an assumption is often exactly that.</p></details></div>
+</section>
 <div class="expl md"><p>The passage argues that the heavier cost of resistance falls on ordinary medicine, because routine procedures are safe only while the infections that follow them can be treated; so existing antibiotics must be used sparingly.</p>
 <ul>
 <li><strong>(a) Wrong.</strong> The passage asks for sparing use of antibiotics, not for operations to be put off.</li>
@@ -1810,6 +2294,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> J is a mother, so J is G&#39;s daughter and H is G&#39;s son.</p>
+<ul class="qs-steps"><li>H is the brother of L&#39;s mother, so H is L&#39;s maternal uncle in every case.</li><li>The rest are not definite: K may be a girl, G may be a grandmother, and M is H&#39;s brother-in-law. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Mark someone male or female only when a word such as mother, son or husband fixes it.</p><p><strong>Watch for:</strong> (a) and (b) can be true, but K&#39;s and G&#39;s sex is never given.</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Draw it</summary><p>A table, a line, a Venn diagram or a family tree; place the surest clue first, then the rest.</p><p class="muted">When it fails: When the clues allow several drawings: then test each option against the drawing.</p></details></div>
+</section>
 <div class="expl md"><p>First settle who is male and who is female; only then name the relations.</p>
 <ul>
 <li>J is a mother, so J is G&#39;s daughter. The other child, H, must be G&#39;s son.</li>
@@ -1832,6 +2323,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Pair the powers: 7²⁰²⁷ × 3²⁰²⁶ = (7 × 3)²⁰²⁶ × 7 = 21²⁰²⁶ × 7.</p>
+<ul class="qs-steps"><li>Every power of 21 ends in 1.</li><li>1 × 7 ends in 7. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Cycle check: powers of 7 end 7, 9, 3, 1 and of 3 end 3, 9, 7, 1. 2027 leaves 3 and 2026 leaves 2 on division by 4: 3 × 9 = 27, also 7.</p><p><strong>Watch for:</strong> Taking the same place in both cycles gives 81 or 21, unit digit 1 (a).</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details></div>
+</section>
 <div class="expl md"><p>Unit digits of powers of 7 run 7, 9, 3, 1 and of powers of 3 run 3, 9, 7, 1: both repeat every 4.</p>
 <ul>
 <li>2027 = 4 × 506 + 3, so 7²⁰²⁷ ends in the 3rd of 7, 9, 3, 1: 3.</li>
@@ -1854,6 +2352,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Profit goes in the ratio of capital × months; work in thousands.</p>
+<ul class="qs-steps"><li>A, withdrawing at month 6: 40 × 6 + 30 × 6 = 420. B, from month 5: 60 × 8 = 480.</li><li>420 : 480 = 7 : 8, so B gets 8/15 of 33,000 = ₹17,600. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> When capital changes, add capital × months period by period.</p><p><strong>Watch for:</strong> Ignoring A&#39;s withdrawal gives 480 : 480 and ₹16,500 (b); ₹15,400 (a) is A&#39;s share.</p><p><strong>Time:</strong> about 1 min with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>Work out each partner&#39;s capital-months.</p>
 <ul>
 <li>A: ₹40,000 for the first 6 months (4 before B joins + 2 after), then ₹30,000 for the remaining 6 months: 2,40,000 + 1,80,000 = 4,20,000.</li>
@@ -1883,6 +2388,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Statements, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Conclusion I: poets and singers are linked only through teachers.</p>
+<ul class="qs-steps"><li>The singing teachers may all be non-poets, so I does not follow: (a), (b) and (c), which include I, go.</li><li>Check: III turns &quot;some teachers are singers&quot; round, and those singing teachers do not dance, so II holds. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> &quot;Some A are B&quot; gives &quot;some B are A&quot;; &quot;all poets&quot; and &quot;some teachers&quot; need not overlap.</p><p><strong>Watch for:</strong> (c) chains poets to singers through teachers, but they may be different teachers.</p><p><strong>If you are not sure:</strong> Sure only that III follows? (c) or (d): attempt it, +0.83.</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> One statement decides it</summary><p>Find the statement whose truth leaves only one code standing, and judge that one first.</p><p class="muted">When it fails: When you are not sure of that statement: then cut twice with two you are sure of.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Draw it</summary><p>A table, a line, a Venn diagram or a family tree; place the surest clue first, then the rest.</p><p class="muted">When it fails: When the clues allow several drawings: then test each option against the drawing.</p></details></div>
+</section>
 <div class="expl md"><p>A conclusion follows only if it is true in every picture that fits the statements.</p>
 <ul>
 <li><strong>I does not follow.</strong> The teachers who are singers need not be poets: the poets may be a small group of teachers none of whom sings.</li>
@@ -1906,6 +2418,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Decision Making</span><span class="tag">Pairs, codes</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> C, Compromising: the word itself says each side gives up something.</p>
+<ul class="qs-steps"><li>C-1 is right: (a) and (d), which have C-3 and C-2, go; (b) or (c) left.</li><li>A, Competing: one side presses its claim and wins, A-4. (b) has A-3 and goes. B and D never had to be judged. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Competing: one side wins. Accommodating: one gives way. Compromising: both give up a part. Collaborating: both get all.</p><p><strong>Watch for:</strong> (d) swaps compromise and collaboration: in a compromise each side loses something, in collaboration neither does.</p><p><strong>Time:</strong> about 25 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details></div>
+</section>
 <div class="expl md"><p>The four styles differ in whose needs are met at the end.</p>
 <ul>
 <li><strong>A-4.</strong> Competing: one side pushes its own claim and wins; the other loses.</li>
@@ -1929,6 +2448,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Six boys leave and six girls join: the total does not change.</p>
+<ul class="qs-steps"><li>Before: 5k boys and 3k girls. After, equal: 5k − 6 = 3k + 6, so k = 6.</li><li>Total 8k = 48, before and after. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> Write each count as a multiple of one k taken from the ratio.</p><p><strong>Watch for:</strong> 24 (a) is the number of boys, or of girls, after the change, not the class.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>Let the class have 5k boys and 3k girls.</p>
 <ul>
 <li>After the change: 5k − 6 = 3k + 6, so 2k = 12 and k = 6.</li>
@@ -1950,6 +2476,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> The clock shows 55 minutes for every 60 real ones: scale the time it shows.</p>
+<ul class="qs-steps"><li>From 6:00 a.m. to 5:00 p.m. the clock has moved 11 hours = 660 minutes.</li><li>Real time = 660 × 60/55 = 720 minutes = 12 hours, and 12 hours after 6:00 a.m. is 6:00 p.m. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> Real time = clock time × 60/55.</p><p><strong>Watch for:</strong> (b) 5:55 p.m. adds 5 minutes per hour shown; the loss is 5 minutes per real hour, and 12 have passed.</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Ratios, not values</summary><p>Keep quantities as ratios or parts and convert to a value only at the end, if at all.</p><p class="muted">When it fails: When the question needs an absolute amount that no ratio fixes.</p></details></div>
+</section>
 <div class="expl md"><p>Compare what the clock has shown with the time that has really passed.</p>
 <ul>
 <li>From 6:00 a.m. to 5:00 p.m. the clock has moved 11 hours = 660 minutes.</li>
@@ -1976,6 +2509,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Only the remainder by 12 is asked, so n itself need not be fixed.</p>
+<ul class="qs-steps"><li>I alone: n = 3, 7, 11 leave 3, 7, 11. Not enough. II alone: n = 5, 11 leave 5, 11. Not enough.</li><li>Together: n + 1 is a multiple of 4 and of 6, so of 12; the remainder is always 11. Answer (c).</li></ul>
+<p><strong>You need to know:</strong> When each remainder is the same amount short of its divisor, add that amount and use the LCM.</p><p><strong>Watch for:</strong> (d) tempts because n still has many values (11, 23, 35, ...), but all leave 11.</p><p><strong>Time:</strong> about 45 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Each statement alone, then together</summary><p>In data sufficiency, test I alone, then II alone, then both; stop once it is settled. The value itself is not needed.</p><p class="muted">When it fails: When a statement seems enough but allows two answers: check for a second solution.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details></div>
+</section>
 <div class="expl md"><p>The question asks for the remainder on division by 12, not for n itself, so n need not be fixed.</p>
 <ul>
 <li><strong>Statement I alone is not enough.</strong> n could be 3, 7 or 11, which leave 3, 7 and 11 on division by 12.</li>
@@ -1998,6 +2538,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Write the shift under each letter of PLANT: +1, +2, +3, +4, +5.</p>
+<ul class="qs-steps"><li>Apply it to CROWN: D, T, R, then W + 4 runs past Z to A, and N + 5 = S.</li><li>The 4th letter A rules out (a), the 2nd letter T rules out (b), the 3rd letter R rules out (c). Answer (d).</li></ul>
+<p><strong>You need to know:</strong> The shift grows with the position; counting past Z goes on from A.</p><p><strong>Watch for:</strong> (a) stops at Z for the fourth letter instead of going on to A.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Find the pattern</summary><p>Look at differences, positions in the alphabet or repeats, and test the rule on two terms before trusting it.</p><p class="muted">When it fails: When two rules fit the terms given: check the rule on every term.</p></details></div>
+</section>
 <div class="expl md"><p>Compare each letter of PLANT with the letter in the same place in QNDRY.</p>
 <ul>
 <li>P to Q is 1 step forward, L to N is 2 steps, A to D is 3, N to R is 4 and T to Y is 5.</li>
@@ -2019,6 +2566,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Basic Numeracy</span><span class="tag">Direct</span><span class="tag">Medium</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> For odd n, aⁿ + bⁿ is divisible by a + b, and here 5 + 7 = 12.</p>
+<ul class="qs-steps"><li>2027 is odd, so 5²⁰²⁷ + 7²⁰²⁷ is a multiple of 12: remainder 0. Answer (a).</li></ul>
+<p><strong>You need to know:</strong> Check: 5² = 25 and 7² = 49 both leave 1 on division by 12, so odd powers leave 5 and 7; 5 + 7 = 12.</p><p><strong>Watch for:</strong> Treating both powers as leaving 1, true only for even powers, gives 2 (c).</p><p><strong>Time:</strong> about 20 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Unit digits and remainders</summary><p>Work with the last digit or the remainder only; it is often enough to pick the option.</p><p class="muted">When it fails: When two options share the same last digit or remainder.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Use the fact that aⁿ + bⁿ is divisible by a + b whenever n is odd.</p>
 <ul>
 <li>Here a + b = 5 + 7 = 12 and n = 2027 is odd, so 5²⁰²⁷ + 7²⁰²⁷ is a multiple of 12: remainder 0.</li>
@@ -2046,6 +2600,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Statements, codes</span><span class="tag">Hard</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Statement II: follow the chain from &quot;E does not attend&quot;.</p>
+<ul class="qs-steps"><li>No E means D attends; the third rule read backwards: C is absent; the second read backwards: B attends. II holds: (a) and (c) go.</li><li>III: B, C and E attending breaks no rule, so III need not hold. Answer (b).</li></ul>
+<p><strong>You need to know:</strong> From &quot;if X then Y&quot; conclude only &quot;if not Y then not X&quot;.</p><p><strong>Watch for:</strong> (c) holds both classic slips: turning a rule round (I) and denying its first part (III).</p><p><strong>If you are not sure:</strong> Sure only of II? (b) or (d): attempt it, +0.83.</p><p><strong>Time:</strong> about 1 min 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Cut twice through the codes</summary><p>Judge the statement you are surest of, strike the codes it rules out, then judge the one that splits what is left.</p><p class="muted">When it fails: When the codes are built so that every statement is needed, as in two-statement questions.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> List the cases</summary><p>When the possibilities are few, write them all down instead of finding a formula.</p><p class="muted">When it fails: When the cases run past ten or so.</p></details></div>
+</section>
 <div class="expl md"><p>A rule &quot;if X, then Y&quot; also tells us &quot;if not Y, then not X&quot;, and nothing more.</p>
 <ul>
 <li><strong>II must be true.</strong> If E does not attend, D attends (exactly one of them does). Then C does not attend (third rule, read backwards), and so B attends (second rule, read backwards).</li>
@@ -2068,6 +2629,13 @@ body[data-view=result] .qtools{display:none}
 <div class="after" hidden>
 <p class="verdict"></p>
 <div class="tags"><span class="tag subj">Logical Reasoning</span><span class="tag">Direct</span><span class="tag">Easy</span><span class="tag ok">Checked</span></div>
+<section class="qs">
+<h3>Quick solve <span class="tag">AI-written, checked by a second AI. Not an official method.</span></h3>
+<p><strong>Start with:</strong> Start from those taking at least one paper: 120 − 20 = 100.</p>
+<ul class="qs-steps"><li>75 + 60 = 135 counts the both-paper households twice, so both = 135 − 100 = 35.</li><li>X but not Y = 75 − 35 = 40. Answer (d).</li></ul>
+<p><strong>You need to know:</strong> Both = sum of the two groups − those in at least one; one group alone = that group − both.</p><p><strong>Watch for:</strong> (c) 35 is the number taking both: one step short. (b) 25 is Y only.</p><p><strong>Time:</strong> about 30 s with this method.</p>
+<div class="qs-moves"><details class="qs-move"><summary><span class="muted">Move:</span> Draw it</summary><p>A table, a line, a Venn diagram or a family tree; place the surest clue first, then the rest.</p><p class="muted">When it fails: When the clues allow several drawings: then test each option against the drawing.</p></details><details class="qs-move"><summary><span class="muted">Move:</span> One equation or the standard formula</summary><p>Write the one relation the question gives, or the known formula (clock angle |30H - 5.5M|), and solve.</p><p class="muted">When it fails: When there are more unknowns than relations: look for a hidden condition such as whole numbers.</p></details></div>
+</section>
 <div class="expl md"><p>Work from the households that take at least one of the papers.</p>
 <ul>
 <li>At least one paper: 120 − 20 = 100 households.</li>

@@ -218,7 +218,8 @@ For whoever maintains it:
   each with how it works and when it fails). CSAT maths, reasoning and data cards give a time target and, in
   practice, the time you took. Labelled "AI-written, checked by a second AI. Not an official method." A question
   without a card shows its explanation as before. Never shown before answering or in a running mock. Made by
-  `pipeline/QUICK-SOLVE-SPEC.md`; the brief is `QUICK-SOLVE-PROMPT.md` in the folder above.
+  `pipeline/QUICK-SOLVE-SPEC.md`; the brief is `QUICK-SOLVE-PROMPT.md` in the folder above. The four 2027 mock
+  papers have cards too (see "Mock papers for the coming exams").
 - **Repeated concepts in your plan**: Today shows the repeated concept to do next (one with a wrong answer
   first, otherwise the most repeated one you have not finished), and *What UPSC repeats* can be narrowed to
   *Same fact re-asked*, *Not started* or *Needs work*. The set leaves out any question answered today or
@@ -308,7 +309,9 @@ Every question has **View original page**, which shows the scanned page it came 
 Eight AI-written mock papers. For GS Paper 1: **Mock for Prelims 2027**, a **Second mock for Prelims 2027**,
 **2028** and **2029**, 100 questions each. For CSAT (GS Paper II) the same four: **Mock for Prelims 2027**, a
 **Second mock for Prelims 2027**, **2028** and **2029**, 80 questions each. Each has a two-hour clock, UPSC marking, then the key, an explanation for every question and its sources, and
-prints as a question paper or as a key. Answers are kept in the browser under the paper's own name and never
+prints as a question paper or as a key. The four 2027 papers also give every question a **Quick solve** card above
+its explanation, once the paper is finished or opened to read with answers (360 cards, December 2026; made like
+the UPSC ones, `pipeline/QUICK-SOLVE-SPEC.md`, "Mock papers"). Answers are kept in the browser under the paper's own name and never
 touch the app's progress, mocks, revision or statistics. Each paper exists twice:
 
 - **In the app:** Mocks, GS or CSAT tab, "Mock papers for the coming exams" opens `mock-papers/<id>.html`
@@ -554,7 +557,8 @@ The source data lives in `data/`, one file per paper:
   - Leaks: `option_leak.py <year>` and `option_leak.py --report` record which questions give away the answer of
     the UPSC question they were made from (102 of 570 in December 2026). These mattered less while a year was
     locked until its mock; with every year open, a student who practises a kept year first meets them.
-- `data/quick-solve/<year>-<gs|csat>.json`: the checked Quick solve cards by question number; `data/solve-moves.json`
+- `data/quick-solve/<year>-<gs|csat>.json`: the checked Quick solve cards by question number (a mock paper's in
+  `data/mock-papers/quick-solve/<mock>.json`, built into the paper by `scripts/mock-build.mjs`); `data/solve-moves.json`
   the fixed list of solving moves; `data/solve-rules.json` the measured record of each rule of thumb
   (`pipeline/quick_rules.py`). Made by the steps in `pipeline/QUICK-SOLVE-SPEC.md`: `quick_prep.py <year>` (writer
   inputs) → writer agents → `quick_prep.py <year> --blind <group>` → checker agents (blind answers, then verdicts)

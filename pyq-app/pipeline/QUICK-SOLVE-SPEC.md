@@ -29,7 +29,7 @@ partly sure. It is labelled in the app "Quick solve. AI-written, checked by a se
 | `steps` | 1 to 4 lines. After each elimination name what goes or what is left. The **last step ends with "Answer (x)."**, x the key. |
 | `needs` | The one or two facts the route stands on, in the form easiest to remember. |
 | `watch` | Optional. The trap in this question: a swapped name, a changed word, "not", a unit, a year, the tempting wrong option. |
-| `unsure` | Required on every GS card (optional on CSAT): what partial knowledge still buys, using the app's figures: a guess between two options is worth **+0.67** marks on average, among three **+0.22**, among four **nothing**. Say "attempt it" for two left; say "leave it" when nothing can be ruled out. |
+| `unsure` | Required on every GS card (optional on CSAT): what partial knowledge still buys. On **GS** (2 marks, a third off) a guess between two options is worth **+0.67** marks on average, among three **+0.22**, among four **nothing**. On **CSAT** (2.5 marks, 0.83 off) between two **+0.83**, among three **+0.28**, among four **nothing**. Say "attempt it" for two left; say "leave it" when nothing can be ruled out. The script fails the other paper's figure. |
 | `moves` | One move from `data/solve-moves.json`, and at most one more. GS moves on GS, CSAT moves on CSAT; `one-decides` and `cut-twice` fit both. |
 | `time` | CSAT maths, reasoning and data only (not comprehension): a fair target in seconds (10 to 240), or `"second-round"` for a question best left until the rest are done. Never on GS. |
 | `judge` | Statement, pair and Statement-I/II questions (both papers): the judgements in the route's order. `label` as printed (`"3"`, `"II"`); `truth` = is the statement itself correct (a valid inference, for comprehension); `left` = the options still standing after this judgement. For Statement-I/II, a last `{"label": "because", "truth": ...}` when both are true and "II explains I" decides. |
@@ -160,6 +160,27 @@ the shipped version. Fixed and replaced cards are listed in `report.json` and re
 (a third reader) before the year goes in. Everything else goes to `none.json` with its reason. Errors found in
 explanations are listed in `report.json` and fixed later in their own checked round, never silently.
 
+## Mock papers (the 2027-2029 papers in `data/mock-papers/`)
+
+The owner asked (December 2026) for cards on the 2027 mock papers too. Same card, same rules, same writer and checker
+steps, with these differences:
+
+- **Runs are mock sets**, not years: `mock-2027` is the first 2027 GS paper with the first 2027 CSAT paper;
+  `mock-2027-2` is the second pair. `quick_prep.py mock-2027`, `quick_accept.py mock-2027`; work files in
+  `work/quick-solve/<set>/`; accepted cards in `data/mock-papers/quick-solve/<mock>.json` (by question number);
+  `quick_check.py mock-2027 mock-2027-csat`. Question ids are the paper's own (`mk-2027-gs-001`, `mk-2027b-csat-014`).
+- **The key is the paper's own**, AI-written and checked blind by a second agent when the paper was made. If you
+  believe it is wrong, write no card: put the question in `none` with the reason. That report matters more than a card.
+- **What a card may rest on** (rule 2): the question, its explanation (with its **Also learn** line), its `facts`
+  (claims already checked, with their sources) and, for CSAT, its `working` (the key verified by a program). Anything
+  else needs a `basis` the checker confirms.
+- **Statement truths** come from the explanation's own lines ("**1 is correct.**", "**Pair 2 is not correctly
+  matched.**"): `quick_check.py` reads them when every statement is covered and holds the card's `judge` to them.
+- No mock question is contested: there is no `**Disputed:**` paragraph and no answer note.
+- The cards are shown in the paper's page (`scripts/mock-build.mjs`), above each explanation, only once the paper
+  is finished or opened to read with answers: never while it is being sat. Then `node scripts/mock-build.mjs`,
+  `npm run build`, `node scripts/mock-check.mjs` (and `--site`).
+
 ## When a key changes
 
 2026 cards follow UPSC's provisional key. When the final key is published (or a tribunal ruling changes an answer),
@@ -209,3 +230,10 @@ so a rebuilt bank shows which ones.
   form ("There are two correct statements, that include statement 2"), replayed over every true/false combination.
   2024 added letter-pair labels ("SP only", "Both SP and RQ"). Writers had turned match-list cards into
   `recall` cards to get past the script; they should be routes through two pairs.
+- **2027 mock papers (10 December 2026)**: both sets at once, 14 writers then 14 checkers, about an hour in all.
+  360 cards (200 GS, 160 CSAT); 191 accepted as written, 169 fixed (mostly trims toward 90 words, and `watch`
+  lines that held a related fact instead of the trap), 0 rejected, 2 third-reader edits. Blind answers matched the
+  paper's key on 360 of 360. Two explanation errors logged (`work/quick-solve/mock-2027/report.json`). The writer
+  and checker briefs used are `work/quick-solve/CHECKER-BRIEF-MOCK.md` and the writer prompt in the spec's terms.
+- Six CSAT cards (2023 and 2024) had shipped with the GS guess figure (+0.67 for two left); the CSAT figure is
+  +0.83. Corrected by third-reader edits, and `quick_check.py` now fails the other paper's figure.

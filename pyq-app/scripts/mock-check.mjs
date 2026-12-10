@@ -143,6 +143,16 @@ for (const file of files) {
     expect(await page.locator('#q1 .expl').isVisible(), `${name}: explanations show after finishing`)
     const also = await page.locator('.expl').evaluateAll((els, re) => els.filter((e) => new RegExp(re, 'i').test(e.textContent)).length, csat ? 'method' : 'also learn')
     expect(also === total, `${name}: every explanation has its "${csat ? 'Method' : 'Also learn'}" line (${also} of ${total})`)
+    // Quick solve cards (in the hidden answer block, so never seen while sitting: checked above)
+    const cards = await page.locator('.qs').count()
+    if (cards) {
+      const withCard = page.locator('.q:has(.qs)').first()
+      expect(await withCard.locator('.qs').isVisible(), `${name}: Quick solve cards show after finishing (${cards} of ${total} questions have one)`)
+      const empty = await page.locator('.qs').evaluateAll((els) => els.filter((e) => !e.querySelector('.qs-steps li') || !e.querySelector('h3')).length)
+      expect(empty === 0, `${name}: no Quick solve card is empty or without its heading`)
+      await withCard.locator('.qs').scrollIntoViewIfNeeded()
+      await withCard.locator('.qs').screenshot({ path: path.join(shots, `${tag}-${name}-quick.png`) })
+    }
     expect(await page.locator('#q1 input').first().isDisabled(), `${name}: answers cannot be changed after finishing`)
     await page.getByRole('button', { name: 'Wrong' }).click()
     expect(await page.locator('.q:visible').count() === 1, `${name}: the "Wrong" filter shows only the wrong answer`)
