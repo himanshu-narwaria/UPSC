@@ -1,0 +1,2571 @@
+{
+ "key": "2020-gs",
+ "items": {
+  "1": {
+   "kind": "route",
+   "start": "Statement 3: the verdict's best-known line, that Aadhaar cannot be forced on insurance or bank accounts.",
+   "steps": [
+    "3 wrong: (c) and (d) go; (a) or (b). 4 is in both.",
+    "2 decides: the Court struck down Section 57, which let private bodies use Aadhaar on a contract. Right. Answer (b)."
+   ],
+   "needs": "Puttaswamy (2018): Section 7 (benefits from the Consolidated Fund) upheld; Section 57 struck down.",
+   "watch": "\"Three months\" in 1 is a swapped number: the Court said six.",
+   "unsure": "Sure only of 3? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "2": {
+   "kind": "route",
+   "start": "Sort the options: which belong to one House alone?",
+   "steps": [
+    "Removing the government and cut motions on grants are Lok Sabha business: (c) and (d) go.",
+    "A new All India Service needs a Rajya Sabha resolution (Article 312), its own special power: (a) goes.",
+    "An amendment must pass each House by special majority, with no joint sitting. Answer (b)."
+   ],
+   "needs": "Article 368: each House separately, no joint sitting.",
+   "watch": "(a) involves the Rajya Sabha, but alone, not equally.",
+   "unsure": "Know only the Lok Sabha's own powers? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "sort-family"
+   ],
+   "status": "checked"
+  },
+  "3": {
+   "kind": "route",
+   "start": "Statement 3: MPLADS money is non-lapsable.",
+   "steps": [
+    "3 wrong: unused funds carry forward. (b) and (c) go.",
+    "4 decides: the district authority must inspect at least 10% of works yearly. Right; 1 and 2 need no judging. Answer (d)."
+   ],
+   "needs": "MPLADS funds are non-lapsable and go to the district authority, which inspects the works.",
+   "watch": "3 joins a harmless half (yearly sanction) to a false one: \"cannot be carried forward\".",
+   "unsure": "Sure only of non-lapsable funds? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "4": {
+   "kind": "route",
+   "start": "The words \"a form of discrimination\": the opposite of equality.",
+   "steps": [
+    "Exploitation (23, 24) is trafficking and forced labour; Freedom (19 to 22) is speech, movement, liberty; Remedies is Article 32: (a), (b), (c) go.",
+    "Article 17 abolishes untouchability, inside Articles 14 to 18. Answer (d)."
+   ],
+   "needs": "Right to Equality: Articles 14 to 18; 17 untouchability, 18 titles.",
+   "watch": "(a) tempts because untouchability feels like exploitation.",
+   "unsure": "Sure only that Remedies is Article 32? (c) goes: three left, +0.22. Tie \"discrimination\" to equality and it is (d).",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "5": {
+   "kind": "route",
+   "start": "The word \"enjoined\": a written direction to the State.",
+   "steps": [
+    "The Seventh Schedule only divides law-making subjects, and the Preamble names ideals, not this step: (a) and (c) go.",
+    "Article 50, a Directive Principle, tells the State to separate the judiciary from the executive: written, so (d) goes. Answer (b)."
+   ],
+   "needs": "Article 50, Part IV.",
+   "watch": "(d) tempts because Article 50 is not enforceable in court; unenforceable is still written.",
+   "unsure": "Sure only about the Seventh Schedule? Three left: +0.22. Strike the Preamble too and attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "6": {
+   "kind": "route",
+   "start": "What each Article does.",
+   "steps": [
+    "Article 112 is the Budget itself, 110 defines a Money Bill, 113 covers demands for grants. None asks for this statement: (b) and (c) go.",
+    "Convention or statute? The FRBM Act, 2003 requires it with the Budget. Answer (d)."
+   ],
+   "needs": "FRBM Act: Macro-Economic Framework, Medium-Term Fiscal Policy and Fiscal Policy Strategy Statements.",
+   "watch": "(b) tempts because Article 112 is the Budget's own Article.",
+   "unsure": "Sure only that the Articles do not ask for it? (a) or (d) left: attempt it, +0.67.",
+   "moves": [
+    "sort-family",
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "7": {
+   "kind": "route",
+   "start": "What a constitution does: it sets limits the government cannot override at will.",
+   "steps": [
+    "Legislature (a) is who holds power, popular (b) who chose it, multi-party (c) how many parties: none says power is limited.",
+    "Constitutionalism is power held within a higher law. Answer (d)."
+   ],
+   "needs": "Constitutional government is limited government: rights, separation of powers, judicial review.",
+   "watch": "(b) tempts: an elected government with no limits is popular, not constitutional.",
+   "unsure": "Unsure of the idea? (c) at least goes: three left, +0.22.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "8": {
+   "kind": "route",
+   "start": "Statement 2: Directive Principles mirror the UDHR's economic and social rights.",
+   "steps": [
+    "2 right: work, a living wage, free education. (c) goes.",
+    "1 right: the Preamble's justice, liberty, equality and dignity echo the UDHR. (b) goes; (a) or (d).",
+    "3 decides: UDHR Article 29 sets duties to the community, as Article 51A does. Right. Answer (d)."
+   ],
+   "needs": "UDHR Article 29: duties to the community.",
+   "watch": "Duties look odd in a declaration of rights, but the UDHR has a duties article.",
+   "unsure": "Sure of 1 and 2 only? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "9": {
+   "kind": "route",
+   "start": "Statement 4 and its word \"All\".",
+   "steps": [
+    "Senior citizens get free legal aid only where state rules provide it, usually with an income limit. 4 wrong: (b) and (d) go.",
+    "3 decides: OBC is not a category under Section 12. Wrong: (c) goes. 1 and 2 never need judging. Answer (a)."
+   ],
+   "needs": "Section 12: SC/ST, women, children, the disabled, people in custody, low incomes.",
+   "watch": "OBC sounds like a natural legal-aid group, but the Act lists SC/ST, not OBC.",
+   "unsure": "Sure only of 4? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "4",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "10": {
+   "kind": "route",
+   "start": "Pair 1, Alma-Ata: the 1978 \"health for all\" declaration.",
+   "steps": [
+    "1 right: (b) and (d) go.",
+    "3 decides: the Talanoa Dialogue took stock of climate action under Fiji's COP23 presidency. Right. Answer (c)."
+   ],
+   "needs": "Alma-Ata: primary health care. Talanoa: UNFCCC climate stocktake. Under2: climate, well below 2 °C.",
+   "watch": "Pair 2 tempts because the chemical weapons body, the OPCW, sits in The Hague; the treaties are the BWC (1972) and CWC (1993).",
+   "unsure": "Sure only of Alma-Ata? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "basis": [
+    {
+     "fact": "The OPCW, which implements the Chemical Weapons Convention, has its seat in The Hague.",
+     "source": "https://en.wikipedia.org/wiki/Organisation_for_the_Prohibition_of_Chemical_Weapons"
+    }
+   ],
+   "status": "checked"
+  },
+  "11": {
+   "kind": "route",
+   "start": "The defining feature: the government lasts only while the legislature has confidence in it.",
+   "steps": [
+    "(d), a fixed term the legislature cannot cut short, is presidential.",
+    "(c): voters elect the legislature, not the government. (a) is an all-party government, possible in a crisis but not the definition. Answer (b)."
+   ],
+   "needs": "Article 75(3): the Council of Ministers is responsible to the Lok Sabha.",
+   "watch": "(c) sounds democratic, but describes a directly elected government.",
+   "unsure": "Sure only that (d) is presidential? Three left: +0.22. Rule out (a) too: attempt it, +0.67.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "12": {
+   "kind": "route",
+   "start": "Where is the State told what to do for people's welfare?",
+   "steps": [
+    "The Seventh Schedule only divides subjects; Fundamental Rights mainly restrain the State: (d) and (b) go.",
+    "The Preamble names justice in general terms; Article 38 tells the State to promote welfare through social, economic and political justice. Answer (a)."
+   ],
+   "needs": "Article 38, with 39, 41, 42, 43: living wage, public assistance, just work conditions.",
+   "watch": "(c) tempts because the Preamble promises justice; the programme is in Part IV.",
+   "unsure": "Down to the Preamble and Part IV? Attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "sort-family"
+   ],
+   "status": "checked"
+  },
+  "13": {
+   "kind": "route",
+   "start": "Statement 1: \"basic structure\" is a court doctrine from Kesavananda Bharati (1973).",
+   "steps": [
+    "The Constitution defines no basic structure. 1 wrong: (a) and (c) go; (b) or (d).",
+    "2 decides on the official reading: the words \"judicial review\" appear nowhere; courts built the power on Articles 13, 32, 226. Taken as wrong. Answer (d)."
+   ],
+   "needs": "Neither phrase is written in the text.",
+   "watch": "Contested: many argue 2 is right in substance through Articles 13, 32 and 226, giving (b). 1 is not disputed.",
+   "unsure": "Sure only of 1? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "14": {
+   "kind": "route",
+   "start": "Strike what Gandhi rejected.",
+   "steps": [
+    "He rejected class struggle and wanted owners to hold property in trust, not lose it by force: (b) and (c) go.",
+    "Economic determinism is Marxist; Gandhi put moral forces first: (d) goes.",
+    "Both looked to the end of the coercive State. Answer (a)."
+   ],
+   "needs": "Marx: the State withers away. Gandhi: \"enlightened anarchy\" of self-governing villages.",
+   "watch": "(c) tempts since both distrusted wealth; Gandhi's answer was trusteeship.",
+   "unsure": "Know only that Gandhi rejected class struggle? Three left: +0.22.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "15": {
+   "kind": "route",
+   "start": "The core job, not a side effect: who carries out what the elected government decides?",
+   "steps": [
+    "Ministers and the legislature make policy; civil servants turn it into programmes and services.",
+    "Deeper democracy, federalism, stability and growth, (a) to (c), are possible results of a good bureaucracy, not its defining feature. Answer (d)."
+   ],
+   "needs": "Bureaucracy: the permanent civil service that implements policy.",
+   "watch": "(c) sounds like a mission, but growth is an outcome.",
+   "unsure": "Down to (c) and (d)? Attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "read-the-ask"
+   ],
+   "status": "checked"
+  },
+  "16": {
+   "kind": "route",
+   "start": "Two tests: is it a part, and is it enforceable on its own?",
+   "steps": [
+    "Kesavananda (1973) held it a part, overruling Berubari (1960): (b) goes.",
+    "It cannot be enforced directly: (c) goes. Yet it guides interpretation of other provisions, so \"no legal effect\" at all (a) goes too far. Answer (d)."
+   ],
+   "needs": "Preamble: part of the Constitution, not justiciable, a key to interpretation.",
+   "watch": "(a) and (d) differ by one phrase, \"independently of other parts\".",
+   "unsure": "Know only it is part and not enforceable? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "read-the-ask"
+   ],
+   "status": "checked"
+  },
+  "17": {
+   "kind": "route",
+   "start": "Sort the bodies: which one gives members credit from a quota?",
+   "steps": [
+    "The WTO gives no credit: (c) goes. The World Bank makes development loans, with no such tranche: (a) goes.",
+    "The Reserve Tranche is the part of a member's IMF quota it can draw any time, without conditions: not a central bank's operation. Answer (d)."
+   ],
+   "needs": "\"Gold\": that part of the quota was once paid in gold.",
+   "watch": "India lists its Reserve Tranche Position among its forex reserves, so (b) tempts.",
+   "unsure": "Sure only that the WTO gives no credit? Three left: +0.22.",
+   "moves": [
+    "sort-family",
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "18": {
+   "kind": "route",
+   "start": "Statements 1 and 2 contradict each other; Article 37 picks one.",
+   "steps": [
+    "Article 37: these principles \"shall not be enforceable by any court\". 2 right, 1 wrong: (a) and (c) go; (b) or (d).",
+    "3 decides: Article 37 also makes it the State's duty to apply them in making laws. Right. Answer (d)."
+   ],
+   "needs": "Article 37: not enforceable, yet fundamental in governance.",
+   "watch": "\"Not enforceable\" does not mean \"no effect\": that doubt makes (b) look safe.",
+   "unsure": "Sure only that DPSPs are not justiciable? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "19": {
+   "kind": "route",
+   "start": "Statement 2 and its word \"permanently\".",
+   "steps": [
+    "Section 8(3): two years' jail or more bars you until six years after release. Not permanent: 2 wrong, (b) and (c) go.",
+    "1 decides: Article 164(4) gives a non-member six months as minister, but the test is qualification to be elected (Assembly age 25), not to vote (18). Wrong. Answer (d)."
+   ],
+   "needs": "A minister must be fit to be elected, not just to vote.",
+   "watch": "In 1, \"six months\" is right; \"eligible to vote\" is the swap.",
+   "unsure": "Sure only of 2? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "20": {
+   "kind": "route",
+   "start": "Statement 2: three sessions a year is a convention.",
+   "steps": [
+    "Article 85 says only that six months may not pass between sessions. 2 wrong: (b) and (d) go; (a) or (c).",
+    "3 decides: no minimum number of sitting days is laid down. Right. 1 (\"time and place as he thinks fit\") is in both. Answer (c)."
+   ],
+   "needs": "Article 85: the President summons; at most six months between sessions.",
+   "watch": "Budget, Monsoon and Winter sessions are so familiar they read as constitutional.",
+   "unsure": "Sure only of 2? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "21": {
+   "kind": "route",
+   "start": "Pair 2, banian: the Indian broker for Company merchants.",
+   "steps": [
+    "2 right: (c) goes.",
+    "1 decides: an aurang was a warehouse where weavers' cloth was collected, not a treasury. Wrong: (a) and (d) go. Mirasidar (3) never needs judging. Answer (b)."
+   ],
+   "needs": "Aurang: Persian for warehouse. Mirasidar: hereditary landholder who paid revenue (Madras).",
+   "watch": "\"Treasury\" is the swap in 1: an aurang held goods, not money.",
+   "unsure": "Sure only of banian? (a), (b) or (d): +0.22.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "22": {
+   "kind": "route",
+   "start": "Statement 1: Sthaviravadins, \"followers of the elders\".",
+   "steps": [
+    "They are the ancestors of Theravada, the main Hinayana school, not Mahayana. 1 wrong: (a) and (d) go; (b) or (c).",
+    "2 decides: the Lokottaravadins, who held the Buddha beyond the world, were a Mahasanghika branch. Right. 3 is in both. Answer (b)."
+   ],
+   "needs": "Second Council (Vaishali): Sthaviravadins versus Mahasanghikas, whose superhuman Buddha prepared Mahayana.",
+   "watch": "The two sects are easily swapped: Mahayana grew from the Mahasanghika side.",
+   "unsure": "Sure only of 1? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "23": {
+   "kind": "route",
+   "start": "The date: the first half of the 19th century.",
+   "steps": [
+    "Railways began in 1853 and Bombay's cotton mills in the 1850s: (b) and (c) go.",
+    "(d) is the reverse: British goods came in at very low duties. Cheap machine cloth ruined Indian crafts. Answer (a)."
+   ],
+   "needs": "Deindustrialisation: Lancashire cloth flooded India.",
+   "watch": "(b) and (c) are real changes, but of the second half of the century.",
+   "unsure": "Know only the railway date? Three left: +0.22. See (d) as the reverse and attempt it, +0.67.",
+   "moves": [
+    "timeline",
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "24": {
+   "kind": "route",
+   "start": "The ends: Mahendravarman I, early 7th century; Parantaka I, early 10th.",
+   "steps": [
+    "Mahendravarman I (about 600 to 630) comes first: (b) and (d), which start with 3, go.",
+    "Gopala founded the Palas about 750; Mihira Bhoja ruled about 836 to 885. So 4 before 1. Answer (c)."
+   ],
+   "needs": "Pallava 600, Pala 750, Pratihara Bhoja 9th century, Chola Parantaka 10th.",
+   "watch": "Vijayalaya began the Chola revival in the 9th century; Parantaka I came later, so 3 stays last.",
+   "unsure": "Sure only that the Pallava came first? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "timeline"
+   ],
+   "status": "checked"
+  },
+  "25": {
+   "kind": "route",
+   "start": "Sort the options: three are orders or an account book; one is a merchant's money paper.",
+   "steps": [
+    "A hundi let a merchant deposit money in one town and have a banker cash it in another, usually at a discount.",
+    "A bill of exchange. Answer (c)."
+   ],
+   "needs": "Hundi: a bill of exchange, used by merchants from early medieval times.",
+   "watch": "\"Post-Harsha\" pulls toward feudal options (a) and (d); the hundi belongs to trade.",
+   "unsure": "Know hundi only as a money word? (a) and (d) go: (b) or (c), attempt it, +0.67.",
+   "moves": [
+    "sort-family",
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "26": {
+   "kind": "route",
+   "start": "Statement 3 and its phrase \"specific context of the region of Bengal\".",
+   "steps": [
+    "Desher Katha exposed British exploitation of India; Deuskar's desh was the Indian nation, not Bengal. 3 wrong: (b), (c), (d) go.",
+    "1 and 2 never need judging. Answer (a)."
+   ],
+   "needs": "Written in Bengali, about all of India.",
+   "watch": "The Bengali language and Swadeshi setting make \"Bengal\" look right; the book's subject was India.",
+   "unsure": "Unsure of 3 but sure of 1 and 2? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "one-decides",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "28": {
+   "kind": "route",
+   "start": "Strike the famous names by their own papers.",
+   "steps": [
+    "Gandhi's was Harijan (1933); Ambedkar's Mooknayak (1920) and Bahishkrit Bharat (1927): (c) and (d) go.",
+    "Phule is known for Gulamgiri and the Satyashodhak Samaj, not this journal: (b) goes. Answer (a)."
+   ],
+   "needs": "Vital-Vidhvansak (1888): Gopal Baba Walangkar, a Mahar ex-soldier and forerunner of Ambedkar.",
+   "watch": "Ambedkar is the tempting pick, but his papers began in 1920.",
+   "unsure": "Know Gandhi's and Ambedkar's papers? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "29": {
+   "kind": "route",
+   "start": "The ending \"-vapa\": sowing.",
+   "steps": [
+    "Kulya and drona were grain measures; a kulyavapa was the land one kulya of seed could sow.",
+    "Land measured by seed is farmland: not coins (b), urban land (c) or rituals (d). Answer (a)."
+   ],
+   "needs": "Gupta-period land measures in Bengal land grants; a kulyavapa was larger than a dronavapa.",
+   "watch": "\"Drona\" sounds like a coin or weight, pulling toward (b).",
+   "unsure": "Know Gupta coins were dinaras and suvarnas? (b) goes: three left, +0.22.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "30": {
+   "kind": "route",
+   "start": "The theme: tolerance between sects, preached to subjects in an inscription.",
+   "steps": [
+    "Samudragupta's Allahabad pillar praises conquests; Harsha is known from Bana and Hiuen Tsang; Krishnadeva Raya wrote Amuktamalyada: (b), (c), (d) go.",
+    "Restraint in speech about other sects is Ashoka's Dhamma. Answer (a)."
+   ],
+   "needs": "Major Rock Edict XII: honour all sects; praising your own and blaming others harms your own.",
+   "watch": "Harsha tempts as a tolerant patron, but he left no edict like this.",
+   "unsure": "Down to Ashoka and Harsha? Attempt it, +0.67.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "31": {
+   "kind": "route",
+   "start": "Each wrong option already has its own name.",
+   "steps": [
+    "Aphoristic law texts are Dharmasutras (a); Veda-rejecting schools are nastika (b); southern guilds are Ayyavole and Manigramam (d).",
+    "Paramitas are perfections: generosity, morality, patience, effort, meditation, wisdom, on the bodhisattva path. Answer (c)."
+   ],
+   "needs": "Six paramitas (later ten), central to Mahayana; the Jatakas show them.",
+   "watch": "(b) tempts because Buddhism is itself nastika.",
+   "unsure": "Know only nastika? Three left: +0.22. Know Dharmasutras too: (c) or (d), attempt it, +0.67.",
+   "moves": [
+    "sort-family"
+   ],
+   "status": "checked"
+  },
+  "32": {
+   "kind": "route",
+   "start": "Statement 3: the suit itself, for restitution of conjugal rights.",
+   "steps": [
+    "3 right: married as a child, she refused to live with him. (a) goes.",
+    "2 right: the case fed the debate behind the Age of Consent Act, 1891. (c) goes; (b) or (d).",
+    "1 decides: her education was part of her story, not the issue in court. Wrong. Answer (b)."
+   ],
+   "needs": "The 1891 Act raised the age of consent from 10 to 12.",
+   "watch": "She later became a doctor, which makes \"education\" look right.",
+   "unsure": "Sure of 2 and 3? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "33": {
+   "kind": "route",
+   "start": "Option (b), \"new inventions\": synthetic indigo from German chemical firms, late 1890s.",
+   "steps": [
+    "The fall came around 1900. The Indigo Revolt (1859-60) and Champaran (1917) were real but local: (a) and (c) go.",
+    "The Indigo Commission (1860) brought no strict control: (d) goes. A cheaper chemical dye ended natural indigo's market. Answer (b)."
+   ],
+   "needs": "Synthetic indigo made natural indigo unprofitable.",
+   "watch": "(a) is the famous story, but resistance drove planters only from some areas.",
+   "unsure": "Down to (a) and (b)? Attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "timeline"
+   ],
+   "status": "checked"
+  },
+  "34": {
+   "kind": "route",
+   "start": "What the college taught: Indian languages, laws and customs, to the Company's young civil servants.",
+   "steps": [
+    "The Court of Directors disliked its cost: (a) goes.",
+    "Oriental learning and Carey's teaching were by-products: (b) and (c) go. Its purpose was training British civilians to govern. Answer (d)."
+   ],
+   "needs": "Fort William College (1800), Wellesley: training for the Company's writers.",
+   "watch": "(b) tempts: the college did much for Bengali and Hindustani prose, as a side effect.",
+   "unsure": "Down to (b) and (d)? Attempt it, +0.67.",
+   "moves": [
+    "read-the-ask"
+   ],
+   "status": "checked"
+  },
+  "35": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Ulgulan, \"the great tumult\", was Birsa Munda's rising of 1899-1900 in Chotanagpur, against dikus, forced labour and the breakdown of khuntkatti land. Answer (d)."
+   ],
+   "needs": "Birsa Munda, Ulgulan; then the Chotanagpur Tenancy Act, 1908.",
+   "watch": "\"Great\" pulls toward 1857, but that is the First War of Independence.",
+   "unsure": "Nothing rules an option out without the name: with no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "36": {
+   "kind": "route",
+   "start": "Statement 1: Pushyamitra Shunga's grammarian is Patanjali, not Panini.",
+   "steps": [
+    "Panini (Ashtadhyayi) lived centuries earlier, around the 5th to 4th century BCE. 1 wrong: (a) and (d) go; (b) or (c).",
+    "2 decides: Amarasimha (Amarakosha) is counted among Chandragupta II's nine gems, not Harsha's court. Wrong. 2 alone would have settled it: only (c) leaves it out. Answer (c)."
+   ],
+   "needs": "Kalidasa and Amarasimha: Chandragupta II. Banabhatta: Harsha.",
+   "watch": "Panini and Patanjali, both grammarians, are the swap.",
+   "unsure": "Sure only of 1? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "37": {
+   "kind": "route",
+   "start": "\"Pronuclear\" transfer moves the nuclei: ask what is left behind.",
+   "steps": [
+    "The parents' pronuclei go into a donor's egg emptied of its own: only the mitochondria, outside the nucleus, change.",
+    "(a) is plain IVF; (b) and (c) are gene editing and stem-cell work. Answer (d)."
+   ],
+   "needs": "Mitochondria lie outside the nucleus and come only from the mother.",
+   "watch": "(a) tempts because the method uses IVF; fertilising is not why nuclei are moved.",
+   "unsure": "Know only that a nucleus moves? (a) goes: three left, +0.22.",
+   "moves": [
+    "clue-in-term",
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "38": {
+   "kind": "route",
+   "start": "Statement 5, wireless transmission of electrical energy: physics, not intelligence.",
+   "steps": [
+    "Power without wires works by induction or resonance, not AI: 5 wrong.",
+    "(a), (c) and (d) include 5 and go; 1 to 4 need no judging. Answer (b)."
+   ],
+   "needs": "Wireless power is electrical engineering, not AI.",
+   "watch": "(d), all five, tempts anyone who has read AI-written stories; the official key also counted 2 as beyond AI in 2020.",
+   "unsure": "Unsure of 5 but sure of 3 and 4? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "5",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "39": {
+   "kind": "route",
+   "start": "Statement 2, \"long-range\": light does not pass through walls.",
+   "steps": [
+    "VLC flickers LEDs, so it reaches only within a room or line of sight. 2 wrong.",
+    "(a), (b) and (d) include 2 and go; 1, 3 and 4 need no judging. Answer (c)."
+   ],
+   "needs": "VLC (Li-Fi): visible light, short range, huge bandwidth, no radio interference.",
+   "watch": "4's absolute \"no\" looks like the trap, but 2 settles it first.",
+   "unsure": "Unsure of 2 but sure of 1 (visible light) and 3 (faster than Bluetooth)? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "one-decides",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "40": {
+   "kind": "route",
+   "start": "Statement 2 and its \"cryptocurrency only\".",
+   "steps": [
+    "Blockchains also record land titles, supply chains and certificates: 2 wrong. (b) and (c) go: (a) or (d).",
+    "3 decides: public blockchains are \"permissionless\": anyone may build on them. Right; 1 needs no judging. Answer (d)."
+   ],
+   "needs": "Cryptocurrency is one blockchain use; public chains are open to all.",
+   "watch": "\"Without anybody's permission\" in 3 sounds too loose to be true; it is what a public blockchain means.",
+   "unsure": "Sure only that 2 is wrong? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "clue-in-term"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "41": {
+   "kind": "route",
+   "start": "Statements 1 and 3: drug carriers and biosensors, textbook nanotube uses.",
+   "steps": [
+    "1 right: (b) goes. 3 right: (a) goes. (c) or (d).",
+    "2 decides: working artificial capillaries had not been made from nanotubes. Wrong; 4 needs no judging. Answer (c)."
+   ],
+   "needs": "Nanotubes carry drugs and serve as sensors.",
+   "watch": "(d) tempts: 2 reads like any lab claim. The official key reads 2 as not achieved and 4 as correct (enzymes break nanotubes down).",
+   "unsure": "Sure of 1 and 3 only? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "42": {
+   "kind": "route",
+   "start": "Statement 1: farm drones spray fields routinely.",
+   "steps": [
+    "1 right: (b) goes. 2 right: drones film and sample gas over active craters; (c) goes.",
+    "3 decides: drones fly through a whale's blow to collect it for DNA (SnotBot). Right. Answer (d)."
+   ],
+   "needs": "Drones do dangerous or hard-to-reach work with no one on the spot.",
+   "watch": "Whale breath sounds too exotic and pulls towards (a); the drone only flies through the spray.",
+   "unsure": "Sure of 1 and 2 but not the whales? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "43": {
+   "kind": "route",
+   "start": "Three spacecraft with lasers: LISA is the Laser Interferometer Space Antenna.",
+   "steps": [
+    "Voyager-2 and New Horizons are lone probes to the outer planets and Pluto: (a) and (b) go.",
+    "\"Pathfinder\" names a forerunner: LISA Pathfinder (2015) was one craft testing the technology. The three-craft detector is Evolved LISA. Answer (d)."
+   ],
+   "needs": "eLISA: three craft, lasers between them, to catch gravitational waves.",
+   "watch": "(c) shares the LISA name; \"Pathfinder\" marks the single test mission.",
+   "unsure": "Know only that Voyager-2 and New Horizons are lone probes? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "clue-in-term",
+    "sort-family"
+   ],
+   "status": "checked"
+  },
+  "44": {
+   "kind": "route",
+   "start": "Statement 2: the 2018 Chinese twins whose genomes were edited as embryos.",
+   "steps": [
+    "2 right: embryos have been edited, with CRISPR-Cas9. (a) goes.",
+    "1 right: germ-line cells, those that make eggs or sperm, can take the same edits. (b) and (c) go; 3 needs no judging. Answer (d)."
+   ],
+   "needs": "Germ-line edits pass to later generations.",
+   "watch": "A human-pig chimera (3) sounds like fiction, but 1 and 2 already settle it.",
+   "unsure": "Sure only of the edited twins? (b), (c) or (d): +0.22.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "45": {
+   "kind": "route",
+   "start": "Statement 3: \"no side effects and no allergic reactions\", which no vaccine can claim.",
+   "steps": [
+    "3 wrong: PCV can cause mild fever, soreness and, rarely, allergy. (c) and (d) go.",
+    "2 decides: fewer infections mean fewer antibiotics, so less reliance on drugs that resistant bacteria shrug off. Right. Answer (b)."
+   ],
+   "needs": "PCV guards against Streptococcus pneumoniae: pneumonia, meningitis, sepsis.",
+   "watch": "2 is worded awkwardly; read it as: prevent the infection and you need fewer failing antibiotics.",
+   "unsure": "Sure only that 3 is wrong? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "46": {
+   "kind": "route",
+   "start": "The words \"public key\": a key pair that locks and unlocks data.",
+   "steps": [
+    "Public and private keys underlie encryption and digital signatures (e-Sign, e-filing).",
+    "(b), (c) and (d) read \"infrastructure\" as physical works, nothing to do with keys. Answer (a)."
+   ],
+   "needs": "PKI: digital certificates and key pairs, under the IT Act, 2000.",
+   "watch": "\"Infrastructure\" pulls towards the physical options; the deciding words are \"public key\".",
+   "unsure": "With no idea what a public key is, all four stand: leave it.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "47": {
+   "kind": "route",
+   "start": "Statement 2: every living cell has a plasma membrane.",
+   "steps": [
+    "2 wrong: in plants the membrane lies just inside the cellulose wall.",
+    "(a), (b) and (d) include 2 and go; 1 and 3 need no judging. Answer (c)."
+   ],
+   "needs": "Plant cell: cellulose wall outside the membrane, one big vacuole. Animal cell: no wall.",
+   "watch": "The wall can make plants seem to lack a membrane; it sits outside the membrane, not instead of it.",
+   "unsure": "Unsure of 2 but sure of the cellulose wall (1)? (b) goes: three left, +0.22.",
+   "moves": [
+    "one-decides",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "48": {
+   "kind": "route",
+   "start": "Statement 1, automobile exhaust: the best-known benzene source.",
+   "steps": [
+    "1 right: (b) goes. 2 right, tobacco smoke: (c) goes. (a) or (d) left.",
+    "4 decides. Exposure comes mainly from burning fuel, tobacco and wood; using finished varnished furniture is not a recognised main source. 4 out: (d) goes. Answer (a)."
+   ],
+   "needs": "Benzene exposure comes from burning: petrol, tobacco, wood.",
+   "watch": "(d) \"all five\" tempts since benzene goes into some resins; the official answer counts only burning sources.",
+   "unsure": "Sure of 1 and 2 but not 4? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "49": {
+   "kind": "route",
+   "start": "Statement 3, full capital account convertibility: capital could then leave freely.",
+   "steps": [
+    "That makes capital flight easier; India's partial convertibility helped shield it in 1997. 3 is wrong: (c) and (d) go.",
+    "2: foreign banks under stress at home pull money out, carrying a crisis in. Wrong: (b) goes. 1 never had to be judged. Answer (a)."
+   ],
+   "needs": "Immunity means less exposure to sudden outflows of foreign money.",
+   "watch": "\"Opening up\" sounds like reform; the ask is immunity, not growth.",
+   "unsure": "Sure only that 3 is wrong? (a) or (b) left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "50": {
+   "kind": "route",
+   "start": "What money supply counts: currency with the public plus demand deposits.",
+   "steps": [
+    "Withdrawing cash lowers your demand deposit and raises currency with the public by the same amount.",
+    "The total is unchanged; one withdrawal creates no money through lending. (a), (b) and (c) go. Answer (d)."
+   ],
+   "needs": "M1 = currency with the public + demand deposits + other deposits with the RBI.",
+   "watch": "(a) and (b) each see only one side; \"immediate\" rules out later effects on lending.",
+   "unsure": "Sure only that a withdrawal cannot add money? (b) and (c) go: (a) or (d), attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "read-the-ask"
+   ],
+   "status": "checked"
+  },
+  "51": {
+   "kind": "route",
+   "start": "What FDI is: ownership with a lasting interest, not a loan.",
+   "steps": [
+    "Equity carries no fixed repayment or interest: (c), debt-servicing, goes. (d), government securities, is portfolio debt: it goes.",
+    "(a) ties FDI to listed companies, but foreign equity in an unlisted company is FDI too: it goes. Answer (b)."
+   ],
+   "needs": "FDI is equity: it adds nothing to external debt.",
+   "watch": "(a) sounds technical; \"essentially\" in a listed company is its error.",
+   "unsure": "Sure only that FDI is not a loan? (c) and (d) go: (a) or (b), attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "sort-family"
+   ],
+   "status": "checked"
+  },
+  "53": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "West Texas Intermediate is the US benchmark crude, a light, sweet oil delivered at Cushing, Oklahoma; Brent, from the North Sea, is the other main benchmark. Answer (a)."
+   ],
+   "needs": "Oil benchmarks: WTI (United States), Brent (North Sea), Dubai and Oman (Middle East).",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "54": {
+   "kind": "route",
+   "start": "Non-financial debt is owed by households, non-financial companies and government.",
+   "steps": [
+    "2: a credit-card balance is money a household owes. True: (a) and (c) go.",
+    "3 decides: a Treasury bill is short-term government borrowing. True: (b) goes. 1 never had to be judged. Answer (d)."
+   ],
+   "needs": "Only debt between banks and other financial institutions is left out.",
+   "watch": "Treasury bills feel \"financial\"; what counts is who owes the debt.",
+   "unsure": "Sure only that household debt counts? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "55": {
+   "kind": "route",
+   "start": "Safeguards check that supplied fuel is not diverted to weapons.",
+   "steps": [
+    "Suppliers demand them on what they supply: the line is where the fuel comes from.",
+    "All Indian power reactors are state-run, so (c) and (d) split nothing; thorium is still experimental, so (a) goes. Answer (b)."
+   ],
+   "needs": "Since the 2008 NSG waiver, reactors on imported fuel are under IAEA safeguards; strategic ones on domestic uranium are not.",
+   "watch": "(c) confuses the fuel's supplier with the reactor's operator.",
+   "unsure": "Know only that power reactors are all state-run? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "56": {
+   "kind": "route",
+   "start": "Statement 2, \"goods and services\": TRIMs is a goods agreement.",
+   "steps": [
+    "TRIMs covers only trade in goods; services fall under GATS. 2 is wrong: (a), (b) and (d), which all include 2, go.",
+    "1 and 3 never had to be judged. Answer (c)."
+   ],
+   "needs": "TRIMs bans investment rules that distort trade in goods, such as local-content rules.",
+   "watch": "3 sounds wrong for an investment agreement, yet TRIMs does not govern admitting foreign investment.",
+   "unsure": "Unsure of 2 but sure TRIMs bans import restrictions (1)? (b) goes; three left: +0.22.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "57": {
+   "kind": "route",
+   "start": "Statement 3, cutting the repo and Bank Rate: the textbook expansionary move.",
+   "steps": [
+    "Cheaper RBI money means cheaper loans: the RBI would do 3. (c) and (d), which name it, go.",
+    "1 decides: a lower SLR leaves banks more to lend, so it would do 1 too. (a) goes.",
+    "2 fits: a higher MSF rate makes emergency borrowing dearer, a tightening. Answer (b)."
+   ],
+   "needs": "Expansion cuts rates and frees bank funds.",
+   "watch": "Picking what it would do gives (c), 1 and 3: read the \"not\".",
+   "unsure": "Sure only about the repo cut? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "read-the-ask",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "58": {
+   "kind": "route",
+   "start": "Statement 2: with urbanisation, can the rural share of workers rise steadily?",
+   "steps": [
+    "People moved to towns, so the rural share of workers fell. 2 is wrong: (a) and (d) go.",
+    "(b) or (c): 4 decides. Rural employment grew more slowly after 1991. Right: (c) goes. 1 and 3 never had to be judged. Answer (b)."
+   ],
+   "needs": "After 1991: rural non-farm output grew, rural job growth slowed.",
+   "watch": "In 1, rural productivity stayed lower, but lower is not falling.",
+   "unsure": "Sure only that 2 is wrong? (b) or (c) left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "59": {
+   "kind": "route",
+   "start": "Statement 2: the cooperative chain runs state bank, district bank, village society.",
+   "steps": [
+    "DCCBs, the middle tier, lend to the PACS, which lend to farmers. 2 is right: (a) and (d) go.",
+    "1: scheduled commercial banks give the largest share of short-term farm credit. 1 is wrong: (c) goes. Answer (b)."
+   ],
+   "needs": "Commercial banks lead in crop credit; the cooperatives' share has fallen.",
+   "watch": "Cooperatives are in every village, but in 1 the claim is \"more credit\".",
+   "unsure": "Sure only of the three-tier chain? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "60": {
+   "kind": "route",
+   "start": "Statement 2: a computer smashed by a miscreant is physical damage, not a cyber incident.",
+   "steps": [
+    "That is a property loss, for home insurance if at all. 2 is wrong: (a), (c) and (d), which all include 2, go.",
+    "1, 3 and 4 never had to be judged. Answer (b)."
+   ],
+   "needs": "Cyber cover pays for the costs of cyber incidents, not for hardware.",
+   "watch": "\"If proved so\" makes 2 sound fair; proof does not make a physical loss cyber.",
+   "unsure": "Unsure of 2 but sure 3 is covered? (a) goes; three left: +0.22.",
+   "moves": [
+    "one-decides",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "61": {
+   "kind": "route",
+   "start": "Statement 5, a loan waiver: a one-time transfer that builds nothing.",
+   "steps": [
+    "Public investment builds lasting capital; a waiver creates no asset. 5 is wrong: (a), (b) and (d), which all include 5, go.",
+    "1, 2, 3, 4 and 6 never had to be judged. Answer (c)."
+   ],
+   "needs": "Investment builds assets or capacity; subsidies and transfers do not.",
+   "watch": "Social capital (3) has no bricks, yet building capacity counts: do not drop (c) for it.",
+   "unsure": "Sure only that free power (4) is a subsidy? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "one-decides",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "5",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "62": {
+   "kind": "route",
+   "start": "Statement 3: ICR is earnings divided by interest.",
+   "steps": [
+    "A higher ICR means more room to pay interest, not less. 3 is wrong: (c) and (d) go.",
+    "(a) or (b): 1 decides. Lenders use the ICR to judge how risky a borrower is now. Right: (b) goes. 2 never had to be judged. Answer (a)."
+   ],
+   "needs": "ICR below 1: earnings do not cover interest. A falling ICR warns of stress.",
+   "watch": "3 reverses the direction of the ratio: more cover is safer.",
+   "unsure": "Sure only that 3 is reversed? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "63": {
+   "kind": "route",
+   "start": "Statement 1, MSP: a floor price for paddy.",
+   "steps": [
+    "1 is right: (c) goes.",
+    "3: FCI stocks above buffer norms take grain off the market. Right: (a) goes.",
+    "2 decides: open market sales and export bans change supply. Right: (b) goes. 4 never had to be judged. Answer (d)."
+   ],
+   "needs": "The state shapes rice prices at every stage, from procurement to the PDS.",
+   "watch": "\"Government's trading\" sounds odd, yet FCI open market sales and export curbs are just that.",
+   "unsure": "Sure only of 1 and 3? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "64": {
+   "kind": "route",
+   "start": "Statement 3: India's largest trading partner in South Asia is Bangladesh, not Nepal.",
+   "steps": [
+    "3 is wrong: (c) and (d) go.",
+    "(a) or (b): 1 decides. India-Sri Lanka trade went up and down over the decade, not consistently up. Wrong: (a) goes. 2 never had to be judged. Answer (b)."
+   ],
+   "needs": "Bangladesh leads India's South Asian trade; Indian cotton, yarn and fabric feed its garment industry.",
+   "watch": "\"Consistently\" is the word that makes 1 fail.",
+   "unsure": "Sure only that Bangladesh is the top partner? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "65": {
+   "kind": "route",
+   "start": "Strike each group holding a country outside the G20.",
+   "steps": [
+    "(d): Singapore attends only as an invited guest. Goes.",
+    "(c): Iran and Vietnam are not members. (b): Malaysia and New Zealand are not. Both go. Answer (a)."
+   ],
+   "needs": "G20: 19 countries, the EU and (from 2023) the African Union. Outside: Malaysia, New Zealand, Iran, Vietnam, Singapore.",
+   "watch": "Singapore's regular guest seat makes (d) look right.",
+   "unsure": "Sure of one outsider? Three left: +0.22. Of two? Attempt it, +0.67.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "66": {
+   "kind": "route",
+   "start": "Statement 2: combine harvesters and tractors are long-lived machines, bought with term credit.",
+   "steps": [
+    "Machinery takes investment credit, not the short-term limit. 2 is wrong: (a), (c) and (d), which all include 2, go.",
+    "5, a family house and a cold store, would settle it alone too. Answer (b)."
+   ],
+   "needs": "KCC short-term: crop and working capital, post-harvest costs, some household consumption.",
+   "watch": "3, household consumption, sounds outside farm credit, yet part of the limit allows it.",
+   "unsure": "Sure only that post-harvest costs (4) count? (a) goes; three left: +0.22.",
+   "moves": [
+    "one-decides",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "67": {
+   "kind": "route",
+   "start": "Statement 3: the RBI targets CPI inflation, 4% plus or minus 2%.",
+   "steps": [
+    "Its key measure is CPI (Combined), not WPI. 3 is wrong: (c) and (d) go.",
+    "(a) or (b): 1 decides. Food is close to half of CPI but about a quarter of WPI. Right: (b) goes. 2 never had to be judged. Answer (a)."
+   ],
+   "needs": "CPI: retail prices of goods and services, food near half. WPI: goods only.",
+   "watch": "\"Has now adopted\" in 3 sounds like recent news, with the wrong index.",
+   "unsure": "Sure only of 3? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "68": {
+   "kind": "route",
+   "start": "Pair 3, Volga into the Caspian: the surest of the four.",
+   "steps": [
+    "3 right: (a) and (d) go. (b) or (c) left.",
+    "4 decides: the Zambezi flows east through Mozambique into the Indian Ocean. Right, so (b) goes. Pairs 1 and 2 never had to be judged. Answer (c)."
+   ],
+   "needs": "Volga: Caspian. Zambezi: Indian Ocean. Mekong: South China Sea. Thames: North Sea.",
+   "watch": "The Andaman Sea takes the Irrawaddy and Salween; the Mekong ends in Vietnam.",
+   "unsure": "Sure only of the Volga? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "map"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "69": {
+   "kind": "route",
+   "start": "Statement 2, \"never rise\": MSP is a floor, not a ceiling.",
+   "steps": [
+    "Market prices often rise above MSP. 2 is wrong: (b) and (c) go.",
+    "1: procurement is not unlimited; pulses and oilseeds are bought only up to a share of output. Wrong: (a) goes. Answer (d)."
+   ],
+   "needs": "MSP: a floor fixed by the Centre on CACP advice, not a promise to buy everything.",
+   "watch": "Large-scale wheat and paddy buying in some states makes 1 look true.",
+   "unsure": "Sure only that 2 is wrong? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "70": {
+   "kind": "route",
+   "start": "Statement 1: Commercial Paper is the textbook short-term unsecured promissory note.",
+   "steps": [
+    "1 is right: (b) and (d) go.",
+    "(a) or (c): 2 decides. Certificates of Deposit are short-term, issued by banks to raise deposits, not by the RBI. Wrong: (a) goes. 3 and 4 never had to be judged. Answer (c)."
+   ],
+   "needs": "CP: firms. CD: banks. Both short-term. Call money: overnight, between banks.",
+   "watch": "\"Interest bearing\" in 4 contradicts \"zero-coupon\"; 2 swaps issuer and term.",
+   "unsure": "Sure only of 1? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "71": {
+   "kind": "route",
+   "start": "Pair 2: Shramanas were the ascetics who rejected Brahmanical ritual.",
+   "steps": [
+    "Buddhists, Jains, Ajivikas: \"Brahmana versus Shramana\" is the familiar contrast. 2 wrong.",
+    "(a), (c) and (d) include 2 and go; 1 and 3 never need judging. Answer (b)."
+   ],
+   "needs": "Parivrajaka: wandering renunciant. Upasaka: Buddhist lay follower.",
+   "watch": "\"Priest with a high status\" describes the Brahmana, the Shramana's opposite.",
+   "unsure": "Unsure of 2 but sure of upasaka? (a) goes: three left, +0.22.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "72": {
+   "kind": "route",
+   "start": "Statement 1: elephant herds are led by a matriarch.",
+   "steps": [
+    "1 right: (b) and (c) go. (a) or (d) left.",
+    "2 decides: elephants have the longest pregnancy of any land mammal, about 18 to 22 months. Right, so (d) goes. Answer (a)."
+   ],
+   "needs": "Matriarchal herds; gestation up to about 22 months; Karnataka has the most elephants (2017 census).",
+   "watch": "Kerala's elephant fame makes 4 look right; Karnataka leads. 3 says \"only\": females calve well past 40.",
+   "unsure": "Sure only of the matriarch? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "73": {
+   "kind": "route",
+   "start": "Papikonda, where the Godavari cuts the Eastern Ghats in Andhra Pradesh: the odd one out.",
+   "steps": [
+    "2 not in the Cauvery basin: (a) and (d) go. (b) or (c) left.",
+    "1 decides: Nagarhole lies along the Kabini, a Cauvery tributary. In, so (b) goes. Sathyamangalam and Wayanad never had to be judged. Answer (c)."
+   ],
+   "needs": "Kabini: Nagarhole, Wayanad. Bhavani and Moyar: Sathyamangalam. Papikonda: Godavari.",
+   "watch": "All four are southern parks, so (d) \"all four\" tempts.",
+   "unsure": "Sure only of Papikonda? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "map",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "74": {
+   "kind": "route",
+   "start": "The family names in the list: barbet, minivet, redstart.",
+   "steps": [
+    "Barbet, minivet and redstart are bird family names. Each option is one class, so one bird settles all four. Answer (a)."
+   ],
+   "needs": "The frogmouth, too, is a bird: nocturnal, of the Western Ghats and Sri Lanka.",
+   "watch": "\"Frogmouth\" sounds like an amphibian, pulling towards (d).",
+   "unsure": "Sure of one name, say the coppersmith barbet? That alone gives (a).",
+   "moves": [
+    "clue-in-term",
+    "sort-family"
+   ],
+   "status": "checked"
+  },
+  "75": {
+   "kind": "route",
+   "start": "The words \"hard ground\": other swamp deer live on wet ground.",
+   "steps": [
+    "Manas, in Assam, has the wet-ground eastern swamp deer: (b) goes. Tal Chhapar is blackbuck country and Mudumalai has no barasingha: (c) and (d) go.",
+    "Kanha's hard-ground barasingha is Madhya Pradesh's state animal. Answer (a)."
+   ],
+   "needs": "Hard-ground barasingha: Kanha. Wet-ground swamp deer: Manas, Kaziranga, Dudhwa.",
+   "watch": "Manas does have swamp deer, which makes (b) tempting; \"hard ground\" rules out its subspecies.",
+   "unsure": "Know only that Tal Chhapar is blackbuck country? Three left: +0.22.",
+   "moves": [
+    "read-the-ask",
+    "map"
+   ],
+   "status": "checked"
+  },
+  "76": {
+   "kind": "route",
+   "start": "Statement 3: Portland slag cement is a common cement.",
+   "steps": [
+    "3 right: (a) goes. Each code drops one statement, so all three must be judged.",
+    "1 right: processed slag is aggregate in road bases. (b) goes.",
+    "2 right: slag carries lime and treats acidic soils as lime does. (c) goes. Answer (d)."
+   ],
+   "needs": "Steel slag: road aggregate, slag cement, a liming agent for acidic soil.",
+   "watch": "2 sounds odd, industrial waste on farms; lime-rich slag works like agricultural lime.",
+   "unsure": "Unsure of 2 only? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "77": {
+   "kind": "route",
+   "start": "Musk deer live high in the Himalaya; Gangotri is high Himalayan habitat.",
+   "steps": [
+    "2 likely: (c) and (d) go. (a) or (b) left.",
+    "3 decides: Kishanpur is Uttar Pradesh terai, swamp deer and tiger country. Not likely, so (b) goes. Askot and Manas never needed judging. Answer (a)."
+   ],
+   "needs": "Musk deer: alpine and subalpine Himalaya. Askot, in Pithoragarh, was set up to protect it.",
+   "watch": "Askot, the least-known name, was set up for the musk deer; famous Manas is lowland.",
+   "unsure": "Sure only of Gangotri? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "78": {
+   "kind": "route",
+   "start": "Cold mix against hot mix: green roads use less heat.",
+   "steps": [
+    "2 preferred: cold mix is laid without heating. (c) and (d) go. (a) or (b) left.",
+    "4 decides: hot mix must be heated to high temperatures. Not preferred, so (b) goes. 1, 3 and 5 never needed judging. Answer (a)."
+   ],
+   "needs": "Low-carbon roads: waste materials, cold mix, geotextiles.",
+   "watch": "\"Copper slag\" sounds like pollution, but reusing smelter waste in place of sand is the green choice.",
+   "unsure": "Sure only that cold mix saves fuel? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "79": {
+   "kind": "route",
+   "start": "Statement 2: burning coal gives off sulphur dioxide and nitrogen oxides.",
+   "steps": [
+    "2 right: (a) and (c) go. (b) or (d) left.",
+    "1 decides: fly ash and bottom ash carry toxic trace elements such as arsenic, lead and mercury. Right, so (b) goes. Statement 3 never had to be judged. Answer (d)."
+   ],
+   "needs": "Coal ash: arsenic, lead, mercury. Indian coal: high ash, low sulphur.",
+   "watch": "Three metals named in 1 look like an overstatement; coal ash carries all three.",
+   "unsure": "Unsure of 1? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "80": {
+   "kind": "route",
+   "start": "Statement 3: biochar is porous charcoal, so it holds water.",
+   "steps": [
+    "3 right: (a) and (b) go. (c) or (d) left.",
+    "2 decides: its pores shelter useful microbes, including nitrogen-fixing bacteria. Right, so (c) goes. Statement 1 never had to be judged. Answer (d)."
+   ],
+   "needs": "Biochar: biomass heated with little oxygen; porous, it holds water and nutrients and houses microbes.",
+   "watch": "\"Vertical farming\" in 1 looks like a trap; biochar is used in soilless media.",
+   "unsure": "Sure only that it holds water? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "81": {
+   "kind": "route",
+   "start": "A wildlife Act protects plants; it does not brand them GM or invasive.",
+   "steps": [
+    "GM crops come under the GEAC; invasive species are a separate matter. (c) and (d) go.",
+    "(b) is absolute, \"under any circumstances\": specified plants could be cultivated with a licence from the Chief Wildlife Warden. Answer (a)."
+   ],
+   "needs": "Schedule VI (as in 2020): specified plants, cultivated or traded only under licence.",
+   "watch": "(b) sounds protective; the Act regulated cultivation, it did not ban it.",
+   "unsure": "Know only that the Act protects plants? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "read-the-ask"
+   ],
+   "status": "checked"
+  },
+  "82": {
+   "kind": "route",
+   "start": "Place them: Ghantasala and Kadura on the Andhra coast, Chaul on the Konkan coast.",
+   "steps": [
+    "Three towns on two coasts, far apart: a shared role points to sea trade, not one kingdom's capitals.",
+    "That is a pointer; the fact settles it: Ghantasala and Kadura traded across the Bay of Bengal with Southeast Asia; Chaul with West Asia and Rome. Answer (a)."
+   ],
+   "needs": "Ghantasala and Kadura (Andhra coast), Chaul (Konkan coast): ports of the early centuries CE and the Gupta period.",
+   "watch": "(d) tempts because Ghantasala has Buddhist remains, but it is known as a port.",
+   "unsure": "Cannot place any of them? Nothing goes: leave it.",
+   "moves": [
+    "map"
+   ],
+   "status": "checked"
+  },
+  "83": {
+   "kind": "route",
+   "start": "Statement 1: a Happy Seeder sows wheat straight into rice stubble.",
+   "steps": [
+    "1 right: no residue burning. (b) and (c) go. (a) or (d) left.",
+    "3 decides: undisturbed soil with residue on top builds soil organic carbon. Right, so (a) goes. Statement 2 never had to be judged. Answer (d)."
+   ],
+   "needs": "Zero tillage: sow into unploughed soil; no stubble burning, more soil carbon.",
+   "watch": "2 brings in direct-seeded rice, which looks like a different practice; it is in both codes left.",
+   "unsure": "Sure only of 1? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "84": {
+   "kind": "route",
+   "start": "The policy's idea: starch and sugar sources, and food unfit to eat.",
+   "steps": [
+    "Damaged wheat grains (2), unfit for people, are allowed: (b) goes.",
+    "Sugar beet (6) is a sugar source like sugarcane juice: allowed, (c) goes.",
+    "(a) or (d): groundnut seeds (3) are not in the policy's list. (d) goes. Answer (a)."
+   ],
+   "needs": "Not listed: groundnut seeds and horse gram.",
+   "watch": "\"All six\" tempts; the ask is what the policy lists, not what could burn.",
+   "unsure": "Sure only of 2 and 6? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "6",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "85": {
+   "kind": "route",
+   "start": "\"Social cost\": harm to society, priced in money.",
+   "steps": [
+    "(b) is a country's fuel use and (d) a person's footprint, counted in tonnes: quantities, not harm. (c) is about refugees. All three go.",
+    "Only (a) prices damage, from one tonne of CO2. Answer (a)."
+   ],
+   "needs": "Social Cost of Carbon: money value of the long-term damage from one extra tonne of CO2.",
+   "watch": "(d) tempts with \"carbon footprint\"; a footprint is a quantity, not a damage cost.",
+   "unsure": "Know only that it concerns emissions, not refugees? (c) goes, three left: +0.22.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "86": {
+   "kind": "route",
+   "start": "Statement 2, \"green gram\": the largest pulse is gram, the chickpea.",
+   "steps": [
+    "Chickpea, not green gram (moong), is close to half of India's pulse output. 2 wrong: (b), (c) and (d), which all include 2, go. Statements 1 and 3 never had to be judged. Answer (a)."
+   ],
+   "needs": "Gram (chickpea), a rabi crop, is India's largest pulse. Urad grows in kharif and rabi.",
+   "watch": "\"Green gram\" and \"gram\" are different pulses: one word decides it.",
+   "unsure": "Sure only that urad grows in both seasons? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "one-decides",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "87": {
+   "kind": "route",
+   "start": "50 to 100 cm of rain: a crop of moderate rainfall.",
+   "steps": [
+    "Jute (150 cm or more) and tea need heavy rain: (b) and (d) go.",
+    "Sugarcane needs more water, 75 to 150 cm. Cotton fits 50 to 100 cm, 210 frost-free days and moisture-holding soil. Answer (a)."
+   ],
+   "needs": "Cotton: subtropical, 210 frost-free days, 50 to 100 cm of rain.",
+   "watch": "\"Subtropical\" and \"frost injurious\" fit sugarcane too; the rainfall figure picks cotton.",
+   "unsure": "Rainfall alone rules out jute and tea: (a) or (c), attempt it, +0.67.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "88": {
+   "kind": "route",
+   "start": "Both statements claim a limit (\"and not\"); a solar pump is a pump whose motor runs on panels.",
+   "steps": [
+    "Solar pumps come in any type an electric pump does. 1 wrong: solar submersibles sit in deep borewells. (a) and (c) go.",
+    "2 wrong: piston pumps run on solar too, common in deep low-flow wells. Answer (d)."
+   ],
+   "needs": "Surface or submersible, centrifugal or piston: all can be solar.",
+   "watch": "\"X and not Y\" invents a limit that does not exist.",
+   "unsure": "Sure only of solar submersibles? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "89": {
+   "kind": "route",
+   "start": "Statement 4: tissue-culture settlings multiply disease-free cane.",
+   "steps": [
+    "4 right: (a) and (b) go. (c) or (d) left.",
+    "1 decides: a bud chip raised in a nursery replaces a whole sett of seed cane. Right, so (d) goes. 2 and 3 never needed judging. Answer (c)."
+   ],
+   "needs": "Bud chips save seed cane. Planted directly, setts with more buds germinate and survive better.",
+   "watch": "\"Smaller is better\" sounds neat in 2 and 3; larger setts have more food reserves.",
+   "unsure": "Sure only of tissue culture? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "4",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "90": {
+   "kind": "route",
+   "start": "Statement 1, crop diversification: plainly eco-friendly.",
+   "steps": [
+    "1 right: (b) and (c) go. (a) or (d) left; 2 and 3 are in both.",
+    "4 decides, the soft one: vertical farming saves land and water, but its lighting and climate control use much energy; the official answer leaves it out. (d) goes. Answer (a)."
+   ],
+   "needs": "Eco-friendly here: saving inputs on ordinary farms.",
+   "watch": "(d) \"all four\" tempts, since vertical farming saves land and water.",
+   "unsure": "Sure of 1 to 3 but not 4? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "91": {
+   "kind": "route",
+   "start": "Statement 2, rock phosphate through drip pipes: it barely dissolves.",
+   "steps": [
+    "Fertigation sends water-soluble fertiliser through the irrigation system. Rock phosphate is almost insoluble, so 2 is wrong: (a), (b) and (d) go. 1, 3 and 4 never needed judging. Answer (c)."
+   ],
+   "needs": "Fertigation: soluble fertiliser through drip, small doses at the roots.",
+   "watch": "\"Rock Phosphate and all other\" bundles an insoluble fertiliser with the rest. Hint only: an \"all\" statement was false in 60% of 52.",
+   "unsure": "Sure only of 3 and 4? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "one-decides",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "92": {
+   "kind": "route",
+   "start": "Chromite: the ore of ferro-chrome and stainless steel.",
+   "steps": [
+    "2 major: (b) and (c) go. (a) or (d) left.",
+    "1 decides: bentonite was among the minerals the Centre reclassified as minor in 2015. Not major, so (a) goes. Kyanite and sillimanite never needed judging. Answer (d)."
+   ],
+   "needs": "Minor minerals are notified by the Centre and run by states; the rest are major.",
+   "watch": "Kyanite and sillimanite sound obscure, but these refractory minerals are major; bentonite is the one moved.",
+   "unsure": "Sure only of chromite? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "93": {
+   "kind": "route",
+   "start": "Statement 2: OMT is a monsoon predictor.",
+   "steps": [
+    "2 right: January to March OMT, the heat the ocean holds, guides above- or below-normal rain. (a) and (d) go.",
+    "1 hinges on a figure: there the 26 °C isotherm lies at about 59 m, not 129 m. (c) goes. Answer (b)."
+   ],
+   "needs": "OMT: mean temperature from the surface to the 26 °C isotherm.",
+   "watch": "1 starts right, OMT does run to the 26 °C isotherm; only the 129 m is wrong.",
+   "unsure": "Sure only of 2? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "basis": [
+    {
+     "fact": "In the south-western Indian Ocean the January-March mean depth of the 26 °C isotherm is 59 m.",
+     "source": "Ali et al., Scientific Reports 8 (2018), 'Ocean Mean Temperature ... a better predictor of Indian monsoon', https://www.nature.com/articles/s41598-018-30552-0 (\"The January–March climatic mean D26 is 59 m\")"
+    }
+   ],
+   "status": "checked"
+  },
+  "94": {
+   "kind": "route",
+   "start": "Statement 1: the government still fixes the retail price of urea.",
+   "steps": [
+    "So fertiliser prices are not purely market-driven. 1 is wrong: (a) and (d) go.",
+    "(b) or (c): 3 decides. Refineries remove sulphur from fuels; it goes into sulphuric acid for phosphoric acid. Right: (c) goes. 2 never had to be judged. Answer (b)."
+   ],
+   "needs": "Urea: price fixed. Phosphatic and potassic: Nutrient Based Subsidy since 2010.",
+   "watch": "Companies set phosphatic and potassic prices, which makes 1 tempting; urea's is still fixed.",
+   "unsure": "Sure only that urea is price-controlled? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "95": {
+   "kind": "route",
+   "start": "Statement 3: Desert National Park is a home of the Great Indian Bustard.",
+   "steps": [
+    "3 right: (a) goes.",
+    "2 \"no human habitation\": there are villages inside, and grazing is a long-running problem. Wrong, so (b) and (d) go; 2 alone would have settled it. Statement 1 never had to be judged. Answer (c)."
+   ],
+   "needs": "Desert National Park: Jaisalmer and Barmer, with villages inside; a Great Indian Bustard stronghold.",
+   "watch": "\"No\" human habitation is absolute; the park has villages and grazing inside.",
+   "unsure": "Sure only of the bustard? Three left: +0.22.",
+   "moves": [
+    "cut-twice",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "96": {
+   "kind": "route",
+   "start": "The Nubra river rises at Siachen's snout.",
+   "steps": [
+    "So the glacier sits at the head of the Nubra Valley, to its north. Aksai Chin lies east and Leh south-east, so (a) and (b) reverse the direction; Gilgit lies far west. Answer (d)."
+   ],
+   "needs": "Siachen, eastern Karakoram, feeds the Nubra, which joins the Shyok.",
+   "watch": "(a) and (b) reverse it: Siachen is west of Aksai Chin and north-west of Leh.",
+   "unsure": "Know only that Siachen is west of Aksai Chin? Three left: +0.22.",
+   "moves": [
+    "map"
+   ],
+   "status": "checked"
+  },
+  "97": {
+   "kind": "route",
+   "start": "Pair 2, Dwarasamudra: the Hoysala capital, today's Halebidu.",
+   "steps": [
+    "Hoysalas ruled in Karnataka, not Maharashtra: 2 wrong, (c) and (d) go. (a) or (b) left.",
+    "4 decides: Sthanesvara is Thanesar, near Kurukshetra in Haryana. Wrong, so (b) goes. Bhilsa and Girinagar never had to be judged. Answer (a)."
+   ],
+   "needs": "Bhilsa: Vidisha. Girinagar: Girnar, Junagadh. Thanesar: Harsha's family seat, Haryana.",
+   "watch": "Harsha later ruled from Kannauj in Uttar Pradesh, which makes pair 4 look right.",
+   "unsure": "Sure only that Bhilsa is Vidisha? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "map",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "basis": [
+    {
+     "fact": "Harshavardhana ruled from Kannauj (Kanyakubja), in present Uttar Pradesh.",
+     "source": "NCERT Class 6 history, Our Pasts I, chapter on Harsha; standard ancient history texts"
+    }
+   ],
+   "status": "checked"
+  },
+  "98": {
+   "kind": "route",
+   "start": "Statement 3: India has the largest area under groundwater irrigation.",
+   "steps": [
+    "3 right: (a) and (c) go. (b) or (d) left.",
+    "2 decides: CGWA was set up under Section 3(3) of the Environment (Protection) Act, 1986. (d) goes. 1 never needed judging. Answer (b)."
+   ],
+   "needs": "CGWA: set up under the Environment (Protection) Act.",
+   "watch": "1's \"36% of districts\" looks precise; assessments are by block, and over-exploited plus critical was about 22% in 2017.",
+   "unsure": "Sure only of 3? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "99": {
+   "kind": "route",
+   "start": "Statement 1: jet streams blow in both hemispheres.",
+   "steps": [
+    "1 wrong: (a) and (d) go. (b) or (c) left.",
+    "3 decides: air sinking in the eye warms as it is compressed, so the eye is warmer, not cooler. Wrong: (b) goes. 2 never needed judging. Answer (c)."
+   ],
+   "needs": "Tropical cyclones are warm-core; only well-developed ones form an eye.",
+   "watch": "1 and 2 both say \"only\", but 2 is true: the \"only\" hint (false in 71% of 45) fails here.",
+   "unsure": "Sure only of 1? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "100": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Nagarjunsagar-Srisailam, in the Nallamala hills, had the largest core of the four, about 2,500 km² or more, and was also India's largest tiger reserve by area in 2020. Answer (c)."
+   ],
+   "needs": "Critical Tiger Habitat is a reserve's core. Largest: Nagarjunsagar-Srisailam.",
+   "watch": "Sunderbans tempts as a vast mangrove reserve, but its core is about 1,700 km².",
+   "unsure": "Know only that Corbett and Ranthambore have small cores? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  }
+ }
+}

@@ -1,0 +1,2483 @@
+{
+ "key": "2016-gs",
+ "items": {
+  "1": {
+   "kind": "route",
+   "start": "Statement 1: prorogation ends a session; dissolution is what makes Bills lapse.",
+   "steps": [
+    "Bills carry over a prorogation: 1 is wrong, (a) and (c) go.",
+    "2: the Rajya Sabha is never dissolved, and Article 107 keeps alive a Bill pending there that the Lok Sabha has not passed. Right. Answer (b)."
+   ],
+   "needs": "Dissolution kills Bills pending in the Lok Sabha, or passed by it and pending in the Rajya Sabha.",
+   "watch": "Statement 1 puts prorogation where dissolution belongs.",
+   "unsure": "Sure only that prorogation kills no Bill? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "2": {
+   "kind": "route",
+   "start": "Statement 1, undernourishment: the plainest measure of hunger.",
+   "steps": [
+    "Too few calories is what hunger means: 1 counts, (b) goes.",
+    "2: the index also measures child nutrition, and stunting (low height for age) is one of its child measures. (a) and (d) go. Child mortality never had to be judged. Answer (c)."
+   ],
+   "needs": "Four indicators: undernourishment, child wasting, child stunting, child mortality.",
+   "watch": "Older editions used child underweight, replaced around 2015; an old list can make 2 look wrong.",
+   "unsure": "Sure only of undernourishment? Three left: +0.22.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "3": {
+   "kind": "route",
+   "start": "Statement 2: a new welfare scheme is new spending.",
+   "steps": [
+    "A deficit falls when spending falls or revenue rises; new schemes add spending. 2 is wrong: (b) and (d) go.",
+    "3 splits (a) and (c): rationalising subsidies trims a big item of revenue spending, so it helps. 1 and 4 never had to be judged. Answer (c)."
+   ],
+   "needs": "Deficit = spending minus receipts other than borrowing.",
+   "watch": "Cutting import duty (4) sounds like reform, but it loses customs revenue.",
+   "unsure": "Sure only of 2? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "4": {
+   "kind": "route",
+   "start": "Statement 2: a credit card is a loan.",
+   "steps": [
+    "Payment Banks take deposits and handle payments but cannot lend, so debit cards yes, credit cards no. 2 is wrong: (a), (c) and (d) go. 1 and 3 never had to be judged. Answer (b)."
+   ],
+   "needs": "Payment Banks: small deposits, payments, debit cards; no lending.",
+   "watch": "Statement 2 pairs a true half (debit cards) with a false one (credit cards).",
+   "unsure": "Unsure about cards but sure they cannot lend (3 right)? (b) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "5": {
+   "kind": "route",
+   "start": "The name: Li-Fi is to light what Wi-Fi is to radio.",
+   "steps": [
+    "1: it carries data on light, not radio waves. Right: (b) and (d) go.",
+    "2: no cable, so wireless, and 2015-16 trials reported up to about 100 times WiFi's speed. Right: (a) goes. Answer (c)."
+   ],
+   "needs": "LiFi: data on visible light, often from LED bulbs flickering too fast to see.",
+   "watch": "\"Several times faster\" sounds like an overclaim; the trials reported more.",
+   "unsure": "Sure only that it uses light? (a) or (c) left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term",
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "6": {
+   "kind": "route",
+   "start": "INDCs: the pledges each country filed before the Paris climate conference (COP 21, 2015).",
+   "steps": [
+    "That places it in climate change: (a) refugees and (c) AIIB capital go.",
+    "(d) borrows the wording of (b), but the SDGs are not built on national contributions of this kind. Answer (b)."
+   ],
+   "needs": "Once a country ratifies the Paris Agreement, its INDC becomes its NDC.",
+   "watch": "(d) copies the wording of (b); only the subject, SDGs, differs.",
+   "unsure": "Sure only that it is a plan made by all countries? (b) or (d) left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "7": {
+   "kind": "route",
+   "start": "The name: Ujwal DISCOM Assurance Yojana.",
+   "steps": [
+    "DISCOMs are the state power distribution companies, and 'assurance' points to their finances. Renewable start-ups (a), household connections (b) and replacing coal plants (c) go.",
+    "States took over 75% of DISCOM debt in return for cutting losses. Answer (d)."
+   ],
+   "needs": "UDAY (2015): financial turnaround of power DISCOMs.",
+   "watch": "(b) was a real aim then, but of other schemes (Deendayal Upadhyaya Gram Jyoti Yojana, later Saubhagya).",
+   "unsure": "Know only that it is a power scheme? All four options are about power: leave it.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "8": {
+   "kind": "route",
+   "start": "Statement 1: the IFC is the World Bank Group's private-sector arm.",
+   "steps": [
+    "1 is right: (b) and (d) go.",
+    "2: 'Masala' signals the rupee; these are rupee bonds sold abroad, raising debt for projects in India. Right, so (a) goes. Answer (c)."
+   ],
+   "needs": "Masala Bonds: rupee bonds issued abroad, first by the IFC in London in 2014.",
+   "watch": "'Public and private sector' in 2 looks like an overreach, but the money can fund both.",
+   "unsure": "Sure of 1 only? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "clue-in-term"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "9": {
+   "kind": "route",
+   "start": "Statement 1: land revenue, the state's main income, was graded by the kind of land.",
+   "steps": [
+    "Land was classed (wet, dry, orchard, wood) and taxed by quality: 1 is right, (b) and (d) go.",
+    "2: there were also taxes on property, professions, trade and workshop owners, the \"industries tax\". Right. Answer (c)."
+   ],
+   "needs": "Land tax by quality of land, plus taxes on trade, crafts and workshops.",
+   "watch": "\"Industries tax\" sounds too modern for the 16th century, which tempts (a).",
+   "unsure": "Sure only of the land tax? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "10": {
+   "kind": "route",
+   "start": "The Sunga founder was Pushyamitra; his son was Agnimitra.",
+   "steps": [
+    "Look for the son's name in the titles: Malavik-agnimitra is Malavika and Agnimitra.",
+    "The others belong elsewhere: Swapnavasavadatta and Ratnavali are about Udayana of Vatsa, Meghaduta is a yaksha's message sent by a cloud. Answer (b)."
+   ],
+   "needs": "Kalidasa's Malavikagnimitram: King Agnimitra and Malavika.",
+   "watch": "Meghaduta is also Kalidasa's, which tempts anyone who knows only that the play is by Kalidasa.",
+   "unsure": "Know only that two of the plays are Udayana stories? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "11": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "The colour boxes sort farm subsidies by how much they distort trade, under the WTO's Agreement on Agriculture: amber is capped, blue and green are not. Answer (a)."
+   ],
+   "needs": "Amber: trade-distorting, capped. Blue: tied to production limits. Green: minimal distortion.",
+   "watch": "(d), the India-EU FTA, sounds trade-like, but the box colours are WTO terms.",
+   "unsure": "Know only that the boxes are about subsidies and trade? The UNFCCC goes: three left, +0.22.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "12": {
+   "kind": "route",
+   "start": "The rule: the capital budget holds items that create or reduce assets or liabilities.",
+   "steps": [
+    "1, buying roads, buildings and machinery, creates assets. Right: (b) goes.",
+    "2, loans received, are borrowing, a liability: a capital receipt. Right: (a) and (c) go. 3 never had to be judged. Answer (d)."
+   ],
+   "needs": "Revenue budget: taxes, interest, salaries, subsidies.",
+   "watch": "3 looks like a transfer, but a loan creates a claim on the borrower.",
+   "unsure": "Sure of 1 and 3 but not of 2? (c) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "13": {
+   "kind": "route",
+   "start": "Statement 2: a UN convention singling out South Asia and North Africa for most of its money.",
+   "steps": [
+    "Its annexes give Africa priority; there is no special South Asia focus, and the Secretariat does not steer the funds. 2 wrong: (b) and (d) go.",
+    "3 decides: it is committed to a bottom-up approach with local people taking part. Right, (a) goes; 1 never had to be judged. Answer (c)."
+   ],
+   "needs": "UNCCD (1994): drylands, Africa first, local participation.",
+   "unsure": "Sure only that 2 is wrong? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "14": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "In November 2015 the IMF decided to add China's renminbi (yuan) to the SDR basket, from 1 October 2016. Answer (d)."
+   ],
+   "needs": "SDR basket from 2016: US dollar, euro, renminbi, yen, pound. A currency must be widely used in trade and freely usable.",
+   "watch": "All four options begin with R; the rouble, rand and rupee are not in the basket.",
+   "unsure": "Nothing in the options rules one out without the fact: leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "15": {
+   "kind": "route",
+   "start": "Statement 1: the name says it, a committee advising the IMF.",
+   "steps": [
+    "1 is right: it advises the IMF on the direction of its work. (b) and (d) go.",
+    "2: the World Bank attends its meetings as an observer. Right, so (a) goes. Answer (c)."
+   ],
+   "needs": "IMFC: advisory committee of the IMF Board of Governors; no decision-making power.",
+   "watch": "2 tempts a 'no': the World Bank is a separate body, but observers need not be members.",
+   "unsure": "Sure of 1 only? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term",
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "16": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Rashtriya Garima Abhiyaan is the national campaign against manual scavenging: ending the manual cleaning of dry latrines, sewers and septic tanks, and rehabilitating those freed from it. Answer (c)."
+   ],
+   "needs": "Garima Abhiyaan: manual scavenging, banned by the 2013 Act that replaced the 1993 one.",
+   "watch": "All four options rescue a group and offer it a new living, so the wording decides nothing: only knowing the campaign does.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "17": {
+   "kind": "route",
+   "start": "Statement 2: Basavanna's Lingayats of Karnataka, best known for rejecting caste.",
+   "steps": [
+    "They rejected caste hierarchy and also questioned the theory of rebirth: 2 is right, (a) and (d) go.",
+    "1: the Tamil Siddhas (Sittars) were monotheists who condemned idolatry, and criticised caste and ritual too. Right. Answer (c)."
+   ],
+   "needs": "Both were medieval South Indian protest movements against ritual and caste orthodoxy.",
+   "watch": "Statement 2 makes two claims; questioning rebirth sounds unlikely for a Shaiva sect, which tempts (a).",
+   "unsure": "Sure only about the Lingayats? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "18": {
+   "kind": "route",
+   "start": "The word 'cover': something pays for the imports, for some length of time.",
+   "steps": [
+    "(a), (b) and (c) only describe imports or trade; none says what pays for them. They go. (d) names the payer (reserves) and the span (months). Answer (d)."
+   ],
+   "needs": "Import cover = reserves ÷ monthly imports; about three months is the usual floor.",
+   "watch": "(a), imports to GDP, is a real ratio, but it measures openness.",
+   "unsure": "Sure only that (b) is the plain import bill and (c) a trade ratio? (a) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "19": {
+   "kind": "route",
+   "start": "Pair 3, Rohingya and Myanmar: the surest of the three.",
+   "steps": [
+    "3 right: the Rohingya are a minority of Myanmar's Rakhine State. (a) and (b), without 3, go.",
+    "2 decides: Madhesis live in Nepal's Terai. Right, so (d), 3 only, goes. Pair 1 never had to be judged. Answer (c)."
+   ],
+   "needs": "Kurds: Turkey, Iraq, Syria, Iran. Madhesis: Nepal. Rohingya: Myanmar.",
+   "watch": "Many Rohingya fled to Bangladesh, which makes \"Bangladesh\" in pair 1 feel familiar.",
+   "unsure": "Sure only of the Rohingya? (c) or (d) left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "map"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "20": {
+   "kind": "route",
+   "start": "Statement 1: is the OPCW a European Union body?",
+   "steps": [
+    "The OPCW, in The Hague, runs the global Chemical Weapons Convention, and India is a party: not an EU body. 1 wrong.",
+    "(a), (c) and (d) include 1 and go; 2 and 3 never needed judging. Answer (b)."
+   ],
+   "needs": "OPCW: an independent intergovernmental body that works with the UN.",
+   "watch": "1 stacks three big names (EU, NATO, WHO) to sound official; one wrong link sinks it.",
+   "unsure": "Unsure of 1 but sure 2 is right? (b) or (d) left: attempt it, +0.67.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "21": {
+   "kind": "route",
+   "start": "Statement 1: a 'uniform' premium for any crop in any season.",
+   "steps": [
+    "Rates differ: 2% Kharif, 1.5% Rabi, 5% commercial and horticultural. 1 is wrong: (a) and (c) go.",
+    "2: crops drying in the field up to 14 days after harvest are covered against cyclone and unseasonal rain. Right: (d) goes. Answer (b)."
+   ],
+   "needs": "PMFBY: low fixed farmer premiums, the rest paid by government.",
+   "watch": "Two percent is the real Kharif rate; the trap is 'uniform'.",
+   "unsure": "Sure 1 is wrong but not of 2? (b) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "22": {
+   "kind": "route",
+   "start": "What the bird needs: a big fruit-eater nesting in hollows of large old trees.",
+   "steps": [
+    "Sand deserts (a), the high Himalayas of Jammu and Kashmir (b) and salt marshes (c) lack dense, tall forest: they go.",
+    "The Western Ghats has tall evergreen forest. Answer (d)."
+   ],
+   "needs": "Great Hornbill: Western Ghats, the northeast and the Himalayan foothills.",
+   "watch": "It lives in the Himalayan foothills, so (b) tempts; (b) says the higher Himalayas.",
+   "unsure": "Unsure about the high Himalayas? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "23": {
+   "kind": "route",
+   "start": "Statement 3: who chairs the NGRBA.",
+   "steps": [
+    "The Prime Minister chaired it; the Ganga basin Chief Ministers were members, not rotating chairmen. 3 wrong, and (b), (c) and (d), which all include 3, go. 1 and 2 never had to be judged. Answer (a)."
+   ],
+   "needs": "NGRBA (2009): Prime Minister in the chair, the river basin as the unit of planning.",
+   "watch": "The Chief Ministers do sit on it, which makes a rotating chair sound plausible.",
+   "unsure": "Unsure of the chair but sure of 1 and 2? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "24": {
+   "kind": "route",
+   "start": "What a coating does: it slows what is inside from getting out.",
+   "steps": [
+    "(c)'s 'not at all' is too absolute: no coating makes a field emission-free. It goes.",
+    "(a) and (d) give neem new jobs (boosting nitrogen fixation, killing weeds); a coating controls release. Slower dissolution means less nitrogen lost. Answer (b)."
+   ],
+   "needs": "Neem oil slows urea's dissolution and nitrification, so less is lost to leaching.",
+   "watch": "(c) wraps a true core (less nitrous oxide) in 'not at all'.",
+   "unsure": "Ruled out only (c)? Three are left: +0.22.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "25": {
+   "kind": "route",
+   "start": "Statement 2: the Chief Secretary serves at the government's pleasure.",
+   "steps": [
+    "So there is no fixed tenure: 2 is wrong, (b) and (c) go.",
+    "1: the Chief Minister chooses; the order merely carries the Governor's name, as all State executive action does. Wrong. Answer (d)."
+   ],
+   "needs": "An administrative post, not a constitutional one: no fixed tenure, chosen by the Chief Minister.",
+   "watch": "The Governor's name on the order tempts (a); the question is about who appoints.",
+   "unsure": "Sure only that there is no fixed tenure? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "26": {
+   "kind": "route",
+   "start": "Statement 1: Stand Up India lends to SC/ST and women entrepreneurs.",
+   "steps": [
+    "1 is right: each bank branch lends to at least one SC/ST and one woman borrower. (b) and (d) go.",
+    "2: SIDBI, the small industries bank, provides the refinance. Right: (a) goes. Answer (c)."
+   ],
+   "needs": "Stand Up India (2016): ₹10 lakh to ₹1 crore for new enterprises.",
+   "watch": "Do not mix it with Start-up India, which backs innovative start-ups.",
+   "unsure": "Sure of 1 but not of SIDBI? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "27": {
+   "kind": "route",
+   "start": "Statement 3: an FAO label giving Geographical Indications to all of a site's produce.",
+   "steps": [
+    "GI status is granted under national law, not by the FAO, and never to all produce automatically. 3 wrong: (a), (c) and (d) go.",
+    "1 fails as well: modernising for yield would erase the traditional system a heritage label protects. Answer (b)."
+   ],
+   "needs": "GIAHS safeguards traditional farm practices, landscapes, agro-biodiversity and local knowledge.",
+   "unsure": "Sure only that 1 is wrong? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "one-decides",
+    "clue-in-term"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "28": {
+   "kind": "route",
+   "start": "Dibang and Lohit: the two rivers that meet the Siang near Sadiya.",
+   "steps": [
+    "Lohit (3) and Dibang (1) are tributaries: (a) and (b) go. (c) or (d) left.",
+    "2 decides: the Kameng flows south from western Arunachal Pradesh to the north bank near Tezpur. A tributary. Answer (d)."
+   ],
+   "needs": "Dibang and Lohit join near Sadiya; the Kameng joins the north bank near Tezpur.",
+   "watch": "The Kameng is less often in the news than the Dibang and Lohit, which pulls you to (c).",
+   "unsure": "Unsure of the Kameng? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "map",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "29": {
+   "kind": "route",
+   "start": "Statement 3: the takeover of a weak bank.",
+   "steps": [
+    "A takeover of a bank with bad loans is an amalgamation, not core banking. 3 is wrong: (b), (c) and (d), which all include 3, go. 1 and 2 never had to be judged. Answer (a)."
+   ],
+   "needs": "CBS: every branch on one central server, so you can bank at any branch.",
+   "watch": "2 tempts since CBS is computerisation, but it serves customers, not the RBI.",
+   "unsure": "Unsure of 3 but sure 2 is wrong? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "30": {
+   "kind": "route",
+   "start": "Pair 2: Nagoya is about genetic resources, not carbon credits.",
+   "steps": [
+    "Certified Emission Reductions are credits from the Kyoto Protocol's Clean Development Mechanism; Nagoya covers access and benefit sharing. 2 wrong: (a), (b) and (d) go.",
+    "Pair 1 fails too: Annex I comes from the UNFCCC; Cartagena is biosafety. Answer (c)."
+   ],
+   "needs": "Kyoto: CDM and CERs. Cartagena: biosafety. Nagoya: benefit sharing.",
+   "watch": "Cartagena and Nagoya are biodiversity protocols set beside climate terms; only Kyoto belongs with them.",
+   "unsure": "Sure only that pair 3 is right? (a) goes, three left: +0.22.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "31": {
+   "kind": "route",
+   "start": "The ending \"-ome\": the complete set, as in genome and proteome.",
+   "steps": [
+    "A set is not a process: (c) and (d), both mechanisms, go.",
+    "\"Transcript\" is what transcription makes: RNA. Editing enzymes (a) are tools, not transcripts. Answer (b)."
+   ],
+   "needs": "Genome: all the DNA. Transcriptome: all the RNA transcripts. Proteome: all the proteins.",
+   "watch": "(c) names the right topic, gene expression, but a process, not its products.",
+   "unsure": "Know only that \"-ome\" means a complete set? (a) or (b) left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "32": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Mission Indradhanush, launched by the Health Ministry in December 2014, immunises children not or only partly vaccinated, and pregnant women. Answer (a)."
+   ],
+   "needs": "Indradhanush is the rainbow: its seven colours stood for the seven diseases first targeted (diphtheria, whooping cough, tetanus, polio, tuberculosis, measles, hepatitis B).",
+   "watch": "\"Mission\" can pull towards (b), but smart cities have their own Smart Cities Mission.",
+   "unsure": "Know only that smart cities have their own mission? (b) goes and three are left: +0.22.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "33": {
+   "kind": "route",
+   "start": "Statement 3: \"Green India\" is a forest mission.",
+   "steps": [
+    "3 right: it aims to restore and enhance forest cover and respond to climate change. (a) goes.",
+    "2 decides: farm climate work belongs to the National Mission for Sustainable Agriculture, not this one. 2 wrong: (b) and (d) go; 1 never had to be judged. Answer (c)."
+   ],
+   "needs": "One of eight missions under the 2008 climate action plan.",
+   "watch": "\"Green\" pulls toward green revolution (2) and green accounting (1); both only borrow the word.",
+   "unsure": "Sure only of 3? (b), (c) or (d) left: +0.22.",
+   "moves": [
+    "cut-twice",
+    "clue-in-term"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "34": {
+   "kind": "route",
+   "start": "Statement 4, the green or brown dot: on every food packet.",
+   "steps": [
+    "4 is mandatory: (a) goes.",
+    "1, the ingredients list with additives, is mandatory too: (b) goes, leaving (c) and (d).",
+    "2 decides: nutrition information is mandatory as well, so (d) goes. 3 never had to be judged. Answer (c)."
+   ],
+   "needs": "Mandatory under the 2011 rules: ingredients with additives, nutrition information, the veg or non-veg symbol.",
+   "watch": "Statement 3 sounds responsible, but medical advice on allergies was not a required label item in 2011.",
+   "unsure": "Sure of the dot and the ingredients list? (c) or (d): attempt it, +0.67. Sure only of the dot: three left, +0.22.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "4",
+     "truth": true,
+     "left": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "35": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Project Loon (Google, later Alphabet's X) floated balloons about 20 km up in the stratosphere; together they formed an aerial wireless network beaming internet to remote areas. Answer (b)."
+   ],
+   "needs": "Loon: internet from high-altitude balloons. Remember it as bal-loon.",
+   "watch": "The balloons carried solar panels to run their electronics, which makes (c) tempting; the project was about connectivity.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "36": {
+   "kind": "route",
+   "start": "'Net': what you take minus what you give back.",
+   "steps": [
+    "Only a consumer who also produces can give back. Gas, CNG and water flow only to the consumer, never back: (b), (c) and (d) go.",
+    "Rooftop solar feeds surplus power to the grid through a two-way meter, and the bill is for the net. Answer (a)."
+   ],
+   "needs": "Net metering: a two-way meter; you pay for the net power drawn.",
+   "watch": "(d) has 'meters' in it, but water flows only one way.",
+   "unsure": "If 'net' means nothing to you, nothing goes: leave it.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "37": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "The ranking came from the World Bank's annual Doing Business report, scoring the rules small and medium firms face. Answer (c)."
+   ],
+   "needs": "Doing Business: World Bank, discontinued in 2021. Global Competitiveness Report: World Economic Forum.",
+   "watch": "(b) is tempting because the WEF also ranks countries, but its ranking is the Global Competitiveness Report.",
+   "unsure": "Know only that the WEF's ranking is the Global Competitiveness Report? (b) goes: three left, +0.22.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "38": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "The Banjaras were trader-nomads: caravans (tanda) of bullocks carried grain and goods over long distances. Alauddin Khalji used them to bring grain to Delhi, and Mughal armies relied on them for supplies. Answer (d)."
+   ],
+   "needs": "Banjaras: medieval India's caravan traders and grain carriers.",
+   "watch": "They supplied armies, which tempts (b); they carried the grain, they did not fight.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "39": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "James Prinsep, of the Company's mint and secretary of the Asiatic Society of Bengal, deciphered the Brahmi script in 1837-38, and with it the edicts. Answer (b)."
+   ],
+   "needs": "Brahmi read by James Prinsep, 1837-38. Most edicts call the king Devanampiya Piyadasi; Maski names Ashoka.",
+   "watch": "William Jones founded the Asiatic Society in 1784, which tempts (d); the script was read half a century later.",
+   "unsure": "Sure only that Max Müller worked on the Vedas, not inscriptions? Three left: +0.22.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "40": {
+   "kind": "route",
+   "start": "Statement 1 and its \"only civil\".",
+   "steps": [
+    "Its Nyayadhikari has a first-class Judicial Magistrate's powers, so it hears criminal as well as civil cases: 1 is wrong, (a) and (c) go.",
+    "2: the Act puts conciliation first and lets local social workers act as conciliators. Right. Answer (b)."
+   ],
+   "needs": "Gram Nyayalayas Act, 2008: civil and criminal cases, conciliation first.",
+   "watch": "\"Only\" narrows the court to civil work; a magistrate's powers mean criminal cases too.",
+   "unsure": "Sure only that 1 is wrong? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "41": {
+   "kind": "route",
+   "start": "Statement 2: a 'Partnership' of Pacific economies is a trade pact.",
+   "steps": [
+    "The TPP was a trade pact (tariffs, services, intellectual property), not a security alliance. 2 is wrong: (b) and (c) go.",
+    "1: South Korea and Indonesia, Pacific countries, were not members, so 'all ... except' fails. (a) goes. Answer (d)."
+   ],
+   "needs": "TPP (2016): 12 nations, trade and investment.",
+   "watch": "Both overreach: 'only' in 2 (false in 71% of 45 cases, a hint) and 'all' in 1.",
+   "unsure": "Sure only that it is a trade pact? (a) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "42": {
+   "kind": "route",
+   "start": "Statement 2, Nehru in 1951, when most of Africa was still colonial.",
+   "steps": [
+    "The summit process began in 2008, not with Nehru. 2 wrong: (b) and (c) go.",
+    "1: New Delhi 2008, Addis Ababa 2011, New Delhi again in October 2015. The 2015 summit was the third. Right, (d) goes. Answer (a)."
+   ],
+   "needs": "India-Africa Forum Summits: 2008, 2011, 2015.",
+   "watch": "\"Actually\" dresses up a false origin; Nehru's Afro-Asian link is Bandung, 1955.",
+   "unsure": "Sure only that Nehru did not start it? (a) or (d) left: attempt it, +0.67.",
+   "moves": [
+    "timeline",
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "basis": [
+    {
+     "fact": "In 1951 most of Africa was still under colonial rule: Sudan became independent only in January 1956, Ghana in March 1957.",
+     "source": "https://en.wikipedia.org/wiki/Decolonisation_of_Africa (independence table: Sudan 1 January 1956, Ghana 6 March 1957; only Liberia, South Africa, Egypt and, from 24 December 1951, Libya listed before)"
+    }
+   ],
+   "status": "checked"
+  },
+  "43": {
+   "kind": "route",
+   "start": "Statement 1: MCLR is set by a formula on each bank's marginal cost of funds.",
+   "steps": [
+    "A set formula makes rate-setting transparent: 1 is right, (b) and (d) go.",
+    "2: rates tied to the cost of funds pass on policy cuts faster, fair to both sides. Right: (a) goes. Answer (c)."
+   ],
+   "needs": "MCLR replaced the base rate for new loans from April 2016.",
+   "watch": "Both read like vague aims, tempting (d); both are the RBI's stated purposes.",
+   "unsure": "Sure of 1 only? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "44": {
+   "kind": "route",
+   "start": "Statement 3, against the stem's own word: \"breed\".",
+   "steps": [
+    "A breed is kept by people; the Kharai is herded by pastoral communities such as the Rabaris. 3 wrong: (b), (c) and (d) go; 1 and 2 never had to be judged. Answer (a)."
+   ],
+   "needs": "Kharai (\"saline\") camel of Kutch: swims to mangrove islands to graze.",
+   "watch": "Swimming 3 km in seawater (1) sounds the least likely, yet it is the true, unique trait.",
+   "unsure": "Unsure of 3 but sure it grazes mangroves? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "one-decides",
+    "clue-in-term"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "45": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Botanical Survey of India scientists found the wild banana, about 11 metres tall with orange pulp, in a remote forest on Little Andaman, and named it Musa indandamanensis. Answer (a)."
+   ],
+   "needs": "Musa indandamanensis: the species name itself carries \"Andaman\".",
+   "watch": "The northeast (d) does have several wild banana species, which makes it the tempting pick.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "46": {
+   "kind": "route",
+   "start": "Option (d): India has no nuclear-powered aircraft carrier.",
+   "steps": [
+    "(d) goes. India's nuclear-powered submarines are INS Chakra and INS Arihant: (b) goes too.",
+    "Of (a) and (c): Astradharini, commissioned in 2015, supports a DRDO lab in testing torpedoes. Answer (c)."
+   ],
+   "needs": "Astradharini: an indigenous catamaran that launches and recovers torpedoes in trials.",
+   "watch": "Three options are warships, which pulls towards a fighting role; this ship only tests torpedoes.",
+   "unsure": "Sure only that India has no nuclear carrier and which its nuclear submarines are? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "47": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "GL-10 was a small battery-powered NASA prototype with ten propellers and tilting wings, tested in 2015: it took off vertically like a helicopter, then flew like a plane. Answer (a)."
+   ],
+   "needs": "GL-10: NASA's electric plane, for distributed electric propulsion.",
+   "watch": "(b) borrows the famous solar plane of that time, which was Swiss (Solar Impulse 2), not Japanese.",
+   "unsure": "Know that ISRO's reusable prototype is the RLV-TD? (d) goes: three left, +0.22.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "48": {
+   "kind": "route",
+   "start": "Statement 3: free kits to lure commercial-crop farmers into millets.",
+   "steps": [
+    "A millet initiative serves existing millet growers, not commercial-crop farmers lured by free kits. 3 is wrong: (b) and (d) go.",
+    "2: millets are grown mostly by poor, small, marginal and tribal farmers. Right: (a) goes. 1 never had to be judged. Answer (c)."
+   ],
+   "needs": "INSIMP (about 2011-12, under RKVY): millet technology shown in clusters.",
+   "watch": "3 keeps the scheme's crop but adds a goal it never had: luring commercial-crop farmers into millets with free kits.",
+   "unsure": "Sure only that 3 overreaches? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "49": {
+   "kind": "route",
+   "start": "\"For the first time\": put the four in time order.",
+   "steps": [
+    "Partition of Bengal agitation 1905, Home Rule 1916, Non-Cooperation 1920, Simon Commission 1928.",
+    "The 1905 agitation is itself called the Swadeshi Movement, with the Boycott resolution of August 1905. Answer (a)."
+   ],
+   "needs": "Swadeshi and Boycott: first used as mass methods against the 1905 Partition of Bengal.",
+   "watch": "Non-Cooperation is the best-known boycott, which tempts (c); it was not the first.",
+   "unsure": "Sure only that Non-Cooperation used boycott before the Simon Commission came? (d) goes, three left: +0.22.",
+   "moves": [
+    "timeline"
+   ],
+   "status": "checked"
+  },
+  "50": {
+   "kind": "route",
+   "start": "Statement 1: the Bodhisattva ideal belongs to Mahayana; Hinayana's ideal is the arhat.",
+   "steps": [
+    "1 is wrong: (a) and (d) go, leaving (b) and (c).",
+    "3 decides: a Bodhisattva postpones his own release out of compassion, to help all beings. Right, so (c) goes. 2 never had to be judged. Answer (b)."
+   ],
+   "needs": "Bodhisattva: could become a Buddha but waits, out of compassion for others. Arhat: seeks his own liberation.",
+   "watch": "Statement 1 swaps Hinayana for Mahayana.",
+   "unsure": "Sure only that 1 is wrong? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "51": {
+   "kind": "route",
+   "start": "What MSF lives on: mostly private donations, to stay independent of governments.",
+   "steps": [
+    "A WHO division, an EU inter-governmental agency and a UN agency are all governmental: (a), (c) and (d) go.",
+    "Independent and working across borders: a non-governmental international organisation. Answer (b)."
+   ],
+   "needs": "MSF: founded in France in 1971; Nobel Peace Prize 1999.",
+   "watch": "Its French birth can make the EU, (c), look likely.",
+   "unsure": "Know only that it is not part of the UN system? (a) and (d) go: (b) or (c), attempt it, +0.67.",
+   "moves": [
+    "sort-family"
+   ],
+   "status": "checked"
+  },
+  "52": {
+   "kind": "route",
+   "start": "Statement 1: the IMF and the World Economic Forum hosting a biodiversity study.",
+   "steps": [
+    "TEEB is hosted by UNEP; the IMF and WEF are not hosts. 1 wrong: (a) and (d) go.",
+    "2 decides, from the name: TEEB draws attention to the economics of nature, its benefits. Right, (b) goes; 3 never had to be judged. Answer (c)."
+   ],
+   "needs": "TEEB: hosted by UNEP, begun in 2007.",
+   "watch": "UNEP is a real host, so the list in 1 looks half right.",
+   "unsure": "Sure only of 2 from the name? (b) goes, three left: +0.22.",
+   "moves": [
+    "cut-twice",
+    "clue-in-term"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "53": {
+   "kind": "route",
+   "start": "Statement 1: Red Sanders, the much-smuggled timber of Andhra Pradesh's Seshachalam hills.",
+   "steps": [
+    "1 right: it is endemic to a part of the southern Eastern Ghats. (b) and (d) go.",
+    "2 decides: it grows in tropical dry deciduous forest on dry, rocky slopes, not rain forest. Wrong, (c) goes. Answer (a)."
+   ],
+   "needs": "Red Sanders: dry deciduous forest of the southern Eastern Ghats; CITES Appendix II.",
+   "watch": "Its value makes \"most important trees\" sound right; the error is the habitat, rain forest.",
+   "unsure": "Sure only of 1? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "54": {
+   "kind": "route",
+   "start": "Statement 1: REDD+ keeps forests standing, and standing forest shelters species.",
+   "steps": [
+    "1 right: (b) and (c) go. (a) or (d) left; 2 is in both, so it need not be judged.",
+    "3 decides: REDD+ pays for keeping forests, and sharing that money with forest-dependent communities can raise incomes. Right. Answer (d)."
+   ],
+   "needs": "REDD+ co-benefits: biodiversity, resilient forests, income for forest communities.",
+   "watch": "Poverty reduction sounds off-topic for a forest-carbon scheme; the payments are the link.",
+   "unsure": "Sure of 1 but not 3? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "55": {
+   "kind": "route",
+   "start": "Option (c): no emissions agreement ratified by every UN member sets levels for 2022.",
+   "steps": [
+    "(c) goes on that alone; (a), (b) or (d) left.",
+    "The GHG Protocol, from WRI and WBCSD, gives the Scope 1, 2 and 3 categories companies report: an accounting standard, not a UN incentive (b) or a World Bank REDD+ scheme (d). Answer (a)."
+   ],
+   "needs": "GHG Protocol: WRI and WBCSD. Scope 1 direct, 2 purchased energy, 3 value chain.",
+   "watch": "\"Protocol\" suggests a UN treaty like Kyoto; here it means a set of accounting standards.",
+   "unsure": "Sure only that (c) is false? Three left: a guess is worth +0.22.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "56": {
+   "kind": "route",
+   "start": "Statement 2: the FSDC is chaired by the Union Finance Minister.",
+   "steps": [
+    "2 is right: (b) goes.",
+    "1: a council of the Finance Minister and the heads of the financial regulators is a Finance Ministry body, not a NITI Aayog organ. Wrong: (a) and (d) go. 3 never had to be judged. Answer (c)."
+   ],
+   "needs": "FSDC (2010): financial stability and coordination among regulators.",
+   "watch": "'Macroprudential' in 3 looks like the trap but is true; the trap is NITI Aayog in 1.",
+   "unsure": "Sure only that the Finance Minister chairs it? Three are left: +0.22.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "57": {
+   "kind": "route",
+   "start": "Statement 2: Agenda 21 came from the Rio Earth Summit, 1992.",
+   "steps": [
+    "Johannesburg 2002 (Rio+10) only reviewed it. 2 wrong: (b) and (c) go.",
+    "1 decides: it is a global, non-binding action plan for sustainable development. Right, (d) goes. Answer (a)."
+   ],
+   "needs": "Rio 1992: Agenda 21 and the Rio Declaration; the UNFCCC and CBD opened for signature.",
+   "watch": "Johannesburg was a real sustainable development summit, which makes 2 sound right.",
+   "unsure": "Sure only that 1 is right? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "timeline"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "58": {
+   "kind": "route",
+   "start": "The founder: Jyotiba Phule, 1873, in Maharashtra.",
+   "steps": [
+    "Only one option is in Maharashtra: (a) Bihar, (b) Gujarat and (d) Punjab go.",
+    "It fits too: the Samaj fought Brahmanical dominance and worked for lower castes and women; Phule's Gulamgiri attacked caste. Answer (c)."
+   ],
+   "needs": "Satyashodhak Samaj: Jyotiba Phule, 1873, anti-caste.",
+   "watch": "Temple entry is anti-caste too, which tempts (b), but its famous campaigns were at Vaikom (Kerala) and Guruvayur, not in Gujarat.",
+   "unsure": "Sure only that it was neither tribal nor peasant work? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "map"
+   ],
+   "status": "checked"
+  },
+  "59": {
+   "kind": "route",
+   "start": "Statement 1, bacteria: viruses that infect them, bacteriophages, are a school-book name.",
+   "steps": [
+    "1 right: (b) goes.",
+    "3 right: tobacco mosaic virus, the first virus discovered, infects plants. (a) goes: (c) or (d) left.",
+    "2 decides: viruses infecting fungi are mycoviruses. Right. Answer (d)."
+   ],
+   "needs": "Phages infect bacteria, mycoviruses fungi, tobacco mosaic virus plants.",
+   "watch": "Fungi are the host few have heard of; that doubt is the whole question.",
+   "unsure": "Sure of bacteria and plants but not fungi? (c) or (d) left: attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "60": {
+   "kind": "route",
+   "start": "The term: a tax 'base' eroded by 'profit shifting'.",
+   "steps": [
+    "A tax base erodes when firms move profits to low- or no-tax places. Only (b) is about tax: mining (a), genetic resources (c) and environmental costs (d) go. Answer (b)."
+   ],
+   "needs": "BEPS: multinationals exploiting gaps between national tax rules; OECD/G20 actions, 2015.",
+   "watch": "(b) says 'evasion'; BEPS is really avoidance through gaps in tax rules, but (b) is still the only tax option.",
+   "unsure": "Know only that it concerns multinationals? (d) does not mention them and goes: three left, +0.22.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "61": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Under the National Manufacturing Policy, 2011, the first National Investment and Manufacturing Zone to be proposed and approved was in Andhra Pradesh. Answer (a)."
+   ],
+   "needs": "NIMZ: an integrated industrial township of at least 5,000 hectares; the policy aimed at 25% of GDP from manufacturing.",
+   "watch": "Gujarat, Maharashtra and Uttar Pradesh look like obvious industrial picks, and NIMZs were planned there too.",
+   "unsure": "Nothing in the options rules one out: leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "62": {
+   "kind": "route",
+   "start": "Statement 3: a district trust cannot authorise State Governments.",
+   "steps": [
+    "Licensing power comes from the mining Act itself, not from a district foundation. 3 is wrong: (c) and (d) go.",
+    "1: exploration has its own body, the National Mineral Exploration Trust. Wrong: (a) goes. Answer (b)."
+   ],
+   "needs": "DMF (2015 amendment): a trust in each mining district for those affected by mining.",
+   "watch": "1 sounds right because of 'Mineral'; it alone would have settled it.",
+   "unsure": "Sure only that 3 is wrong? (a) or (b) is left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "63": {
+   "kind": "route",
+   "start": "The name: Study Webs of Active-Learning for Young Aspiring Minds.",
+   "steps": [
+    "\"Study\" and \"Learning\" point to education: (a), self-help groups, and (b), start-up support, go.",
+    "(c) narrows to adolescent girls and adds health; SWAYAM offers free online courses to all, Class 9 to postgraduate. Answer (d)."
+   ],
+   "needs": "SWAYAM: the government's free MOOC platform. Adolescent girls: SABLA.",
+   "watch": "(c) shares the word \"education\"; its narrow group gives it away.",
+   "unsure": "Know only that it is about learning? (c) or (d) left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "64": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Montagu (Secretary of State) and Chelmsford (Viceroy) reported in 1918, leading to the Government of India Act, 1919: dyarchy in the provinces, a bicameral central legislature, a larger electorate. Answer (d)."
+   ],
+   "needs": "Montagu-Chelmsford: report 1918, Act 1919, dyarchy; reviewed by the Simon Commission (1927).",
+   "watch": "Every option says \"reforms\"; only the 1919 Act tells you which kind.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "65": {
+   "kind": "route",
+   "start": "Statement 3: Ajanta's caves and Mahabalipuram's rathas are both cut from rock.",
+   "steps": [
+    "3 is right: (a) and (d) go, leaving (b) and (c).",
+    "1 decides: Ajanta spans about the 2nd century BCE to the 6th century CE; Mahabalipuram is Pallava, 7th-8th century. Wrong: (c) goes. 2 never had to be judged. Answer (b)."
+   ],
+   "needs": "Ajanta: Buddhist, Maharashtra. Mahabalipuram: Hindu, Pallava, Tamil Nadu.",
+   "watch": "Ajanta's later caves come close to the Pallava age, which tempts (c).",
+   "unsure": "Sure only that both are rock-cut? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "66": {
+   "kind": "route",
+   "start": "Statement 1: Bitcoin is decentralised, with no central bank behind it.",
+   "steps": [
+    "1 is wrong: (a) and (d) go.",
+    "2: anyone with a Bitcoin address can send to and receive from any other address, with no bank between. Right, so (c) goes. Answer (b)."
+   ],
+   "needs": "Bitcoin: a peer-to-peer network with a public ledger, the blockchain.",
+   "watch": "3 sounds too strong, but payments go to addresses, not names.",
+   "unsure": "Sure only that no central bank tracks it? (b) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "67": {
+   "kind": "route",
+   "start": "Statement 1: the New Development Bank is the BRICS bank.",
+   "steps": [
+    "It was set up by Brazil, Russia, India, China and South Africa at Fortaleza in 2014, not by APEC. 1 is wrong: (a) and (c) go.",
+    "2: its headquarters is in Shanghai. Right, so (d) goes. Answer (b)."
+   ],
+   "needs": "NDB: BRICS, Fortaleza 2014, Shanghai; first president K. V. Kamath.",
+   "watch": "APEC is swapped in for BRICS; India is not even in APEC.",
+   "unsure": "Sure it is the BRICS bank but unsure of the city? (b) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "68": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Madhav Gadgil's Western Ghats Ecology Expert Panel (2011) treated the whole range as sensitive; after states objected, K. Kasturirangan's group (2013) proposed about 37 percent as an Ecologically Sensitive Area. Answer (d)."
+   ],
+   "needs": "Gadgil 2011: the whole range, in three zones. Kasturirangan 2013: about 37 percent.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "69": {
+   "kind": "route",
+   "start": "Statement 2, the New Dispensation (about 1880): Keshab's best-known creation.",
+   "steps": [
+    "2 is his: (a) and (c) go, leaving (b) and (d).",
+    "1 decides: Rammohun Roy founded the Calcutta Unitarian Committee in 1821, before Keshab was born: (d) goes. 3 is in every option and never had to be judged. Answer (b)."
+   ],
+   "needs": "Keshab Chandra Sen: Indian Reform Association (1870), New Dispensation (about 1880).",
+   "watch": "\"Unitarian\" sounds like Keshab's blend of faiths, which tempts (d).",
+   "unsure": "Sure only of the New Dispensation? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "70": {
+   "kind": "route",
+   "start": "What the GCC is: the Arab monarchies of the Persian Gulf.",
+   "steps": [
+    "Saudi Arabia, Oman and Kuwait are all Arab Gulf monarchies: members.",
+    "Iran is on the Gulf but not Arab; the council arose partly in response to its revolution. Answer (a)."
+   ],
+   "needs": "Members: Saudi Arabia, Kuwait, UAE, Qatar, Bahrain, Oman.",
+   "watch": "\"Not\" in the ask; and \"Gulf\" alone decides nothing, as Iran is on it.",
+   "unsure": "Know only that the headquarters is in Riyadh? (b) goes: three left, +0.22.",
+   "moves": [
+    "sort-family",
+    "read-the-ask"
+   ],
+   "status": "checked"
+  },
+  "71": {
+   "kind": "route",
+   "start": "Statement 2: neither scheme involves foreign investment.",
+   "steps": [
+    "Both schemes are about Indians' own gold, so 2 is wrong: (b) and (d) go.",
+    "3: Sovereign Gold Bonds give gold-linked returns without physical gold, so less gold is imported. Right, so (a) goes. 1 never had to be judged. Answer (c)."
+   ],
+   "needs": "Gold Monetization: bank deposits of household gold. Gold Bonds: paper gold.",
+   "watch": "The ask joins two schemes: 1 is mainly the Gold Monetization Scheme's aim, 3 mainly the Gold Bonds'. Each counts.",
+   "unsure": "Sure only that FDI is beside the point? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "principle"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "72": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "The Belt and Road Initiative, earlier One Belt One Road, was launched by Xi Jinping in 2013: a land Silk Road Economic Belt and a sea Maritime Silk Road. Answer (d)."
+   ],
+   "needs": "BRI: China. Its flagship, the China-Pakistan Economic Corridor, passes through Pakistan-occupied Kashmir, which is why India opposes it.",
+   "watch": "It reaches Africa and Europe, which makes (a) and (c) look plausible.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "73": {
+   "kind": "route",
+   "start": "The name: MUDRA, Micro Units Development and Refinance Agency.",
+   "steps": [
+    "Micro units are tiny businesses, and the agency lends. Pensions (c) and funding voluntary organisations (d) go.",
+    "Of the two loan options, MUDRA's loans (Shishu, Kishore, Tarun) are for small non-farm businesses: shopkeepers, vendors, artisans. Answer (a)."
+   ],
+   "needs": "MUDRA (2015): collateral-free loans up to ₹10 lakh through banks, NBFCs and MFIs.",
+   "watch": "(b) tempts because MUDRA gives loans, but not crop loans.",
+   "unsure": "Know only that MUDRA lends? (a) or (b) is left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "74": {
+   "kind": "route",
+   "start": "Shale gas sits in sedimentary rock: which of these are oil-and-gas basins?",
+   "steps": [
+    "1 right: the Cambay Basin in Gujarat is a major petroleum basin. (b) and (c) go.",
+    "3 decides: the Krishna-Godavari Basin is a sedimentary gas basin too. Right, (a) goes; Cauvery never had to be judged. Answer (d)."
+   ],
+   "needs": "Shale gas potential: Cambay, Cauvery, Krishna-Godavari, Assam-Arakan, Gondwana, Indo-Gangetic.",
+   "watch": "Shale is a rock, not one region: do not stop at the best-known basin.",
+   "unsure": "Sure only of Cambay? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "basis": [
+    {
+     "fact": "The Krishna-Godavari Basin is a sedimentary petroleum basin that produces gas (for example the KG-D6 field).",
+     "source": "DGH, India's Hydrocarbon Outlook 2023-24 (KG a Category I basin): https://dghindia.gov.in/assets/downloads/ar/2023-24/36; KG-D6 gas field: https://www.offshore-technology.com/projects/bayofbengal/"
+    }
+   ],
+   "status": "checked"
+  },
+  "75": {
+   "kind": "route",
+   "start": "The word \"Global\": the report covers the world's financial system.",
+   "steps": [
+    "(a) goes: the European Central Bank watches only the euro area, in its Financial Stability Review.",
+    "Of the rest, the IMF publishes the GFSR twice a year, one of its three flagship reports. Answer (b)."
+   ],
+   "needs": "IMF flagships: World Economic Outlook, Global Financial Stability Report, Fiscal Monitor.",
+   "watch": "Near-twin names: the ECB's Financial Stability Review and the RBI's Financial Stability Report.",
+   "unsure": "Know only that \"Global\" rules out the euro-area bank? Three left: +0.22.",
+   "moves": [
+    "clue-in-term",
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "76": {
+   "kind": "route",
+   "start": "Statement 1: APY is a minimum pension scheme for unorganised workers.",
+   "steps": [
+    "1 is right: (b) goes.",
+    "2: anyone aged 18 to 40 with a savings account can join; no family limit. Wrong: (d) goes.",
+    "3: the spouse gets the same pension for life. Right: (a) goes. Answer (c)."
+   ],
+   "needs": "APY (2015, PFRDA): ₹1,000 to ₹5,000 a month from age 60.",
+   "watch": "3 sounds too generous, but it is the rule.",
+   "unsure": "Unsure of the spouse rule? (a) or (c) is left: attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "77": {
+   "kind": "route",
+   "start": "The word 'Regional' in the name.",
+   "steps": [
+    "A regional pact rules out the worldwide G20: (a) goes.",
+    "RCEP was built to merge ASEAN's separate FTAs with its six partners (China, Japan, South Korea, Australia, New Zealand, India) into one. Answer (b)."
+   ],
+   "needs": "RCEP = 10 ASEAN members + their FTA partners; India left the talks in 2019, the other 15 signed in 2020.",
+   "watch": "SAARC (d) is India's own region, which makes it tempting.",
+   "unsure": "Know only that it is a regional trade pact? The G20 goes: three left, +0.22.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "basis": [
+    {
+     "fact": "The G20 is a worldwide forum: its members span North and South America, Europe, Asia, Africa and Oceania, so it is not a regional group.",
+     "source": "https://en.wikipedia.org/wiki/G20 (member list)"
+    }
+   ],
+   "status": "checked"
+  },
+  "78": {
+   "kind": "route",
+   "start": "Statement 1: ceiling fans, an everyday electricity user.",
+   "steps": [
+    "BEE's star label rates how efficiently an appliance uses power. Fans carry it: (b) and (c) go.",
+    "3: tubular fluorescent lamps carry it too. Right, so (a) goes. 2 never had to be judged. Answer (d)."
+   ],
+   "needs": "BEE (Energy Conservation Act, 2001) star labels cover fans, storage water heaters, tube lights, ACs and more.",
+   "watch": "Tube lights look too simple for a star rating, which tempts (a).",
+   "unsure": "Sure of fans but not of lamps? (a) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "79": {
+   "kind": "route",
+   "start": "The word \"Thermonuclear\": ITER is a fusion experiment.",
+   "steps": [
+    "Fusion joins light nuclei, as in the Sun; fission splits heavy ones. Thorium (a) and fission reactors (c) go.",
+    "Satellite navigation (b) has nothing to do with a reactor. Answer (d)."
+   ],
+   "needs": "ITER: a fusion experiment at Cadarache, France; India a member since 2005.",
+   "watch": "(c) sounds like a sensible spin-off, but fusion does not directly improve fission reactors.",
+   "unsure": "Know only that it is a nuclear reactor? (b) goes: three left, +0.22.",
+   "moves": [
+    "clue-in-term",
+    "principle"
+   ],
+   "basis": [
+    {
+     "fact": "'Thermonuclear' describes nuclear fusion reactions driven by very high temperatures.",
+     "source": "Encyclopaedia Britannica, 'thermonuclear reaction' (also called fusion reaction)."
+    }
+   ],
+   "status": "checked"
+  },
+  "80": {
+   "kind": "route",
+   "start": "Pair 1, Eripatti: eri means tank.",
+   "steps": [
+    "Land whose revenue kept up the village tank: 1 is right, (b) and (c) go, leaving (a) and (d).",
+    "3 decides: ghatikas were centres of learning attached to temples, like the Pallava ghatika at Kanchi. Right: (a) goes. Taniyurs never had to be judged. Answer (d)."
+   ],
+   "needs": "Villages gifted to Brahmins were brahmadeyas; a taniyur was a large village made a separate administrative unit.",
+   "watch": "Pair 2 gives the brahmadeya's meaning to taniyurs.",
+   "unsure": "Sure only of Eripatti? (a) or (d): attempt it, +0.67.",
+   "moves": [
+    "clue-in-term",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "81": {
+   "kind": "route",
+   "start": "Statement 1: India and France launched the ISA at COP 21 in Paris, 2015.",
+   "steps": [
+    "1 right: (b) and (d) go.",
+    "2 decides: in 2016 the Alliance was for sunshine countries between the two Tropics, not all UN members. Wrong, (c) goes. Answer (a)."
+   ],
+   "needs": "ISA: launched by India and France at COP 21, Paris, 30 November 2015; meant for countries between the Tropics.",
+   "watch": "Membership was later opened to all UN members; open to all still does not mean all have joined.",
+   "unsure": "Sure only of the Paris launch? (a) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "read-the-ask"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "82": {
+   "kind": "route",
+   "start": "'Stability Mechanism' beside the euro: the stability of eurozone finances.",
+   "steps": [
+    "Refugees (a) and trade deals (c) have nothing to do with stability: they go.",
+    "(d) reads 'stability' as peace among members; but the ESM is the eurozone's rescue fund, lending to members in financial trouble since the debt crisis. Answer (b)."
+   ],
+   "needs": "ESM (2012, Luxembourg): permanent eurozone rescue fund; Greece borrowed from it.",
+   "watch": "(d) is the tempting misreading of 'stability'.",
+   "unsure": "Know only that it is about stability? (b) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "83": {
+   "kind": "route",
+   "start": "Statement 3: drip water soaks in at the root, so nothing runs off.",
+   "steps": [
+    "No runoff, no soil washed away: 3 is an advantage. (a) and (d) go.",
+    "1 decides: only the soil next to each plant is wetted, so weeds between rows get little water. An advantage, (b) goes; 2 never had to be judged. Answer (c)."
+   ],
+   "needs": "Drip wets only the root zone: less water, fewer weeds, no runoff.",
+   "watch": "Salinity (2) tempts: drip slows new salt build-up but does not remove salt already there.",
+   "unsure": "Sure only of less runoff? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "principle",
+    "cut-twice"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "84": {
+   "kind": "route",
+   "start": "Statement 1: DigiLocker is a Digital India service.",
+   "steps": [
+    "1 right: launched in 2015 under the Digital India programme. (b) and (d) go.",
+    "2: documents kept online can be opened from anywhere, which is the point of a cloud locker. Right, (a) goes. Answer (c)."
+   ],
+   "needs": "DigiLocker: a government cloud locker for official e-documents, under Digital India.",
+   "watch": "\"Irrespective of your physical location\" sounds sweeping, but it is simply what online storage means.",
+   "unsure": "Sure only of 1? (a) or (c) left: attempt it, +0.67.",
+   "moves": [
+    "clue-in-term",
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "85": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "In September 2015 Andhra Pradesh's Pattiseema lift scheme began lifting Godavari water into the Polavaram right canal, which carries it to the Krishna near Vijayawada. Answer (b)."
+   ],
+   "needs": "Pattiseema (2015): Godavari to Krishna. Ken-Betwa: the first link planned under the national plan.",
+   "watch": "Narmada and Tapti (d) recall the proposed Par-Tapi-Narmada link, which was not carried out.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "86": {
+   "kind": "route",
+   "start": "Statement 1, carbon dioxide: a greenhouse gas, not a local air pollutant.",
+   "steps": [
+    "The AQI rates local air pollutants; carbon dioxide is not among its eight. 1 wrong: (a), (c) and (d), which all include 1, go. The other four gases never had to be judged. Answer (b)."
+   ],
+   "needs": "The AQI's eight: PM10, PM2.5, NO2, SO2, CO, ozone, ammonia, lead.",
+   "watch": "Carbon dioxide and carbon monoxide look alike: only monoxide is in the AQI.",
+   "unsure": "Sure only that methane is not used? (a) or (b): attempt it, +0.67.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "87": {
+   "kind": "route",
+   "start": "Statement 1 and its \"only\".",
+   "steps": [
+    "Japan and the European Space Agency had launched space observatories too: 1 wrong. (a) and (c) go.",
+    "2: AstroSat is about 1,500 kg at about 650 km, not 2,000 kg at 1,650 km. Wrong. Answer (d)."
+   ],
+   "needs": "AstroSat (2015): India's first multi-wavelength space observatory.",
+   "watch": "2 puts a 1 in front of the real 650 km.",
+   "unsure": "Sure only that 1 is wrong? (b) or (d): attempt it, +0.67. \"Only\" statements were false 71% of 45 times: a hint, not proof.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "88": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Araghatta is the Sanskrit name of a water-lifting wheel: pots on a wheel or chain, turned to raise well water for the fields. Answer (c)."
+   ],
+   "needs": "Araghatta: early medieval waterwheel, often compared to the later Persian wheel.",
+   "watch": "(a) and (b) describe real terms, vishti and iqta, but not this one.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "89": {
+   "kind": "route",
+   "start": "Sort the options: which one is a profession at court?",
+   "steps": [
+    "Shramana and Parivrajaka are renouncers and wandering ascetics: (a) and (b) go.",
+    "Agraharika comes from agrahara, land granted to Brahmins, not reciting: (c) goes. Magadhas, with the Sutas, were court bards. Answer (d)."
+   ],
+   "needs": "Sutas and Magadhas: bards who memorised kings' genealogies, chronicles and epics.",
+   "watch": "Magadha is also a kingdom's name, so (d) can look like a place rather than a profession.",
+   "unsure": "Sure only that (a) and (b) are ascetics? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "sort-family"
+   ],
+   "basis": [
+    {
+     "fact": "Magadha was also the name of an ancient kingdom (in present-day south Bihar).",
+     "source": "NCERT Class 12, Themes in Indian History Part I, chapter 2 (the mahajanapadas)"
+    }
+   ],
+   "status": "checked"
+  },
+  "90": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "In 2015 Maharashtra named the Blue Mormon, a large swallowtail of the Western Ghats, India's first State Butterfly. Answer (d)."
+   ],
+   "needs": "First State Butterfly: Maharashtra, Blue Mormon, 2015.",
+   "watch": "Karnataka (c) later chose the Southern Birdwing, so it rings a bell; it was not first.",
+   "unsure": "Nothing in the options rules one out. With no idea, leave it.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "91": {
+   "kind": "route",
+   "start": "Statement 1: the official name is Mars Orbiter Mission.",
+   "steps": [
+    "1 right: (b) goes.",
+    "2: Soviet, NASA and ESA craft orbited Mars first; ISRO was fourth. Wrong, (d) goes: (a) or (c).",
+    "3 decides: India was the first country into Mars orbit at its first try. Right. Answer (c)."
+   ],
+   "needs": "ISRO: fourth space agency at Mars. India: first country there at the first attempt.",
+   "watch": "ESA's Mars Express (2003) also succeeded first time, but ESA is an agency, not a country: 3 holds despite its \"only\".",
+   "unsure": "Sure of 1 and 2 but not 3? (a) or (c) left: attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "basis": [
+    {
+     "fact": "ESA's Mars Express, its first planetary mission, entered Mars orbit in December 2003.",
+     "source": "https://en.wikipedia.org/wiki/Mars_Express ('the first planetary mission attempted by ESA'; orbit insertion 25 December 2003)"
+    }
+   ],
+   "status": "checked"
+  },
+  "92": {
+   "kind": "route",
+   "start": "Surat split the Moderates from the Extremists: look for their quarrel.",
+   "steps": [
+    "(a) goes on dates: Minto's separate electorates came in 1909, after Surat. (c) goes: the Muslim League (1906) was not what the two sides fought over.",
+    "(b) is the quarrel: the Extremists had lost faith in petitions and feared the Moderates would drop Swadeshi and Boycott. Answer (b)."
+   ],
+   "needs": "Surat 1907: Extremists under Tilak against the Moderates, over methods.",
+   "watch": "The fight over the president sparked the split, which tempts (d), but Aurobindo was not a candidate: the Moderates backed Rash Behari Ghosh.",
+   "unsure": "Sure only that Minto's electorates came after Surat? Three left: +0.22.",
+   "moves": [
+    "timeline"
+   ],
+   "status": "checked"
+  },
+  "93": {
+   "kind": "recall",
+   "start": "No shortcut: you know this or you leave it.",
+   "steps": [
+    "Cripps (March 1942) promised Dominion status after the war and a constituent assembly to frame a constitution; no full independence, no republic. Answer (d)."
+   ],
+   "needs": "Cripps 1942: Dominion status, a constituent assembly, provinces free to stay out. The Congress rejected it.",
+   "watch": "The opt-out clause tempts (b): it opened the door to partition but did not provide for it.",
+   "unsure": "Sure only that full independence was not offered? Three left: +0.22.",
+   "moves": [
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "94": {
+   "kind": "route",
+   "start": "Pair 1: Bodhgaya is in Bihar; Baghelkhand is the Rewa area of Madhya Pradesh.",
+   "steps": [
+    "1 wrong: (a) and (d), which include 1, go. (b) or (c) left.",
+    "4 decides: Nashik is in north Maharashtra; Malwa is the plateau around Indore and Ujjain. Wrong, (b) goes; 2, 3 and 5 never had to be judged. Answer (c)."
+   ],
+   "needs": "Bundelkhand: Khajuraho. Rayalaseema: Tirupati. Vidarbha: Nagpur. Malwa: Indore, Ujjain.",
+   "watch": "Shirdi and Vidarbha are both in Maharashtra, so 3 looks right; Shirdi is in the west, Vidarbha the east. Pair 4 alone would have settled it.",
+   "unsure": "Sure only that Bodhgaya is in Bihar? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "cut-twice",
+    "map"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "95": {
+   "kind": "route",
+   "start": "The State List is the states' field, so the consent comes from the House of the states.",
+   "steps": [
+    "So the Lok Sabha has no role in this resolution: (a) and (b) go.",
+    "Article 249 asks for two-thirds of Rajya Sabha members present and voting, not a simple majority: (c) goes. Answer (d)."
+   ],
+   "needs": "Article 249: a Rajya Sabha resolution backed by two-thirds of members present and voting.",
+   "watch": "\"Total membership\" against \"present and voting\": Article 249 uses present and voting.",
+   "unsure": "Sure only that it is the Rajya Sabha? (c) or (d): attempt it, +0.67.",
+   "moves": [
+    "principle"
+   ],
+   "status": "checked"
+  },
+  "96": {
+   "kind": "route",
+   "start": "An artificial inland port is for a state with no coast.",
+   "steps": [
+    "Andhra Pradesh (a) and Karnataka (c) have coasts and ports: they go.",
+    "Between the two landlocked states it is recall: Rajasthan proposed a port in Jalore, linked by a long channel through the Rann of Kutch to the sea. Answer (d)."
+   ],
+   "needs": "Rajasthan, 2015-16: a Jalore port linked through the Rann of Kutch.",
+   "watch": "Chhattisgarh (b) is landlocked too, but did not make the proposal.",
+   "unsure": "Ruled out only the coastal states? (b) or (d) is left: attempt it, +0.67.",
+   "moves": [
+    "map",
+    "recall"
+   ],
+   "status": "checked"
+  },
+  "97": {
+   "kind": "route",
+   "start": "Statement 3: the climate finance figure is $100 billion a year, not $1,000 billion.",
+   "steps": [
+    "Developed countries were to mobilise $100 billion a year by 2020 from many sources. 3 wrong: (a), (c) and (d), which all include 3, go; 1 and 2 never had to be judged. Answer (b)."
+   ],
+   "needs": "Paris goal: well below 2°C, pursuing 1.5°C. In force from 4 November 2016.",
+   "watch": "A tenfold slip in a famous number, and \"donate\" for \"mobilise\".",
+   "unsure": "Sure only of the temperature goal (2)? (a) goes, three left: +0.22.",
+   "moves": [
+    "one-decides"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "98": {
+   "kind": "route",
+   "start": "Statement 2: the SDGs run to 2030.",
+   "steps": [
+    "2 right: (a) and (d) go.",
+    "1 decides: the SDGs grew out of Rio+20 (2012) and were adopted in 2015; the Club of Rome's 1972 work was The Limits to Growth. Wrong, (c) goes. Answer (b)."
+   ],
+   "needs": "SDGs: 17 goals, 169 targets, the 2030 Agenda, replacing the Millennium Development Goals.",
+   "watch": "The Club of Rome and 1972 are real environment history, which makes 1 sound right.",
+   "unsure": "Sure only of 2030? (b) or (c): attempt it, +0.67.",
+   "moves": [
+    "judge-all",
+    "timeline"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "99": {
+   "kind": "route",
+   "start": "The title's word \"Infinity\": a mathematician, not a physicist.",
+   "steps": [
+    "Chandrasekhar was an astrophysicist, S. N. Bose and C. V. Raman physicists: (b), (c) and (d) go.",
+    "Ramanujan, the self-taught mathematician who worked with G. H. Hardy at Cambridge, is the only mathematician. Answer (a)."
+   ],
+   "needs": "The 2015 film follows Robert Kanigel's biography of Ramanujan.",
+   "watch": "Three are \"S.\" names, which blurs them; sort them by field instead.",
+   "unsure": "Know only that Raman's Nobel was for physics? (d) goes: three left, +0.22.",
+   "moves": [
+    "sort-family",
+    "clue-in-term"
+   ],
+   "status": "checked"
+  },
+  "100": {
+   "kind": "route",
+   "start": "Statement 1: the Panchayat age is 21, not 25.",
+   "steps": [
+    "Article 243F sets 21 as the minimum age: 1 is wrong, (a) and (c) go.",
+    "2: under Article 243E a Panchayat formed after early dissolution serves only the rest of the dissolved one's five years. Right. Answer (b)."
+   ],
+   "needs": "Panchayat member: 21. Election after dissolution within six months.",
+   "watch": "25 is the minimum age for the Lok Sabha and the State Assembly, which makes 1 look right.",
+   "unsure": "Sure only that the age is 21? (b) or (d): attempt it, +0.67.",
+   "moves": [
+    "judge-all"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "basis": [
+    {
+     "fact": "The minimum age is 25 for the Lok Sabha and for a State Legislative Assembly.",
+     "source": "Constitution of India, Articles 84(b) and 173(b)"
+    }
+   ],
+   "status": "checked"
+  }
+ }
+}

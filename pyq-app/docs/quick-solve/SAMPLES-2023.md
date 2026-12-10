@@ -198,7 +198,7 @@ Which one of the following is correct in respect of the above statements?
 > 
 > **Watch for:** (a) echoes "science and philosophy", so it tempts; the key reads its training of statesmen as an addition.
 > 
-> **If you are not sure:** Down to (a) and (b)? Attempt it, +0.67.
+> **If you are not sure:** Down to (a) and (b)? Attempt it, +0.83.
 > 
 > **Move:** Stay inside the passage
 

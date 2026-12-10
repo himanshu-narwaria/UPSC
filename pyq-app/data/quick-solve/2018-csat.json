@@ -1,0 +1,1437 @@
+{
+ "key": "2018-csat",
+ "items": {
+  "1": {
+   "kind": "route",
+   "start": "Every face of this solid is a triangle: count them in bands, not by eye.",
+   "steps": [
+    "Five triangles meet at the top point and five at the bottom point.",
+    "The middle band, zigzagging between the two rings of five corners, holds 10 more. 5 + 5 + 10 = 20. Answer (b)."
+   ],
+   "needs": "The solid is an icosahedron: 20 triangular faces.",
+   "watch": "The dashed lines are the hidden back faces: count each face once, not the shapes the dashed and solid lines seem to make together.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "2": {
+   "kind": "route",
+   "start": "Only the units column matters: the left side's units digits are •, •, •, 3 and 1.",
+   "steps": [
+    "So 3 × • + 4 must end in • itself.",
+    "Try the options: 4 gives 16, 5 gives 19, 6 gives 22, 8 gives 28. Only 8 ends in itself. Check: 8 + 18 + 28 + 83 + 81 = 218. Answer (d)."
+   ],
+   "needs": "The units digit of a sum comes from the units digits alone.",
+   "watch": "1• and 2• also end in •: counting • only once in the units column points nowhere.",
+   "moves": [
+    "unit-digit",
+    "try-options"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "3": {
+   "kind": "route",
+   "start": "Column 1 does not simply add (8 + 6 + 4 = 18), so try mixed signs on it.",
+   "steps": [
+    "8 − 6 + 4 = 6 fits. Test it on column 2: 10 − 5 + 6 = 11. It holds.",
+    "Column 4: 13 − 4 + 8 = 17. Answer (a)."
+   ],
+   "needs": "The rule: top − middle + bottom.",
+   "watch": "Trust a rule only after it fits a second column; one column can fit several rules.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "4": {
+   "kind": "route",
+   "start": "Diagonals of an n-sided figure: n(n − 3)/2.",
+   "steps": [
+    "Each vertex joins n − 3 others by a diagonal (not itself or its two neighbours), and each diagonal is counted from both ends.",
+    "8 × 5 / 2 = 20. Answer (a)."
+   ],
+   "needs": "Or: 8C2 = 28 lines join the 8 points; take away the 8 sides.",
+   "watch": "28 (c) counts every line joining two vertices, the sides included.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "5": {
+   "kind": "route",
+   "start": "Distance is the area under a velocity–time line.",
+   "steps": [
+    "B: rectangle OL × LD. A: triangle ½ × OL × LP.",
+    "LP = LD + PD = 1.5 LD, so A's area is 0.75 of B's: 3 : 4. Answer (c)."
+   ],
+   "needs": "A triangle is half the rectangle on the same base and height.",
+   "watch": "Missing PD, taking A's top speed as LD, gives 1 : 2 (a).",
+   "moves": [
+    "ratios",
+    "one-equation"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "6": {
+   "kind": "route",
+   "start": "Passing a man standing still, the train covers only its own 200 m.",
+   "steps": [
+    "40 km/h × 5/18 = 100/9 m/s.",
+    "200 ÷ 100/9 = 200 × 9/100 = 18 seconds. Answer (d)."
+   ],
+   "needs": "km/h to m/s: multiply by 5/18.",
+   "watch": "A man adds no length to cover; a platform or bridge would.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "7": {
+   "kind": "route",
+   "start": "The passage's one fact: about 47% of Indians live off farming, and still about 42% around 2030.",
+   "steps": [
+    "(c) and (d) are remedies the passage never prescribes. Both go.",
+    "(b) is about the economy, that is output; the passage counts people, not output. It goes.",
+    "Nearly half the people living off farming makes its prosperity critical. Answer (a)."
+   ],
+   "needs": "People depending on farming is not the economy depending on it.",
+   "watch": "(b) reads like (a) but swaps people for output.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "8": {
+   "kind": "route",
+   "start": "The last lines: globalised food production makes food harder to regulate and trace.",
+   "steps": [
+    "(c) and (d) are policies the passage never proposes. Both go.",
+    "(b) blames processing for all illness; the passage says contamination can happen at any stage. It goes.",
+    "Food from everywhere, more vulnerability. Answer (a)."
+   ],
+   "needs": "A corollary follows from what is said, not from a remedy the author never offers.",
+   "watch": "(d) tempts because globalisation raises the risk, but the passage asks for no curb.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "9": {
+   "kind": "route",
+   "start": "The author: science cannot answer some questions, faith gives a better path there, and the supposed clash is out of date.",
+   "steps": [
+    "(a) says faith solves all problems; he is a scientist who values science. It goes.",
+    "(c) says neither answers those questions; he says faith does. It goes.",
+    "(d) The passage notes a presumed clash, not a ranking. It goes. Each in its own domain. Answer (b)."
+   ],
+   "needs": "Science for nature; faith for questions like why we are here.",
+   "watch": "(c) borrows \"questions science cannot answer\" but drops faith's answer.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "10": {
+   "kind": "route",
+   "start": "The reason sits in the same sentence as the wish.",
+   "steps": [
+    "The shackles divide and suppress the people and block the free development of body and spirit: that is (d).",
+    "(a), (b) and (c) run against the passage: he is proud of the past and a link in its unbroken chain. Answer (d)."
+   ],
+   "needs": "Find the author's reason in his own sentence.",
+   "watch": "\"Discarded much of past tradition\" tempts (a) and (b); he is proud of that past.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "11": {
+   "kind": "route",
+   "start": "Subtract month by month.",
+   "steps": [
+    "Sheet minus coil: 40 − 30 = 10, 37 − 31 = 6, 36 − 33 = 3.",
+    "10 + 6 + 3 = 19. Answer (c)."
+   ],
+   "needs": "The gap of the totals is the total of the monthly gaps.",
+   "watch": "The axis starts at 20: read numbers, not bar lengths.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "12": {
+   "kind": "route",
+   "start": "Value = tons × price: sheet steel averages $256 a ton (the bracket in the legend).",
+   "steps": [
+    "Sheet bars: 40 + 37 + 36 + 36 + 34 + 34 = 217 thousand tons.",
+    "Round: 220 × 250 = 55,000. The options are about 5,000 apart and only 55,550 is near. Answer (c)."
+   ],
+   "needs": "Exactly, 217 × 256 = 55,552.",
+   "watch": "The bars are in thousands of tons, so the true value is in thousands of dollars; the options drop the thousands.",
+   "moves": [
+    "round-off"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "13": {
+   "kind": "route",
+   "start": "Sheet, January to March: 40 + 37 + 36 = 113; scrap: 32 + 34 + 32 = 98.",
+   "steps": [
+    "113 / 98 ≈ 1.15, nearest 1.2; 98 × 1.4 = 137 is far off. Answer (b)."
+   ],
+   "needs": "Ratio = one total divided by the other.",
+   "watch": "The axis starts at 20: by eye the bars suggest 1 : 1 (a).",
+   "moves": [
+    "round-off",
+    "ratios"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "14": {
+   "kind": "route",
+   "start": "Faces seen beside the single dot: the line and 2 dots (view I), the cross (IV).",
+   "steps": [
+    "Neighbours are never opposite: (c) and (d) go, leaving three or four dots.",
+    "2 dots is seen beside 1 dot, 3 dots, the line and the cross, so 4 dots faces it.",
+    "So 1 dot faces 3 dots. Answer (b)."
+   ],
+   "needs": "A face seen beside another in any view is not its opposite.",
+   "watch": "Four dots (a) is never seen beside the single dot, which tempts, but it is already opposite two dots.",
+   "unsure": "Stopped after the neighbours? (a) or (b): attempt it, +0.83.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "15": {
+   "kind": "route",
+   "start": "List the faces seen beside two dots.",
+   "steps": [
+    "1 dot (views I and IV), 3 dots and the line (view II), the cross (view IV): four neighbours.",
+    "A face has only four neighbours, so the one face never seen beside it, 4 dots, is opposite. Answer (c)."
+   ],
+   "needs": "A face seen beside a given face in any view cannot be opposite it.",
+   "watch": "The single dot (a), three dots (b) and the line (d) all appear right next to two dots in some view.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "16": {
+   "kind": "route",
+   "start": "Start from the line, which is on top in views I, II and III.",
+   "steps": [
+    "Around it in those views: 1, 2, 3 and 4 dots, its four neighbours.",
+    "The only face never seen beside the line is the cross, so the two are opposite. Answer (c)."
+   ],
+   "needs": "A face has four neighbours and one opposite.",
+   "watch": "The cross appears in one view only: work from the line, seen three times.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "17": {
+   "kind": "route",
+   "start": "Statement 3: the passage calls for a massive programme of curricular reform for child-friendly learning.",
+   "steps": [
+    "3 is true, and only (c) contains it: (a), (b) and (d) go. Answer (c)."
+   ],
+   "needs": "Facilities are an essential prerequisite but insufficient; the stress falls on quality.",
+   "watch": "2 tempts because facilities are called essential; the same sentence calls them insufficient.",
+   "unsure": "Sure only that 2 is not what the passage stresses? (b) goes, three left: a guess is worth +0.28.",
+   "moves": [
+    "one-decides",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "18": {
+   "kind": "route",
+   "start": "Statement 3: look for \"demographic dividend\" in the passage.",
+   "steps": [
+    "It is never mentioned: 3 comes from outside, not valid. (b), (c) and (d) all include 3 and go; 2 never had to be judged.",
+    "Check: teacher accountability systems must ensure children learn, which is 1. Answer (a)."
+   ],
+   "needs": "An assumption must rest on the passage.",
+   "watch": "3 is a sound policy aim, true in life but not in the passage.",
+   "moves": [
+    "one-decides",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "19": {
+   "kind": "route",
+   "start": "Go to the paragraph on quality, the second one.",
+   "steps": [
+    "Its concrete point: learning through activities, exploration and discovery. That is (d).",
+    "(a) and (c) belong to the first paragraph, on getting children to school; (b) is never mentioned. Answer (d)."
+   ],
+   "needs": "Two parts: access (attendance, barriers) and quality (curriculum).",
+   "watch": "(a) and (c) are in the passage but answer the access problem, not quality.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "20": {
+   "kind": "route",
+   "start": "The pivot: the right goes beyond free and compulsory education to include quality education for all.",
+   "steps": [
+    "(a) is a legal fact the passage does not discuss. It goes.",
+    "(b) and (d) are only the first part, access, which the opening line calls no longer enough. Both go.",
+    "(c) is the pivot. Answer (c)."
+   ],
+   "needs": "The message covers both parts: access is not enough; quality is part of the right.",
+   "watch": "(d) restates the starting point the passage moves beyond.",
+   "moves": [
+    "widest-supported"
+   ],
+   "status": "checked"
+  },
+  "21": {
+   "kind": "route",
+   "start": "Compare MUMBAI with LSJXVC letter by letter.",
+   "steps": [
+    "M to L is back 1, U to S back 2, M to J back 3: each letter moves back one place more than the last.",
+    "DELHI: D − 1 = C and E − 2 = C, so (b) goes; L − 3 = I, so (c) goes; H − 4 = D, so (d) goes. Answer (a)."
+   ],
+   "needs": "Count back through the alphabet, wrapping past A to Z (B − 4 = X).",
+   "watch": "(d) CCIFE matches the first three letters: check the fourth before marking.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "22": {
+   "kind": "route",
+   "start": "Read A and M from RAMON = 12345: A = 2, M = 3.",
+   "steps": [
+    "HAMAM has A second, so 2 second: (c) and (d) go.",
+    "M third, so 3 third: (a) 92233 goes. Answer (b)."
+   ],
+   "needs": "Each letter keeps one digit; H = 9 from DINESH is never needed.",
+   "watch": "(a) 92233 has the right digits in the wrong order: check position by position.",
+   "moves": [
+    "try-options"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "23": {
+   "kind": "route",
+   "start": "Square each range first: X² lies between 1 and 9, Y² between 0 and 1.",
+   "steps": [
+    "Smallest X² − Y²: X² near 1 and Y² near 1, just above 0. Never negative: (a) and (b) go.",
+    "Largest: X near −3 and Y = 0, just under 9. Answer (d)."
+   ],
+   "needs": "Squaring −3 to −1 gives 1 to 9; Y² is smallest at Y = 0, not at Y = −1.",
+   "watch": "(c) 0 to 8 stops too soon: X = −2.9, Y = 0 already gives 8.41.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "24": {
+   "kind": "route",
+   "start": "Take the smallest allowed numbers: X = 2, Y = 3.",
+   "steps": [
+    "XY = 6, X/Y = 2/3, Y/X = 1.5, (X + Y)/XY = 5/6.",
+    "In general X/Y and 1/X + 1/Y stay below 1, and XY is at least 2Y, far above Y/X. Answer (a)."
+   ],
+   "needs": "Multiplying by a whole number above 1 makes a number bigger; dividing by one makes it smaller.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "25": {
+   "kind": "route",
+   "start": "By side: A, D, F left; B, C, E right (D faces C, F shares A's side, E is across from F).",
+   "steps": [
+    "Three offices a side. E, no corner, is right-middle; F, not facing E and beyond A, is far-left.",
+    "C faces D; with E right-middle and F far-left, only the entrance end is free for both.",
+    "E faces the corridor from the right, so his left is the entrance end: C. Answer (c)."
+   ],
+   "needs": "Facing the corridor from the right side, left is towards the entrance.",
+   "watch": "D is at the entrance end too, but across the corridor, not to his left.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 120,
+   "status": "checked"
+  },
+  "26": {
+   "kind": "route",
+   "start": "Place F: on A's side (left), further in than A, not facing E.",
+   "steps": [
+    "E, across from F and not in a corner, is right-middle; F, not facing E and beyond A, is far-left.",
+    "An end office has one neighbour, on its own side: (b) names two, (c) and (d) people on the right. Answer (a)."
+   ],
+   "needs": "Neighbours share a side of the corridor.",
+   "watch": "B faces F across the corridor: facing is not neighbouring.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "27": {
+   "kind": "route",
+   "start": "Statement 1: soil and nutrient losses are named outright.",
+   "steps": [
+    "1 true: (b) goes. 2: the drying of smaller Himalayan rivers is put down to forest loss. True: (c) goes.",
+    "4 decides between (a) and (d): drying underground springs mean falling groundwater. True. 3 is in both, never judged. Answer (d)."
+   ],
+   "needs": "Underground springs dry up when groundwater falls.",
+   "watch": "\"Groundwater\" never appears, which tempts (a); the springs say it.",
+   "unsure": "Sure of 1 and 2 only? (a) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "4",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "28": {
+   "kind": "route",
+   "start": "Statement 2, with \"only\".",
+   "steps": [
+    "Salinization in green revolution areas is one example of human impact, not the only cause. 2 is false: (b) and (c) go.",
+    "1: forest loss drives erosion, and the Brahmaputra's bed rises with silt as its course changes. A fair inference: (d) goes; 3 never judged. Answer (a)."
+   ],
+   "needs": "One example is not \"only\".",
+   "watch": "3 splices two lines: monoculture is tied to the Indian plains, the three continents to erosion.",
+   "unsure": "Sure only that 2 is false? (a) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "29": {
+   "kind": "route",
+   "start": "Statement 1 and its \"only\".",
+   "steps": [
+    "Desertification is linked to arid, semi-arid and sub-humid lands, and \"even\" the humid tropics. Not tropics only: 1 is not valid, (a) and (c) go.",
+    "2: the passage's \"invariably\" says deforestation's harm comes through erosion, not that floods and desertification follow every time. Not valid. Answer (d)."
+   ],
+   "needs": "\"Even in the humid tropics\" widens the list.",
+   "watch": "\"Invariably\" is lifted from the passage and moved onto another claim.",
+   "unsure": "Sure only of 1? (b) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "30": {
+   "kind": "route",
+   "start": "Statement 3, existing crop practices: the passage criticises them.",
+   "steps": [
+    "Crop choice today favours uniform varieties suited to past or present conditions, not to a changed climate. 3 is false.",
+    "(a), (c) and (d) all include 3 and go. Answer (b)."
+   ],
+   "needs": "The passage wants a wider gene pool, intact ecosystems and migration corridors, and faults the drift to uniform crops.",
+   "watch": "\"Existing\" is the swapped word: the passage would conserve existing crops' genes, not keep existing crop practices.",
+   "moves": [
+    "one-decides",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "31": {
+   "kind": "route",
+   "start": "Statement 2: why does the author want breeding programmes to conserve crops and their wild relatives?",
+   "steps": [
+    "He asks to conserve crops and wild relatives because uniform varieties are favoured: uniform cropping risks losing them. 2 valid: (a), (d) go.",
+    "1: his opening line makes diversity how farming, forestry and fisheries cope; diverse livelihoods apply it. Valid. Answer (c)."
+   ],
+   "needs": "An assumption is what the argument rests on.",
+   "watch": "\"Livelihoods\" never appears, so a strict reader stops at (b); the key reads 1 as diversity applied to livelihoods.",
+   "unsure": "Sure only of 2? (b) or (c) left: attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "32": {
+   "kind": "route",
+   "start": "The named challenge: people and their aspirations, with the planet seen as a giant shopping mall.",
+   "steps": [
+    "(b) and (d) say \"only\"; the stress is on aspirations, not on numbers or knowledge alone. Both go.",
+    "(a) limits the Earth to basic needs; the passage sets no such limit. It goes.",
+    "Frugal aspirations make more possible: curbing consumerism serves us. Answer (c)."
+   ],
+   "needs": "The remedy lies in how much we want.",
+   "watch": "(b) tempts because people are named, but the passage asks to change their aspirations.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "33": {
+   "kind": "route",
+   "start": "The second sentence: leadership can be acquired and can be taught.",
+   "steps": [
+    "(b) restates it.",
+    "(a) War is where this was found, not the only way. (c) Results that surprise instructors give no count of leaders. (d) runs against the passage. Answer (b)."
+   ],
+   "needs": "Not born or not at all: leadership can be learnt.",
+   "watch": "(c) turns \"surprise even the instructors\" into a number.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "34": {
+   "kind": "route",
+   "start": "Swapping the first and last digits of a three-digit number changes it by 99 × their difference.",
+   "steps": [
+    "100c + a − (100a + c) = 99(c − a) = 198.",
+    "So c − a = 2. Answer (b). With a + c = 4 the number is 103: 301 − 103 = 198."
+   ],
+   "needs": "abc − cba = 99 × (a − c).",
+   "watch": "The digit sum 4 and the zero middle are not needed for the difference; (d) 4 just repeats the sum.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "35": {
+   "kind": "route",
+   "start": "Two painted faces means on an edge but not at a corner.",
+   "steps": [
+    "Each edge of the 3 × 3 × 3 cube has 3 small cubes; the 2 end ones are corners with three painted faces, leaving 1.",
+    "A cube has 12 edges: 12 × 1 = 12. Answer (a)."
+   ],
+   "needs": "For an n-cube: three faces painted 8, two faces 12(n − 2), one face 6(n − 2)².",
+   "watch": "8 (b) counts the corners, which have three painted faces; 6 (c) counts face centres, which have one.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "36": {
+   "kind": "route",
+   "start": "Hundreds > tens > units fixes the order: choose two digits below the hundreds digit and they fit only one way.",
+   "steps": [
+    "Hundreds 7: two of 0 to 6, 7C2 = 21. Hundreds 8: 8C2 = 28. Hundreds 9: 9C2 = 36. 1000 fails.",
+    "21 + 28 + 36 = 85. Answer (c)."
+   ],
+   "needs": "nC2 = n(n − 1)/2.",
+   "watch": "Leaving out 0 as a units digit gives 15 + 21 + 28 = 64, option (b).",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 75,
+   "status": "checked"
+  },
+  "37": {
+   "kind": "route",
+   "start": "Chain the signs that point the same way: Pen < Pencil < Book.",
+   "steps": [
+    "So Pen < Book always.",
+    "Cap is only below Book, so (a), (c), (d) may happen but need not. Answer (b)."
+   ],
+   "needs": "Cap < Book links Cap to nothing else.",
+   "watch": "\"Always\" is the test: Pencil > Cap (d) can be true, but is not forced.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "38": {
+   "kind": "route",
+   "start": "Put small numbers in: a = 3, x = 3, so a − 2 stays positive.",
+   "steps": [
+    "Sales: 3 × 3 + 5 × 5 + 1 × 1 = 35.",
+    "The options give 18, 35, 81 and 729. Answer (b)."
+   ],
+   "needs": "Expanding, +2a, +2x and −2a, −2x cancel, leaving 3ax + 4 + 4.",
+   "moves": [
+    "take-100"
+   ],
+   "time": 25,
+   "status": "checked"
+  },
+  "39": {
+   "kind": "route",
+   "start": "Count winning balls: red numbered 3, and black not numbered 3.",
+   "steps": [
+    "Red numbered 3: 40% of 15 = 6.",
+    "Black numbered 3: 30% of 20 = 6, so 14 black balls win.",
+    "20 winners out of 35 = 4/7. Answer (b)."
+   ],
+   "needs": "\"1 or 2\" is every ball except 3.",
+   "watch": "The 20% (red 1) and 45% (black 2) figures are not needed.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "40": {
+   "kind": "route",
+   "start": "Same time: speed ratio = angle ratio.",
+   "steps": [
+    "A runs 180° to the opposite point; B, 30° ahead, runs 150° to meet him there.",
+    "180 : 150 = 6 : 5. Answer (a)."
+   ],
+   "needs": "Equal times: speeds are in the ratio of distances.",
+   "watch": "6 : 1 (c) uses the head start.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "41": {
+   "kind": "route",
+   "start": "Pass mark = marks got + marks short = 30 + 30 = 60.",
+   "steps": [
+    "60 is 40% of the maximum: 60 ÷ 0.4 = 150. Answer (c)."
+   ],
+   "needs": "Part ÷ percentage = whole.",
+   "watch": "30 is his score, not the pass mark.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "42": {
+   "kind": "route",
+   "start": "Every boy wears a shirt, pants or both: shirts + pants − both = total.",
+   "steps": [
+    "11 + 14 − both = 19, so both = 6. Answer (c)."
+   ],
+   "needs": "Both = A + B − total, when nobody is outside both.",
+   "watch": "5 (b) and 8 (d) are the shirt-only and pants-only counts.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "43": {
+   "kind": "route",
+   "start": "Clues (ii) and (v): Arts is in Rajasthan, Science in Kerala, so Commerce and Engineering share Gujarat and Assam.",
+   "steps": [
+    "A is in Commerce. Commerce in Assam would put A in Assam, D's state (clue i). So Commerce is in Gujarat, Engineering in Assam.",
+    "A is in Gujarat. Answer (b)."
+   ],
+   "needs": "The grid: A Commerce, Gujarat; B Science, Kerala, city Q; C Arts, Rajasthan, city S; D Engineering, Assam.",
+   "watch": "City Q (c) is B's; A's city is P or R, which the clues never fix.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "44": {
+   "kind": "route",
+   "start": "B is in city Q (clue iv): find B's college.",
+   "steps": [
+    "B is not in Arts (city S) or Commerce (A's). Engineering is in Assam with D, since Commerce there would put A in Assam.",
+    "So B is in Science, in city Q. Answer (a)."
+   ],
+   "needs": "Each student has one college, state and city.",
+   "watch": "P and R (c, d) belong to A and D in an order the clues never fix.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "45": {
+   "kind": "route",
+   "start": "Ask who is in Arts, which is in city S, Rajasthan (clue ii).",
+   "steps": [
+    "Not A (Commerce), not D (Assam), not B (city Q). So C is in Arts, in Rajasthan. Answer (b)."
+   ],
+   "needs": "One college, city and state per student.",
+   "watch": "(d) City Q is B's (clue iv).",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "46": {
+   "kind": "route",
+   "start": "Option (a) needs no grid: city S is in Rajasthan (ii), D in Assam (i).",
+   "steps": [
+    "So D is not in city S: (a) is true.",
+    "Check: A is in Commerce, not Science (b) or Kerala, which holds Science (c); Engineering is in Assam (d). Answer (a)."
+   ],
+   "needs": "One student per city and per state.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "47": {
+   "kind": "route",
+   "start": "Commerce cannot be in Assam: A (Commerce) would then share D's state.",
+   "steps": [
+    "Arts is in Rajasthan and Science in Kerala, so Engineering is in Assam, and D, in Assam, studies there. Answer (d)."
+   ],
+   "needs": "Each state holds one college.",
+   "watch": "(c) Gujarat holds Commerce, not Engineering.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "48": {
+   "kind": "route",
+   "start": "Arts is in Rajasthan, Science in Kerala; Commerce cannot be in Assam, as A would then share D's state.",
+   "steps": [
+    "So Engineering is in Assam. Answer (a)."
+   ],
+   "needs": "Each state holds one college.",
+   "watch": "City Q (b) is B's, and B is in Science, in Kerala.",
+   "moves": [
+    "draw-it"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "49": {
+   "kind": "route",
+   "start": "Statement 1: the passage says most countries treat climate change as a real threat.",
+   "steps": [
+    "Nothing exempts developed countries: 1 is not valid, so (a) and (d) go.",
+    "2: climate action competes with financing development: a policy and a development issue. Valid. 3 is in both (b) and (c), never judged. Answer (c)."
+   ],
+   "needs": "Developing countries must fund climate action and development from limited resources.",
+   "watch": "\"More severe for developing countries\" does not mean no challenge for developed ones.",
+   "unsure": "Sure only that 1 is not valid? (b) or (c) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "50": {
+   "kind": "route",
+   "start": "The link the passage makes: polluting cooking fuels cause over 10 lakh premature deaths a year.",
+   "steps": [
+    "(a) is contradicted: solid-fuel users have stayed at about 70 crore for 30 years.",
+    "(b) and (c) bring in subsidies and imports, never mentioned. Both go.",
+    "Clean fuel in place of polluting fuel cuts those deaths. Answer (d)."
+   ],
+   "needs": "Remove a deadly cause and deaths can fall: the inference stays that modest.",
+   "watch": "(b) sounds sensible but adds subsidies and promises a full solution.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "51": {
+   "kind": "route",
+   "start": "The claim: science opens up, as nothing else can, the vision of a possible happy world.",
+   "steps": [
+    "(d) runs against the hopeful tone; (b) makes science the only threat, yet every great thing has dangers. Both go.",
+    "(c) makes science a condition of a happy world; the passage claims only the vision.",
+    "(a), the dream science holds out, keeps to the vision. Answer (a)."
+   ],
+   "needs": "Opening a vision is not being the only way to it.",
+   "watch": "\"As nothing else can\" pulls toward (c), but it qualifies the vision, not the world itself.",
+   "unsure": "Torn between (a) and (c)? Attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "52": {
+   "kind": "route",
+   "start": "The last sentence: likely ice-free summers have Arctic coastal countries scrambling for the melting ocean.",
+   "steps": [
+    "(a) India is never mentioned; the scramble is by countries with an Arctic coastline. It goes.",
+    "(c) \"will solve the world's resource crunch\" overstates; (d) compares legal protection, not the size of resources. Both go.",
+    "A scramble among nations for melting territory is geopolitics. Answer (b)."
+   ],
+   "needs": "The poles are compared on legal protection, not on wealth.",
+   "watch": "(d) tempts because both poles appear, but the comparison is legal, not of reserves.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "53": {
+   "kind": "route",
+   "start": "Two facts side by side: WTO caps such price support at 10% of the value of farm output, and India's PDS runs on minimum support prices.",
+   "steps": [
+    "(a) and (b) are prescriptions the passage never makes. Both go.",
+    "(d) is background; it misses the clash with WTO rules.",
+    "Support for food security may cross the trade limit in some years. Answer (c)."
+   ],
+   "needs": "The message is the conflict: food-security support against WTO limits.",
+   "watch": "(d) is true and mentioned, but it is only half the picture.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "54": {
+   "kind": "route",
+   "start": "Statement 3: is studying abroad anywhere in the passage?",
+   "steps": [
+    "It is not, and the passage says the same mass model spread around the world. 3 is not valid: (a), (c) and (d), which all include 3, go. Statement 1 never had to be judged. Answer (b)."
+   ],
+   "needs": "The old system turned out narrow skills for the industrial age; today's world is complex and volatile, so new skills are needed.",
+   "watch": "1 adds a cause (\"essentially due to\") the passage never states.",
+   "moves": [
+    "one-decides",
+    "stay-in-passage"
+   ],
+   "judge": [
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "b"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "55": {
+   "kind": "route",
+   "start": "The \"so\" sentence: so many differences cannot be reduced to one diet or diet book.",
+   "steps": [
+    "(a) swaps the word: the passage calls dieting an epidemic, not obesity. It goes.",
+    "(c) is contradicted: diets can work once causes are addressed and habits change. It goes.",
+    "(b) is only the opening line; the argument ends in no single diet. Answer (d)."
+   ],
+   "needs": "The inference is where the argument lands, not a detail it starts from.",
+   "watch": "\"Epidemic\" is in the passage, but attached to dieting.",
+   "moves": [
+    "widest-supported",
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "56": {
+   "kind": "route",
+   "start": "The opening claim: monoculture carries great risks, and a changing climate magnifies them.",
+   "steps": [
+    "(b) contradicts it; (c) brings in GM crops, never mentioned, with \"only\". Both go.",
+    "(d) Asian floods and North American droughts are examples, not a ranking. It goes.",
+    "The opposite of risky uniformity is diversity, a hedge against climate damage. Answer (a)."
+   ],
+   "needs": "One disease or pest can wipe out a uniform crop; diversity spreads that risk.",
+   "watch": "(d) takes the passage's examples and turns them into a ranking of who suffers most.",
+   "moves": [
+    "widest-supported"
+   ],
+   "status": "checked"
+  },
+  "57": {
+   "kind": "route",
+   "start": "Profit at ₹40 and loss at ₹20 put the cost strictly between them.",
+   "steps": [
+    "Only ₹30 (c) is; at ₹20 or ₹40 one sale would be neither loss nor profit.",
+    "Check: ₹10 on ₹30 both ways, 33⅓% each. Answer (c)."
+   ],
+   "needs": "Equal profit and loss percentages put the cost at the average of the two prices: (40 + 20)/2.",
+   "moves": [
+    "try-options",
+    "one-equation"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "58": {
+   "kind": "route",
+   "start": "An equilateral triangle splits the circle into three equal arcs: vertices 24 / 3 = 8 points apart.",
+   "steps": [
+    "Points 1, 9, 17 make one; starting at 2, 3 and on to 8 gives a new one each time.",
+    "Starting at 9 repeats 1-9-17: 8 triangles. Answer (c)."
+   ],
+   "needs": "Equal sides on a circle mean equal arcs.",
+   "watch": "Starting from all 24 points counts each triangle three times.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 30,
+   "status": "checked"
+  },
+  "59": {
+   "kind": "route",
+   "start": "Find the gap: 4 Dec to 1 Jan is 28 days (December has 31).",
+   "steps": [
+    "Check: 1 Jan + 28 = 29 Jan, and 29 Jan + 28 = 26 Feb. The gap holds.",
+    "1996 is a leap year: 26 Feb + 3 days = 29 Feb, then 25 more = 25 March. Answer (b)."
+   ],
+   "needs": "1996 is divisible by 4, so February 1996 has 29 days.",
+   "watch": "26/3/96 (c) forgets 29 February.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "60": {
+   "kind": "route",
+   "start": "Four by three squares make a 4s × 3s rectangle.",
+   "steps": [
+    "3-4-5 triangle: diagonal 5s = 5 cm, so s = 1 cm, area 1 sq cm. Answer (c)."
+   ],
+   "needs": "Sides 3 and 4 give a diagonal of 5.",
+   "watch": "25/12 (d) splits the diagonal squared among 12 squares.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "61": {
+   "kind": "route",
+   "start": "Look at the finish: the actual line completes the work before 1 September, the expected line only on 1 September.",
+   "steps": [
+    "So (c) is a correct statement, and just before 1 September actual was ahead of expected. That breaks (d)'s \"at no time\".",
+    "(a) and (b) never had to be judged. Answer (d)."
+   ],
+   "needs": "Finishing first means being ahead at some moment before the end.",
+   "watch": "The ask is NOT correct; the solid line is above the dashed one only for a short stretch in August, easy to miss.",
+   "moves": [
+    "one-decides"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "62": {
+   "kind": "route",
+   "start": "The blocks differ in height, so which colour goes where matters: an ordered choice.",
+   "steps": [
+    "6 colours for the first block, 5 left for the second, 4 for the third.",
+    "6 × 5 × 4 = 120. Answer (a)."
+   ],
+   "needs": "Different positions: multiply the choices (6P3).",
+   "watch": "Choosing only a set of three colours (6C3 = 20) ignores that swapping them between blocks gives a new stand.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "63": {
+   "kind": "route",
+   "start": "The growth rate is the gap between the birth-rate and death-rate curves.",
+   "steps": [
+    "The gap is about 8 to 9 in 1990 and about 12 by 2000: not falling (b), not steady (c).",
+    "After 2000 it stops widening and narrows slightly: a rise, then a flat stretch, which UPSC reads as no single trend. Answer (d)."
+   ],
+   "needs": "Growth rate ≈ birth rate − death rate.",
+   "watch": "Contested: comparing only 1990 and 2010, the gap grew, which argues for (a); UPSC took (d).",
+   "unsure": "Sure only that the gap did not shrink? (a) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "64": {
+   "kind": "route",
+   "start": "Statement 1: a population stops growing only when births equal deaths.",
+   "steps": [
+    "After 2005 births (about 18) stay far above deaths (about 6.5): the population still grows. 1 is false: (a) and (b) go.",
+    "2: both curves are flat after 2005, so their gap, the growth rate, is steady. True: (c) goes. Answer (d)."
+   ],
+   "needs": "A steady growth rate means steady growth, not a steady population.",
+   "watch": "\"Stabilized\" in 1 and 2 looks alike; only the growth rate has stabilised.",
+   "unsure": "Sure only of 1? (c) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice"
+   ],
+   "time": 45,
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": true,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "65": {
+   "kind": "route",
+   "start": "Read the numbers, not the steepness: both figures plot 20, 25, 30, 35, 40 for 2013 to 2017.",
+   "steps": [
+    "Same values, so the range (20) and the rise per year (5) are the same too: (a), (b) and (d) go.",
+    "Same rise per year is the same slope; B looks flatter only because its axis starts at 0. Answer (c)."
+   ],
+   "needs": "Slope is the rise per year in the data, not the angle on the page.",
+   "watch": "(d) tempts because B looks flatter; its vertical axis starts at 0 and is squeezed.",
+   "moves": [
+    "one-decides"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "66": {
+   "kind": "route",
+   "start": "Each row has one head of each kind: a dot, a black square, a triangle.",
+   "steps": [
+    "Row 3 has a triangle and a dot, so the missing figure needs the square: only (a) has one.",
+    "The legs agree: row 3 lacks the two slanted legs, which (a) has. Answer (a)."
+   ],
+   "needs": "Each head and each set of legs (two slanted, three T-shaped, four forked) comes once per row.",
+   "watch": "(b) and (d) have the right body and legs, but a dot head, which row 3 already has.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "67": {
+   "kind": "route",
+   "start": "\"Minimum\": test the smallest option first, 2000 pieces.",
+   "steps": [
+    "Cost at 2000 (Fig. A): ₹7 lakh. Price at 2000 (Fig. B): ₹350, so revenue 2000 × 350 = ₹7 lakh.",
+    "Revenue equals cost: no loss, and no smaller option is offered. Answer (a)."
+   ],
+   "needs": "No loss: revenue (pieces × price each) at least equals cost.",
+   "watch": "3000 (c) is where a clear profit shows; breaking even already counts as no loss.",
+   "moves": [
+    "try-options"
+   ],
+   "time": 45,
+   "status": "checked"
+  },
+  "68": {
+   "kind": "route",
+   "start": "Work in fractions of the lift: 12 adults fill 12/18 = 2/3 of it.",
+   "steps": [
+    "1/3 is left, and 1/3 of 30 children = 10. Answer (b)."
+   ],
+   "needs": "18 adults = 30 children, so 1 adult takes the room of 5/3 children.",
+   "watch": "6 (a) is 18 − 12, adults' places counted as children.",
+   "moves": [
+    "ratios"
+   ],
+   "time": 15,
+   "status": "checked"
+  },
+  "69": {
+   "kind": "route",
+   "start": "12.5% is 1/8: add an eighth of the debt, then subtract the payment.",
+   "steps": [
+    "Year 1: 22,800 + 2,850 − 8,650 = 17,000.",
+    "Year 2: 17,000 + 2,125 − 9,125 = 10,000.",
+    "Year 3: 10,000 + 1,250 = 11,250. Answer (d)."
+   ],
+   "needs": "Interest falls on what is still owed.",
+   "watch": "10,000 (b) skips the third year's interest.",
+   "moves": [
+    "one-equation"
+   ],
+   "time": 60,
+   "status": "checked"
+  },
+  "70": {
+   "kind": "route",
+   "start": "Follow the square alone.",
+   "steps": [
+    "It moves one sector clockwise each step: top, upper-right, lower-right, bottom, lower-left, upper-left. In VII it is back at the top.",
+    "Only (b) has the square at the top. The triangle agrees: one sector anticlockwise each step, back at lower-left in VII. Answer (b)."
+   ],
+   "needs": "After six one-sector steps each symbol is back where it began, so VII repeats I.",
+   "watch": "In III and VI the symbols share a sector only because their paths cross there.",
+   "moves": [
+    "find-pattern"
+   ],
+   "time": 40,
+   "status": "checked"
+  },
+  "71": {
+   "kind": "route",
+   "start": "Statement 2: compare the two countries about 2040.",
+   "steps": [
+    "Dependants (under 15 plus over 64) are about 0.5 million in each, but A's working group falls towards 0.9 million while B's passes 1 million.",
+    "So B's ratio will be the lower one: 2 is false, and (a), (b) and (d) go. Answer (c)."
+   ],
+   "needs": "Dependency ratio = (under 15 + over 64) ÷ (15 to 64).",
+   "watch": "A has more workers today, but they are falling.",
+   "unsure": "Unsure of 2 but sure B's ratio fell (1)? Only (b) goes: three left, +0.28.",
+   "moves": [
+    "one-decides"
+   ],
+   "time": 60,
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "72": {
+   "kind": "route",
+   "start": "Siblings: Lakshmi and her brother; her daughter and son. Brother and daughter face each other across the net.",
+   "steps": [
+    "Lakshmi with her brother: the son is diagonal to the brother, so Lakshmi is worst and the brother, beside her, best.",
+    "Lakshmi with her daughter: the son, beside the brother, is diagonal to the daughter, so the son is worst and the brother, beside him, best. Answer (a)."
+   ],
+   "needs": "Best and worst together means the best is the worst player's partner.",
+   "watch": "Lakshmi (d) is the worst player in the first seating, not the best.",
+   "moves": [
+    "list-cases"
+   ],
+   "time": 90,
+   "status": "checked"
+  },
+  "73": {
+   "kind": "route",
+   "start": "Within a year repo rises from 5.5% to 7.5% and reverse repo from 4% to 6.5%; CRR stays at 6%.",
+   "steps": [
+    "Raising rates makes credit dearer and draws money out: tightening, which cuts liquidity, so (b) is the opposite.",
+    "Savings and foreign investment may follow, but as side effects, not the purpose of repeated hikes. Answer (d)."
+   ],
+   "needs": "Rate hikes fight inflation; rate cuts add liquidity.",
+   "watch": "Higher rates do reward savers, which makes (c) tempting; a run of hikes is aimed at prices.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "time": 20,
+   "status": "checked"
+  },
+  "74": {
+   "kind": "route",
+   "start": "Statement 2's \"always\": one state breaks it.",
+   "steps": [
+    "State 3 has the second-highest growth (10.83%) but the lowest income (254). 2 is false: (b) goes.",
+    "3: State 4 grows 9.78% with tele-density 5.94. True: (a) goes.",
+    "1: the four richest states have tele-density 64 to 105, the four poorest 6 to 58: \"generally\" holds. Answer (c)."
+   ],
+   "needs": "\"Generally\" survives exceptions; \"always\" falls to one.",
+   "watch": "Exceptions such as State 4 tempt you to strike 1 and pick (d).",
+   "unsure": "Unsure of 1? (c) or (d) left: attempt it, +0.83.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "time": 60,
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": true,
+     "left": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "c"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "75": {
+   "kind": "route",
+   "start": "Statement 2's \"most essential condition\": test it on the table.",
+   "steps": [
+    "State 4 grows 9.78% with tele-density under 6; State 14 has 97.9 yet grows 5.46%. 2 fails: (b) and (c) go.",
+    "1 speaks of investment and sustaining prosperity over time; a one-year table shows neither. Not valid. Answer (d)."
+   ],
+   "needs": "An assumption must rest on the data given; this table has no investment and no time.",
+   "watch": "Both sound like sensible policy; the question asks only what this table supports.",
+   "moves": [
+    "stay-in-passage",
+    "cut-twice"
+   ],
+   "time": 45,
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "76": {
+   "kind": "route",
+   "start": "Statement 2: the graph shows each tax's share of the total, not its amount.",
+   "steps": [
+    "A falling excise share can come from other taxes growing faster; it says nothing on whether manufacturing shrank. 2 is not valid: (b) and (c) go.",
+    "1: corporate tax climbs from about 10% to over 40%, while excise and customs fall from about 43% and 36% to under 20% each. Valid. Answer (a)."
+   ],
+   "needs": "Direct taxes: corporate and personal income tax. Indirect: excise, customs, service tax.",
+   "watch": "A falling share is not a falling amount.",
+   "moves": [
+    "cut-twice",
+    "stay-in-passage"
+   ],
+   "time": 45,
+   "judge": [
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "label": "1",
+     "truth": true,
+     "left": [
+      "a"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "77": {
+   "kind": "route",
+   "start": "Test each statement with one pair that fits x − y = 8.",
+   "steps": [
+    "1: x = 2, y = −6 fits, with y negative. False: (a) and (c) go.",
+    "2: x = 10, y = 2 fits, with y positive. False: (b) goes.",
+    "3: y = x − 8, so a negative x gives a more negative y. False too. Answer (d)."
+   ],
+   "needs": "One example that fits breaks a \"must\".",
+   "moves": [
+    "take-100"
+   ],
+   "time": 30,
+   "judge": [
+    {
+     "label": "1",
+     "truth": false,
+     "left": [
+      "b",
+      "d"
+     ]
+    },
+    {
+     "label": "2",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    },
+    {
+     "label": "3",
+     "truth": false,
+     "left": [
+      "d"
+     ]
+    }
+   ],
+   "status": "checked"
+  },
+  "78": {
+   "kind": "route",
+   "start": "The case against factory farming: cruelty, pandemics, drugs, and 15,000 litres of water per kilogram of meat.",
+   "steps": [
+    "(a) contradicts the critical tone; (b) brings in laws, never mentioned. Both go.",
+    "(c) demands an immediate stop, a prescription the passage does not make. It goes.",
+    "Its water use and harm make industrial meat's cost unsustainable. Answer (d)."
+   ],
+   "needs": "A crucial message stays as strong as the passage: it criticises, it does not order a ban.",
+   "watch": "(c) agrees with the passage's mood but goes further than it.",
+   "moves": [
+    "stay-in-passage"
+   ],
+   "status": "checked"
+  },
+  "79": {
+   "kind": "route",
+   "start": "The last sentence: prey and tigers can only disperse if corridors link protected areas.",
+   "steps": [
+    "(a) is too bleak; the passage offers corridors as the way out. It goes.",
+    "(c) more reserves would still be islands; (d) management is never discussed. Both go.",
+    "The tiger's trek, reserves as islands, a third of tigers outside them: all lead to corridors. Answer (b)."
+   ],
+   "needs": "Reserves are islands; tigers range widely; corridors connect them.",
+   "watch": "(c) answers \"too few tigers in reserves\" with more islands; the passage asks for links.",
+   "moves": [
+    "widest-supported"
+   ],
+   "status": "checked"
+  }
+ }
+}

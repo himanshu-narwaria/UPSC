@@ -237,3 +237,30 @@ so a rebuilt bank shows which ones.
   and checker briefs used are `work/quick-solve/CHECKER-BRIEF-MOCK.md` and the writer prompt in the spec's terms.
 - Six CSAT cards (2023 and 2024) had shipped with the GS guess figure (+0.67 for two left); the CSAT figure is
   +0.83. Corrected by third-reader edits, and `quick_check.py` now fails the other paper's figure.
+- **2022 and 2021 (10 December 2026)**, run together, a checker starting as each writer finished. 2022: 176 cards
+  (2 questions dropped by UPSC; 2022-gs-060 Arthashastra disputed and 2022-gs-062 tea states, whose explanation
+  still says "(check this)", have no card on purpose); 113 accepted, 63 fixed or replaced, 0 rejected, 1 third-reader edit
+  (2022-gs-076: a meeting count the checker had only from a search summary). 2021: 178 cards (1 dropped; 2021-gs-078
+  has no card, since nothing sound settles statement 1); 119 accepted, 59 fixed or replaced, 0 rejected. Blind answers matched on
+  170 of 176 and 169 of 178, the misses again contested keys and loose readings.
+- The script misread two 2022 forms, now fixed: a "NOT correct" ask that comes after the statements
+  (2022-csat-008), and "How many pairs are NOT correctly matched?" (2022-gs-070), which counts the false ones.
+- Give the writer's doubts to the checker only through `draft.json`, not in the launch prompt: one 2021 checker
+  said the prompt's notes hinted at the official reading before its blind pass.
+- **2020, 2019 and 2018 (10 December 2026)**, three years in one run, a checker starting as each writer finished.
+  2020: 178 cards (2 dropped by UPSC); 136 accepted, 42 fixed. 2019: 179 cards; 125 accepted, 55 fixed or
+  replaced. 2018: 178 cards; 138 accepted, 40 fixed or replaced, 1 rejected. Blind answers missed the key 9, 5
+  and 4 times, again on contested keys and loose readings; each miss became the card's `watch`.
+- No card, on purpose: 2019-gs-070 (nothing sound shows which Plan first made the financial sector integral),
+  2018-gs-035 (India's role in GACSA: no source found), 2018-csat-080 (the old explanation argued against the
+  official key; the explanation was rewritten to the key by one agent and checked by another, but a blind reader
+  still chose the other answer, so no card yet).
+- **2017 and 2016 (10 December 2026)**, which completes every year. 2017: 179 cards; 151 accepted, 28 fixed or
+  replaced, 1 rejected (2017-csat-076, disputed: D is as unavoidable as E, so only the key picks (b)). 2016: 180
+  cards; 141 accepted, 39 fixed or replaced. Blind answers missed the key 6 and 5 times. The 2016 sweater puzzle
+  (2016-csat-054, 055) ships although a blind reader chose (d): its key needs the usual reading that "neither B
+  nor Ribeiro" names two people and that a white sweater was worn, and the cards state that reading and why.
+- `third-reader.json` can now hold `"withhold": {id: why}` as well as `"items"`: the question gets no card and the
+  reason goes to `none.json` and the report (`withheldByThirdReader`).
+- The script now reads two more negative asks: "which would it not do?" (2020-gs-057) and "which cannot be
+  drawn/inferred?" (2019-csat-032). All accepted sets were rechecked after each change.

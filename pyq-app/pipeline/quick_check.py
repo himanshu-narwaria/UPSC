@@ -162,14 +162,23 @@ def stem_labels(stem):
 
 
 NEGATIVE_ASK = re.compile(r"\bnot\b[^.?\n]{0,60}\b(correct|valid|true|right|follow|reflect|support|infer)|\bincorrect\b"
-                          r"|\binvalid\b", re.I)
+                          r"|\binvalid\b"
+                          r"|\bnot\b\W{0,4}(do|be)\b"
+                          r"|\bcannot\b[^.?\n]{0,30}\b(drawn|inferred|follow|concluded|assumed)\b", re.I)  # 2019-csat-032  # "which would it not do?" (2020-gs-057)
 
 
 def negative_ask(stem):
     """A "which is NOT correct" question: the asking line before the numbered statements says so."""
-    lead = re.split(r"(?m)^\s*(?:\|\s*)?(?:\d+|I{1,3}|IV|V)\.\s", stem)[0]
-    lines = [x for x in lead.replace("*", "").split("\n") if x.strip()]
-    return bool(lines) and bool(NEGATIVE_ASK.search(lines[-1]))
+    parts = re.split(r"(?m)^\s*(?:\|\s*)?(?:\d+|I{1,3}|IV|V)\.\s", stem)
+    lines = [x for x in parts[0].replace("*", "").split("\n") if x.strip()]
+    if lines and NEGATIVE_ASK.search(lines[-1]):
+        return True
+    # the asking line can come after the statements ("Which of the above statements are not correct?", 2022-csat-008):
+    # the last line of the stem, when it is not itself a statement
+    if len(parts) > 1:
+        tail = [x for x in parts[-1].replace("*", "").split("\n") if x.strip()]
+        return len(tail) > 1 and bool(NEGATIVE_ASK.search(tail[-1]))
+    return False
 
 
 def sr_implies(options):
@@ -313,7 +322,9 @@ def replay(q, card):
                 return False
             left = [o for o in sorted(q["options"]) if possible(imp[o])]
         elif kind == "count":
-            true_so_far = sum(1 for v in judged.values() if v)
+            # "How many pairs are NOT correctly matched?" (2022-gs-070) counts the false ones
+            counted = not negative_ask(q["stem"])
+            true_so_far = sum(1 for v in judged.values() if v == counted)
             open_ = len(labels) - len(judged)
             left = [o for o in sorted(q["options"]) if true_so_far <= imp[o] <= true_so_far + open_]
         else:

@@ -212,7 +212,7 @@ For whoever maintains it:
   guesses. That revision comes ten a day, most urgent first (by how late each is relative to its gap), and
   shows on Today and on Revise as well as on its own page (*Due for revision*). A report you export from *Me*
   is read by `pipeline/option_flags.py`, checked, and answered: fixed, or left with the reason.
-- **Quick solve** (2023 to 2026 papers so far, 714 questions): after you answer, a short card above the explanation
+- **Quick solve** (every paper from 2016 to 2026: 1,962 of the 1,980 questions; the rest were dropped by UPSC or have no sound route): after you answer, a short card above the explanation
   gives the fastest sound route to the answer: what to judge first, what each step rules out, the facts it stands
   on, the trap, what partial knowledge still buys under negative marking, and the named solving move (23 of them,
   each with how it works and when it fails). CSAT maths, reasoning and data cards give a time target and, in

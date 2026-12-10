@@ -7,7 +7,8 @@ Writes  data/quick-solve/<year>-gs.json and <year>-csat.json (checked cards only
         paper's in data/mock-papers/quick-solve/<mock>.json),
         work/quick-solve/<year>/none.json (every question without a card, with the reason),
         work/quick-solve/<year>/report.json (counts, cards the checker changed, blind misses, explanation errors).
-Optional   work/quick-solve/<year>/third-reader.json: wording edits by the session running the stage, applied last.
+Optional   work/quick-solve/<year>/third-reader.json: wording edits by the session running the stage, applied last
+           ("items"), and cards it withholds ("withhold": {id: why}).
 Optional   work/quick-solve/<year>/added-lines.json: lines added to finished cards in a later checked round (written
            by one agent, checked by another, e.g. the December 2026 "If you are not sure" lines), applied after that.
 A card ships only with an accept, fix or replace verdict and only if quick_check passes on the shipped version.
@@ -38,10 +39,11 @@ def main():
     shipped = {k: {} for k in keys}
     none = {k: {} for k in keys}
     report = {"run": year, "groups": {}, "changedByChecker": [], "blindMisses": [], "explanationErrors": [],
-              "writerDoubts": [], "rejected": [], "changedByThirdReader": [], "addedLater": []}
+              "writerDoubts": [], "rejected": [], "changedByThirdReader": [], "withheldByThirdReader": [], "addedLater": []}
     # wording edits by the session running the stage, after reading every card a checker changed (spec, "Accepting")
     third_file = load(WORK / year / "third-reader.json", {}) or {}
     third = third_file.get("items", {})
+    withheld = third_file.get("withhold", {})  # qid -> why no card ships (the route would lean on the key)
     for qid, err in (third_file.get("explanationErrors") or {}).items():
         report["explanationErrors"].append({"id": qid, "by": "third reader", "note": err})
     added = (load(WORK / year / "added-lines.json", {}) or {}).get("items", {})
@@ -103,6 +105,11 @@ def main():
             else:
                 none[key][num] = f"unknown verdict {verdict!r}"
                 counts["rejected"] += 1
+                continue
+            if qid in withheld:
+                none[key][num] = f"third reader: {withheld[qid]}"
+                report["withheldByThirdReader"].append({"id": qid, "why": withheld[qid], "card": card})
+                counts["withheld"] += 1
                 continue
             if qid in third:
                 report["changedByThirdReader"].append({"id": qid, "before": card, "edit": third[qid]})
