@@ -129,6 +129,11 @@ and why tempting wrong ones are wrong. End with one line naming the UPSC source,
   `asOf` ("November 2026"). Prefer asking stable facts about such items (founding, purpose, location, parent
   body) over volatile ones (latest rank, current count).
 - If the source question's note looks doubtful, do not build on the doubtful part.
+- Never a basis (learnt in 2021): Wikipedia, a search snippet, a page's AI-written summary (Britannica now
+  shows "Quick Summary" and "Top Questions" blocks marked "AI can make mistakes": use only the signed article
+  text; a Britannica page with no article is not a basis). Counts
+  that differ between references (species in a family, caves at a site) stay out of statements and are hedged
+  or left out of explanations.
 
 ## Output (writer)
 

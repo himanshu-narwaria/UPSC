@@ -15,7 +15,7 @@ const empty = { version: 1 as const, attempts: [], q: {}, mocks: [] }
 describe('statement reasons', () => {
   it('most statements explain themselves; reasons recovered from the explanations read properly', () => {
     const items = bank.questions.flatMap((x) => x.statements?.items ?? [])
-    expect(items.length).toBe(1926)
+    expect(items.length).toBe(1930) // 2023-gs-038 gained 4 (disputed, so the drill skips them)
     expect(items.filter((i) => !i.why).length).toBeLessThanOrEqual(70)
     expect(q('2016-gs-028').statements!.items[0].why).toMatch(/^Tributary\. It joins the Siang/)
     expect(q('2020-gs-084').statements!.items[0].why).toMatch(/^Cassava is allowed/)
