@@ -1,0 +1,65 @@
+{
+ "op-2021-gs-078-1-1": {
+  "fixed": {
+   "facts": [
+    {
+     "claim": "N. Gopalaswami Ayyangar prepared the Report on the Reorganisation of the Machinery of Government (1949); among its recommendations, Ministries and Departments dealing with economic and social services should be grouped together in four Bureaus.",
+     "basis": "Ministry of Home Affairs, Report 1950-51, Part I para 1 ('the Report on the Reorganisation of the Machinery of Government prepared by the Hon'ble Shri N. Gopalaswami Ayyangar') and Appendix I (summary of its recommendations and the Cabinet decisions), Internet Archive copy of https://www.mha.gov.in/sites/default/files/REPORT_1950_51_12022021.pdf (opened 22 December 2026)"
+    },
+    {
+     "claim": "In March 1954 an Organisation and Method (O&M) Division was set up in the Cabinet Secretariat as a follow-up on one of the recommendations made by Paul H. Appleby.",
+     "basis": "Department of Administrative Reforms and Public Grievances, 'About the Department', https://darpg.gov.in/en/about-us (text read through the site's content feed, 18 December 2026)"
+    },
+    {
+     "claim": "The First Administrative Reforms Commission (1966) was chaired first by Morarji Desai and then by K. Hanumanthaiya; the Second Administrative Reforms Commission (2005) was chaired by Veerappa Moily.",
+     "basis": "Dr MCR HRD Institute of Telangana, 'History of Administrative Reforms in Independent India', https://www.mcrhrdi.gov.in/fcg/fbf-week3/History%20of%20Administrative%20Reforms%20in%20Independent%20India(2).pdf (opened 18 December 2026)"
+    }
+   ]
+  },
+  "reason": "Reviewed 22 Dec 2026, sources only: the checker could open no official page for pair 1 and cited Wikipedia, which the spec does not allow. The Home Ministry's 1950-51 report names Ayyangar as the author and lists the recommendation to group ministries. Stem, pairs, key and explanation unchanged."
+ },
+ "op-2021-gs-091-a-1": {
+  "verdict": "reject",
+  "problems": "Repeats op-2021-gs-096-1-1: three of its four statements test the same clauses of Article 18 (18(1), 18(2), 18(3)). The other is kept because Article 18 is its item.",
+  "reason": "Reviewed 22 Dec 2026: overlap across two groups of the same year, pointed out by the current-ir checker. Facts and key are right."
+ },
+ "op-2021-gs-073-c-1": {
+  "blindAnswer": "a",
+  "fixed": {
+   "stem": "With reference to radio collars used for tracking wild animals, consider the following statements:\n\n1. A VHF collar gives out a radio signal on a fixed frequency, which is picked up with a receiver and a directional antenna.\n\n2. A GPS collar can send the animal's location data through a satellite.\n\n3. Under the Wild Life (Protection) Act, 1972, a permit to capture a tiger for scientific research can be granted only with the previous permission of the Central Government.\n\nWhich of the statements given above is/are correct?",
+   "explanation": "A radio collar lets researchers follow an animal's movements without keeping it in sight.\n\n- **1 is correct.** Each VHF collar transmits at its own frequency. A tracker with a receiver and a directional antenna takes bearings from different places; the animal is where they cross.\n- **2 is correct.** A GPS collar fixes its own position and can send the location data by satellite.\n- **3 is correct.** An animal is captured before a collar is fitted, and 'hunting' in the Act includes capturing. Section 12 lets the Chief Wild Life Warden permit hunting for scientific research, but for a Schedule I animal such as the tiger only with the previous permission of the Central Government.\n\nHence 1, 2 and 3, (a).\n\n*Made from option (c) of UPSC 2021 GS Q73.*",
+   "facts": [
+    {
+     "claim": "In radio telemetry an animal wears a transmitter collar that emits a signal at a specific frequency (each animal is given a unique frequency); researchers use a receiver and a directional antenna and take bearings from different locations, whose intersection gives the position of the animal.",
+     "basis": "US National Park Service, Santa Monica Mountains, bobcat telemetry page, https://www.nps.gov/samo/learn/nature/bobcattelemetry.htm (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "GPS collars send location data via satellite, while VHF (very high frequency) collars are tracked from the ground or air.",
+     "basis": "US National Park Service, Yellowstone, wolf management page, https://www.nps.gov/yell/learn/management/wolf.htm (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "An animal wearing a VHF radio transmitter can be tracked by a person on the ground or in the air using a receiver and directional antenna. A GPS unit is a receiver: it connects with an array of satellites, calculates the animal's location and stores it; many such collars must be retrieved to get the data, which is why statement 2 says a GPS collar 'can' send its data through a satellite.",
+     "basis": "Alaska Department of Fish and Game, 'Collaring Wildlife' (Alaska Fish and Wildlife News, April 2007), https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=282 (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "Section 12: the Chief Wild Life Warden may grant a permit to hunt a wild animal for education, scientific research or scientific management, but no such permit shall be granted in respect of any wild animal specified in Schedule I except with the previous permission of the Central Government, and in respect of any other wild animal except with the previous permission of the State Government. Section 2(16)(b): 'hunting' includes capturing, coursing, snaring, trapping, driving or baiting any wild or captive animal. The tiger (Panthera tigris) is listed in Schedule I, Part A (Mammals), at serial 49, and the leopard (Panthera pardus) at serial 43. Section 11(1)(a) is a separate power: the Chief Wild Life Warden may permit the hunting of a Schedule I animal that has become dangerous to human life or is disabled or diseased beyond recovery.",
+     "basis": "Wild Life (Protection) Act, 1972, text on India Code (as on 5 June 2025; its list of amending Acts ends with Act 18 of 2022), https://indiacode.gov.in/server/api/core/bitstreams/54c8b59c-9733-41cd-840f-d00fef114c36/content (opened 22 Dec 2026), Sections 2(16), 11 and 12 and Schedule I"
+    },
+    {
+     "claim": "No central Act amending the Wild Life (Protection) Act, 1972 after the Amendment Act of 2022 (18 of 2022) was found as of 22 December 2026: India Code lists amending Acts for it only up to 2022; the PRS lists of Acts of Parliament for 2025 and 2026 have none; the PRS bill tracker shows no Wild Life Bill after the 2021 Bill; and the Jan Vishwas (Amendment of Provisions) Act, 2026 (No. 8 of 2026), which amends many central Acts, does not mention this Act.",
+     "basis": "India Code, https://indiacode.gov.in (amendment Acts listed for the Wild Life (Protection) Act); PRS Legislative Research, https://prsindia.org/acts/parliament and https://prsindia.org/billtrack; Gazette copy of Act No. 8 of 2026 at https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf (all opened 22 Dec 2026)"
+    },
+    {
+     "claim": "Research that involves capture, handling and collection of biological samples from any species listed in Schedule I needs permission from the Director (Wildlife Preservation), Government of India; in other cases the Chief Wildlife Wardens permit research.",
+     "basis": "Ministry of Environment and Forests, 'Guidelines for Scientific Research in the Wildlife Protected Areas' (the copy is undated; it was framed after the Ministry's notification of 24 October 2005), paragraph 4.1, https://moef.gov.in/uploads/2018/03/guidelines_scientific.pdf (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "An animal is captured before a collar is fitted: a straying tiger is to be 'captured through immobilization for release in low density area of a nearby tiger reserve/protected area after radio collaring'.",
+     "basis": "National Tiger Conservation Authority, standard operating procedure on straying tigers (letter No. 15-37/2012-NTCA, 30 January 2013), paragraph (o), copy at https://www.mpforest.gov.in/img/files/G_SOP_Arising_Straying_Tiger.pdf (opened 22 Dec 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  "reason": "Reviewed 22 Dec 2026: the first checker narrowed statement 3 from 'a Schedule I animal' to 'a tiger', so a second independent checker answered the new version blind: a, equal to the key, and confirmed it on the India Code text of the Act. The note on the 2026 Maharashtra Bill (leopards only, status not confirmed) is left out of the explanation."
+ }
+}

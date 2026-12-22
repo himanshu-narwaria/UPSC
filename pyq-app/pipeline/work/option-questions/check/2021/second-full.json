@@ -1,0 +1,48 @@
+[
+ {
+  "id": "op-2021-gs-073-c-1",
+  "primary": "2021-gs-073:c",
+  "role": "wrong-option",
+  "itemText": "radio collars for wildlife tracking",
+  "alsoUses": [],
+  "subject": "environment",
+  "topic": "india-env-laws-bodies",
+  "format": "statements-code",
+  "stem": "With reference to radio collars used for tracking wild animals, consider the following statements:\n\n1. A VHF collar gives out a radio signal on a fixed frequency, which is picked up with a receiver and a directional antenna.\n\n2. A GPS collar can send the animal's location data through a satellite.\n\n3. Under the Wild Life (Protection) Act, 1972, a permit to capture a tiger for scientific research can be granted only with the previous permission of the Central Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 only"
+  },
+  "answer": "a",
+  "explanation": "A radio collar lets researchers follow an animal's movements without keeping it in sight.\n\n- **1 is correct.** Each VHF collar transmits at its own frequency. A tracker with a receiver and a directional antenna takes bearings from different places; the animal is where they cross.\n- **2 is correct.** A GPS collar fixes its own position and can send the location data by satellite.\n- **3 is correct.** An animal is captured before a collar is fitted, and 'hunting' in the Act includes capturing. Section 12 lets the Chief Wild Life Warden permit hunting for scientific research, but for a Schedule I animal such as the tiger only with the previous permission of the Central Government. (A Bill passed by the Maharashtra legislature in March 2026 sought State Government permission instead for leopards there.)\n\nHence 1, 2 and 3, (a).\n\n*Made from option (c) of UPSC 2021 GS Q73.*",
+  "facts": [
+   {
+    "claim": "In radio telemetry an animal wears a transmitter collar that emits a signal at a specific frequency; researchers use a receiver and a directional antenna and take bearings from different locations, whose intersection gives the position of the animal.",
+    "basis": "US National Park Service, Santa Monica Mountains, bobcat telemetry page, https://www.nps.gov/samo/learn/nature/bobcattelemetry.htm (opened 22 Dec 2026)"
+   },
+   {
+    "claim": "GPS collars send location data via satellite, while VHF collars are tracked from the ground or air.",
+    "basis": "US National Park Service, Yellowstone, wolf management page, https://www.nps.gov/yell/learn/management/wolf.htm (opened 22 Dec 2026)"
+   },
+   {
+    "claim": "Section 12: the Chief Wild Life Warden may grant a permit to hunt a wild animal for education, scientific research or scientific management, but no such permit shall be granted in respect of any wild animal specified in Schedule I except with the previous permission of the Central Government, and in respect of any other wild animal except with the previous permission of the State Government. Section 2(16)(b): 'hunting' includes capturing, coursing, snaring, trapping, driving or baiting any wild or captive animal. The tiger (Panthera tigris) is listed in Schedule I, Part A (Mammals), at serial 49.",
+    "basis": "Wild Life (Protection) Act, 1972, text on India Code (as on 5 June 2025), https://indiacode.gov.in/server/api/core/bitstreams/54c8b59c-9733-41cd-840f-d00fef114c36/content (opened 22 Dec 2026), Sections 2(16) and 12 and Schedule I"
+   },
+   {
+    "claim": "Research that involves capture, handling and collection of biological samples from any species listed in Schedule I needs permission from the Director (Wildlife Preservation), Government of India; in other cases the Chief Wildlife Wardens permit research.",
+    "basis": "Ministry of Environment and Forests, 'Guidelines for Scientific Research in the Wildlife Protected Areas' (2006), paragraph 4.1, https://moef.gov.in/uploads/2018/03/guidelines_scientific.pdf (opened 22 Dec 2026)"
+   },
+   {
+    "claim": "An animal is captured before a collar is fitted: a straying tiger is to be 'captured through immobilization for release in low density area of a nearby tiger reserve/protected area after radio collaring'.",
+    "basis": "National Tiger Conservation Authority, standard operating procedure on straying tigers (letter No. 15-37/2012-NTCA, 30 January 2013), copy at https://www.mpforest.gov.in/img/files/G_SOP_Arising_Straying_Tiger.pdf (opened 22 Dec 2026)"
+   },
+   {
+    "claim": "The Wild Life (Protection) (Maharashtra Amendment) Bill, 2026 (L.A. Bill No. XXIV of 2026; introduced on 17 March 2026, passed by the Legislative Assembly on 18 March 2026 and by the Legislative Council on 23 March 2026) seeks to amend the proviso to Section 12, in its application to Maharashtra, so that a permit for the leopard needs the previous permission of the State Government and not of the Central Government. Its Statement of Objects and Reasons reads Section 12 as letting the Chief Wild Life Warden, with the previous permission of the Central Government, grant a permit 'for hunting (which includes capture and relocation)' of a Schedule I animal. Whether the Bill has received the President's assent and come into force could not be confirmed (December 2026).",
+    "basis": "Maharashtra Legislature Secretariat, L.A. Bill No. XXIV of 2026 as passed by both Houses, on https://mls.org.in (opened 22 Dec 2026); the Bill as introduced, with its Statement of Objects and Reasons (Maharashtra Government Gazette, 17 March 2026), copy at PRS Legislative Research, https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Bill24of2026MH.pdf (opened 22 Dec 2026)"
+   }
+  ],
+  "asOf": "December 2026"
+ }
+]

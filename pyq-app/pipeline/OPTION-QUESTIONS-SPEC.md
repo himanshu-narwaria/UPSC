@@ -190,6 +190,9 @@ fact check (the checker does that, for the critic's lines too).
   must be replaced, the checker rejects, or a second checker answers the fixed version blind before it goes in.
   A blind miss the checker then resolves in favour of the key goes to a second blind checker too: if that one also
   misses, the question misleads and stays rejected; if it agrees, record it in `check/<year>/overrides.json`.
+- **Across groups (learnt in 2021).** Groups are written apart, so two can test the same facts (Article 18 came up
+  in polity and in current affairs). The last checker compares its group with the year's other drafts; where most
+  statements repeat, keep the question that is closest to its item and reject the other in `overrides.json`.
 
 ## Revising an accepted year (a reviser agent)
 
@@ -354,4 +357,5 @@ The December 2026 audit of all 570 questions: 102 flagged (14 outright, 88 parti
 `work/option-questions/leak-report.json`. The 2024 questions (added 6 December 2026) were judged by their checkers
 instead: of the 274 accepted, 3 outright and 28 partial leaks were recorded (`leak` in each verdict). The 2023 questions
 (added 9 December 2026, the first year through the critic): of the 260 accepted, 0 outright and 20 partial. The 2022 questions (added 9 December 2026): of the 253 accepted,
-0 outright and 14 partial (the checkers removed 3 outright leaks by trimming stems).
+0 outright and 14 partial (the checkers removed 3 outright leaks by trimming stems). The 2021 questions (added
+22 December 2026): of the 285 accepted, 0 outright and 20 partial.

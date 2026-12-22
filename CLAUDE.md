@@ -98,10 +98,9 @@ Follow the stage's `pipeline/*-SPEC.md`. What experience added:
 
 ## Open items (as of December 2026; check before relying on them)
 
-- From the options: 2026 back to 2022 done (2023 and 2022 also went through the critic stage); 2021 back to 2016 to do, newest first.
-  2021 in progress (18 Dec 2026, not in the app): env-geo, economy and history-culture checked; polity and
-  current-ir checkers and the sci-tech critic stopped on the Fable limit, to resume (files in
-  `pipeline/work/option-questions/*/2021/`, kept out of git until finished).
+- From the options: 2026 back to 2021 done (2023, 2022 and 2021 also went through the critic stage); 2020 back to 2016
+  to do, newest first. 2021 (285 questions) was finished on 22 Dec 2026; samples: `pyq-app/docs/from-the-options/SAMPLES-2021.md`.
+  A year of about 285 questions used up a week's Fable limit with writers, critics and checkers all on Fable.
 - Quick solve (the fastest sound route to the answer, for all 1,980 UPSC questions; brief `QUICK-SOLVE-PROMPT.md`,
   rules `pipeline/QUICK-SOLVE-SPEC.md`): 2026 back to 2023 done 10 Dec 2026 (179 + 180 + 177 + 178 cards, in
   the app, pushed and live 10 Dec 2026 as d83c07b). 2022 and 2021 done 10 Dec 2026 (176 + 178 cards), and 2020, 2019, 2018

@@ -1,0 +1,1179 @@
+{
+ "year": 2021,
+ "group": "sci-tech",
+ "questions": [
+  {
+   "id": "op-2021-gs-065-1-1",
+   "primary": "2021-gs-065:1",
+   "role": "true-statement",
+   "itemText": "Genetic engineering is applied in the development of these vaccines.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to recombinant vector vaccines, consider the following statements:\n\n1. Such a vaccine carries ready-made antigen proteins of the disease-causing germ, not the genetic instructions for making them.\n\n2. In a non-replicating viral vector vaccine, genes that the carrier virus needs in order to multiply have been removed.\n\n3. A vaccine of this kind has been licensed for use against Ebola.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "2 and 3 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "A recombinant vector vaccine uses a harmless virus as a carrier (vector) to take a gene of the disease-causing germ into the body's cells, which then make the antigen themselves.\n\n- **1 is not correct.** What the vaccine delivers is the genetic code for the antigen, carried inside the vector. The body's cells read this code and make the antigen.\n- **2 is correct.** In a non-replicating vector, the key genes the virus needs to multiply have been removed in the laboratory, so it cannot spread in the body.\n- **3 is correct.** Ervebo (rVSV-ZEBOV), a vaccine against Ebola, uses a recombinant vesicular stomatitis virus as its carrier and was approved across Europe in 2019. Another viral vector vaccine against Ebola was licensed by the European Medicines Agency in 2020.\n\nHence 2 and 3 only, (a).\n\n*Made from statement 1 of UPSC 2021 GS Q65.*",
+   "facts": [
+    {
+     "claim": "Viral vector vaccines use harmless viruses to deliver the genetic code of the target vaccine antigens to cells of the body, and the body's own cells then produce the antigens.",
+     "basis": "Oxford Vaccine Group, Vaccine Knowledge Project, 'Types of vaccine', https://vaccineknowledge.ox.ac.uk/types-of-vaccine (opened 22 Dec 2026); Gavi, the Vaccine Alliance, 'What are viral vector-based vaccines and how could they be used against COVID-19?', https://www.gavi.org/vaccineswork/what-are-viral-vector-based-vaccines-and-how-could-they-be-used-against-covid-19 (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "In non-replicating viral vectors, key viral genes that enable the virus to replicate have been removed in the laboratory.",
+     "basis": "Oxford Vaccine Group, Vaccine Knowledge Project, 'Types of vaccine', https://vaccineknowledge.ox.ac.uk/types-of-vaccine (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "Ervebo (rVSV-ZEBOV), a vaccine to prevent Ebola, uses a recombinant vesicular stomatitis virus (a replicating viral vector) and was approved across Europe for use in 2019; another viral vectored vaccine developed to prevent Ebola (a non-replicating one) was licensed for use by the European Medicines Agency in July 2020.",
+     "basis": "Oxford Vaccine Group, Vaccine Knowledge Project, 'Types of vaccine', https://vaccineknowledge.ox.ac.uk/types-of-vaccine, section on viral vectored vaccines (opened 22 Dec 2026); Gavi, the Vaccine Alliance, 'What are viral vector-based vaccines and how could they be used against COVID-19?', https://www.gavi.org/vaccineswork/what-are-viral-vector-based-vaccines-and-how-could-they-be-used-against-covid-19 ('An example of a viral vector vaccine is the rVSV-ZEBOV vaccine against Ebola'; opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-065-2-1",
+   "primary": "2021-gs-065:2",
+   "role": "true-statement",
+   "itemText": "Bacteria and viruses are used as vectors.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "stem": "The adenovirus used in the Oxford–AstraZeneca COVID-19 vaccine was taken from chimpanzees, not from humans. What is the main reason for this choice?",
+   "options": {
+    "a": "Most people have no existing antibodies against it that could weaken the vaccine",
+    "b": "It multiplies rapidly in human cells, so that one small dose gives lasting protection",
+    "c": "It is a close relative of the coronaviruses and already has a similar spike protein",
+    "d": "Human adenoviruses have RNA genomes, into which the spike gene cannot be inserted"
+   },
+   "answer": "a",
+   "explanation": "In this vaccine a harmless adenovirus is the carrier (vector) that takes the gene for the coronavirus spike protein into human cells. Many people have been infected by common human adenoviruses and carry antibodies that neutralise them; these would also act against a vaccine built on such a virus and reduce its potency. An adenovirus of chimpanzee origin (ChAdOx1) is new to the human immune system, so this problem is largely avoided. Hence (a).\n\n- **(b)** The vector is non-replicating: the genes it needs to multiply have been removed.\n- **(c)** Adenoviruses are DNA viruses and are not related to coronaviruses, which are RNA viruses. The spike gene is put into the vector by genetic engineering.\n- **(d)** Human adenoviruses also have double-stranded DNA genomes.\n\n*Made from statement 2 of UPSC 2021 GS Q65.*",
+   "facts": [
+    {
+     "claim": "Humans possess significant titres of neutralising antibodies to common human adenovirus serotypes, which reduce the potency of vaccines based on them; this is why vectors of chimpanzee origin were developed. The chimpanzee adenovirus vector ChAdY25-E was renamed ChAdOx1.",
+     "basis": "Dicks et al. (Jenner Institute, University of Oxford), 'A Novel Chimpanzee Adenovirus Vector with Low Human Seroprevalence', PLoS ONE 2012, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040385 (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "The Oxford-AstraZeneca COVID-19 vaccine uses the non-replicating viral vector ChAdOx1.",
+     "basis": "Oxford Vaccine Group, Vaccine Knowledge Project, 'Types of vaccine', https://vaccineknowledge.ox.ac.uk/types-of-vaccine (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "Adenoviruses have linear double-stranded DNA genomes; coronaviruses are enveloped, positive-sense RNA viruses.",
+     "basis": "International Committee on Taxonomy of Viruses (ICTV) Report, chapters Adenoviridae and Coronaviridae, https://ictv.global/report/chapter/adenoviridae/adenoviridae and https://ictv.global/report/chapter/coronaviridae/coronaviridae (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-066-1-1",
+   "primary": "2021-gs-066:1",
+   "role": "true-statement",
+   "itemText": "Passing on mitochondrial diseases from parent to child can be prevented by mitochondrial replacement therapy either before or after in vitro fertilization of egg.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to mitochondrial donation treatment (also called mitochondrial replacement therapy), consider the following statements:\n\n1. The child gets its nuclear genetic material from its parents and its mitochondria from a donor's egg.\n\n2. The donor's mitochondria contribute about half of the child's genes.\n\n3. The United Kingdom was the first country in the world to regulate this treatment.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1 and 3 only"
+   },
+   "answer": "d",
+   "explanation": "Mitochondrial donation lets a woman with faulty mitochondria have a child without passing them on. The parents' nuclear genetic material is moved into a donor's egg or embryo that has healthy mitochondria. This is done before fertilisation in maternal spindle transfer and after it in pronuclear transfer.\n\n- **1 is correct.** The nuclear genes come from the parents; only the mitochondria come from the donor.\n- **2 is not correct.** Mitochondria hold very few genes. The donor's share is less than 1% of the child's genetic material.\n- **3 is correct.** The UK Parliament legalised the treatment in 2015, and the UK is the first country to regulate it.\n\nHence 1 and 3 only, (d).\n\n*Made from statement 1 of UPSC 2021 GS Q66.*",
+   "facts": [
+    {
+     "claim": "In both approved techniques (maternal spindle transfer and pronuclear transfer), eggs or embryos are created using the intended parents' nuclear genetic material and healthy donated mitochondria. In MST the nuclear material is moved between eggs, which are then fertilised; in PNT the eggs are fertilised first and the nuclear material is moved between embryos.",
+     "basis": "Human Fertilisation and Embryology Authority (UK regulator), 'Mitochondrial donation treatment', https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "The donor's mitochondrial DNA makes up less than 1% of the child's genetics.",
+     "basis": "Human Fertilisation and Embryology Authority (UK regulator), 'Mitochondrial donation treatment', https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "In 2015 the UK Parliament decided to legalise mitochondrial donation, and the UK is the first country in the world to regulate it (the first to permit it by law).",
+     "basis": "Human Fertilisation and Embryology Authority (UK regulator), 'Mitochondrial donation treatment', https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/ (opened 18 Dec 2026); HFEA, 'Statement on mitochondrial donation' (2015: 'Parliament has decided today to permit the use of mitochondrial donation ... Britain is the first country in the world to permit this treatment'), https://www.hfea.gov.uk/about-us/news-and-press-releases/2015/statement-on-mitochondrial-donation/ (opened 18 Dec 2026); Newcastle University Press Office, 'World first IVF technique led by Newcastle University' ('the UK became the first country to approve laws to allow the use of' the technique), https://www.ncl.ac.uk/press/articles/archive/2015/10/worldfirstledbynewcastleuniversity (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-066-2-1",
+   "primary": "2021-gs-066:2",
+   "role": "true-statement",
+   "itemText": "A child inherits mitochondrial diseases entirely from mother and not from father.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to mitochondria, consider the following statements:\n\n1. They are the sites of aerobic respiration and produce cellular energy in the form of ATP.\n\n2. They are found in the cells of bacteria as well as in those of plants and animals.\n\n3. They have their own DNA and ribosomes.\n\n4. New mitochondria are formed by the division of existing ones.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 and 4 only",
+    "c": "1, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "c",
+   "explanation": "Mitochondria are double membrane-bound organelles, called the 'power houses' of the cell.\n\n- **1 is correct.** They are the sites of aerobic respiration and produce energy as ATP.\n- **2 is not correct.** Bacteria are prokaryotes, whose cells have no membrane-bound organelles such as mitochondria.\n- **3 is correct.** The matrix has a single circular DNA molecule, some RNA and ribosomes (70S), so mitochondria make some of their own proteins.\n- **4 is correct.** Mitochondria divide by fission.\n\nHence 1, 3 and 4 only, (c). Because a child's mitochondria, with their DNA, come from the mother's egg, mitochondrial DNA is used to trace maternal ancestry.\n\n*Made from statement 2 of UPSC 2021 GS Q66.*",
+   "facts": [
+    {
+     "claim": "Mitochondria are double membrane-bound; they are the sites of aerobic respiration and produce cellular energy in the form of ATP ('power houses'); the matrix has a single circular DNA molecule, a few RNA molecules and ribosomes (70S); mitochondria divide by fission.",
+     "basis": "NCERT Biology Class 11, chapter 'Cell: The Unit of Life' (section on mitochondria)"
+    },
+    {
+     "claim": "Cells are prokaryotic or eukaryotic according to the absence or presence of a membrane-bound nucleus and other organelles; prokaryotes (which include bacteria) have no membrane-bound organelles.",
+     "basis": "NCERT Biology Class 11, chapter 'Cell: The Unit of Life' (summary and prokaryotic cells), with chapter 'Biological Classification' (bacteria under Monera)"
+    },
+    {
+     "claim": "Offspring inherit mitochondria, and so mitochondrial DNA, from their mother; mitochondrial DNA can be used to track ancestry.",
+     "basis": "National Human Genome Research Institute (US NIH), Talking Glossary, Mitochondrial DNA, https://www.genome.gov/genetics-glossary/Mitochondrial-DNA (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-067-a-1",
+   "primary": "2021-gs-067:a",
+   "role": "wrong-option",
+   "itemText": "clonal propagation of crop plants",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "stem": "Seed saved from a hybrid crop does not keep the hybrid's characters in the next generation, so farmers have to buy fresh hybrid seed every year. Which one of the following, if brought into hybrid varieties, would let a hybrid be multiplied as a clone through its own seed?",
+   "options": {
+    "a": "Parthenocarpy",
+    "b": "Apomixis",
+    "c": "Emasculation",
+    "d": "Self-incompatibility"
+   },
+   "answer": "b",
+   "explanation": "Apomixis is the formation of seeds without fertilisation, a form of asexual reproduction that mimics sexual reproduction. The embryo is a copy of the mother plant, so the characters of a hybrid do not segregate in its progeny. If hybrids are made into apomicts, farmers can keep using seed from their own hybrid crop year after year. Hence (b).\n\n- **(a)** Parthenocarpy is the development of fruit without fertilisation; such fruits are seedless, as in banana.\n- **(c)** Emasculation is the removal of anthers from a flower bud before artificial crossing.\n- **(d)** Self-incompatibility is a genetic mechanism that stops a plant's own pollen from fertilising its ovules.\n\n*Made from option (a) of UPSC 2021 GS Q67.*",
+   "facts": [
+    {
+     "claim": "Apomixis is the production of seeds without fertilisation, a form of asexual reproduction that mimics sexual reproduction. Hybrid seeds have to be produced every year because the progeny of hybrids segregate; if hybrids are made into apomicts there is no segregation of characters and farmers can keep using the hybrid seeds year after year.",
+     "basis": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants' (apomixis and polyembryony)"
+    },
+    {
+     "claim": "Parthenocarpic fruits develop without fertilisation and are seedless (banana); emasculation is the removal of anthers from the flower bud; self-incompatibility is a genetic mechanism that prevents self-pollen from fertilising the ovules.",
+     "basis": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-067-b-1",
+   "primary": "2021-gs-067:b",
+   "role": "correct-option",
+   "itemText": "developing genetically modified crop plants",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to the Bt toxin, which protects crops such as Bt cotton from certain insect pests, consider the following statements:\n\n1. Most Bt toxins act only against particular groups of insects.\n\n2. The toxin is made in an inactive form and becomes active in the alkaline gut of the insect.\n\n3. Once active, the toxin kills the insect by damaging its nervous system.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "Bt toxin is an insect-killing protein of the bacterium *Bacillus thuringiensis*; its genes (*cry* genes) have been put into crops such as cotton.\n\n- **1 is correct.** Most Bt toxins are insect-group specific. The proteins of *cryIAc* and *cryIIAb* control cotton bollworms, and that of *cryIAb* controls the corn borer.\n- **2 is correct.** The toxin exists as an inactive protoxin. In the alkaline gut of the insect its crystals dissolve and it turns into the active form, which is why it does not kill the bacterium itself.\n- **3 is not correct.** The active toxin binds to cells lining the midgut and makes pores in them. The cells swell and burst, and the insect dies.\n\nHence 1 and 2 only, (a).\n\n*Made from option (b) of UPSC 2021 GS Q67.*",
+   "facts": [
+    {
+     "claim": "Bt toxin is produced by the bacterium Bacillus thuringiensis and most Bt toxins are insect-group specific; the proteins encoded by cryIAc and cryIIAb control cotton bollworms and that of cryIAb controls corn borer.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications' (Bt cotton; golden rice; pest resistant plants)"
+    },
+    {
+     "claim": "The Bt toxin protein exists as inactive protoxins; once an insect ingests it, it is converted into an active form by the alkaline pH of the gut, which solubilises the crystals. The activated toxin binds to the surface of midgut epithelial cells and creates pores that cause cell swelling and lysis and eventually the death of the insect.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications' (Bt cotton; golden rice; pest resistant plants)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-067-b-2",
+   "primary": "2021-gs-067:b",
+   "role": "correct-option",
+   "itemText": "developing genetically modified crop plants",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Genetically modified plant | Trait given by the genetic change |\n|---|---|---|\n| 1. | Bt cotton | Resistance to bollworms |\n| 2. | Golden rice | Grain enriched with iron |\n| 3. | Tobacco modified using RNA interference | Tolerance to drought |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "Genetic modification has been used to make crops resist pests and to improve the food value of the grain.\n\n- **Pair 1 is correctly matched.** Bt cotton makes a toxin of the bacterium *Bacillus thuringiensis* that kills cotton bollworms.\n- **Pair 2 is not correctly matched.** Golden rice is rice enriched with vitamin 'A', not iron.\n- **Pair 3 is not correctly matched.** RNA interference was used in tobacco to protect it from a nematode, *Meloidogyne incognita*, that infects its roots. The plant makes RNA that silences a gene of the nematode, so the parasite cannot survive in it.\n\nOnly one pair, hence (a).\n\n*Made from option (b) of UPSC 2021 GS Q67.*",
+   "facts": [
+    {
+     "claim": "Bt cotton carries Bt toxin genes whose proteins control cotton bollworms.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications' (Bt cotton; golden rice; pest resistant plants)"
+    },
+    {
+     "claim": "Golden rice is Vitamin 'A' enriched rice.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications' (Bt cotton; golden rice; pest resistant plants)"
+    },
+    {
+     "claim": "The nematode Meloidogyne incognita infects the roots of tobacco plants; a strategy based on RNA interference (RNAi) was adopted to prevent this infestation, in which the plant produces RNA that silences specific mRNA of the nematode, so that the parasite cannot survive in the transgenic host.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications' (Bt cotton; golden rice; pest resistant plants)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-067-c-1",
+   "primary": "2021-gs-067:c",
+   "role": "wrong-option",
+   "itemText": "production of plant growth substances",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Plant growth regulator | An effect it has on plants |\n|---|---|---|\n| 1. | Auxins | Starting of roots in stem cuttings |\n| 2. | Gibberellins | Increase in the length of sugarcane stems |\n| 3. | Ethylene | Faster ripening of fruits |\n| 4. | Abscisic acid | Closing of stomata |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "d",
+   "explanation": "Plant growth regulators are small molecules that control growth; farmers and gardeners put several of them to use.\n\n- **Pair 1 is correctly matched.** Auxins help to initiate rooting in stem cuttings, which is widely used in plant propagation.\n- **Pair 2 is correctly matched.** Spraying sugarcane with gibberellins lengthens the stem and raises the yield.\n- **Pair 3 is correctly matched.** Ethylene, a gaseous regulator, is highly effective in fruit ripening; ethephon, which releases it, hastens ripening in tomatoes and apples.\n- **Pair 4 is correctly matched.** Abscisic acid stimulates the closure of stomata and raises tolerance to stress, hence its name 'stress hormone'.\n\nAll four, hence (d). The fifth group, cytokinins, promotes cell division.\n\n*Made from option (c) of UPSC 2021 GS Q67.*",
+   "facts": [
+    {
+     "claim": "Auxins help to initiate rooting in stem cuttings, an application widely used for plant propagation.",
+     "basis": "NCERT Biology Class 11, chapter 'Plant Growth and Development' (plant growth regulators)"
+    },
+    {
+     "claim": "Spraying sugarcane crop with gibberellins increases the length of the stem, thus increasing the yield.",
+     "basis": "NCERT Biology Class 11, chapter 'Plant Growth and Development' (plant growth regulators)"
+    },
+    {
+     "claim": "Ethylene is a simple gaseous plant growth regulator, highly effective in fruit ripening; ethephon hastens fruit ripening in tomatoes and apples.",
+     "basis": "NCERT Biology Class 11, chapter 'Plant Growth and Development' (plant growth regulators)"
+    },
+    {
+     "claim": "Abscisic acid stimulates the closure of stomata and increases the tolerance of plants to various kinds of stresses (stress hormone). Cytokinins have specific effects on cytokinesis.",
+     "basis": "NCERT Biology Class 11, chapter 'Plant Growth and Development' (plant growth regulators)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-067-c-2",
+   "primary": "2021-gs-067:c",
+   "role": "wrong-option",
+   "itemText": "production of plant growth substances",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "2,4-D is widely used to kill broad-leaved (dicotyledonous) weeds, for example to keep lawns free of weeds, as it does not affect mature monocotyledonous plants. To which group of plant growth regulators does it belong?",
+   "options": {
+    "a": "Gibberellins",
+    "b": "Cytokinins",
+    "c": "Auxins",
+    "d": "Abscisic acid"
+   },
+   "answer": "c",
+   "explanation": "2,4-D is a synthetic auxin. Auxins such as IAA and IBA are found in plants, while NAA and 2,4-D are made artificially. Besides promoting rooting and growth, auxins are widely used as herbicides: 2,4-D kills dicotyledonous weeds but does not affect mature monocotyledonous plants, so gardeners use it to prepare weed-free lawns. Hence (c).\n\n- **(a)** Gibberellins lengthen stems (as in sugarcane) and speed up malting in brewing.\n- **(b)** Cytokinins promote cell division.\n- **(d)** Abscisic acid is a growth inhibitor that closes stomata under stress, but it is not the weedkiller here.\n\n*Made from option (c) of UPSC 2021 GS Q67.*",
+   "facts": [
+    {
+     "claim": "IAA and IBA have been isolated from plants; NAA and 2,4-D are synthetic auxins. Auxins are widely used as herbicides: 2,4-D, widely used to kill dicotyledonous weeds, does not affect mature monocotyledonous plants and is used to prepare weed-free lawns.",
+     "basis": "NCERT Biology Class 11, chapter 'Plant Growth and Development' (plant growth regulators)"
+    },
+    {
+     "claim": "Gibberellins increase the length of the sugarcane stem and GA3 is used to speed up malting in the brewing industry; cytokinins have specific effects on cytokinesis; abscisic acid is a general plant growth inhibitor that stimulates the closure of stomata.",
+     "basis": "NCERT Biology Class 11, chapter 'Plant Growth and Development' (plant growth regulators)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-067-d-1",
+   "primary": "2021-gs-067:d",
+   "role": "wrong-option",
+   "itemText": "production of biofertilizers",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "With reference to biofertilisers, consider the following statements:\n\n1. *Azotobacter* fixes atmospheric nitrogen while living free in the soil.\n\n2. Mycorrhizal fungi such as *Glomus* help plants mainly by fixing atmospheric nitrogen.\n\n3. In paddy fields, cyanobacteria serve as an important biofertiliser.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "Biofertilisers are living organisms (bacteria, fungi and cyanobacteria) that enrich the nutrient quality of the soil.\n\n- **1 is correct.** *Azotobacter* and *Azospirillum* fix atmospheric nitrogen while free-living in the soil, unlike *Rhizobium*, which works inside the root nodules of legumes.\n- **2 is not correct.** In a mycorrhiza the fungus (many are of the genus *Glomus*) absorbs phosphorus from the soil and passes it to the plant. It does not fix nitrogen.\n- **3 is correct.** Cyanobacteria fix atmospheric nitrogen and are an important biofertiliser in paddy fields.\n\nOnly two, hence (b).\n\n*Made from option (d) of UPSC 2021 GS Q67.*",
+   "facts": [
+    {
+     "claim": "Biofertilisers are organisms that enrich the nutrient quality of the soil; their main sources are bacteria, fungi and cyanobacteria. Rhizobium forms nodules on the roots of leguminous plants; other bacteria (Azospirillum and Azotobacter) fix atmospheric nitrogen while free-living in the soil.",
+     "basis": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare' (microbes as biofertilisers)"
+    },
+    {
+     "claim": "Many members of the genus Glomus form mycorrhiza; the fungal symbiont absorbs phosphorus from the soil and passes it to the plant.",
+     "basis": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare' (microbes as biofertilisers)"
+    },
+    {
+     "claim": "In paddy fields, cyanobacteria serve as an important biofertiliser.",
+     "basis": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare' (microbes as biofertilisers)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-068-1-1",
+   "primary": "2021-gs-068:1",
+   "role": "true-statement",
+   "itemText": "Area of the hole in the lid",
+   "alsoUses": [
+    "2021-gs-068:3"
+   ],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nIn a pressure cooker, if the vent hole is made wider and the same weight is kept on it, the steam inside reaches a higher pressure before it starts to escape.\n\n**Statement II:**  \nThe pressure exerted by a force is the force divided by the area on which it acts.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "The weight on the vent is lifted when the push of the steam on it becomes more than its weight. That push is the pressure inside, over and above the air pressure outside, multiplied by the area of the hole. Steam escapes when this excess pressure reaches about the weight divided by the area of the hole.\n\n- **Statement I is not correct.** With the same weight, a wider hole means a lower pressure is enough to lift it. The steam escapes sooner, the pressure inside stays lower and the water boils at a lower temperature.\n- **Statement II is correct.** Pressure is the normal force acting per unit area.\n\nStatement II in fact shows why Statement I fails. Hence (d). By the same relation, a heavier weight or a narrower hole raises the pressure and the cooking temperature.\n\n*Made from statement 1 of UPSC 2021 GS Q68.*",
+   "facts": [
+    {
+     "claim": "Pressure is defined as the normal force acting per unit area (P = F/A).",
+     "basis": "NCERT Physics Class 11, chapter 'Mechanical Properties of Fluids' (section on pressure)"
+    },
+    {
+     "claim": "The boiling point of water is increased inside a pressure cooker by increasing the pressure, so cooking is faster.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/keph203.pdf (opened 22 Dec 2026), section on change of state"
+    },
+    {
+     "claim": "In a pressure cooker steam can escape only through an opening in the lid. A separate metal piece (the weight, or petcock) sits on this opening and stops steam from escaping until the pressure force overcomes its weight, and the periodic escape of steam keeps the pressure inside at a constant value. The textbook finds the mass of the weight from gauge pressure × area of the opening = weight (100 kPa gauge on a 4 mm² opening needs about 40.8 g). So, for the same weight, a larger opening is lifted at a lower pressure (the critic's step from that force balance).",
+     "basis": "Çengel and Boles, 'Thermodynamics: An Engineering Approach', 8th edition, chapter 1 ('Introduction and Basic Concepts'), problem 1-107: problem text read at https://www.physicsforums.com/threads/a-pressure-cooker-cooks-a-lot-faster-than-an-ordinary-pan-by.881962/ and the worked answer (F = PA = 0.4 N, m = F/g = 40.77 g) at https://www.gradesaver.com/textbooks/science/physics/thermodynamics-an-engineering-approach-8th-edition/chapter-1-introduction-and-basic-concepts-problems-page-49/1-107 (both opened 18 Dec 2026); the same problem as set by the University of Colorado Boulder, course AREN 2110, Homework 1, Spring 2011 ('The weight of the petcock prevents steam from escaping until it reaches a pressure inside high enough to lift the petcock'), https://bechtel.colorado.edu/~silverst/aren2110/homework%201%20s11.pdf (opened 22 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-068-2-1",
+   "primary": "2021-gs-068:2",
+   "role": "false-statement",
+   "itemText": "Temperature of the flame",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "direct",
+   "stem": "Water is boiling steadily in an open vessel at sea level. If the flame under the vessel is now turned up, what happens to the water?",
+   "options": {
+    "a": "It becomes hotter, in step with the extra heat supplied by the flame",
+    "b": "It turns into steam faster, while its temperature stays the same",
+    "c": "It boils at a higher temperature, because the vessel itself is hotter",
+    "d": "It stops boiling for a while, until it reaches a new higher temperature"
+   },
+   "answer": "b",
+   "explanation": "At a given pressure a liquid boils at a fixed temperature, and the temperature stays constant until all of it has turned into vapour. The extra heat from a bigger flame is used up in changing more water into steam every second, not in raising the temperature. So water in an open vessel at sea level stays at about 100°C however high the flame. Hence (b); options (a), (c) and (d) all wrongly assume that more heat means a higher boiling temperature.\n\nThe boiling point changes only when the pressure on the water changes. This is why food cooks faster in a pressure cooker, and why a higher flame by itself does not raise the cooking temperature.\n\n*Made from statement 2 of UPSC 2021 GS Q68.*",
+   "facts": [
+    {
+     "claim": "During boiling the temperature remains constant until the entire amount of the liquid is converted into vapour; the heat supplied is used in changing the state (latent heat of vaporisation). The boiling point of water at standard atmospheric pressure is 100°C.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (change of state; latent heat)"
+    },
+    {
+     "claim": "The boiling point rises with pressure and falls when pressure is reduced: cooking is difficult on hills, and the boiling point is increased inside a pressure cooker by increasing the pressure.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (change of state)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-068-3-1",
+   "primary": "2021-gs-068:3",
+   "role": "true-statement",
+   "itemText": "Weight of the lid",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "With reference to the boiling of water at different pressures, consider the following statements:\n\n1. In a pressure cooker, water boils above 100°C because the trapped steam raises the pressure inside.\n\n2. On a high mountain, water in an open vessel boils below 100°C.\n\n3. Putting a heavier weight on the vent of a pressure cooker makes the food cook at a lower temperature.\n\n4. An autoclave, used in hospitals for sterilising instruments, uses steam under pressure to reach temperatures above 100°C.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1, 2 and 4 only",
+    "c": "3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "b",
+   "explanation": "The boiling point of water rises when the pressure on it is raised and falls when the pressure is lowered.\n\n- **1 is correct.** The lid traps steam, the pressure builds up and the boiling point rises, so food cooks faster.\n- **2 is correct.** Air pressure is lower at high altitudes, so water boils below 100°C and cooking is difficult on hills.\n- **3 is not correct.** Steam can lift a heavier weight only at a higher pressure. A heavier weight therefore means a higher pressure inside and a higher cooking temperature.\n- **4 is correct.** An autoclave sterilises with steam under pressure, commonly at 121°C or 132°C; the pressure is the means of getting these high temperatures.\n\nHence 1, 2 and 4 only, (b).\n\n*Made from statement 3 of UPSC 2021 GS Q68.*",
+   "facts": [
+    {
+     "claim": "Cooking is difficult on hills because at high altitudes atmospheric pressure is lower, reducing the boiling point of water; the boiling point is increased inside a pressure cooker by increasing the pressure, hence cooking is faster.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/keph203.pdf (opened 22 Dec 2026), section on change of state"
+    },
+    {
+     "claim": "Steam sterilisation is carried out in an autoclave; the two common steam-sterilising temperatures are 121°C and 132°C, and pressure serves as a means to obtain the high temperatures.",
+     "basis": "US Centers for Disease Control and Prevention, 'Steam Sterilization', https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "In a pressure cooker steam can escape only through an opening in the lid. A separate metal piece (the weight, or petcock) sits on this opening and stops steam from escaping until the pressure force overcomes its weight, and the periodic escape of steam keeps the pressure inside at a constant value. The textbook finds the mass of the weight from gauge pressure × area of the opening = weight (100 kPa gauge on a 4 mm² opening needs about 40.8 g). So a heavier weight is lifted only at a higher steam pressure, which means a higher boiling point (the critic's step from that force balance).",
+     "basis": "Çengel and Boles, 'Thermodynamics: An Engineering Approach', 8th edition, chapter 1 ('Introduction and Basic Concepts'), problem 1-107: problem text read at https://www.physicsforums.com/threads/a-pressure-cooker-cooks-a-lot-faster-than-an-ordinary-pan-by.881962/ and the worked answer (F = PA = 0.4 N, m = F/g = 40.77 g) at https://www.gradesaver.com/textbooks/science/physics/thermodynamics-an-engineering-approach-8th-edition/chapter-1-introduction-and-basic-concepts-problems-page-49/1-107 (both opened 18 Dec 2026); the same problem as set by the University of Colorado Boulder, course AREN 2110, Homework 1, Spring 2011 ('The weight of the petcock prevents steam from escaping until it reaches a pressure inside high enough to lift the petcock'), https://bechtel.colorado.edu/~silverst/aren2110/homework%201%20s11.pdf (opened 22 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-069-1-1",
+   "primary": "2021-gs-069:1",
+   "role": "true-statement",
+   "itemText": "Bacteria",
+   "alsoUses": [
+    "2021-gs-069:2"
+   ],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "With reference to laboratory work on microbes, consider the following statements:\n\n1. Agar, used to set the jelly-like media on which bacteria are grown, is obtained from certain red seaweeds.\n\n2. Penicillin was discovered when a mould that had grown on a culture plate of *Staphylococci* was seen to stop the bacteria from growing around it.\n\n3. On an agar plate containing ampicillin, only those *E. coli* cells that carry a gene for resistance to ampicillin can grow.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "c",
+   "explanation": "Bacteria and fungi can be grown on non-living nutrient media, and much of microbiology and biotechnology rests on this.\n\n- **1 is correct.** Agar is extracted with hot water from red seaweeds, mostly species of *Gelidium* and *Gracilaria*. Bacteriological agar is used for testing for bacteria.\n- **2 is correct.** Alexander Fleming saw that *Staphylococci* could not grow around a mould on one of his unwashed culture plates. The chemical made by the mould was named penicillin, after *Penicillium notatum*.\n- **3 is correct.** This is how selectable markers work in genetic engineering: on a plate with ampicillin only the transformed cells, which carry the resistance gene, grow, and the rest die.\n\nAll three, hence (c).\n\n*Made from statement 1 of UPSC 2021 GS Q69.*",
+   "facts": [
+    {
+     "claim": "Agar is extracted with hot water from red seaweeds; most agar is extracted from species of Gelidium and Gracilaria; bacteriological agar is used in testing for the presence of bacteria.",
+     "basis": "FAO Fisheries Technical Paper 441, 'A guide to the seaweed industry', https://www.fao.org/4/y4765e/y4765e04.htm, https://www.fao.org/4/y4765e/y4765e05.htm and https://www.fao.org/4/y4765e/y4765e06.htm (opened 18 Dec 2026); also NCERT Biology Class 11, chapter 'Plant Kingdom' (agar from Gelidium and Gracilaria is used to grow microbes)"
+    },
+    {
+     "claim": "Alexander Fleming, while working on Staphylococci bacteria, observed a mould growing in one of his unwashed culture plates around which Staphylococci could not grow; the chemical produced by the mould was named penicillin after the mould Penicillium notatum.",
+     "basis": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare' (antibiotics)"
+    },
+    {
+     "claim": "If transformed cells are spread on agar plates containing ampicillin, only transformants (carrying the ampicillin resistance gene) will grow and untransformed recipient cells will die.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes' (competent host; selectable marker)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-069-3-1",
+   "primary": "2021-gs-069:3",
+   "role": "false-statement",
+   "itemText": "Virus",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "The viruses needed for making most influenza (flu) vaccines are grown in",
+   "options": {
+    "a": "plates of nutrient agar",
+    "b": "flasks of sterile meat broth",
+    "c": "cultures of yeast cells",
+    "d": "fertilised hen's eggs"
+   },
+   "answer": "d",
+   "explanation": "A virus is inert outside its host cell and can multiply only inside living cells. So, unlike bacteria and fungi, it cannot be grown on a non-living nutrient medium such as agar or broth, which rules out (a) and (b). The most common way of making flu vaccines is still the egg-based process: the vaccine viruses are injected into fertilised hen's eggs and left to multiply there. Hence (d). Some flu vaccines are instead made from viruses grown in cultures of mammalian cells, or by a recombinant method that uses no eggs.\n\nYeast cells, as in (c), are used to make the recombinant hepatitis B vaccine; flu viruses are not grown in them.\n\n*Made from statement 3 of UPSC 2021 GS Q69.*",
+   "facts": [
+    {
+     "claim": "The most common way that flu vaccines are made is an egg-based manufacturing process, in which candidate vaccine viruses are injected into fertilised chicken eggs and incubated to allow the viruses to replicate; cell-based flu vaccines use viruses grown in cultured mammalian cells, and recombinant flu vaccines need neither eggs nor a vaccine virus grown in them.",
+     "basis": "US Centers for Disease Control and Prevention, 'How Influenza (Flu) Vaccines Are Made', https://www.cdc.gov/flu/vaccine-process/index.html (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "Worldwide, the majority (over 80%) of influenza vaccines that are currently manufactured use eggs.",
+     "basis": "World Health Organization, 'Improved influenza vaccines: full value vaccine assessment' (2025, ISBN 978-92-4-011722-8), chapter on current influenza vaccines, https://iris.who.int/server/api/core/bitstreams/1d401951-f50c-415f-8aaa-bb8bbb893f9c/content (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "Viruses are inert outside their specific host cell and are obligate parasites.",
+     "basis": "NCERT Biology Class 11, chapter 'Biological Classification' (viruses, viroids, prions and lichens)"
+    },
+    {
+     "claim": "The hepatitis B vaccine is a recombinant vaccine made in yeast cells.",
+     "basis": "Oxford Vaccine Group, Vaccine Knowledge Project, 'Types of vaccine', https://vaccineknowledge.ox.ac.uk/types-of-vaccine (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2021-gs-070-1-1",
+   "primary": "2021-gs-070:1",
+   "role": "false-statement",
+   "itemText": "Adenoviruses have single-stranded DNA genomes whereas retroviruses have double-stranded DNA genomes.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Virus | Genetic material in the virus particle |\n|---|---|---|\n| 1. | Adenovirus | Double-stranded DNA |\n| 2. | Human immunodeficiency virus (HIV) | Single-stranded RNA |\n| 3. | SARS-CoV-2, the virus that causes COVID-19 | Double-stranded DNA |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "A virus carries either DNA or RNA, never both, and the type of genome is a basic way of grouping viruses.\n\n- **Pair 1 is correctly matched.** Adenoviruses have linear double-stranded DNA genomes.\n- **Pair 2 is correctly matched.** HIV is a retrovirus. Its particle carries single-stranded RNA, which the enzyme reverse transcriptase copies into DNA inside the host cell; this DNA is then inserted into the DNA of the host.\n- **Pair 3 is not correctly matched.** Coronaviruses, including SARS-CoV-2, are RNA viruses.\n\nOnly two, hence (b).\n\n*Made from statement 1 of UPSC 2021 GS Q70.*",
+   "facts": [
+    {
+     "claim": "Members of the family Adenoviridae have non-enveloped virions containing linear double-stranded DNA genomes.",
+     "basis": "International Committee on Taxonomy of Viruses (ICTV) Report, chapter Adenoviridae, https://ictv.global/report/chapter/adenoviridae/adenoviridae (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "Retroviruses (the family includes human immunodeficiency virus) carry a genome that is a dimer of single-stranded RNA; replication involves reverse transcription of the RNA genome into double-stranded DNA, which is integrated into the host genome.",
+     "basis": "International Committee on Taxonomy of Viruses (ICTV) Report, chapter Retroviridae, https://ictv.global/report/chapter/retroviridae/retroviridae (opened 18 Dec 2026); National Human Genome Research Institute, Talking Glossary, Retrovirus, https://www.genome.gov/genetics-glossary/Retrovirus (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "Members of the family Coronaviridae (which includes SARS-CoV-2) are enveloped, positive-sense RNA viruses.",
+     "basis": "International Committee on Taxonomy of Viruses (ICTV) Report, chapter Coronaviridae, https://ictv.global/report/chapter/coronaviridae/coronaviridae (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "No virus contains both RNA and DNA.",
+     "basis": "NCERT Biology Class 11, chapter 'Biological Classification' (viruses)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-070-2-1",
+   "primary": "2021-gs-070:2",
+   "role": "true-statement",
+   "itemText": "Common cold is sometime caused by an adenovirus whereas AIDS is caused by a retrovirus.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nAntibiotics do not help a person recover from the common cold.\n\n**Statement II:**  \nThe common cold is caused by bacteria that have become resistant to most antibiotics.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "The common cold is an infection by viruses. More than 200 different viruses can cause it; rhinoviruses are the most frequent, and adenoviruses are among the others.\n\n- **Statement I is correct.** Antibiotics help with bacterial infections, not with viral ones, so they do not help with a cold. A cold usually clears up on its own.\n- **Statement II is not correct.** The cause is a virus, not a bacterium of any kind, resistant or otherwise. Antibiotics fail against a cold because of what causes it, not because the germ has learnt to resist them.\n\nHence (c).\n\n*Made from statement 2 of UPSC 2021 GS Q70.*",
+   "facts": [
+    {
+     "claim": "More than 200 viruses can cause the common cold; rhinoviruses are the most frequent cause, and adenoviruses are among the other viruses that cause colds.",
+     "basis": "US Centers for Disease Control and Prevention, 'About Common Cold', https://www.cdc.gov/common-cold/about/index.html (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "Antibiotics will not help with a cold: they help with bacterial infections, not with viral infections.",
+     "basis": "MedlinePlus (US National Library of Medicine), 'Common Cold', https://medlineplus.gov/commoncold.html (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-070-2-2",
+   "primary": "2021-gs-070:2",
+   "role": "true-statement",
+   "itemText": "Common cold is sometime caused by an adenovirus whereas AIDS is caused by a retrovirus.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "With reference to HIV and AIDS, consider the following statements:\n\n1. HIV can pass from an infected mother to her baby.\n\n2. HIV can spread through the sharing of food or water with an infected person.\n\n3. Antiretroviral therapy cures the infection by removing the virus from the body.\n\n4. A person infected with HIV is said to have AIDS from the day of infection.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "HIV is a virus that attacks the body's immune system.\n\n- **1 is correct.** It spreads through body fluids such as blood, breast milk, semen and vaginal fluids, and can pass from a mother to her baby.\n- **2 is not correct.** It does not spread through ordinary day-to-day contact such as hugging, shaking hands or sharing food or water.\n- **3 is not correct.** There is no cure for HIV infection. Antiretroviral therapy (ART) keeps the amount of virus in the body low but does not remove it, so it has to be continued.\n- **4 is not correct.** AIDS is the most advanced stage of the infection. Untreated HIV can progress to AIDS, often after many years.\n\nOnly one, hence (a).\n\n*Made from statement 2 of UPSC 2021 GS Q70.*",
+   "facts": [
+    {
+     "claim": "HIV is spread from the body fluids of an infected person, including blood, breast milk, semen and vaginal fluids, and can spread from a mother to her baby; people cannot become infected through ordinary day-to-day contact such as kissing, hugging, shaking hands, or sharing personal objects, food or water.",
+     "basis": "World Health Organization, fact sheet 'HIV and AIDS', https://www.who.int/news-room/fact-sheets/detail/hiv-aids (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "There is no cure for HIV infection; antiretroviral therapy does not cure the infection but lowers the amount of virus in the body.",
+     "basis": "World Health Organization, fact sheet 'HIV and AIDS', https://www.who.int/news-room/fact-sheets/detail/hiv-aids (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "AIDS occurs at the most advanced stage of HIV infection; untreated HIV can progress to AIDS, often after many years.",
+     "basis": "World Health Organization, fact sheet 'HIV and AIDS', https://www.who.int/news-room/fact-sheets/detail/hiv-aids (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2021-gs-071-a-1",
+   "primary": "2021-gs-071:a",
+   "role": "correct-option",
+   "itemText": "it is dipolar in nature",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "With reference to the molecules of water and carbon dioxide, consider the following statements:\n\n1. The two O–H bonds of a water molecule lie at an angle to each other, so the molecule is bent and not linear.\n\n2. A molecule of carbon dioxide, unlike that of water, has no net dipole moment, because it is linear.\n\n3. A microwave oven heats food mainly by passing energy to the water molecules in the food.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "Whether a molecule is polar depends on its shape as well as on its bonds: the dipole moment of a molecule is the sum of its bond dipoles taken with their directions.\n\n- **1 is correct.** Water has a bent structure, with its two O–H bonds at an angle of 104.5°. The bond dipoles add up to a net dipole moment of 1.85 D.\n- **2 is correct.** Carbon dioxide is linear. Its two bond dipoles point in opposite directions and cancel, so its dipole moment is zero.\n- **3 is correct.** The microwave frequency is chosen to match the resonant frequency of water molecules, so energy passes efficiently to them and any food containing water heats up.\n\nHence 1, 2 and 3, (d).\n\n*Made from option (a) of UPSC 2021 GS Q71.*",
+   "facts": [
+    {
+     "claim": "The H2O molecule has a bent structure, with the two O–H bonds oriented at an angle of 104.5°; its net dipole moment is 1.85 D. CO2 is linear and has zero dipole moment, the bond dipoles cancelling each other.",
+     "basis": "NCERT Chemistry Class 11, chapter 'Chemical Bonding and Molecular Structure' (dipole moment, with the table of dipole moments)"
+    },
+    {
+     "claim": "In microwave ovens the frequency of the microwaves is selected to match the resonant frequency of water molecules so that energy from the waves is transferred efficiently to the kinetic energy of the molecules; this raises the temperature of any food containing water.",
+     "basis": "NCERT Physics Class 12, chapter 'Electromagnetic Waves' (microwaves)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-071-b-1",
+   "primary": "2021-gs-071:b",
+   "role": "wrong-option",
+   "itemText": "it is a good conductor of heat",
+   "alsoUses": [
+    "2021-gs-071:c"
+   ],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nWater is a much poorer conductor of heat than metals such as copper.\n\n**Statement II:**  \nWater has a much higher specific heat capacity than metals such as copper.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "b",
+   "explanation": "How well a substance conducts heat and how much heat it takes to warm it are two separate properties.\n\n- **Statement I is correct.** The thermal conductivity of water is about 0.8 J/s/m/K, against 385 for copper. Water in a vessel gets hot mainly by convection: the heated water at the bottom expands and rises, and colder water comes down to take its place.\n- **Statement II is correct.** The specific heat capacity of water is about 4186 J/kg/K, against about 386 for copper.\n\nStatement II does not explain Statement I. Specific heat capacity tells how much heat a substance needs for a given rise in temperature; thermal conductivity tells how fast heat passes through it. Neither follows from the other. Hence (b).\n\n*Made from option (b) of UPSC 2021 GS Q71.*",
+   "facts": [
+    {
+     "claim": "Thermal conductivities (J/s/m/K): silver 406, copper 385, water 0.8, air 0.024. The greater the thermal conductivity K of a material, the more rapidly it conducts heat; K is defined through the steady rate of heat flow, H = KA(T1 - T2)/L.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/keph203.pdf (opened 22 Dec 2026), section 10.9.1 'Conduction' and Table 10.6 (thermal conductivities of some materials)"
+    },
+    {
+     "claim": "Specific heat capacities (J/kg/K): copper 386.4, water 4186.0. Specific heat capacity is the amount of heat per unit mass absorbed or given off by a substance to change its temperature by one unit; water has the highest specific heat capacity compared to other substances.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/keph203.pdf (opened 22 Dec 2026), section on specific heat capacity and Table 10.3"
+    },
+    {
+     "claim": "Convection is heat transfer by actual motion of matter: when a fluid is heated from below, the hot part expands, becomes less dense and rises, and the colder part replaces it. Water, like air, gets heated by convection.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/keph203.pdf (opened 22 Dec 2026), section 10.9.2 'Convection'; NCERT Science Class 7 (Curiosity), chapter 'Heat Transfer in Nature' (convection), as read by the writer"
+    },
+    {
+     "claim": "Thermal conductivity and specific heat capacity are defined separately and neither is derived from the other, so the high specific heat capacity of water is not the reason for its low conductivity.",
+     "basis": "the critic's reasoning from the two NCERT definitions above (equation 10.11 for specific heat capacity, equation 10.14 for thermal conductivity)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-071-c-1",
+   "primary": "2021-gs-071:c",
+   "role": "wrong-option",
+   "itemText": "it has high value of specific heat",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-how-many",
+   "stem": "Consider the following:\n\n1. Use of water as a coolant in the radiators of automobiles\n\n2. Use of water in hot-water bags for keeping a part of the body warm\n\n3. The cooling effect of winds from the sea on coastal areas in summer\n\n4. The freezing of lakes and ponds at the top first\n\nHow many of the above are explained by the high specific heat capacity of water?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "Water has the highest specific heat capacity among common substances: it takes in or gives out a lot of heat for a small change in its temperature.\n\n- **1 is explained by it.** Water carries away much heat from the engine without itself getting very hot.\n- **2 is explained by it.** Hot water holds a lot of heat and gives it out slowly.\n- **3 is explained by it.** The sea warms up more slowly than the land in summer, so wind from the sea has a cooling effect.\n- **4 is not.** This is due to the anomalous expansion of water, which is densest at 4°C. Colder water is lighter and stays at the surface, where ice forms first.\n\nOnly three, hence (c).\n\n*Made from option (c) of UPSC 2021 GS Q71.*",
+   "facts": [
+    {
+     "claim": "Water has the highest specific heat capacity compared to other substances; for this reason it is used as a coolant in automobile radiators and as a heater in hot water bags. Owing to its high specific heat capacity, water warms up more slowly than land during summer, so wind from the sea has a cooling effect.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (specific heat capacity)"
+    },
+    {
+     "claim": "Water contracts on heating between 0°C and 4°C and has maximum density at 4°C; because of this property, water bodies such as lakes and ponds freeze at the top first.",
+     "basis": "NCERT Physics Class 11, chapter 'Thermal Properties of Matter' (thermal expansion; anomalous behaviour of water)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-071-d-1",
+   "primary": "2021-gs-071:d",
+   "role": "wrong-option",
+   "itemText": "it is an oxide of hydrogen",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "With reference to oxides of hydrogen other than ordinary water, consider the following statements:\n\n1. Heavy water is an oxide of deuterium, which is a stable isotope of hydrogen.\n\n2. Hydrogen peroxide is unstable and breaks down readily into water and oxygen.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "Ordinary water (H₂O) is not the only compound of hydrogen with oxygen.\n\n- **1 is correct.** Heavy water (D₂O) is deuterium oxide. Deuterium is a stable isotope of hydrogen, so heavy water is not radioactive. It is used as a moderator and coolant in pressurised heavy water reactors.\n- **2 is correct.** Hydrogen peroxide (H₂O₂) is unstable and decomposes readily into oxygen and water, giving out heat. It is used as a disinfectant and as a bleach for textiles and paper.\n\nHence both 1 and 2, (c).\n\n*Made from option (d) of UPSC 2021 GS Q71.*",
+   "facts": [
+    {
+     "claim": "Heavy water (D2O) is deuterium oxide; deuterium is a stable isotope of hydrogen. Heavy water is used as a moderator and coolant in Pressurised Heavy Water Reactors.",
+     "basis": "Heavy Water Board, Department of Atomic Energy, Government of India, https://www.hwb.gov.in/frequently-asked-questions-faqs and https://www.hwb.gov.in/nuclear-applications (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "Hydrogen peroxide is unstable, decomposing readily to oxygen and water with release of heat; it is used as a disinfectant and as a bleach for textiles and paper.",
+     "basis": "US Agency for Toxic Substances and Disease Registry, ToxFAQs for Hydrogen Peroxide, https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=305&toxid=55 (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-072-1-1",
+   "primary": "2021-gs-072:1",
+   "role": "true-statement",
+   "itemText": "Sodium lamps produce light in 360 degrees but it is not so in the case of LED lamps.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "With reference to light-emitting diodes (LEDs), consider the following statements:\n\n1. An LED gives out light when an electric current passes through a semiconductor chip.\n\n2. Efficient blue LEDs were developed long before red and green LEDs.\n\n3. The invention of efficient blue LEDs was honoured with a Nobel Prize in Physics.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "1 only",
+    "c": "1 and 2 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "An LED is a semiconductor device that turns electricity directly into light.\n\n- **1 is correct.** Light is produced when a current passes through the semiconductor chip. Unlike an incandescent bulb, it has no metal filament that must be heated white-hot.\n- **2 is not correct.** It was the other way round. Red and green LEDs had been around for a long time, but the blue LED remained a challenge for three decades.\n- **3 is correct.** Isamu Akasaki, Hiroshi Amano and Shuji Nakamura got the 2014 Nobel Prize in Physics for inventing efficient blue LEDs. Blue was the missing colour needed for white LED lamps.\n\nHence 1 and 3 only, (a).\n\n*Made from statement 1 of UPSC 2021 GS Q72.*",
+   "facts": [
+    {
+     "claim": "In an LED, an electrical current passes through a microchip (a semiconductor), which lights up the tiny light sources called LEDs; incandescent bulbs produce light by using electricity to heat a metal filament until it is white hot.",
+     "basis": "ENERGY STAR (US Environmental Protection Agency), 'Learn About LED Lighting', https://www.energystar.gov/products/learn-about-led-lighting (opened 18 Dec 2026); The Royal Swedish Academy of Sciences, press release, Nobel Prize in Physics 2014, https://www.nobelprize.org/prizes/physics/2014/press-release/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "Red and green diodes had been around for a long time, but without blue light white lamps could not be created; the blue LED remained a challenge for three decades.",
+     "basis": "The Royal Swedish Academy of Sciences, press release, Nobel Prize in Physics 2014, https://www.nobelprize.org/prizes/physics/2014/press-release/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "The Nobel Prize in Physics 2014 was awarded to Isamu Akasaki, Hiroshi Amano and Shuji Nakamura for the invention of efficient blue light-emitting diodes, which has enabled bright and energy-saving white light sources.",
+     "basis": "The Royal Swedish Academy of Sciences, press release, Nobel Prize in Physics 2014, https://www.nobelprize.org/prizes/physics/2014/press-release/ (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-072-2-1",
+   "primary": "2021-gs-072:2",
+   "role": "false-statement",
+   "itemText": "As street-lights, sodium lamps have longer life span than LED lamps.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-code",
+   "stem": "With reference to LED lamps in lighting, consider the following statements:\n\n1. LED lamps last much longer than both incandescent bulbs and fluorescent lamps.\n\n2. The Street Lighting National Programme, under which conventional street lights are replaced with LED lights, is implemented by the Bureau of Energy Efficiency.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "A long working life, along with low use of electricity, is the main reason why LEDs are replacing older lamps on streets.\n\n- **1 is correct.** LEDs last up to about 100,000 hours, against about 1,000 hours for incandescent bulbs and 10,000 hours for fluorescent lights. An LED does not usually burn out suddenly; its light slowly dims over the years.\n- **2 is not correct.** The Street Lighting National Programme (SLNP) is implemented by Energy Efficiency Services Limited (EESL), which had installed about 1.32 crore LED street lights by June 2025. The Bureau of Energy Efficiency is a different body, a statutory one set up under the Energy Conservation Act, 2001.\n\nHence 1 only, (a).\n\n*Made from statement 2 of UPSC 2021 GS Q72.*",
+   "facts": [
+    {
+     "claim": "LEDs last up to 100,000 hours, compared to 1,000 hours for incandescent bulbs and 10,000 hours for fluorescent lights.",
+     "basis": "The Royal Swedish Academy of Sciences, press release, Nobel Prize in Physics 2014, https://www.nobelprize.org/prizes/physics/2014/press-release/ (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "LEDs typically do not 'burn out' or fail; instead they experience lumen depreciation, in which the brightness dims slowly over time.",
+     "basis": "ENERGY STAR (US Environmental Protection Agency), 'Learn About LED Lighting', https://www.energystar.gov/products/learn-about-led-lighting (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "The Street Lighting National Programme (SLNP) is implemented by EESL and replaces conventional street lights with energy-efficient LED street lights; about 1.32 crore LED street lights had been installed as on June 2025.",
+     "basis": "Energy Efficiency Services Limited, 'Street Lighting National Programme', https://eeslindia.org/en/ourslnp/ (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "The Government of India set up the Bureau of Energy Efficiency on 1 March 2002 under the provisions of the Energy Conservation Act, 2001; it is a statutory body under the Ministry of Power.",
+     "basis": "Bureau of Energy Efficiency, Ministry of Power, home page ('The Government of India has set up Bureau of Energy Efficiency (BEE) on 1st March 2002 under the provision of the Energy Conservation Act, 2001'), https://beeindia.gov.in/ (opened 22 Dec 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2021-gs-072-3-1",
+   "primary": "2021-gs-072:3",
+   "role": "true-statement",
+   "itemText": "The spectrum of visible light from sodium lamps is almost monochromatic while LED lamps offer significant colour advantages in street-lighting.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "direct",
+   "stem": "An LED by itself gives out light of nearly a single colour. Which one of the following is a method actually used to get white light from LEDs for lighting?",
+   "options": {
+    "a": "Covering the LED with a phosphor that turns part of its light to other colours",
+    "b": "Passing the light of the LED through a small glass prism fixed inside the lamp",
+    "c": "Raising the current through the LED until its light changes from coloured to white",
+    "d": "Fitting a filter over the LED that absorbs its colour and lets white light pass through"
+   },
+   "answer": "a",
+   "explanation": "LEDs are not white light sources by nature: each emits nearly monochromatic light, of a wavelength that depends on its semiconductor. White light is got from them in two main ways. In phosphor conversion, blue light from an LED excites a phosphor so that it shines in other colours; together they make white light. In colour mixing, light from several single-colour LEDs (such as red, green and blue) is combined. Hence (a).\n\n- **(b)** A prism only separates colours that are already present in light; it cannot add new colours to single-colour light.\n- **(c)** A change of current does not turn the light white: its colour is fixed by the semiconductor.\n- **(d)** A filter can only take colours away. White light is a mixture of colours, which light of one colour does not contain.\n\n*Made from statement 3 of UPSC 2021 GS Q72.*",
+   "facts": [
+    {
+     "claim": "LEDs are not inherently white light sources; they emit nearly monochromatic light. White light can be achieved with LEDs by phosphor conversion (a phosphor on or near the LED converts the coloured light to white light), by colour-mixed systems (light from multiple monochromatic LEDs such as red, green and blue is mixed), or by a hybrid of the two.",
+     "basis": "US Department of Energy, Solid-State Lighting, 'LED Basics', https://www.energy.gov/cmei/ssl/led-basics (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "White LED lamps can be created in two ways: by using blue light to excite a phosphor so that it shines in red and green (when all colours come together, white light is produced), or by building the lamp from three LEDs, red, green and blue. The wavelength of the light of an LED depends entirely on the semiconductor.",
+     "basis": "The Royal Swedish Academy of Sciences, Nobel Prize in Physics 2014, popular information 'Blue LEDs – Filling the world with new light', https://www.nobelprize.org/prizes/physics/2014/popular-information/ (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "To produce white light, different colour LEDs are combined or covered with a phosphor material that converts the colour of the light to a familiar white light.",
+     "basis": "ENERGY STAR (US Environmental Protection Agency), 'Learn About LED Lighting', https://www.energystar.gov/products/learn-about-led-lighting (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "White light is made up of component colours, which a prism separates (dispersion); a prism or a filter therefore cannot turn light of a single colour into white light.",
+     "basis": "NCERT Science Class 10, chapter 'The Human Eye and the Colourful World' (dispersion of white light by a glass prism: 'The splitting of light into its component colours is called dispersion'), https://ncert.nic.in/textbook/pdf/jesc110.pdf (opened 22 Dec 2026); the step to a filter is the critic's reasoning"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-073-a-1",
+   "primary": "2021-gs-073:a",
+   "role": "wrong-option",
+   "itemText": "genes introduced in the genetically modified plants",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to the methods used to introduce new genes into plants, consider the following statements:\n\n1. The Ti plasmid, widely used to carry new genes into plant cells, comes from a virus that causes tumours in plants.\n\n2. In the 'gene gun' method, cells are bombarded with tiny particles of gold or tungsten coated with DNA.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "A new gene is put into a plant either with the help of a natural gene-carrier or by shooting DNA straight into its cells.\n\n- **1 is not correct.** The Ti (tumour-inducing) plasmid belongs to a bacterium, *Agrobacterium tumefaciens*, a pathogen of several dicot plants that passes a piece of its DNA (T-DNA) into their cells. The plasmid has been modified into a cloning vector that no longer causes disease but still delivers the genes of interest into plants.\n- **2 is correct.** In biolistics, or the gene gun method, cells are bombarded with high-velocity micro-particles of gold or tungsten coated with DNA. The method is suitable for plants.\n\nHence 2 only, (b).\n\n*Made from option (a) of UPSC 2021 GS Q73.*",
+   "facts": [
+    {
+     "claim": "Agrobacterium tumefaciens, a pathogen of several dicot plants, delivers a piece of DNA known as T-DNA into plant cells; its tumour-inducing (Ti) plasmid has been modified into a cloning vector which is no more pathogenic to the plants but still uses the mechanism to deliver genes of interest into a variety of plants.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes' (cloning vectors; vectors for cloning genes in plants and animals)"
+    },
+    {
+     "claim": "In the biolistics or gene gun method, cells are bombarded with high velocity micro-particles of gold or tungsten coated with DNA; the method is suitable for plants.",
+     "basis": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes' (competent host: methods of introducing alien DNA into host cells)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-073-b-1",
+   "primary": "2021-gs-073:b",
+   "role": "wrong-option",
+   "itemText": "development of India’s own satellite navigation system",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to NavIC, India's satellite navigation system, consider the following statements:\n\n1. It offers a Standard Position Service for civilian users and a Restricted Service for strategic users.\n\n2. The signals of its Standard Position Service are interoperable with those of GPS, GLONASS, Galileo and BeiDou.\n\n3. It is designed to provide position and navigation services, but not timing services.\n\n4. Before it was named NavIC, the system was known as GAGAN.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 2 only",
+    "d": "1, 2 and 4 only"
+   },
+   "answer": "c",
+   "explanation": "NavIC (Navigation with Indian Constellation) is the regional satellite navigation system set up by ISRO.\n\n- **1 is correct.** It gives a Standard Position Service to civilian users and a Restricted Service to strategic users.\n- **2 is correct.** ISRO states that the Standard Position Service signals are interoperable with the signals of the global systems GPS, GLONASS, Galileo and BeiDou.\n- **3 is not correct.** NavIC was set up to meet positioning, navigation and timing needs. Its signals are designed to give accurate time as well as position, and time dissemination is among its listed uses.\n- **4 is not correct.** NavIC was earlier called the Indian Regional Navigation Satellite System (IRNSS). GAGAN is a separate system of ISRO and the Airports Authority of India that augments GPS signals for civil aviation.\n\nHence 1 and 2 only, (c).\n\n*Made from option (b) of UPSC 2021 GS Q73.*",
+   "facts": [
+    {
+     "claim": "NavIC offers two services: Standard Position Service (SPS) for civilian users and Restricted Service (RS) for strategic users.",
+     "basis": "ISRO, 'Satellite Navigation Services', https://www.isro.gov.in/SatelliteNavigationServices.html (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "NavIC SPS signals are interoperable with the other global navigation satellite system (GNSS) signals, namely GPS, Glonass, Galileo and BeiDou.",
+     "basis": "ISRO, 'Satellite Navigation Services', https://www.isro.gov.in/SatelliteNavigationServices.html (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "ISRO established NavIC, a regional navigation satellite system, to meet the positioning, navigation and timing requirements of the nation; its signals are designed to provide user position accuracy better than 20 m and timing accuracy better than 50 ns; 'Time dissemination and synchronisation' is among the applications listed.",
+     "basis": "ISRO, 'Satellite Navigation Services', https://www.isro.gov.in/SatelliteNavigationServices.html (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "NavIC was erstwhile known as the Indian Regional Navigation Satellite System (IRNSS).",
+     "basis": "ISRO, 'Satellite Navigation Services', https://www.isro.gov.in/SatelliteNavigationServices.html (opened 22 Dec 2026); ISRO, 'Frequently Asked Questions: Navigation', https://www.isro.gov.in/FAQ_Navigation.html (opened 22 Dec 2026), question 1"
+    },
+    {
+     "claim": "GAGAN (GPS Aided Geo Augmented Navigation) is a satellite-based augmentation system for the Indian airspace implemented by ISRO and the Airports Authority of India; it is an augmentation to the GPS, while NavIC is an independent stand-alone navigation system.",
+     "basis": "ISRO, 'Satellite Navigation Services', https://www.isro.gov.in/SatelliteNavigationServices.html (opened 22 Dec 2026); ISRO, 'Frequently Asked Questions: Navigation', https://www.isro.gov.in/FAQ_Navigation.html (opened 22 Dec 2026), question 16"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2021-gs-073-b-2",
+   "primary": "2021-gs-073:b",
+   "role": "wrong-option",
+   "itemText": "development of India’s own satellite navigation system",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "A receiver of a satellite navigation system such as NavIC or GPS works out its distance from each satellite from the time the satellite's signal takes to reach it. To fix its position and the time, the receiver needs signals from at least",
+   "options": {
+    "a": "one satellite",
+    "b": "two satellites",
+    "c": "three satellites",
+    "d": "four satellites"
+   },
+   "answer": "d",
+   "explanation": "The receiver has four unknowns to find: its three position coordinates and the exact time. The satellites carry atomic clocks, but an ordinary receiver does not, so the error of its own clock has to be worked out along with its position. Each satellite's signal gives one measurement, and four measurements are needed to solve for four unknowns. Hence (d).\n\nThree satellites, as in (c), would be enough only if the receiver had a perfectly accurate clock of its own. One or two distances leave the position open along a whole surface or a circle. This is why a navigation constellation is arranged so that at least four satellites are in view of the user.\n\n*Made from option (b) of UPSC 2021 GS Q73.*",
+   "facts": [
+    {
+     "claim": "For determining position and time, a minimum of four satellites are required. With precise measurements and identical satellite and user-equipment time, the position could be computed with three satellites; in reality satellite time differs from the time on the user's equipment, so that difference also needs to be determined, which is why four satellites are needed.",
+     "basis": "ISRO, 'Frequently Asked Questions: Navigation', https://www.isro.gov.in/FAQ_Navigation.html (opened 22 Dec 2026), question 12 ('What is the minimal quantity of the satellites needed for users positioning?')"
+    },
+    {
+     "claim": "Receivers use a combination of signals from at least four satellites to determine their location and time. GPS satellites carry atomic clocks; the receiver uses the time difference between the time of signal reception and the broadcast time to compute the distance from the receiver to the satellite.",
+     "basis": "US Federal Aviation Administration, 'Satellite Navigation - GPS - How It Works', https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/gps/howitworks (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "The GPS constellation is arranged so that users can view at least four satellites from virtually any point on the planet.",
+     "basis": "GPS.gov (US Government), 'Space Segment', https://www.gps.gov/space-segment (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "NavIC is a regional navigation satellite system established by ISRO to meet the positioning, navigation and timing requirements of the nation.",
+     "basis": "ISRO, 'Satellite Navigation Services', https://www.isro.gov.in/SatelliteNavigationServices.html (opened 22 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-073-c-1",
+   "primary": "2021-gs-073:c",
+   "role": "wrong-option",
+   "itemText": "radio collars for wildlife tracking",
+   "alsoUses": [],
+   "subject": "environment",
+   "topic": "india-env-laws-bodies",
+   "format": "statements-code",
+   "stem": "With reference to radio collars used for tracking wild animals, consider the following statements:\n\n1. A VHF collar gives out a radio signal on a fixed frequency, which is picked up with a receiver and a directional antenna.\n\n2. A GPS collar can send the animal's location data through a satellite.\n\n3. Under the Wild Life (Protection) Act, 1972, a permit to capture a Schedule I animal for scientific research can be granted only with the previous permission of the Central Government.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1 only"
+   },
+   "answer": "a",
+   "explanation": "A radio collar lets researchers follow an animal's movements without keeping it in sight.\n\n- **1 is correct.** Each VHF collar transmits at its own frequency. A tracker with a receiver and a directional antenna takes bearings on the signal from different places; where the bearings cross is where the animal is.\n- **2 is correct.** A GPS collar fixes its own position and can send the location data by satellite, so the animal need not be followed on the ground.\n- **3 is correct.** Section 12 lets the Chief Wild Life Warden permit hunting for scientific research, but for a Schedule I animal only with the previous permission of the Central Government. The Act's definition of 'hunting' includes capturing and trapping, and an animal is captured before a collar is fitted.\n\nHence 1, 2 and 3, (a).\n\n*Made from option (c) of UPSC 2021 GS Q73.*",
+   "facts": [
+    {
+     "claim": "In radio telemetry an animal wears a transmitter collar that emits a signal at a specific frequency; researchers use a receiver and a directional antenna and take bearings from different locations, whose intersection gives the position of the animal.",
+     "basis": "US National Park Service, Santa Monica Mountains, bobcat telemetry page, https://www.nps.gov/samo/learn/nature/bobcattelemetry.htm (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "GPS collars send location data via satellite, while VHF collars are tracked from the ground or air.",
+     "basis": "US National Park Service, Yellowstone, wolf management page, https://www.nps.gov/yell/learn/management/wolf.htm (opened by the writer, 18 Dec 2026)"
+    },
+    {
+     "claim": "Section 12: the Chief Wild Life Warden may grant a permit to hunt a wild animal for education, scientific research or scientific management, but no such permit shall be granted in respect of any wild animal specified in Schedule I except with the previous permission of the Central Government, and in respect of any other wild animal except with the previous permission of the State Government. Section 2(16)(b): 'hunting' includes capturing, coursing, snaring, trapping, driving or baiting any wild or captive animal.",
+     "basis": "Wild Life (Protection) Act, 1972, text on India Code (as on 5 June 2025), https://indiacode.gov.in/server/api/core/bitstreams/54c8b59c-9733-41cd-840f-d00fef114c36/content (opened 22 Dec 2026), Sections 2(16) and 12"
+    },
+    {
+     "claim": "Research that involves capture, handling and collection of biological samples from any species listed in Schedule I needs permission from the Director (Wildlife Preservation), Government of India; in other cases the Chief Wildlife Wardens permit research.",
+     "basis": "Ministry of Environment and Forests, 'Guidelines for Scientific Research in the Wildlife Protected Areas' (2006), paragraph 4.1, https://moef.gov.in/uploads/2018/03/guidelines_scientific.pdf (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "An animal is captured before a collar is fitted: a straying tiger is to be 'captured through immobilization for release in low density area of a nearby tiger reserve/protected area after radio collaring'.",
+     "basis": "National Tiger Conservation Authority, standard operating procedure on straying tigers (letter No. 15-37/2012-NTCA, 30 January 2013), copy at https://www.mpforest.gov.in/img/files/G_SOP_Arising_Straying_Tiger.pdf (opened 22 Dec 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2021-gs-073-d-1",
+   "primary": "2021-gs-073:d",
+   "role": "correct-option",
+   "itemText": "spread of viral diseases",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "ACE2 (angiotensin-converting enzyme 2) is an enzyme that normally takes part in the regulation of",
+   "options": {
+    "a": "blood sugar",
+    "b": "body temperature",
+    "c": "blood pressure",
+    "d": "blood clotting"
+   },
+   "answer": "c",
+   "explanation": "ACE2 belongs to the renin-angiotensin system, which controls blood pressure. Angiotensin II is a powerful vasoconstrictor: it narrows blood vessels and raises blood pressure. ACE2 breaks angiotensin II down into angiotensin 1-7, which widens blood vessels, so the enzyme acts as a check on rising pressure and has a role in the working of the heart and kidneys. Hence (c).\n\nACE2 came into the news in 2020 because the coronavirus that causes COVID-19 uses this protein as its receptor: its spike protein attaches to ACE2 to enter human cells.\n\nBlood sugar is regulated by the hormones insulin and glucagon, and ACE2 has no part in controlling body temperature or the clotting of blood.\n\n*Made from option (d) of UPSC 2021 GS Q73.*",
+   "facts": [
+    {
+     "claim": "ACE2 is an essential counter-regulatory carboxypeptidase of the renin-angiotensin hormone system and a critical regulator of blood volume, systemic vascular resistance and thus cardiovascular homeostasis; it converts angiotensin II to angiotensin 1-7, a vasodilator that counterbalances the vasoconstrictor angiotensin II. Its listed biological processes include 'regulation of systemic arterial blood pressure by renin-angiotensin'. It acts as a receptor for the human coronaviruses SARS-CoV, SARS-CoV-2 and HCoV-NL63.",
+     "basis": "UniProt Knowledgebase (reviewed entry), Q9BYF1, ACE2_HUMAN, 'Function' and Gene Ontology (biological process), https://www.uniprot.org/uniprotkb/Q9BYF1/entry, read through https://rest.uniprot.org/uniprotkb/Q9BYF1.txt (opened 22 Dec 2026)"
+    },
+    {
+     "claim": "The ACE2 protein catalyses the cleavage of angiotensin I into angiotensin 1-9 and of angiotensin II into the vasodilator angiotensin 1-7, and may play a role in the regulation of cardiovascular and renal function; it is a functional receptor for the spike glycoprotein of the coronaviruses HCoV-NL63, SARS-CoV and SARS-CoV-2.",
+     "basis": "US National Center for Biotechnology Information, Gene database, ACE2 (Gene ID 59272), RefSeq summary, https://www.ncbi.nlm.nih.gov/gene/59272 (read by the writer through NCBI E-utilities, 18 Dec 2026)"
+    },
+    {
+     "claim": "Angiotensin II is a powerful vasoconstrictor that increases blood pressure; the mechanism is known as the renin-angiotensin mechanism.",
+     "basis": "NCERT Biology Class 11, chapter 'Excretory Products and their Elimination' (regulation of kidney function)"
+    },
+    {
+     "claim": "Blood glucose is regulated by insulin and glucagon.",
+     "basis": "NCERT Biology Class 11, chapter 'Chemical Coordination and Integration' (pancreas)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-076-a-1",
+   "primary": "2021-gs-076:a",
+   "role": "wrong-option",
+   "itemText": "Distances among stellar bodies do not change.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to galaxies and the universe, consider the following statements:\n\n1. Edwin Hubble provided evidence that the universe is expanding.\n\n2. As the universe expands, each galaxy itself grows larger at the same rate as the space between galaxies.\n\n3. Light reaching us from distant galaxies is shifted towards shorter, bluer wavelengths.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1 only"
+   },
+   "answer": "d",
+   "explanation": "Distances in the universe are not fixed: the galaxies are moving apart.\n\n- **1 is correct.** Edwin Hubble provided the evidence that the universe is expanding, which supports the Big Bang theory.\n- **2 is not correct.** The space between the galaxies is increasing, but observations do not support the expansion of the galaxies themselves. This is where the usual picture of dots on a balloon being blown up is only partly right.\n- **3 is not correct.** Most other galaxies are moving away from us, and their light is shifted to longer, redder wavelengths. This is called red shift.\n\nHence 1 only, (d).\n\n*Made from option (a) of UPSC 2021 GS Q76.*",
+   "facts": [
+    {
+     "claim": "Edwin Hubble provided evidence that the universe is expanding; as time passes, galaxies move further and further apart. Though the space between the galaxies is increasing, observations do not support the expansion of galaxies, so the balloon example is only partially correct.",
+     "basis": "NCERT Geography Class 11, Fundamentals of Physical Geography, chapter 'The Origin and Evolution of the Earth' (origin of the universe)"
+    },
+    {
+     "claim": "Since Edwin Hubble discovered that the universe is expanding, it has been known that most other galaxies are moving away from us; light from these galaxies is shifted to longer (redder) wavelengths, that is, red-shifted.",
+     "basis": "European Space Agency, 'What is red shift?', https://www.esa.int/Science_Exploration/Space_Science/What_is_red_shift (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-076-b-1",
+   "primary": "2021-gs-076:b",
+   "role": "wrong-option",
+   "itemText": "Gravity of stellar bodies does not change.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "Suppose the Sun were suddenly replaced by a black hole of exactly the same mass. How would the black hole's gravity affect the Earth's motion?",
+   "options": {
+    "a": "The Earth would spiral inwards and fall into the black hole",
+    "b": "The Earth would go on moving in the same orbit as before",
+    "c": "The Earth would fly off into space along a straight line",
+    "d": "The Earth would shift to a much smaller and faster orbit"
+   },
+   "answer": "b",
+   "explanation": "The pull of a body on a distant planet depends on the body's mass and on the distance between them, not on how tightly the mass is packed. A black hole with the mass of the Sun would have the same gravity as the Sun at the Earth's distance, so the Earth and the other planets would go on orbiting it as they orbit the Sun now. Hence (b), though the Earth would lose its sunlight.\n\nA black hole's gravity is extreme only close to it, because its matter has been pressed into a tiny space. Options (a) and (d) wrongly assume that a black hole pulls harder than a star of the same mass, and (c) that it pulls less. In reality the Sun does not have enough mass to become a black hole.\n\n*Made from option (b) of UPSC 2021 GS Q76.*",
+   "facts": [
+    {
+     "claim": "If a black hole with the same mass as the Sun were to replace the Sun, the Earth would not fall in: the black hole would have the same gravity as the Sun, and the Earth and the other planets would orbit it as they orbit the Sun now.",
+     "basis": "NASA, 'What Is a Black Hole? (Grades 5-8)', https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-black-hole-grades-5-8/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "A black hole's gravity is so strong because matter has been pressed into a tiny space. The Sun does not have enough mass to collapse into a black hole.",
+     "basis": "NASA, 'What Is a Black Hole? (Grades 5-8)', https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-black-hole-grades-5-8/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "The gravitational force between two bodies depends on their masses and the distance between them (universal law of gravitation).",
+     "basis": "NCERT Physics Class 11, chapter 'Gravitation' (universal law of gravitation)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-076-c-1",
+   "primary": "2021-gs-076:c",
+   "role": "wrong-option",
+   "itemText": "Light always travels in straight line.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-how-many",
+   "stem": "Consider the following:\n\n1. Twinkling of stars\n\n2. The Sun being visible about two minutes before the actual sunrise\n\n3. Blue colour of the clear sky\n\n4. Reddish appearance of the Sun at sunrise and sunset\n\nHow many of the above are caused by the bending (refraction) of light in the Earth's atmosphere?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "Light does not keep to one straight line in the atmosphere. It bends on passing through layers of air of different density (refraction), and it is thrown in all directions by fine particles and molecules (scattering).\n\n- **1 is due to refraction.** Starlight is bent by the changing layers of air, so the star seems to flicker.\n- **2 is due to refraction.** The bending of sunlight lets us see the Sun when it is still slightly below the horizon.\n- **3 is not.** The sky is blue because air molecules scatter blue light more than red.\n- **4 is not.** Near the horizon sunlight passes through more air, the blue is scattered away and mostly red reaches the eye.\n\nOnly two, hence (b).\n\n*Made from option (c) of UPSC 2021 GS Q76.*",
+   "facts": [
+    {
+     "claim": "The twinkling of a star is due to atmospheric refraction of starlight. The Sun is visible to us about 2 minutes before the actual sunrise and about 2 minutes after the actual sunset because of atmospheric refraction.",
+     "basis": "NCERT Science Class 10, chapter 'The Human Eye and the Colourful World' (atmospheric refraction)"
+    },
+    {
+     "claim": "The blue colour of the sky and the reddening of the Sun at sunrise and sunset are phenomena of the scattering of light; the molecules of air and other fine particles scatter the blue (shorter wavelength) light more strongly than the red.",
+     "basis": "NCERT Science Class 10, chapter 'The Human Eye and the Colourful World' (scattering of light)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2021-gs-076-d-1",
+   "primary": "2021-gs-076:d",
+   "role": "correct-option",
+   "itemText": "Speed of light is always same.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-how-many",
+   "stem": "With reference to light and the measurement of distances in astronomy, consider the following statements:\n\n1. A light-year is the time that light takes to travel from the Sun to the Earth.\n\n2. Light from the nearest star beyond the Sun reaches the Earth in less than a year.\n\n3. One parsec is a shorter distance than one light-year.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "Astronomical distances are too large for kilometres, so they are stated by how far light travels in a given time.\n\n- **1 is not correct.** A light-year is a distance, not a time: it is how far light travels in one year, about 9 trillion km. Light from the Sun reaches the Earth in only about 8 minutes.\n- **2 is not correct.** The nearest star system, Alpha Centauri, is about 4.3 light-years away, so its light takes more than four years to reach us.\n- **3 is not correct.** One parsec is 3.26 light-years. The astronomical unit, the distance between the Sun and the Earth (about 150 million km), is far smaller than both.\n\nNone is correct, hence (d).\n\n*Made from option (d) of UPSC 2021 GS Q76.*",
+   "facts": [
+    {
+     "claim": "A light-year is the distance light travels in one year, about 9 trillion km; the Sun is about 8 light-minutes from the Earth.",
+     "basis": "NASA Science, 'Cosmic Distances', https://science.nasa.gov/solar-system/cosmic-distances/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "The nearest star system, Alpha Centauri, is about 4.3 light-years away.",
+     "basis": "NASA Science, 'Cosmic Distances', https://science.nasa.gov/solar-system/cosmic-distances/ (opened 18 Dec 2026)"
+    },
+    {
+     "claim": "One parsec is 3.26 light-years. An astronomical unit is the distance between the Sun and the Earth, about 150 million km.",
+     "basis": "NASA Science, 'Cosmic Distances', https://science.nasa.gov/solar-system/cosmic-distances/ (opened 18 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  }
+ ],
+ "skipped": [
+  {
+   "key": "2021-gs-069:2",
+   "reason": "Marked duplicateInYear in the items file, and a bare one-word item ('Fungi') from the same list as 'Bacteria'. It is used inside op-2021-gs-069-1-1 (the mould on Fleming's culture plate) and not given a question of its own."
+  }
+ ],
+ "splitItems": []
+}

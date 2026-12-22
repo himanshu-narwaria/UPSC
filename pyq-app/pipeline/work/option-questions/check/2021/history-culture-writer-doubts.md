@@ -1,0 +1,42 @@
+# 2021 history-culture: writer's doubts
+
+Every key was grounded on a text that was opened (archive.org full texts of Spectrum, Bipan Chandra's 1971 NCERT, Satish Chandra, R. S. Sharma, Upinder Singh, Nilakanta Sastri, Laxmikanth; current NCERT PDFs; UNESCO, UN, PIB, PMO, Supreme Court and district pages). Those books are not official sources, so every history key below that names one rests on a standard textbook rather than an official text. Basis strings name chapters descriptively ("ch. on ...") where the exact chapter title was not confirmed. The lines below are the claims I am less than sure of, or that rest on something weaker than that.
+
+- op-2021-gs-035-1-1: statement 3 (Nuniz on women wrestlers) rests only on the UPSC 2021 key; Nuniz's own passage was not opened. The question is about Nuniz himself, not the four fragments of the item (astrology, accounting, soothsaying folded in through alsoUses), so a critic may judge it off the item; it also repeats one of the source question's four elements.
+- op-2021-gs-031-1-1: the UNESCO tentative-list page is inconsistent on the builder (Gurjara-Pratihara in one paragraph, the Kachchhapaghata king Devapala by inscription in another); the explanation follows the inscription. "Only on the Tentative List" can change, so asOf is December 2026. The district page's text for statement 1 reads like a copy of Wikipedia.
+- op-2021-gs-031-2-1: "the Khajuraho Yogini temple is rectangular" rests on the UNESCO tentative-list page alone.
+- op-2021-gs-031-3-1: the distractors' links (Lakshmi with Vishnu, and so on) are general knowledge, not quoted from an opened text; the key rests on Upinder Singh and the UNESCO page.
+- op-2021-gs-048-1-1: statement 1 sits close to UPSC's own contested statement on Arcot and Hyderabad. It is worded "in theory ... deputy of the Mughal viceroy of the Deccan", following Bipan Chandra; a checker may still find it too fine.
+- op-2021-gs-036-a-1: PIB calls the 1921 Bezwada meeting a "session of Congress" (it was an AICC meeting); the statement follows PIB's wording. Years are the ones PIB gives.
+- op-2021-gs-036-c-1: basis is an Indian embassy (gov.in) copy of the Government's national-symbols note; the original india.gov.in page did not open.
+- op-2021-gs-036-d-1: "accepted reincarnation and karma" and "Besant president after Olcott's death" rest on Spectrum only.
+- op-2021-gs-043-a-1: statement 4 false because Gandhi's instruction was that government servants should not resign but declare allegiance to the Congress; this rests on Spectrum only.
+- op-2021-gs-043-b-1: "three of the six members" rests on Laxmikanth, and the 1941 enlargement (8 of 12, British kept defence, finance and home) on Spectrum; the Act itself was not opened.
+- op-2021-gs-043-c-1: "seven of eleven provinces in July 1937, coalitions later in two more" follows Bipan Chandra; Spectrum counts eight. The statement says "all eleven", false on either count.
+- op-2021-gs-043-d-1: "Nehru and Azad were the official negotiators" rests on Spectrum only.
+- op-2021-gs-044-b-1: rests on the PMO's former-Prime-Ministers page, official but brief (Almora jail for the autobiography; arrest on 31 October 1940).
+- op-2021-gs-044-d-1: Spectrum is the only source for Sarojini Naidu as Governor of the United Provinces; no year is used in the statement.
+- op-2021-gs-047-a-1: the places for Syed Haider Raza (Delhi) and Ashwini Kumar Dutt (Barisal) rest on Spectrum only.
+- op-2021-gs-047-d-1: "the court martial held them guilty, the Government set them free" follows Bipan Chandra's 1971 NCERT; the remission of sentences by the Commander-in-Chief is not in the opened text and is not stated.
+- op-2021-gs-033-1-1: uses the ancient-port angle on Broach, not the English factory, so as not to repeat the source answer. "Most important port" is R. S. Sharma's judgement ("seems to have been") and is kept out of the stem. Sopara was left out of the options because Upinder Singh links Ujjain with both ports.
+- op-2021-gs-038-1-1: "Iltutmish refused asylum to Jalaluddin" and "nominated Raziya" rest on Satish Chandra only.
+- op-2021-gs-038-2-1: "the Tughlaq dynasty lingered on after Timur" rests on Satish Chandra; no end year is used because books differ.
+- op-2021-gs-038-3-1: that the Zamorin received Vasco da Gama well and allowed him to take goods rests on Satish Chandra only.
+- op-2021-gs-039-1-1: Akbar's embassy to Goa and the Jesuits' stay rest on Satish Chandra; "one of the first seven members" of the Society rests on Britannica.
+- op-2021-gs-039-2-1: Xavier's place of death (Sancian island) rests on Britannica, not an official source; the tomb in the Basilica of Bom Jesus is from UNESCO.
+- op-2021-gs-045-a-1: faujdar and amalguzar duties rest on Satish Chandra; "twelve subas in 1580" appears only in the basis, not in the question.
+- op-2021-gs-045-b-1: "Sher Shah did not create the pargana and sarkar" rests on Satish Chandra's reading ("did not make many changes in the administrative divisions prevailing since the Sultanat period").
+- op-2021-gs-032-c-1: Rakhigarhi's excavator rests on the NCERT timeline (Amarendra Nath; R. S. Bisht at Dholavira). Later excavators are not named there, so the statement is false only as written about the first excavation.
+- op-2021-gs-034-2-1: "early Paramaras were vassals of the Rashtrakutas" and Munja's defeat by Taila II rest on Upinder Singh only.
+- op-2021-gs-034-3-1: Statement II (Kanauj on an elevated, easily fortified site) is R. S. Sharma's explanation, not a settled fact.
+- op-2021-gs-034-4-1: "Grahavarman was killed by the king of Malava" follows the Harshacharita account as given by Upinder Singh.
+- op-2021-gs-034-6-1: the century of the Valabhi compilation differs between texts (fifth or sixth); no century is in the statement. The Maitrakas' title parama-maheshvara rests on Upinder Singh only.
+- op-2021-gs-040-1-1: Vijnaneshvara at the court of Vikramaditya VI rests on Nilakanta Sastri; where each school applies rests on the Supreme Court's summary.
+- op-2021-gs-040-2-1: basis is the Supreme Court judgment (Vineeta Sharma v. Rakesh Sharma, 2020), not the bare Act, which India Code would not serve. The three distractor Acts are described only by their titles.
+- op-2021-gs-041-b-1: that the three works are plays rests on the UPSC key and on Upinder Singh's list of early medieval drama.
+- op-2021-gs-049-a-1: UNESCO (30 caves, five chaitya halls) and NCERT (29, four) differ on counts; the statements are worded to be false on either count.
+- op-2021-gs-049-c-1: "Pandu-lena is the Nashik group" rests on district and State tourism pages. NCERT gives Cave Nos. 3, 10 and 17, the district page 3, 10 and 18; no cave number is used.
+- op-2021-gs-049-d-1: "early phase devoid of Buddha images" rests on the NCERT art textbook alone.
+- op-2021-gs-050-2-1: the NCERT chapter is brief on the language protests; Statement II is false on its plain reading (resentment began soon after 1947), and no year for the language movement is given.
+- op-2021-gs-095-c-1: "first discovery in India, twelve years before Altamira" and "Lakhudiyar in Uttarakhand" rest on the NCERT art textbook alone.
+- op-2021-gs-095-d-1: language families rest on the Census 2011 family-wise grouping; "Khasi is spoken in Meghalaya" in the explanation is general knowledge. The stem says "tribal languages" without naming Halbi, Ho or Kui, to avoid repeating the source answer.
