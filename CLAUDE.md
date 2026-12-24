@@ -98,8 +98,8 @@ Follow the stage's `pipeline/*-SPEC.md`. What experience added:
 
 ## Open items (as of December 2026; check before relying on them)
 
-- From the options: 2026 back to 2019 done (2023 back to 2019 also went through the critic stage); 2018 being checked,
-  2017 and 2016 to do. 2020 (324 questions) and 2019 (318) were finished and pushed on 24 Dec 2026, with a second blind pass over
+- From the options: 2026 back to 2018 done (2023 back to 2018 also went through the critic stage); 2017 and 2016 to do.
+  2020 (324 questions), 2019 (318) and 2018 (320) were pushed on 24 Dec 2026. All three had a second blind pass over
   every question a checker had been told about beforehand; samples: `pyq-app/docs/from-the-options/SAMPLES-<year>.md`.
   Text already in the app that later law or rules have overtaken: `pyq-app/pipeline/work/option-questions/followups.md`.
   A year of about 285 questions used up a week's Fable limit with writers, critics and checkers all on Fable.

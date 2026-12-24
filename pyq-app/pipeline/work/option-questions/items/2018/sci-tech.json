@@ -1,0 +1,478 @@
+[
+ {
+  "qid": "2018-gs-017",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "The identity platform ‘Aadhaar’ provides open “Application Programming Interfaces (APIs)”. What does it imply?\n\n1. It can be integrated into any electronic device.\n2. Online authentication using iris is possible.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "Open APIs let outside developers build Aadhaar services into their own systems and devices. Both statements are correct.\n\n- **1. Correct.** Because the APIs are open and standard, Aadhaar authentication and e-KYC can be built into any electronic device or application: phones, tablets, micro-ATMs, PoS machines and so on, provided it uses certified biometric devices.\n- **2. Correct.** Aadhaar authentication can use fingerprint, iris, OTP or demographic data. Iris scanners are among the certified devices for online authentication.\n\nThis open-API design is part of what is called the \"India Stack\", along with eKYC, eSign, DigiLocker and UPI.",
+  "items": [
+   {
+    "key": "2018-gs-017:1",
+    "label": "1",
+    "text": "It can be integrated into any electronic device.",
+    "role": "true-statement",
+    "why": "Because the APIs are open and standard, Aadhaar authentication and e-KYC can be built into any electronic device or application: phones, tablets, micro-ATMs, PoS machines and so on, provided it uses certified biometric devices."
+   },
+   {
+    "key": "2018-gs-017:2",
+    "label": "2",
+    "text": "Online authentication using iris is possible.",
+    "role": "true-statement",
+    "why": "Aadhaar authentication can use fingerprint, iris, OTP or demographic data. Iris scanners are among the certified devices for online authentication."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-043",
+  "subject": "science-tech",
+  "topic": "defence-tech",
+  "stem": "What is “Terminal High Altitude Area Defense (THAAD)”, sometimes seen in the news?",
+  "options": {
+   "a": "An Israeli radar system",
+   "b": "India’s indigenous anti-missile programme",
+   "c": "An American anti-missile system",
+   "d": "A defence collaboration between Japan and South Korea"
+  },
+  "answer": "c",
+  "explanation": "THAAD (Terminal High Altitude Area Defense) is an American anti-ballistic missile system.\n\nIt is built by Lockheed Martin for the US Army. It intercepts short- and medium-range ballistic missiles in their terminal (final) phase, inside or just outside the atmosphere. It uses \"hit-to-kill\" technology: the interceptor destroys the missile by direct impact and carries no explosive warhead.\n\nIt was in the news when the US deployed a THAAD battery in South Korea in 2017 to counter North Korean missiles, which drew strong objections from China.\n\nThe other options are wrong. It is not Israeli (Israel's systems include Iron Dome and Arrow) and not Indian (India has its own two-tier Ballistic Missile Defence programme). It is also not a Japan–South Korea project.",
+  "items": [
+   {
+    "key": "2018-gs-043:a",
+    "label": "a",
+    "text": "An Israeli radar system",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2018-gs-043:b",
+    "label": "b",
+    "text": "India’s indigenous anti-missile programme",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2018-gs-043:c",
+    "label": "c",
+    "text": "An American anti-missile system",
+    "role": "correct-option"
+   },
+   {
+    "key": "2018-gs-043:d",
+    "label": "d",
+    "text": "A defence collaboration between Japan and South Korea",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-055",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "In which of the following areas can GPS technology be used?\n\n1. Mobile phone operations\n2. Banking operations\n3. Controlling the power grids\n\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "GPS provides not only position but also very precise time from atomic clocks on the satellites. That timing use is why all three applications rely on it.\n\n- **1. Mobile phone operations: yes.** Apart from location services, cellular networks use GPS time to synchronise base stations and hand calls over smoothly.\n- **2. Banking operations: yes.** Banks and stock exchanges use GPS-derived time to timestamp transactions accurately, and ATMs and payment networks depend on synchronised clocks.\n- **3. Power grids: yes.** Grid operators use GPS-synchronised phasor measurement units to monitor and control the grid in real time and to locate faults.\n\nIndia's own regional system, NavIC (IRNSS), serves similar positioning and timing needs.",
+  "items": [
+   {
+    "key": "2018-gs-055:1",
+    "label": "1",
+    "text": "Mobile phone operations",
+    "role": "true-statement",
+    "why": "Apart from location services, cellular networks use GPS time to synchronise base stations and hand calls over smoothly."
+   },
+   {
+    "key": "2018-gs-055:2",
+    "label": "2",
+    "text": "Banking operations",
+    "role": "true-statement",
+    "why": "Banks and stock exchanges use GPS-derived time to timestamp transactions accurately, and ATMs and payment networks depend on synchronised clocks."
+   },
+   {
+    "key": "2018-gs-055:3",
+    "label": "3",
+    "text": "Controlling the power grids",
+    "role": "true-statement",
+    "why": "Grid operators use GPS-synchronised phasor measurement units to monitor and control the grid in real time and to locate faults."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-058",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "The terms ‘WannaCry, Petya and EternalBlue’ sometimes mentioned in the news recently are related to",
+  "options": {
+   "a": "Exoplanets",
+   "b": "Cryptocurrency",
+   "c": "Cyber attacks",
+   "d": "Mini satellites"
+  },
+  "answer": "c",
+  "explanation": "WannaCry, Petya and EternalBlue are all names linked to the major cyber attacks of 2017.\n\n- **EternalBlue:** an exploit of a flaw in Microsoft Windows' SMB file-sharing protocol. It is believed to have been developed by the US National Security Agency, and was leaked by a group called the Shadow Brokers.\n- **WannaCry (May 2017):** ransomware that used EternalBlue to spread across networks. It encrypted files and demanded Bitcoin payments, hitting hundreds of thousands of computers worldwide, including the UK's National Health Service.\n- **Petya / NotPetya:** Petya is ransomware first seen in 2016, when it spread through infected e-mail attachments. Its June 2017 variant, known as NotPetya, spread using EternalBlue. It hit Ukraine hardest, and companies in many other countries too.\n\nRansoms paid in Bitcoin link these to cryptocurrency, but the terms themselves are about cyber attacks, not",
+  "items": [
+   {
+    "key": "2018-gs-058:a",
+    "label": "a",
+    "text": "Exoplanets",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2018-gs-058:b",
+    "label": "b",
+    "text": "Cryptocurrency",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2018-gs-058:c",
+    "label": "c",
+    "text": "Cyber attacks",
+    "role": "correct-option"
+   },
+   {
+    "key": "2018-gs-058:d",
+    "label": "d",
+    "text": "Mini satellites",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-061",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "With reference to the Indian Regional Navigation Satellite System (IRNSS), consider the following statements:\n\n1. IRNSS has three satellites in geostationary and four satellites in geosynchronous orbits.\n2. IRNSS covers entire India and about 5500 sq. km beyond its borders.\n3. India will have its own satellite navigation system with full global coverage by the middle of 2019.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "IRNSS (operational name NavIC) is a *regional* navigation system with seven satellites. Only statement 1 is correct.\n\n- **1. Correct.** The constellation has three satellites in geostationary orbit and four in geosynchronous, inclined orbits.\n- **2. Incorrect.** It covers India and a region extending about 1,500 km beyond its borders. \"5,500 sq. km\" is wrong in both figure and unit.\n- **3. Incorrect.** IRNSS was designed for regional coverage, not global coverage, and there was no plan for a global system by 2019.\n\nNavIC offers a Standard Positioning Service for everyone and an encrypted Restricted Service for authorised users such as the armed forces. Global systems for comparison: GPS (USA), GLONASS (Russia), Galileo (EU) and BeiDou (China).",
+  "items": [
+   {
+    "key": "2018-gs-061:1",
+    "label": "1",
+    "text": "IRNSS has three satellites in geostationary and four satellites in geosynchronous orbits.",
+    "role": "true-statement",
+    "why": "The constellation has three satellites in geostationary orbit and four in geosynchronous, inclined orbits."
+   },
+   {
+    "key": "2018-gs-061:2",
+    "label": "2",
+    "text": "IRNSS covers entire India and about 5500 sq. km beyond its borders.",
+    "role": "false-statement",
+    "why": "It covers India and a region extending about 1,500 km beyond its borders. \"5,500 sq. km\" is wrong in both figure and unit."
+   },
+   {
+    "key": "2018-gs-061:3",
+    "label": "3",
+    "text": "India will have its own satellite navigation system with full global coverage by the middle of 2019.",
+    "role": "false-statement",
+    "why": "IRNSS was designed for regional coverage, not global coverage, and there was no plan for a global system by 2019."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-062",
+  "subject": "science-tech",
+  "topic": "physics-chemistry",
+  "stem": "Consider the following phenomena:\n\n1. Light is affected by gravity.\n2. The Universe is constantly expanding.\n3. Matter warps its surrounding space-time.\n\nWhich of the above is/are the prediction/predictions of Albert Einstein’s General Theory of Relativity, often discussed in media?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The official answer counts all three as predictions linked to General Relativity (1915).\n\n- **1. Light is affected by gravity.** Light bends as it passes massive bodies. This was confirmed by Eddington's observations of the 1919 solar eclipse and is seen today as gravitational lensing.\n- **2. The Universe is expanding.** GR's equations allow a non-static universe. Friedmann and Lemaître derived expanding solutions in the 1920s, and Hubble's observations in 1929 supported expansion. Einstein himself first added a \"cosmological constant\" to keep the universe static, so this is more a consequence of his theory than his own prediction. That is why it can seem doubtful.\n- **3. Matter warps space-time.** This is the core idea of GR: gravity is the curvature of space-time caused by mass and energy.\n\nGravitational waves, detected by LIGO in 2015, are another GR prediction often in the news.",
+  "items": [
+   {
+    "key": "2018-gs-062:1",
+    "label": "1",
+    "text": "Light is affected by gravity.",
+    "role": "true-statement",
+    "why": "Light bends as it passes massive bodies. This was confirmed by Eddington's observations of the 1919 solar eclipse and is seen today as gravitational lensing."
+   },
+   {
+    "key": "2018-gs-062:2",
+    "label": "2",
+    "text": "The Universe is constantly expanding.",
+    "role": "true-statement",
+    "why": "GR's equations allow a non-static universe. Friedmann and Lemaître derived expanding solutions in the 1920s, and Hubble's observations in 1929 supported expansion. Einstein himself first added a \"cosmological constant\" to keep the universe static, so this is more a consequence of his theory than his own prediction. That is why it can seem doubtful."
+   },
+   {
+    "key": "2018-gs-062:3",
+    "label": "3",
+    "text": "Matter warps its surrounding space-time.",
+    "role": "true-statement",
+    "why": "This is the core idea of GR: gravity is the curvature of space-time caused by mass and energy."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-063",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "With reference to the Genetically Modified mustard (GM mustard) developed in India, consider the following statements:\n\n1. GM mustard has the genes of a soil bacterium that give the plant the property of pest-resistance to a wide variety of pests.\n2. GM mustard has the genes that allow the plant cross-pollination and hybridization.\n3. GM mustard has been developed jointly by the IARI and Punjab Agricultural University.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "India's GM mustard, DMH-11, is a hybrid made using genes for a male sterility and fertility restoration system. It is not a pest-resistant crop. Only statement 2 is correct.\n\n- **1. Incorrect.** It does not carry pest-resistance genes, unlike Bt cotton. It has the *barnase* and *barstar* genes from a soil bacterium (*Bacillus amyloliquefaciens*), plus a *bar* gene that makes it tolerant to a herbicide (glufosinate).\n- **2. Correct.** Barnase makes one parent line male-sterile, and barstar restores fertility in the offspring. This makes controlled cross-pollination and hybrid seed production possible in mustard, which normally self-pollinates.\n- **3. Incorrect.** It was developed at Delhi University's Centre for Genetic Manipulation of Crop Plants (team led by Deepak Pental), not by IARI and Punjab Agricultural University.\n\nGM crops are cleared for environmental release by the Genetic Eng",
+  "items": [
+   {
+    "key": "2018-gs-063:1",
+    "label": "1",
+    "text": "GM mustard has the genes of a soil bacterium that give the plant the property of pest-resistance to a wide variety of pests.",
+    "role": "false-statement",
+    "why": "It does not carry pest-resistance genes, unlike Bt cotton. It has the *barnase* and *barstar* genes from a soil bacterium (*Bacillus amyloliquefaciens*), plus a *bar* gene that makes it tolerant to a herbicide (glufosinate)."
+   },
+   {
+    "key": "2018-gs-063:2",
+    "label": "2",
+    "text": "GM mustard has the genes that allow the plant cross-pollination and hybridization.",
+    "role": "true-statement",
+    "why": "Barnase makes one parent line male-sterile, and barstar restores fertility in the offspring. This makes controlled cross-pollination and hybrid seed production possible in mustard, which normally self-pollinates."
+   },
+   {
+    "key": "2018-gs-063:3",
+    "label": "3",
+    "text": "GM mustard has been developed jointly by the IARI and Punjab Agricultural University.",
+    "role": "false-statement",
+    "why": "It was developed at Delhi University's Centre for Genetic Manipulation of Crop Plants (team led by Deepak Pental), not by IARI and Punjab Agricultural University."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-064",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "stem": "Consider the following pairs:\n\n|  | Terms sometimes seen in news | Context/Topic |\n|---|---|---|\n| 1. | Belle II experiment | Artificial Intelligence |\n| 2. | Blockchain technology | Digital/Cryptocurrency |\n| 3. | CRISPR – Cas9 | Particle Physics |\n\nWhich of the pairs given above is/are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Only pair 2 is correctly matched. The other two are wrongly matched.\n\n- **1. Incorrect.** Belle II is a particle physics experiment at the SuperKEKB collider at KEK, Japan. It studies B mesons to look for physics beyond the Standard Model, such as the matter–antimatter imbalance. It has nothing to do with artificial intelligence. Indian institutions take part in it.\n- **2. Correct.** Blockchain is the distributed, tamper-resistant ledger that underlies cryptocurrencies such as Bitcoin. It also has uses in land records, supply chains and so on.\n- **3. Incorrect.** CRISPR–Cas9 is a gene-editing tool. The Cas9 enzyme, guided by RNA, cuts DNA at a chosen spot. It belongs to biotechnology, not particle physics. Emmanuelle Charpentier and Jennifer Doudna won the 2020 Nobel Prize in Chemistry for it.",
+  "items": [
+   {
+    "key": "2018-gs-064:1",
+    "label": "1",
+    "text": "Belle II experiment – Artificial Intelligence",
+    "role": "false-statement",
+    "why": "Belle II is a particle physics experiment at the SuperKEKB collider at KEK, Japan. It studies B mesons to look for physics beyond the Standard Model, such as the matter–antimatter imbalance. It has nothing to do with artificial intelligence. Indian institutions take part in it."
+   },
+   {
+    "key": "2018-gs-064:2",
+    "label": "2",
+    "text": "Blockchain technology – Digital/Cryptocurrency",
+    "role": "true-statement",
+    "why": "Blockchain is the distributed, tamper-resistant ledger that underlies cryptocurrencies such as Bitcoin. It also has uses in land records, supply chains and so on."
+   },
+   {
+    "key": "2018-gs-064:3",
+    "label": "3",
+    "text": "CRISPR – Cas9 – Particle Physics",
+    "role": "false-statement",
+    "why": "CRISPR–Cas9 is a gene-editing tool. The Cas9 enzyme, guided by RNA, cuts DNA at a chosen spot. It belongs to biotechnology, not particle physics. Emmanuelle Charpentier and Jennifer Doudna won the 2020 Nobel Prize in Chemistry for it."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-066",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "When the alarm of your smartphone rings in the morning, you wake up and tap it to stop the alarm which causes your geyser to be switched on automatically. The smart mirror in your bathroom shows the day’s weather and also indicates the level of water in your overhead tank. After you take some groceries from your refrigerator for making breakfast, it recognises the shortage of stock in it and places an order for the supply of fresh grocery items. When you step out of your house and lock the door, all lights, fans, geysers and AC machines get switched off automatically. On your way to office, your car warns you about traffic congestion ahead and suggests an alternative route, and if you are late for a meeting, it sends a message to your office accordingly.\n\nIn the context of emerging communication technologies, which one of the following terms best applies to the above scenario?",
+  "options": {
+   "a": "Border Gateway Protocol",
+   "b": "Internet of Things",
+   "c": "Internet Protocol",
+   "d": "Virtual Private Network"
+  },
+  "answer": "b",
+  "explanation": "The scenario shows everyday objects (alarm, geyser, mirror, fridge, lights, car) sensing, sharing data and acting on their own over the internet. That is the Internet of Things (IoT).\n\nIn IoT, devices fitted with sensors, software and network connectivity exchange data with one another and with cloud services, with little human input. Smart homes, smart meters, connected cars and smart cities are all IoT uses.\n\n- **(a) Border Gateway Protocol** is the routing protocol that exchanges routes between large networks on the internet.\n- **(c) Internet Protocol** is the basic addressing and routing rule set (IPv4 and IPv6) that all internet traffic uses. It is not what this scenario is about.\n- **(d) A Virtual Private Network** is an encrypted tunnel for secure communication over a public network.\n\nFaster, low-latency networks such as 5G are expected to help IoT spread.",
+  "items": [
+   {
+    "key": "2018-gs-066:a",
+    "label": "a",
+    "text": "Border Gateway Protocol",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2018-gs-066:b",
+    "label": "b",
+    "text": "Internet of Things",
+    "role": "correct-option"
+   },
+   {
+    "key": "2018-gs-066:c",
+    "label": "c",
+    "text": "Internet Protocol",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2018-gs-066:d",
+    "label": "d",
+    "text": "Virtual Private Network",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-084",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "stem": "“3D printing” has applications in which of the following?\n\n1. Preparation of confectionery items\n2. Manufacture of bionic ears\n3. Automotive industry\n4. Reconstructive surgeries\n5. Data processing technologies\n\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1, 3 and 4 only",
+   "b": "2, 3 and 5 only",
+   "c": "1 and 4 only",
+   "d": "1, 2, 3, 4 and 5"
+  },
+  "answer": "d",
+  "explanation": "3D printing (additive manufacturing) builds objects layer by layer from a digital design. All five uses listed are accepted in the official answer.\n\n- **1. Confectionery:** printers can shape chocolate, sugar and dough into custom designs.\n- **2. Bionic ears:** researchers have 3D-printed ears combining living cells with electronics. Bioprinting of tissues is a fast-growing field.\n- **3. Automotive:** used for rapid prototyping, tooling and some end-use parts.\n- **4. Reconstructive surgery:** surgeons print custom implants (skull and jaw plates, hip parts), prosthetics and anatomical models to plan operations.\n- **5. Data processing technologies:** printing is used to make electronic components and hardware prototypes, and the whole process runs on digital design data (CAD files).\n\nIt is also used in aerospace, dental aligners and crowns, and construction.",
+  "items": [
+   {
+    "key": "2018-gs-084:1",
+    "label": "1",
+    "text": "Preparation of confectionery items",
+    "role": "true-statement",
+    "why": "Printers can shape chocolate, sugar and dough into custom designs."
+   },
+   {
+    "key": "2018-gs-084:2",
+    "label": "2",
+    "text": "Manufacture of bionic ears",
+    "role": "true-statement",
+    "why": "Researchers have 3D-printed ears combining living cells with electronics. Bioprinting of tissues is a fast-growing field."
+   },
+   {
+    "key": "2018-gs-084:3",
+    "label": "3",
+    "text": "Automotive industry",
+    "role": "true-statement",
+    "why": "Used for rapid prototyping, tooling and some end-use parts."
+   },
+   {
+    "key": "2018-gs-084:4",
+    "label": "4",
+    "text": "Reconstructive surgeries",
+    "role": "true-statement",
+    "why": "Surgeons print custom implants (skull and jaw plates, hip parts), prosthetics and anatomical models to plan operations."
+   },
+   {
+    "key": "2018-gs-084:5",
+    "label": "5",
+    "text": "Data processing technologies",
+    "role": "true-statement",
+    "why": "Printing is used to make electronic components and hardware prototypes, and the whole process runs on digital design data (CAD files)."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-095",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "With reference to India’s satellite launch vehicles, consider the following statements:\n\n1. PSLVs launch the satellites useful for Earth resources monitoring whereas GSLVs are designed mainly to launch communication satellites.\n2. Satellites launched by PSLV appear to remain permanently fixed in the same position in the sky, as viewed from a particular location on Earth.\n3. GSLV Mk III is a four-staged launch vehicle with the first and third stages using solid rocket motors; and the second and fourth stages using liquid rocket engines.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3",
+   "c": "1 and 2",
+   "d": "3 only"
+  },
+  "answer": "a",
+  "explanation": "Only statement 1 is correct. Statement 3 actually describes the PSLV, not the GSLV Mk III.\n\n- **1. Correct.** PSLV is mainly used to place earth-observation satellites in polar sun-synchronous orbits. GSLV is designed mainly to put communication satellites into geosynchronous transfer orbit.\n- **2. Incorrect.** Satellites that appear fixed in the sky are geostationary satellites, at about 36,000 km above the equator. Satellites PSLV places in polar orbit move across the sky.\n- **3. Incorrect.** GSLV Mk III (now LVM3) is a three-stage vehicle: two solid strap-on boosters (S200), a liquid core stage (L110) and a cryogenic upper stage (C25). The four-stage pattern of solid, liquid, solid, liquid belongs to the PSLV.\n\nLVM3 launched Chandrayaan-2 (2019) and Chandrayaan-3 (2023).",
+  "items": [
+   {
+    "key": "2018-gs-095:1",
+    "label": "1",
+    "text": "PSLVs launch the satellites useful for Earth resources monitoring whereas GSLVs are designed mainly to launch communication satellites.",
+    "role": "true-statement",
+    "why": "PSLV is mainly used to place earth-observation satellites in polar sun-synchronous orbits. GSLV is designed mainly to put communication satellites into geosynchronous transfer orbit."
+   },
+   {
+    "key": "2018-gs-095:2",
+    "label": "2",
+    "text": "Satellites launched by PSLV appear to remain permanently fixed in the same position in the sky, as viewed from a particular location on Earth.",
+    "role": "false-statement",
+    "why": "Satellites that appear fixed in the sky are geostationary satellites, at about 36,000 km above the equator. Satellites PSLV places in polar orbit move across the sky."
+   },
+   {
+    "key": "2018-gs-095:3",
+    "label": "3",
+    "text": "GSLV Mk III is a four-staged launch vehicle with the first and third stages using solid rocket motors; and the second and fourth stages using liquid rocket engines.",
+    "role": "false-statement",
+    "why": "GSLV Mk III (now LVM3) is a three-stage vehicle: two solid strap-on boosters (S200), a liquid core stage (L110) and a cryogenic upper stage (C25). The four-stage pattern of solid, liquid, solid, liquid belongs to the PSLV."
+   }
+  ]
+ },
+ {
+  "qid": "2018-gs-099",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "stem": "Consider the following:\n\n1. Birds\n2. Dust blowing\n3. Rain\n4. Wind blowing\n\nWhich of the above spread plant diseases?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "All four can spread plant diseases. Pathogens and their spores are carried by many agents, both living and non-living.\n\n- **1. Birds: yes.** They carry spores, bacteria and seeds of parasitic plants on their feet, feathers and beaks, or in droppings. For example, they spread mistletoe (Loranthus) seeds.\n- **2. Dust blowing: yes.** Dust particles can carry fungal spores and bacteria over long distances.\n- **3. Rain: yes.** Rain splash carries spores and bacteria from infected to healthy plants and leaves. Wet conditions also help many fungi and bacteria infect plants, as in late blight of potato.\n- **4. Wind blowing: yes.** Wind is the main carrier of fungal spores, such as those of wheat rusts, which can travel hundreds of kilometres.\n\nInsects (aphids and whiteflies spread viruses), irrigation water, seeds, tools and humans are other common carriers.",
+  "items": [
+   {
+    "key": "2018-gs-099:1",
+    "label": "1",
+    "text": "Birds",
+    "role": "true-statement",
+    "why": "They carry spores, bacteria and seeds of parasitic plants on their feet, feathers and beaks, or in droppings. For example, they spread mistletoe (Loranthus) seeds.",
+    "covered": {
+     "text": "Birds",
+     "appearances": [
+      "2020-gs-074:a"
+     ],
+     "questions": [
+      "op-2020-gs-074-a-1"
+     ]
+    }
+   },
+   {
+    "key": "2018-gs-099:2",
+    "label": "2",
+    "text": "Dust blowing",
+    "role": "true-statement",
+    "why": "Dust particles can carry fungal spores and bacteria over long distances."
+   },
+   {
+    "key": "2018-gs-099:3",
+    "label": "3",
+    "text": "Rain",
+    "role": "true-statement",
+    "why": "Rain splash carries spores and bacteria from infected to healthy plants and leaves. Wet conditions also help many fungi and bacteria infect plants, as in late blight of potato."
+   },
+   {
+    "key": "2018-gs-099:4",
+    "label": "4",
+    "text": "Wind blowing",
+    "role": "true-statement",
+    "why": "Wind is the main carrier of fungal spores, such as those of wheat rusts, which can travel hundreds of kilometres."
+   }
+  ]
+ }
+]

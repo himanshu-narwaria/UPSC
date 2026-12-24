@@ -1,0 +1,690 @@
+[
+ {
+  "id": "op-2018-gs-017-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (c) is right and it is the only right option: statement 1 is false (the Yes/No reply carries 'no identity information'), statements 2 and 3 are true, so the new option (a) '3 only' and (d) both fail. Only the sources needed work: the facts rested on the consolidated text 'Updated as on 5.12.2024' and said the 2025 amendment had not been opened. UIDAI's later consolidated text, 'Updated as on 15.12.2025', includes that amendment, and regulations 2(1)(j), 2(1)(k), 2(1)(p), 3 and 6 read the same in it (its footnotes show (j) and (p) were last substituted on 31.1.2024). The facts are replaced with the newer text. Stem, statements, options, key and explanation are unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Yes/No authentication facility: the identity information and Aadhaar number submitted with the consent of the Aadhaar number holder are matched against the data in the CIDR, and the Authority 'responds with a digitally signed response containing \"Yes\" or \"No\", along with other technical details related to the authentication transaction, but no identity information'.",
+     "basis": "Regulation 2(1)(p), Aadhaar (Authentication and Offline Verification) Regulations, 2021, UIDAI's consolidated text 'Updated as on 15.12.2025' (it carries the Amendment Regulations, 2025, notification HQ-30011/5/2025-AU-HO of 9.12.2025), archived copy of 8 Feb 2026: https://web.archive.org/web/20260208185227id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021-_Clean_copy-30122025.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "e-KYC authentication facility: the Authority 'returns a digitally signed response containing e-KYC data'; 'e-KYC data' means 'full or limited demographic information and/or photograph of an Aadhaar number holder'; e-KYC 'may be carried out only using OTP and/ or biometric authentication modes'.",
+     "basis": "Regulations 2(1)(j), 2(1)(k) and 3(ii), Aadhaar (Authentication and Offline Verification) Regulations, 2021, UIDAI's consolidated text 'Updated as on 15.12.2025' (it carries the Amendment Regulations, 2025, notification HQ-30011/5/2025-AU-HO of 9.12.2025), archived copy of 8 Feb 2026: https://web.archive.org/web/20260208185227id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021-_Clean_copy-30122025.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "A requesting entity 'shall obtain the consent of the Aadhaar number holder or in case of a child, the consent of the parent or guardian of the child for the authentication'; both definitions also speak of details 'submitted with the consent of the Aadhaar number holder'.",
+     "basis": "Regulation 6(1), and regulations 2(1)(j) and 2(1)(p), Aadhaar (Authentication and Offline Verification) Regulations, 2021, UIDAI's consolidated text 'Updated as on 15.12.2025' (it carries the Amendment Regulations, 2025, notification HQ-30011/5/2025-AU-HO of 9.12.2025), archived copy of 8 Feb 2026: https://web.archive.org/web/20260208185227id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021-_Clean_copy-30122025.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The Amendment Regulations, 2025 (notification of 9.12.2025) did not change regulations 2(1)(j), 2(1)(k), 2(1)(p), 3 or 6: the consolidated text marks every change with a footnote, and these provisions carry no 2025 footnote ((j) and (p) were last substituted on 31.1.2024).",
+     "basis": "Footnotes of the same consolidated text, Aadhaar (Authentication and Offline Verification) Regulations, 2021, UIDAI's consolidated text 'Updated as on 15.12.2025' (it carries the Amendment Regulations, 2025, notification HQ-30011/5/2025-AU-HO of 9.12.2025), archived copy of 8 Feb 2026: https://web.archive.org/web/20260208185227id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021-_Clean_copy-30122025.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "UIDAI's list of regulations shows the Aadhaar (Authentication and Offline Verification) Amendment Regulations, 2025 (12 Dec 2025) as the latest change to these regulations; the only 2026 entry on it up to 29 Jul 2026 is the Aadhaar (Enrolment and Update) First Amendment Regulations, 2026 (12 May 2026).",
+     "basis": "UIDAI, Legal Framework, Regulations (archived copy of 29 Jul 2026): https://web.archive.org/web/20260729124702/https://uidai.gov.in/en/about-uidai/legal-framework/regulations.html (read 24 Dec 2026). The writer reports that UIDAI's live list of gazetted notifications (https://uidai.gov.in/gazetted-notifications, opened 24 Dec 2026) shows no amendment to these regulations in 2026; the live site refused the checker's connection, so August to December 2026 rests on the writer's reading."
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "On-item link is fair: the question is about what Aadhaar's authentication service gives an agency, the idea behind 'open APIs'. Aadhaar is also the subject of drafts op-2018-gs-012-1-1 (2018 polity) and op-2020-gs-001-1-1 to -001-4-1 (2020 polity); I read them: no statement is shared. asOf 'December 2026' kept; my own reading of UIDAI's list reaches 29 Jul 2026 (see the last fact)."
+ },
+ {
+  "id": "op-2018-gs-017-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) stands: UIDAI itself gives the immaturity of the biometrics as the reason they are not captured, so Statement II explains Statement I. One error in the sources: the first fact dates the PIB release 18 Jul 2025; the page is dated 15 Jul 2025. Facts corrected (date, issuing office, exact words). Stem, statements, options, key and explanation are unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "'A child under the age of five enrols for Aadhaar by providing the photograph, name, date of birth, gender, address and documents of proof. The fingerprints and iris biometrics of a child are not captured for Aadhaar enrolment below the age of five because these are not mature at that age.' Fingerprints, iris and photo have to be updated when the child reaches five.",
+     "basis": "PIB, Ministry of Electronics and IT (UIDAI), 15 Jul 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2144893 (read 24 Dec 2026)"
+    },
+    {
+     "claim": "UIDAI 'mandates biometric updates at the age of 5 years and again at 15 years'.",
+     "basis": "PIB Shimla (UIDAI Regional Office Chandigarh), 20 Nov 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339037 (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "UIDAI's list of regulations (archived 29 Jul 2026) shows an Aadhaar (Enrolment and Update) First Amendment Regulations, 2026 of 12 May 2026; its text could not be opened. The release of 20 Nov 2026 still gives the updates at 5 and 15, which fits the rule being unchanged, but the words 'not captured below the age of five' themselves rest on the July 2025 release. Draft op-2020-gs-001-2-1 (2020 polity) asks what the Act names as core biometric information (fingerprint and iris): the same theme, a different fact."
+ },
+ {
+  "id": "op-2018-gs-043-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "Israel Ministry of Defense page read in the archived copy of 30 Dec 2024: Iron Dome bottom layer against short-range rockets, David's Sling middle layer with a two-stage interceptor, Arrow-3 top layer, exo-atmospheric. CSIS pages confirm 'short-range rockets and artillery' for Iron Dome and cruise missiles for David's Sling. All three pairs are wrong, so (d) None is the only right answer."
+ },
+ {
+  "id": "op-2018-gs-043-b-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "PIB releases of 2 Nov 2022 (PRID 1873179) and 24 Jul 2024 (PRID 2036561) read; each statement and the explanation match them."
+ },
+ {
+  "id": "op-2018-gs-043-c-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem takes it as given that THAAD fires an interceptor to destroy an incoming missile, so it cannot be a radar system (source option a) or a 'defence collaboration' (d); (b) and (c) remain.",
+  "note": "US Missile Defense Agency page read: hit-to-kill, kinetic energy, inside or just outside the atmosphere."
+ },
+ {
+  "id": "op-2018-gs-043-d-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "Signing (Seoul, 23 Nov 2016), the 21 articles, the name GSOMIA (White House statement), the US-ROK treaty of 1 Oct 1953 (Arts III, IV) and the US-Japan treaty of 1960 (Arts V, VI) all read. Status: the trouble of 2019 ended with the pact being put back on a normal footing in March 2023 (AFP report, 18 Mar 2023), and a report of 28 Jun 2026 on the two defence ministers' talks speaks of no termination. No official 2026 page on its status was opened. The stem is tied to the signing in 2016 and asks only what the pact is for, so asOf null is right."
+ },
+ {
+  "id": "op-2018-gs-055-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "The critic's new statement 1 is word for word what PIB says (Ministry of Communications, 28 Sep 2023, PRID 1961680): 'to all mobile devices within specified geographical areas, regardless of whether the recipients are residents or visitors'. Launch on 2 May 2026 and development by C-DOT confirmed on Akashvani News (2 May 2026); PIB of 30 Jun 2025 and the NIC note also read. Both statements are true, so (c) is the only right option. Link to the item is loose but real: it is about mobile phones (item 1 of the GPS question), not about GPS."
+ },
+ {
+  "id": "op-2018-gs-055-2-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (c) and the explanation are right. The rules rested on a news report only; I opened the Gazette notification and the PIB release, and they confirm every date: notified 27 Aug 2026, published 29 Aug 2026, in force after 180 days from publication, that is, in late February 2027. So the rules were not yet in force on 24 Dec 2026, and the explanation's wording ('come into force 180 days after they were published') is safe before and after that day. Facts replaced with the primary sources. Stem, options, key and explanation are unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "The home page of CSIR-NPL shows Indian Standard Time with the words 'IST: maintained by CSIR-NPL India'.",
+     "basis": "CSIR-National Physical Laboratory: https://www.nplindia.in/ (opened 24 Dec 2026)"
+    },
+    {
+     "claim": "Legal Metrology (Indian Standard Time) Rules, 2026, made by the Ministry of Consumer Affairs, Food and Public Distribution (Department of Consumer Affairs) on 27 August 2026. Rule 1(2): 'They shall come into force after one hundred and eighty days from the date of publication in the Official Gazette.' Rule 2(f): IST is 'the official time scale for all civil, commercial and legal purposes in India, realised and maintained by the Council of Scientific and Industrial Research - National Physical Laboratory'. Rule 6(2): IST 'shall be the standard time reference across all sectors, including commerce, transport, public administration, legal contracts and financial operations'.",
+     "basis": "Gazette of India, Extraordinary, Part II, Section 3(i), No. 695, G.S.R. 761(E), dated 27 Aug 2026, e-Gazette CG-DL-E-29082026-275852: https://egazette.gov.in/WriteReadData/2026/275852.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The Rules were notified on 27 August 2026 and published in the Official Gazette on 29 August 2026; they 'will come into force 180 days from the date of their publication', which falls in late February 2027; CSIR-NPL is 'India's National Metrology Institute'; 'financial transactions and digital payments' are among the services that depend on accurate time stamps.",
+     "basis": "PIB, 2 Sep 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306171 (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The common time reference 'will support accurate time-stamping of banking and digital payment transactions'.",
+     "basis": "Akashvani News: https://newsonair.gov.in/dept-of-consumer-affairs-notifies-legal-metrology-indian-standard-time-rules-2026/ (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "The answer (CSIR-NPL keeps IST) does not depend on the rules being in force. Recheck the explanation's tense after late February 2027 only if it is ever reworded. The site of the Department of Consumer Affairs did not open; the Gazette and PIB did."
+ },
+ {
+  "id": "op-2018-gs-055-3-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (b) is right and the WRPC report supports the explanation. But the question is made from item 3 of the GPS question and neither it nor its explanation says where GPS comes in. One sourced clause is added to the explanation: the exact time on each reading is taken from GPS satellite signals (the WRPC report speaks of the PMUs' 'GPS time synchronization source'). Facts restated with what the report says. Stem, options and key are unchanged.",
+  "fixed": {
+   "explanation": "**Key idea:** PMUs let the operators of a grid see its condition at one and the same moment.\n\nEach PMU measures voltage and current and marks every reading with the exact time, which it takes from GPS satellite signals. Readings from places far apart can then be compared for the same instant, so that a disturbance is noticed quickly. In India, they have been installed under the Unified Real Time Dynamic State Measurement (URTDSM) project.\n\n**Why the others are wrong:** storing electricity is the work of batteries and pumped-storage plants (option a), changing direct current into alternating current is done by inverters (option c), and lowering the voltage is done by transformers (option d).\n\n*Made from item 3 of UPSC 2018 GS Q55.*",
+   "facts": [
+    {
+     "claim": "Time-'synchronized PMU data from different locations of grid' helps in understanding grid events; 1409 PMUs were installed in Phase I of the URTDSM project, which POWERGRID took up in January 2014.",
+     "basis": "Western Regional Power Committee, report of the sub-committee on Phasor Measurement Units, sent out 14 Oct 2022: https://www.wrpc.gov.in/allfile/Final_Report_PMU.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The PMUs take their time from GPS: 'Frequent time synchronization issues arise in PMU's data due to the GPS issue. In few Stations GPS time synchronization source was shared among the PMUs'; the report asks for 'strengthening of GPS source'.",
+     "basis": "Western Regional Power Committee, report of the sub-committee on Phasor Measurement Units, sent out 14 Oct 2022: https://www.wrpc.gov.in/allfile/Final_Report_PMU.pdf (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-058-a-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NASA exoplanet and habitable-zone pages and the Nobel Prize in Physics 2019 press release read; all three statements are as keyed."
+ },
+ {
+  "id": "op-2018-gs-058-b-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "BIS Annual Economic Report 2025, chapter III read: stablecoins promise a fixed value against a currency such as the dollar and are backed by reserve assets. UPSC 2016 GS Q66 (Bitcoins) and the 2020 sci-tech drafts on blockchain (op-2020-gs-040-...) cover other facts; nothing is repeated."
+ },
+ {
+  "id": "op-2018-gs-058-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NIST glossary entries for phishing, distributed denial of service and zero-day attack opened; pairs 1 and 2 are exchanged, pair 3 is right."
+ },
+ {
+  "id": "op-2018-gs-058-c-2",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "Section 70B(1), (4) and (6) of the IT Act read in the archived Legislative Department copy; the Directions of 28 April 2022 read (issued by MeitY, CERT-In; 'within 6 hours'); CERT-In's Directions page (opened 24 Dec 2026) still shows them; I4C is under the Home Ministry. This question and op-2018-gs-066-d-1 can both stay: they use different rules of the same 2022 Directions (reporting in six hours here, VPN records for five years there). The only overlap is that 066-d-1's statement 2 speaks of 'the CERT-In directions of 2022', a mild hint for statement 3 here; if the app can, do not serve the two in the same session."
+ },
+ {
+  "id": "op-2018-gs-058-d-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) is right. The explanation's aside 'unlike GSLV and LVM3' had no source; it is true and is now sourced from ISRO's own pages (GSLV: three stages, the third a cryogenic upper stage; LVM3: the upper stage C25 is a cryogenic stage). Facts restated with ISRO's words. Stem, statements, options, key and explanation are unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "SSLV has 'Three Solid propulsion stages' and a 'Liquid module as terminal stage' (the Velocity Trimming Module); it can launch a satellite of about 500 kg into a 500 km planar orbit; its key features include 'low turn-around time' and 'minimal launch infrastructure requirements'.",
+     "basis": "ISRO, SSLV: https://www.isro.gov.in/sslv_CON.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The SSLV Launch Complex is at Kulasekarapattinam, Tamil Nadu; it 'is primarily to address the polar launches of the Small Satellite Launch Vehicle'.",
+     "basis": "ISRO: https://www.isro.gov.in/SSLVLaunchComplexKulasekarapattinam.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "GSLV has three stages; its third stage is the cryogenic upper stage (CUS).",
+     "basis": "ISRO, GSLV: https://www.isro.gov.in/GSLV_CON.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'The upper stage in LVM3 vehicle (2S200 + L110 + C25) is cryogenic stage', loaded with liquid oxygen and liquid hydrogen.",
+     "basis": "ISRO, LVM3: https://www.isro.gov.in/GSLVmk3_CON.html (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "Accepted questions op-2025-gs-046-d-1 (LVM3 propellants) and op-2026-gs-046-3-2 (cryogenic stages) share only the single fact that LVM3's upper stage is cryogenic, which here appears in the explanation alone."
+ },
+ {
+  "id": "op-2018-gs-061-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NASA's catalogue of orbits and ESA's 'Types of orbits' read; statements 1 to 3 are true and 4 is false, so 'Only three'."
+ },
+ {
+  "id": "op-2018-gs-061-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) is right and it is the only right option: statement 1, as narrowed by the critic, is true on NVS-01 alone; 2 is false (L1 is an addition); 3 is false (geosynchronous, not medium Earth orbit); so the new option (c) '3 only' fails. One line of the explanation says more than the pages do: 'NVS-01 and NVS-03 each carried an atomic clock made in India, along with imported ones'. ISRO says 'along with the procured Atomic clocks' of NVS-03 (and of NVS-02 in its brochure), but for NVS-01 only that an indigenous atomic clock was flown for the first time. That line is reworded to what ISRO says. Stem, statements, options and key are unchanged.",
+  "fixed": {
+   "explanation": "The NVS satellites are the second generation of NavIC, and take over from the older IRNSS satellites.\n\n- **1 is correct.** NVS-01, launched in May 2023, was the first to carry an atomic clock made in India. ISRO says that NVS-03 also carries an Indian clock, along with clocks bought from outside. Exact clocks are the heart of any navigation satellite.\n- **2 is not correct.** The L1 signal, a new signal for civilian users, is an addition. The L5 and S band signals continue.\n- **3 is not correct.** NavIC satellites are meant for geostationary and geosynchronous orbits, about 36,000 km up, so that they stay over the Indian region. GPS satellites are in medium Earth orbit, at about 20,200 km.\n\n*Made from statement 2 of UPSC 2018 GS Q61.*",
+   "facts": [
+    {
+     "claim": "NVS-01 is the first of the second-generation satellites for NavIC; the series adds L1 band signals; 'For the first time, an indigenous atomic clock will be flown in NVS-01'.",
+     "basis": "ISRO, GSLV-F12/NVS-01 mission: https://www.isro.gov.in/GSLV_F12_Landingpage.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'NVS-01 is the first of the second-generation satellite that has already flown with an indigenous atomic clock on May 29, 2023'; 'NVS-02 uses a combination of indigenous and procured atomic clocks for precise time estimation'.",
+     "basis": "ISRO, GSLV-F15/NVS-02 brochure: https://www.isro.gov.in/media_isro/pdf/GSLVF15/GSLV-F15_NVS-02_EngBrochure240125.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "NVS-03, placed in orbit by GSLV-F18 (page dated 28 Oct 2026), 'carries Indigenous Atomic clock, along with the procured Atomic clocks' and 'includes L1 signal in addition to existing L5/S signals'; it is to give continuity of the navigation services of the IRNSS series.",
+     "basis": "ISRO, GSLV-F18/NVS-03 mission: https://www.isro.gov.in/Mission_GSLVF18.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'A new civilian signal is being introduced in L1 band'; all NavIC satellites from 2023 onwards broadcast signals in the L1, L5 and S bands.",
+     "basis": "ISRO, Satellite Navigation Services: https://www.isro.gov.in/SatelliteNavigationServices.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'NavIC is designed with a constellation of 7 satellites': three placed in geostationary orbit and four in inclined geosynchronous orbit.",
+     "basis": "ISRO, Satellite Navigation Services: https://www.isro.gov.in/SatelliteNavigationServices.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "NVS-02 was put into the intended geosynchronous transfer orbit, but 'the orbit raising operations towards positioning the satellite to the designated orbital slot could not be carried out' as valves did not open; the satellite is in an elliptical orbit.",
+     "basis": "ISRO, GSLV-F15/NVS-02 mission: https://www.isro.gov.in/GSLV-F15_NVS-02_Mission.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "A geostationary orbit is about 36,000 km above the Equator; the orbit used by GPS is a medium Earth orbit about 20,200 km above the surface.",
+     "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/ (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "Accepted question op-2021-gs-073-b-1 is also on NavIC but tests other facts (its two services, interoperability, timing, the name GAGAN); nothing is repeated."
+ },
+ {
+  "id": "op-2018-gs-061-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "EUSPA (Galileo is a civilian system), the BeiDou site (GEO, IGSO and MEO satellites) and the archived GPS.gov page (each satellite 'circles the Earth twice a day'; run by the US Space Force) read. The lead-in says these systems 'cover the whole world', which gives away two pairs of the accepted question op-2023-gs-057-d-1 (BeiDou and Galileo wrongly shown as regional); a single shared fact, recorded only."
+ },
+ {
+  "id": "op-2018-gs-062-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NASA's pages on gravitational lenses (1919 expeditions to Principe and Sobral) and on eclipse types read. (b) is sound: the eclipse only let the stars be seen; the shift itself is due to the Sun's gravity, so Statement II does not explain Statement I."
+ },
+ {
+  "id": "op-2018-gs-062-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NASA's dark energy page read (the 1998 supernova finding that the expansion is speeding up)."
+ },
+ {
+  "id": "op-2018-gs-062-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NIST page read: about 7 microseconds a day lost to speed, about 45 gained from weaker gravity, net about 38, which has to be corrected."
+ },
+ {
+  "id": "op-2018-gs-063-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "Judgment 2024 INSC 545, para 18.10, read (barnase gives male sterility, barstar restores fertility, bar gives herbicide tolerance) and PIB of 23 Dec 2022 (PRID 1886080: bar gives resistance to glufosinate). Pairs 1 and 2 are right and pair 3 is wrong, so 'Only two'."
+ },
+ {
+  "id": "op-2018-gs-063-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NCERT Class X Science ch. 7 ('bisexual (Hibiscus, mustard)'), NCERT Class XII Biology ch. 1 (reprint 2026-27, emasculation) and para 18.10 of the judgment read. Statement II is false, so (c)."
+ },
+ {
+  "id": "op-2018-gs-063-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "Judgment of 23 Jul 2024 read: GEAC's 147th meeting recommended release on 18.10.2022, the Centre approved on 25.10.2022, Nagarathna J. quashed the approval, Karol J. upheld it, and the matter was to go before the Chief Justice. After that I found only this: a three-judge Bench fixed the case for hearing on 15 and 16 April 2025 (Business Standard, 6 Mar 2025). Three searches and a legal news tag page showed no final decision up to 24 Dec 2026; the Supreme Court's case-status page was not opened. Both statements are tied to dates (October 2022, July 2024), so a later decision would not change the key; the explanation's 'was therefore to be placed before the Chief Justice' stays true. If a final judgment comes, add one line to the explanation."
+ },
+ {
+  "id": "op-2018-gs-063-3-2",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "ICAR's booklet on biofortified varieties read: Pusa Double Zero Mustard 31, erucic acid below 2% and glucosinolates below 30 ppm, against more than 40% and more than 120 ppm in popular varieties; pure line; IARI; first 'canola quality' Indian mustard. Link to the item is loose: the item says GM mustard was developed by IARI and PAU, and this asks about a non-GM mustard that IARI did develop; the explanation says plainly that DMH-11 is a different crop from the University of Delhi."
+ },
+ {
+  "id": "op-2018-gs-064-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "Every answer option makes statement 1 or statement 3 true, so the options themselves show that Belle II is a physics experiment (colliding particles, or matter and antimatter). That settles source pair 1 (Artificial Intelligence) as wrong and removes source options (a) and (d); (b) and (c) remain.",
+  "note": "Belle II collaboration pages read: SuperKEKB electron-positron collider at KEK, Tsukuba; B mesons, CP violation, matter over antimatter."
+ },
+ {
+  "id": "op-2018-gs-064-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) is right: 1 and 3 true, 2 and 4 false. Two gaps in the sources are closed. First, the writer had read only the Finance Bill, 2026; I read the Finance Act, 2026 as passed (and the later Taxation and Other Laws (Amendment) Act, 2026): neither touches the 30% rate, the bar on set-off, or the definition that leaves out currency. Second, the explanation's 'plus surcharge and cess where they apply' had no source; the Finance Act, 2026 gives it one. Facts replaced accordingly. Stem, statements, options, key and explanation are unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "Rate of tax on 'Any income from the transfer of any virtual digital asset': 30%. '(a) No deduction in respect of any expenditure (other than cost of acquisition, if any) or allowance or set off of any loss shall be allowed'; '(b) no set off of loss from transfer of the virtual digital asset ... shall be allowed against income computed under any provision of this Act ... and such loss shall not be allowed to be carried forward to succeeding tax years.'",
+     "basis": "Section 194(1), Table, serial number 4, Income-tax Act, 2025 (No. 30 of 2025), as passed, Gazette of India Extraordinary, 21 Aug 2025: https://egazette.gov.in/WriteReadData/2025/265620.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'virtual digital asset' means any information or code or number or token '(not being Indian currency or foreign currency)', generated through cryptographic means or otherwise; the definition also covers non-fungible tokens and crypto-assets.",
+     "basis": "Section 2(111), Income-tax Act, 2025 (No. 30 of 2025), as passed, Gazette of India Extraordinary, 21 Aug 2025: https://egazette.gov.in/WriteReadData/2025/265620.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The Act received assent on 21 August 2025 and came into force on 1 April 2026.",
+     "basis": "Section 1(3), Income-tax Act, 2025 (No. 30 of 2025), as passed, Gazette of India Extraordinary, 21 Aug 2025: https://egazette.gov.in/WriteReadData/2025/265620.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The Finance Act, 2026 does not amend section 194 of the Income-tax Act, 2025 (its amendments go from section 169 to section 195), and in section 2 it changes only clauses (32) and (40), not clause (111). It speaks of virtual digital assets only where it deals with failure to pay tax deducted at source. Its corrigenda of 22 Apr 2026 correct section numbers only.",
+     "basis": "Part B (sections 35 onwards), Finance Act, 2026 (No. 4 of 2026), as passed, assented to on 30 March 2026, Gazette of India Extraordinary: https://egazette.gov.in/WriteReadData/2026/271439.pdf (read 24 Dec 2026); corrigenda: https://egazette.gov.in/WriteReadData/2026/271980.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "Surcharge and cess: the Finance Act, 2026 increases the tax on income chargeable under section 194 by a surcharge for persons above the income limits in its table (which lists 'sections 193, 194, ...'), and adds a 'Health and Education Cess on income-tax' at four per cent of the tax and surcharge.",
+     "basis": "Section 2 (rates of income-tax), Finance Act, 2026 (No. 4 of 2026), as passed, assented to on 30 March 2026, Gazette of India Extraordinary: https://egazette.gov.in/WriteReadData/2026/271439.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The Taxation and Other Laws (Amendment) Act, 2026 (No. 21 of 2026, 17 August 2026), which replaced the Income-tax (Amendment) Ordinance of 5 June 2026, says nothing about virtual digital assets.",
+     "basis": "Text as passed by both Houses, PRS Legislative Research copy: https://prsindia.org/files/bills_acts/bills_parliament/2026/Taxation_and_Other_Laws_(A)_Act_2026.pdf and bill summary: https://prsindia.org/billtrack/the-taxation-and-other-laws-amendment-bill-2026 (read 24 Dec 2026). The Ordinance itself did not open on the Income Tax Department's site."
+    },
+    {
+     "claim": "Virtual Digital Assets Service Providers were brought into the anti-money-laundering framework of the Prevention of Money Laundering Act, 2002 in March 2023; those operating in India, offshore or onshore, 'are required to be registered with FIU IND as Reporting Entity'.",
+     "basis": "PIB, 28 Dec 2023: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1991372 (read 24 Dec 2026)"
+    },
+    {
+     "claim": "FIU-IND's home page still carries its notice 'Registration of Virtual Digital Asset Service Providers in FIU-IND as Reporting Entity'.",
+     "basis": "Financial Intelligence Unit-India: https://fiuindia.gov.in/ (opened 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "asOf 'December 2026' kept. The next Finance Act (early 2027) could change the rate or the set-off rule: recheck after the 2027 Budget."
+ },
+ {
+  "id": "op-2018-gs-064-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "outright",
+  "why": "All four options describe something in biology and one of them must be right, so the question shows that CRISPR-Cas9 is not particle physics. That settles source pair 3 as wrong, and only source option (b) lacks pair 3. No trim of the stem can remove this: any question on what CRISPR-Cas9 is or does gives the same away (the critic recorded it as partial).",
+  "note": "Nobel Prize in Chemistry 2020 press release read. After the critic's trim of the stem, (a) is the only right answer. UPSC 2019 GS Q99 asks what the Cas9 protein is ('molecular scissors used in targeted gene editing') and the accepted question op-2026-gs-041-3-1 asks what guides Cas9 (guide RNA); this one asks what the natural system does in bacteria, a different fact."
+ },
+ {
+  "id": "op-2018-gs-066-a-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "RFC 4271 (BGP), RFC 1034 (DNS) and RFC 2131 (DHCP) opened; all three pairs are right."
+ },
+ {
+  "id": "op-2018-gs-066-b-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (d) None is right and it is the only right answer: each use is set against the wrong service (ITU-R M.2083-0, section 4). But the lead-in, as reworded by the critic, says 'the connected devices of the Internet of Things', which tells the reader what the Internet of Things is and so gives away source Q66 outright. I trimmed the lead-in (STEM REWORDED BY THE CHECKER: the four words 'the connected devices of' are removed; nothing else in the stem, the table, the options or the key changes). This needs a second blind reader.",
+  "fixed": {
+   "stem": "5G networks are designed to give three broad kinds of service, to people as well as to the 'Internet of Things'. In this context, consider the following pairs:\n\n|  | Kind of service | A use for which it is mainly meant |\n|---|---|---|\n| 1. | Enhanced mobile broadband | Very many low-cost sensors, each sending a little data now and then |\n| 2. | Ultra-reliable and low-latency communication | Watching high-definition films on a mobile phone |\n| 3. | Massive machine-type communication | Remote surgery and control of factory machines without delay |\n\nHow many of the pairs given above are correctly matched?"
+  },
+  "leak": "partial",
+  "why": "As drafted: outright (the lead-in calls the Internet of Things 'connected devices', which is the scene described in source Q66). After the trim in 'fixed': partial; the lead-in still sets the Internet of Things beside people as something that 5G serves, a strong hint that it is made of devices, but it no longer says so.",
+  "note": "The first fact (ITU on the Internet of Things: 'every object that can benefit from being connected will be connected') still supports the trimmed lead-in. Draft op-2019-gs-075-1-1 (ITU names of the mobile generations) is on a different fact."
+ },
+ {
+  "id": "op-2018-gs-066-c-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (c) is right. The explanation's last line, 'NIXI also looks after the .in domain names', had no source; it is true and is now sourced from a PIB release of the Ministry of Electronics and IT. Facts restated. Stem, statements, options, key and explanation are unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "'IPv6 increases the IP address size from 32 bits to 128 bits'.",
+     "basis": "IETF, RFC 8200 (Internet Protocol, Version 6, Specification): https://www.rfc-editor.org/rfc/rfc8200 (read 24 Dec 2026)"
+    },
+    {
+     "claim": "IRINN is 'India's National Internet Registry, operated by NIXI'; it gives IPv4, IPv6 and ASN resources in India.",
+     "basis": "IRINN: https://irinn.in/ (opened 24 Dec 2026)"
+    },
+    {
+     "claim": "NIXI, set up under the Ministry of Electronics and Information Technology, manages the '.IN' domain and delegates IP addresses (IPv4/IPv6) through the Indian Registry for Internet Names and Numbers (IRINN).",
+     "basis": "PIB, Ministry of Electronics and IT, 18 Jun 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2274704 (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "'About 4.3 billion' is 2 to the power 32 (4,294,967,296). NIXI's own site is a script-only page and could not be read."
+ },
+ {
+  "id": "op-2018-gs-066-d-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (c) is right: the NIST definition supports statement 1, and the CERT-In Directions of 28 April 2022 (still shown by CERT-In on 24 Dec 2026) support statement 2 and the explanation's details. One line of the explanation had no source: 'Using a VPN is not in itself banned in India.' None of the pages opened says this, and it is a statement about the law that a local or later order could make untrue, so the line is cut. Stem, statements, options and key are unchanged.",
+  "fixed": {
+   "explanation": "A VPN makes a \"tunnel\" through a shared network, and usually encrypts what passes through it. Others on the network cannot then read it.\n\n- **1 is correct.** This is why offices use VPNs to let their staff work safely from home, without laying a separate private line.\n- **2 is correct.** The details include the names, contact numbers and addresses of subscribers. They have to be kept for five years, or longer if a law requires it, even after the subscriber has left. VPNs that a company runs only for its own staff are outside this rule.\n\n*Made from option (d) of UPSC 2018 GS Q66.*",
+   "facts": [
+    {
+     "claim": "A VPN is a protected link over existing physical networks, using tunnelling and security controls.",
+     "basis": "NIST Computer Security Resource Center glossary: https://csrc.nist.gov/glossary/term/virtual_private_network (read 24 Dec 2026)"
+    },
+    {
+     "claim": "Data centres, Virtual Private Server providers, cloud service providers and 'Virtual Private Network Service (VPN Service) providers' must register and keep 'for a period of 5 years or longer duration as mandated by the law after any cancellation or withdrawal of the registration' details that include the validated names of subscribers, the period of hire, the IPs allotted, and the validated address and contact numbers.",
+     "basis": "CERT-In Directions of 28 April 2022 under section 70B(6) of the IT Act: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "Enterprise or corporate VPNs are not covered: for this direction a VPN Service provider is one that gives 'Internet proxy like services' through VPN technologies to general Internet subscribers or users.",
+     "basis": "CERT-In FAQs on the Directions, May 2022: https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "The 2022 Directions are still displayed by CERT-In as its Directions under section 70B(6).",
+     "basis": "CERT-In: https://www.cert-in.org.in/Directions70B.jsp (opened 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "This question and op-2018-gs-058-c-2 can both stay (different rules of the same Directions); statement 2 here speaks of 'the CERT-In directions of 2022', a mild hint for statement 3 there."
+ },
+ {
+  "id": "op-2018-gs-084-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "US Department of Energy page read (chocolate, ceramics; binder jetting with powder that 'can be anything from plastics or glass to metals or sand') and the PIB backgrounder of 7 Oct 2026 (ceramics; layers of powdered glass and adhesive). All four can be used, so 'All four' is the only right answer after the critic's change."
+ },
+ {
+  "id": "op-2018-gs-084-2-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (b) is right and, after the critic's new stem, it is the only option that fits. The explanation's words 'in a soft gel that supports them' had no source; they are right and are now sourced from a review article (a bio-ink is a biomaterial 'in the hydrogel form, usually encapsulating the desired cell types'). One fact added; stem, options, key and explanation are unchanged.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "'The bio-inks fabricated from stem cells are also being explored by researchers to form blood vessels, bladders and many other human organs'; human organs such as liver tissues are being printed using biomaterials and living cells.",
+     "basis": "PIB Backgrounder, Additive Manufacturing in India, 7 Oct 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'During the bioprinting process, a solution of a biomaterial or a mixture of several biomaterials in the hydrogel form, usually encapsulating the desired cell types, termed the bioink, is used for creating tissue constructs.'",
+     "basis": "Gungor-Ozkerim and others, 'Bioinks for 3D bioprinting: an overview', Biomaterials Science, 2018 (US National Library of Medicine copy): https://pmc.ncbi.nlm.nih.gov/articles/PMC6439477/ (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-084-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in 'as used in industry' takes it as given that 3D printing is used in industry, which all but settles source item 3 (Automotive industry) and so removes source option (c).",
+  "note": "US Department of Energy page read (subtractive manufacturing; directed energy deposition 'commonly used to repair existing parts'; powder bed fusion for metal) and the PIB backgrounder (MeitY released the National Strategy in February 2022). Only statement 2 is true, so 'Only one'."
+ },
+ {
+  "id": "op-2018-gs-084-4-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in takes medical devices made by 3D printing as given, which points to source item 4 (Reconstructive surgeries) being true and so removes source option (b).",
+  "note": "Archived US FDA pages read: 'multiple identical copies of the same device'; patient-matched devices from the patient's imaging data; orthopedic and cranial implants, surgical instruments, dental restorations such as crowns. Statements 1 and 2 are true, 3 is false."
+ },
+ {
+  "id": "op-2018-gs-084-5-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "PIB backgrounder read: the design is 'either modelled from scratch or captured using a 3D scanner'; 'Slicing software divides this digital model into hundreds or thousands of horizontal layers'. Both statements are false, so (d). On its item (Data processing technologies) only loosely: it is about the software side of 3D printing."
+ },
+ {
+  "id": "op-2018-gs-095-1-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (c) is right and is the single best answer: option (b) is true only of the special dawn-dusk orbits, which are not what picture-taking satellites use, and it is not what makes the orbit useful for pictures. But the explanation's line 'Most Sun-synchronous satellites do pass through the shadow of the Earth' had no source for 'most' (ESA even says such satellites are 'often' put in dawn-dusk orbits). The line is replaced by what NASA and ESA say. Stem, options and key are unchanged.",
+  "fixed": {
+   "explanation": "**Key idea:** in a Sun-synchronous orbit, the satellite crosses any given place at about the same local solar time on every visit.\n\nThe Sun is then at nearly the same angle each time, except for the change of seasons. Pictures of a forest, a crop or a glacier taken months or years apart can be compared, because the difference is not due to a change in the light.\n\n**Why the others are wrong:** staying above one place is a feature of the geostationary orbit (option a). Keeping out of the shadow of the Earth is not a feature of this orbit as such (option b): a satellite such as NASA's Terra crosses over to the night side of the Earth on every round. Only satellites put in a special 'dawn-dusk' orbit of this kind stay along the line between day and night. All satellites, whatever their orbit, may need a little fuel to correct their path (option d).\n\n*Made from statement 1 of UPSC 2018 GS Q95.*",
+   "facts": [
+    {
+     "claim": "In a Sun-synchronous orbit, 'whenever and wherever the satellite crosses the equator, the local solar time on the ground is always the same'; this keeps the angle of sunlight as consistent as possible, 'though the angle will change from season to season', so that images can be compared over several years.",
+     "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/ (read 24 Dec 2026)"
+    },
+    {
+     "claim": "Satellites in SSO 'pass over the same spot on Earth at the same local time every day'; 'Often, satellites in SSO are synchronised so that they are in constant dawn or dusk'.",
+     "basis": "ESA, Types of orbits: https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits (read 24 Dec 2026)"
+    },
+    {
+     "claim": "A satellite in a nearly polar orbit views the daytime side of the Earth during one half of the orbit; 'At the pole, satellite crosses over to the nighttime side of Earth.' For the Sun-synchronous Terra satellite, 'it's always about 10:30 in the morning when the satellite crosses the equator'.",
+     "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/ (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-095-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "NASA page read (the Earth turns underneath; the satellite sees most of the Earth twice in 24 hours; about 99 minutes a round) and ESA (polar orbits at 200 to 1,000 km). Statement I is false and II is true, so (d)."
+ },
+ {
+  "id": "op-2018-gs-095-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "ISRO's pages for PSLV (PS1 solid, PS2 liquid, PS3 solid, PS4 liquid), GSLV (three stages, cryogenic upper stage), LVM3 (S200, L110, C25) and SSLV read on 24 Dec 2026. Only PSLV fits. op-2018-gs-058-d-1 gives SSLV's stages in its explanation: a single shared fact inside this file."
+ },
+ {
+  "id": "op-2018-gs-099-2-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Facts and key (a) are right (University of California page: soilborne fungi and bacteria, nematodes and some weeds; clear plastic; 'wet soil conducts heat better than dry soil'). The weak point is the link with the item, 'Dust blowing': neither the stem nor the answer names it, and the sentence the critic added speaks of 'infested soil carried by wind' without the item's own word. That sentence now says 'when the wind blows it about as dust' (the Alberta page: resting spores move 'with infested soil transported by wind or water erosion and field machinery'). Even so, this is the least on-item question in the file; for the coordinator to keep or drop. Stem, options and key are unchanged.",
+  "fixed": {
+   "explanation": "**Key idea:** the clear sheet lets sunlight in and traps its heat, much like a greenhouse.\n\nThe upper layer of the soil becomes so hot that many fungi, bacteria, tiny worms (nematodes) and weed seeds living in it are killed. The soil is kept moist because wet soil carries heat better. It is a way of controlling plant diseases carried in the soil without using chemicals. Such germs travel with the soil itself: the spores of clubroot, a disease of mustard, move with infested soil when the wind blows it about as dust, and also with water and farm machines.\n\n**Why the others are wrong:** option c is the tempting choice, but it describes black sheets, which stop weeds by keeping out the light. Here the sheet is clear, as the heat of the Sun is needed. Holding nitrogen (option b) and lowering acidity (option d) are not the aim.\n\n*Made from item 2 of UPSC 2018 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Soil solarization uses sunlight to raise soil temperatures; it 'controls many soilborne fungi and bacteria, nematodes, and some weeds', is most effective in warm, sunny places in the summer months, and leaves no chemical residues; 4 to 6 weeks of full sun are needed for many pests.",
+     "basis": "University of California Integrated Pest Management Program, Pest Notes: Soil Solarization: https://ipm.ucanr.edu/PMG/PESTNOTES/pn74145.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'wet soil conducts heat better than dry soil'; transparent or clear plastic is most effective because the heating rays pass through and are trapped; black plastic is usually less effective, but weeds will not grow beneath it.",
+     "basis": "University of California Integrated Pest Management Program, Pest Notes: Soil Solarization: https://ipm.ucanr.edu/PMG/PESTNOTES/pn74145.html (read 24 Dec 2026)"
+    },
+    {
+     "claim": "Clubroot is a serious soil-borne disease of cruciferous crops (canola, mustard and the cabbage family). 'Although there are no airborne spores released by this pathogen, the resting spores are capable of moving with infested soil transported by wind or water erosion and field machinery.' (The explanation's words 'as dust' are the checker's plain wording for soil carried off by wind erosion; the page does not use the word.)",
+     "basis": "Government of Alberta, Clubroot disease of canola and mustard: https://www.alberta.ca/clubroot-disease-of-canola-and-mustard (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "The explanation calls nematodes 'tiny worms' and the right option says 'worms': plain words for the same thing, left as they are."
+ },
+ {
+  "id": "op-2018-gs-099-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "American Phytopathological Society lesson read (Irish potato famine of the 1840s; potato and tomato; 'more severe in cool, wet conditions'; sporangia 'dispersed by wind or water'; an oomycete) and the International Potato Center page ('caused by a water mould'). Statements 1 and 2 are true, 3 and 4 false: 'Only two'."
+ },
+ {
+  "id": "op-2018-gs-099-4-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) stands. The NCERT table (old Class VIII Science, still on NCERT's site) gives 'Air' for citrus canker; plant-health agencies say 'wind and rain'. Wind is part of both, so pair 1 is right on the textbook and in the field, and I do not think 'None' can be defended; pairs 2 and 3 are clearly wrong. But the explanation stated two of the textbook's short entries as plain fact. It now says that 'air' is the textbook's entry and that in orchards the bacteria are carried by wind and rain (USDA), and it marks 'seeds' for wheat rust as the textbook's addition. Stem, pairs, options and key are unchanged.",
+  "fixed": {
+   "explanation": "Plant diseases reach new plants in different ways: some germs travel through the air, and others are carried by insects.\n\n- **Pair 1 is correctly matched.** Citrus canker is caused by bacteria, and the NCERT textbook gives air as the way it spreads. In orchards, the bacteria are carried by wind and rain.\n- **Pair 2 is not correctly matched.** Rust of wheat, which is caused by fungi, spreads through the air (the NCERT table adds seeds), not through insects. The wind can carry stem rust of wheat over large distances.\n- **Pair 3 is not correctly matched.** Yellow vein mosaic of *bhindi* is caused by a virus. An insect, not the air, carries it from plant to plant.\n\n*Made from item 4 of UPSC 2018 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Citrus canker: micro-organism bacteria, mode of transmission air. Rust of wheat: fungi; air, seeds. Yellow vein mosaic of bhindi (okra): virus; insect.",
+     "basis": "NCERT Class VIII Science (the earlier textbook, reprint 2024-25), chapter 2, Table 2.2 'Some Common Plant Diseases caused by Microorganisms': https://ncert.nic.in/textbook/pdf/hesc102.pdf (still served; read 24 Dec 2026)"
+    },
+    {
+     "claim": "Citrus canker is caused by the bacterium Xanthomonas citri subsp. citri. 'The disease is spread by wind and rain and by people moving contaminated equipment, untreated infected fruit, and infected plants and clippings.'",
+     "basis": "US Department of Agriculture, APHIS, Citrus Canker (archived copy of 25 Nov 2026; the live page refuses automated access): https://web.archive.org/web/20261125214941/https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-canker (read 24 Dec 2026)"
+    },
+    {
+     "claim": "'Wheat stem rust is highly mobile, spreading rapidly over large distances by wind or via accidental human transmission'.",
+     "basis": "FAO, Wheat rust disease global programme, 'Ug99 (race TTKSK)': https://www.fao.org/agriculture/crops/rust/stem/rust-report/stem-ug99racettksk/en/ (read 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": "",
+  "note": "The table is in the older NCERT book, which the new Class VIII book has replaced; it is still what most aspirants read. The University of Florida page on citrus canker did not open."
+ },
+ {
+  "id": "op-2018-gs-099-4-2",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": "",
+  "note": "FAO page read: 'In 1999, a new virulent race of stem rust was identified from wheat fields in Uganda - popularly known as Ug99 after the year and country of discovery'; race TTKSK; virulent on Sr31; carried by wind to Yemen and Iran."
+ }
+]

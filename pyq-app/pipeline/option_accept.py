@@ -38,11 +38,29 @@ def full(q):
     return norm(q["stem"]) + " || " + " | ".join(norm(q["options"].get(k, "")) for k in "abcd")
 
 
+PLAIN = [  # how a source note reads to a student: the page and the date stay, who in the pipeline opened it goes
+    (r",? as read by the (?:writer|critic|checker)\b", ""),
+    (r"\(the writer's source, opened", "(opened"),
+    (r" \(the writer's source\)", ""),
+    (r"; the writer's source was the ", "; also the "),
+    (r"\bthe critic read the ", "also read in the "),
+    (r"\bdid not answer the checker\b", "did not answer"),
+    (r"\bThe checker confirmed the same points on\b", "The same points were confirmed on"),
+    (r"\brefused the checker's connection\b", "could not be opened"),
+    (r"\brests on the writer's reading\b", "rests on an earlier reading of the site"),
+    (r"\bthe critic's reasoning\b", "reasoning"),
+    (r"\bwriter's standard knowledge\b", "general knowledge"),
+    (r" by the (?:writer|critic|checker)\b,?", ""),
+    (r" with a browser User-Agent", ""),
+]
+
+
 def plain_facts(facts):
     """Sources are shown to students: drop who in the pipeline opened a page, keep the page and the date."""
     def tidy(b):
-        b = re.sub(r" by the (?:writer|critic|checker)\b,?", "", b or "")
-        return b.replace(" with a browser User-Agent", "")
+        for a, c in PLAIN:
+            b = re.sub(a, c, b or "")
+        return b
     return [{**f, "basis": tidy(f.get("basis"))} for f in facts]
 
 

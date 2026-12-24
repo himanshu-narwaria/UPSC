@@ -1,0 +1,632 @@
+[
+ {
+  "id": "op-2018-gs-003-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-003-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-003-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-006-a-1",
+  "blindAnswer": "b",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (b) is right and is the only right option (PIB release of 19 March 2025: \"Acquiring bank (Merchant's bank)\", \"Issuer Bank (Customer's Bank)\"). Two lines of the explanation rested on memory (the writer said so): the interchange-fee line, which is on neither page cited (the RBI Directions of 27 November 2026 do not use the word interchange), and the flat \"(c) and (d) are not the terms for the merchant's side\". Explanation only: the interchange line is replaced by what Part O of the RBI Directions says (acquirers must keep the MDR within the caps), and the line on (c) and (d) now says only what the pages show (the RBI Directions on card payments, the PIB release and the RBI pages on payment systems, all opened 24 Dec 2026, use \"acquirer\" and \"issuer\" and nowhere use \"sponsor bank\" or \"remitting bank\"). Stem, options and key untouched.",
+  "fixed": {
+   "explanation": "Two banks usually stand behind one card payment: one on the side of the customer and one on the side of the shop.\n\n**Why (b):** the bank that signs up the merchant and accepts card payments for him is the *acquiring* bank. Here it is Bank Y.\n\n**(a)** The bank that issued the card to the customer is the *issuing* bank. Here it is Bank X.\n\n**(c)** and **(d)** The Reserve Bank’s rules on card payments speak of the acquirer and the issuer. They do not use the names in (c) and (d) for the bank of the merchant.\n\nThe difference matters because the rules on the fee charged to the merchant (the Merchant Discount Rate) are addressed to the acquiring bank: it has to see that the fee stays within the limit set by the Reserve Bank.\n\n*Made from option (a) of UPSC 2018 GS Q6.*"
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-006-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-006-c-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in only names the topic, but all three statements, true or false, speak of MDR as a rate \"charged\" with a ceiling for merchants and of a merchant adding it to a bill, which points to option (c) of Q6 (a charge to a merchant) and away from (a), (b) and (d); by the letter of the rule (a statement to be judged asserts nothing) this would be none."
+ },
+ {
+  "id": "op-2018-gs-006-d-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) is right (PIB release of 19 March 2025: only P2M payments up to Rs 2,000 for small merchants; \"the incentive is paid by the Government to the Acquiring bank (Merchant's bank) and thereafter shared among other stakeholders\"). The first line of the explanation is in the present tense (\"UPI payments bring no fee to the banks\") while asOf is null, and the writer notes that a fee on some UPI merchant payments was announced in September 2026 and deferred. Explanation only: the line is put in the past and tied to what the release says (MDR made zero from January 2020). Stem, options and key untouched.",
+  "fixed": {
+   "explanation": "From January 2020 no fee (MDR) could be charged on BHIM-UPI payments, so the banks that carried them earned nothing on them. The Government shared the cost through an incentive.\n\n- **1 is correct.** The scheme was for person-to-merchant (P2M) payments of low value. The incentive of 0.15 per cent was for payments of up to 2,000 rupees made to small merchants.\n- **2 is not correct.** The Government paid the incentive to the acquiring bank, that is, the bank of the merchant. It was then shared among the bank of the customer, the payment service provider banks and the app providers. The gain for the merchant was that he could accept digital payments without a fee.\n\nHence only statement 1 is correct.\n\n*Made from option (d) of UPSC 2018 GS Q6.*"
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-008-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-008-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-009-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-009-2-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-009-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-010-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-010-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-015-a-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-015-b-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-015-c-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-016-1-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-016-2-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The lead-in speaks of the capital that banks in India \"have to keep\", that is, a requirement laid on them from outside; this settles statement 2 of Q16 (CAR is decided by each bank) as false and rules out its options (b) and (c), leaving (a) and (d)."
+ },
+ {
+  "id": "op-2018-gs-025-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-025-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The question takes it as given that a woman of eighteen or above would be the head of the household for the ration card (the household \"has no woman aged eighteen or above\"; options speak of \"until the girl turns eighteen\"); this settles statement 2 of Q25 as true and rules out its options (c) and (d), leaving (a) and (b)."
+ },
+ {
+  "id": "op-2018-gs-025-3-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-026-a-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-026-b-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-026-c-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-026-d-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-028-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-028-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-034-6-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-046-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-046-c-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-046-d-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-047-a-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-047-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-047-c-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-047-d-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-048-a-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-048-b-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-048-c-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-048-d-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-049-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-049-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-049-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-049-4-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-050-b-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-050-c-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-050-d-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": false,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-056-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-056-2-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The stem states as given that a State Government does not issue Treasury bills while the Central Government does; this settles statement 2 of Q56 as true and rules out its option (b), leaving (a), (c) and (d)."
+ },
+ {
+  "id": "op-2018-gs-056-3-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "partial",
+  "why": "The question takes it as given that Treasury bills with a face value of 100 rupees are sold at auction below that value (98.50 and 98.20 rupees); this settles statement 3 of Q56 (issued at a discount) as true and rules out its option (a), leaving (b), (c) and (d)."
+ },
+ {
+  "id": "op-2018-gs-067-1-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-067-2-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (c) is right: section 63 of the Electricity Act, 2003 reads as Statement I says, and no later amendment was found (the PRS bill tracker, opened 24 Dec 2026, shows only the Draft Electricity (Amendment) Bill, 2025, still a draft, and the lapsed Bills of 2014 and 2022); SECI is a Navratna central public sector enterprise under the Ministry of New and Renewable Energy, not a regulator. The line in the explanation that SECI \"invites bids, buys power from the winners and sells it to distribution companies\" had no source in the facts (the writer said it was from memory). It is true: the SECI home page, opened today, says so. One facts entry added. Also, Statement I rests on the text of an Act for which the Government has an amendment Bill in draft, and asOf is null: asOf set to December 2026 so that the question is looked at again. Stem, options, key and explanation untouched.",
+  "fixed": {
+   "asOf": "December 2026",
+   "facts": [
+    {
+     "claim": "Section 63: notwithstanding anything contained in section 62, the Appropriate Commission shall adopt the tariff if such tariff has been determined through transparent process of bidding in accordance with the guidelines issued by the Central Government.",
+     "basis": "Electricity Act, 2003, section 63, CERC copy, Internet Archive https://web.archive.org/web/20240205041807id_/http://www.cercind.gov.in/Act-with-amendment.pdf (opened 24 Dec 2026)"
+    },
+    {
+     "claim": "Solar Energy Corporation of India Ltd. is a Navratna central public sector enterprise under the Ministry of New and Renewable Energy.",
+     "basis": "SECI, home page, https://www.seci.co.in/ (opened 24 Dec 2026)"
+    },
+    {
+     "claim": "SECI designs and conducts tenders for renewable energy projects and acts as a power procurement intermediary between developers and distribution companies; it holds a Category-I power trading licence and is the intermediary power procurer for projects set up through its tenders.",
+     "basis": "SECI, home page, https://www.seci.co.in/ (opened 24 Dec 2026), sections \"What We Do\" and \"Procuring Power\""
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-093-1-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-093-2-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-093-3-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-093-4-1",
+  "blindAnswer": "c",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-093-5-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) is right: Table 3.1 of the NITI Aayog report (page 45) gives Gujarat 42.29 per cent of groundnut, Rajasthan 45.36 per cent of mustard, Madhya Pradesh and Maharashtra about 42 per cent each of soybean and Karnataka 49.59 per cent of sunflower, with the second State far behind in groundnut (Rajasthan 17.35), mustard and sunflower; the PIB explainer of December 2025 again names Rajasthan for mustard and Madhya Pradesh for soybean. But the pairs judge which State leads, which is a rank that can change, and asOf is null. asOf set to December 2026 (the month these pages were read; the table itself covers 2017 to 2022, and I found no later State-wise table for each oilseed). Nothing else changed.",
+  "fixed": {
+   "asOf": "December 2026"
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-093-6-1",
+  "blindAnswer": "b",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-096-1-1",
+  "blindAnswer": "a",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (a) is right: the Receipt Budget 2026-27 shows these special securities in the Statement of Liabilities, and Annex 2J lists each as \"(Non-trans) Spl GS\", some at 7.35 per cent and some \"Non interest bearing\", under the heading \"Special Securities to Public Sector Banks for Recapitalisation\". Three lines of the explanation went beyond the pages cited: (1) \"In October 2017\" and \"a plan to give public sector banks about 2.11 lakh crore rupees\": the PIB release of 5 January 2018 gives no month, and says that part of the amount was to be raised by the banks from the market, not given by the Government; (2) \"the Government then used the money to buy shares in the same banks, so very little cash had to change hands\" was from memory (the writer said so) and I found no official page for it; (3) \"some of the later ones\" are non-interest bearing: the Annex does not give dates of issue. Explanation and one facts entry re-worded to what the two pages say. Stem, options and key untouched.",
+  "fixed": {
+   "explanation": "In a reply in the Lok Sabha in January 2018, the Government said that it had decided to strengthen the capital of public sector banks by about 2.11 lakh crore rupees over two years. Recapitalisation bonds of 1.35 lakh crore rupees were the largest part of the plan.\n\n- **1 is correct.** The bonds are securities of the Government of India. The Receipt Budget shows them in the statement of its liabilities.\n- **2 is not correct.** They are special securities marked as *non-transferable*. The bank has to hold them.\n- **3 is correct.** Many of them pay interest at rates such as 7.35 per cent, but some are non-interest bearing.\n- **4 is not correct.** They were issued to the public sector banks themselves, for their recapitalisation, and not to the public.\n\nHence only statements 1 and 3 are correct.\n\n*Made from statement 1 of UPSC 2018 GS Q96.*",
+   "facts": [
+    {
+     "claim": "Special securities issued to public sector banks for recapitalisation are shown in the Statement of Liabilities of the Central Government; the list shows each as a non-transferable special Government security, some at rates such as 7.35 per cent and some non-interest bearing.",
+     "basis": "Receipt Budget 2026-27, Part B, https://www.indiabudget.gov.in/doc/rec/allrec.pdf (opened 24 Dec 2026), Statement of Liabilities and Annex 2J"
+    },
+    {
+     "claim": "The Government decided to recapitalise public sector banks to the tune of Rs 2,11,000 crore, through recapitalisation bonds of Rs 1,35,000 crore and a budgetary provision of Rs 18,139 crore over two financial years, and the balance through capital raising by the banks from the market (reply in the Lok Sabha, 5 January 2018).",
+     "basis": "Ministry of Finance, PIB release of 5 January 2018, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1515650 (opened 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-096-2-1",
+  "blindAnswer": "d",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (d) is right: the PIB release of 4 March 2020 gives the four amalgamations exactly as the explanation says, so none of the three pairs is matched. The last line of the explanation (Vijaya Bank and Dena Bank merged with Bank of Baroda a year earlier) had no source in the facts (the writer said it was from memory). It is true: the PIB releases of 2 January 2019 and 1 April 2019, opened today, say so. Facts only: one entry added. Stem, options, key and explanation untouched.",
+  "fixed": {
+   "facts": [
+    {
+     "claim": "From 1 April 2020: Oriental Bank of Commerce and United Bank of India into Punjab National Bank; Syndicate Bank into Canara Bank; Andhra Bank and Corporation Bank into Union Bank of India; Allahabad Bank into Indian Bank.",
+     "basis": "Union Cabinet approval of the consolidation of public sector banks, PIB release of 4 March 2020, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1605147 (opened 24 Dec 2026)"
+    },
+    {
+     "claim": "Vijaya Bank and Dena Bank were amalgamated with Bank of Baroda, the first three-way consolidation of banks in India; the amalgamation came into effect on 1 April 2019.",
+     "basis": "Union Cabinet approval of the scheme of amalgamation, PIB release of 2 January 2019, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1558218, and Ministry of Finance, PIB release of 1 April 2019, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1569934 (opened 24 Dec 2026)"
+    }
+   ]
+  },
+  "leak": "partial",
+  "why": "The stem states as given that the associate banks were merged with the State Bank of India; this settles statement 2 of Q96 as true and rules out its options (a) and (d), leaving (b) and (c)."
+ },
+ {
+  "id": "op-2018-gs-097-1-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-097-2-1",
+  "blindAnswer": "c",
+  "verdict": "fix",
+  "web": true,
+  "problems": "Key (c) is right: section 17(2) of the CGST Act limits credit to taxable supplies including zero-rated ones, and section 16 of the IGST Act lets credit be taken for zero-rated supplies, so an exempt supply is not treated like a zero-rated one. But Statement I rests on cooked eggs being exempt, which is a rate fixed by notification (No. 10/2025 of 17 September 2025, S. No. 18) and can change, and asOf is null. asOf set to December 2026; the exemption was read today, and the 57th GST Council meeting of 8 October 2026 did not touch it. Nothing else changed.",
+  "fixed": {
+   "asOf": "December 2026"
+  },
+  "leak": "partial",
+  "why": "Statement I carries, as a given clause, that cooked eggs \"are exempt from the Goods and Services Tax\"; a student who takes it so has item 2 of Q97 settled as exempt, which rules out its option (a), leaving (b), (c) and (d). By the letter of the rule (a statement to be judged asserts nothing) this would be none."
+ },
+ {
+  "id": "op-2018-gs-097-3-1",
+  "blindAnswer": "d",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ },
+ {
+  "id": "op-2018-gs-097-4-1",
+  "blindAnswer": "a",
+  "verdict": "accept",
+  "web": true,
+  "problems": "",
+  "leak": "none",
+  "why": ""
+ }
+]

@@ -1,0 +1,29 @@
+# 2018 economy: writer's doubts
+
+- op-2018-gs-006-a-1: the RBI and PIB pages show the terms "acquirer" and "issuer"; that "sponsor bank" and "remitting bank" are not the terms for the merchant's bank rests on memory. The line in the explanation on the interchange fee is also from memory.
+- op-2018-gs-006-d-1: the scheme was for 2024-25 only. I did not find whether it was renewed for later years, so the stem is tied to the March 2025 approval. The new MDR on some UPI merchant payments (announced 15 September 2026) was deferred; I left it out on purpose.
+- op-2018-gs-008-1-1: statement 3 rests on section 9 of the Income-tax Act, 2025 (Gazette text); that it carries the same meaning after the Finance Act, 2026 was not checked line by line.
+- op-2018-gs-008-2-1: the line on the general anti-avoidance rules in the explanation is from memory.
+- op-2018-gs-010-2-1: the September 2026 duty cut comes from a News On AIR report (public broadcaster) quoting the ministry; the customs notification itself was not opened, and any later change in the duties would not have been seen.
+- op-2018-gs-015-a-1: that IBA is not a statutory body and that banks are not bound to join it is inferred from its own site (formed in 1946 with 22 members, "not a public authority"); the site does not say it in so many words.
+- op-2018-gs-015-b-1: rests on an archived copy (December 2023) of the NSDL FAQ, not on the Depositories Act, 1996.
+- op-2018-gs-015-c-1: the AePS and NETC product pages are archived copies of 2025. That IMPS is an instant account-to-account transfer at any hour is standard knowledge; the RBI page only lists it as an NPCI system.
+- op-2018-gs-016-2-1: that the Basel Committee works from the BIS is from the BIS site; "not under the IMF" follows from that and is not stated there.
+- op-2018-gs-025-1-1: the ceiling (81.34 crore) is from the NFSA portal. That Statement II is the reason for Statement I is my reading of section 9. Recheck when the figures of the next Census are published. The line on adding a new person mainly in place of one removed is general knowledge.
+- op-2018-gs-026-a-1: that the ILO has no power to impose trade sanctions is inferred from the follow-up described by the ILO (reports and technical help); no page says it directly.
+- op-2018-gs-026-c-1: that UNCTAD did not merge with the WTO follows from its own page (a separate body in the UN Secretariat); the line on the WTO growing out of GATT is from memory.
+- op-2018-gs-028-1-1: the BHIM pages say "24x7"; "including bank holidays" is my wording of that.
+- op-2018-gs-034-6-1: the USTR list and the USMCA page were opened in December 2026. The USMCA review of 2026 was not looked into; the page still shows the agreement as in force. That the CPTPP was made by the remaining countries without the United States is from memory. The newer US "agreements on reciprocal trade" with some ASEAN members are not listed by USTR as free trade agreements.
+- op-2018-gs-046-b-1: that section 26(2) was the power used in November 2016 is from memory (the RBI Act text and the RBI FAQ on the end of legal tender were opened). The Act copy is as amended up to the Finance Act, 2022.
+- op-2018-gs-047-b-1: the idea of an unpaid (implicit) cost is applied from the NCERT definition of opportunity cost; NCERT does not give this example.
+- op-2018-gs-048-b-1: that Statement II explains Statement I is standard economics (Engel's law and structural change) and not a line in one official text; Our World in Data is a non-official source used beside the MoSPI survey.
+- op-2018-gs-049-1-1: the example on very old people is mine.
+- op-2018-gs-050-d-1: growth rate = investment rate / capital-output ratio is standard growth arithmetic, not taken from an opened page.
+- op-2018-gs-067-1-1: the PIB release puts wafers between polysilicon and cells and speaks of ingots and wafers together; the full order (polysilicon, ingot, wafer, cell, module) and the short description of each step are standard process knowledge.
+- op-2018-gs-067-2-1: that SECI buys power from the winners and sells it to distribution companies is from memory; its status as a company under the ministry is from its own site.
+- op-2018-gs-093-1-1: production ranks and the minimum import price of 351 rupees are from a PIB release of August 2025, so asOf is August 2025; I could not confirm that the import price was the same in December 2026.
+- op-2018-gs-093-5-1: Gujarat as the top State in groundnut is supported by the order of names in the NITI Aayog report and in NCERT; I did not open a State-wise production table. The falseness of the other three pairs is safe from the NITI Aayog report.
+- op-2018-gs-096-1-1: "sold to small savers through post offices" is false by the Receipt Budget heading ("Special Securities to Public Sector Banks"); the line that the Government used the money to buy shares in the same banks is from memory.
+- op-2018-gs-096-2-1: the merger of Vijaya Bank and Dena Bank with Bank of Baroda in April 2019 (explanation only) is from memory.
+- op-2018-gs-097-1-1: the exemption text is the Maharashtra copy of notification 10/2025, which follows the central one; the central copy was not opened. The 5 per cent rate for packed rice is from the PIB FAQ of July 2022, and the exemption list of September 2025 still leaves packed rice out.
+- op-2018-gs-097-4-1: the old wording of Entry 92 is from the Law Ministry's 2008 copy and its omission from the 2024 copy of the Constitution; both were opened.

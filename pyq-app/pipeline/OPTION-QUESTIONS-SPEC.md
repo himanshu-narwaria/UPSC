@@ -367,4 +367,4 @@ withdrawn on 24 December 2026, overtaken by the 107th Amendment). The 2022 quest
 0 outright and 14 partial (the checkers removed 3 outright leaks by trimming stems). The 2021 questions (added
 22 December 2026): of the 285 accepted, 0 outright and 20 partial. The 2020 questions (added 24 December 2026): of
 the 324 accepted, 3 outright and 30 partial. The 2019 questions (added 24 December 2026): of the 318 accepted, 3 outright
-and 30 partial.
+and 30 partial. The 2018 questions (built 24 December 2026): of the 320 accepted, 1 outright and 20 partial.

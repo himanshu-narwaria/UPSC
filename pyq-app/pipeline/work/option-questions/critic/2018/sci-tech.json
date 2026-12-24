@@ -1,0 +1,806 @@
+{
+ "year": 2018,
+ "group": "sci-tech",
+ "reviews": [
+  {
+   "id": "op-2018-gs-017-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "two things. (1) Only option (c) left out statement 1, so spotting that one false statement gave the answer; option (a) is changed from '1 only' to '3 only', so statement 2 now decides between (a) and (c) and no statement sits in every option. Statements, key (c) and explanation are unchanged. (2) Sources, weighed as asked: the writer read UIDAI's consolidated text 'Updated as on 5.12.2024'. UIDAI's list of gazetted notifications (opened 24 Dec 2026) shows one later amendment to these regulations, the Amendment Regulations, 2025 (uploaded 12 Dec 2025), and none in 2026 (the only 2026 entry is on the Enrolment and Update regulations). I could NOT open the text of the 2025 amendment: UIDAI's old file links are gone and its site refuses curl. Published commentary describes it as being about offline verification (a new regulation 3A, the Aadhaar Verifiable Credential, registration of offline verification seeking entities), not the two online facilities asked here, but commentary is not a basis. The definitions the three statements rest on were re-read in the 2024 text: regulation 2(1)(p) ('but no identity information'), 2(1)(j) and (k), regulation 3 and regulation 6. Checker: confirm from the gazette, if it can be opened, that the 2025 amendment left these alone.",
+   "changes": {
+    "options": {
+     "a": "3 only",
+     "b": "1 and 2 only",
+     "c": "2 and 3 only",
+     "d": "1, 2 and 3"
+    },
+    "facts": [
+     {
+      "claim": "Yes/No authentication facility: the identity information and Aadhaar number submitted with the consent of the holder are matched against the CIDR, and the Authority responds with a digitally signed response containing 'Yes' or 'No', along with other technical details, 'but no identity information'.",
+      "basis": "Regulation 2(1)(p), Aadhaar (Authentication and Offline Verification) Regulations, 2021, consolidated text 'Updated as on 5.12.2024' (UIDAI, archived copy): https://web.archive.org/web/20251226175841id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021.pdf (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "e-KYC authentication facility: the Authority returns a digitally signed response containing e-KYC data; 'e-KYC data' means full or limited demographic information and/or photograph of an Aadhaar number holder; e-KYC may be carried out only using OTP and/or biometric authentication.",
+      "basis": "Regulations 2(1)(j), 2(1)(k) and 3(ii), Aadhaar (Authentication and Offline Verification) Regulations, 2021, consolidated text 'Updated as on 5.12.2024' (UIDAI, archived copy): https://web.archive.org/web/20251226175841id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021.pdf (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "A requesting entity shall obtain the consent of the Aadhaar number holder (for a child, of the parent or guardian) for the authentication; both definitions also speak of details submitted with the consent of the Aadhaar number holder.",
+      "basis": "Regulation 6(1), Aadhaar (Authentication and Offline Verification) Regulations, 2021, consolidated text 'Updated as on 5.12.2024' (UIDAI, archived copy): https://web.archive.org/web/20251226175841id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021.pdf (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "UIDAI's list of gazetted notifications shows one amendment to these regulations after the 2024 text, the Aadhaar (Authentication and Offline Verification) Amendment Regulations, 2025 (uploaded 12 Dec 2025), and none in 2026.",
+      "basis": "UIDAI, Gazetted Notifications: https://uidai.gov.in/gazetted-notifications (opened 24 Dec 2026). The text of the 2025 amendment itself was not opened."
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-017-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. Both PIB releases were re-read on 24 Dec 2026: Statement II is UIDAI's own reason in its own words ('not captured ... below the age of five because these are not mature at that age'), so 'explains' is not a judgement call."
+  },
+  {
+   "id": "op-2018-gs-043-a-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "sources only, weighed as asked: the three jobs rested on a think tank's pages. They are now grounded on the Israel Ministry of Defense's own page on its Missile Defense Organization (archived copy of 30 Dec 2024; the live site did not resolve today, and the US Missile Defense Agency no longer has a page on these systems): Iron Dome 'intercepts short-range surface-to-surface rockets (bottom layer)'; David's Sling is for 'large caliber rockets, short range ballistic missiles', with an interceptor 'designed to strike the target directly'; Arrow-3 'serves as the top layer', for 'higher altitude (exo-atmospheric)' ballistic missile engagements. All three pairs stay wrongly matched, so key (d) stands. Stem, options and explanation unchanged. Two words of the explanation still rest on the CSIS pages alone: 'artillery shells' for Iron Dome and 'cruise missiles' for David's Sling (the Ministry page speaks of its award for 'Lower-Tier Ballistic Missiles and Cruise Missile Defense').",
+   "changes": {
+    "facts": [
+     {
+      "claim": "Iron Dome 'intercepts short-range surface-to-surface rockets (bottom layer)'; it 'defends the state against short-range rockets'.",
+      "basis": "Israel Ministry of Defense, 'IMDO - Israel Missile Defense Organization' (archived copy of 30 Dec 2024; the live site did not resolve on 24 Dec 2026): https://web.archive.org/web/20241230113532/https://english.mod.gov.il/About/Innovative_Strength/Pages/IMDO_Israel_Missile_Defense_Organization.aspx"
+     },
+     {
+      "claim": "David's Sling is the middle layer, 'for tackling large caliber rockets, short range ballistic missiles and developing threats'; 'its system is designed to strike the target directly', with a two-stage interceptor missile; it was recognised for 'Lower-Tier Ballistic Missiles and Cruise Missile Defense'.",
+      "basis": "Israel Ministry of Defense, 'IMDO - Israel Missile Defense Organization' (archived copy of 30 Dec 2024; the live site did not resolve on 24 Dec 2026): https://web.archive.org/web/20241230113532/https://english.mod.gov.il/About/Innovative_Strength/Pages/IMDO_Israel_Missile_Defense_Organization.aspx"
+     },
+     {
+      "claim": "Arrow-3 'serves as the top layer of Israel's defense array'; its capabilities 'enable longer range, higher altitude (exo-atmospheric), and more precise ballistic missile engagements'; tests in 2019 showed 'hit-to-kill interceptions of high altitude, exo-atmospheric targets'.",
+      "basis": "Israel Ministry of Defense, 'IMDO - Israel Missile Defense Organization' (archived copy of 30 Dec 2024; the live site did not resolve on 24 Dec 2026): https://web.archive.org/web/20241230113532/https://english.mod.gov.il/About/Innovative_Strength/Pages/IMDO_Israel_Missile_Defense_Organization.aspx"
+     },
+     {
+      "claim": "Iron Dome is meant for short-range rockets and artillery; David's Sling fires the Stunner interceptor missile at short-range ballistic missiles, large-calibre rockets and cruise missiles; Arrow 3 is an exo-atmospheric, hit-to-kill interceptor.",
+      "basis": "CSIS Missile Threat project (a think tank; supporting source only): https://missilethreat.csis.org/defsys/iron-dome/ , https://missilethreat.csis.org/defsys/davids-sling/ , https://missilethreat.csis.org/defsys/arrow-3/ (the Arrow 3 page re-opened 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-043-b-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. Both PIB releases re-read on 24 Dec 2026: 'designed for both low exo-atmospheric and endo-atmospheric interception of long-range ballistic missiles as well as aircraft'; Phase-II; 5,000 km class."
+  },
+  {
+   "id": "op-2018-gs-043-c-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The Missile Defense Agency's THAAD page was re-read on 24 Dec 2026. The stem cannot avoid saying that THAAD fires interceptors at missiles (a partial leak of its source question); no other honest angle on this item avoids it."
+  },
+  {
+   "id": "op-2018-gs-043-d-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 3,
+    "distractors": 4,
+    "answerClean": 2,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "weighed as asked: Statement I ('bound by a mutual defence treaty with each other') was keyed false on an absence, shown only by secondary pages; a judged statement cannot rest on that. Re-angled to the one defence agreement the two countries do have with each other, which Japan's Ministry of Foreign Affairs documents: the agreement on the protection of classified military information signed in Seoul on 23 November 2016, commonly called GSOMIA (the White House statement of the same day uses that name). This keeps the question on its item (a defence collaboration between Japan and South Korea), where a question on the two treaties with the United States would have slid off it. The format changes from Statement-I/II to direct, because nothing positive and sourced about the two countries' ties made a clean 'explains' pair; the key stays (d). The acronym is left unexpanded in the stem, as its full name would give the answer away. The wrong options are corrected in the explanation from the two treaty texts, both read in full today (US-Korea, Articles III and IV; US-Japan, Articles V and VI), and from the text of the 2016 agreement (21 articles, all on protecting information). Nothing in the question says whether the agreement is in force today, so asOf is null.",
+   "changes": {
+    "format": "direct",
+    "stem": "'GSOMIA', a pact that Japan and South Korea signed in 2016, is an agreement to",
+    "options": {
+     "a": "come to each other's defence if either is attacked",
+     "b": "develop and build a missile defence system together",
+     "c": "station their troops at bases in each other's territory",
+     "d": "protect the secret military information they share"
+    },
+    "answer": "d",
+    "explanation": "**Key idea:** GSOMIA, the General Security of Military Information Agreement, is about keeping shared military secrets safe. It is not a defence pact.\n\nIt was signed in Seoul on 23 November 2016. It lays down how each government must protect the classified military information that it receives from the other, so that the two can exchange such information smoothly and quickly.\n\n**Why the others are wrong:** a promise to act if the partner is attacked (option a) is found in the treaty that each country has separately with the United States: South Korea's of 1953 and Japan's of 1960. Under those treaties it is the United States that keeps forces in the two countries (option c). GSOMIA says nothing about building weapons together (option b).\n\n*Made from option (d) of UPSC 2018 GS Q43.*",
+    "facts": [
+     {
+      "claim": "On 23 November 2016, in Seoul, Japan's Ambassador and South Korea's Minister of National Defense signed the Agreement between the Government of Japan and the Government of the Republic of Korea on the Protection of Classified Military Information; it 'stipulates measures for protection of defense-related information requiring protection in the interests of national security mutually provided between the two governments'; Japan expects it to 'lead to smoother and faster information exchanges'.",
+      "basis": "Ministry of Foreign Affairs of Japan, press release, 23 Nov 2016: https://www.mofa.go.jp/press/release/press4e_001363.html (the live page refuses automated access; archived copy read 24 Dec 2026: https://web.archive.org/web/20230607082309/https://www.mofa.go.jp/press/release/press4e_001363.html)"
+     },
+     {
+      "claim": "The agreement has 21 articles, all on the protection of classified military information (marking, access, transmission, storage, loss and compromise and so on); none deals with mutual defence, joint development of weapons or the stationing of troops.",
+      "basis": "Text of the Agreement, Ministry of Foreign Affairs of Japan: https://www.mofa.go.jp/files/000205833.pdf (archived copy read in full, 24 Dec 2026: https://web.archive.org/web/2023id_/https://www.mofa.go.jp/files/000205833.pdf)"
+     },
+     {
+      "claim": "The agreement is commonly called the General Security of Military Information Agreement (GSOMIA): 'the Republic of Korea (ROK) and Japan have signed a General Security of Military Information Agreement (GSOMIA)'.",
+      "basis": "The White House, Statement by NSC Spokesperson on Japan and the Republic of Korea Signing GSOMIA, 23 Nov 2016: https://obamawhitehouse.archives.gov/the-press-office/2016/11/23/statement-nsc-spokesperson-ned-price-japan-and-republic-korea-signing (opened 24 Dec 2026)"
+     },
+     {
+      "claim": "US-Republic of Korea Mutual Defense Treaty, signed 1 October 1953: each Party recognises that an armed attack in the Pacific area on either of the Parties would be dangerous to its own peace and safety and 'would act to meet the common danger' (Article III); the Republic of Korea grants the United States 'the right to dispose United States land, air and sea forces in and about the territory of the Republic of Korea' (Article IV).",
+      "basis": "Text, Yale Avalon Project: https://avalon.law.yale.edu/20th_century/kor001.asp (read 24 Dec 2026)"
+     },
+     {
+      "claim": "Treaty of Mutual Cooperation and Security between Japan and the United States, 1960: each Party 'would act to meet the common danger' of an armed attack against either Party in the territories under the administration of Japan (Article V); the United States 'is granted the use by its land, air and naval forces of facilities and areas in Japan' (Article VI).",
+      "basis": "Text, Ministry of Foreign Affairs of Japan (archived): https://web.archive.org/web/20240107021717id_/https://www.mofa.go.jp/region/n-america/us/q&a/ref/1.html (read 24 Dec 2026)"
+     }
+    ],
+    "asOf": null
+   }
+  },
+  {
+   "id": "op-2018-gs-055-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 2,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "weighed as asked: statement 1 ('the sender needs a list of the mobile numbers') was keyed false on an inference from the wording 'broadcast mode' and from a US page on the American system; no Indian page says it. Replaced with what the Department of Telecommunications itself says of Cell Broadcast: it sends messages 'to all mobile devices within specified geographical areas, regardless of whether the recipients are residents or visitors' (PIB, 28 Sep 2023). The statement is now true, so the key changes from (b) to (c) 'Both 1 and 2'. This also brings the file's share of all-correct code questions from 3 to 4 of 15. The US Weather Service page is dropped as a basis. The line that the alert is not a separate SMS to each number now rests on PIB (30 Jun 2025: 'in addition to SMS', 'in a broadcast mode') and on NIC's Informatics note ('Unlike conventional SMS alerts ...'). Statement 2 and the options are unchanged. All four pages opened 24 Dec 2026. The item is the bare phrase 'Mobile phone operations'; the question is about a service on mobile phones, not about GPS in them, which I have let pass.",
+   "changes": {
+    "stem": "With reference to the Cell Broadcast System launched in India in 2026 to send disaster alerts to mobile phones, consider the following statements:\n\n1. It can send an alert to all the mobile phones in a chosen area, whether their users live there or are only visiting.\n\n2. Its technology was developed by the Centre for Development of Telematics (C-DOT).\n\nWhich of the statements given above is/are correct?",
+    "answer": "c",
+    "explanation": "Cell Broadcast works like a public announcement made through the mobile towers of a chosen area.\n\n- **1 is correct.** The alert is broadcast to all the mobile phones in the area at the same time, those of residents and of visitors alike. It is not sent as a separate SMS to each number, so it arrives within seconds even when the network is busy.\n- **2 is correct.** C-DOT, under the Department of Telecommunications, developed it, working with the National Disaster Management Authority and the Ministry of Home Affairs. It adds to the SMS alerts already sent through the SACHET platform.\n\n*Made from item 1 of UPSC 2018 GS Q55.*",
+    "facts": [
+     {
+      "claim": "The Cell Broadcast Alert System disseminates 'disaster management messages to all mobile devices within specified geographical areas, regardless of whether the recipients are residents or visitors'.",
+      "basis": "PIB, Ministry of Communications, 28 Sep 2023: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1961680 (opened 24 Dec 2026)"
+     },
+     {
+      "claim": "The system was launched on 2 May 2026; it was developed by C-DOT under the Department of Telecommunications, in collaboration with the National Disaster Management Authority and the Ministry of Home Affairs; alerts go out at the level of individual cell towers or clusters and reach users 'within seconds without any queuing delays'.",
+      "basis": "Akashvani News, 2 May 2026: https://www.newsonair.gov.in/cell-broadcast-system-launched-to-enhance-disaster-communication/ (opened 24 Dec 2026)"
+     },
+     {
+      "claim": "SACHET sends alerts through SMS; Cell Broadcast is implemented 'in addition to SMS', and in it 'the alerts are sent to mobile phones in the affected area in a broadcast mode', in near real time.",
+      "basis": "PIB, Ministry of Communications, 30 Jun 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2140843 (opened 24 Dec 2026)"
+     },
+     {
+      "claim": "'Unlike conventional SMS alerts, CBS enables authorities to instantly broadcast warnings to all mobile devices within a defined geographic area, even during network congestion'; it is integrated with the SACHET platform.",
+      "basis": "National Informatics Centre, Informatics, April 2026 (source: PIB): https://informatics.nic.in/files/websites/april-2026/india-launches-nationwide-cell-broadcast-system-for-disaster-alerts.php (opened 24 Dec 2026)"
+     }
+    ],
+    "asOf": "December 2026"
+   }
+  },
+  {
+   "id": "op-2018-gs-055-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change, but note for the checker. The key is safe: the National Physical Laboratory's home page, opened 24 Dec 2026, reads 'IST: maintained by CSIR-NPL India' and 'National Metrology Institute (NMI) of India'. The explanation's lines on the 2026 Rules were weighed as asked. I could not open the gazette text: the Department of Consumer Affairs' pages do not list the Rules, and the two e-Gazette files a search returned are other legal metrology amendments. Two reports of the public broadcaster agree with the explanation: notified 27 August 2026, published in the Gazette on 29 August, in force 180 days after publication (Akashvani News, 30 Aug and 3 Sep 2026: https://newsonair.gov.in/government-notifies-rules-mandating-indian-standard-time/). So on 24 Dec 2026 the Rules are notified but not yet in force, which is what the explanation's wording ('come into force 180 days after they were published') allows for."
+  },
+  {
+   "id": "op-2018-gs-055-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The writer's source (a Western Regional Power Committee report) was not re-opened by the critic."
+  },
+  {
+   "id": "op-2018-gs-058-a-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2018-gs-058-b-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": ""
+  },
+  {
+   "id": "op-2018-gs-058-c-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The three meanings are standard and the exchange of pairs 1 and 2 is a fair trap. It shares its item with 058-c-2 but not a fact (kinds of attack here, the reporting body there). The NIST glossary pages were not re-opened by me."
+  },
+  {
+   "id": "op-2018-gs-058-c-2",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "sources only, weighed as asked: statements 1 and 3 rested on CERT-In's own 2022 Directions, which only recite the Act. Section 70B was read today in the Act itself (Legislative Department copy, archived; India Code would not serve the file): the heading is 'Indian Computer Emergency Response Team to serve as national agency for incident response', sub-section (4) says it 'shall serve as the national agency for performing the following functions in the area of cyber security', and sub-section (6) says it 'may call for information and give direction to the service providers, intermediaries, data centres, body corporate and any other person'. The Directions (re-read) are on the letterhead of the Ministry of Electronics and Information Technology and say 'within 6 hours of noticing such incidents'; CERT-In's Directions page still shows them today. The explanation's line on I4C had no basis listed: the I4C site (opened today) names the Ministry of Home Affairs. Stem, options, key (c) and explanation unchanged. Notes for the checker: (1) the UPSC question 2017 GS Q85 is on the duty to report cyber security incidents (same topic, not the same fact: this one asks who, under which Ministry and how fast); (2) 066-d-1 in this file also rests on the 2022 Directions, so the two give each other a mild hint (that CERT-In issues binding directions), which I have left.",
+   "changes": {
+    "facts": [
+     {
+      "claim": "Section 70B: the Central Government appoints an agency of the Government called the Indian Computer Emergency Response Team (sub-section 1); it 'shall serve as the national agency for performing the following functions in the area of cyber security', among them 'emergency measures for handling cyber security incidents' (sub-section 4).",
+      "basis": "Information Technology Act, 2000 (as amended by Act 10 of 2009), section 70B, Legislative Department copy of the Act (archived): https://web.archive.org/web/20220313065005/https://legislative.gov.in/sites/default/files/A2000-21_0.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "Section 70B(6): the agency 'may call for information and give direction to the service providers, intermediaries, data centres, body corporate and any other person'.",
+      "basis": "Information Technology Act, 2000 (as amended by Act 10 of 2009), section 70B, Legislative Department copy of the Act (archived): https://web.archive.org/web/20220313065005/https://legislative.gov.in/sites/default/files/A2000-21_0.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "CERT-In is under the Ministry of Electronics and Information Technology: its Directions are issued as 'Government of India, Ministry of Electronics and Information Technology (MeitY), Indian Computer Emergency Response Team (CERT-In)'.",
+      "basis": "CERT-In Directions of 28 April 2022, No. 20(3)/2022-CERT-In, under section 70B(6) of the IT Act: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "Any service provider, intermediary, data centre, body corporate and Government organisation shall mandatorily report the cyber incidents listed in Annexure I to CERT-In 'within 6 hours of noticing such incidents or being brought to notice about such incidents'.",
+      "basis": "CERT-In Directions of 28 April 2022, No. 20(3)/2022-CERT-In, under section 70B(6) of the IT Act: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "The 2022 Directions are still displayed by CERT-In as its Directions under section 70B(6).",
+      "basis": "CERT-In: https://www.cert-in.org.in/Directions70B.jsp (opened 24 Dec 2026)"
+     },
+     {
+      "claim": "The Indian Cybercrime Coordination Centre (I4C) is under the Ministry of Home Affairs.",
+      "basis": "I4C, Ministry of Home Affairs: https://i4c.mha.gov.in/about.aspx (opened 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-058-d-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. Both ISRO pages were re-read on 24 Dec 2026: three solid stages and a liquid Velocity Trimming Module, about 500 kg to a 500 km planar orbit, and the launch complex at Kulasekarapattinam, Tamil Nadu, primarily for polar launches. The words 'unlike GSLV and LVM3' in the explanation have no basis listed (ISRO's pages for those vehicles were not opened); it is settled general knowledge and no answer hangs on it."
+  },
+  {
+   "id": "op-2018-gs-061-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. It builds the idea behind statement 1 of the UPSC question (what a geostationary orbit is) rather than the count of satellites, which is the better choice. NASA's orbit catalogue was re-read on 24 Dec 2026 (far northern and southern places 'always on the edge of view'); the ESA page was not re-opened."
+  },
+  {
+   "id": "op-2018-gs-061-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "two things. (1) Weighed as asked: statement 1 said that the NVS satellites, as a series, carry an Indian-made atomic clock. ISRO's pages (opened 24 Dec 2026) say this for NVS-01 ('For the first time, an indigenous atomic clock will be flown in NVS-01') and NVS-03 ('carries Indigenous Atomic clock, along with the procured Atomic clocks'); the NVS-02 page is silent on its clocks. Statement 1 and its line in the explanation are narrowed to what was confirmed. It stays true and the key stays (a). (2) Only option (a) left out statement 2, so knowing that one false statement gave the answer. Option (c) is changed from '2 and 3 only' to '3 only': now no single statement settles it. Also, the NVS-02 page reports that the satellite could not be raised to its intended orbit after its valves failed, so the explanation's 'NavIC satellites are in geostationary and geosynchronous orbits' becomes 'are meant for'. Statements 2 and 3 are unchanged.",
+   "changes": {
+    "stem": "With reference to the NVS series of satellites, which are being launched to keep up the services of India's NavIC system, consider the following statements:\n\n1. Satellites of this series have carried an atomic clock made in India.\n\n2. They send their signals in the L1 band in place of the L5 and S bands used by the earlier satellites.\n\n3. They work from medium Earth orbit, like the satellites of the Global Positioning System (GPS).\n\nWhich of the statements given above is/are correct?",
+    "options": {
+     "a": "1 only",
+     "b": "1 and 2 only",
+     "c": "3 only",
+     "d": "1, 2 and 3"
+    },
+    "explanation": "The NVS satellites are the second generation of NavIC, and take over from the older IRNSS satellites.\n\n- **1 is correct.** NVS-01 and NVS-03 each carried an atomic clock made in India, along with imported ones. Exact clocks are the heart of any navigation satellite.\n- **2 is not correct.** The L1 signal, a new signal for civilian users, is an addition. The L5 and S band signals continue.\n- **3 is not correct.** NavIC satellites are meant for geostationary and geosynchronous orbits, about 36,000 km up, so that they stay over the Indian region. GPS satellites are in medium Earth orbit, at about 20,200 km.\n\n*Made from statement 2 of UPSC 2018 GS Q61.*",
+    "asOf": "December 2026",
+    "facts": [
+     {
+      "claim": "NVS-01 is the first of the second-generation satellites for NavIC; the series adds L1 band signals; 'For the first time, an indigenous atomic clock will be flown in NVS-01'.",
+      "basis": "ISRO, GSLV-F12/NVS-01 mission: https://www.isro.gov.in/GSLV_F12_Landingpage.html (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "NVS-03 'carries Indigenous Atomic clock, along with the procured Atomic clocks' and 'includes L1 signal in addition to existing L5/S signals'; it is to give continuity of the navigation services of the IRNSS series.",
+      "basis": "ISRO, GSLV-F18/NVS-03 mission: https://www.isro.gov.in/Mission_GSLVF18.html (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "'A new civilian signal is being introduced in L1 band'; all NavIC satellites from 2023 onwards broadcast signals in the L1, L5 and S bands.",
+      "basis": "ISRO, Satellite Navigation Services: https://www.isro.gov.in/SatelliteNavigationServices.html (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "'NavIC is designed with a constellation of 7 satellites': three placed in geostationary orbit and four in inclined geosynchronous orbit.",
+      "basis": "ISRO, Satellite Navigation Services: https://www.isro.gov.in/SatelliteNavigationServices.html (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "NVS-02 was put into the intended geosynchronous transfer orbit, but 'the orbit raising operations towards positioning the satellite to the designated orbital slot could not be carried out' as valves did not open; the satellite is in an elliptical orbit. The page says nothing about its clocks.",
+      "basis": "ISRO, GSLV-F15/NVS-02 mission: https://www.isro.gov.in/GSLV-F15_NVS-02_Mission.html (opened 24 Dec 2026)"
+     },
+     {
+      "claim": "A geostationary orbit is about 36,000 km above the Equator; the orbit used by GPS is a medium Earth orbit about 20,200 km above the surface.",
+      "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/ (re-read 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-061-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change; the source doubt was weighed. All three bases were opened on 24 Dec 2026: the EU space agency ('Unlike other global satellite navigation systems, Galileo is a civilian system'), the BeiDou site (satellites in GEO, IGSO and MEO) and the archived GPS.gov page ('Each satellite circles the Earth twice a day', 20,200 km; the live page is gone). The accepted 2023 question op-2023-gs-057-d-1 is on the reach of these systems, not these facts. All three true is one of only a few all-correct codes in this file, so it should stay as it is."
+  },
+  {
+   "id": "op-2018-gs-062-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. 'Does not explain' is fair: the eclipse let the stars be seen, the Sun's gravity moved them, and the explanation says so plainly. The two NASA pages were not re-opened by me."
+  },
+  {
+   "id": "op-2018-gs-062-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The key is the plainest option, and dark matter is the right trap."
+  },
+  {
+   "id": "op-2018-gs-062-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The NIST page was re-read on 24 Dec 2026: 7 microseconds a day lost to speed, 45 gained in weaker gravity, 38 net. No single statement settles the code."
+  },
+  {
+   "id": "op-2018-gs-063-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. It teaches exactly why statement 1 of the UPSC question is false. The Supreme Court judgment and the PIB release were not re-opened by me; the three gene roles are not in doubt."
+  },
+  {
+   "id": "op-2018-gs-063-2-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. Statement II is a clean falsehood from the school textbook. The NCERT chapters and the judgment were not re-opened by me."
+  },
+  {
+   "id": "op-2018-gs-063-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change; the point was weighed as asked. Statement 2 is tied to July 2024 and the explanation stops at the reference to the Chief Justice, so neither states the present position. One search today found no later Supreme Court verdict on DMH-11 (reports speak of a three-judge Bench that was to begin hearing in April 2025); the Supreme Court's own site was not opened, so the checker should not let any 'as of now' line be added. The 2024 judgment was not re-opened by me. The PIB release of 23 Dec 2022 was opened today and confirms the University of Delhi South Campus as the developer."
+  },
+  {
+   "id": "op-2018-gs-063-3-2",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 3
+   },
+   "verdict": "improve",
+   "problems": "explanation only, weighed as asked. The lines on the wrong options (gossypol in cotton seed, oxalic and phytic acid in spinach and whole grains) had no basis in the facts list, and 'It is not a genetically modified crop' is not said in the ICAR booklet, which calls the variety a 'Pure line variety'. The explanation now keeps to the booklet (re-read today) and to the PIB release on DMH-11 (opened today), and says only that the other pairs are not what the name refers to. The contrast with DMH-11 is added so that the link with the UPSC statement (who developed GM mustard) is clear. Stem, options and key (a) are unchanged.",
+   "changes": {
+    "explanation": "**Key idea:** the two \"zeros\" stand for two unwanted substances of ordinary mustard.\n\nErucic acid is found in the oil, and glucosinolates in the meal that is left after the oil is pressed out. Popular varieties have more than 40% erucic acid in the oil and more than 120 parts per million of glucosinolates in the seed meal. Pusa Double Zero Mustard 31 has less than 2% and less than 30 parts per million. It is a pure-line variety developed by the Indian Agricultural Research Institute, New Delhi, and is India's first mustard of 'canola quality'. The genetically modified mustard hybrid DMH-11 is a different crop, developed at the University of Delhi.\n\n**Why the others are wrong:** none of the other pairs is what the two \"zeros\" refer to.\n\n*Made from statement 3 of UPSC 2018 GS Q63.*",
+    "facts": [
+     {
+      "claim": "Pusa Double Zero Mustard 31 (pure line variety): 'Country's first Canola Quality Indian mustard variety'; low erucic acid (<2.0%) in oil and glucosinolates (<30.0 ppm) in seed meal, as compared to >40.0% erucic acid and >120.0 ppm glucosinolates in popular varieties; developed by ICAR-Indian Agricultural Research Institute, New Delhi.",
+      "basis": "ICAR, 'Biofortified Varieties: Sustainable Way to Alleviate Malnutrition' (booklet), page on Pusa Double Zero Mustard 31: https://icar.org.in/sites/default/files/Circulars/Biofortified-Varieties-English_for_0%20(1).pdf (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "The Centre for Genetic Manipulation of Crop Plants, University of Delhi South Campus, developed the GM mustard hybrid DMH-11, using the barnase/barstar system.",
+      "basis": "PIB, 23 Dec 2022 (statement of the Secretary, DARE and DG, ICAR): https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886080 (opened 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-064-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The Belle II home page was opened on 24 Dec 2026 ('The SuperKEKB collider, situated in Tsukuba, Japan, is currently the largest e+ e- collider in the world'); the page behind statement 3 was not re-opened. It tells the learner that Belle II is physics, which is the point of pair 1 of the UPSC question (a partial leak that cannot be avoided)."
+  },
+  {
+   "id": "op-2018-gs-064-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 3,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "sources only, weighed as asked: statements 1, 2 and 4 rested on the Income-tax Bill as introduced. The Income-tax Act, 2025 as passed was read today in the Gazette: section 2(111) (the definition says 'not being Indian currency or foreign currency') and section 194(1), Table, serial number 4 (30%; no deduction other than cost of acquisition; no set-off; loss not carried forward). For 2026: the Finance Bill, 2026 and its memorandum were read today; they touch virtual digital assets only in the prosecution and penalty provisions (section 476, and a new penalty for the crypto-asset statement under section 509), not the rate or the set-off rule. I did NOT open the Finance Act, 2026 as passed, so the checker should confirm that nothing was added at the passing stage. The PIB release on FIU-IND was re-read. Stem, options, key (a) and explanation are unchanged. The words 'plus surcharge and cess where they apply' in the explanation have no basis listed; they are general and no answer hangs on them.",
+   "changes": {
+    "facts": [
+     {
+      "claim": "Rate of tax on 'Any income from the transfer of any virtual digital asset': 30%. '(a) No deduction in respect of any expenditure (other than cost of acquisition, if any) or allowance or set off of any loss shall be allowed'; '(b) no set off of loss from transfer of the virtual digital asset ... shall be allowed against income computed under any provision of this Act ... and such loss shall not be allowed to be carried forward to succeeding tax years.'",
+      "basis": "Section 194(1), Table, serial number 4, Income-tax Act, 2025 (No. 30 of 2025), as passed, Gazette of India Extraordinary, 21 Aug 2025: https://egazette.gov.in/WriteReadData/2025/265620.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "'virtual digital asset' means any information or code or number or token '(not being Indian currency or foreign currency)', generated through cryptographic means or otherwise; the definition also covers non-fungible tokens and crypto-assets.",
+      "basis": "Section 2(111), Income-tax Act, 2025 (No. 30 of 2025), as passed, Gazette of India Extraordinary, 21 Aug 2025: https://egazette.gov.in/WriteReadData/2025/265620.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "The Act received assent on 21 August 2025 and came into force on 1 April 2026.",
+      "basis": "Section 1(3), Income-tax Act, 2025 (No. 30 of 2025), as passed, Gazette of India Extraordinary, 21 Aug 2025: https://egazette.gov.in/WriteReadData/2025/265620.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "The Finance Bill, 2026 as introduced does not change the 30% rate or the bar on set-off; its changes on virtual digital assets are to prosecution for failure to pay tax deducted at source (section 476) and a penalty for the statement on crypto-asset transactions (section 509).",
+      "basis": "Finance Bill, 2026: https://www.indiabudget.gov.in/doc/Finance_Bill.pdf and its Memorandum: https://www.indiabudget.gov.in/doc/memo.pdf (read 24 Dec 2026). The Finance Act, 2026 as passed was not opened."
+     },
+     {
+      "claim": "Virtual Digital Assets Service Providers were brought into the anti-money-laundering framework of the Prevention of Money Laundering Act, 2002 in March 2023; those operating in India, offshore or onshore, 'are required to be registered with FIU IND as Reporting Entity'.",
+      "basis": "PIB, 28 Dec 2023: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1991372 (re-read 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-064-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "improve",
+   "problems": "an outright leak, and an honest angle without it exists. The stem said the tool is 'used to edit genes'. That one phrase settles pair 3 of the UPSC question it is made from (CRISPR-Cas9 is not particle physics, which leaves only its option b), and it is also the key of UPSC 2019 GS Q99 on Cas9. The question itself asks something else (what the natural system does), so the phrase is not needed. Stem only: 'used to edit genes' is taken out. Options, key (a) and explanation are unchanged. What is left is a partial leak that cannot be avoided: the options show that the subject is biology. The Nobel press release was re-read on 24 Dec 2026.",
+   "changes": {
+    "stem": "'CRISPR-Cas9' is a tool that scientists adapted from a system found in nature. What does the natural system do?"
+   }
+  },
+  {
+   "id": "op-2018-gs-066-a-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. All three matched gives the file one of its few 'All three' answers. The RFCs were not re-opened by me; the three jobs are textbook facts."
+  },
+  {
+   "id": "op-2018-gs-066-b-1",
+   "scores": {
+    "onItem": 3,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "off the item: the option it is made from is 'Internet of Things', but neither the stem nor the explanation named it, so a learner would not know why this question sits under it. The stem's first sentence now says what the three kinds of service are for: people, and the connected devices of the Internet of Things. The table, options, key (d) and explanation are unchanged. Basis read today: ITU-R M.2083 itself (the writer cited only its landing page), which has a section on the Internet of Things and defines the three usage scenarios in the words the explanation uses. Leak: partial (the stem now says the Internet of Things is about connected devices, which helps with the UPSC question); that cannot be avoided in a question made from the correct option.",
+   "changes": {
+    "stem": "5G networks are designed to give three broad kinds of service, to people as well as to the connected devices of the 'Internet of Things'. In this context, consider the following pairs:\n\n|  | Kind of service | A use for which it is mainly meant |\n|---|---|---|\n| 1. | Enhanced mobile broadband | Very many low-cost sensors, each sending a little data now and then |\n| 2. | Ultra-reliable and low-latency communication | Watching high-definition films on a mobile phone |\n| 3. | Massive machine-type communication | Remote surgery and control of factory machines without delay |\n\nHow many of the pairs given above are correctly matched?",
+    "facts": [
+     {
+      "claim": "Internet of Things: 'every object that can benefit from being connected will be connected'; 'the number of connected devices will grow rapidly and is expected to exceed the number of human user devices'; a significant number of connected devices are expected to use IMT systems.",
+      "basis": "Section 2.1.6, ITU-R Recommendation M.2083-0 (IMT Vision), September 2015: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2083-0-201509-I!!PDF-E.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "Enhanced Mobile Broadband 'addresses the human-centric use cases for access to multi-media content, services and data'.",
+      "basis": "Section 4 (usage scenarios), ITU-R Recommendation M.2083-0 (IMT Vision), September 2015: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2083-0-201509-I!!PDF-E.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "Ultra-reliable and low latency communications has 'stringent requirements for capabilities such as throughput, latency and availability'; examples include 'wireless control of industrial manufacturing or production processes, remote medical surgery'.",
+      "basis": "Section 4 (usage scenarios), ITU-R Recommendation M.2083-0 (IMT Vision), September 2015: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2083-0-201509-I!!PDF-E.pdf (read 24 Dec 2026)"
+     },
+     {
+      "claim": "Massive machine type communications is 'characterized by a very large number of connected devices typically transmitting a relatively low volume of non-delay-sensitive data. Devices are required to be low cost, and have a very long battery life.'",
+      "basis": "Section 4 (usage scenarios), ITU-R Recommendation M.2083-0 (IMT Vision), September 2015: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2083-0-201509-I!!PDF-E.pdf (read 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-066-c-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The IRINN page was re-read on 24 Dec 2026 ('India's National Internet Registry, operated by NIXI'). The last words of the explanation (NIXI also looks after the '.in' domain names) have no basis listed; no answer hangs on them. The RFC was not re-opened by me."
+  },
+  {
+   "id": "op-2018-gs-066-d-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The Directions were re-read on 24 Dec 2026 (VPN service providers are to keep the listed details 'for a period of 5 years or longer'). It rests on the same 2022 Directions as 058-c-2, so each gives a mild hint to the other; they test different facts. The FAQ and the NIST glossary were not re-read line by line."
+  },
+  {
+   "id": "op-2018-gs-084-1-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "row 4, 'A gel that contains living cells', is the very fact that 084-2-1 asks directly ('A printable material that contains living cells'), so each question answered the other. Row 4 is replaced by 'Glass', which both of the writer's sources name as a printing material; it is also the least expected of the four, which suits an 'All four' answer. Key (d) stays. Only row 4 of the stem and its line in the explanation change.",
+   "changes": {
+    "stem": "Consider the following materials:\n\n1. Chocolate\n\n2. Sand\n\n3. Ceramics\n\n4. Glass\n\nHow many of the above can be used as the material from which a 3D printer builds an object?",
+    "explanation": "**Key idea:** a 3D printer builds an object by adding material in thin layers. Many materials can be used if they can be laid down in layers and made to hold together.\n\n- **1 can be used.** Soft chocolate is laid down in layers and sets as it cools.\n- **2 can be used.** A liquid binder, which works like glue, is sprayed on thin layers of sand.\n- **3 can be used.** Ceramic parts, including material for bone grafts, are made in this way.\n- **4 can be used.** Powdered glass is laid in thin layers and held together with an adhesive, much like sand.\n\nThe most common materials, however, are still plastics and metals.\n\n*Made from item 1 of UPSC 2018 GS Q84.*",
+    "facts": [
+     {
+      "claim": "3D printing is 'mostly used to build small, relatively costly components using plastics and metal powders'; innovators are also using 'chocolate and other food items, wax, ceramics and biomaterial similar to human cells'.",
+      "basis": "US Department of Energy, How 3D Printers Work: https://www.energy.gov/articles/how-3d-printers-work (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "Binder jetting: a thin layer of powder ('this can be anything from plastics or glass to metals or sand') is rolled across the build platform and the printer head sprays a binding solution ('similar to a glue') to fuse it.",
+      "basis": "US Department of Energy, How 3D Printers Work: https://www.energy.gov/articles/how-3d-printers-work (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "Ceramics including zirconia, alumina and tricalcium phosphate are used in additive manufacturing; 'alternate layers of powdered glass and adhesive are baked together to develop entirely new classes of glass products'; calcium phosphate is among the materials used to support bone as new bone grows.",
+      "basis": "PIB Backgrounder, Additive Manufacturing in India, 7 Oct 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf (re-read 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-084-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "the lead-in gave the answer away: once the stem says 'In the field of bioprinting', only option (b) has anything to do with printing living material, so no knowledge was needed. Stem only: the lead-in is replaced by the plain UPSC form of the question. Options, key (b) and explanation are unchanged (the explanation still opens by saying what bioprinting is). With row 4 of 084-1-1 changed, no other question in the file now states this answer.",
+   "changes": {
+    "stem": "What is a 'bio-ink', a term sometimes seen in the news?"
+   }
+  },
+  {
+   "id": "op-2018-gs-084-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change; the source doubt was weighed. Both bases were re-read on 24 Dec 2026. The US Department of Energy page says 'Directed energy deposition systems are commonly used to repair existing parts' (statement 2), and the PIB backgrounder of 7 Oct 2026 says the Ministry of Electronics and Information Technology released the National Strategy for Additive Manufacturing in February 2022 (statement 3). The item is 'Automotive industry', which the question reaches only through 'as used in industry'; that is thin but honest, and the facts taught are the ones that make 3D printing useful to that industry."
+  },
+  {
+   "id": "op-2018-gs-084-4-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 4
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. Statement 3 is an absolute ('cannot'), which a test-wise learner may distrust, but its falseness is stated in the source in so many words. The two archived US FDA pages were not re-opened by me."
+  },
+  {
+   "id": "op-2018-gs-084-5-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The PIB backgrounder was re-read on 24 Dec 2026: the design is 'modelled from scratch or captured using a 3D scanner', and 'Slicing software divides this digital model into hundreds or thousands of horizontal layers'. 'Neither' is the file's only answer of that kind, so it should stay. The explanation's line on old machine parts and museum pieces has no basis listed; no answer hangs on it."
+  },
+  {
+   "id": "op-2018-gs-095-1-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 5,
+    "distractors": 4,
+    "answerClean": 4,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. NASA's orbit catalogue was re-read on 24 Dec 2026 ('crosses over the equator at approximately the same local time each day'). One point for the checker: option (b) is true of one special Sun-synchronous orbit (the dawn-dusk orbit), though not of the orbit in general, and the explanation's 'Most Sun-synchronous satellites do pass through the shadow of the Earth' has no basis listed. The stem asks for the main advantage for satellites that take pictures, so (c) is still the one clean answer. The ESA page was not re-opened by me."
+  },
+  {
+   "id": "op-2018-gs-095-2-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. A good use of the format: the true Statement II is the very reason why Statement I is false. NASA's page was re-read on 24 Dec 2026 (polar satellites 'view most of the Earth twice'; about 99 minutes for an orbit at 705 km)."
+  },
+  {
+   "id": "op-2018-gs-095-3-1",
+   "scores": {
+    "onItem": 5,
+    "upscLike": 4,
+    "distractors": 5,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. It turns the false UPSC statement into the right question (which vehicle does have four stages, solid and liquid by turns). ISRO's SSLV page was re-read on 24 Dec 2026; its PSLV, GSLV and LVM3 pages were not re-opened by me. It agrees with 058-d-1 in this file (SSLV: three solid stages and a liquid module) without giving its answer."
+  },
+  {
+   "id": "op-2018-gs-099-2-1",
+   "scores": {
+    "onItem": 3,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "off the item: the item is 'Dust blowing' (as a way plant diseases spread), but the question and its explanation are about cleaning the soil of germs and never say how this connects with dust. The stem is left alone, so that nothing leaks. One sourced sentence is added to the explanation: germs that live in soil travel with the soil when wind carries it (clubroot of mustard and canola; Government of Alberta page opened today). To keep within the length, the unsourced aside 'which is usually done with lime' is taken out. Stem, options and key (a) are unchanged. The University of California page was re-read today.",
+   "changes": {
+    "explanation": "**Key idea:** the clear sheet lets sunlight in and traps its heat, much like a greenhouse.\n\nThe upper layer of the soil becomes so hot that many fungi, bacteria, tiny worms (nematodes) and weed seeds living in it are killed. The soil is kept moist because wet soil carries heat better. It is a way of controlling plant diseases carried in the soil without using chemicals. Such germs travel with the soil itself: the spores of clubroot, a disease of mustard, move with infested soil carried by wind, water or farm machines.\n\n**Why the others are wrong:** option c is the tempting choice, but it describes black sheets, which stop weeds by keeping out the light. Here the sheet is clear, as the heat of the Sun is needed. Holding nitrogen (option b) and lowering acidity (option d) are not the aim.\n\n*Made from item 2 of UPSC 2018 GS Q99.*",
+    "facts": [
+     {
+      "claim": "Soil solarization uses sunlight to raise soil temperatures; it 'controls many soilborne fungi and bacteria, nematodes, and some weeds', is most effective in warm, sunny places in the summer months, and leaves no chemical residues; 4 to 6 weeks of full sun are needed for many pests.",
+      "basis": "University of California Integrated Pest Management Program, Pest Notes: Soil Solarization: https://ipm.ucanr.edu/PMG/PESTNOTES/pn74145.html (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "'wet soil conducts heat better than dry soil'; transparent or clear plastic is most effective because the heating rays pass through and are trapped; black plastic is usually less effective, but weeds will not grow beneath it.",
+      "basis": "University of California Integrated Pest Management Program, Pest Notes: Soil Solarization: https://ipm.ucanr.edu/PMG/PESTNOTES/pn74145.html (re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "Clubroot is a serious soil-borne disease of cruciferous crops (canola, mustard and the cabbage family); its resting spores 'are capable of moving with infested soil transported by wind or water erosion and field machinery'.",
+      "basis": "Government of Alberta, Clubroot disease of canola and mustard: https://www.alberta.ca/clubroot-disease-of-canola-and-mustard (opened 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-099-3-1",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change. The American Phytopathological Society page was opened on 24 Dec 2026: late blight 'caused the Irish potato famine of the 1840s', is a disease of potato and tomato, is favoured by cool, wet conditions, and its cause is an oomycete ('water mold'), not a true fungus. The explanation brings in rain, which is the item. The International Potato Center page was not re-opened."
+  },
+  {
+   "id": "op-2018-gs-099-4-1",
+   "scores": {
+    "onItem": 3,
+    "upscLike": 4,
+    "distractors": 3,
+    "answerClean": 5,
+    "teaching": 4
+   },
+   "verdict": "improve",
+   "problems": "two things. (1) Pair 2 asked whether rust of wheat is caused by a virus or a fungus, which is what the key of 099-4-2 in this file states ('a strain of a fungus that causes rust in wheat'); the two questions of this item must not test the same fact. (2) The item is 'Wind blowing', but the table tested only the kind of germ; wind came in only in the explanation. The second column is changed from the cause to the way the disease spreads, taken from the same NCERT table the writer used (re-read today): citrus canker, air; rust of wheat, air and seeds; yellow vein mosaic of bhindi, insect. One pair is right as before, so the key stays (a) 'Only one' and the format is unchanged. The explanation is rewritten to match; its lines 'over long distances' and 'controlling the insect is the main way' had no basis listed, and the first is now sourced to FAO. For the checker: the NCERT table gives 'Air' for citrus canker; specialist pages usually say wind-driven rain, which is the same route in fuller words.",
+   "changes": {
+    "stem": "Consider the following pairs:\n\n|  | Disease of plants | Spreads through |\n|---|---|---|\n| 1. | Citrus canker | Air |\n| 2. | Rust of wheat | Insects |\n| 3. | Yellow vein mosaic of *bhindi* (okra) | Air |\n\nHow many of the pairs given above are correctly matched?",
+    "explanation": "Plant diseases reach new plants in different ways: some germs travel through the air, and others are carried by insects.\n\n- **Pair 1 is correctly matched.** Citrus canker, which is caused by bacteria, spreads through the air.\n- **Pair 2 is not correctly matched.** Rust of wheat, which is caused by fungi, spreads through the air and through seeds, not through insects. The wind can carry stem rust of wheat over large distances.\n- **Pair 3 is not correctly matched.** Yellow vein mosaic of *bhindi* is caused by a virus. An insect, not the air, carries it from plant to plant.\n\n*Made from item 4 of UPSC 2018 GS Q99.*",
+    "facts": [
+     {
+      "claim": "Citrus canker: micro-organism bacteria, mode of transmission air. Rust of wheat: fungi; air, seeds. Yellow vein mosaic of bhindi (okra): virus; insect.",
+      "basis": "NCERT Class VIII Science (the earlier textbook, reprint 2024-25), chapter 2, Table 2.2 'Some Common Plant Diseases caused by Microorganisms': https://ncert.nic.in/textbook/pdf/hesc102.pdf (still served; re-read 24 Dec 2026)"
+     },
+     {
+      "claim": "'Wheat stem rust is highly mobile, spreading rapidly over large distances by wind or via accidental human transmission'.",
+      "basis": "FAO, Wheat rust disease global programme, 'Ug99 (race TTKSK)': https://www.fao.org/agriculture/crops/rust/stem/rust-report/stem-ug99racettksk/en/ (re-read 24 Dec 2026)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "op-2018-gs-099-4-2",
+   "scores": {
+    "onItem": 4,
+    "upscLike": 4,
+    "distractors": 4,
+    "answerClean": 5,
+    "teaching": 5
+   },
+   "verdict": "keep",
+   "problems": "nothing to change; the source doubt was weighed. The FAO page was re-read on 24 Dec 2026: a new virulent race of stem rust 'identified from wheat fields in Uganda' in 1999, 'known as Ug99 after the year and country of discovery'; it overcame 'the very important gene Sr31'; by 2007 it 'had spread via wind movements out of East Africa, into Yemen and as far as Iran'. One small point for the checker: the explanation says 'found in Uganda and named in 1999', while FAO says identified in 1999; the writer's facts line words it the same way and nothing in the answer hangs on it. With 099-4-1 changed to the way diseases spread, the two questions of this item no longer share a fact."
+  }
+ ],
+ "summary": "Weakest: the grounding, not the questions (draft averages: on the item 4.2, UPSC-like 4.0, distractors 3.9, clean answer 4.4, teaching 4.4). Some answers rested on an absence, an inference, a think tank, a Bill as introduced or an agency's own recital of the law; one stem gave away its own UPSC question (064-3-1); two code questions fell to a single statement (017-1-1, 061-2-1); two pairs of questions shared a fact (084-1-1 with 084-2-1, 099-4-1 with 099-4-2); three sat loosely on their item (066-b-1, 099-2-1, 099-4-1).\nDone: 29 keep, 14 improve, 0 drop. 043-d-1 is re-angled to a direct question on GSOMIA, and the unsupported statement of 055-1-1 is replaced (its key moves from b to c); the other twelve changes are small (an option, a stem line, a table column or row, an explanation, or the facts list alone for 043-a-1, 058-c-2 and 064-2-1). Not opened: the gazette text of the IST Rules 2026, the UIDAI Amendment Regulations 2025, the Finance Act 2026 as passed, and the Supreme Court's site.\nPattern after changes (43 questions): letters a 11, b 10, c 12, d 10. Formats: direct 13, statements-code 15, pairs-how-many 6, statements-how-many 5, statement-reason 4 (a, b, c, d once each). Code shapes (statements-correct): 3-2 five, 3-1 two, 3-3 two, 2-2 two, 2-1, 2-0, 4-3 and 4-2 one each; all correct 4 of 15, only one correct 3 of 15. How-many answers, three rows: None 2, Only one 2, Only two 2, All three 1; four rows: Only one, Only two, Only three, All four once each. The key is the longest option in 4 of 13 direct questions."
+}

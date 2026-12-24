@@ -1,0 +1,1315 @@
+{
+ "year": 2018,
+ "group": "sci-tech",
+ "questions": [
+  {
+   "id": "op-2018-gs-017-1-1",
+   "primary": "2018-gs-017:1",
+   "role": "true-statement",
+   "itemText": "It can be integrated into any electronic device.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to Aadhaar authentication, consider the following statements:\n\n1. In reply to a 'Yes/No' authentication request, the agency that sent it also receives the name and address of the Aadhaar holder.\n\n2. In an e-KYC authentication, the agency can receive the demographic details and the photograph of the Aadhaar holder.\n\n3. Both kinds of authentication need the consent of the Aadhaar holder.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "UIDAI offers two kinds of authentication, and they differ in how much they tell the agency that asks.\n\n- **1 is not correct.** A Yes/No request only checks whether the details sent match the record. The reply is \"Yes\" or \"No\" and carries no identity information.\n- **2 is correct.** e-KYC returns digitally signed data, which can hold the person's demographic information, the photograph, or both. It is allowed only with an OTP or a biometric check.\n- **3 is correct.** The regulations allow both kinds only with the consent of the Aadhaar number holder.\n\n*Made from statement 1 of UPSC 2018 GS Q17.*",
+   "facts": [
+    {
+     "claim": "Yes/No authentication returns a Yes or No answer but no identity information",
+     "basis": "Aadhaar (Authentication and Offline Verification) Regulations, 2021, regulation 3 and consent provisions (text as amended to 2024, UIDAI): https://web.archive.org/web/20251226175841id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021.pdf"
+    },
+    {
+     "claim": "e-KYC authentication returns digitally signed e-KYC data (demographic information and/or photograph)",
+     "basis": "Aadhaar (Authentication and Offline Verification) Regulations, 2021, regulation 3 and consent provisions (text as amended to 2024, UIDAI): https://web.archive.org/web/20251226175841id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021.pdf"
+    },
+    {
+     "claim": "Both facilities operate with the consent of the Aadhaar number holder",
+     "basis": "Aadhaar (Authentication and Offline Verification) Regulations, 2021, regulation 3 and consent provisions (text as amended to 2024, UIDAI): https://web.archive.org/web/20251226175841id_/https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021.pdf"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-017-2-1",
+   "primary": "2018-gs-017:2",
+   "role": "true-statement",
+   "itemText": "Online authentication using iris is possible.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nThe fingerprints and iris scans of a child below the age of five are not recorded when the child is enrolled for Aadhaar.\n\n**Statement II:**  \nThe fingerprints and iris of a child are not mature at that age.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "a",
+   "explanation": "Young children get Aadhaar without a fingerprint or iris scan, and these are added later.\n\n- **Statement I is correct.** A child below five is enrolled with a photograph and details such as name and date of birth. Fingerprints and iris scans are first taken when the child reaches five, and are updated again at 15.\n- **Statement II is correct.** UIDAI says that fingerprints and iris are not mature below the age of five.\n- **Statement II explains Statement I**, because this is the reason UIDAI itself gives for leaving them out at enrolment.\n\n*Made from statement 2 of UPSC 2018 GS Q17.*",
+   "facts": [
+    {
+     "claim": "Fingerprints and iris are not captured below age five because they are not mature at that age",
+     "basis": "PIB, UIDAI, 18 Jul 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2144893"
+    },
+    {
+     "claim": "Biometrics are to be updated at five and again at 15",
+     "basis": "PIB, UIDAI, 20 Nov 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339037"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-043-a-1",
+   "primary": "2018-gs-043:a",
+   "role": "wrong-option",
+   "itemText": "An Israeli radar system",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "pairs-how-many",
+   "stem": "With reference to the air defence systems of Israel, consider the following pairs:\n\n|  | System | How it is mainly used |\n|---|---|---|\n| 1. | Iron Dome | To destroy long-range ballistic missiles above the atmosphere |\n| 2. | David's Sling | To burn up low-flying drones with a laser beam |\n| 3. | Arrow 3 | To destroy short-range rockets and artillery shells |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "Israel uses several systems in layers, each meant for a different kind of threat. None of the three is matched with its own job here.\n\n- **Pair 1 is not correctly matched.** Iron Dome is the lowest layer. It stops short-range rockets and artillery shells.\n- **Pair 2 is not correctly matched.** David's Sling is the middle layer. It fires interceptor missiles, not a laser, at large rockets, cruise missiles and short-range ballistic missiles.\n- **Pair 3 is not correctly matched.** Arrow 3 is the top layer. It hits ballistic missiles in space, above the atmosphere.\n\nIn fact, the jobs given for Iron Dome and Arrow 3 have been exchanged.\n\n*Made from option (a) of UPSC 2018 GS Q43.*",
+   "facts": [
+    {
+     "claim": "Iron Dome is meant for short-range rockets and artillery",
+     "basis": "CSIS Missile Threat project: https://missilethreat.csis.org/defsys/iron-dome/"
+    },
+    {
+     "claim": "David's Sling fires the Stunner interceptor missile at short-range ballistic missiles, large-calibre rockets and cruise missiles",
+     "basis": "CSIS Missile Threat project: https://missilethreat.csis.org/defsys/davids-sling/"
+    },
+    {
+     "claim": "Arrow 3 is an exo-atmospheric, hit-to-kill interceptor against ballistic missiles",
+     "basis": "CSIS Missile Threat project: https://missilethreat.csis.org/defsys/arrow-3/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-043-b-1",
+   "primary": "2018-gs-043:b",
+   "role": "wrong-option",
+   "itemText": "India’s indigenous anti-missile programme",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statements-code",
+   "stem": "With reference to the 'AD-1' interceptor missile tested by the Defence Research and Development Organisation (DRDO), consider the following statements:\n\n1. It is designed to destroy ballistic missiles but not aircraft.\n\n2. It can hit a target inside the atmosphere as well as just outside it.\n\n3. It belongs to the second phase of India's ballistic missile defence programme.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "3 only",
+    "b": "2 and 3 only",
+    "c": "1 and 2 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "AD-1 is a long-range interceptor, that is, a missile made to destroy other missiles and aircraft in flight.\n\n- **1 is not correct.** DRDO describes it as an interceptor for long-range ballistic missiles as well as aircraft.\n- **2 is correct.** It is designed for \"low exo-atmospheric and endo-atmospheric\" interception, which means just outside the atmosphere and inside it.\n- **3 is correct.** It is the Phase-II interceptor of the ballistic missile defence programme. It was first tested in November 2022. The Phase-II system was tested again in July 2024, to show a defence against missiles of the 5,000 km class.\n\n*Made from option (b) of UPSC 2018 GS Q43.*",
+   "facts": [
+    {
+     "claim": "AD-1 is for low exo-atmospheric and endo-atmospheric interception of long-range ballistic missiles as well as aircraft",
+     "basis": "PIB, DRDO, 2 Nov 2022: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1873179"
+    },
+    {
+     "claim": "AD-1 is a Phase-II BMD interceptor, first tested on 2 Nov 2022",
+     "basis": "PIB, DRDO, 2 Nov 2022: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1873179"
+    },
+    {
+     "claim": "Phase-II BMD system flight-tested on 24 Jul 2024 against missiles of the 5,000 km class",
+     "basis": "PIB: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2036561"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-043-c-1",
+   "primary": "2018-gs-043:c",
+   "role": "correct-option",
+   "itemText": "An American anti-missile system",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "direct",
+   "stem": "How does the interceptor fired by the Terminal High Altitude Area Defense (THAAD) system destroy an incoming missile?",
+   "options": {
+    "a": "By exploding near it and throwing out metal pieces",
+    "b": "By jamming the signals that guide it to its target",
+    "c": "By burning a hole in it with a powerful laser beam",
+    "d": "By striking it directly at a very high speed"
+   },
+   "answer": "d",
+   "explanation": "**Key idea:** THAAD uses \"hit-to-kill\" technology.\n\nThe interceptor strikes the incoming warhead directly, and the energy of its motion (kinetic energy) destroys the warhead. THAAD works in the last, or terminal, part of the missile's flight, either inside the atmosphere or just outside it.\n\n**Why the others are wrong:** many air defence missiles carry an explosive warhead that bursts close to the target (option a), so this is the tempting choice, but THAAD does not depend on a blast. It also does not work by jamming (option b) or by a laser (option c).\n\n*Made from option (c) of UPSC 2018 GS Q43.*",
+   "facts": [
+    {
+     "claim": "THAAD intercepts in the terminal phase, inside or just outside the atmosphere, using hit-to-kill technology in which kinetic energy destroys the warhead",
+     "basis": "US Missile Defense Agency: https://www.mda.mil/system/thaad.html"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-043-d-1",
+   "primary": "2018-gs-043:d",
+   "role": "wrong-option",
+   "itemText": "A defence collaboration between Japan and South Korea",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "defence-tech",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nJapan and South Korea are bound by a mutual defence treaty with each other.\n\n**Statement II:**  \nJapan and South Korea each have a separate defence treaty with the United States of America.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "Both countries are allies of the United States, but they are not treaty allies of each other.\n\n- **Statement I is not correct.** Japan and South Korea have no treaty that binds one to defend the other. They do cooperate: an agreement to share military intelligence (GSOMIA) has been in force since 2016.\n- **Statement II is correct.** South Korea signed a Mutual Defense Treaty with the United States in 1953, and Japan signed its present security treaty with the United States in 1960.\n\nAn agreement to share information is much weaker than a treaty that promises help in case of an attack.\n\n*Made from option (d) of UPSC 2018 GS Q43.*",
+   "facts": [
+    {
+     "claim": "US-Japan Treaty of Mutual Cooperation and Security, 1960",
+     "basis": "Text, Ministry of Foreign Affairs of Japan: https://web.archive.org/web/20240107021717id_/https://www.mofa.go.jp/region/n-america/us/q&a/ref/1.html"
+    },
+    {
+     "claim": "US-Republic of Korea Mutual Defense Treaty, 1953",
+     "basis": "Text, Yale Avalon Project: https://avalon.law.yale.edu/20th_century/kor001.asp"
+    },
+    {
+     "claim": "The US has bilateral defence treaties with both; Japan and South Korea share intelligence under GSOMIA (2016) and have no mutual defence treaty with each other",
+     "basis": "Council on Foreign Relations: https://www.cfr.org/articles/why-japan-south-korea-dispute-just-got-worse"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-055-1-1",
+   "primary": "2018-gs-055:1",
+   "role": "true-statement",
+   "itemText": "Mobile phone operations",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to the Cell Broadcast System launched in India in 2026 to send disaster alerts to mobile phones, consider the following statements:\n\n1. The sender needs a list of the mobile numbers of the people who are in the affected area.\n\n2. Its technology was developed by the Centre for Development of Telematics (C-DOT).\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "Cell Broadcast works like a radio announcement made by the mobile towers of a chosen area.\n\n- **1 is not correct.** An SMS is sent to each number separately. In Cell Broadcast, the towers send one message to all the phones in their area at the same time. No list of numbers is needed, so the alert reaches people quickly, visitors included.\n- **2 is correct.** C-DOT, under the Department of Telecommunications, developed it, working with the National Disaster Management Authority and the Ministry of Home Affairs. It adds to the SMS alerts already sent through the SACHET platform.\n\n*Made from item 1 of UPSC 2018 GS Q55.*",
+   "facts": [
+    {
+     "claim": "The system was launched on 2 May 2026; developed by C-DOT with NDMA and the Ministry of Home Affairs; alerts go out at the level of cell towers",
+     "basis": "Akashvani News, 2 May 2026: https://www.newsonair.gov.in/cell-broadcast-system-launched-to-enhance-disaster-communication/"
+    },
+    {
+     "claim": "Alerts are sent to mobile phones in the affected area in broadcast mode, in addition to SMS",
+     "basis": "PIB, 30 Jun 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2140843"
+    },
+    {
+     "claim": "Such alerts are broadcast from cell towers to all phones in the area; the system does not know who receives them and nobody has to register",
+     "basis": "US National Weather Service, on the similar US system: https://www.weather.gov/wrn/wea"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-055-2-1",
+   "primary": "2018-gs-055:2",
+   "role": "true-statement",
+   "itemText": "Banking operations",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "Banks and stock exchanges need one exact national time to record the order of their transactions. Which one of the following institutions maintains Indian Standard Time (IST)?",
+   "options": {
+    "a": "Indian Space Research Organisation",
+    "b": "Survey of India",
+    "c": "CSIR-National Physical Laboratory",
+    "d": "India Meteorological Department"
+   },
+   "answer": "c",
+   "explanation": "**Key idea:** IST is maintained by the CSIR-National Physical Laboratory (NPL), New Delhi, which is India's national measurement institute.\n\nIn August 2026, the Department of Consumer Affairs notified the Legal Metrology (Indian Standard Time) Rules, 2026. They make IST the common time reference in the country and come into force 180 days after they were published. One of their aims is accurate time-stamping of banking and digital payment transactions.\n\n**Why the others are wrong:** ISRO runs the NavIC satellites, which send out timing signals, so it is the tempting choice, but it is not the keeper of IST. The Survey of India makes maps, and the India Meteorological Department deals with the weather.\n\n*Made from item 2 of UPSC 2018 GS Q55.*",
+   "facts": [
+    {
+     "claim": "IST is maintained by CSIR-NPL, the National Metrology Institute of India",
+     "basis": "CSIR-National Physical Laboratory home page: https://www.nplindia.in/"
+    },
+    {
+     "claim": "Legal Metrology (Indian Standard Time) Rules, 2026, notified in August 2026, in force 180 days after publication; will support time-stamping of banking and digital payments",
+     "basis": "Akashvani News: https://newsonair.gov.in/dept-of-consumer-affairs-notifies-legal-metrology-indian-standard-time-rules-2026/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-055-3-1",
+   "primary": "2018-gs-055:3",
+   "role": "true-statement",
+   "itemText": "Controlling the power grids",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "Phasor Measurement Units (PMUs) have been installed at many substations of India's electricity grid. What do they do?",
+   "options": {
+    "a": "Store extra electricity and release it when demand is high",
+    "b": "Measure voltage and current at many places at the same instant",
+    "c": "Change the direct current of solar plants into alternating current",
+    "d": "Bring down the voltage before the power is sent to homes"
+   },
+   "answer": "b",
+   "explanation": "**Key idea:** PMUs let the operators of a grid see its condition at one and the same moment.\n\nEach PMU measures voltage and current and marks every reading with the exact time. Readings from places far apart can then be compared for the same instant, so that a disturbance is noticed quickly. In India, they have been installed under the Unified Real Time Dynamic State Measurement (URTDSM) project.\n\n**Why the others are wrong:** storing electricity is the work of batteries and pumped-storage plants (option a), changing direct current into alternating current is done by inverters (option c), and lowering the voltage is done by transformers (option d).\n\n*Made from item 3 of UPSC 2018 GS Q55.*",
+   "facts": [
+    {
+     "claim": "PMUs give time-synchronised measurements from different grid locations; installed under the URTDSM project",
+     "basis": "Report of the sub-committee of the Western Regional Power Committee: https://www.wrpc.gov.in/allfile/Final_Report_PMU.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-058-a-1",
+   "primary": "2018-gs-058:a",
+   "role": "wrong-option",
+   "itemText": "Exoplanets",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to exoplanets, that is, planets outside our solar system, consider the following statements:\n\n1. Some of them are found because the light of a star dims slightly when a planet passes in front of it.\n\n2. A planet is said to be in the 'habitable zone' of its star only after liquid water has been found on it.\n\n3. The Nobel Prize in Physics for 2019 was given partly for the discovery of a planet moving around a star like our Sun.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Most exoplanets are too faint to be seen directly, so they are found through their effect on their stars.\n\n- **1 is correct.** This is the transit method: the planet blocks a little of the star's light each time it crosses in front.\n- **2 is not correct.** The habitable zone is only a range of distance from the star at which liquid water could exist on a planet's surface. It does not mean that water, or life, has been found.\n- **3 is correct.** Michel Mayor and Didier Queloz shared the prize for their 1995 discovery of a planet around the Sun-like star 51 Pegasi.\n\n*Made from option (a) of UPSC 2018 GS Q58.*",
+   "facts": [
+    {
+     "claim": "Transit method: a planet passing in front of its star dims the star's light",
+     "basis": "NASA: https://science.nasa.gov/exoplanets/facts/"
+    },
+    {
+     "claim": "The habitable zone is the distance from a star at which liquid water could exist",
+     "basis": "NASA: https://science.nasa.gov/exoplanets/habitable-zone/"
+    },
+    {
+     "claim": "The 2019 Nobel Prize in Physics went partly to Mayor and Queloz for an exoplanet orbiting a solar-type star",
+     "basis": "Nobel Prize press release: https://www.nobelprize.org/prizes/physics/2019/press-release/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-058-b-1",
+   "primary": "2018-gs-058:b",
+   "role": "wrong-option",
+   "itemText": "Cryptocurrency",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "direct",
+   "stem": "How does a 'stablecoin' differ from a cryptocurrency such as Bitcoin?",
+   "options": {
+    "a": "It is issued and guaranteed by a central bank",
+    "b": "It works without a blockchain or a similar ledger",
+    "c": "Its value is tied to an asset such as the US dollar",
+    "d": "It pays its holder a fixed rate of interest"
+   },
+   "answer": "c",
+   "explanation": "**Key idea:** a stablecoin is a crypto token that promises to keep a steady value, for example one US dollar for each coin.\n\nThe company that issues it usually keeps a reserve of assets to back this promise. The price of Bitcoin is not tied to anything, so it can rise and fall sharply.\n\n**Why the others are wrong:** money issued by a central bank in digital form, such as the digital rupee, is a central bank digital currency (option a). Stablecoins do move on blockchains (option b). A fixed value does not mean a fixed rate of interest (option d); what is promised is the value of the coin.\n\n*Made from option (b) of UPSC 2018 GS Q58.*",
+   "facts": [
+    {
+     "claim": "Stablecoins are crypto tokens that promise to always be worth a fixed amount of a fiat currency, such as one dollar, and are backed by a pool of reserve assets",
+     "basis": "Bank for International Settlements, Annual Economic Report 2025, chapter III: https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-058-c-1",
+   "primary": "2018-gs-058:c",
+   "role": "correct-option",
+   "itemText": "Cyber attacks",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Term | What it means |\n|---|---|---|\n| 1. | Phishing | Flooding a server with traffic from many computers so that it stops working |\n| 2. | Distributed denial-of-service (DDoS) attack | Tricking a person into giving away a password through a false message or website |\n| 3. | Zero-day attack | Using a weakness in software that was not known before |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "All three are kinds of cyber attack, but the meanings of the first two have been exchanged.\n\n- **Pair 1 is not correctly matched.** Phishing means tricking a person, usually with a false e-mail, message or website, into giving away details such as passwords.\n- **Pair 2 is not correctly matched.** In a DDoS attack, a very large number of computers send traffic to one server or network, so that genuine users cannot reach it.\n- **Pair 3 is correctly matched.** A zero-day attack uses a weakness that was not known earlier. The makers of the software have had \"zero days\" to repair it.\n\n*Made from option (c) of UPSC 2018 GS Q58.*",
+   "facts": [
+    {
+     "claim": "Phishing: getting sensitive data through a fraudulent solicitation in e-mail or on a website, while posing as a trustworthy party",
+     "basis": "NIST Computer Security Resource Center glossary: https://csrc.nist.gov/glossary/term/phishing"
+    },
+    {
+     "claim": "DDoS uses numerous hosts to perform the attack",
+     "basis": "NIST Computer Security Resource Center glossary: https://csrc.nist.gov/glossary/term/distributed_denial_of_service"
+    },
+    {
+     "claim": "A zero-day attack exploits a previously unknown vulnerability",
+     "basis": "NIST Computer Security Resource Center glossary: https://csrc.nist.gov/glossary/term/zero_day_attack"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-058-c-2",
+   "primary": "2018-gs-058:c",
+   "role": "correct-option",
+   "itemText": "Cyber attacks",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to the Indian Computer Emergency Response Team (CERT-In), consider the following statements:\n\n1. It is the national agency for cyber security incidents under the Information Technology Act, 2000.\n\n2. It works under the Union Ministry of Home Affairs.\n\n3. It can give directions to service providers and companies.\n\n4. Cyber incidents of the kinds it lists have to be reported to it within six hours of being noticed.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 and 4 only",
+    "c": "1, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "c",
+   "explanation": "CERT-In is the body to which cyber attacks in India are reported.\n\n- **1 is correct.** Section 70B of the Act makes it the national agency for responding to cyber security incidents.\n- **2 is not correct.** It is under the Ministry of Electronics and Information Technology. The Home Ministry runs a different body, the Indian Cybercrime Coordination Centre (I4C).\n- **3 is correct.** Section 70B(6) lets it call for information and give directions to service providers, intermediaries, data centres and companies.\n- **4 is correct.** Its directions of April 2022 fixed this time limit of six hours.\n\n*Made from option (c) of UPSC 2018 GS Q58.*",
+   "facts": [
+    {
+     "claim": "CERT-In is the national agency under section 70B(4), under MeitY, and may give directions under section 70B(6); incidents to be reported within 6 hours",
+     "basis": "CERT-In Directions of 28 April 2022 under section 70B(6) of the IT Act: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf"
+    },
+    {
+     "claim": "The 2022 Directions are still displayed by CERT-In",
+     "basis": "https://www.cert-in.org.in/Directions70B.jsp"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-058-d-1",
+   "primary": "2018-gs-058:d",
+   "role": "wrong-option",
+   "itemText": "Mini satellites",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to the Small Satellite Launch Vehicle (SSLV) developed by ISRO, consider the following statements:\n\n1. Its last stage uses a cryogenic engine.\n\n2. It can place a satellite of about 500 kg in a low Earth orbit.\n\n3. The launch complex meant for it at Kulasekarapattinam is in Odisha.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "2 only",
+    "b": "3 only",
+    "c": "1 and 2 only",
+    "d": "2 and 3 only"
+   },
+   "answer": "a",
+   "explanation": "SSLV was made for the growing market in small satellites. It can be made ready quickly and needs few launch facilities.\n\n- **1 is not correct.** It has three solid-fuel stages. A small liquid-fuel module at the top, the Velocity Trimming Module, then puts the satellite exactly into its orbit. It has no cryogenic engine, unlike GSLV and LVM3.\n- **2 is correct.** It can carry about 500 kg to an orbit about 500 km high.\n- **3 is not correct.** Kulasekarapattinam is on the coast of Tamil Nadu. The complex there is meant mainly for launches into polar orbits.\n\n*Made from option (d) of UPSC 2018 GS Q58.*",
+   "facts": [
+    {
+     "claim": "Three solid stages and a liquid Velocity Trimming Module; about 500 kg to a 500 km planar orbit; low turnaround time",
+     "basis": "ISRO: https://www.isro.gov.in/sslv_CON.html"
+    },
+    {
+     "claim": "SSLV Launch Complex at Kulasekarapattinam, Tamil Nadu, primarily for polar launches",
+     "basis": "ISRO: https://www.isro.gov.in/SSLVLaunchComplexKulasekarapattinam.html"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-061-1-1",
+   "primary": "2018-gs-061:1",
+   "role": "true-statement",
+   "itemText": "IRNSS has three satellites in geostationary and four satellites in geosynchronous orbits.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-how-many",
+   "stem": "With reference to a satellite in geostationary orbit, consider the following statements:\n\n1. It moves in a circle directly above the Equator.\n\n2. It goes round the Earth from west to east.\n\n3. It takes the same time to go once round the Earth as the Earth takes to turn once on its axis.\n\n4. It has a clear view of the North Pole and the South Pole.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "A geostationary satellite looks fixed in the sky because it moves exactly in step with the turning Earth.\n\n- **1 is correct.** Its path is a circle above the Equator, at a height of about 36,000 km. A geosynchronous satellite takes the same time, but its path may be tilted.\n- **2 is correct.** It moves in the same direction as the Earth turns, that is, from west to east.\n- **3 is correct.** This time is 23 hours, 56 minutes and 4 seconds.\n- **4 is not correct.** From above the Equator, places far to the north and south lie at the very edge of its view, so it is of little use for the poles.\n\n*Made from statement 1 of UPSC 2018 GS Q61.*",
+   "facts": [
+    {
+     "claim": "A geostationary orbit is a circular geosynchronous orbit over the Equator, about 36,000 km up; far northern and southern places are always on the edge of the view",
+     "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/"
+    },
+    {
+     "claim": "GEO satellites travel from west to east, taking 23 hours 56 minutes 4 seconds",
+     "basis": "ESA, Types of orbits: https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-061-2-1",
+   "primary": "2018-gs-061:2",
+   "role": "false-statement",
+   "itemText": "IRNSS covers entire India and about 5500 sq. km beyond its borders.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to the NVS series of satellites, which are being launched to keep up the services of India's NavIC system, consider the following statements:\n\n1. They carry an atomic clock made in India.\n\n2. They send their signals in the L1 band in place of the L5 and S bands used by the earlier satellites.\n\n3. They work from medium Earth orbit, like the satellites of the Global Positioning System (GPS).\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "a",
+   "explanation": "The NVS satellites are the second generation of NavIC, and take over from the older IRNSS satellites.\n\n- **1 is correct.** They carry an atomic clock made in India along with imported ones. Exact clocks are the heart of any navigation satellite.\n- **2 is not correct.** The L1 signal, which is widely used by civilian receivers, is an addition. The L5 and S band signals continue.\n- **3 is not correct.** NavIC satellites are in geostationary and geosynchronous orbits, about 36,000 km up, so they always stay in and around the Indian region. GPS satellites are in medium Earth orbit, at about 20,200 km.\n\n*Made from statement 2 of UPSC 2018 GS Q61.*",
+   "facts": [
+    {
+     "claim": "NVS-03 carries an indigenous atomic clock along with procured clocks, and has the L1 signal in addition to L5 and S; it was placed in a geosynchronous transfer orbit",
+     "basis": "ISRO, GSLV-F18/NVS-03 mission: https://www.isro.gov.in/Mission_GSLVF18.html"
+    },
+    {
+     "claim": "An indigenous atomic clock was first flown in NVS-01; L1 is additional",
+     "basis": "ISRO, GSLV-F12/NVS-01 mission: https://www.isro.gov.in/GSLV_F12_Landingpage.html"
+    },
+    {
+     "claim": "All NavIC satellites from 2023 onwards broadcast in L1, L5 and S bands",
+     "basis": "ISRO: https://www.isro.gov.in/SatelliteNavigationServices.html"
+    },
+    {
+     "claim": "GPS satellites are in medium Earth orbit at about 20,200 km",
+     "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-061-3-1",
+   "primary": "2018-gs-061:3",
+   "role": "false-statement",
+   "itemText": "India will have its own satellite navigation system with full global coverage by the middle of 2019.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to satellite navigation systems that cover the whole world, consider the following statements:\n\n1. Galileo, the system of the European Union, is under civilian control.\n\n2. BeiDou, the system of China, has satellites in geostationary orbit as well as in medium Earth orbit.\n\n3. Each satellite of the Global Positioning System (GPS) goes round the Earth twice a day.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "Four systems have worldwide coverage: GPS (United States), GLONASS (Russia), Galileo (European Union) and BeiDou (China). India's NavIC is a regional system.\n\n- **1 is correct.** Galileo was built as a civilian system, while GPS is run by the armed forces of the United States.\n- **2 is correct.** BeiDou mixes three kinds of orbit: geostationary, inclined geosynchronous and medium Earth orbit.\n- **3 is correct.** GPS satellites are at about 20,200 km and take about 12 hours for one round. A satellite would have to be much higher, at about 36,000 km, to take a full day.\n\n*Made from statement 3 of UPSC 2018 GS Q61.*",
+   "facts": [
+    {
+     "claim": "Galileo is a civilian system",
+     "basis": "EU Agency for the Space Programme: https://www.euspa.europa.eu/eu-space-programme/galileo"
+    },
+    {
+     "claim": "BeiDou uses a hybrid constellation of GEO, IGSO and MEO satellites and has given global service since 2020",
+     "basis": "BeiDou official site: http://en.beidou.gov.cn/SYSTEMS/System/"
+    },
+    {
+     "claim": "GPS satellites fly in medium Earth orbit at about 20,200 km and circle the Earth twice a day",
+     "basis": "GPS.gov, Space Segment (archived): https://web.archive.org/web/2024/https://www.gps.gov/systems/gps/space/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-062-1-1",
+   "primary": "2018-gs-062:1",
+   "role": "true-statement",
+   "itemText": "Light is affected by gravity.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nIn photographs taken during the total solar eclipse of 1919, stars close to the edge of the Sun appeared slightly away from their usual positions.\n\n**Statement II:**  \nDuring a total solar eclipse, the Moon completely covers the bright disc of the Sun.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "b",
+   "explanation": "- **Statement I is correct.** British teams photographed the eclipse from the island of Principe, off Africa, and from Sobral in Brazil. The stars near the Sun appeared slightly shifted.\n- **Statement II is correct.** The Moon comes between the Sun and the Earth and hides the Sun's disc for a few minutes.\n- **Statement II does not explain Statement I.** The eclipse only made it possible to see stars so close to the Sun. Their positions seemed to change because the gravity of the Sun bends the light that passes near it. The test supported Einstein's general theory of relativity.\n\n*Made from item 1 of UPSC 2018 GS Q62.*",
+   "facts": [
+    {
+     "claim": "The 1919 eclipse expeditions to Principe and Sobral found that the Sun bent the light of stars, which made them appear shifted",
+     "basis": "NASA, Hubble's Gravitational Lenses: https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gravitational-lenses/"
+    },
+    {
+     "claim": "In a total solar eclipse the Moon passes between the Sun and the Earth and completely blocks the face of the Sun",
+     "basis": "NASA: https://science.nasa.gov/eclipses/types/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-062-2-1",
+   "primary": "2018-gs-062:2",
+   "role": "true-statement",
+   "itemText": "The Universe is constantly expanding.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "direct",
+   "stem": "Scientists use the term 'dark energy' for",
+   "options": {
+    "a": "the unseen matter whose gravity holds galaxies together",
+    "b": "the faint radiation left over from the early Universe",
+    "c": "the energy lost by gas as it falls into a black hole",
+    "d": "whatever is making the expansion of the Universe speed up"
+   },
+   "answer": "d",
+   "explanation": "**Key idea:** dark energy is a name for something that is not yet understood.\n\nIn the 1990s, scientists who were studying distant exploding stars found that the Universe is not only expanding but is expanding faster and faster. The unknown cause of this speeding up is called dark energy.\n\n**Why the others are wrong:** unseen matter that shows itself through its gravity is dark matter (option a), which is easily confused with dark energy because of its name. The faint radiation left over from the early Universe is the cosmic microwave background (option b). Gas falling towards a black hole gives out X-rays, which are not dark energy (option c).\n\n*Made from item 2 of UPSC 2018 GS Q62.*",
+   "facts": [
+    {
+     "claim": "Dark energy is the name given to the unknown cause of the speeding up of the expansion of the Universe",
+     "basis": "NASA: https://science.nasa.gov/dark-energy/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-062-3-1",
+   "primary": "2018-gs-062:3",
+   "role": "true-statement",
+   "itemText": "Matter warps its surrounding space-time.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "An atomic clock in a satellite of the Global Positioning System (GPS) does not keep the same time as an exactly similar clock on the ground. In this context, consider the following statements:\n\n1. The high speed of the satellite makes its clock run slightly slower.\n\n2. The weaker gravity at the height of the satellite makes its clock run slightly faster.\n\n3. The two effects cancel each other, so no correction is needed.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Einstein's theories say that both motion and gravity change the rate at which time passes.\n\n- **1 is correct.** By the special theory of relativity, a moving clock runs slower. For a GPS satellite, the loss is about 7 microseconds a day.\n- **2 is correct.** By the general theory, a clock runs faster where gravity is weaker. The gain is about 45 microseconds a day.\n- **3 is not correct.** The gain is larger than the loss, so the clock would run ahead by about 38 microseconds a day. This has to be corrected, as otherwise the positions shown by GPS would soon go wrong.\n\n*Made from item 3 of UPSC 2018 GS Q62.*",
+   "facts": [
+    {
+     "claim": "GPS clocks lose about 7 microseconds a day because of their speed and gain about 45 microseconds a day because of weaker gravity; the net gain of about 38 microseconds a day has to be corrected",
+     "basis": "US National Institute of Standards and Technology: https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-063-1-1",
+   "primary": "2018-gs-063:1",
+   "role": "false-statement",
+   "itemText": "GM mustard has the genes of a soil bacterium that give the plant the property of pest-resistance to a wide variety of pests.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "pairs-how-many",
+   "stem": "The genetically modified mustard DMH-11 was made with the help of three added genes. In this context, consider the following pairs:\n\n|  | Gene | What it does in the plant |\n|---|---|---|\n| 1. | *barnase* | Makes the plant male-sterile, so that it gives no working pollen |\n| 2. | *barstar* | Brings back the power to make pollen in the hybrid |\n| 3. | *bar* | Protects the plant from insect pests |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "DMH-11 is a hybrid mustard. Its added genes help breeders to make hybrid seed.\n\n- **Pair 1 is correctly matched.** *barnase* stops the formation of pollen in one parent line, which then cannot pollinate itself.\n- **Pair 2 is correctly matched.** *barstar*, present in the other parent line, blocks the effect of *barnase*, so the hybrid grown by the farmer is fertile and sets seed.\n- **Pair 3 is not correctly matched.** *bar* makes the plant able to survive the weedkiller glufosinate. None of the three genes protects the crop from insects, as the *cry* genes do in Bt cotton.\n\n*Made from statement 1 of UPSC 2018 GS Q63.*",
+   "facts": [
+    {
+     "claim": "barnase makes the plant male-sterile, barstar restores fertility, bar gives tolerance to a herbicide (glufosinate)",
+     "basis": "Supreme Court of India, Gene Campaign v. Union of India, 23 Jul 2024, 2024 INSC 545: https://api.sci.gov.in/supremecourt/2004/661/661_2004_11_1501_54013_Judgement_23-Jul-2024.pdf (para 18.10)"
+    },
+    {
+     "claim": "The barnase/barstar system and the bar gene in DMH-11",
+     "basis": "PIB, Dec 2022: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886080"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-063-2-1",
+   "primary": "2018-gs-063:2",
+   "role": "true-statement",
+   "itemText": "GM mustard has the genes that allow the plant cross-pollination and hybridization.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nTo produce hybrid seed of mustard on a large scale, breeders use a female parent line that does not give working pollen.\n\n**Statement II:**  \nA mustard flower has either stamens or a pistil, but never both.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "- **Statement I is correct.** Hybrid seed forms only when the pollen of one parent line reaches the flowers of another. If the female line made its own pollen, much of its seed would come from self-pollination and would not be hybrid. A line that gives no working pollen solves this problem.\n- **Statement II is not correct.** A mustard flower is bisexual: it has stamens (male part) as well as a pistil (female part). This is why it can pollinate itself, and why making hybrid seed is difficult.\n\nRemoving the stamens of each flower by hand, called emasculation, works for a few plants but not for seed on a large scale.\n\n*Made from statement 2 of UPSC 2018 GS Q63.*",
+   "facts": [
+    {
+     "claim": "The mustard flower is bisexual, with both stamens and pistil",
+     "basis": "NCERT Class X Science, chapter 7: https://ncert.nic.in/textbook/pdf/jesc107.pdf"
+    },
+    {
+     "claim": "Emasculation is needed when the female parent bears bisexual flowers",
+     "basis": "NCERT Class XII Biology, chapter 1 (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+    },
+    {
+     "claim": "Mustard is largely self-pollinating; a male-sterile line is used to make hybrid seed",
+     "basis": "Supreme Court of India, Gene Campaign v. Union of India, 23 Jul 2024, 2024 INSC 545: https://api.sci.gov.in/supremecourt/2004/661/661_2004_11_1501_54013_Judgement_23-Jul-2024.pdf (para 18.10)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-063-3-1",
+   "primary": "2018-gs-063:3",
+   "role": "false-statement",
+   "itemText": "GM mustard has been developed jointly by the IARI and Punjab Agricultural University.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to the genetically modified mustard hybrid DMH-11, consider the following statements:\n\n1. The Genetic Engineering Appraisal Committee (GEAC) recommended its environmental release in October 2022.\n\n2. In July 2024, the two judges of the Supreme Court who heard the case both held its conditional approval to be valid.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "DMH-11 was developed by a team at the University of Delhi. Environmental release means growing the plant in open fields, under conditions.\n\n- **1 is correct.** GEAC, a body under the Ministry of Environment, Forest and Climate Change, recommended the release on 18 October 2022. The Union Government gave its conditional approval on 25 October 2022.\n- **2 is not correct.** The two judges differed. Justice B. V. Nagarathna set the approval aside, while Justice Sanjay Karol upheld it. The matter was therefore to be placed before the Chief Justice of India, so that a suitable Bench could decide it.\n\n*Made from statement 3 of UPSC 2018 GS Q63.*",
+   "facts": [
+    {
+     "claim": "GEAC recommended environmental release on 18 Oct 2022 and the government approved it on 25 Oct 2022; the two judges differed and the matter was to be placed before the Chief Justice",
+     "basis": "Supreme Court of India, Gene Campaign v. Union of India, 23 Jul 2024, 2024 INSC 545: https://api.sci.gov.in/supremecourt/2004/661/661_2004_11_1501_54013_Judgement_23-Jul-2024.pdf"
+    },
+    {
+     "claim": "DMH-11 was developed by the Centre for Genetic Manipulation of Crop Plants, University of Delhi South Campus",
+     "basis": "PIB, Dec 2022: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886080"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-063-3-2",
+   "primary": "2018-gs-063:3",
+   "role": "false-statement",
+   "itemText": "GM mustard has been developed jointly by the IARI and Punjab Agricultural University.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "stem": "'Double zero' varieties of mustard, such as Pusa Double Zero Mustard 31, are so called because they have very low levels of",
+   "options": {
+    "a": "erucic acid and glucosinolates",
+    "b": "gossypol and tannins",
+    "c": "oxalic acid and phytic acid",
+    "d": "trans fats and cholesterol"
+   },
+   "answer": "a",
+   "explanation": "**Key idea:** the two \"zeros\" stand for two unwanted substances of ordinary mustard.\n\nBoth are natural substances that lower the food value of mustard: erucic acid is found in the oil, and glucosinolates in the meal that is left after the oil is pressed out. Popular varieties have more than 40% erucic acid in the oil. Double zero varieties have less than 2%, and also less than 30 parts per million of glucosinolates in the seed meal. Pusa Double Zero Mustard 31 was developed by the Indian Agricultural Research Institute, New Delhi. It is not a genetically modified crop.\n\n**Why the others are wrong:** gossypol is found in cotton seed. Oxalic acid and phytic acid are found in other foods, such as spinach and whole grains.\n\n*Made from statement 3 of UPSC 2018 GS Q63.*",
+   "facts": [
+    {
+     "claim": "Pusa Double Zero Mustard 31 (ICAR-IARI, 2016): erucic acid below 2% in oil and glucosinolates below 30 ppm in seed meal, against more than 40% and 120 ppm in popular varieties",
+     "basis": "ICAR, Biofortified Varieties booklet: https://icar.org.in/sites/default/files/Circulars/Biofortified-Varieties-English_for_0%20(1).pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-064-1-1",
+   "primary": "2018-gs-064:1",
+   "role": "false-statement",
+   "itemText": "Belle II experiment – Artificial Intelligence",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-code",
+   "stem": "With reference to the Belle II experiment, consider the following statements:\n\n1. It studies the particles produced when beams of electrons and positrons collide.\n\n2. It is located in Japan.\n\n3. One of its aims is to understand why the Universe has far more matter than antimatter.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "Belle II is an experiment in particle physics.\n\n- **1 is correct.** It is a large detector at the SuperKEKB accelerator, where electrons collide with positrons. A positron is the antiparticle of the electron.\n- **2 is correct.** It is at KEK, the High Energy Accelerator Research Organization, in Tsukuba, Japan.\n- **3 is correct.** The collisions produce very large numbers of particles called B mesons and their antiparticles. Small differences in the way the two break up (called CP violation) may help to explain why matter came to dominate over antimatter.\n\nIt should not be confused with the Large Hadron Collider at CERN, near Geneva, which mainly collides protons.\n\n*Made from pair 1 of UPSC 2018 GS Q64.*",
+   "facts": [
+    {
+     "claim": "Belle II is at the SuperKEKB electron-positron collider at KEK, Tsukuba, Japan",
+     "basis": "Belle II collaboration: https://www.belle2.org/"
+    },
+    {
+     "claim": "It studies B mesons, CP violation and the dominance of matter over antimatter",
+     "basis": "Belle II collaboration: https://www.belle2.org/about_us/superkekb_accelerator/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-064-2-1",
+   "primary": "2018-gs-064:2",
+   "role": "true-statement",
+   "itemText": "Blockchain technology – Digital/Cryptocurrency",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-code",
+   "stem": "In Indian law, cryptocurrencies are among the 'virtual digital assets'. With reference to these assets, consider the following statements:\n\n1. Income from their transfer is taxed at a flat rate of 30 per cent.\n\n2. A loss on their sale can be set off against income from salary.\n\n3. Exchanges that deal in them have to register with the Financial Intelligence Unit-India (FIU-IND).\n\n4. They are treated as Indian currency for the purpose of income tax.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 and 3 only",
+    "c": "1, 2 and 4 only",
+    "d": "1, 3 and 4 only"
+   },
+   "answer": "a",
+   "explanation": "India taxes cryptocurrencies and watches dealings in them, but does not treat them as money.\n\n- **1 is correct.** Income from the transfer of a virtual digital asset is taxed at 30%, plus surcharge and cess where they apply. Only the cost of buying the asset can be deducted.\n- **2 is not correct.** A loss from such an asset cannot be set off against any other income or carried forward.\n- **3 is correct.** Since March 2023, these businesses come under the Prevention of Money Laundering Act, 2002, and have to register with FIU-IND as reporting entities.\n- **4 is not correct.** The definition of a virtual digital asset itself leaves out Indian and foreign currency.\n\n*Made from pair 2 of UPSC 2018 GS Q64.*",
+   "facts": [
+    {
+     "claim": "Income from transfer of any virtual digital asset is taxed at 30%; no deduction except cost of acquisition; no set-off or carry forward of loss; the definition excludes Indian and foreign currency",
+     "basis": "Income-tax Bill, 2025, clause 194(1), Table, serial number 4 (enacted as the Income-tax Act, 2025, in force from 1 April 2026): https://prsindia.org/files/bills_acts/bills_parliament/2025/The_Income-tax_Bill,_2025.pdf"
+    },
+    {
+     "claim": "The same rule was brought in by the Finance Act, 2022",
+     "basis": "Memorandum to the Finance Bill, 2022: https://www.indiabudget.gov.in/budget2022-23/doc/memo.pdf"
+    },
+    {
+     "claim": "VDA service providers were brought under the PMLA in March 2023 and must register with FIU-IND as reporting entities",
+     "basis": "PIB, 28 Dec 2023: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1991372"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-064-3-1",
+   "primary": "2018-gs-064:3",
+   "role": "false-statement",
+   "itemText": "CRISPR – Cas9 – Particle Physics",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "direct",
+   "stem": "The CRISPR-Cas9 tool, used to edit genes, was adapted from a system found in nature. What does the natural system do?",
+   "options": {
+    "a": "It helps bacteria to cut up the DNA of viruses that attack them",
+    "b": "It lets bacteria pass on their genes to one another by direct contact",
+    "c": "It lets viruses put their genes into the cells of the human body",
+    "d": "It repairs human DNA that has been damaged by sunlight"
+   },
+   "answer": "a",
+   "explanation": "**Key idea:** CRISPR-Cas is part of the defence system of bacteria.\n\nBacteria are attacked by viruses. With CRISPR-Cas, a bacterium recognises the DNA of such a virus and cuts it, which makes the virus harmless. Emmanuelle Charpentier and Jennifer Doudna showed that these \"genetic scissors\" could be guided to cut any chosen piece of DNA. They received the Nobel Prize in Chemistry in 2020.\n\n**Why the others are wrong:** bacteria do pass genes to one another by contact (option b), but this is a different process, called conjugation. Options c and d are also real processes in nature, but CRISPR-Cas has no part in them.\n\n*Made from pair 3 of UPSC 2018 GS Q64.*",
+   "facts": [
+    {
+     "claim": "CRISPR/Cas is part of the ancient immune system of bacteria that disarms viruses by cleaving their DNA; Charpentier and Doudna showed it could be controlled to cut any DNA at a chosen site",
+     "basis": "Nobel Prize in Chemistry 2020, press release: https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-066-a-1",
+   "primary": "2018-gs-066:a",
+   "role": "wrong-option",
+   "itemText": "Border Gateway Protocol",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "pairs-how-many",
+   "stem": "The Internet works through a number of common rules, called protocols and systems. In this context, consider the following pairs:\n\n|  | Protocol or system | What it does |\n|---|---|---|\n| 1. | Border Gateway Protocol (BGP) | Lets the large networks that make up the Internet tell one another which addresses can be reached through them |\n| 2. | Domain Name System (DNS) | Finds the IP address that belongs to the name of a website |\n| 3. | Dynamic Host Configuration Protocol (DHCP) | Gives an IP address to a device that joins a network |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "c",
+   "explanation": "These three work unseen each time a web page is opened.\n\n- **Pair 1 is correctly matched.** The Internet is a network of networks. BGP carries the routing information between them, so that data can find a path from one to another.\n- **Pair 2 is correctly matched.** People remember names, but computers use numbers. DNS changes the name of a website into its IP address, much like a telephone directory.\n- **Pair 3 is correctly matched.** When a phone or laptop joins a Wi-Fi network, DHCP usually gives it an address by itself, so the user does not have to type one in.\n\n*Made from option (a) of UPSC 2018 GS Q66.*",
+   "facts": [
+    {
+     "claim": "BGP exchanges network reachability information between autonomous systems",
+     "basis": "IETF, https://www.rfc-editor.org/rfc/rfc4271"
+    },
+    {
+     "claim": "DNS maps names to addresses",
+     "basis": "IETF, https://www.rfc-editor.org/rfc/rfc1034"
+    },
+    {
+     "claim": "DHCP allocates network addresses to hosts",
+     "basis": "IETF, https://www.rfc-editor.org/rfc/rfc2131"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-066-b-1",
+   "primary": "2018-gs-066:b",
+   "role": "correct-option",
+   "itemText": "Internet of Things",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "pairs-how-many",
+   "stem": "5G networks are designed to give three broad kinds of service. In this context, consider the following pairs:\n\n|  | Kind of service | A use for which it is mainly meant |\n|---|---|---|\n| 1. | Enhanced mobile broadband | Very many low-cost sensors, each sending a little data now and then |\n| 2. | Ultra-reliable and low-latency communication | Watching high-definition films on a mobile phone |\n| 3. | Massive machine-type communication | Remote surgery and control of factory machines without delay |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "Each kind of service answers a different need, and here every use has been put against the wrong one.\n\n- **Pair 1 is not correctly matched.** Enhanced mobile broadband is about high speed for people, as in films, games and downloads.\n- **Pair 2 is not correctly matched.** Latency means delay. Ultra-reliable and low-latency communication is for work in which even a small delay or a lost message is dangerous, such as remote surgery and factory control.\n- **Pair 3 is not correctly matched.** Massive machine-type communication joins a very large number of low-cost devices, such as meters and sensors, which send little data and need a long battery life.\n\n*Made from option (b) of UPSC 2018 GS Q66.*",
+   "facts": [
+    {
+     "claim": "eMBB: human-centred access to multimedia and data; URLLC: strict needs of latency and reliability, for example industrial control and remote surgery; mMTC: very large number of low-cost devices sending little data, with long battery life",
+     "basis": "ITU-R Recommendation M.2083 (IMT Vision): https://www.itu.int/rec/R-REC-M.2083"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-066-c-1",
+   "primary": "2018-gs-066:c",
+   "role": "wrong-option",
+   "itemText": "Internet Protocol",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to Internet Protocol (IP) addresses, consider the following statements:\n\n1. An IPv4 address is 32 bits long.\n\n2. An IPv6 address is 64 bits long, that is, twice as long as an IPv4 address.\n\n3. In India, IP addresses are registered by a body run by the National Internet Exchange of India (NIXI).\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "Every device on the Internet needs an IP address, so that data can be sent to it.\n\n- **1 is correct.** With 32 bits, IPv4 can give only about 4.3 billion addresses, which is too few for today's Internet.\n- **2 is not correct.** An IPv6 address is 128 bits long, four times as long as an IPv4 address. Each added bit doubles the number of addresses, so the supply is vastly larger.\n- **3 is correct.** The body is IRINN, the Indian Registry for Internet Names and Numbers. NIXI also looks after the '.in' domain names.\n\n*Made from option (c) of UPSC 2018 GS Q66.*",
+   "facts": [
+    {
+     "claim": "IPv6 increases the IP address size from 32 bits to 128 bits",
+     "basis": "IETF, https://www.rfc-editor.org/rfc/rfc8200"
+    },
+    {
+     "claim": "IRINN is the National Internet Registry of India, operated by NIXI, for IPv4 and IPv6 addresses",
+     "basis": "IRINN: https://irinn.in/"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-066-d-1",
+   "primary": "2018-gs-066:d",
+   "role": "wrong-option",
+   "itemText": "Virtual Private Network",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to Virtual Private Networks (VPNs), consider the following statements:\n\n1. A VPN can give two users a protected path over a public network such as the Internet.\n\n2. Under the CERT-In directions of 2022, companies offering VPN services to the public in India have to keep certain details of their subscribers for at least five years.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "A VPN makes a \"tunnel\" through a shared network, and usually encrypts what passes through it. Others on the network cannot then read it.\n\n- **1 is correct.** This is why offices use VPNs to let their staff work safely from home, without laying a separate private line.\n- **2 is correct.** The details include the names, contact numbers and addresses of subscribers. They have to be kept for five years, or longer if a law requires it, even after the subscriber has left. VPNs that a company runs only for its own staff are outside this rule.\n\nUsing a VPN is not in itself banned in India.\n\n*Made from option (d) of UPSC 2018 GS Q66.*",
+   "facts": [
+    {
+     "claim": "A VPN is a protected link over existing physical networks, using tunnelling and security controls",
+     "basis": "NIST Computer Security Resource Center glossary: https://csrc.nist.gov/glossary/term/virtual_private_network"
+    },
+    {
+     "claim": "VPN service providers must keep subscriber details for 5 years or longer after cancellation or withdrawal of registration",
+     "basis": "CERT-In Directions of 28 April 2022 under section 70B(6) of the IT Act: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf"
+    },
+    {
+     "claim": "Corporate or enterprise VPNs are not covered; the term is for those giving VPN-like services to general Internet users",
+     "basis": "CERT-In FAQs on the Directions, May 2022: https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-084-1-1",
+   "primary": "2018-gs-084:1",
+   "role": "true-statement",
+   "itemText": "Preparation of confectionery items",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-how-many",
+   "stem": "Consider the following materials:\n\n1. Chocolate\n\n2. Sand\n\n3. Ceramics\n\n4. A gel that contains living cells\n\nHow many of the above can be used as the material from which a 3D printer builds an object?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "d",
+   "explanation": "**Key idea:** a 3D printer builds an object by adding material in thin layers. Many materials can be used if they can be laid down in layers and made to hold together.\n\n- **1 can be used.** Soft chocolate is laid down in layers and sets as it cools.\n- **2 can be used.** A liquid binder, which works like glue, is sprayed on thin layers of sand.\n- **3 can be used.** Ceramic parts, including material for bone grafts, are made in this way.\n- **4 can be used.** Such gels, called bio-inks, are used to print tissue for research.\n\nThe most common materials, however, are still plastics and metals.\n\n*Made from item 1 of UPSC 2018 GS Q84.*",
+   "facts": [
+    {
+     "claim": "3D printers mostly use plastics and metal powders; chocolate and other foods, wax, ceramics and biomaterials are also used; binder jetting works with plastics, glass, metals or sand",
+     "basis": "US Department of Energy, How 3D Printers Work: https://www.energy.gov/articles/how-3d-printers-work"
+    },
+    {
+     "claim": "Ceramics and bio-inks with living cells are used in additive manufacturing",
+     "basis": "PIB Backgrounder, Additive Manufacturing in India, 7 Oct 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-084-2-1",
+   "primary": "2018-gs-084:2",
+   "role": "true-statement",
+   "itemText": "Manufacture of bionic ears",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "direct",
+   "stem": "In the field of 'bioprinting', what is a 'bio-ink'?",
+   "options": {
+    "a": "An ink made from plants, for printing on paper",
+    "b": "A printable material that contains living cells",
+    "c": "A dye that is swallowed before a body scan",
+    "d": "An ink used to print sensors on the skin"
+   },
+   "answer": "b",
+   "explanation": "**Key idea:** bioprinting is 3D printing with living material.\n\nA bio-ink usually has living cells, such as stem cells, in a soft gel that supports them. The printer lays it down in thin layers to form the shape of a tissue. Researchers are exploring its use to form blood vessels, liver tissue and parts of other organs.\n\n**Why the others are wrong:** plant-based inks for paper (option a) are ordinary inks made from a natural source. Dyes used in body scans are called contrast agents (option c). Inks that carry electricity can print sensors (option d), but they have no living cells.\n\n*Made from item 2 of UPSC 2018 GS Q84.*",
+   "facts": [
+    {
+     "claim": "Bio-inks are made from living cells, including stem cells, and are used to print tissue",
+     "basis": "PIB Backgrounder, Additive Manufacturing in India, 7 Oct 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-084-3-1",
+   "primary": "2018-gs-084:3",
+   "role": "true-statement",
+   "itemText": "Automotive industry",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-how-many",
+   "stem": "With reference to additive manufacturing (3D printing) as used in industry, consider the following statements:\n\n1. It shapes a part by cutting material away from a solid block.\n\n2. It can be used to repair a worn part as well as to make a new one.\n\n3. India's National Strategy for Additive Manufacturing was released by the Ministry of Heavy Industries.\n\n4. It can make parts of plastic but not of metal.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "The word \"additive\" gives the main idea: material is added, not removed.\n\n- **1 is not correct.** Cutting a part out of a block is called subtractive manufacturing, and it wastes more material.\n- **2 is correct.** In one method, wire or powder is melted by a laser and added to the damaged place. It is commonly used to repair existing parts.\n- **3 is not correct.** The strategy was released in February 2022 by the Ministry of Electronics and Information Technology.\n- **4 is not correct.** Metal powders are widely used. A laser or an electron beam joins the powder, layer by layer, into a solid part.\n\n*Made from item 3 of UPSC 2018 GS Q84.*",
+   "facts": [
+    {
+     "claim": "Subtractive manufacturing cuts away excess material and wastes more; directed energy deposition is commonly used to repair existing parts; powder bed fusion makes solid metal parts",
+     "basis": "US Department of Energy, How 3D Printers Work: https://www.energy.gov/articles/how-3d-printers-work"
+    },
+    {
+     "claim": "MeitY released the National Strategy for Additive Manufacturing in February 2022",
+     "basis": "PIB Backgrounder, Additive Manufacturing in India, 7 Oct 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-084-4-1",
+   "primary": "2018-gs-084:4",
+   "role": "true-statement",
+   "itemText": "Reconstructive surgeries",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-how-many",
+   "stem": "With reference to medical devices made by 3D printing, consider the following statements:\n\n1. Their design can be based on scans of the patient for whom they are meant.\n\n2. Dental crowns, as well as implants for the bones, can be made in this way.\n\n3. The method cannot be used to make many identical copies of one standard device.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "3D printing is useful in surgery because no two bodies are exactly alike.\n\n- **1 is correct.** Devices made from the scans of one patient are called patient-matched devices. An implant to close a gap in the skull is a good example.\n- **2 is correct.** Bone and skull implants, dental crowns, surgical tools and artificial limbs are all made by 3D printing.\n- **3 is not correct.** Many devices are printed from a standard design, to make a large number of identical copies. Printing is useful for them too, because it can form complicated shapes.\n\n*Made from item 4 of UPSC 2018 GS Q84.*",
+   "facts": [
+    {
+     "claim": "Some devices are printed from a standard design to make multiple identical copies; patient-matched devices are created from the patient's imaging data",
+     "basis": "US FDA (archived), Medical Applications of 3D Printing: https://web.archive.org/web/20250104192208id_/https://www.fda.gov/medical-devices/3d-printing-medical-devices/medical-applications-3d-printing"
+    },
+    {
+     "claim": "Orthopaedic and cranial implants, surgical instruments, dental crowns and external prosthetics are made by 3D printing",
+     "basis": "US FDA (archived), 3D Printing of Medical Devices: https://web.archive.org/web/20251214225720id_/https://www.fda.gov/medical-devices/products-and-medical-procedures/3d-printing-medical-devices"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-084-5-1",
+   "primary": "2018-gs-084:5",
+   "role": "true-statement",
+   "itemText": "Data processing technologies",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "materials-emerging",
+   "format": "statements-code",
+   "stem": "A 3D printer works from a digital model of the object. With reference to the preparation of this model, consider the following statements:\n\n1. The model has to be drawn on a computer, as it cannot be obtained by scanning a real object.\n\n2. In the step called 'slicing', the printed object is cut into thin sheets.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "d",
+   "explanation": "3D printing depends on software as much as on the printer.\n\n- **1 is not correct.** The model can be drawn with computer-aided design (CAD) software, but it can also be made with a 3D scanner, which records the shape of a real object. Old machine parts and museum pieces can be copied in this way.\n- **2 is not correct.** Slicing is done before printing, and to the digital model, not to the object. Software divides the model into a large number of thin horizontal layers. The printer then follows these layers one by one, from the bottom to the top.\n\n*Made from item 5 of UPSC 2018 GS Q84.*",
+   "facts": [
+    {
+     "claim": "The digital model comes from CAD software or a 3D scanner; slicing software divides the digital model into horizontal layers",
+     "basis": "PIB Backgrounder, Additive Manufacturing in India, 7 Oct 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-095-1-1",
+   "primary": "2018-gs-095:1",
+   "role": "true-statement",
+   "itemText": "PSLVs launch the satellites useful for Earth resources monitoring whereas GSLVs are designed mainly to launch communication satellites.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "Many satellites that take pictures of the Earth are placed in a Sun-synchronous orbit. What is the main advantage of this orbit for them?",
+   "options": {
+    "a": "It stays above the same place all the time",
+    "b": "It never has to pass through the shadow of the Earth",
+    "c": "It crosses a place at the same local time on each visit",
+    "d": "It is outside the atmosphere, so it does not need any fuel"
+   },
+   "answer": "c",
+   "explanation": "**Key idea:** in a Sun-synchronous orbit, the satellite crosses any given place at about the same local solar time on every visit.\n\nThe Sun is then at nearly the same angle each time, except for the change of seasons. Pictures of a forest, a crop or a glacier taken months or years apart can be compared, because the difference is not due to a change in the light.\n\n**Why the others are wrong:** staying above one place is a feature of the geostationary orbit (option a). Most Sun-synchronous satellites do pass through the shadow of the Earth (option b). All satellites, whatever their orbit, may need a little fuel to correct their path (option d).\n\n*Made from statement 1 of UPSC 2018 GS Q95.*",
+   "facts": [
+    {
+     "claim": "In a Sun-synchronous orbit the satellite crosses the Equator at the same local solar time, so the angle of sunlight is consistent and images can be compared over years",
+     "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/"
+    },
+    {
+     "claim": "SSO satellites observe a place at the same local time",
+     "basis": "ESA, Types of orbits: https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-095-2-1",
+   "primary": "2018-gs-095:2",
+   "role": "false-statement",
+   "itemText": "Satellites launched by PSLV appear to remain permanently fixed in the same position in the sky, as viewed from a particular location on Earth.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nA satellite in a polar orbit keeps passing over the same narrow strip of the Earth on every round.\n\n**Statement II:**  \nThe Earth turns on its axis while a satellite goes round it from pole to pole.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "A satellite in a polar orbit passes over, or close to, both the poles, usually at a height of a few hundred kilometres.\n\n- **Statement I is not correct.** On each round, the satellite passes over a new strip of land and sea. In this way it can view nearly the whole Earth, most places twice in 24 hours.\n- **Statement II is correct.** The orbit does not turn along with the Earth. While the satellite completes one round in about 100 minutes, the Earth below has moved some distance to the east, and so a different strip lies under the satellite.\n\nThis is why polar orbits are preferred for mapping and for watching the environment of the whole Earth.\n\n*Made from statement 2 of UPSC 2018 GS Q95.*",
+   "facts": [
+    {
+     "claim": "As a polar-orbiting satellite moves, the Earth turns beneath it, so the satellite sees most of the Earth twice in 24 hours (once in daylight and once in darkness)",
+     "basis": "NASA Earth Observatory, Catalog of Earth Satellite Orbits: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-095-3-1",
+   "primary": "2018-gs-095:3",
+   "role": "false-statement",
+   "itemText": "GSLV Mk III is a four-staged launch vehicle with the first and third stages using solid rocket motors; and the second and fourth stages using liquid rocket engines.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "Which one of the following launch vehicles of ISRO has four stages, in which solid and liquid fuels are used by turns?",
+   "options": {
+    "a": "Small Satellite Launch Vehicle (SSLV)",
+    "b": "Geosynchronous Satellite Launch Vehicle (GSLV)",
+    "c": "Polar Satellite Launch Vehicle (PSLV)",
+    "d": "Launch Vehicle Mark-3 (LVM3)"
+   },
+   "answer": "c",
+   "explanation": "**Key idea:** in PSLV, the first and third stages burn solid fuel, while the second and fourth stages burn liquid fuel.\n\nThe solid stages give a strong push. The last liquid stage can be controlled finely, so that several satellites can be placed exactly in their orbits.\n\n**Why the others are wrong:**\n\n- SSLV has three solid stages, with a small liquid module on top.\n- GSLV has three stages, the last of which is a cryogenic stage.\n- LVM3 also has three stages: two solid boosters, a liquid core and a cryogenic upper stage. A cryogenic stage burns liquid hydrogen with liquid oxygen, both kept at very low temperatures.\n\n*Made from statement 3 of UPSC 2018 GS Q95.*",
+   "facts": [
+    {
+     "claim": "PSLV has four stages: solid, liquid, solid, liquid",
+     "basis": "ISRO: https://www.isro.gov.in/PSLV_CON.html"
+    },
+    {
+     "claim": "GSLV has three stages, the third cryogenic",
+     "basis": "ISRO: https://www.isro.gov.in/GSLV_CON.html"
+    },
+    {
+     "claim": "LVM3 is a three-stage vehicle with two solid strap-ons, a liquid core and a cryogenic upper stage",
+     "basis": "ISRO: https://www.isro.gov.in/GSLVmk3_CON.html"
+    },
+    {
+     "claim": "SSLV has three solid stages and a liquid terminal module",
+     "basis": "ISRO: https://www.isro.gov.in/sslv_CON.html"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2018-gs-099-2-1",
+   "primary": "2018-gs-099:2",
+   "role": "true-statement",
+   "itemText": "Dust blowing",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "In soil solarisation, a farmer covers moist soil with a clear plastic sheet for some weeks in the hot season, before sowing. What is the main purpose?",
+   "options": {
+    "a": "To kill germs, worms and weeds in the soil by heat",
+    "b": "To stop the loss of nitrogen from the soil to the air",
+    "c": "To kill weeds by keeping sunlight away from them",
+    "d": "To make the soil less acidic before the crop is sown"
+   },
+   "answer": "a",
+   "explanation": "**Key idea:** the clear sheet lets sunlight in and traps its heat, much like a greenhouse.\n\nThe upper layer of the soil becomes so hot that many fungi, bacteria, tiny worms (nematodes) and weed seeds living in it are killed. The soil is kept moist because wet soil carries heat better. It is a way of controlling plant diseases carried in the soil without using chemicals.\n\n**Why the others are wrong:** option c is the tempting choice, but it describes black sheets, which stop weeds by keeping out the light. Here the sheet is clear, as the heat of the Sun is needed. Holding nitrogen (option b) and lowering acidity, which is usually done with lime (option d), are not the aim.\n\n*Made from item 2 of UPSC 2018 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Moist soil is covered with clear plastic in the hot, sunny months; the trapped heat kills soil-borne fungi, bacteria, nematodes and weeds",
+     "basis": "University of California Integrated Pest Management Program: https://ipm.ucanr.edu/PMG/PESTNOTES/pn74145.html"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-099-3-1",
+   "primary": "2018-gs-099:3",
+   "role": "true-statement",
+   "itemText": "Rain",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "With reference to late blight, a serious disease of the potato crop, consider the following statements:\n\n1. It was a main cause of the great famine in Ireland in the 1840s.\n\n2. It attacks the tomato plant as well.\n\n3. It spreads fastest when the weather is hot and dry.\n\n4. It is caused by a virus.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "Late blight kills the leaves of the plant quickly and also rots the tubers.\n\n- **1 is correct.** Potato was the main food of the poor in Ireland, and the disease destroyed the crop in the 1840s.\n- **2 is correct.** Potato and tomato belong to the same plant family, and late blight can ruin both.\n- **3 is not correct.** It is worst in cool and wet weather. Its spores are carried by wind and by splashing rain, and need moist leaves to start a new infection.\n- **4 is not correct.** It is caused by *Phytophthora infestans*, a fungus-like organism known as a water mould.\n\n*Made from item 3 of UPSC 2018 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Late blight, caused by the oomycete Phytophthora infestans, led to the Irish potato famine, also attacks tomato, and is most severe in cool, wet conditions; it is spread by wind and water",
+     "basis": "American Phytopathological Society: https://www.apsnet.org/edcenter/pdlessons/Pages/LateBlight.aspx"
+    },
+    {
+     "claim": "The cause of late blight is a water mould",
+     "basis": "International Potato Center: https://cipotato.org/potato/potato-pests-diseases/"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-099-4-1",
+   "primary": "2018-gs-099:4",
+   "role": "true-statement",
+   "itemText": "Wind blowing",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Disease of plants | Caused by |\n|---|---|---|\n| 1. | Citrus canker | A bacterium |\n| 2. | Rust of wheat | A virus |\n| 3. | Yellow vein mosaic of *bhindi* (okra) | A fungus |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "Plant diseases are caused mainly by fungi, bacteria and viruses, and each group tends to spread in its own way.\n\n- **Pair 1 is correctly matched.** Citrus canker is caused by a bacterium and spreads through the air.\n- **Pair 2 is not correctly matched.** Rust of wheat is caused by a fungus. The rust-coloured powder on the plant is made of its spores, which the wind can carry over long distances.\n- **Pair 3 is not correctly matched.** Yellow vein mosaic of *bhindi* is caused by a virus, which is carried from plant to plant by an insect. Controlling the insect is therefore the main way to check the disease.\n\n*Made from item 4 of UPSC 2018 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Citrus canker: bacteria, spread by air; rust of wheat: fungi, spread by air and seeds; yellow vein mosaic of bhindi: virus, spread by an insect",
+     "basis": "NCERT Class VIII Science, chapter 2 (table of plant diseases): https://ncert.nic.in/textbook/pdf/hesc102.pdf"
+    },
+    {
+     "claim": "Puccinia, a fungus, causes wheat rust; citrus canker is a bacterial disease",
+     "basis": "NCERT Class XI Biology, chapter 2: https://ncert.nic.in/textbook/pdf/kebo102.pdf"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2018-gs-099-4-2",
+   "primary": "2018-gs-099:4",
+   "role": "true-statement",
+   "itemText": "Wind blowing",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "'Ug99', often mentioned in connection with the world's food security, is",
+   "options": {
+    "a": "a dwarf variety of wheat that gives a high yield",
+    "b": "a strain of a fungus that causes rust in wheat",
+    "c": "an insect pest that attacks stored wheat grain",
+    "d": "a gene that protects wheat against rust"
+   },
+   "answer": "b",
+   "explanation": "**Key idea:** Ug99 is a strain (race) of the fungus *Puccinia graminis*, which causes stem rust, or black rust, of wheat.\n\nIt was found in Uganda and named in 1999, which gives it the name. It caused alarm because it could attack many kinds of wheat that had been safe from stem rust. The wind has carried its spores to other countries of Africa and on to Yemen and Iran. Wheat breeders have since worked on varieties that can resist it.\n\n**Why the others are wrong:** it is not a variety of wheat or an insect. Option d is a near miss: wheat does have genes that protect it against rust, but Ug99 is the enemy that overcame one of the most widely used of them.\n\n*Made from item 4 of UPSC 2018 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Ug99 is a race of Puccinia graminis f. sp. tritici, wheat stem rust, first found in Uganda (named in 1999), virulent on widely used resistance genes such as Sr31, and spread by wind to Yemen and Iran",
+     "basis": "FAO: https://www.fao.org/agriculture/crops/rust/stem/rust-report/stem-ug99racettksk/en/"
+    }
+   ],
+   "asOf": null
+  }
+ ],
+ "skipped": [
+  {
+   "key": "2018-gs-099:1",
+   "reason": "covered by 2020-gs-074:a"
+  }
+ ],
+ "splitItems": []
+}
