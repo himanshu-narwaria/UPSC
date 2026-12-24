@@ -1,0 +1,28 @@
+# Polity 2020: writer's doubts
+
+- op-2020-gs-001-1-1, 001-2-1, 001-3-1, 001-4-1: Aadhaar Act read in UIDAI's own "as amended" copy, but from the Internet Archive (the live site refused). A search on 24 December 2026 found talk of a further amendment but no Act; recheck sections 3A, 4, 7, 32 and 33 if one has passed.
+- op-2020-gs-002-b-1: the vote on the 64th Amendment Bill (Lok Sabha passed, Rajya Sabha short of the special majority, 13 October 1989) rests on Business Standard, Mainstream Weekly and Laxmikanth; no official record opened.
+- op-2020-gs-002-c-1: the censure motion points (reasons stated, against one minister or all, no resignation) rest on Laxmikanth's table, not opened; the Lok Sabha Rules do not use the word "censure" for such a motion.
+- op-2020-gs-004-a-1: "protects against private individuals" and "open to non-citizens" follow from the wide words of Article 23 and Laxmikanth (not opened); no judgment opened.
+- op-2020-gs-005-d-1: that the three practices are conventions rests on Laxmikanth (not opened); that Articles 75(1), 155 and 157 do not contain them was read in the official text.
+- op-2020-gs-007-a-1, 007-d-1: Dicey was read in the Liberty Fund text; "not sovereign in this sense" and "the third element does not apply in India" rest on Laxmikanth (not opened).
+- op-2020-gs-007-b-1: Rousseau read in the Gutenberg text; the lines on Hobbes, Mill and Montesquieu are standard textbook knowledge, no page opened.
+- op-2020-gs-007-c-1: NCERT gives the meaning of "Congress system"; that Rajni Kothari is the scholar linked with it (explanation only) is standard, his article was not opened.
+- op-2020-gs-008-1-2: Hansa Mehta's role is from the UN page; the offices held by the other three (explanation only) and their membership of the Constituent Assembly rest on standard references, not opened.
+- op-2020-gs-008-3-1: the duty to pay taxes, the penalty and "eight duties" of the Swaran Singh Committee rest on an INFLIBNET e-book chapter and Laxmikanth; the Committee's own report was not found. Secondary web pages differ on details of what was dropped.
+- op-2020-gs-009-1-1: "whatever her income" follows from section 12(c) having no income limit, with the ceiling only in 12(h).
+- op-2020-gs-009-2-1: the key is what the 2014 judgment held; statute law on transgender persons has changed since and was not checked or mentioned.
+- op-2020-gs-009-4-1: sections read in the extracts annexed to the 2019 Amendment Bill (PRS copy), not in India Code, which would not open; no sign on 24 December 2026 that an amending Act has passed.
+- op-2020-gs-011-b-1: "no countersignature, no legal responsibility" is Laxmikanth's statement (not opened); Articles 74(2) and 77(2) were read.
+- op-2020-gs-011-c-1: country classification follows NCERT Class XI, chapter 4.
+- op-2020-gs-011-d-1: Austria and Belgium as parliamentary federations rest on standard comparative politics, no page opened.
+- op-2020-gs-009-3-1, 012-b-1, 013-1-1, 013-2-1, 016-b-1, 019-1-1, 019-2-2, 009-2-1: judgments read in indiankanoon.org copies, not on the Supreme Court site.
+- op-2020-gs-015-b-1: rule 7(2) of the All India Services (Discipline and Appeal) Rules, 1969 (dismissal only by the Central Government) read on referencer.in; the Department of Personnel copy would not open.
+- op-2020-gs-016-a-1: the four phrases about the Preamble rest on Laxmikanth (not opened); web search results agree, but no source page, speech or book was opened. Munshi's phrase is also quoted as "political horoscope".
+- op-2020-gs-016-d-1: that the Preamble was put last so as to conform to the Constitution comes from Shiva Rao as quoted in the Kesavananda judgment.
+- op-2020-gs-018-2-1: the borrowing from Ireland is standard; Ambedkar's 1948 speech itself speaks of the "Irish Free State".
+- op-2020-gs-018-3-1: the matching of Acts to Directive Principles follows Laxmikanth's list (not opened); the Environment (Protection) Act does not itself name Article 48A.
+- op-2020-gs-019-2-1, 019-2-2: the 1951 Act read in an indiankanoon.org copy (India Code would not open); its currency for sections 8A to 11 not confirmed on an official page.
+- op-2020-gs-020-1-1: the Motion of Thanks lines (explanation only) rest on Laxmikanth, not opened; Article 87 and its footnotes were read.
+- op-2020-gs-020-2-1: the 1950 text of Article 85 was read on constitutionofindia.net, not in an official scan.
+- op-2020-gs-020-3-1: read in the Commission's chapter 5 on the law ministry's site, through the Internet Archive; the stem hints that no minimum is fixed now (a partial leak of statement 3).

@@ -1,0 +1,1413 @@
+{
+ "year": 2019,
+ "group": "sci-tech",
+ "questions": [
+  {
+   "id": "op-2019-gs-032-1-1",
+   "primary": "2019-gs-032:1",
+   "role": "true-statement",
+   "itemText": "Chlorophyll content in the vegetation of a specific location",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nIn a standard false colour composite made from satellite data, healthy green vegetation appears in shades of red.\n\n**Statement II:**  \nThe chlorophyll in healthy leaves makes them reflect red light more strongly than near-infrared radiation.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "A false colour composite (FCC) shows radiation that the eye cannot see by giving it a visible colour.\n\n- **Statement I is correct.** In a standard FCC, near-infrared radiation is shown as red, red light as green and green light as blue. Healthy vegetation sends back a lot of near-infrared radiation, so it looks red to magenta.\n- **Statement II is not correct.** It is the other way round. Chlorophyll **absorbs** red (and blue) light for photosynthesis, so leaves reflect little of it. The layered structure of the leaf reflects **near-infrared** radiation strongly.\n\nThis gap between low red and high near-infrared reflection is what vegetation indices such as NDVI use. In the same image, clear water looks dark, because it absorbs most of the radiation it receives.\n\n*Made from statement 1 of UPSC 2019 GS Q32.*",
+   "facts": [
+    {
+     "claim": "In a standard FCC blue is assigned to green radiation, green to red radiation and red to near-infrared radiation; healthy vegetation reflects strongly in the infrared because of its multiple-layered leaf structure and appears bright red (red to magenta); a fresh water body absorbs much of the radiation and appears dark.",
+     "basis": "NCERT Class XI, Practical Work in Geography Part I, Ch. 6 'Introduction to Remote Sensing' (reprint 2026-27), Glossary and Table 6.2, https://ncert.nic.in/textbook/pdf/kegy306.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "Chlorophyll a shows maximum absorption in the blue and the red regions.",
+     "basis": "NCERT Class XI, Biology, Ch. 11 'Photosynthesis in Higher Plants' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/kebo111.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-032-2-1",
+   "primary": "2019-gs-032:2",
+   "role": "true-statement",
+   "itemText": "Greenhouse gas emissions from rice paddies of a specific location",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to the methane given off by flooded rice fields, consider the following statements:\n\n1. The microbes that produce it need a plentiful supply of oxygen in the soil.\n\n2. Microbes of the same kind live in the stomach of cattle.\n\n3. These microbes belong to the group called archaebacteria.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 2 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "Rice fields give off methane because standing water cuts the soil off from the air.\n\n- **1 is not correct.** The microbes are **methanogens**, which work in the **absence** of oxygen. Flooding keeps oxygen out of the soil and so suits them. Letting the field dry now and then (alternate wetting and drying) lets air in and cuts the methane.\n- **2 is correct.** Methanogens also live in the rumen, a part of the stomach of cattle, where cellulose is broken down. This is why cattle dung is used to make biogas.\n- **3 is correct.** They are placed among the archaebacteria, along with the bacteria of very salty places (halophiles) and of hot springs (thermoacidophiles).\n\n*Made from statement 2 of UPSC 2019 GS Q32.*",
+   "facts": [
+    {
+     "claim": "In paddy rice cultivation flooded fields prevent oxygen from penetrating the soil, creating ideal conditions for methane-emitting bacteria; alternate wetting and drying limits methane production.",
+     "basis": "UN Environment Programme, 'Methane emissions are driving climate change. Here's how to reduce them', https://www.unep.org/en/news-and-stories/story/methane-emissions-are-driving-climate-change-heres-how-reduce-them (opened 24 December 2026)"
+    },
+    {
+     "claim": "Methanogens grow anaerobically on cellulosic material and are also present in the rumen (a part of the stomach) of cattle.",
+     "basis": "NCERT Class XII, Biology, Ch. 8 'Microbes in Human Welfare' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lebo108.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "Archaebacteria include halophiles, thermoacidophiles and methanogens (marshy areas); methanogens live in the gut of ruminants such as cows and buffaloes and produce biogas from their dung.",
+     "basis": "NCERT Class XI, Biology, Ch. 2 'Biological Classification' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/kebo102.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-032-3-1",
+   "primary": "2019-gs-032:3",
+   "role": "true-statement",
+   "itemText": "Land surface temperatures of a specific location",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to 'TRISHNA', a satellite mission under development, consider the following statements:\n\n1. It is a joint mission of ISRO and CNES, the space agency of France.\n\n2. It is designed to map the temperature of land and water surfaces with a thermal infrared instrument.\n\n3. It is to fly in a Sun-synchronous orbit, a few hundred kilometres above the Earth.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "TRISHNA stands for **Thermal infraRed Imaging Satellite for High-resolution Natural resource Assessment**.\n\n- **1 is correct.** It is being developed by ISRO and the French space agency CNES. CNES supplies the thermal infrared instrument and ISRO an optical sensor.\n- **2 is correct.** It is to measure the temperature of land surfaces and coastal and inland waters. Surface temperature shows, for example, when crops are short of water, and so helps to plan irrigation.\n- **3 is correct.** It is to fly in a **Sun-synchronous** orbit at about 761 km. From this height it can cover the whole globe in fine detail and return to the same place several times a week. A geostationary satellite stays over one place, but from about 36,000 km it sees much less detail.\n\n*Made from statement 3 of UPSC 2019 GS Q32.*",
+   "facts": [
+    {
+     "claim": "TRISHNA is a French-Indian mission of CNES and ISRO to measure the surface temperature of land surfaces and coastal strips in the thermal infrared, from a 761-km Sun-synchronous orbit; CNES develops the thermal infrared instrument and ISRO supplies the optical sensor; the page gives 2028 as the scheduled launch.",
+     "basis": "CNES, 'Trishna' project page, https://cnes.fr/en/projects/trishna (opened 24 December 2026)"
+    },
+    {
+     "claim": "TRISHNA is a collaborative mission of ISRO and CNES to monitor the Earth's surface temperature; the thermal infrared payload is provided by CNES and the visible, near-infrared and short-wave infrared payload is developed by ISRO; the satellite will operate in a Sun-synchronous orbit at an altitude of 761 km.",
+     "basis": "ISRO, 'TRISHNA Mission: Advancing High-Resolution Thermal Imaging for Climate and Resource Management', 5 June 2024, https://www.isro.gov.in/TRISHNA_Mission.html (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-043-1-1",
+   "primary": "2019-gs-043:1",
+   "role": "false-statement",
+   "itemText": "The main advantage of the use of H-CNG is the elimination of carbon monoxide emissions.",
+   "alsoUses": [
+    "2019-gs-043:3"
+   ],
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-how-many",
+   "stem": "Consider the following fuels used, or proposed for use, in road vehicles:\n\n1. Auto LPG\n\n2. H-CNG (hydrogen-enriched compressed natural gas)\n\n3. Ethanol\n\n4. Pure hydrogen\n\nHow many of the above fuels contain carbon, and can therefore form carbon monoxide when they do not burn completely?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "Carbon monoxide can come from a fuel only if the fuel contains carbon. It forms when there is not enough air to turn all the carbon into carbon dioxide.\n\n- **1 contains carbon.** LPG is made up of hydrocarbons such as propane and butane.\n- **2 contains carbon.** H-CNG is natural gas, which is mostly methane (CH₄), with some hydrogen mixed in. The hydrogen lowers the share of carbon in the fuel but does not remove it.\n- **3 contains carbon.** Ethanol is C₂H₅OH.\n- **4 does not contain carbon.** Hydrogen gives water when it burns.\n\nSo three of the four fuels can form carbon monoxide. This gas is colourless and very poisonous.\n\n*Made from statement 1 of UPSC 2019 GS Q43.*",
+   "facts": [
+    {
+     "claim": "Incomplete combustion of a fuel gives poisonous carbon monoxide gas.",
+     "basis": "NCERT Class VIII, Science, 'Combustion and Flame', https://ncert.nic.in/textbook/pdf/hesc104.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "Methane is a major component of Compressed Natural Gas (CNG); ethanol is CH3CH2OH; butane is C4H10.",
+     "basis": "NCERT Class X, Science, Ch. 4 'Carbon and its Compounds', https://ncert.nic.in/textbook/pdf/jesc104.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "LPG or propane autogas is propane, a three-carbon alkane gas (C3H8).",
+     "basis": "US Department of Energy, Alternative Fuels Data Center, 'Propane Fuel Basics', https://afdc.energy.gov/fuels/propane-basics (opened 24 December 2026)"
+    },
+    {
+     "claim": "H-CNG is hydrogen blended with CNG; hydrogen produces clean water in the emissions.",
+     "basis": "PIB, Ministry of Petroleum and Natural Gas, 20 October 2020, https://pib.gov.in/PressReleasePage.aspx?PRID=1666180 (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-043-3-1",
+   "primary": "2019-gs-043:3",
+   "role": "true-statement",
+   "itemText": "Hydrogen up to one-fifth by volume can be blended with CNG as fuel for buses.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "statements-code",
+   "stem": "With reference to hydrogen-enriched CNG (H-CNG) as a fuel for vehicles in India, consider the following statements:\n\n1. It can be supplied through the existing CNG filling stations with only small changes.\n\n2. It has to be carried in the vehicle as a liquid at a very low temperature.\n\n3. The Bureau of Indian Standards has laid down specifications for it as an automotive fuel.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "1 and 3 only",
+    "d": "2 and 3 only"
+   },
+   "answer": "c",
+   "explanation": "H-CNG is seen as a bridge fuel: it brings some hydrogen into use without new engines or new filling stations.\n\n- **1 is correct.** The CNG filling network can deliver H-CNG with a small upgrade, and existing engines can run on it without significant modification.\n- **2 is not correct.** As the name says, it is a **compressed gas**, like CNG. Very low temperatures are needed for liquefied fuels such as LNG and liquid hydrogen.\n- **3 is correct.** The Bureau of Indian Standards has issued the standard IS 17314:2019. In September 2020 the Ministry of Road Transport and Highways amended the Central Motor Vehicles Rules, 1989 to include H-CNG as an automotive fuel.\n\n*Made from statement 3 of UPSC 2019 GS Q43.*",
+   "facts": [
+    {
+     "claim": "The existing IC engine can run on H-CNG without any significant modification, and with minimal upgrade the existing CNG dispensing infrastructure can deliver H-CNG blends.",
+     "basis": "PIB, Ministry of Petroleum and Natural Gas, 20 October 2020, https://pib.gov.in/PressReleasePage.aspx?PRID=1666180 (opened 24 December 2026)"
+    },
+    {
+     "claim": "BIS has developed specifications (IS 17314:2019) of hydrogen enriched compressed natural gas for automotive purposes; GSR 585(E) of 25 September 2020 amended the Central Motor Vehicles Rules 1989 to include H-CNG as an automotive fuel.",
+     "basis": "PIB, Ministry of Road Transport and Highways, 28 September 2020, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1659706 (opened 24 December 2026)"
+    },
+    {
+     "claim": "LNG is natural gas super-cooled into a liquid and kept at cold temperatures; CNG is stored on board as a compressed gas.",
+     "basis": "US Department of Energy, Alternative Fuels Data Center, 'Natural Gas Fuel Basics', https://afdc.energy.gov/fuels/natural-gas-basics (opened 24 December 2026)"
+    },
+    {
+     "claim": "IS 17314:2019, 'Hydrogen Enriched Compressed Natural Gas (HCNG) for Automotive Purposes - Specification', is listed as an Indian Standard (a new standard, with no amendment issued) on the Bureau's standards portal.",
+     "basis": "Bureau of Indian Standards, 'Know Your Standards' portal, entry for IS 17314:2019, https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/knowyourstandards/Indian_standards/isdetails/MjQ2MjM= (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-043-4-1",
+   "primary": "2019-gs-043:4",
+   "role": "false-statement",
+   "itemText": "H-CNG makes the fuel less expensive than CNG.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "energy-nuclear",
+   "format": "direct",
+   "stem": "Indian Oil's 'compact reforming' process, used to make H-CNG for a trial with Delhi's buses, was developed to bring down the cost of the fuel. Where does the hydrogen in this H-CNG come from?",
+   "options": {
+    "a": "Splitting of water with solar electricity",
+    "b": "Gasification of coal with steam",
+    "c": "Conversion of a part of the CNG itself",
+    "d": "Fermentation of sugarcane juice or molasses"
+   },
+   "answer": "c",
+   "explanation": "H-CNG is usually made in two steps: hydrogen is first produced separately, by splitting water with electricity (electrolysis), and is then blended with CNG at high pressure. Both steps are costly.\n\nIn compact reforming, H-CNG is made **directly from CNG**: a part of the natural gas is turned into hydrogen, so the blend comes out ready-made at the bus depot. This avoids the energy-hungry electrolysis and the high-pressure blending. In 2020 the government put its cost at about 22% less than that of ordinary blending. Hence (c).\n\n- **(a)** Splitting water is the usual, costlier route that this process bypasses.\n- **(b)** and **(d)** Coal and biomass can be sources of hydrogen or other gases, but not in this process.\n\nThe trial began at the Rajghat depot in Delhi in October 2020.\n\n*Made from statement 4 of UPSC 2019 GS Q43.*",
+   "facts": [
+    {
+     "claim": "Hydrogen for blending in CNG is globally produced through electrolysis of water followed by high-pressure blending, at high cost; by compact reforming H-CNG blends can be produced directly from CNG, bypassing electrolysis and high-pressure blending, at a cost about 22% lower than conventional physical blending; the plant and bus trial were launched at Rajghat Bus Depot-I.",
+     "basis": "PIB, Ministry of Petroleum and Natural Gas, 20 October 2020, https://pib.gov.in/PressReleasePage.aspx?PRID=1666180 (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-075-1-1",
+   "primary": "2019-gs-075:1",
+   "role": "false-statement",
+   "itemText": "LTE is commonly marketed as 3G and VoLTE is commonly marketed as advanced 3G.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "pairs-how-many",
+   "stem": "The International Telecommunication Union (ITU) gives an official name to the standards for each new generation of mobile telephony. LTE-Advanced, for example, was accepted by it under the name 'IMT-Advanced'. Consider the following pairs:\n\n|  | ITU name | Generation, as commonly marketed |\n|---|---|---|\n| 1. | IMT-2000 | 4G |\n| 2. | IMT-Advanced | 5G |\n| 3. | IMT-2030 | 6G |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "a",
+   "explanation": "'IMT' stands for International Mobile Telecommunications. The four names, in order, are:\n\n- **IMT-2000**: 3G. So **1 is not correctly matched**.\n- **IMT-Advanced**: 4G. So **2 is not correctly matched**.\n- **IMT-2020**: 5G.\n- **IMT-2030**: 6G, whose standards are still being worked out. So **3 is correctly matched**.\n\nOnly one pair is correct.\n\nITU gave the IMT-Advanced label to **LTE-Advanced**, an improved form of LTE. Phone companies market LTE itself as 4G as well; ITU does not itself define the terms 3G, 4G or 5G. For 5G, one of the technologies accepted under IMT-2020 was 5Gi, put forward by India's telecom standards body, TSDSI.\n\n*Made from statement 1 of UPSC 2019 GS Q75.*",
+   "facts": [
+    {
+     "claim": "IMT-2000, IMT-Advanced, IMT-2020 and IMT-2030 are 'respectively called 3G, 4G, 5G and 6G by the market'; ITU determined that LTE-Advanced and WirelessMAN-Advanced should be accorded the official designation of IMT-Advanced; ITU does not have a definition for 3G, 4G, 5G or 6G, and the term '4G' is applied by some operators to forerunners of IMT-Advanced technologies such as LTE; 5Gi is listed among the technologies meeting IMT-2020.",
+     "basis": "ITU, 'ITU-R FAQ on International Mobile Telecommunications (IMT)', updated 30 September 2024, questions 1, 5 and 12, https://www.itu.int/en/ITU-R/Documents/ITU-R-FAQ-IMT.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "5Gi, provided by TSDSI (India), was among the first technologies approved as meeting IMT-2020; work on IMT-2030 (6G) standards is in progress.",
+     "basis": "ITU backgrounder 'Advanced Mobile networks: IMT-2020 (5G), IMT-2030 (6G) and Beyond', https://www.itu.int/en/mediacentre/backgrounders/Pages/5G-fifth-generation-of-mobile-technologies.aspx (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-075-2-1",
+   "primary": "2019-gs-075:2",
+   "role": "false-statement",
+   "itemText": "LTE is data-only technology and VoLTE is voice-only technology.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nLike a call on the traditional telephone network, a VoLTE call keeps one dedicated path reserved between the two callers until the call ends.\n\n**Statement II:**  \nIn VoLTE, the voice is sent as data packets over the same network that carries the user's internet data.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "The two statements describe two ways of moving a call: circuit switching and packet switching.\n\n- **Statement I is not correct.** Reserving one path for the whole call is **circuit switching**, used by the old telephone network. VoLTE does not do this.\n- **Statement II is correct.** VoLTE turns the voice into digital **packets** and sends them over the LTE network using the Internet Protocol, just like other data. A channel is used only while a packet is being sent, so the spectrum is used more efficiently, and the operator no longer needs one network for voice and another for data.\n\nThis is also why a VoLTE user can go on using fast internet during a call.\n\n*Made from statement 2 of UPSC 2019 GS Q75.*",
+   "facts": [
+    {
+     "claim": "VoLTE is a digital packet voice service delivered over IP via an LTE access network; it makes more efficient use of spectrum than traditional voice and eliminates the need to have voice on one network and data on another.",
+     "basis": "GSMA, 'VoLTE', https://www.gsma.com/solutions-and-impact/technologies/networks/ip_services/volte/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "In circuit switching a dedicated path is identified between sender and receiver before communication starts, as in earlier telephone calls; in packet switching a channel is occupied only during the transmission of the packet.",
+     "basis": "NCERT Class XII, Computer Science, Ch. 11 'Data Communication' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lecs111.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-091-1-1",
+   "primary": "2019-gs-091:1",
+   "role": "false-statement",
+   "itemText": "In Augmented Reality (AR), a simulated environment is created and the physical world is completely shut out.",
+   "alsoUses": [
+    "2019-gs-091:3"
+   ],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "stem": "Consider the following uses of digital technology:\n\n1. A phone app that shows, in the camera's view of your room, how a sofa would look there\n\n2. A flight simulator in which a trainee pilot sees only a computer-made runway and sky\n\n3. Direction arrows projected so that a driver sees them lying on the real road ahead\n\n4. A headset tour of an ancient city in which the user can no longer see the room around him\n\nHow many of the above are examples of augmented reality and not of virtual reality?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "The test is simple: can the user still see the real surroundings?\n\n- **1 is augmented reality.** The sofa is computer-made, but it is laid over the live picture of the real room.\n- **2 is virtual reality.** Everything the trainee sees outside the cockpit is made by the computer.\n- **3 is augmented reality.** The driver sees the real road, with digital arrows added to it.\n- **4 is virtual reality.** The headset hides the real room and puts the user in a computer-made city.\n\nSo two are examples of augmented reality. It places digital information over the existing physical surroundings, while virtual reality puts the user inside a three-dimensional world made by a computer. In **mixed reality**, the digital objects can also interact with the real surroundings.\n\n*Made from statement 1 of UPSC 2019 GS Q91.*",
+   "facts": [
+    {
+     "claim": "Augmented reality is the superimposition of computer generated perceptual information over the existing physical surroundings; virtual reality is a three-dimensional, computer-generated situation in which the user is immersed, at present through VR headsets.",
+     "basis": "NCERT Class XI, Computer Science, Ch. 3 'Emerging Trends' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/kecs103.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "AR overlays digital content onto representations of the real environment; VR completely obscures the real world; in MR digital content and the real world interact.",
+     "basis": "US Government Accountability Office, 'Science & Tech Spotlight: Extended Reality Technologies' (GAO-22-105541), https://www.gao.gov/products/gao-22-105541 (Internet Archive copy opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-091-2-1",
+   "primary": "2019-gs-091:2",
+   "role": "false-statement",
+   "itemText": "In Virtual Reality (VR), images generated from a computer are projected onto real-life objects or surroundings.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "direct",
+   "stem": "The Government of India uses the term 'AVGC-XR' for a group of creative industries that includes animation and gaming. 'XR' here stands for 'extended reality', which is best described as",
+   "options": {
+    "a": "a common name for augmented, virtual and mixed reality",
+    "b": "a kind of virtual reality that works without any headset",
+    "c": "the use of computers to restore and colour old films",
+    "d": "an online world in which users buy and sell digital land"
+   },
+   "answer": "a",
+   "explanation": "**Extended reality (XR)** is the overall term for technologies that combine the real and digital worlds: **augmented reality**, **mixed reality** and **virtual reality**. They differ in how much of the real world the user still sees: most of it in augmented reality, none in virtual reality. Hence (a).\n\n- **(b)** XR is not one kind of virtual reality; virtual reality is one part of XR.\n- **(c)** Restoring films belongs to film post-production, not XR.\n- **(d)** This describes platforms often called the 'metaverse', which may use XR but are not the same thing.\n\n**AVGC-XR** is short for Animation, Visual Effects, Gaming, Comics and Extended Reality. The Indian Institute of Creative Technologies (IICT), announced in 2025, was set up to teach these fields.\n\n*Made from statement 2 of UPSC 2019 GS Q91.*",
+   "facts": [
+    {
+     "claim": "Extended reality (XR) is the overarching term for a spectrum of technologies that link the digital world and the real world, including augmented, mixed and virtual reality.",
+     "basis": "US Government Accountability Office, 'Science & Tech Spotlight: Extended Reality Technologies' (GAO-22-105541), https://www.gao.gov/products/gao-22-105541 (Internet Archive copy opened 24 December 2026)"
+    },
+    {
+     "claim": "AVGC-XR stands for Animation, Visual Effects, Gaming, Comics, and Extended Reality; the Indian Institute of Creative Technologies, announced at WAVES in May 2025, offers courses in it.",
+     "basis": "PIB, Ministry of Information and Broadcasting, July 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2144760 (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-091-4-1",
+   "primary": "2019-gs-091:4",
+   "role": "true-statement",
+   "itemText": "VR closes the world, and transposes an individual, providing complete immersion experience.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to virtual reality (VR), consider the following statements:\n\n1. The user can look at the virtual surroundings but cannot interact with them.\n\n2. What the user senses is limited to sight and sound; sensations such as motion or smell cannot be added.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "d",
+   "explanation": "VR tries to make the user feel present in a place that a computer has created.\n\n- **1 is not correct.** VR is meant to be **interactive**. The user can explore the surroundings and deal with the objects in them, which is what makes it different from simply watching a film.\n- **2 is not correct.** To make the experience more real, VR can also supply other sensations, such as **motion, smell and temperature**, besides sight and sound.\n\nAt present VR is experienced mainly through headsets. It is used not only for games but also for military training, medical procedures and learning. A driving or flight simulator works on a similar idea: it gives practice without the danger.\n\n*Made from statement 4 of UPSC 2019 GS Q91.*",
+   "facts": [
+    {
+     "claim": "VR is a three-dimensional, computer-generated situation; the user can interact with and explore that environment; it is achieved with VR headsets; to make it more realistic it promotes other sensory information like sound, smell, motion and temperature; it is used in gaming, military training and medical procedures.",
+     "basis": "NCERT Class XI, Computer Science, Ch. 3 'Emerging Trends' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/kecs103.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-093-a-1",
+   "primary": "2019-gs-093:a",
+   "role": "correct-option",
+   "itemText": "Functional chromosomes can be created by joining segments of DNA taken from cells of different species.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "A chromosome can work properly only if it is copied and passed on each time the cell divides. With reference to the parts of a chromosome, consider the following statements:\n\n1. Copying of the DNA starts at a sequence called the origin of replication.\n\n2. The centromere is the region to which the spindle fibres attach during cell division.\n\n3. Telomeres are repeated sequences that protect the ends of a chromosome.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "A piece of DNA dropped into a cell is not a working chromosome. It must be copied, shared equally between the daughter cells and protected from damage.\n\n- **1 is correct.** Replication does not begin just anywhere; it begins at an **origin of replication**. A foreign gene is therefore joined to a vector that has one.\n- **2 is correct.** The spindle fibres attach at the **centromere** and pull the two copies to opposite sides of the cell.\n- **3 is correct.** **Telomeres** keep the ends from fraying or tangling. They become a little shorter each time the cell divides.\n\nWhen scientists made the **yeast artificial chromosome (YAC)**, they kept the parts of a yeast chromosome needed for such jobs and put the DNA they wished to study in between.\n\n*Made from option (a) of UPSC 2019 GS Q93.*",
+   "facts": [
+    {
+     "claim": "Replication does not initiate randomly; it originates at a definite region termed the origin of replication, so a piece of DNA to be propagated needs a vector that provides it.",
+     "basis": "NCERT Class XII, Biology, Ch. 5 'Molecular Basis of Inheritance' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lebo105.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "The centromere is the region where the cell's spindle fibres attach; the sister chromatids are then pulled to opposite sides of the dividing cell.",
+     "basis": "US National Human Genome Research Institute, 'Centromere', https://www.genome.gov/genetics-glossary/Centromere (opened 24 December 2026)"
+    },
+    {
+     "claim": "A telomere is a region of repetitive DNA sequences at the end of a chromosome that protects it from becoming frayed or tangled; it becomes slightly shorter each time a cell divides.",
+     "basis": "US National Human Genome Research Institute, 'Telomere', https://www.genome.gov/genetics-glossary/Telomere (opened 24 December 2026)"
+    },
+    {
+     "claim": "A YAC is a human-engineered DNA molecule used to clone DNA in yeast cells, made with the parts of a yeast chromosome needed for packing and replicating the DNA.",
+     "basis": "US National Human Genome Research Institute, 'Yeast Artificial Chromosome (YAC)', https://www.genome.gov/genetics-glossary/Yeast-Artificial-Chromosome-YAC (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-093-b-1",
+   "primary": "2019-gs-093:b",
+   "role": "wrong-option",
+   "itemText": "Pieces of artificial functional DNA can be created in laboratories.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to making genes in the laboratory, consider the following statements:\n\n1. In 1976, Har Gobind Khorana and his colleagues reported that a gene they had built by chemical methods worked inside a living cell.\n\n2. In 2010, scientists reported a bacterial cell controlled by a genome that had been made by chemical synthesis.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "Making genes from chemicals, and not only cutting and joining natural ones, has a long history.\n\n- **1 is correct.** The Indian-born scientist Har Gobind Khorana shared the 1968 Nobel Prize for work on the genetic code. At the Massachusetts Institute of Technology his team then built whole genes step by step. In 1976 they reported the first man-made gene that worked fully in a living cell.\n- **2 is correct.** In 2010 the J. Craig Venter Institute made the genome of the bacterium *Mycoplasma mycoides*, about 1.08 million base pairs long, and put it into a bacterial cell. The cell then grew and divided under the control of the new genome.\n\nOnly the **genome** was synthetic in the second case. The cell that received it was a natural one, so life was not made from nothing.\n\n*Made from option (b) of UPSC 2019 GS Q93.*",
+   "facts": [
+    {
+     "claim": "In a major breakthrough in 1976 Khorana and colleagues completed the synthesis of the first fully functional man-made gene in a living cell; he joined MIT in 1970 and shared the 1968 Nobel Prize for work on the genetic code.",
+     "basis": "MIT News, obituary of H. Gobind Khorana, November 2011, https://news.mit.edu/2011/obit-khorana-1110 (opened 24 December 2026)"
+    },
+    {
+     "claim": "A 1.08 million base pair Mycoplasma mycoides genome was chemically synthesised and transplanted to give a bacterial cell controlled by a chemically synthesised genome; Science, May 2010.",
+     "basis": "J. Craig Venter Institute, 'First Self-Replicating Synthetic Bacterial Cell', https://www.jcvi.org/research/first-self-replicating-synthetic-bacterial-cell (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-093-c-1",
+   "primary": "2019-gs-093:c",
+   "role": "wrong-option",
+   "itemText": "A piece of DNA taken out from an animal cell can be made to replicate outside a living cell in a laboratory.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to the polymerase chain reaction (PCR), consider the following statements:\n\n1. Each cycle begins with heating, which separates the two strands of the DNA.\n\n2. The primers used in it are short pieces of DNA made by chemical synthesis.\n\n3. The new copies of the DNA are made by the enzyme RNA polymerase.\n\n4. It can reveal an infection before any symptom of the disease appears.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "1, 2 and 4 only",
+    "c": "2, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "b",
+   "explanation": "PCR makes about a billion copies of a chosen piece of DNA in a test tube, outside any living cell.\n\n- **1 is correct.** The first step, **denaturation**, uses high heat to separate the two strands. Next the primers attach, and then they are extended.\n- **2 is correct.** The primers are small, chemically synthesised pieces that match the two ends of the wanted stretch, so only that stretch is copied.\n- **3 is not correct.** The copying is done by **DNA polymerase**, in a form that is not damaged by the heat. RNA polymerase makes RNA from a DNA template.\n- **4 is correct.** Because it multiplies even a tiny amount of genetic material, PCR can detect a bacterium or virus early. It is used, for example, to test for HIV.\n\n*Made from option (c) of UPSC 2019 GS Q93.*",
+   "facts": [
+    {
+     "claim": "Each PCR cycle has three steps: denaturation, primer annealing and extension of primers; primers are small chemically synthesised oligonucleotides complementary to regions of DNA; a thermostable DNA polymerase is used; about 1 billion copies can be made in vitro.",
+     "basis": "NCERT Class XII, Biology, Ch. 9 'Biotechnology: Principles and Processes' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lebo109.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "A very low concentration of a bacterium or virus, when symptoms are not yet visible, can be detected by amplification of its nucleic acid by PCR; PCR is routinely used to detect HIV in suspected AIDS patients.",
+     "basis": "NCERT Class XII, Biology, Ch. 10 'Biotechnology and its Applications' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lebo110.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "RNA polymerase catalyses transcription, the making of RNA from a DNA template.",
+     "basis": "NCERT Class XII, Biology, Ch. 5 'Molecular Basis of Inheritance' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lebo105.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-093-d-1",
+   "primary": "2019-gs-093:d",
+   "role": "wrong-option",
+   "itemText": "Cells taken out from plants and animals can be made to undergo cell division in laboratory petri dishes.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "stem": "'HeLa' cells have been used in thousands of medical studies, including the work that led to the polio vaccine. What are they?",
+   "options": {
+    "a": "Stem cells taken from the cord blood of newborn babies",
+    "b": "Cancer cells that keep dividing in the laboratory",
+    "c": "Bacterial cells altered to produce human insulin",
+    "d": "Skin cells grown in the laboratory to treat burns"
+   },
+   "answer": "b",
+   "explanation": "HeLa cells came from the tumour of **Henrietta Lacks**, an American woman who died of cervical cancer in 1951; the name is made from the first letters of her two names. They were the first line of human cells that could go on dividing without limit in a laboratory, and so were called 'immortal'. Hence (b).\n\nThey helped in making vaccines against polio and the human papillomavirus (HPV), in medicines for HIV and cancer, and in gene mapping.\n\n- **(a)**, **(c)** and **(d)** These are other uses of cells in medicine, but none of them is HeLa.\n\nThe cells were taken without her knowledge or consent, so the case is often discussed in **medical ethics**. The World Health Organization gave her an award after her death, in October 2021.\n\n*Made from option (d) of UPSC 2019 GS Q93.*",
+   "facts": [
+    {
+     "claim": "Henrietta Lacks died of cervical cancer on 4 October 1951; samples of her tumour, taken without her knowledge or consent, became the HeLa cell line, the first immortal line of human cells to divide indefinitely in a laboratory; it helped in the HPV and polio vaccines, drugs for HIV and cancers, and gene mapping.",
+     "basis": "WHO news release, 13 October 2021, https://www.who.int/news/item/13-10-2021-who-director-general-bestows-posthumous-award-on-the-late-henrietta-lacks (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-094-1-1",
+   "primary": "2019-gs-094:1",
+   "role": "false-statement",
+   "itemText": "an electronic record that identifies the certifying authority issuing it",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-code",
+   "stem": "With reference to Digital Signature Certificates in India, consider the following statements:\n\n1. They are issued by Certifying Authorities licensed under the Information Technology Act, 2000.\n\n2. The certificate shows the holder's private key, so that anyone can check the signature.\n\n3. The authority that issued a certificate can suspend or revoke it.\n\n4. A certificate, once issued, remains valid for the lifetime of its holder.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2, 3 and 4 only",
+    "d": "1, 3 and 4 only"
+   },
+   "answer": "b",
+   "explanation": "A Digital Signature Certificate links a person to a **public key**, so that others can trust signatures checked with that key.\n\n- **1 is correct.** Certifying Authorities issue the certificates to users. Each of them needs a licence under the Act.\n- **2 is not correct.** The certificate lists the holder's **public** key. The private key, which is used to sign, must remain only with the holder.\n- **3 is correct.** The issuing authority can suspend a certificate, for example when the holder asks. It can revoke it, for example when the holder dies or when some fact in it is false.\n- **4 is not correct.** A certificate does not last for life: it **expires**. A signature remains valid if the certificate was valid at the time of signing.\n\n*Made from statement 1 of UPSC 2019 GS Q94.*",
+   "facts": [
+    {
+     "claim": "Section 21: a licence from the Controller is needed to issue certificates; section 35: the Certifying Authority issues the certificate; section 36: the subscriber holds the private key corresponding to the public key listed in the certificate; section 37: the Certifying Authority which has issued a certificate may suspend it, on the subscriber's request or in the public interest; section 38: it may revoke it on request, on the death of the subscriber, or if a material fact represented in it is false.",
+     "basis": "Information Technology Act, 2000, India Code text (Internet Archive copy of 9 December 2025, opened 24 December 2026), https://web.archive.org/web/20251209210019/https://www.indiacode.nic.in/bitstream/123456789/1999/1/A2000-21%20(1).pdf"
+    },
+    {
+     "claim": "'CCA issues Certificate only to Certifying Authorities (CAs). CAs issue Digital Signature Certificates to end-entities'; a certificate expires: to the question 'Whether my signature will be valid after the expiry of certificate?' the answer is 'Signatures are to be verified with respect to signature affixing time. If the certificate is valid at the time of signature, the signature is deemed to be valid.'",
+     "basis": "Controller of Certifying Authorities, Frequently Asked Questions, https://cca.gov.in/faq.html (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-094-2-1",
+   "primary": "2019-gs-094:2",
+   "role": "false-statement",
+   "itemText": "used to serve as a proof of identity of an individual to access information or server on Internet",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statements-how-many",
+   "stem": "The Information Technology Act, 2000 gives legal recognition to digital signatures, but some documents are kept outside the Act. Consider the following documents:\n\n1. A will\n\n2. A contract for the sale of a house\n\n3. A deed creating a trust\n\nAs the Act now stands, how many of the above are kept outside it?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "The **First Schedule** of the Act lists the documents and transactions to which the Act does not apply. These still need to be made in the traditional way.\n\n- **1 is outside the Act.** A will, or any other arrangement for property after death, is on the list.\n- **2 is not outside it now.** Contracts for the sale of immovable property, such as land or a house, were on the list at first. A notification of **September 2022** removed them.\n- **3 is outside the Act.** Trusts are on the list.\n\nSo two of the three are outside it. The other entries are negotiable instruments and powers of attorney. The 2022 notification relaxed both for certain dealings with bodies regulated by the Reserve Bank, SEBI and other financial regulators.\n\n*Made from statement 2 of UPSC 2019 GS Q94.*",
+   "facts": [
+    {
+     "claim": "First Schedule as it stands: negotiable instruments (with exceptions), power of attorney (with exceptions), a trust, a will; serial number 5 omitted by S.O. 4720(E) dated 26 September 2022.",
+     "basis": "Information Technology Act, 2000, India Code text (Internet Archive copy of 9 December 2025, opened 24 December 2026), https://web.archive.org/web/20251209210019/https://www.indiacode.nic.in/bitstream/123456789/1999/1/A2000-21%20(1).pdf"
+    },
+    {
+     "claim": "Serial number 5, before it was omitted, read 'Any contract for the sale or conveyance of immovable property or any interest in such property'.",
+     "basis": "Information Technology Act, 2000, earlier India Code text (Internet Archive copy of 25 January 2021, opened 24 December 2026), https://web.archive.org/web/20210125220548/https://www.indiacode.nic.in/bitstream/123456789/1999/3/A2000-21.pdf"
+    },
+    {
+     "claim": "S.O. 4720(E) of 26 September 2022 (Gazette of 4 October 2022), made under the proviso to section 1(4) of the Act: serial number 1 of the First Schedule substituted (negotiable instruments, other than a cheque, demand promissory note or bill of exchange in favour of an entity regulated by RBI, NHB, SEBI, IRDAI or PFRDA); words added to serial number 2 (powers of attorney, except those that empower such an entity); 'serial number 5 and the entries relating thereto shall be omitted'.",
+     "basis": "Gazette notification, on the site of the Controller of Certifying Authorities, https://www.cca.gov.in/sites/files/pdf/ACT/SO4720.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "The newest entry in the Controller's list of rules, notifications and orders under the Act is S.O. 4720(E) of 26 September 2022; no later change to the First Schedule is listed.",
+     "basis": "Controller of Certifying Authorities, Gazette notifications page, https://cca.gov.in/eSign_gazette_notification.html (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-094-3-1",
+   "primary": "2019-gs-094:3",
+   "role": "true-statement",
+   "itemText": "an electronic method of signing an electronic document and ensuring that the original content is unchanged",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nIf a document is changed after it has been digitally signed, checking the signature will show that something is wrong.\n\n**Statement II:**  \nA digital signature keeps the contents of the document secret, so that only the person it is meant for can read it.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "c",
+   "explanation": "A digital signature proves who signed and that nothing was changed. It is not a lock.\n\n- **Statement I is correct.** Signing starts with a **hash function**, which turns the document into a short code. Even a small change in the document gives a different code, so the signature no longer matches.\n- **Statement II is not correct.** The signature does not hide the contents: the document itself can be sent in plain, readable form. Anyone who has the signer's **public key** can check the signature. Secrecy needs a separate step, that is, encrypting the document for the receiver.\n\nA digital signature thus gives three things: proof of origin, proof that the content is unchanged (integrity), and **non-repudiation**, which means that the signer cannot later deny having signed.\n\n*Made from statement 3 of UPSC 2019 GS Q94.*",
+   "facts": [
+    {
+     "claim": "Authentication of an electronic record is by an asymmetric crypto system and hash function; two different records cannot feasibly give the same hash result; any person can verify the record by using the subscriber's public key.",
+     "basis": "Information Technology Act, 2000, section 3, India Code text (Internet Archive copy of 9 December 2025, opened 24 December 2026), https://web.archive.org/web/20251209210019/https://www.indiacode.nic.in/bitstream/123456789/1999/1/A2000-21%20(1).pdf"
+    },
+    {
+     "claim": "'Digital signatures provide authenticity protection, integrity protection, and non-repudiation support but not confidentiality or replay attack protection.'",
+     "basis": "US National Institute of Standards and Technology, Computer Security Resource Center glossary, 'digital signature' (definition taken from NIST SP 800-63-4), https://csrc.nist.gov/glossary/term/digital_signature (opened 24 December 2026)"
+    },
+    {
+     "claim": "'The DSS does not provide confidentiality of the file or message being signed. Additional encryption techniques can first be applied to a message to provide that privacy.'",
+     "basis": "NIST news release, 'NIST Announces \"Digital Signature\" Standard For Computer Security', May 1994, https://www.nist.gov/news-events/news/1994/05/nist-announces-digital-signature-standard-computer-security (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-095-1-1",
+   "primary": "2019-gs-095:1",
+   "role": "true-statement",
+   "itemText": "Location identification of a person",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to a receiver of the Global Positioning System (GPS), consider the following statements:\n\n1. It sends a signal up to the satellites, which work out its position and send the answer back.\n\n2. The signals it receives allow it to know the exact time as well as its position.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "b",
+   "explanation": "Satellite navigation is one-way: the satellites speak and the receiver only listens.\n\n- **1 is not correct.** The satellites keep sending out radio signals, which say where the satellite is and when the signal was sent. The **receiver itself** works out its distance from several satellites and so its position. This is why any number of people can use the system at the same time, and why it works even where there is no mobile network.\n- **2 is correct.** The satellites carry very accurate **atomic clocks**, and the time is part of the signal. The receiver works out both position and time.\n\nOther systems of this kind are Russia's GLONASS, Europe's Galileo, China's BeiDou and India's NavIC.\n\n*Made from statement 1 of UPSC 2019 GS Q95.*",
+   "facts": [
+    {
+     "claim": "Each GPS satellite emits signals that enable receivers, through a combination of signals from at least four satellites, to determine their location and time; the satellites carry atomic clocks and the time information is placed in the broadcast codes; GLONASS, Galileo and BeiDou are similar systems.",
+     "basis": "US Federal Aviation Administration, 'Satellite Navigation - GPS - How It Works', https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/gps/howitworks (opened 24 December 2026)"
+    },
+    {
+     "claim": "GPS-based navigation uses one-way signals from the satellites; receivers process the signals and calculate position and time.",
+     "basis": "NASA page on GPS (Space Communications and Navigation), https://www.nasa.gov/directorates/somd/space-communications-navigation-program/gps/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-095-2-1",
+   "primary": "2019-gs-095:2",
+   "role": "true-statement",
+   "itemText": "Sleep monitoring of a person",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "it-communication",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs with reference to smartwatches and fitness bands:\n\n|  | Part of the device | What it mainly helps to record |\n|---|---|---|\n| 1. | Accelerometer | Movements of the body, from which periods of sleep are judged |\n| 2. | Lights and a light detector pressed against the skin | Pulse rate |\n| 3. | Metal contacts touched by the skin | Electrical activity of the heart (ECG) |\n| 4. | Gyroscope | Amount of oxygen in the blood |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "c",
+   "explanation": "Such a device has no direct way to 'see' sleep or the heart. It measures simple signals and works out the rest.\n\n- **1 is correctly matched.** An accelerometer senses movement. When it shows little movement for long, the device judges that the wearer is asleep. Heart rate helps it to tell the stages of sleep.\n- **2 is correctly matched.** The amount of blood under the skin changes with every beat, and so does the light reflected back.\n- **3 is correctly matched.** The metal contacts (electrodes) pick up the electrical signals that make the heart beat.\n- **4 is not correctly matched.** A gyroscope senses **turning**. The oxygen level is worked out from the light absorbed by the blood.\n\nSo three pairs are correct. These readings are useful for keeping fit, but are not a substitute for a medical test.\n\n*Made from statement 2 of UPSC 2019 GS Q95.*",
+   "facts": [
+    {
+     "claim": "Wearable motion sensors such as accelerometers and gyroscopes measure linear and angular motion of the body.",
+     "basis": "Majumder et al., 'Wearable Sensors for Remote Health Monitoring', PMC5298703, https://pmc.ncbi.nlm.nih.gov/articles/PMC5298703/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "Photoplethysmography uses a light source and a photodetector at the skin to measure changes in blood volume, and is used for heart rate in smartwatches and fitness trackers.",
+     "basis": "Castaneda et al., review on wearable photoplethysmography sensors, PMC6426305, https://pmc.ncbi.nlm.nih.gov/articles/PMC6426305/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "The electrical heart sensor of a smartwatch records an ECG, that is, the timing and strength of the electrical signals that make the heart beat.",
+     "basis": "Apple Support, 'Take an ECG with the ECG app on Apple Watch', https://support.apple.com/en-us/120278 (opened 24 December 2026)"
+    },
+    {
+     "claim": "Sleep stages are estimated from the wearer's movement and heart-rate patterns.",
+     "basis": "Google Health Help (Fitbit), 'Learn about sleep stages', https://support.google.com/googlehealth/answer/14236712 (opened 24 December 2026)"
+    },
+    {
+     "claim": "A pulse oximeter finds the blood oxygen level by measuring light that has passed through the skin and blood.",
+     "basis": "US National Library of Medicine, MedlinePlus, 'Pulse Oximetry', https://medlineplus.gov/lab-tests/pulse-oximetry/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "Actigraphy 'looks at your periods of rest and activity and measures how well you sleep', using a small motion sensor worn on the wrist.",
+     "basis": "US National Heart, Lung, and Blood Institute, 'Insomnia: Diagnosis', https://www.nhlbi.nih.gov/health/insomnia/diagnosis (opened 24 December 2026)"
+    },
+    {
+     "claim": "An electrocardiogram records the heart's electrical activity through electrodes, small sensors placed on the skin.",
+     "basis": "US National Library of Medicine, MedlinePlus, 'Electrocardiogram', https://medlineplus.gov/lab-tests/electrocardiogram/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-095-3-1",
+   "primary": "2019-gs-095:3",
+   "role": "true-statement",
+   "itemText": "Assisting the hearing impaired person",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "How does a cochlear implant, used by some people with severe hearing loss, differ from an ordinary hearing aid?",
+   "options": {
+    "a": "It needs no part outside the body and no battery",
+    "b": "It brings back completely normal hearing",
+    "c": "It makes sounds louder before they enter the ear",
+    "d": "It sends signals straight to the hearing nerve"
+   },
+   "answer": "d",
+   "explanation": "A **hearing aid** picks up sound, makes it louder and sends it into the ear. It can help only if enough sensitive cells in the inner ear still work.\n\nA **cochlear implant** skips the damaged part of the ear. It turns sound into electrical signals that go **straight to the auditory (hearing) nerve**, and the brain learns to understand them as sound. Hence (d).\n\n- **(a)** It has two parts: one is worn behind the ear, with a microphone and a speech processor, and the other is placed under the skin by surgery.\n- **(b)** Neither device brings back normal hearing. A person with an implant needs time and training to make sense of the new sounds.\n- **(c)** This is what a hearing aid does.\n\n*Made from statement 3 of UPSC 2019 GS Q95.*",
+   "facts": [
+    {
+     "claim": "Hearing aids amplify sounds so they may be detected by damaged ears; cochlear implants bypass damaged portions of the ear and directly stimulate the auditory nerve; an implant has an external portion behind the ear and a second portion surgically placed under the skin; it does not restore normal hearing.",
+     "basis": "US National Institute on Deafness and Other Communication Disorders, 'Cochlear Implants', https://www.nidcd.nih.gov/health/cochlear-implants (opened 24 December 2026)"
+    },
+    {
+     "claim": "A hearing aid has a microphone, an amplifier and a speaker, and works through surviving hair cells; if the inner ear is too damaged it is ineffective.",
+     "basis": "US National Institute on Deafness and Other Communication Disorders, 'Hearing Aids', https://www.nidcd.nih.gov/health/hearing-aids (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-096-1-1",
+   "primary": "2019-gs-096:1",
+   "role": "true-statement",
+   "itemText": "It is used in developing gene silencing therapies.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nRNA interference can stop a cell from making a particular protein without making any change in the gene for that protein.\n\n**Statement II:**  \nRNA interference acts on the messenger RNA copied from the gene, which it causes to be broken down.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "a",
+   "explanation": "A protein is made in two steps: the gene (DNA) is copied into **messenger RNA (mRNA)**, and the cell then builds the protein by reading the mRNA. RNA interference works between the two steps.\n\n- **Statement I is correct.** The gene stays as it was, but its message is not used. This is why it is called gene **silencing**.\n- **Statement II is correct.** Double-stranded RNA with a matching sequence leads the cell to break down that mRNA. As the target is the message and not the DNA, the gene itself remains unchanged. So Statement II **explains** Statement I.\n\nGene editing with CRISPR-Cas9 is different, because it cuts the DNA itself. Andrew Fire and Craig Mello received the 2006 Nobel Prize in Physiology or Medicine for discovering RNA interference.\n\n*Made from statement 1 of UPSC 2019 GS Q96.*",
+   "facts": [
+    {
+     "claim": "RNA interference degrades mRNA from a specific gene; double-stranded RNA activates the machinery that breaks down mRNA with an identical code and so silences the gene; discovered by Andrew Fire and Craig Mello, 1998.",
+     "basis": "Nobel Prize in Physiology or Medicine 2006, press release, https://www.nobelprize.org/prizes/medicine/2006/press-release/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "RNAi involves silencing of a specific mRNA by a complementary dsRNA molecule.",
+     "basis": "NCERT Class XII, Biology, Ch. 10 'Biotechnology and its Applications' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lebo110.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-096-2-1",
+   "primary": "2019-gs-096:2",
+   "role": "true-statement",
+   "itemText": "It can be used in developing therapies for the treatment of cancer.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "MicroRNAs, whose discovery won the 2024 Nobel Prize in Physiology or Medicine, are tiny molecules that work through the cell's RNA interference machinery. With reference to them, consider the following statements:\n\n1. They were first discovered in a small roundworm.\n\n2. Each of them carries the instructions for making a small protein.\n\n3. When the control they exercise goes wrong, it can contribute to cancer.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "c",
+   "explanation": "Every cell of the body has the same genes, but a nerve cell and a muscle cell use different ones. **MicroRNAs** help to decide which genes are put to use. The cell makes them itself, and they act through its RNA interference machinery.\n\n- **1 is correct.** Victor Ambros and Gary Ruvkun found the first microRNA in the roundworm *C. elegans*, and reported it in 1993.\n- **2 is not correct.** MicroRNAs do **not** code for any protein. They attach to matching messenger RNA, and so stop the protein from being made or cause the messenger to be broken down.\n- **3 is correct.** Mutations and faults in this control are linked with cancer and some other diseases.\n\nMore than a thousand microRNAs are known in humans. A single microRNA can control many genes, and a gene can be controlled by several microRNAs.\n\n*Made from statement 2 of UPSC 2019 GS Q96.*",
+   "facts": [
+    {
+     "claim": "The 2024 prize went to Victor Ambros and Gary Ruvkun for the discovery of microRNA, made in C. elegans and published in 1993; the lin-4 gene encoded a tiny RNA that did not code for a protein; binding of microRNA leads to inhibition of protein synthesis or mRNA degradation; abnormal regulation by microRNA can contribute to cancer; the human genome codes for over one thousand microRNAs.",
+     "basis": "Nobel Prize in Physiology or Medicine 2024, press release, https://www.nobelprize.org/prizes/medicine/2024/press-release/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "'Hundreds of genes in our genome encode small RNA molecules called microRNAs ... Such a microRNA molecule can form a double-stranded structure and activate the RNA interference machinery to block protein synthesis.'",
+     "basis": "Nobel Prize in Physiology or Medicine 2006, press release, https://www.nobelprize.org/prizes/medicine/2006/press-release/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-096-3-1",
+   "primary": "2019-gs-096:3",
+   "role": "false-statement",
+   "itemText": "It can be used to develop hormone replacement therapies.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "Some diseases are treated by giving the patient a hormone that the body makes too little of. Consider the following conditions:\n\n1. Type 1 diabetes\n\n2. Hypothyroidism (underactive thyroid)\n\n3. Addison's disease\n\n4. Growth hormone deficiency in children\n\nIn how many of the above is giving the missing hormone the usual treatment?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "d",
+   "explanation": "In all four, a gland makes too little of a hormone, and the treatment is to supply it from outside.\n\n- **1 is treated this way.** In type 1 diabetes the cells of the pancreas that make **insulin** are destroyed, so insulin has to be taken every day.\n- **2 is treated this way.** The missing **thyroid hormone** is given, usually as a daily tablet of levothyroxine.\n- **3 is treated this way.** In Addison's disease the outer part (cortex) of the adrenal glands makes too little **cortisol** and related hormones. Medicines replace them.\n- **4 is treated this way.** The pituitary gland makes too little **growth hormone**, so the child is given it as injections.\n\nSome of these hormones, such as human insulin, are now made by genetically engineered bacteria.\n\n*Made from statement 3 of UPSC 2019 GS Q96.*",
+   "facts": [
+    {
+     "claim": "In type 1 diabetes the immune system destroys the cells of the pancreas that make insulin; most people with it need to take insulin every day.",
+     "basis": "US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), 'Type 1 Diabetes', https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes (opened 24 December 2026)"
+    },
+    {
+     "claim": "Hypothyroidism is treated by replacing the hormones that the thyroid can no longer make, with levothyroxine.",
+     "basis": "NIDDK page on hypothyroidism, https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism (opened 24 December 2026)"
+    },
+    {
+     "claim": "Adrenal insufficiency, including Addison's disease, is treated with medicines that replace the hormones the body is not making, such as cortisol.",
+     "basis": "NIDDK, 'Adrenal Insufficiency & Addison's Disease', https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease (opened 24 December 2026)"
+    },
+    {
+     "claim": "In growth hormone deficiency the pituitary gland does not make enough growth hormone; treatment is growth hormone injections.",
+     "basis": "US National Library of Medicine, MedlinePlus, 'Growth hormone deficiency - children', https://medlineplus.gov/ency/article/001176.htm (opened 24 December 2026)"
+    },
+    {
+     "claim": "Underproduction of hormones by the adrenal cortex causes Addison's disease.",
+     "basis": "NCERT Class XI, Biology, Ch. 19 'Chemical Coordination and Integration' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/kebo119.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "Insulin for diabetes was earlier extracted from the pancreas of slaughtered cattle and pigs; human insulin is now made by genetically engineered bacteria.",
+     "basis": "NCERT Class XII, Biology, Ch. 10 'Biotechnology and its Applications' (reprint 2026-27), section 10.2.1, https://ncert.nic.in/textbook/pdf/lebo110.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-096-4-1",
+   "primary": "2019-gs-096:4",
+   "role": "true-statement",
+   "itemText": "It can be used to produce crop plants that are resistant to viral pathogens.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "stem": "Scientists have used RNA interference to protect tobacco plants from a nematode (a tiny worm) that attacks their roots. How does the protection work?",
+   "options": {
+    "a": "The plant makes RNA that silences a gene of the worm",
+    "b": "The plant makes a protein that dissolves the worm's gut",
+    "c": "The plant makes antibodies that disable the worm",
+    "d": "The plant makes an enzyme that digests the worm's skin"
+   },
+   "answer": "a",
+   "explanation": "RNA interference (RNAi) needs **double-stranded RNA** that matches the messenger RNA of the gene to be silenced.\n\nA gene of the nematode *Meloidogyne incognita* was put into the tobacco plant with the help of *Agrobacterium*, a soil bacterium. It was placed so that the plant made both the sense and the anti-sense RNA. These two paired up into double-stranded RNA. When the worm feeds on the plant, this RNA silences the matching gene of the **worm**, which cannot survive. Hence (a).\n\n- **(b)** This is closer to the way the Bt toxin acts on insects.\n- **(c)** Plants do not make antibodies of their own.\n- **(d)** RNAi does not work by producing any new protein or enzyme.\n\nRNAi is also a natural defence of plants against viruses.\n\n*Made from statement 4 of UPSC 2019 GS Q96.*",
+   "facts": [
+    {
+     "claim": "Using Agrobacterium vectors, nematode-specific genes were introduced into the tobacco host plant so that it produced both sense and anti-sense RNA; these formed dsRNA that initiated RNAi and silenced the specific mRNA of the nematode (Meloidogyne incognita), which could not survive; Bt toxin creates pores in the midgut cells of the insect.",
+     "basis": "NCERT Class XII, Biology, Ch. 10 'Biotechnology and its Applications' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/lebo110.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "RNA interference is important in the defence against viruses, particularly in lower organisms; in plants, worms and flies it protects against viral infection.",
+     "basis": "Nobel Prize in Physiology or Medicine 2006, press release, https://www.nobelprize.org/prizes/medicine/2006/press-release/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-097-a-1",
+   "primary": "2019-gs-097:a",
+   "role": "wrong-option",
+   "itemText": "‘Higgs boson particles’ were detected.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "With reference to the Higgs boson, consider the following statements:\n\n1. Photons, the particles of light, get their mass from the field linked with it.\n\n2. It was found in experiments at the Large Hadron Collider of CERN.\n\n3. Its discovery confirmed a theory that was awarded the Nobel Prize in Physics in 2013.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "b",
+   "explanation": "The Higgs boson is the visible sign of the **Higgs field**, which fills all space and gives mass to many elementary particles.\n\n- **1 is not correct.** Photons do **not** interact with the Higgs field, so they have no mass and travel at the speed of light. Electrons and quarks do interact with it. The stronger the interaction, the heavier the particle.\n- **2 is correct.** Two experiments at the Large Hadron Collider, **ATLAS** and **CMS**, announced it on 4 July 2012.\n- **3 is correct.** François Englert and Peter Higgs had put forward the theory separately in 1964. They shared the prize in 2013, after the discovery confirmed it.\n\nThe 'boson' in its name honours the Indian physicist **Satyendra Nath Bose**.\n\n*Made from option (a) of UPSC 2019 GS Q97.*",
+   "facts": [
+    {
+     "claim": "Photons do not interact with the Higgs field and therefore have no mass; electrons, quarks and bosons do; ATLAS and CMS announced the discovery on 4 July 2012 at CERN.",
+     "basis": "CERN, 'The Higgs boson', https://home.cern/science/physics/higgs-boson (opened 24 December 2026)"
+    },
+    {
+     "claim": "Englert and Higgs were jointly awarded the 2013 prize for the theory of how particles acquire mass, proposed independently in 1964 and confirmed in 2012 by the discovery of the Higgs particle at CERN's Large Hadron Collider.",
+     "basis": "Nobel Prize in Physics 2013, press release, https://www.nobelprize.org/prizes/physics/2013/press-release/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "Bosons are a class of particles named after the Indian physicist S. N. Bose.",
+     "basis": "Nobel Prize in Physics 2001, popular information, https://www.nobelprize.org/prizes/physics/2001/popular-information/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-097-b-1",
+   "primary": "2019-gs-097:b",
+   "role": "correct-option",
+   "itemText": "‘Gravitational waves’ were detected.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Gravitational-wave observatory | Location |\n|---|---|---|\n| 1. | KAGRA | Italy |\n| 2. | Virgo | Japan |\n| 3. | LIGO-India (approved, yet to be completed) | Tamil Nadu |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "None of the three pairs is correct.\n\n- **1 is not correctly matched.** **KAGRA** is in **Japan**, deep under a mountain at Kamioka.\n- **2 is not correctly matched.** **Virgo** is in **Italy**, near Pisa.\n- **3 is not correctly matched.** **LIGO-India** is to come up in **Maharashtra**. The Government of India gave the final approvals for its construction in April 2023.\n\nThe two LIGO detectors now at work are in the United States, at Hanford (Washington) and Livingston (Louisiana). Each has two arms 4 km long, set in an 'L' shape. A passing wave changes the lengths of the arms very slightly, and laser light measures the change. A detector in India, far from the others, will help to find where in the sky a wave has come from.\n\n*Made from option (b) of UPSC 2019 GS Q97.*",
+   "facts": [
+    {
+     "claim": "The Indian government granted the final approvals necessary for construction to begin on LIGO-India (news of 17 April 2023); it will be built near the city of Aundha in the Indian state of Maharashtra, with an L-shaped interferometer with 4-kilometre-long arms like the LIGO observatories in Hanford, Washington, and Livingston, Louisiana; it will join a network that includes Virgo in Italy and KAGRA in Japan and will greatly improve the pinpointing of the sources of gravitational waves.",
+     "basis": "LIGO Laboratory, Caltech, 'India Approves Construction of Its Own LIGO', 17 April 2023, https://www.ligo.caltech.edu/news/ligo20230417 (opened 24 December 2026)"
+    },
+    {
+     "claim": "KAGRA is an underground gravitational-wave telescope at the Kamioka mine, Gifu Prefecture, Japan.",
+     "basis": "Institute for Cosmic Ray Research, University of Tokyo, https://gwcenter.icrr.u-tokyo.ac.jp/en/plan (opened 24 December 2026)"
+    },
+    {
+     "claim": "The European Gravitational Observatory in Cascina, near Pisa (Italy), hosts the Virgo detector.",
+     "basis": "European Gravitational Observatory, https://www.ego-gw.it/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-097-b-2",
+   "primary": "2019-gs-097:b",
+   "role": "correct-option",
+   "itemText": "‘Gravitational waves’ were detected.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to gravitational waves, consider the following statements:\n\n1. They travel at the speed of light.\n\n2. They are a kind of electromagnetic radiation, like X-rays and radio waves.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "Gravitational waves are ripples in **space-time** itself.\n\n- **1 is correct.** Albert Einstein predicted them in 1916 from his general theory of relativity. They spread out from their source at the speed of light.\n- **2 is not correct.** Light, X-rays and radio waves are changes in electric and magnetic fields, which travel **through** space. A gravitational wave is a stretching and squeezing **of** space. So ordinary telescopes cannot detect it, and special detectors that measure tiny changes in length are needed.\n\nStrong gravitational waves come from violent events, such as the merging of two black holes or two neutron stars. They squeeze and stretch everything they pass through, but by the time they reach the Earth the effect is far too small for us to feel.\n\n*Made from option (b) of UPSC 2019 GS Q97.*",
+   "facts": [
+    {
+     "claim": "Gravitational waves are ripples in space-time caused by some of the most violent and energetic processes in the Universe, predicted by Einstein in 1916 in his general theory of relativity, and travel at the speed of light.",
+     "basis": "LIGO Laboratory, Caltech, 'What are Gravitational Waves?', https://www.ligo.caltech.edu/page/what-are-gw (Internet Archive copy opened 24 December 2026)"
+    },
+    {
+     "claim": "Gravitational waves squeeze and stretch anything in their path as they pass by.",
+     "basis": "NASA Space Place, 'What Is a Gravitational Wave?', https://spaceplace.nasa.gov/gravitational-waves/en/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "Gravitational waves are not electromagnetic waves.",
+     "basis": "Institute for Cosmic Ray Research, University of Tokyo, KAGRA project page, https://gwcenter.icrr.u-tokyo.ac.jp/en/plan (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-097-c-1",
+   "primary": "2019-gs-097:c",
+   "role": "wrong-option",
+   "itemText": "Possibility of inter-galactic space travel through ‘wormhole’ was confirmed.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "direct",
+   "stem": "In physics, the term 'Einstein-Rosen bridge' is used for",
+   "options": {
+    "a": "an imagined tunnel joining two distant regions of space-time",
+    "b": "the outer boundary of a black hole, from which light cannot escape",
+    "c": "the bending of light when it passes close to a heavy star",
+    "d": "the disc of hot gas that swirls around a black hole"
+   },
+   "answer": "a",
+   "explanation": "An **Einstein-Rosen bridge** is the scientific name for a **wormhole**: a tunnel through space-time that would link two far-apart regions. Albert Einstein and Nathan Rosen described it in 1935, using the equations of general relativity. Hence (a).\n\nWormholes remain an idea on paper: **none has ever been observed**.\n\n- **(b)** This is the **event horizon**.\n- **(c)** This is **gravitational lensing**, which has been observed many times and also comes from general relativity.\n- **(d)** This is the **accretion disc**. It lies outside the event horizon, so its light can reach us.\n\nIn 2022, scientists reported copying some features of a wormhole on a quantum computer. It was a calculation; no real wormhole was made.\n\n*Made from option (c) of UPSC 2019 GS Q97.*",
+   "facts": [
+    {
+     "claim": "Wormholes are bridges between two remote regions in spacetime; they have not been observed experimentally; in 1935 Einstein and Rosen described them, and researchers call wormholes Einstein-Rosen bridges; in 2022 wormhole dynamics were studied on a quantum computer.",
+     "basis": "Caltech news, 'Physicists Observe Wormhole Dynamics Using a Quantum Computer', https://www.caltech.edu/about/news/physicists-observe-wormhole-dynamics-using-a-quantum-computer (opened 24 December 2026)"
+    },
+    {
+     "claim": "A. Einstein and N. Rosen, 'The Particle Problem in the General Theory of Relativity', 1935, which introduced the 'bridge'.",
+     "basis": "Physical Review 48, 73, https://journals.aps.org/pr/abstract/10.1103/PhysRev.48.73 (opened 24 December 2026)"
+    },
+    {
+     "claim": "The event horizon is the boundary from which light cannot escape; the accretion disk is the hot, bright, spinning disk of gas around a black hole.",
+     "basis": "NASA Science, 'Anatomy' of black holes, https://science.nasa.gov/universe/black-holes/anatomy/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-097-d-1",
+   "primary": "2019-gs-097:d",
+   "role": "wrong-option",
+   "itemText": "It enabled the scientists to understand ‘singularity’.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "space",
+   "format": "statements-code",
+   "stem": "With reference to black holes, consider the following statements:\n\n1. Light that has crossed the event horizon of a black hole cannot come out again.\n\n2. Gas swirling around a black hole can shine brightly.\n\n3. General relativity predicts a point of infinite density at the centre of a black hole.\n\n4. The first image of a black hole, released in 2019, was of the one at the centre of the Milky Way.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1, 2 and 3 only",
+    "b": "1, 2 and 4 only",
+    "c": "3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "answer": "a",
+   "explanation": "A black hole is dark, but what surrounds it can be seen.\n\n- **1 is correct.** Inside the **event horizon**, even light, the fastest thing there is, cannot escape.\n- **2 is correct.** Gas falling towards a black hole forms a hot, bright **accretion disc** outside the horizon. This is how a black hole, which gives out no light itself, can be noticed.\n- **3 is correct.** This point is called the **singularity**. Scientists do not know if it really exists, or if it only shows that the theory breaks down there.\n- **4 is not correct.** The 2019 image showed the black hole at the centre of another galaxy, **Messier 87 (M87)**, about 55 million light-years away. The image of our own galaxy's black hole, Sagittarius A*, came in 2022.\n\nBoth images were made by the Event Horizon Telescope, a network of radio telescopes across the world.\n\n*Made from option (d) of UPSC 2019 GS Q97.*",
+   "facts": [
+    {
+     "claim": "Whatever passes into the event horizon is doomed to stay inside it, even light; the accretion disk is the main light source from a black hole; general relativity predicts that the very centre of a black hole contains a point where matter is crushed to infinite density, and it is not known whether the singularity is physical or purely mathematical.",
+     "basis": "NASA Science, 'Anatomy' of black holes, https://science.nasa.gov/universe/black-holes/anatomy/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "The first image of a black hole, released on 10 April 2019 by the Event Horizon Telescope, shows the black hole at the centre of Messier 87, 55 million light-years from Earth.",
+     "basis": "European Southern Observatory, eso1907, https://www.eso.org/public/news/eso1907/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "The first image of the black hole at the heart of the Milky Way, Sagittarius A*, was released in May 2022 by the Event Horizon Telescope.",
+     "basis": "European Southern Observatory, eso2208, https://www.eso.org/public/news/eso2208-eht-mw/ (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-098-1-1",
+   "primary": "2019-gs-098:1",
+   "role": "false-statement",
+   "itemText": "Genetic predisposition of some people",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "A bacterium that is killed by an antibiotic can become resistant to it by receiving something from another bacterium. What does it receive?",
+   "options": {
+    "a": "Antibodies made by the other bacterium",
+    "b": "A plasmid, which is a small circle of DNA",
+    "c": "A thicker outer coat made by the other bacterium",
+    "d": "Some of the antibiotic, in a weaker form"
+   },
+   "answer": "b",
+   "explanation": "Resistance is a property of the **bacterium**, not of the person who is ill. Bacteria can become resistant in two main ways: by a chance change (mutation) in their own DNA, or by receiving a resistance gene from another bacterium.\n\nMany such genes lie on **plasmids**, which are small circles of DNA separate from the main chromosome. A plasmid can be copied and passed from one bacterium to another. In this way resistance can spread fast. Hence (b).\n\n- **(a)** Antibodies are made by the immune system of animals, not by bacteria.\n- **(c)** Bacteria do not hand over a ready-made coat.\n- **(d)** Resistance comes from a gene, not from a dose of the drug.\n\nPlasmids are also used in genetic engineering as carriers (vectors) of genes.\n\n*Made from statement 1 of UPSC 2019 GS Q98.*",
+   "facts": [
+    {
+     "claim": "A plasmid is a small circular DNA molecule found in bacteria, separate from chromosomal DNA; some of its genes are associated with antibiotic resistance and can be passed from one cell to another; scientists splice genes they want to study into plasmids.",
+     "basis": "US National Human Genome Research Institute, 'Plasmid', https://www.genome.gov/genetics-glossary/Plasmid (opened 24 December 2026)"
+    },
+    {
+     "claim": "Resistance can spread among germs through mobile genetic elements.",
+     "basis": "US Centers for Disease Control and Prevention, 'Causes of Antimicrobial Resistance', https://www.cdc.gov/antimicrobial-resistance/causes/index.html (Internet Archive copy opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-098-2-1",
+   "primary": "2019-gs-098:2",
+   "role": "true-statement",
+   "itemText": "Taking incorrect doses of antibiotics to cure diseases",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to the World Health Organization's 'AWaRe' classification of antibiotics, consider the following statements:\n\n1. Antibiotics of the 'Access' group are to be used only when all others have failed.\n\n2. Antibiotics of the 'Reserve' group are meant for serious infections by bacteria that resist many other antibiotics.\n\n3. A United Nations declaration of 2024 aims that at least 70 per cent of the antibiotics used for human health should come from the 'Watch' group.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "1 and 3 only",
+    "d": "2 and 3 only"
+   },
+   "answer": "b",
+   "explanation": "AWaRe stands for **Access, Watch, Reserve**. WHO made the list in 2017 to help countries use antibiotics carefully, and updates it every two years.\n\n- **1 is not correct.** **Access** antibiotics are first choices for many common infections, because the chance of resistance is lower with them. They should be widely available.\n- **2 is correct.** **Reserve** antibiotics are kept for serious, life-threatening infections by bacteria that resist many Access and Watch antibiotics.\n- **3 is not correct.** The target of 70 per cent is for the **Access** group. It is in the political declaration on antimicrobial resistance adopted at the UN General Assembly in September 2024. **Watch** antibiotics carry a higher risk of resistance, so their use should be limited.\n\n*Made from statement 2 of UPSC 2019 GS Q98.*",
+   "facts": [
+    {
+     "claim": "Access group antibiotics have generally lower resistance potential and are recommended as essential first- or second-choice options; Watch group antibiotics have higher resistance potential and their use should be limited; Reserve group antibiotics should be reserved for serious infections by bacteria resistant to a large number of Access and Watch antibiotics.",
+     "basis": "AWaRe classification, 'Groups', https://aware.essentialmeds.org/groups (opened 24 December 2026)"
+    },
+    {
+     "claim": "AWaRe was developed by WHO in 2017 and is updated every 2 years.",
+     "basis": "WHO, 'The selection and use of essential medicines, 2025: WHO AWaRe classification of antibiotics', https://www.who.int/publications/i/item/B09489 (opened 24 December 2026)"
+    },
+    {
+     "claim": "The 2024 political declaration sets a target that at least 70% of antibiotics used for human health globally should belong to the WHO Access group.",
+     "basis": "WHO news release, 26 September 2024, https://www.who.int/news/item/26-09-2024-world-leaders-commit-to-decisive-action-on-antimicrobial-resistance (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-098-3-1",
+   "primary": "2019-gs-098:3",
+   "role": "true-statement",
+   "itemText": "Using antibiotics in livestock farming",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "direct",
+   "stem": "In 2019, the Government of India prohibited the drug 'colistin' for animals raised for food, poultry and fish farming, because its use in them could harm people. Colistin matters to human health because it is",
+   "options": {
+    "a": "a hormone that raises milk yield and passes into the milk",
+    "b": "a painkiller that damages the kidneys of birds",
+    "c": "a last-resort antibiotic for drug-resistant infections",
+    "d": "a colouring agent in feed that can cause cancer"
+   },
+   "answer": "c",
+   "explanation": "**Colistin** is an old antibiotic of the polymyxin group. Doctors now fall back on it as a **last resort**, when infections in people do not respond to other antibiotics. If it is given widely to animals, bacteria that resist it can multiply and reach people, and this last option would be lost. Hence (c).\n\nThe government prohibited its manufacture, sale and distribution for food-producing animals, poultry, aqua farming and animal feed supplements in July 2019, under the Drugs and Cosmetics Act, 1940.\n\n- **(a)**, **(b)** and **(d)** Colistin is not a hormone, a painkiller or a colouring agent. It acts only against bacteria.\n\n*Made from statement 3 of UPSC 2019 GS Q98.*",
+   "facts": [
+    {
+     "claim": "S.O. 2607(E) of 19 July 2019: as the use of Colistin and its formulations for food producing animals, poultry, aqua farming and animal feed supplements 'is likely to involve risk to human beings', the Central Government, under section 26A of the Drugs and Cosmetics Act, 1940, prohibits the manufacture, sale and distribution of 'Colistin and its formulations for food producing animals, poultry, aqua farming and animal feed supplements'.",
+     "basis": "Gazette of India notification, Ministry of Health and Family Welfare, on the CDSCO site, https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/SO2607.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "Polymyxins (also known as colistin) are among the antibiotics essential as last-resort treatments for multidrug-resistant infections in humans; overuse in animals contributes to resistance.",
+     "basis": "WHO news release, 7 November 2017, https://www.who.int/news/item/07-11-2017-stop-using-antibiotics-in-healthy-animals-to-prevent-the-spread-of-antibiotic-resistance (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-098-4-1",
+   "primary": "2019-gs-098:4",
+   "role": "false-statement",
+   "itemText": "Multiple chronic diseases in some people",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "Consider the following chronic (long-lasting) diseases:\n\n1. Leprosy\n\n2. Lymphatic filariasis (elephantiasis)\n\n3. Chronic hepatitis C\n\nHow many of the above are non-communicable diseases?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "d",
+   "explanation": "'Chronic' tells how **long** a disease lasts. 'Communicable' tells whether it is caused by a germ or parasite that can **spread**. All three diseases last for years, and all three spread.\n\n- **1 is communicable.** Leprosy is caused by the bacterium *Mycobacterium leprae*. It spreads through droplets from the nose and mouth, during close and frequent contact with an untreated person.\n- **2 is communicable.** Lymphatic filariasis is caused by thread-like worms, which are carried from person to person by mosquitoes.\n- **3 is communicable.** Hepatitis C is caused by a virus that spreads through infected blood.\n\nSo none of them is non-communicable. The four main groups of non-communicable diseases are heart and blood vessel diseases, cancers, chronic respiratory diseases and diabetes.\n\n*Made from statement 4 of UPSC 2019 GS Q98.*",
+   "facts": [
+    {
+     "claim": "Leprosy is a chronic infectious disease caused by Mycobacterium leprae, transmitted via droplets from the nose and mouth during close and frequent contact with untreated cases.",
+     "basis": "WHO fact sheet, 'Leprosy', https://www.who.int/news-room/fact-sheets/detail/leprosy (opened 24 December 2026)"
+    },
+    {
+     "claim": "Lymphatic filariasis is caused by filarial parasites (thread-like roundworms) transmitted to humans through mosquitoes and has chronic manifestations.",
+     "basis": "WHO fact sheet, 'Lymphatic filariasis', https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (opened 24 December 2026)"
+    },
+    {
+     "claim": "Hepatitis C is caused by a bloodborne virus and can be a chronic, long-term illness.",
+     "basis": "WHO fact sheet, 'Hepatitis C', https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (opened 24 December 2026)"
+    },
+    {
+     "claim": "The main noncommunicable diseases are cardiovascular diseases, cancers, chronic respiratory diseases and diabetes.",
+     "basis": "WHO fact sheet, 'Noncommunicable diseases', https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-099-a-1",
+   "primary": "2019-gs-099:a",
+   "role": "correct-option",
+   "itemText": "A molecular scissors used in targeted gene editing",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-code",
+   "stem": "With reference to 'DRR Rice 100 (Kamala)' and 'Pusa DST Rice 1', two rice varieties announced in India in 2025, consider the following statements:\n\n1. Both were developed by genome editing, without adding any foreign DNA.\n\n2. DRR Rice 100 was developed from the popular variety Samba Mahsuri.\n\n3. Pusa DST Rice 1 was developed by the Indian Agricultural Research Institute, New Delhi.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "These are India's first genome-edited rice varieties, developed by institutes of the Indian Council of Agricultural Research (ICAR) and announced in May 2025.\n\n- **1 is correct.** A CRISPR-Cas tool was used to make small, exact changes in the plant's **own** genes. A genetically modified crop such as Bt cotton is different, as it carries a gene from another organism.\n- **2 is correct.** The Indian Institute of Rice Research, Hyderabad, developed DRR Rice 100 from Samba Mahsuri (BPT 5204). ICAR reports more grains in each ear and earlier ripening than the parent.\n- **3 is correct.** The Indian Agricultural Research Institute (IARI), New Delhi, developed it from the variety MTU 1010. ICAR reports that it yields more than MTU 1010 in saline and alkaline soils.\n\nSome groups have questioned how large these gains are; ICAR stands by the results of its trials.\n\n*Made from option (a) of UPSC 2019 GS Q99.*",
+   "facts": [
+    {
+     "claim": "ICAR has developed India's first genome-edited rice varieties, DRR Rice 100 (Kamala) and Pusa DST Rice 1, using CRISPR-Cas genome editing, 'which makes precise changes in the organism's genetic material without adding foreign DNA'; DRR Rice 100 was developed by ICAR-IIRR, Hyderabad, based on Samba Mahsuri (BPT 5204), to increase the number of grains per panicle, and matures earlier; Pusa DST Rice 1 was developed by ICAR-IARI, New Delhi, based on MTU 1010, and 'can increase yields ... in saline and alkaline soils'.",
+     "basis": "PIB, Ministry of Agriculture and Farmers Welfare, 4 May 2025, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802 (opened 24 December 2026)"
+    },
+    {
+     "claim": "The same account of the two varieties, their institutes and their parent varieties.",
+     "basis": "ICAR, 'Union Agriculture Minister Shri Shivraj Singh Chouhan Announces Two Genome-Edited Rice Varieties Developed in India', https://icar.org.in/union-agriculture-minister-shri-shivraj-singh-chouhan-announces-two-genome-edited-rice-varieties (opened 24 December 2026)"
+    },
+    {
+     "claim": "In reply to an analysis by 'The Coalition for a GM-Free India', ICAR states that in its co-ordinated trials Pusa DST-1 yielded as much as its parent MTU 1010 under normal conditions and significantly more under saline and alkaline conditions in the target zone, and that DRR Dhan 100 (Kamala) yielded more than Samba Mahsuri and matured earlier (by 5 to 12 days in the trials it cites for the variety's target zone).",
+     "basis": "ICAR response, November 2025, hosted by PIB, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251126707201.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-099-c-1",
+   "primary": "2019-gs-099:c",
+   "role": "wrong-option",
+   "itemText": "A gene that makes plants pest-resistant",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "statements-how-many",
+   "stem": "Consider the following statements about Bt brinjal:\n\n1. It was developed to resist an insect that bores into the shoots and fruit.\n\n2. The gene added to it was taken from a bacterium.\n\n3. Farmers in Bangladesh have been allowed to grow it.\n\nHow many of the above statements are correct?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "c",
+   "explanation": "Bt brinjal is a genetically modified brinjal that makes its own protection against an insect.\n\n- **1 is correct.** The caterpillar of the **fruit and shoot borer** makes tunnels in the shoots and fruit of brinjal and causes heavy loss. Farmers often spray insecticides many times against it.\n- **2 is correct.** The gene, *cry1Ac*, comes from the soil bacterium ***Bacillus thuringiensis***, from which 'Bt' gets its name. Bt cotton also uses it.\n- **3 is correct.** Bangladesh approved four varieties in October 2013, and farmers received the first seedlings in January 2014.\n\nSo all three are correct.\n\nThe plant was first developed in India by the seed company Mahyco. The Genetic Engineering Appraisal Committee (GEAC) cleared it in 2009, but in 2010 the Government of India placed a **moratorium** on its commercial cultivation.\n\n*Made from option (c) of UPSC 2019 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Mahyco used a Bacillus thuringiensis cry1Ac gene to make brinjal resistant to the eggplant fruit and shoot borer; Bangladesh granted approval for four varieties on 30 October 2013 and seedlings were distributed to farmers on 22 January 2014.",
+     "basis": "Shelton et al., 'Bt Eggplant Project in Bangladesh', Frontiers in Bioengineering and Biotechnology, 2018, https://www.frontiersin.org/articles/10.3389/fbioe.2018.00106/full (opened 24 December 2026)"
+    },
+    {
+     "claim": "The Government of Bangladesh granted approval for the release of four Bt brinjal lines on 30 October 2013, and seedlings were distributed to 20 farmers on 22 January 2014.",
+     "basis": "Shelton et al., 'Bt Brinjal in Bangladesh: The First Genetically Engineered Food Crop in a Developing Country', Cold Spring Harbor Perspectives in Biology, 2019, PMC6771371, https://pmc.ncbi.nlm.nih.gov/articles/PMC6771371/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "Four Bt brinjal varieties (BARI Bt Begun-1 to 4) were approved for cultivation by the National Committee on Biosafety of Bangladesh in October 2013; the number of farmers growing them, as counted by Bangladesh's agricultural agencies, rose from 20 in 2013-14 to several thousand by 2016-17; Mahyco developed Bt brinjal with the cry1Ac gene to control the fruit and shoot borer.",
+     "basis": "'Impact of Bt Brinjal Cultivation in the Market Value Chain in Five Districts of Bangladesh', Frontiers in Bioengineering and Biotechnology, May 2020, PMC7263058, https://pmc.ncbi.nlm.nih.gov/articles/PMC7263058/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "Bt brinjal developed by Mahyco was approved by GEAC in 2009, and no further action on commercialisation has been taken.",
+     "basis": "PIB, Ministry of Agriculture and Farmers Welfare, 15 September 2020, https://pib.gov.in/PressReleasePage.aspx?PRID=1654492 (opened 24 December 2026)"
+    },
+    {
+     "claim": "'The Government of India has taken a decision to impose moratorium only on commercial cultivation of Bt brinjal.'",
+     "basis": "PIB, Ministry of Science and Technology, 15 April 2010, https://pib.gov.in/newsite/PrintRelease.aspx?relid=60381 (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-099-d-1",
+   "primary": "2019-gs-099:d",
+   "role": "wrong-option",
+   "itemText": "A herbicidal substance synthesized in genetically modified crops",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biotechnology",
+   "format": "direct",
+   "stem": "Many genetically modified crops grown abroad are able to survive spraying with the weedkiller glyphosate. How does glyphosate kill ordinary plants?",
+   "options": {
+    "a": "It blocks an enzyme that plants need to make some amino acids",
+    "b": "It breaks up the green chlorophyll of the leaves when the sun shines",
+    "c": "It stops the roots from taking up water",
+    "d": "It dissolves the waxy layer on the leaves"
+   },
+   "answer": "a",
+   "explanation": "Glyphosate enters through the leaves and moves through the whole plant. There it blocks an enzyme called **EPSP synthase**. Without this enzyme the plant cannot make certain **amino acids**, which are the building blocks of proteins, and it dies. Hence (a).\n\nCrops made tolerant to glyphosate, such as some kinds of soybean, maize, cotton and canola, are not harmed by it. The farmer can therefore spray the field and kill only the weeds.\n\n- **(b)**, **(c)** and **(d)** None of these is the way glyphosate works.\n\nThe path that the enzyme belongs to is found in plants and some microbes, but **not in humans and other mammals**.\n\n*Made from option (d) of UPSC 2019 GS Q99.*",
+   "facts": [
+    {
+     "claim": "Glyphosate disrupts the shikimic acid pathway by inhibiting the enzyme EPSP synthase, which reduces aromatic amino acids vital for protein synthesis and plant growth; the pathway is specific to plants and some microorganisms and absent in mammals; glyphosate-tolerant soybeans, corn, cotton and canola exist.",
+     "basis": "US National Pesticide Information Center (Oregon State University and US EPA), 'Glyphosate Technical Fact Sheet', http://npic.orst.edu/factsheets/archive/glyphotech.html (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-100-a-1",
+   "primary": "2019-gs-100:a",
+   "role": "wrong-option",
+   "itemText": "Hepatitis B virus is transmitted much like HIV.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Type of viral hepatitis | Main way in which it spreads |\n|---|---|---|\n| 1. | Hepatitis A | Contaminated food and water |\n| 2. | Hepatitis B | Contaminated drinking water |\n| 3. | Hepatitis C | Contaminated food |\n| 4. | Hepatitis E | Transfusion of blood |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "a",
+   "explanation": "The hepatitis viruses fall into two groups by the way they spread: **A and E through the mouth**, and **B and C through blood**.\n\n- **1 is correctly matched.** Hepatitis A spreads when a person takes food or water dirtied by the stools of an infected person.\n- **2 is not correctly matched.** Hepatitis B spreads through **infected blood and other body fluids**, and from mother to child at birth.\n- **3 is not correctly matched.** Hepatitis C spreads through **infected blood**, for example by unsafe injections.\n- **4 is not correctly matched.** Hepatitis E spreads mainly through **contaminated drinking water**.\n\nSo only one pair is correct. Hepatitis D also spreads through blood and body fluids, but it can infect only a person who has hepatitis B.\n\n*Made from option (a) of UPSC 2019 GS Q100.*",
+   "facts": [
+    {
+     "claim": "The hepatitis A virus is transmitted through ingestion of contaminated food and water or direct contact with an infectious person.",
+     "basis": "WHO fact sheet, 'Hepatitis A', https://www.who.int/news-room/fact-sheets/detail/hepatitis-a (opened 24 December 2026)"
+    },
+    {
+     "claim": "Hepatitis B spreads from mother to child at birth, in early childhood, and through infected blood and body fluids.",
+     "basis": "WHO fact sheet, 'Hepatitis B', https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (opened 24 December 2026)"
+    },
+    {
+     "claim": "Hepatitis C is spread through contact with infected blood, for example by unsafe injections.",
+     "basis": "WHO fact sheet, 'Hepatitis C', https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (opened 24 December 2026)"
+    },
+    {
+     "claim": "Hepatitis E is transmitted mainly through contaminated drinking water.",
+     "basis": "WHO fact sheet, 'Hepatitis E', https://www.who.int/news-room/fact-sheets/detail/hepatitis-e (opened 24 December 2026)"
+    },
+    {
+     "claim": "Hepatitis D virus requires hepatitis B virus for its replication; it is transmitted through contact with infected blood and body fluids.",
+     "basis": "WHO fact sheet, 'Hepatitis D', https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  },
+  {
+   "id": "op-2019-gs-100-b-1",
+   "primary": "2019-gs-100:b",
+   "role": "correct-option",
+   "itemText": "Hepatitis B, unlike Hepatitis C, does not have a vaccine.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-how-many",
+   "stem": "The 'pentavalent' vaccine given to infants under India's Universal Immunisation Programme protects against five diseases with one injection. Consider the following diseases:\n\n1. Hepatitis B\n\n2. Measles\n\n3. Diphtheria\n\n4. Poliomyelitis\n\nHow many of the above are among the five?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "Only three",
+    "d": "All four"
+   },
+   "answer": "b",
+   "explanation": "The five are **diphtheria, pertussis (whooping cough), tetanus, hepatitis B** and disease caused by the bacterium ***Haemophilus influenzae* type b (Hib)**, such as pneumonia and meningitis.\n\n- **1 is among the five.**\n- **2 is not.** Children are protected against measles by a separate vaccine, usually given together with the one for rubella.\n- **3 is among the five.** Diphtheria, pertussis and tetanus made up the older DPT vaccine, to which the other two were added.\n- **4 is not.** Polio vaccine is given separately, as drops or as an injection.\n\nSo two are among the five. Combining vaccines means fewer injections for the child and fewer visits for the family.\n\n*Made from option (b) of UPSC 2019 GS Q100.*",
+   "facts": [
+    {
+     "claim": "The pentavalent vaccine protects against five major diseases: diphtheria, tetanus, pertussis, hepatitis B and Haemophilus influenzae type b (Hib).",
+     "basis": "Gavi, the Vaccine Alliance, 'Pentavalent vaccine support', https://www.gavi.org/our-work/vaccine-portfolio/pentavalent (opened 24 December 2026)"
+    },
+    {
+     "claim": "The vaccines given under India's Universal Immunisation Programme include 'Pentavalent - DPT + Hepatitis B + Haemophilus Influenzae type b'; the measles-rubella (MR) vaccine, the oral polio vaccine and the inactivated polio vaccine are separate vaccines in its schedule.",
+     "basis": "Press Information Bureau, Government of India, backgrounder 'Celebrating the Power of Vaccines', 17 March 2026, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-100-b-2",
+   "primary": "2019-gs-100:b",
+   "role": "correct-option",
+   "itemText": "Hepatitis B, unlike Hepatitis C, does not have a vaccine.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "With reference to hepatitis C, consider the following statements:\n\n1. It spreads mainly through contact with infected blood.\n\n2. Most patients can be cured of it with medicines taken by mouth.\n\n3. The Nobel Prize in Physiology or Medicine for 2020 was given for the discovery of the virus that causes it.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "Hepatitis C is a blood-borne infection of the liver that can now be cured.\n\n- **1 is correct.** Unsafe injections, untested blood for transfusion and shared needles are common ways in which it spreads. It does **not** spread through food, water or casual contact such as hugging.\n- **2 is correct.** Medicines called **direct-acting antivirals**, taken for about 12 to 24 weeks, can cure more than 95 per cent of patients.\n- **3 is correct.** Harvey Alter, Michael Houghton and Charles Rice shared the prize. Their work explained cases of hepatitis after blood transfusion that were due to neither the A nor the B virus, and made it possible to test donated blood.\n\nMany people do not know that they have the infection, as it may show no signs for years. India's National Viral Hepatitis Control Programme offers free testing and medicines for it.\n\n*Made from option (b) of UPSC 2019 GS Q100.*",
+   "facts": [
+    {
+     "claim": "Hepatitis C is spread through contact with infected blood and not through breast milk, food, water or casual contact; short-course oral direct-acting antivirals (usually 12 to 24 weeks) can cure more than 95% of persons.",
+     "basis": "WHO fact sheet, 'Hepatitis C', https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (opened 24 December 2026)"
+    },
+    {
+     "claim": "Harvey J. Alter, Michael Houghton and Charles M. Rice received the 2020 prize for the discovery of Hepatitis C virus, which revealed the cause of the remaining cases of chronic blood-borne hepatitis and made blood tests possible.",
+     "basis": "Nobel Prize in Physiology or Medicine 2020, press release, https://www.nobelprize.org/prizes/medicine/2020/press-release/ (opened 24 December 2026)"
+    },
+    {
+     "claim": "The National Viral Hepatitis Control Programme offers free drugs and diagnostics for hepatitis B and C.",
+     "basis": "National Viral Hepatitis Control Program, Ministry of Health and Family Welfare, https://nvhcp.mohfw.gov.in/about_us (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-100-c-1",
+   "primary": "2019-gs-100:c",
+   "role": "wrong-option",
+   "itemText": "Globally, the number of people infected with Hepatitis B and C viruses are several times more than those infected with HIV.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statements-code",
+   "stem": "Consider the following statements:\n\n1. In the world as a whole, more people are living with chronic hepatitis B than with chronic hepatitis C.\n\n2. India's National Viral Hepatitis Control Programme deals only with hepatitis B and C, and leaves out hepatitis A and E.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "a",
+   "explanation": "Hepatitis B and C are the two types that commonly become chronic, that is, long-lasting.\n\n- **1 is correct.** By the World Health Organization's estimates, well over **200 million** people are living with chronic hepatitis B, against about **50 million** with chronic hepatitis C. One reason is that a baby infected with the B virus almost always goes on to have it for life.\n- **2 is not correct.** The programme, launched on World Hepatitis Day (28 July) in **2018**, covers hepatitis **A, B, C and E**. It aims to eliminate hepatitis C from the country by 2030, to reduce deaths and liver damage caused by B and C, and to bring down the harm done by A and E.\n\nFree medicines and tests under the programme are for hepatitis B and C. Hepatitis A and E are usually short illnesses.\n\n*Made from option (c) of UPSC 2019 GS Q100.*",
+   "facts": [
+    {
+     "claim": "240 million people were living with chronic hepatitis B infection in 2024; infection in infancy and early childhood leads to chronic hepatitis in about 95% of cases.",
+     "basis": "WHO fact sheet, 'Hepatitis B', https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (opened 24 December 2026)"
+    },
+    {
+     "claim": "An estimated 47 million people have chronic hepatitis C virus infection.",
+     "basis": "WHO fact sheet, 'Hepatitis C', https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (opened 24 December 2026)"
+    },
+    {
+     "claim": "The programme was launched on 28 July 2018; it aims at elimination of hepatitis C by 2030, reduction in illness and deaths associated with hepatitis B and C, and reduction of the risk, illness and deaths due to hepatitis A and E; it offers free drugs and diagnostics for hepatitis B and C and management of A and E.",
+     "basis": "National Viral Hepatitis Control Program, Ministry of Health and Family Welfare, https://nvhcp.mohfw.gov.in/about_us (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  },
+  {
+   "id": "op-2019-gs-100-d-1",
+   "primary": "2019-gs-100:d",
+   "role": "wrong-option",
+   "itemText": "Some of those infected with Hepatitis B and C viruses do not show the symptoms for many years.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "biology-health",
+   "format": "statement-reason",
+   "stem": "Consider the following statements:\n\n**Statement I:**  \nMost adults who catch hepatitis B remain infected with the virus for the rest of their lives.\n\n**Statement II:**  \nLong-lasting hepatitis B infection can lead to cirrhosis (scarring) and cancer of the liver.\n\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   },
+   "answer": "d",
+   "explanation": "What happens after a hepatitis B infection depends mainly on the **age** at which it is caught.\n\n- **Statement I is not correct.** When adults catch it, the infection becomes chronic (long-lasting) in **less than 5 per cent** of cases. In most adults the body gets rid of the virus. It is in babies and young children that the infection becomes chronic, in about 95 per cent of cases.\n- **Statement II is correct.** Chronic infection can slowly damage the liver, often without any symptoms for years. Most deaths due to hepatitis B are from cirrhosis and liver cancer.\n\nThis is why the vaccine is given to a baby **as soon as possible after birth**, preferably within 24 hours. The hepatitis B vaccine thus also protects against a kind of cancer.\n\n*Made from option (d) of UPSC 2019 GS Q100.*",
+   "facts": [
+    {
+     "claim": "Hepatitis B infection acquired in adulthood leads to chronic hepatitis in less than 5% of cases, whereas infection in infancy and early childhood leads to chronic hepatitis in about 95% of cases; deaths are mostly from cirrhosis and hepatocellular carcinoma; the vaccine should be given as soon as possible after birth, preferably within 24 hours.",
+     "basis": "WHO fact sheet, 'Hepatitis B', https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  }
+ ],
+ "skipped": [
+  {
+   "key": "2019-gs-043:2",
+   "reason": "Tests the same fact as the source question itself (lower carbon dioxide and hydrocarbon emissions). The other three H-CNG items already carry a question each, and nothing further that could be grounded was left to ask."
+  },
+  {
+   "key": "2019-gs-091:3",
+   "reason": "Same idea (what augmented reality is) as the question made from statement 1 of this question, which lists this item in alsoUses."
+  },
+  {
+   "key": "2019-gs-099:b",
+   "reason": "critic dropped op-2019-gs-099-b-1: Mostly repeats the 2020 draft's op-2020-gs-041-3-1 (a biosensor has a biological part and a transducer; glucose monitors use enzymes): the newer paper's question stays. Its key also rested on one review paper."
+  }
+ ],
+ "splitItems": []
+}

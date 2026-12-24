@@ -1,0 +1,278 @@
+[
+ {
+  "id": "op-2020-gs-058-4-1",
+  "reason": "checker rejected: Drift from its item. The item is 'The growth rate in rural employment decreased' (statement 4 of UPSC 2020 GS Q58). The question only asks what 'casualisation of the workforce' means; neither the stem, the answer nor the explanation mentions the growth of employment or rural employment, so a student who studied the item gains nothing from it (the spec's spindle-whorl case). The facts in it are right (NCERT Class 11, Indian Economic Development, ch. 6, opened 24 Dec 2026). A lead-in about slower rural employment growth would bring the item in but would give away source statement 4, so no stem-level fix is fair. What would fix it: a new question on the growth of employment itself, for example what 'jobless growth' means or how employment growth compares with GDP growth after 1991 (NCERT ch. 6), written so that it does not restate source statement 4.",
+  "question": {
+   "id": "op-2020-gs-058-4-1",
+   "primary": "2020-gs-058:4",
+   "role": "true-statement",
+   "itemText": "The growth rate in rural employment decreased.",
+   "alsoUses": [],
+   "subject": "economy",
+   "topic": "poverty-employment-inclusion",
+   "format": "direct",
+   "stem": "In studies of employment in India, ‘casualisation of the workforce’ means the movement of workers from",
+   "options": {
+    "a": "self-employment and regular salaried jobs to casual wage work",
+    "b": "casual wage work to self-employment and regular salaried jobs",
+    "c": "farm work in villages to industrial work in nearby towns",
+    "d": "the formal sector of cities to the informal sector of villages"
+   },
+   "answer": "a",
+   "explanation": "**Why (a):** workers are placed in three groups by status: the self-employed, regular salaried employees and casual wage labourers. The process of moving from the first two groups to the third is called casualisation. NCERT points out that it makes workers highly vulnerable, as casual work brings neither steady income nor social security.\n\n**Why not the others:**\n- (b) is the reverse process.\n- (c) describes a shift between **sectors**, from farm to non-farm work, and not a change in the status of the worker.\n- (d) is close to \"informalisation\", which is about whether the job is in the organised sector. It is a different way of sorting workers.\n\n*Made from statement 4 of UPSC 2020 GS Q58.*",
+   "facts": [
+    {
+     "claim": "The process of moving from self-employment and regular salaried employment to casual wage work is called casualisation of the workforce, and it makes workers highly vulnerable.",
+     "basis": "NCERT Class 11, Indian Economic Development, ch. 6 (Employment: Growth, Informalisation and Other Issues), reprint 2026-27, https://ncert.nic.in/textbook/pdf/keec106.pdf (opened 24 Dec 2026)"
+    }
+   ],
+   "asOf": null
+  }
+ },
+ {
+  "id": "op-2020-gs-067-2-1",
+  "reason": "checker rejected: Blind answer disagreed (d): I took statement 3 (crude petroleum and natural gas under primary articles) to be true, as it was in the 2011-12 series, and had marked it 'to be confirmed on the web'. Pass 2 shows the key (b) is right: the Economic Adviser's FAQs on the 2022-23 series (PDF opened 24 Dec 2026, answer 11) say the 'Crude Petroleum and Natural Gas' group 'has been shifted from major group Primary Articles to Fuel and Power'; basic price 'excludes tax'; weights 22.76 / 14.11 / 63.13; 'Solar and Wind have been added under Electricity'. Nothing in the question needs changing; it fails only the blind-agreement rule, so it needs a second blind check.",
+  "question": {
+   "id": "op-2020-gs-067-2-1",
+   "primary": "2020-gs-067:2",
+   "role": "true-statement",
+   "itemText": "The WPI does not capture changes in the prices of services, which CPI does.",
+   "alsoUses": [],
+   "subject": "economy",
+   "topic": "inflation",
+   "format": "statements-code",
+   "stem": "With reference to the series of the Wholesale Price Index (WPI) in India with 2022-23 as its base year, consider the following statements:\n\n1. The prices used in it include the Goods and Services Tax.\n\n2. Manufactured products have the largest weight in it.\n\n3. Crude petroleum and natural gas are placed in the group of primary articles.\n\n4. Electricity generated from solar and wind sources is included in its basket.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 and 4 only",
+    "c": "1, 2 and 4 only",
+    "d": "2, 3 and 4 only"
+   },
+   "answer": "b",
+   "explanation": "The WPI follows the prices of goods at the stage of bulk sale. It has three major groups: primary articles, fuel and power, and manufactured products.\n\n- **1 is not correct.** It uses the **basic price**, the price received by the producer, which leaves out taxes.\n- **2 is correct.** Manufactured products have a weight of about 63 per cent, against about 23 per cent for primary articles and 14 per cent for fuel and power.\n- **3 is not correct.** That was so in the earlier series. In the new series this group has been shifted to **fuel and power**, along with coal, electricity and petroleum products.\n- **4 is correct.** New sources of energy, such as solar and wind, have been added under electricity in this series.\n\nHence only statements 2 and 4 are correct.\n\n*Made from statement 2 of UPSC 2020 GS Q67.*",
+   "facts": [
+    {
+     "claim": "Weights in WPI 2022-23: Primary Articles 22.76, Fuel & Power 14.11, Manufactured Products 63.13; Crude Petroleum and Natural Gas shifted from Primary Articles to Fuel & Power; basic price excludes tax.",
+     "basis": "Office of the Economic Adviser, FAQs on the new series of WPI (base 2022-23), https://eaindustry.nic.in/uploaded_files/wpi/WPI_FAQS.pdf (opened 24 Dec 2026)"
+    },
+    {
+     "claim": "In the WPI series with base 2022-23, new sources of energy such as solar and wind have been added under the 'Electricity' group.",
+     "basis": "Office of the Economic Adviser, FAQs on the new series of WPI (base 2022-23), https://eaindustry.nic.in/uploaded_files/wpi/WPI_FAQS.pdf (opened 24 Dec 2026), answers 11 and 16"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ },
+ {
+  "id": "op-2020-gs-072-3-1",
+  "reason": "checker rejected: ",
+  "question": {
+   "id": "op-2020-gs-072-3-1",
+   "primary": "2020-gs-072:3",
+   "role": "false-statement",
+   "itemText": "An elephant can normally go on calving till the age of 40 years only.",
+   "alsoUses": [],
+   "subject": "environment",
+   "topic": "species",
+   "format": "pairs-how-many",
+   "stem": "Consider the following pairs:\n\n|  | Elephant Reserve | State |\n|---|---|---|\n| 1. | Dandeli | Karnataka |\n| 2. | Kameng | Assam |\n| 3. | Rayala | Andhra Pradesh |\n\nHow many of the pairs given above are correctly matched?",
+   "options": {
+    "a": "Only one",
+    "b": "Only two",
+    "c": "All three",
+    "d": "None"
+   },
+   "answer": "b",
+   "explanation": "Elephant Reserves are areas of elephant habitat notified by the States under Project Elephant; they often include several protected areas.\n\n- **1 is correct.** Dandeli Elephant Reserve, around the Kali Tiger Reserve, is in **Karnataka**.\n- **2 is not correct.** Kameng is one of the two Elephant Reserves of **Arunachal Pradesh**. It touches Bhutan and connects with the Manas and Nameri landscape of Assam, which makes the pair tempting.\n- **3 is correct.** Rayala Elephant Reserve, in **Andhra Pradesh**, has the corridor joining the Koundinya Wildlife Sanctuary to the Sri Venkateswara National Park.\n\nSo two pairs are correctly matched.\n\n*Made from statement 3 of UPSC 2020 GS Q72.*",
+   "facts": [
+    {
+     "claim": "Kali Tiger Reserve (Dandeli Elephant Reserve) is in Karnataka; Arunachal Pradesh has two designated Elephant Reserves, Kameng and South Arunachal Pradesh, Kameng sharing its boundary with Bhutan in the north and with Manas and Nameri Tiger Reserves in the south; in Andhra Pradesh the Rayala Elephant Reserve corridor connects Koundinya Wildlife Sanctuary to Sri Venkateswara National Park.",
+     "basis": "Wildlife Institute of India, 'Status of Elephants in India: DNA based Synchronous All India population estimation of elephants (SAIEE) 2021-2025', https://wii.gov.in/uploads/media/pdf/announcements/elephant%20estimation_2021-25.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ },
+ {
+  "id": "op-2020-gs-086-2-1",
+  "reason": "checker rejected: ",
+  "question": {
+   "id": "op-2020-gs-086-2-1",
+   "primary": "2020-gs-086:2",
+   "role": "false-statement",
+   "itemText": "Green-gram alone accounts for nearly half of pulse production.",
+   "alsoUses": [],
+   "subject": "geography",
+   "topic": "india-resources-agriculture",
+   "format": "statements-code",
+   "stem": "With reference to the Mission for Aatmanirbharta in Pulses, approved by the Union Cabinet in October 2025, consider the following statements:\n\n1. It provides for the procurement of tur, urad and masoor from registered farmers at the Minimum Support Price for four years.\n\n2. It is to be implemented over six years, from 2025-26 to 2030-31.\n\n3. It aims to bring rice fallow land under pulses.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "answer": "d",
+   "explanation": "India is the largest producer as well as the largest consumer of pulses, yet it has to import them. The Mission aims to close this gap.\n\n- **1 is correct.** For four years, NAFED and NCCF are to procure at the Minimum Support Price all the **tur (arhar), urad and masoor** offered by registered farmers in the participating States.\n- **2 is correct.** It runs for six years, with an outlay of Rs 11,440 crore. Its target is a production of 350 lakh tonnes by 2030-31.\n- **3 is correct.** The area under pulses is to grow through rice fallows and other land that can be diversified, helped by free seed kits.\n\nSo all three are correct. Gram and tur, not green gram, are the main pulses grown in India.\n\n*Made from statement 2 of UPSC 2020 GS Q86.*",
+   "facts": [
+    {
+     "claim": "The Union Cabinet approved the Mission for Aatmanirbharta in Pulses, to be implemented over a six-year period from 2025-26 to 2030-31 with a financial outlay of Rs 11,440 crore and a production target of 350 lakh tonnes by 2030-31; assured procurement of Tur, Urad and Masoor under the Price Support Scheme of PM-AASHA: NAFED and NCCF will undertake 100% procurement in participating states for the next four years, on Minimum Support Price, from farmers who register with these agencies and enter into agreements; area to be expanded by targeting rice fallow areas and other diversifiable lands, with 88 lakh seed kits distributed free of cost; India is the world's largest producer and consumer of pulses.",
+     "basis": "PIB release, 1 October 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2173547 (opened 24 December 2026)"
+    },
+    {
+     "claim": "Gram and tur are the main pulses cultivated in India.",
+     "basis": "NCERT, Class XII, India: People and Economy, Ch. 3 'Land Resources and Agriculture' (reprint 2026-27), https://ncert.nic.in/textbook/pdf/legy203.pdf"
+    }
+   ],
+   "asOf": "December 2026"
+  }
+ },
+ {
+  "id": "op-2020-gs-029-a-1",
+  "reason": "checker rejected: One wrong option is wrong only by silence. Bengal is sourced (Upinder Singh: the adhavapa, dronavapa and kulyavapa were the land measures of Eastern India; the Damodarpur and Paharpur plates). Saurashtra can be shown wrong (Maitraka grants of the period measure land in padavartas) and so can Vidarbha (Vakataka grants measure in nivartanas by the royal measure, Singh). For Malwa I found no source either way: no opened book or collection of inscriptions says what land measure Gupta-period records of Malwa used, so option (c) is not shown wrong. To repair it, option (c) would have to be replaced with a region whose own measure is sourced, which is a new option and needs a second blind check; I may not write it. The explanation also does not say why each wrong region is wrong.",
+  "question": {
+   "id": "op-2020-gs-029-a-1",
+   "primary": "2020-gs-029:a",
+   "role": "correct-option",
+   "itemText": "measurement of land",
+   "alsoUses": [],
+   "subject": "history-ancient",
+   "topic": "ancient-society-economy",
+   "format": "direct",
+   "stem": "The terms *kulyavapa* and *dronavapa* occur in copper plate inscriptions of the Gupta period. In which one of the following regions were these terms in use?",
+   "options": {
+    "a": "Saurashtra",
+    "b": "Bengal",
+    "c": "Malwa",
+    "d": "Vidarbha"
+   },
+   "answer": "b",
+   "explanation": "These terms come from the copper plates of **Bengal**, such as those found at Damodarpur. They are **measures of land**: a *kulyavapa* or a *dronavapa* was the area that could be sown with one *kulya* or one *drona* of grain. Land measures differed from region to region, and these were the measures of eastern India.\n\nThe plates record sales of land, often to people who wished to gift it for religious purposes. In one Damodarpur plate of 443-44, land in the Pundravardhana division, which covered north Bengal, cost three gold *dinaras* for a *kulyavapa*. Leading townsmen, such as the chief merchant and the chief artisan, sat on the local board that dealt with such sales.\n\n*Made from option (a) of UPSC 2020 GS Q29.*",
+   "facts": [
+    {
+     "claim": "The land measures used in Eastern India included the adhavapa, dronavapa and kulyavapa, the areas required to sow one adhaka, drona and kulya of grain; different measures were current in different regions.",
+     "basis": "Upinder Singh, A History of Ancient and Early Medieval India (2nd ed.), https://archive.org/details/upsc-01-singh-upinder.-a-history-of-ancient-and-early-medieval-india-2nd-ed.-easy-reading-1"
+    },
+    {
+     "claim": "One of the Damodarpur copper plates records that in 443-44 CE land in Pundravardhana bhukti was bought at 3 dinaras per kulyavapa; the Damodarpur, Paharpur and Baigram plates record such purchases; the local board (adhikarana) had the chief merchant, caravan trader, artisan and scribe as members.",
+     "basis": "Upinder Singh, A History of Ancient and Early Medieval India (2nd ed.), https://archive.org/details/upsc-01-singh-upinder.-a-history-of-ancient-and-early-medieval-india-2nd-ed.-easy-reading-1"
+    },
+    {
+     "claim": "For about a century from 432-33, land sale documents were recorded on copper plates in Pundravardhana-bhukti, which covered almost the whole of north Bengal; land was bought with gold coins called dinara, and much of it was given for religious purposes.",
+     "basis": "R. S. Sharma, India's Ancient Past, https://archive.org/details/indiaancientpastbyrssharma"
+    },
+    {
+     "claim": "Kulyavapa and dronavapa were units for measuring land in the Gupta records of Bengal; Pundravardhana-bhukti was the whole of north Bengal.",
+     "basis": "Banglapedia, 'Gupta Rule', https://en.banglapedia.org/index.php?title=Gupta_Rule"
+    }
+   ],
+   "asOf": null
+  }
+ },
+ {
+  "id": "op-2020-gs-035-b-1",
+  "reason": "checker rejected: STATEMENT 4 CHANGED BY THREE WORDS: A SECOND BLIND CHECK IS NEEDED. The draft's statement 4, 'The arrest of the religious leader Ali Musaliar set off large-scale riots', keyed true, follows Spectrum. Two standard books say otherwise. Bipan Chandra (India's Struggle): on 20 August 1921 the District Magistrate 'raided the mosque at Tirurangadi to arrest Ali Musaliar... They found only three fairly insignificant Khilafat volunteers and arrested them'; the firing on the crowd that gathered set off the rebellion. Sumit Sarkar: 'a police raid on Tirurangadi mosque in search of arms sparked off a major rebellion', and Ali Musaliar afterwards headed one of the 'Khilafat Republics'. So he was not arrested before the riots, and a judged statement turned on a point where the books differ. The fix changes 'The arrest of' to 'The attempt to arrest', which is true on Bipan Chandra and not contradicted by the other two; the key stays (d). If a three-word change to a judged statement is more than the checker may make, treat this question as a reject for that one reason. The explanation line and the facts are changed to match.",
+  "question": {
+   "id": "op-2020-gs-035-b-1",
+   "primary": "2020-gs-035:b",
+   "role": "wrong-option",
+   "itemText": "The Mappila Rebellion of 1921",
+   "alsoUses": [],
+   "subject": "history-modern",
+   "topic": "revolts-movements",
+   "format": "statements-code",
+   "stem": "With reference to the Mappila (Moplah) Rebellion of 1921 in Malabar, consider the following statements:\n\n1. Most of the *jenmis* (landlords) against whom the tenants rose were Muslims.\n\n2. High rents, renewal fees and insecure tenure were among the grievances of the tenants.\n\n3. The tenants' movement had joined hands with the Khilafat agitation.\n\n4. The arrest of the religious leader Ali Musaliar set off large-scale riots.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 and 4 only",
+    "c": "1, 3 and 4 only",
+    "d": "2, 3 and 4 only"
+   },
+   "answer": "d",
+   "explanation": "The rebellion grew out of **land** relations, on to which religion and politics were added.\n\n- **1 is not correct.** The tenants were mostly Muslims (Mappilas), and most of the *jenmis* were **Hindus**. This is why an agrarian revolt could take on a communal colour.\n- **2 is correct.** There had been risings over the same grievances through the nineteenth century.\n- **3 is correct.** Gandhiji, Shaukat Ali and Maulana Azad addressed Mappila meetings.\n- **4 is correct.** In August 1921, after the arrest, crowds attacked police stations, courts, treasuries and landlords. Martial law was declared, and resistance ended by December.\n\nHence 2, 3 and 4 only.\n\n*Made from option (b) of UPSC 2020 GS Q35.*",
+   "facts": [
+    {
+     "claim": "The Mappilas were Muslim tenants in Malabar, where most of the landlords (jenmies) were Hindus; grievances were lack of security of tenure, high rents, renewal fees and other exactions; the movement merged with the Khilafat agitation; the arrest of Ali Musaliar in August 1921 sparked off large-scale riots; martial law was declared and resistance ended by December 1921.",
+     "basis": "Rajiv Ahir, A Brief History of Modern India (Spectrum), https://archive.org/details/ABRIEFHISTORYOFMODERNINDIASPECTRUM"
+    }
+   ],
+   "asOf": null
+  }
+ },
+ {
+  "id": "op-2020-gs-008-3-1",
+  "reason": "checker rejected: The key (b) turns on what the Swaran Singh Committee itself recommended, and no primary or official record of its list could be opened. The two papers of the National Commission to Review the Working of the Constitution (consultation paper para 1.2.1; report para 3.40.3(iv)) show only that the Committee recommended duties and that a duty to pay taxes is not in Article 51A; neither gives the Committee's list. The Lok Sabha Secretariat book on amendments does not give it either; the 1976 Lok Sabha debates (Parliament Digital Library) would not open. What I did open, and both give the same eight-point list ending \"pay taxes according to law\", with \"abjure violence; protect and safeguard public property\" and \"defend the country and render national service\" also in it: (1) India Today, issue of 15 July 1976, \"Swaran Singh committee recommends new chapter on fundamental duties in the Constitution\", https://www.indiatoday.in/magazine/indiascope/story/19760715-swaran-singh-committee-recommends-new-chapter-on-fundamental-duties-in-the-constitution-819235-2015-04-09 (also the penalty proposal and the clause barring challenge in court); (2) IGNOU course BPSC-102, Unit 6 \"Fundamental Duties\" (eGyanKosh, Internet Archive capture of 13 March 2026), which adds that the Government did not accept all the suggestions. So the fact is very probably right and the other three options are plainly in Article 51A (clauses (i), (d) and (a)), but a press report and a university course text are not a primary or official record, and the rule given for this question is to reject in that case. What would fix it: the Committee's report, the Law Minister's speech on the Forty-fourth Amendment Bill, 1976, or another Government or Parliament page that lists the Committee's duties; or a decision by the owner's side that the two sources above are enough, with them added to the facts. If it is revived, the explanation also needs one line changed: it labels the Article 51A clauses \"(a)\", \"(d)\" and \"(i)\", which read like option letters and point at the wrong options (option (a) is clause (i), option (c) is clause (d), option (d) is clause (a)); write \"clause (a)\" and so on, matched to each option.",
+  "question": {
+   "id": "op-2020-gs-008-3-1",
+   "primary": "2020-gs-008:3",
+   "role": "true-statement",
+   "itemText": "Fundamental Duties",
+   "alsoUses": [],
+   "subject": "polity",
+   "topic": "rights-dpsp-duties",
+   "format": "direct",
+   "stem": "Which one of the following did the Swaran Singh Committee (1976) recommend as a fundamental duty of citizens, although it was not included in Part IVA of the Constitution of India?",
+   "options": {
+    "a": "To safeguard public property",
+    "b": "To pay taxes",
+    "c": "To defend the country",
+    "d": "To respect the National Anthem"
+   },
+   "answer": "b",
+   "explanation": "**(b) is right.** The Swaran Singh Committee, set up by the Congress party in 1976, suggested that the duty to pay taxes should also be a fundamental duty. This was not accepted.\n\n- **(a), (c) and (d)** are all in Article 51A: to abide by the Constitution and respect the National Flag and the National Anthem (a), to defend the country and render national service when called upon (d), and to safeguard public property and abjure violence (i).\n- The Committee also wanted Parliament to be able to impose a penalty for not observing the duties. This too was not accepted.\n- It had suggested eight duties, but the 42nd Amendment (1976) included ten. The 86th Amendment (2002) added an eleventh, on education of children between six and fourteen years.\n\n*Made from statement 3 of UPSC 2020 GS Q8.*",
+   "facts": [
+    {
+     "claim": "Article 51A lists the duties, including clauses (a), (d) and (i); paying taxes is not among them; Part IVA inserted by the 42nd Amendment, clause (k) by the 86th",
+     "basis": "Constitution of India, text as on 1 May 2026 (Legislative Department), https://legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf (opened 24 December 2026), Article 51A and footnotes"
+    },
+    {
+     "claim": "Swaran Singh Committee: suggested eight duties; duty to pay taxes and penalty for non-compliance not accepted",
+     "basis": "INFLIBNET e-book chapter 'Justiciability of fundamental duties', https://ebooks.inflibnet.ac.in/hrdp01/chapter/justiciability-of-fundamental-duties/ (opened 24 December 2026); M. Laxmikanth, Indian Polity, chapter 'Fundamental Duties' (no page opened)"
+    },
+    {
+     "claim": "The Swaran Singh Committee was appointed by the Congress Party for a review of the Constitution and recommended that certain Fundamental Duties be included in it; Article 51A carried this out",
+     "basis": "National Commission to Review the Working of the Constitution, consultation paper 'Effectuation of Fundamental Duties of Citizens', para 1.2.1, https://www.legalaffairs.gov.in/static/uploads/2025/11/f92d7872193210c978e92700c79f2cb8.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "A duty to pay taxes is not among the Fundamental Duties: in 2002 the Review Commission recommended that the duties to vote and to pay taxes 'should be included in article 51A'",
+     "basis": "Report of the National Commission to Review the Working of the Constitution (2002), chapter 3, para 3.40.3(iv), https://www.legalaffairs.gov.in/static/uploads/2025/11/52989db0ca9fc2ba84ca6a9f59afee09.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  }
+ },
+ {
+  "id": "op-2020-gs-039-4-1",
+  "reason": "checker rejected: ",
+  "question": {
+   "id": "op-2020-gs-039-4-1",
+   "primary": "2020-gs-039:4",
+   "role": "true-statement",
+   "itemText": "VLC has no electromagnetic interference.",
+   "alsoUses": [],
+   "subject": "science-tech",
+   "topic": "physics-chemistry",
+   "format": "statements-code",
+   "stem": "Sensitive electronic instruments are often guarded from electrical interference by a closed metal case. With reference to a hollow conductor that has no charge placed inside its cavity, consider the following statements:\n\n1. The electric field inside the cavity is zero even when the conductor is kept in an outside electric field.\n\n2. Any charge given to the conductor stays on its outer surface.\n\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "answer": "c",
+   "explanation": "This is **electrostatic shielding**: the space inside a closed conductor is cut off from electric fields outside.\n\n- **1 is correct.** The charges in the metal rearrange themselves until the field inside becomes zero. This is true whatever the size and shape of the cavity, and whatever the field outside.\n- **2 is correct.** When no charge is placed inside the cavity, all the charge of the conductor lies on its outer surface.\n\nHence both 1 and 2. This is why sensitive instruments are kept in metal cases. Visible light communication avoids the problem in a different way: it sends data by light, so it does not disturb, and is not disturbed by, radio-based devices.\n\n*Made from statement 4 of UPSC 2020 GS Q39.*",
+   "facts": [
+    {
+     "claim": "The field inside a charge-free cavity of a conductor is zero whatever the size and shape of the cavity, the charge on the conductor and the external fields; this is electrostatic shielding, used to protect sensitive instruments.",
+     "basis": "NCERT Class XII Physics, Ch. 2 Electrostatic Potential and Capacitance (Reprint 2026-27), https://ncert.nic.in/textbook/pdf/leph102.pdf (opened 24 December 2026)"
+    },
+    {
+     "claim": "All charges reside only on the outer surface of a conductor with a cavity (no charges placed in the cavity).",
+     "basis": "NCERT Class XII Physics, Ch. 2 Electrostatic Potential and Capacitance (Reprint 2026-27), https://ncert.nic.in/textbook/pdf/leph102.pdf (opened 24 December 2026)"
+    }
+   ],
+   "asOf": null
+  }
+ }
+]

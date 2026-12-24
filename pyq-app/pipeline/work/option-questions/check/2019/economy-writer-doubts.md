@@ -1,0 +1,43 @@
+# Writer's doubts: 2019, economy
+
+80 questions, 1 item skipped (2019-gs-073:b, covered by op-2022-gs-068-d-1). Sources were opened on 24 Dec 2026.
+
+- op-2019-gs-002-a-1: NCERT speaks of the land ceiling on what "an individual" could own; the family unit used after the 1972 guidelines is not mentioned and was not checked.
+- op-2019-gs-002-d-1: rests on NCERT's own judgement that Kerala and West Bengal were the States where land reform succeeded.
+- op-2019-gs-024-d-1: division of work between the Centre, the States and FCI is taken from the PRS analysis of the 2026-27 demands, because the text of the department's annual report could not be read cleanly.
+- op-2019-gs-048-3-1: "most Indian coal is non-coking and is used mainly in power stations" in the explanation is from memory.
+- op-2019-gs-057-1-1: that micro-organisms can be patented is read from the exception in section 3(j); the copy of the Act used is updated only to 11 March 2015.
+- op-2019-gs-057-2-1: basis is the PRS page on the Bill and Ordinance, not the Act in the gazette; the role of the NCLAT is from memory.
+- op-2019-gs-060-1-1, op-2019-gs-060-2-1: from the gazette text of the Industrial Relations Code; the Central Rules of May 2026 were not opened.
+- op-2019-gs-061-a-1: from memory: the later restructuring of SGSY as the National Rural Livelihoods Mission, and what SGRY, JGSY and NSAP were (explanation only).
+- op-2019-gs-061-d-1: the scheme's structure is as approved in 2015; any later change was not checked.
+- op-2019-gs-062-1-1: the definition of minor mineral is quoted from the dissenting opinion's quotation of section 3(e) in 2024 INSC 554, not from the Act itself; the list of prescribed purposes was not opened.
+- op-2019-gs-062-3-1: based on a Ministry note and PIB; please check the 2016 launch once more.
+- op-2019-gs-063-1-1, op-2019-gs-063-2-1: external debt figures are for end-June 2026; RBI may publish end-September 2026 figures at the end of December 2026.
+- op-2019-gs-064-b-1: what the Investor Education and Protection Fund and the Deposit Insurance Fund are is from memory (used to rule out options).
+- op-2019-gs-065-1-1, op-2019-gs-065-3-1: survey figures are taken through the Economic Survey 2025-26, not from RBI's own survey pages.
+- op-2019-gs-067-a-1: rests on RBI's 2021 Certificate of Deposit Directions still being listed; a later replacement could have been missed.
+- op-2019-gs-067-d-1: based on SEBI's October 2024 board paper; the circular of December 2024 was not opened.
+- op-2019-gs-070-2-1: from memory: end of the Third Plan, the annual plans of 1966-69, the MRTP Act of 1969 and the bank nationalisation of 1969. The scanned text of the Fourth Plan is poor in places.
+- op-2019-gs-070-3-1: plan dates and background in the explanation are from memory.
+- op-2019-gs-071-2-1: India's shares of votes and capital are as on the AIIB page on 24 Dec 2026; they move a little as members join.
+- op-2019-gs-071-3-1: Japan and the United States are judged non-members because they are absent from AIIB's own member and voting table; the shareholding of the ADB and the World Bank in the explanation is from memory.
+- op-2019-gs-072-a-1: a model question (idle capacity, fixed prices and exchange rate) from NCERT's Appendix 6.1; the link to a wider current account deficit holds in that model, not in every real case.
+- op-2019-gs-072-b-1: NIIF (2015), NABARD (1981 Act) and IIFCL (2006) are from memory (used to rule out options).
+- op-2019-gs-072-c-1: the remark on asset reconstruction companies in the explanation is from memory.
+- op-2019-gs-073-a-1: from memory: subjects of the Jalan, Narasimham and Patel committees, the Banks Board Bureau in 2016 and its replacement by the FSIB in 2022.
+- op-2019-gs-073-c-1: the move of the Department of Public Enterprises to the Finance Ministry in 2021 is from memory (explanation only).
+- op-2019-gs-074-1-1: AERA's year is that of its Act (2008); the date it was set up was not opened.
+- op-2019-gs-074-2-1: roles of SEBI, CERC and the Directorate General of Hydrocarbons, and the remark on gas contracts, are from memory.
+- op-2019-gs-076-1-1, op-2019-gs-076-2-1: from the gazette text of the Code on Social Security; the Central Rules of May 2026 were not opened and could set details such as the crèche number or distance.
+- op-2019-gs-076-3-1: the exclusion of regular government employees rests on a 2022 PIB release; the 2026 page opened does not repeat it.
+- op-2019-gs-079-a-1, op-2019-gs-079-c-1, op-2019-gs-079-d-1: PRS analysis of the 2026-27 demands is the basis for procurement and subsidy facts, not the department's own page.
+- op-2019-gs-079-b-1: that food credit covers loans to State agencies, and that crop loans are non-food credit, is from memory.
+- op-2019-gs-084-b-1: the APEDA page is an archive copy of December 2024; its Ministry, the absence of an MSP for fresh fruits, and the separate commodity boards are from memory.
+- op-2019-gs-084-c-1: nitrogen fixing by bacteria in root nodules is from memory.
+- op-2019-gs-086-a-1: Chapter 4 of the Foreign Trade Policy was read as on 3 Sept 2025 (archive copy), Chapter 5 as current; the description of Duty Drawback is partly general knowledge.
+- op-2019-gs-086-b-1: the remark on who bears the currency risk of Masala bonds is general knowledge.
+- op-2019-gs-087-2-1: the remark on the Payment and Settlement Systems Act in the explanation is general knowledge.
+- op-2019-gs-090-d-1: population still growing is from UN World Population Prospects 2024; fertility near or below replacement level is from memory.
+- op-2019-gs-079-c-1, op-2019-gs-080-c-1, op-2019-gs-082-1-1, op-2019-gs-090-a-1: the figures in the sums are invented for the question; please rework them.
+- Nearest older questions, judged different enough to keep: 024-d and 079-a (op-2020-gs-063-4-1, op-2020-gs-063-3-1), 060-2 and 076-2 (op-2021-gs-002-1-1), 067-a (op-2020-gs-070-2-1: same subject, no shared statement), 071-1 (op-2025-gs-035-a-1).

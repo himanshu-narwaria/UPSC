@@ -1,0 +1,476 @@
+[
+ {
+  "qid": "2020-gs-037",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "In the context of recent advances in human reproductive technology, “Pronuclear Transfer” is used for",
+  "options": {
+   "a": "fertilization of egg *in vitro* by the donor sperm",
+   "b": "genetic modification of sperm producing cells",
+   "c": "development of stem cells into functional embryos",
+   "d": "prevention of mitochondrial diseases in offspring"
+  },
+  "answer": "d",
+  "explanation": "Pronuclear transfer is a form of mitochondrial replacement therapy, used to stop a mother passing on mitochondrial disease to her child.\n\n- **(d) is correct.** The mother's egg, which has faulty mitochondria, and a donor's egg, which has healthy mitochondria, are both fertilised. The pronuclei (the nuclear DNA from the parents) are moved from the mother's embryo into the donor embryo after its own pronuclei have been removed. The child gets nuclear DNA from both parents and healthy mitochondrial DNA from the donor. This is why such children are called \"three-parent babies\".\n- **(a)** describes ordinary IVF with donor sperm.\n- **(b) and (c)** describe germ-line gene editing and stem-cell research, which are different techniques.\n\nRelated fact: mitochondria are inherited only from the mother.",
+  "items": [
+   {
+    "key": "2020-gs-037:a",
+    "label": "a",
+    "text": "fertilization of egg *in vitro* by the donor sperm",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-037:b",
+    "label": "b",
+    "text": "genetic modification of sperm producing cells",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-037:c",
+    "label": "c",
+    "text": "development of stem cells into functional embryos",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-037:d",
+    "label": "d",
+    "text": "prevention of mitochondrial diseases in offspring",
+    "role": "correct-option"
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-038",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "With the present state of development, Artificial Intelligence can effectively do which of the following?\n\n1. Bring down electricity consumption in industrial units\n2. Create meaningful short stories and songs\n3. Disease diagnosis\n4. Text-to-Speech Conversion\n5. Wireless transmission of electrical energy\n\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1, 2, 3 and 5 only",
+   "b": "1, 3 and 4 only",
+   "c": "2, 4 and 5 only",
+   "d": "1, 2, 3, 4 and 5"
+  },
+  "answer": "b",
+  "explanation": "The question asks what AI could reliably do as of 2020.\n\n- **1 is correct.** AI is used to optimise energy use in industry and data centres, which cuts electricity consumption.\n- **2 is treated as incorrect.** In 2020 AI could generate text and music, but the examiner did not accept that it could create *meaningful* stories and songs. Generative AI has improved a great deal since then.\n- **3 is correct.** AI helps diagnose disease from medical images, for example in eye screening and radiology.\n- **4 is correct.** Text-to-speech conversion is a long-established AI application.\n- **5 is incorrect.** Wireless power transfer is a matter of physics and electrical engineering, through induction or resonance. AI does not do it.\n\nExam tip: only option (b) leaves out statement 5, so ruling out 5 is enough to reach the answer.",
+  "items": [
+   {
+    "key": "2020-gs-038:1",
+    "label": "1",
+    "text": "Bring down electricity consumption in industrial units",
+    "role": "true-statement",
+    "why": "AI is used to optimise energy use in industry and data centres, which cuts electricity consumption."
+   },
+   {
+    "key": "2020-gs-038:2",
+    "label": "2",
+    "text": "Create meaningful short stories and songs",
+    "role": "false-statement",
+    "why": "In 2020 AI could generate text and music, but the examiner did not accept that it could create *meaningful* stories and songs. Generative AI has improved a great deal since then."
+   },
+   {
+    "key": "2020-gs-038:3",
+    "label": "3",
+    "text": "Disease diagnosis",
+    "role": "true-statement",
+    "why": "AI helps diagnose disease from medical images, for example in eye screening and radiology."
+   },
+   {
+    "key": "2020-gs-038:4",
+    "label": "4",
+    "text": "Text-to-Speech Conversion",
+    "role": "true-statement",
+    "why": "Text-to-speech conversion is a long-established AI application."
+   },
+   {
+    "key": "2020-gs-038:5",
+    "label": "5",
+    "text": "Wireless transmission of electrical energy",
+    "role": "false-statement",
+    "why": "Wireless power transfer is a matter of physics and electrical engineering, through induction or resonance. AI does not do it."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-039",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "With reference to Visible Light Communication (VLC) technology, which of the following statements are correct?\n\n1. VLC uses electromagnetic spectrum wavelengths 375 to 780 nm.\n2. VLC is known as long-range optical wireless communication.\n3. VLC can transmit large amounts of data faster than Bluetooth.\n4. VLC has no electromagnetic interference.\n\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "1, 2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "c",
+  "explanation": "Visible Light Communication (VLC) sends data by switching LEDs on and off very rapidly, too fast for the eye to see. Li-Fi is the best-known form.\n\n- **1 is correct.** It uses visible light, roughly 375 to 780 nm.\n- **2 is incorrect.** VLC works over short ranges. Light does not pass through walls, so it is limited to a room or to line of sight.\n- **3 is correct.** The visible spectrum offers a very large bandwidth, so VLC can carry data much faster than Bluetooth.\n- **4 is correct.** It does not use radio frequencies, so it causes no RF electromagnetic interference. This makes it useful in hospitals, aircraft cabins and similar places.\n\nSo the answer is (c), 1, 3 and 4 only.",
+  "items": [
+   {
+    "key": "2020-gs-039:1",
+    "label": "1",
+    "text": "VLC uses electromagnetic spectrum wavelengths 375 to 780 nm.",
+    "role": "true-statement",
+    "why": "It uses visible light, roughly 375 to 780 nm."
+   },
+   {
+    "key": "2020-gs-039:2",
+    "label": "2",
+    "text": "VLC is known as long-range optical wireless communication.",
+    "role": "false-statement",
+    "why": "VLC works over short ranges. Light does not pass through walls, so it is limited to a room or to line of sight."
+   },
+   {
+    "key": "2020-gs-039:3",
+    "label": "3",
+    "text": "VLC can transmit large amounts of data faster than Bluetooth.",
+    "role": "true-statement",
+    "why": "The visible spectrum offers a very large bandwidth, so VLC can carry data much faster than Bluetooth."
+   },
+   {
+    "key": "2020-gs-039:4",
+    "label": "4",
+    "text": "VLC has no electromagnetic interference.",
+    "role": "true-statement",
+    "why": "It does not use radio frequencies, so it causes no RF electromagnetic interference. This makes it useful in hospitals, aircraft cabins and similar places."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-040",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "With reference to “Blockchain Technology”, consider the following statements:\n\n1. It is a public ledger that everyone can inspect, but which no single user controls.\n2. The structure and design of blockchain is such that all the data in it are about cryptocurrency only.\n3. Applications that depend on basic features of blockchain can be developed without anybody’s permission.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "explanation": "A blockchain is a distributed ledger: a chain of time-stamped blocks of records, copied across many computers (nodes) and linked by cryptography.\n\n- **1 is correct.** On a public blockchain anyone can inspect the ledger, but no single user controls it. Changes need consensus among the nodes.\n- **2 is incorrect.** Cryptocurrency is only one use. Blockchains can record land titles, supply-chain movements, health records, certificates, votes and other data.\n- **3 is correct.** Public (\"permissionless\") blockchains are open platforms. Anyone can build applications on them, such as smart contracts on Ethereum, without asking anyone's permission.\n\nSo the answer is (d), 1 and 3 only.",
+  "items": [
+   {
+    "key": "2020-gs-040:1",
+    "label": "1",
+    "text": "It is a public ledger that everyone can inspect, but which no single user controls.",
+    "role": "true-statement",
+    "why": "On a public blockchain anyone can inspect the ledger, but no single user controls it. Changes need consensus among the nodes."
+   },
+   {
+    "key": "2020-gs-040:2",
+    "label": "2",
+    "text": "The structure and design of blockchain is such that all the data in it are about cryptocurrency only.",
+    "role": "false-statement",
+    "why": "Cryptocurrency is only one use. Blockchains can record land titles, supply-chain movements, health records, certificates, votes and other data."
+   },
+   {
+    "key": "2020-gs-040:3",
+    "label": "3",
+    "text": "Applications that depend on basic features of blockchain can be developed without anybody’s permission.",
+    "role": "true-statement",
+    "why": "Public (\"permissionless\") blockchains are open platforms. Anyone can build applications on them, such as smart contracts on Ethereum, without asking anyone's permission."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-041",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "stem": "With reference to carbon nanotubes, consider the following statements:\n\n1. They can be used as carriers of drugs and antigens in the human body.\n2. They can be made into artificial blood capillaries for an injured part of human body.\n3. They can be used in biochemical sensors.\n4. Carbon nanotubes are biodegradable.\n\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "explanation": "Carbon nanotubes (CNTs) are rolled-up sheets of carbon atoms (graphene), only nanometres wide. They are extremely strong, conduct electricity and have a large surface area.\n\n- **1 is correct.** CNTs are being studied as carriers that deliver drugs, genes and antigens to target cells.\n- **2 is treated as incorrect.** Making working artificial blood capillaries from CNTs had not been achieved.\n- **3 is correct.** Their electrical properties and large surface area make them good materials for biochemical sensors and biosensors.\n- **4 is treated as correct.** Lab studies have shown that certain enzymes, such as myeloperoxidase found in white blood cells, can break down CNTs. This is the basis for calling them biodegradable.\n\nSo the official answer is (c), 1, 3 and 4 only. Toxicity, and whether CNTs persist in the body, are still active research questions.",
+  "items": [
+   {
+    "key": "2020-gs-041:1",
+    "label": "1",
+    "text": "They can be used as carriers of drugs and antigens in the human body.",
+    "role": "true-statement",
+    "why": "CNTs are being studied as carriers that deliver drugs, genes and antigens to target cells."
+   },
+   {
+    "key": "2020-gs-041:2",
+    "label": "2",
+    "text": "They can be made into artificial blood capillaries for an injured part of human body.",
+    "role": "false-statement",
+    "why": "Making working artificial blood capillaries from CNTs had not been achieved."
+   },
+   {
+    "key": "2020-gs-041:3",
+    "label": "3",
+    "text": "They can be used in biochemical sensors.",
+    "role": "true-statement",
+    "why": "Their electrical properties and large surface area make them good materials for biochemical sensors and biosensors."
+   },
+   {
+    "key": "2020-gs-041:4",
+    "label": "4",
+    "text": "Carbon nanotubes are biodegradable.",
+    "role": "true-statement",
+    "why": "Lab studies have shown that certain enzymes, such as myeloperoxidase found in white blood cells, can break down CNTs. This is the basis for calling them biodegradable."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-042",
+  "subject": "science-tech",
+  "topic": "materials-emerging",
+  "stem": "Consider the following activities:\n\n1. Spraying pesticides on a crop field\n2. Inspecting the craters of active volcanoes\n3. Collecting breath samples from spouting whales for DNA analysis\n\nAt the present level of technology, which of the above activities can be successfully carried out by using drones?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "Drones (unmanned aerial vehicles) are now routinely used for jobs that are dangerous, slow or hard for people to reach.\n\n- **1 is correct.** Agricultural drones spray pesticides and fertilisers evenly and quickly, and the operator is less exposed to the chemicals.\n- **2 is correct.** Volcanologists fly drones into and over active craters to film them, map them and sample the gases.\n- **3 is correct.** Researchers fly drones (the \"SnotBot\" project is a well-known example) through the spray, or \"blow\", that whales breathe out. They collect it for DNA, hormone and microbe analysis without touching or stressing the animal.\n\nSo the answer is (d), all three.",
+  "items": [
+   {
+    "key": "2020-gs-042:1",
+    "label": "1",
+    "text": "Spraying pesticides on a crop field",
+    "role": "true-statement",
+    "why": "Agricultural drones spray pesticides and fertilisers evenly and quickly, and the operator is less exposed to the chemicals."
+   },
+   {
+    "key": "2020-gs-042:2",
+    "label": "2",
+    "text": "Inspecting the craters of active volcanoes",
+    "role": "true-statement",
+    "why": "Volcanologists fly drones into and over active craters to film them, map them and sample the gases."
+   },
+   {
+    "key": "2020-gs-042:3",
+    "label": "3",
+    "text": "Collecting breath samples from spouting whales for DNA analysis",
+    "role": "true-statement",
+    "why": "Researchers fly drones (the \"SnotBot\" project is a well-known example) through the spray, or \"blow\", that whales breathe out. They collect it for DNA, hormone and microbe analysis without touching or stressing the animal."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-043",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "“The experiment will employ a trio of spacecraft flying in formation in the shape of an equilateral triangle that has sides one million kilometres long, with lasers shining between the craft.” The experiment in question refers to",
+  "options": {
+   "a": "Voyager-2",
+   "b": "New Horizons",
+   "c": "LISA Pathfinder",
+   "d": "Evolved LISA"
+  },
+  "answer": "d",
+  "explanation": "The description fits Evolved LISA (eLISA), a design for a space-based gravitational-wave observatory. LISA stands for Laser Interferometer Space Antenna.\n\n- **(d) is correct.** Three spacecraft fly in an equilateral triangle with arms about a million kilometres long, with laser beams between them. Tiny changes in the distances between the spacecraft would reveal passing gravitational waves. The proposal is linked to the European Space Agency.\n- **(c)** LISA Pathfinder (launched 2015) was a single spacecraft that tested the key technology. It was not a three-craft formation.\n- **(a)** Voyager-2 (1977) explored the outer planets and has now entered interstellar space.\n- **(b)** New Horizons flew past Pluto in 2015.\n\nRelated fact: gravitational waves were first detected directly by LIGO, a ground-based detector, in 2015. The detection was announced in 2016.",
+  "items": [
+   {
+    "key": "2020-gs-043:a",
+    "label": "a",
+    "text": "Voyager-2",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-043:b",
+    "label": "b",
+    "text": "New Horizons",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-043:c",
+    "label": "c",
+    "text": "LISA Pathfinder",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-043:d",
+    "label": "d",
+    "text": "Evolved LISA",
+    "role": "correct-option"
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-044",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "Consider the following statements:\n\n1. Genetic changes can be introduced in the cells that produce eggs or sperms of a prospective parent.\n2. A person’s genome can be edited before birth at the early embryonic stage.\n3. Human induced pluripotent stem cells can be injected into the embryo of a pig.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "All three are possible with current biotechnology, which is why they raise ethical debates.\n\n- **1 is correct.** Genetic changes can be made in germ-line cells, the cells that produce eggs or sperm. Such changes would pass to future generations.\n- **2 is correct.** A genome can be edited at the early embryo stage, for example with CRISPR-Cas9. In 2018 a Chinese scientist announced the birth of twin girls whose genomes had been edited as embryos, which caused worldwide condemnation.\n- **3 is correct.** Human induced pluripotent stem cells (iPSCs) have been injected into pig embryos to create human-pig chimeras. This research aims to grow human organs in animals for transplant.\n\nSo the answer is (d). iPSCs are adult cells, such as skin cells, reprogrammed to behave like embryonic stem cells.",
+  "items": [
+   {
+    "key": "2020-gs-044:1",
+    "label": "1",
+    "text": "Genetic changes can be introduced in the cells that produce eggs or sperms of a prospective parent.",
+    "role": "true-statement",
+    "why": "Genetic changes can be made in germ-line cells, the cells that produce eggs or sperm. Such changes would pass to future generations."
+   },
+   {
+    "key": "2020-gs-044:2",
+    "label": "2",
+    "text": "A person’s genome can be edited before birth at the early embryonic stage.",
+    "role": "true-statement",
+    "why": "A genome can be edited at the early embryo stage, for example with CRISPR-Cas9. In 2018 a Chinese scientist announced the birth of twin girls whose genomes had been edited as embryos, which caused worldwide condemnation."
+   },
+   {
+    "key": "2020-gs-044:3",
+    "label": "3",
+    "text": "Human induced pluripotent stem cells can be injected into the embryo of a pig.",
+    "role": "true-statement",
+    "why": "Human induced pluripotent stem cells (iPSCs) have been injected into pig embryos to create human-pig chimeras. This research aims to grow human organs in animals for transplant."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-045",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "stem": "What is the importance of using Pneumococcal Conjugate Vaccines in India?\n\n1. These vaccines are effective against pneumonia as well as meningitis and sepsis.\n2. Dependence on antibiotics that are not effective against drug-resistant bacteria can be reduced.\n3. These vaccines have no side effects and cause no allergic reactions.\n\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Pneumococcal Conjugate Vaccine (PCV) protects against *Streptococcus pneumoniae*, a leading cause of pneumonia deaths in young children.\n\n- **1 is correct.** The same bacterium causes pneumonia, meningitis and sepsis (bloodstream infection), and PCV protects against all of these invasive pneumococcal diseases.\n- **2 is correct.** Fewer infections mean fewer antibiotics are used, which helps slow antimicrobial resistance and reduces the need for drugs that drug-resistant strains no longer respond to.\n- **3 is incorrect.** No vaccine is free of side effects. PCV can cause mild fever, pain or swelling where it is injected, and, rarely, allergic reactions.\n\nSo the answer is (b). Related fact: PCV was added to India's Universal Immunisation Programme in phases from 2017.",
+  "items": [
+   {
+    "key": "2020-gs-045:1",
+    "label": "1",
+    "text": "These vaccines are effective against pneumonia as well as meningitis and sepsis.",
+    "role": "true-statement",
+    "why": "The same bacterium causes pneumonia, meningitis and sepsis (bloodstream infection), and PCV protects against all of these invasive pneumococcal diseases."
+   },
+   {
+    "key": "2020-gs-045:2",
+    "label": "2",
+    "text": "Dependence on antibiotics that are not effective against drug-resistant bacteria can be reduced.",
+    "role": "true-statement",
+    "why": "Fewer infections mean fewer antibiotics are used, which helps slow antimicrobial resistance and reduces the need for drugs that drug-resistant strains no longer respond to."
+   },
+   {
+    "key": "2020-gs-045:3",
+    "label": "3",
+    "text": "These vaccines have no side effects and cause no allergic reactions.",
+    "role": "false-statement",
+    "why": "No vaccine is free of side effects. PCV can cause mild fever, pain or swelling where it is injected, and, rarely, allergic reactions."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-046",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "In India, the term “Public Key Infrastructure” is used in the context of",
+  "options": {
+   "a": "Digital security infrastructure",
+   "b": "Food security infrastructure",
+   "c": "Health care and education infrastructure",
+   "d": "Telecommunication and transportation infrastructure"
+  },
+  "answer": "a",
+  "explanation": "Public Key Infrastructure (PKI) is the system of digital certificates, certifying authorities and public and private key pairs that makes secure electronic communication possible.\n\n- **(a) is correct.** PKI supports encryption, authentication and digital signatures, for example in e-filing, e-tendering, online banking and Aadhaar-based e-Sign. In India it is set up under the Information Technology Act, 2000, and the Controller of Certifying Authorities (CCA) licenses the bodies that issue digital signature certificates.\n- **(b), (c) and (d)** use the word \"infrastructure\" in its physical sense. PKI has nothing to do with food, health, education or transport infrastructure.",
+  "items": [
+   {
+    "key": "2020-gs-046:a",
+    "label": "a",
+    "text": "Digital security infrastructure",
+    "role": "correct-option"
+   },
+   {
+    "key": "2020-gs-046:b",
+    "label": "b",
+    "text": "Food security infrastructure",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-046:c",
+    "label": "c",
+    "text": "Health care and education infrastructure",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2020-gs-046:d",
+    "label": "d",
+    "text": "Telecommunication and transportation infrastructure",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-047",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "stem": "Which of the following statements are correct regarding the general difference between plant and animal cells?\n\n1. Plant cells have cellulose cell walls whilst animal cells do not.\n2. Plant cells do not have plasma membrane unlike animal cells which do.\n3. Mature plant cell has one large vacuole whilst animal cell has many small vacuoles.\n\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Plant and animal cells share most organelles, but plant cells have a few extra features linked to their fixed, upright way of life.\n\n- **1 is correct.** Plant cells have a rigid cell wall made of cellulose outside the plasma membrane. Animal cells have no cell wall.\n- **2 is incorrect.** Every living cell, plant or animal, has a plasma membrane. In plant cells it lies just inside the cell wall.\n- **3 is correct.** A mature plant cell usually has one large central vacuole, which can fill most of the cell and keeps it firm. Animal cells have small vacuoles, often several, or none.\n\nSo the answer is (c). Other differences: plant cells have chloroplasts (plastids), while animal cells have centrioles, which most plant cells lack.",
+  "items": [
+   {
+    "key": "2020-gs-047:1",
+    "label": "1",
+    "text": "Plant cells have cellulose cell walls whilst animal cells do not.",
+    "role": "true-statement",
+    "why": "Plant cells have a rigid cell wall made of cellulose outside the plasma membrane. Animal cells have no cell wall."
+   },
+   {
+    "key": "2020-gs-047:2",
+    "label": "2",
+    "text": "Plant cells do not have plasma membrane unlike animal cells which do.",
+    "role": "false-statement",
+    "why": "Every living cell, plant or animal, has a plasma membrane. In plant cells it lies just inside the cell wall."
+   },
+   {
+    "key": "2020-gs-047:3",
+    "label": "3",
+    "text": "Mature plant cell has one large vacuole whilst animal cell has many small vacuoles.",
+    "role": "true-statement",
+    "why": "A mature plant cell usually has one large central vacuole, which can fill most of the cell and keeps it firm. Animal cells have small vacuoles, often several, or none."
+   }
+  ]
+ },
+ {
+  "qid": "2020-gs-088",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "With reference to solar water pumps, consider the following statements:\n\n1. Solar power can be used for running surface pumps and not for submersible pumps.\n2. Solar power can be used for running centrifugal pumps and not the ones with piston.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "explanation": "Solar water pumps can be built in almost any configuration a normal electric pump can.\n\n- **1 is incorrect.** Solar power can run both surface pumps, which lift water from ponds, canals or shallow wells, and submersible pumps, which sit inside deep borewells.\n- **2 is incorrect.** Solar power can run both centrifugal pumps and positive-displacement pumps, such as piston or helical-rotor pumps. Positive-displacement pumps are common for deep wells with low flow.\n\nSo the answer is (d), neither. Related fact: the PM-KUSUM scheme (2019) supports farmers in installing standalone solar pumps and solarising existing grid-connected ones.",
+  "items": [
+   {
+    "key": "2020-gs-088:1",
+    "label": "1",
+    "text": "Solar power can be used for running surface pumps and not for submersible pumps.",
+    "role": "false-statement",
+    "why": "Solar power can run both surface pumps, which lift water from ponds, canals or shallow wells, and submersible pumps, which sit inside deep borewells."
+   },
+   {
+    "key": "2020-gs-088:2",
+    "label": "2",
+    "text": "Solar power can be used for running centrifugal pumps and not the ones with piston.",
+    "role": "false-statement",
+    "why": "Solar power can run both centrifugal pumps and positive-displacement pumps, such as piston or helical-rotor pumps. Positive-displacement pumps are common for deep wells with low flow."
+   }
+  ]
+ }
+]

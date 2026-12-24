@@ -1,0 +1,31 @@
+# Writer's doubts: 2020, history-culture
+
+- General (all 58): the keys rest on standard textbooks (NCERT old and new, Bipan Chandra, India's Struggle for Independence, Spectrum, Bandyopadhyay, Satish Chandra, R. S. Sharma, Upinder Singh, Nilakanta Sastri), read as downloaded text, not on official pages. "General knowledge" below means: not looked up in a source.
+- op-2020-gs-021-2-1: that banians were the Bengal counterpart of dubashes rests on Banglapedia (signed article); the glosses of jotedar, mahajan and patnidar are general knowledge.
+- op-2020-gs-022-1-1: the ten points and the split at Vaishali rest on Bapat (Publications Division) and Buddhist tradition; historians doubt parts of the story, so Statement I says "tradition traces".
+- op-2020-gs-022-2-1: Mahavastu as part of the Lokottaravada Vinaya rests on Bapat only (Upinder Singh does not name the sect); Sautrantikas as an offshoot of the Sarvastivadins is general knowledge.
+- op-2020-gs-023-d-1: the campaign itself is in Struggle and Spectrum; "partition plan public only in 1903" and the Lancashire motive are general knowledge.
+- op-2020-gs-024-c-2: Takkolam rests on Sastri; the dates of Taila II and Rajaraja I in the explanation are general knowledge.
+- op-2020-gs-026-1-1: that Deuskar organised the first Calcutta Shivaji Utsav rests on Sumit Sarkar only; the start of Tilak's Shivaji festival is 1896 in Struggle, Spectrum and Bandyopadhyay but 1895 in Bipan Chandra's old NCERT; the Poush Mela line is general knowledge.
+- op-2020-gs-026-3-1: first edition June 1904 and 10,000 copies by 1907 rest on Sumit Sarkar only.
+- op-2020-gs-027-2-1: the phrase "Civil Martial Law" was found in Spectrum only.
+- op-2020-gs-027-3-1: the notes on Fischer, Shirer and Snow (wrong options) are general knowledge.
+- op-2020-gs-027-4-1: "salt tax not abolished" is inferred from the limited salt concession in the pact; Spectrum prints a wrong date for the pact (14 February 1931), while Struggle and Bandyopadhyay give 5 March 1931.
+- op-2020-gs-028-a-1: rests on a secondary essay (R. B. White, citing Zelliot and Basham); references date the petition 1890, 1894 or 1895, so the stem says "in the 1890s"; Phule's influence on Walangkar was seen only in search results.
+- op-2020-gs-028-d-1: the 1942 date of the Scheduled Castes Federation and the 1927 start of Bahishkrit Bharat rest on Spectrum.
+- op-2020-gs-029-a-1: that the other three inscriptions do not use kulyavapa or dronavapa comes from knowledge of their contents, not from a source that says so.
+- op-2020-gs-030-c-1: Harsha's authorship of the three plays has been doubted, so statement 3 says "attributed".
+- op-2020-gs-031-d-1: the guild facts (Ayyavole = Aihole, Takua-pa inscription, nagaram) rest on Sastri only.
+- op-2020-gs-032-1-1: Karve also ran a widows' home at Poona, but pair 2 is still true of Ramabai; the SNDT name and Sultana's Dream are general knowledge.
+- op-2020-gs-032-2-1: Spectrum loosely says the 1891 Act forbade the marriage of girls below 12, Bandyopadhyay says the age of consent rose from 10 to 12; Statement II (fourteen) is wrong either way. Spectrum dates the Sarda Act 1930 (in force), others 1929 (passed).
+- op-2020-gs-032-3-1: spelt Rakhmabai or Rukhmabai; the final compromise rests on Bandyopadhyay; "would rather go to jail" is general knowledge.
+- op-2020-gs-034-a-1: books differ on the opening (1805 at Hertford and 1809 at Haileybury in Bandyopadhyay, 1806 in others), so the explanation gives only the decade; the glosses of Woolwich, Addiscombe and Sandhurst are general knowledge.
+- op-2020-gs-034-b-1: the 1784 date of the Asiatic Society is general knowledge (NCERT gives Jones with Colebrooke and Halhed as founders).
+- op-2020-gs-034-c-1: Danish Serampore rests on Banglapedia; the Portuguese losing Hooghly in 1632 is general knowledge.
+- op-2020-gs-034-d-1: simultaneous examinations starting in the 1920s rests on Spectrum.
+- op-2020-gs-035-d-1: the content of the Chotanagpur Tenancy Act 1908 rests on A. K. Dhan (Publications Division), not on the Act itself.
+- op-2020-gs-036-1-1: the end of the Mauryas is 187 BCE in Upinder Singh and 185 BCE in R. S. Sharma, so it is given as a range.
+- op-2020-gs-071-1-1: the stem says a parivrajaka could join the sangha, which hints mildly at pair 1 of the UPSC question.
+- op-2020-gs-071-2-1: that Statement II does not explain Statement I is my own reasoning (different dates, independent evidence), not a source's.
+- op-2020-gs-082-a-1: Nikitin's landing at Chaul rests on Sastri; the location of Chaul and Ghantasala and the Portuguese fort are general knowledge.
+- op-2020-gs-082-b-1: the Kadamba founder's "insult" at Kanchi is, in Sastri, a quarrel with a mounted Pallava guard.

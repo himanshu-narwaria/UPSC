@@ -38,6 +38,14 @@ def full(q):
     return norm(q["stem"]) + " || " + " | ".join(norm(q["options"].get(k, "")) for k in "abcd")
 
 
+def plain_facts(facts):
+    """Sources are shown to students: drop who in the pipeline opened a page, keep the page and the date."""
+    def tidy(b):
+        b = re.sub(r" by the (?:writer|critic|checker)\b,?", "", b or "")
+        return b.replace(" with a browser User-Agent", "")
+    return [{**f, "basis": tidy(f.get("basis"))} for f in facts]
+
+
 def main():
     year = int(sys.argv[1])
     OUT.mkdir(parents=True, exist_ok=True)
@@ -130,7 +138,7 @@ def main():
             "role": q.get("role") or item_role.get(primary, ""),
             "subject": q["subject"], "topic": q["topic"], "format": q["format"],
             "stem": q["stem"], "options": q["options"], "answer": q["answer"],
-            "explanation": q["explanation"], "facts": q.get("facts", []), "asOf": q.get("asOf"),
+            "explanation": q["explanation"], "facts": plain_facts(q.get("facts", [])), "asOf": q.get("asOf"),
             "status": "checked-web" if q["_web"] else "checked",
         }
         out.append(rec)
@@ -142,6 +150,17 @@ def main():
             if rec["id"] not in e["questions"]:
                 e["questions"].append(rec["id"])
     out.sort(key=lambda r: (r["sourceQid"], r["id"]))
+
+    # rerun of an accepted year: forget questions since withdrawn, keep the appearances older years added
+    live = {r["id"] for r in out}
+    for e in registry["items"].values():
+        e["questions"] = [i for i in e["questions"] if not i.startswith(f"op-{year}-") or i in live]
+    before = OUT / f"{year}-gs.json"
+    if before.exists():
+        also = {r["id"]: r["alsoIn"] for r in json.loads(before.read_text(encoding="utf-8"))["questions"] if r.get("alsoIn")}
+        for r in out:
+            if r["id"] in also:
+                r["alsoIn"] = also[r["id"]]
 
     # older appearances of items already covered by newer years
     touched = defaultdict(list)

@@ -1,0 +1,479 @@
+[
+ {
+  "qid": "2019-gs-032",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "For the measurement/estimation of which of the following are satellite images/remote sensing data used?\n\n1. Chlorophyll content in the vegetation of a specific location\n2. Greenhouse gas emissions from rice paddies of a specific location\n3. Land surface temperatures of a specific location\n\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "All three can be measured or estimated from remote sensing data.\n\n- **1. Correct.** Healthy, chlorophyll-rich vegetation reflects strongly in near-infrared light and absorbs red light. Vegetation indices such as **NDVI** use this difference to estimate chlorophyll content and crop health.\n- **2. Correct.** Satellite sensors can detect atmospheric gases such as methane, carbon dioxide and nitrous oxide. Combined with maps of rice area and flooding, satellite data are used to estimate methane emissions from paddies at particular locations.\n- **3. Correct.** Thermal infrared sensors, such as those on Landsat and MODIS, measure **land surface temperature** directly.\n\nRelated: remote sensing is also used for crop yield estimation (for example India's FASAL programme), drought monitoring and forest cover mapping. The India State of Forest Report relies on it.",
+  "items": [
+   {
+    "key": "2019-gs-032:1",
+    "label": "1",
+    "text": "Chlorophyll content in the vegetation of a specific location",
+    "role": "true-statement",
+    "why": "Healthy, chlorophyll-rich vegetation reflects strongly in near-infrared light and absorbs red light. Vegetation indices such as **NDVI** use this difference to estimate chlorophyll content and crop health."
+   },
+   {
+    "key": "2019-gs-032:2",
+    "label": "2",
+    "text": "Greenhouse gas emissions from rice paddies of a specific location",
+    "role": "true-statement",
+    "why": "Satellite sensors can detect atmospheric gases such as methane, carbon dioxide and nitrous oxide. Combined with maps of rice area and flooding, satellite data are used to estimate methane emissions from paddies at particular locations."
+   },
+   {
+    "key": "2019-gs-032:3",
+    "label": "3",
+    "text": "Land surface temperatures of a specific location",
+    "role": "true-statement",
+    "why": "Thermal infrared sensors, such as those on Landsat and MODIS, measure **land surface temperature** directly."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-043",
+  "subject": "science-tech",
+  "topic": "energy-nuclear",
+  "stem": "In the context of proposals to the use of hydrogen-enriched CNG (H-CNG) as fuel for buses in public transport, consider the following statements:\n\n1. The main advantage of the use of H-CNG is the elimination of carbon monoxide emissions.\n2. H-CNG as fuel reduces carbon dioxide and hydrocarbon emissions.\n3. Hydrogen up to one-fifth by volume can be blended with CNG as fuel for buses.\n4. H-CNG makes the fuel less expensive than CNG.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "explanation": "H-CNG is CNG blended with hydrogen. It burns more cleanly, but it does not remove all carbon monoxide and it costs more.\n\n- **1. Incorrect.** H-CNG greatly **reduces** carbon monoxide emissions, by about 70% against plain CNG in the engine tests reported for Delhi's buses, but does not eliminate them. Its CNG part still contains carbon.\n- **2. Correct.** Because part of the fuel is carbon-free hydrogen, emissions of CO₂ and of unburnt hydrocarbons fall.\n- **3. Correct.** The blend proposed and tested for buses in Delhi was 18% hydrogen, just under one-fifth.\n- **4. Incorrect.** Hydrogen is costly to produce, so H-CNG is **more** expensive than plain CNG, not cheaper.\n\nRelated: H-CNG was trialled for buses in Delhi as a bridge between CNG and pure hydrogen fuel.",
+  "items": [
+   {
+    "key": "2019-gs-043:1",
+    "label": "1",
+    "text": "The main advantage of the use of H-CNG is the elimination of carbon monoxide emissions.",
+    "role": "false-statement",
+    "why": "H-CNG greatly **reduces** carbon monoxide emissions, by about 70% against plain CNG in the engine tests reported for Delhi's buses, but does not eliminate them. Its CNG part still contains carbon."
+   },
+   {
+    "key": "2019-gs-043:2",
+    "label": "2",
+    "text": "H-CNG as fuel reduces carbon dioxide and hydrocarbon emissions.",
+    "role": "true-statement",
+    "why": "Because part of the fuel is carbon-free hydrogen, emissions of CO₂ and of unburnt hydrocarbons fall."
+   },
+   {
+    "key": "2019-gs-043:3",
+    "label": "3",
+    "text": "Hydrogen up to one-fifth by volume can be blended with CNG as fuel for buses.",
+    "role": "true-statement",
+    "why": "The blend proposed and tested for buses in Delhi was 18% hydrogen, just under one-fifth."
+   },
+   {
+    "key": "2019-gs-043:4",
+    "label": "4",
+    "text": "H-CNG makes the fuel less expensive than CNG.",
+    "role": "false-statement",
+    "why": "Hydrogen is costly to produce, so H-CNG is **more** expensive than plain CNG, not cheaper."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-075",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "With reference to communication technologies, what is/are the difference/differences between LTE (Long-Term Evolution) and VoLTE (Voice over Long-Term Evolution)?\n\n1. LTE is commonly marketed as 3G and VoLTE is commonly marketed as advanced 3G.\n2. LTE is data-only technology and VoLTE is voice-only technology.\n\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "explanation": "Neither statement is correct.\n\n- **1. Incorrect.** **LTE** is the standard marketed as **4G**, not 3G. **VoLTE** is a way of making voice calls over that 4G LTE network, not \"advanced 3G\".\n- **2. Incorrect.** LTE is a high-speed wireless **data** standard, and **VoLTE** carries **voice as data packets** over the LTE network. That gives HD-quality calls and lets calls and internet run at the same time. So VoLTE is not a voice-only technology. It is voice delivered over a data network.\n\nBackground: before VoLTE, many 4G phones dropped back to older 2G or 3G networks for calls (circuit-switched fallback). Jio's launch in 2016 as an all-LTE, VoLTE-only network made VoLTE widely familiar in India.\n\nRelated: 5G is the next standard after 4G, offering lower latency and higher capacity.",
+  "items": [
+   {
+    "key": "2019-gs-075:1",
+    "label": "1",
+    "text": "LTE is commonly marketed as 3G and VoLTE is commonly marketed as advanced 3G.",
+    "role": "false-statement",
+    "why": "**LTE** is the standard marketed as **4G**, not 3G. **VoLTE** is a way of making voice calls over that 4G LTE network, not \"advanced 3G\"."
+   },
+   {
+    "key": "2019-gs-075:2",
+    "label": "2",
+    "text": "LTE is data-only technology and VoLTE is voice-only technology.",
+    "role": "false-statement",
+    "why": "LTE is a high-speed wireless **data** standard, and **VoLTE** carries **voice as data packets** over the LTE network. That gives HD-quality calls and lets calls and internet run at the same time. So VoLTE is not a voice-only technology. It is voice delivered over a data network."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-091",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "In the context of digital technologies for entertainment, consider the following statements:\n\n1. In Augmented Reality (AR), a simulated environment is created and the physical world is completely shut out.\n2. In Virtual Reality (VR), images generated from a computer are projected onto real-life objects or surroundings.\n3. AR allows individuals to be present in the world and improves the experience using the camera of smart-phone or PC.\n4. VR closes the world, and transposes an individual, providing complete immersion experience.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4",
+   "c": "1, 2 and 3",
+   "d": "4 only"
+  },
+  "answer": "b",
+  "explanation": "Statements 3 and 4 are correct. Statements 1 and 2 describe AR and VR the wrong way round.\n\n- **1. Incorrect.** Creating a fully simulated environment that shuts out the physical world is what **Virtual Reality** does, not Augmented Reality.\n- **2. Incorrect.** Projecting computer-generated images onto real objects and surroundings is **Augmented Reality**, not Virtual Reality.\n- **3. Correct.** AR keeps you in the real world and adds digital information on top of it, often through a smartphone or PC camera. Pokémon Go and furniture-preview apps are familiar examples.\n- **4. Correct.** VR closes off the real world and places the user in a different, computer-generated one, usually through a headset, giving full immersion.\n\nAn easy way to remember: AR *adds to* reality, and VR *replaces* it. Mixed Reality (MR) lets digital objects interact with the real world.",
+  "items": [
+   {
+    "key": "2019-gs-091:1",
+    "label": "1",
+    "text": "In Augmented Reality (AR), a simulated environment is created and the physical world is completely shut out.",
+    "role": "false-statement",
+    "why": "Creating a fully simulated environment that shuts out the physical world is what **Virtual Reality** does, not Augmented Reality."
+   },
+   {
+    "key": "2019-gs-091:2",
+    "label": "2",
+    "text": "In Virtual Reality (VR), images generated from a computer are projected onto real-life objects or surroundings.",
+    "role": "false-statement",
+    "why": "Projecting computer-generated images onto real objects and surroundings is **Augmented Reality**, not Virtual Reality."
+   },
+   {
+    "key": "2019-gs-091:3",
+    "label": "3",
+    "text": "AR allows individuals to be present in the world and improves the experience using the camera of smart-phone or PC.",
+    "role": "true-statement",
+    "why": "AR keeps you in the real world and adds digital information on top of it, often through a smartphone or PC camera. Pokémon Go and furniture-preview apps are familiar examples."
+   },
+   {
+    "key": "2019-gs-091:4",
+    "label": "4",
+    "text": "VR closes the world, and transposes an individual, providing complete immersion experience.",
+    "role": "true-statement",
+    "why": "VR closes off the real world and places the user in a different, computer-generated one, usually through a headset, giving full immersion."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-093",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "With reference to the recent developments in science, which one of the following statements is ***not*** correct?",
+  "options": {
+   "a": "Functional chromosomes can be created by joining segments of DNA taken from cells of different species.",
+   "b": "Pieces of artificial functional DNA can be created in laboratories.",
+   "c": "A piece of DNA taken out from an animal cell can be made to replicate outside a living cell in a laboratory.",
+   "d": "Cells taken out from plants and animals can be made to undergo cell division in laboratory petri dishes."
+  },
+  "answer": "a",
+  "explanation": "UPSC treats (a) as the statement that is not correct: creating fully **functional chromosomes** by joining segments of DNA from cells of **different species** had not been achieved as a standard laboratory outcome.\n\nThe other three are established techniques:\n- **(b) Correct.** Artificial functional DNA can be made in the lab. Craig Venter's team reported a whole synthetic bacterial genome in 2010.\n- **(c) Correct.** DNA can be copied outside a living cell, most commonly by the **polymerase chain reaction (PCR)**.\n- **(d) Correct.** Plant and animal cells divide in **cell and tissue culture** in petri dishes, the basis of micropropagation and animal cell lines.\n\n**Disputed:** Recombinant DNA routinely joins DNA from different species, and artificial chromosomes such as yeast or bacterial artificial chromosomes carrying human DNA are used in research. On that view, (a) is not plainly fals",
+  "items": [
+   {
+    "key": "2019-gs-093:a",
+    "label": "a",
+    "text": "Functional chromosomes can be created by joining segments of DNA taken from cells of different species.",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-093:b",
+    "label": "b",
+    "text": "Pieces of artificial functional DNA can be created in laboratories.",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-093:c",
+    "label": "c",
+    "text": "A piece of DNA taken out from an animal cell can be made to replicate outside a living cell in a laboratory.",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-093:d",
+    "label": "d",
+    "text": "Cells taken out from plants and animals can be made to undergo cell division in laboratory petri dishes.",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-094",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "Consider the following statements:\n\nA digital signature is\n\n1. an electronic record that identifies the certifying authority issuing it\n2. used to serve as a proof of identity of an individual to access information or server on Internet\n3. an electronic method of signing an electronic document and ensuring that the original content is unchanged\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Only statement 3 is correct, as UPSC framed it. A **digital signature** is an electronic method of signing an electronic document. It authenticates the signer and ensures that the **content has not been changed** since it was signed.\n\n- **1. Incorrect.** The electronic record that identifies the **certifying authority** that issued it is the **Digital Signature Certificate**, not the digital signature itself.\n- **2. Incorrect, per UPSC's key.** Proving identity to access information or a server is the job of authentication tools such as login credentials and digital certificates. This is the closest call among the three statements, because digital signatures are also used for authentication.\n- **3. Correct.** A digital signature uses **asymmetric cryptography** (a private and a public key) and a **hash function**. Any change to the document after signing makes the signature invalid.\n\nRel",
+  "items": [
+   {
+    "key": "2019-gs-094:1",
+    "label": "1",
+    "text": "an electronic record that identifies the certifying authority issuing it",
+    "role": "false-statement",
+    "why": "The electronic record that identifies the **certifying authority** that issued it is the **Digital Signature Certificate**, not the digital signature itself."
+   },
+   {
+    "key": "2019-gs-094:2",
+    "label": "2",
+    "text": "used to serve as a proof of identity of an individual to access information or server on Internet",
+    "role": "false-statement",
+    "why": "Proving identity to access information or a server is the job of authentication tools such as login credentials and digital certificates. This is the closest call among the three statements, because digital signatures are also used for authentication."
+   },
+   {
+    "key": "2019-gs-094:3",
+    "label": "3",
+    "text": "an electronic method of signing an electronic document and ensuring that the original content is unchanged",
+    "role": "true-statement",
+    "why": "A digital signature uses **asymmetric cryptography** (a private and a public key) and a **hash function**. Any change to the document after signing makes the signature invalid."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-095",
+  "subject": "science-tech",
+  "topic": "it-communication",
+  "stem": "In the context of wearable technology, which of the following tasks is/are accomplished by wearable devices?\n\n1. Location identification of a person\n2. Sleep monitoring of a person\n3. Assisting the hearing impaired person\n\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "All three tasks are done by wearable devices, so the answer is (d).\n\n- **1. Correct.** Smartwatches, fitness bands and GPS trackers worn on the body can **identify a person's location**. They are used for navigation, fitness tracking and the safety of children and the elderly.\n- **2. Correct.** Fitness bands and smartwatches use motion sensors (accelerometers) and heart-rate sensors to **monitor sleep**, including its duration, stages and disturbances.\n- **3. Correct.** **Hearing aids** are themselves wearable devices that help people with hearing impairment. Newer smart hearing aids connect to phones and adjust to the surroundings.\n\n\"Wearable technology\" means electronic devices worn on the body, such as watches, bands, glasses and patches, that collect data or provide a service. Their other uses include monitoring heart rate, blood oxygen and ECG.",
+  "items": [
+   {
+    "key": "2019-gs-095:1",
+    "label": "1",
+    "text": "Location identification of a person",
+    "role": "true-statement",
+    "why": "Smartwatches, fitness bands and GPS trackers worn on the body can **identify a person's location**. They are used for navigation, fitness tracking and the safety of children and the elderly."
+   },
+   {
+    "key": "2019-gs-095:2",
+    "label": "2",
+    "text": "Sleep monitoring of a person",
+    "role": "true-statement",
+    "why": "Fitness bands and smartwatches use motion sensors (accelerometers) and heart-rate sensors to **monitor sleep**, including its duration, stages and disturbances."
+   },
+   {
+    "key": "2019-gs-095:3",
+    "label": "3",
+    "text": "Assisting the hearing impaired person",
+    "role": "true-statement",
+    "why": "**Hearing aids** are themselves wearable devices that help people with hearing impairment. Newer smart hearing aids connect to phones and adjust to the surroundings."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-096",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "‘RNA interference (RNAi)’ technology has gained popularity in the last few years. Why?\n\n1. It is used in developing gene silencing therapies.\n2. It can be used in developing therapies for the treatment of cancer.\n3. It can be used to develop hormone replacement therapies.\n4. It can be used to produce crop plants that are resistant to viral pathogens.\n\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1, 2 and 4",
+   "b": "2 and 3",
+   "c": "1 and 3",
+   "d": "1 and 4 only"
+  },
+  "answer": "a",
+  "explanation": "**RNA interference (RNAi)** is a natural process in which small RNA molecules, such as siRNA and miRNA, **silence** particular genes by destroying or blocking their messenger RNA. So statements 1, 2 and 4 are correct.\n\n- **1. Correct.** RNAi is the basis of **gene-silencing therapies**. The first RNAi drug, patisiran, was approved in 2018 for a hereditary nerve disease.\n- **2. Correct.** It can be used against **cancer** by silencing genes that drive tumour growth or drug resistance.\n- **3. Incorrect.** **Hormone replacement therapy** supplies hormones that the body lacks. It needs a gene product, so it does not depend on silencing genes, and RNAi is not its basis.\n- **4. Correct.** Crops can be made **resistant to viruses** by using RNAi to silence essential viral genes.\nFire and Mello won the 2006 Nobel Prize in Physiology or Medicine for discovering RNAi.",
+  "items": [
+   {
+    "key": "2019-gs-096:1",
+    "label": "1",
+    "text": "It is used in developing gene silencing therapies.",
+    "role": "true-statement",
+    "why": "RNAi is the basis of **gene-silencing therapies**. The first RNAi drug, patisiran, was approved in 2018 for a hereditary nerve disease."
+   },
+   {
+    "key": "2019-gs-096:2",
+    "label": "2",
+    "text": "It can be used in developing therapies for the treatment of cancer.",
+    "role": "true-statement",
+    "why": "It can be used against **cancer** by silencing genes that drive tumour growth or drug resistance."
+   },
+   {
+    "key": "2019-gs-096:3",
+    "label": "3",
+    "text": "It can be used to develop hormone replacement therapies.",
+    "role": "false-statement",
+    "why": "**Hormone replacement therapy** supplies hormones that the body lacks. It needs a gene product, so it does not depend on silencing genes, and RNAi is not its basis."
+   },
+   {
+    "key": "2019-gs-096:4",
+    "label": "4",
+    "text": "It can be used to produce crop plants that are resistant to viral pathogens.",
+    "role": "true-statement",
+    "why": "Crops can be made **resistant to viruses** by using RNAi to silence essential viral genes."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-097",
+  "subject": "science-tech",
+  "topic": "space",
+  "stem": "Recently, scientists observed the merger of giant ‘blackholes’ billions of light-years away from the Earth. What is the significance of this observation?",
+  "options": {
+   "a": "‘Higgs boson particles’ were detected.",
+   "b": "‘Gravitational waves’ were detected.",
+   "c": "Possibility of inter-galactic space travel through ‘wormhole’ was confirmed.",
+   "d": "It enabled the scientists to understand ‘singularity’."
+  },
+  "answer": "b",
+  "explanation": "Observing the merger of two giant black holes was significant because **gravitational waves were detected** for the first time.\n\n- **LIGO**, the Laser Interferometer Gravitational-Wave Observatory in the USA, detected the first gravitational waves in September 2015 (announced in 2016). They came from two black holes merging over a billion light-years away. Einstein's general theory of relativity had predicted such waves about a century earlier.\n- The **2017 Nobel Prize in Physics** went to Rainer Weiss, Barry Barish and Kip Thorne for this work.\n\nWhy the other options are wrong:\n- **(a)** The **Higgs boson** was found in 2012 at CERN's Large Hadron Collider in a particle collision experiment, not in astronomical observations.\n- **(c)** Nothing has confirmed **wormholes**, let alone travel through them.\n- **(d)** The **singularity** inside a black hole is still not understood.\n\nRelated: *",
+  "items": [
+   {
+    "key": "2019-gs-097:a",
+    "label": "a",
+    "text": "‘Higgs boson particles’ were detected.",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-097:b",
+    "label": "b",
+    "text": "‘Gravitational waves’ were detected.",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-097:c",
+    "label": "c",
+    "text": "Possibility of inter-galactic space travel through ‘wormhole’ was confirmed.",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-097:d",
+    "label": "d",
+    "text": "It enabled the scientists to understand ‘singularity’.",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-098",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "stem": "Which of the following are the reasons for the occurrence of multi-drug resistance in microbial pathogens in India?\n\n1. Genetic predisposition of some people\n2. Taking incorrect doses of antibiotics to cure diseases\n3. Using antibiotics in livestock farming\n4. Multiple chronic diseases in some people\n\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1 and 2",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4",
+   "d": "2, 3 and 4"
+  },
+  "answer": "b",
+  "explanation": "Drug resistance develops in the **microbes**, under selection pressure from antibiotics. The causes are those that expose microbes to antibiotics wrongly or needlessly: statements 2 and 3.\n\n- **1. Incorrect.** A person's genetic predisposition affects how they respond to infection, but it does not make the **pathogens** resistant.\n- **2. Correct.** **Wrong doses**, incomplete courses and needless use, for example for viral infections, let resistant bacteria survive and spread.\n- **3. Correct.** Using antibiotics in **livestock and poultry farming**, often as growth promoters, breeds resistant bacteria that can reach humans through food and the environment.\n- **4. Incorrect, per UPSC's key.** Having several chronic diseases may mean more antibiotic exposure or more vulnerability to infection, but in itself it is not a cause of resistance arising.\n\nIndia has a National Action Plan on AMR (",
+  "items": [
+   {
+    "key": "2019-gs-098:1",
+    "label": "1",
+    "text": "Genetic predisposition of some people",
+    "role": "false-statement",
+    "why": "A person's genetic predisposition affects how they respond to infection, but it does not make the **pathogens** resistant."
+   },
+   {
+    "key": "2019-gs-098:2",
+    "label": "2",
+    "text": "Taking incorrect doses of antibiotics to cure diseases",
+    "role": "true-statement",
+    "why": "**Wrong doses**, incomplete courses and needless use, for example for viral infections, let resistant bacteria survive and spread."
+   },
+   {
+    "key": "2019-gs-098:3",
+    "label": "3",
+    "text": "Using antibiotics in livestock farming",
+    "role": "true-statement",
+    "why": "Using antibiotics in **livestock and poultry farming**, often as growth promoters, breeds resistant bacteria that can reach humans through food and the environment."
+   },
+   {
+    "key": "2019-gs-098:4",
+    "label": "4",
+    "text": "Multiple chronic diseases in some people",
+    "role": "false-statement",
+    "why": "Having several chronic diseases may mean more antibiotic exposure or more vulnerability to infection, but in itself it is not a cause of resistance arising."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-099",
+  "subject": "science-tech",
+  "topic": "biotechnology",
+  "stem": "What is Cas9 protein that is often mentioned in news?",
+  "options": {
+   "a": "A molecular scissors used in targeted gene editing",
+   "b": "A biosensor used in the accurate detection of pathogens in patients",
+   "c": "A gene that makes plants pest-resistant",
+   "d": "A herbicidal substance synthesized in genetically modified crops"
+  },
+  "answer": "a",
+  "explanation": "**Cas9** is an enzyme that works as **\"molecular scissors\"** in **CRISPR-Cas9** gene editing.\n\n- It comes from the natural immune system of bacteria such as *Streptococcus pyogenes*, which use it to cut the DNA of invading viruses.\n- In gene editing, a **guide RNA** leads Cas9 to a matching DNA sequence, where it makes a precise cut. Scientists can then disable, repair or replace a gene at that spot.\n- Its uses include research, developing crops with desired traits, and possible treatments for genetic diseases such as sickle cell anaemia. It also raises ethical concerns, for example over editing human embryos.\n\nWhy the other options are wrong: Cas9 is not a biosensor (although CRISPR has been adapted for diagnostics), not a pest-resistance gene (that is *Bt* cry genes), and not a herbicide.\n\nEmmanuelle Charpentier and Jennifer Doudna later won the 2020 Nobel Prize in Chemistry for develo",
+  "items": [
+   {
+    "key": "2019-gs-099:a",
+    "label": "a",
+    "text": "A molecular scissors used in targeted gene editing",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-099:b",
+    "label": "b",
+    "text": "A biosensor used in the accurate detection of pathogens in patients",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-099:c",
+    "label": "c",
+    "text": "A gene that makes plants pest-resistant",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-099:d",
+    "label": "d",
+    "text": "A herbicidal substance synthesized in genetically modified crops",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-100",
+  "subject": "science-tech",
+  "topic": "biology-health",
+  "stem": "Which one of the following statements is ***not*** correct?",
+  "options": {
+   "a": "Hepatitis B virus is transmitted much like HIV.",
+   "b": "Hepatitis B, unlike Hepatitis C, does not have a vaccine.",
+   "c": "Globally, the number of people infected with Hepatitis B and C viruses are several times more than those infected with HIV.",
+   "d": "Some of those infected with Hepatitis B and C viruses do not show the symptoms for many years."
+  },
+  "answer": "b",
+  "explanation": "Statement (b) is the one that is not correct. **Hepatitis B has a safe and effective vaccine**, which is part of India's Universal Immunisation Programme. **Hepatitis C has no vaccine**, but it can now be cured with direct-acting antiviral drugs.\n\n- **(a) Correct.** Like HIV, Hepatitis B spreads through **blood**, **sexual contact** and from **mother to child** at birth.\n- **(c) Correct.** Far more people are infected with Hepatitis B and C than with HIV. WHO estimated about 257 million people living with chronic Hepatitis B and 71 million with Hepatitis C in 2015, against about 38 million people with HIV in 2018 (UNAIDS).\n- **(d) Correct.** Chronic Hepatitis B and C often cause **no symptoms for years** while slowly damaging the liver. This can lead to cirrhosis and liver cancer.\n\nRelated: World Hepatitis Day is 28 July, the birthday of Baruch Blumberg, who discovered the Hepatitis B vi",
+  "items": [
+   {
+    "key": "2019-gs-100:a",
+    "label": "a",
+    "text": "Hepatitis B virus is transmitted much like HIV.",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-100:b",
+    "label": "b",
+    "text": "Hepatitis B, unlike Hepatitis C, does not have a vaccine.",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-100:c",
+    "label": "c",
+    "text": "Globally, the number of people infected with Hepatitis B and C viruses are several times more than those infected with HIV.",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-100:d",
+    "label": "d",
+    "text": "Some of those infected with Hepatitis B and C viruses do not show the symptoms for many years.",
+    "role": "wrong-option"
+   }
+  ]
+ }
+]

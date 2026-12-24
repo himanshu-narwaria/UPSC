@@ -1,0 +1,274 @@
+[
+ {
+  "qid": "2019-gs-003",
+  "subject": "current-ir",
+  "topic": "reports-indices",
+  "stem": "The Global Competitiveness Report is published by the",
+  "options": {
+   "a": "International Monetary Fund",
+   "b": "United Nations Conference on Trade and Development",
+   "c": "World Economic Forum",
+   "d": "World Bank"
+  },
+  "answer": "c",
+  "explanation": "The Global Competitiveness Report is published by the **World Economic Forum (WEF)**, the Geneva-based foundation that hosts the annual Davos meeting. It ranks countries on the institutions, infrastructure, markets and innovation that drive productivity.\n\nThe other options publish different flagship reports:\n- **IMF**: World Economic Outlook and the Global Financial Stability Report.\n- **UNCTAD**: World Investment Report.\n- **World Bank**: World Development Report and, until it was discontinued in 2021, Doing Business.\n\nThe WEF also publishes the Global Gender Gap Report and the Global Risks Report. Questions often pair these reports with the wrong organisation.",
+  "items": [
+   {
+    "key": "2019-gs-003:a",
+    "label": "a",
+    "text": "International Monetary Fund",
+    "role": "wrong-option",
+    "covered": {
+     "text": "International Monetary Fund",
+     "appearances": [
+      "2022-gs-001:b"
+     ],
+     "questions": [
+      "op-2022-gs-001-b-1"
+     ]
+    }
+   },
+   {
+    "key": "2019-gs-003:b",
+    "label": "b",
+    "text": "United Nations Conference on Trade and Development",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-003:c",
+    "label": "c",
+    "text": "World Economic Forum",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-003:d",
+    "label": "d",
+    "text": "World Bank",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-019",
+  "subject": "current-ir",
+  "topic": "schemes-programmes",
+  "stem": "Atal Innovation Mission is set up under the",
+  "options": {
+   "a": "Department of Science and Technology",
+   "b": "Ministry of Labour and Employment",
+   "c": "NITI Aayog",
+   "d": "Ministry of Skill Development and Entrepreneurship"
+  },
+  "answer": "c",
+  "explanation": "The **Atal Innovation Mission (AIM)** was set up in 2016 under **NITI Aayog** to promote innovation and entrepreneurship across the country.\n\nIts main programmes:\n- **Atal Tinkering Labs** in schools, where students get hands-on experience with tools such as 3D printers and electronics kits.\n- **Atal Incubation Centres** for start-ups at universities and institutions.\n- Support for established incubators, and challenge programmes for specific sectors.\n\nThe tempting options are ministries with related schemes. The Department of Science and Technology runs programmes such as INSPIRE and NIDHI. The Ministry of Skill Development and Entrepreneurship runs Skill India and the PMKVY. Neither houses AIM.\n\nRelated: NITI Aayog replaced the Planning Commission in January 2015, and the Prime Minister is its chairperson.",
+  "items": [
+   {
+    "key": "2019-gs-019:a",
+    "label": "a",
+    "text": "Department of Science and Technology",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-019:b",
+    "label": "b",
+    "text": "Ministry of Labour and Employment",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-019:c",
+    "label": "c",
+    "text": "NITI Aayog",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-019:d",
+    "label": "d",
+    "text": "Ministry of Skill Development and Entrepreneurship",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-054",
+  "subject": "current-ir",
+  "topic": "treaties-agreements",
+  "stem": "Consider the following statements:\n\n1. The United Nations Convention against Corruption (UNCAC) has a ‘Protocol against the Smuggling of Migrants by Land, Sea and Air’.\n2. The UNCAC is the ever-first legally binding global anti-corruption instrument.\n3. A highlight of the United Nations Convention against Transnational Organized Crime (UNTOC) is the inclusion of a specific chapter aimed at returning assets to their rightful owners from whom they had been taken illicitly.\n4. The United Nations Office on Drugs and Crime (UNODC) is mandated by its member States to assist in the implementation of both UNCAC and UNTOC.\n\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2, 3 and 4 only",
+   "c": "2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "explanation": "Statements 2 and 4 are correct. Statements 1 and 3 swap the features of the two conventions.\n\n- **1. Incorrect.** The Protocol against the Smuggling of Migrants by Land, Sea and Air belongs to the **UN Convention against Transnational Organized Crime (UNTOC, the Palermo Convention, 2000)**, not to the UNCAC. The UNTOC's other protocols deal with trafficking in persons and with firearms.\n- **2. Correct.** The UNCAC, adopted in 2003 and in force since 2005, is the first and only legally binding *universal* anti-corruption instrument.\n- **3. Incorrect.** The chapter on **asset recovery**, which returns illicitly taken assets to their rightful owners, is a highlight of the **UNCAC** (Chapter V), not the UNTOC.\n- **4. Correct.** The UN Office on Drugs and Crime (UNODC, based in Vienna) serves as secretariat for both conventions and helps member States implement them.\n\nIndia has ratified both ",
+  "items": [
+   {
+    "key": "2019-gs-054:1",
+    "label": "1",
+    "text": "The United Nations Convention against Corruption (UNCAC) has a ‘Protocol against the Smuggling of Migrants by Land, Sea and Air’.",
+    "role": "false-statement",
+    "why": "The Protocol against the Smuggling of Migrants by Land, Sea and Air belongs to the **UN Convention against Transnational Organized Crime (UNTOC, the Palermo Convention, 2000)**, not to the UNCAC. The UNTOC's other protocols deal with trafficking in persons and with firearms."
+   },
+   {
+    "key": "2019-gs-054:2",
+    "label": "2",
+    "text": "The UNCAC is the ever-first legally binding global anti-corruption instrument.",
+    "role": "true-statement",
+    "why": "The UNCAC, adopted in 2003 and in force since 2005, is the first and only legally binding *universal* anti-corruption instrument."
+   },
+   {
+    "key": "2019-gs-054:3",
+    "label": "3",
+    "text": "A highlight of the United Nations Convention against Transnational Organized Crime (UNTOC) is the inclusion of a specific chapter aimed at returning assets to their rightful owners from whom they had been taken illicitly.",
+    "role": "false-statement",
+    "why": "The chapter on **asset recovery**, which returns illicitly taken assets to their rightful owners, is a highlight of the **UNCAC** (Chapter V), not the UNTOC."
+   },
+   {
+    "key": "2019-gs-054:4",
+    "label": "4",
+    "text": "The United Nations Office on Drugs and Crime (UNODC) is mandated by its member States to assist in the implementation of both UNCAC and UNTOC.",
+    "role": "true-statement",
+    "why": "The UN Office on Drugs and Crime (UNODC, based in Vienna) serves as secretariat for both conventions and helps member States implement them."
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-077",
+  "subject": "current-ir",
+  "topic": "reports-indices",
+  "stem": "Which one of the following is ***not*** a sub-index of the World Bank’s ‘Ease of Doing Business Index’?",
+  "options": {
+   "a": "Maintenance of law and order",
+   "b": "Paying taxes",
+   "c": "Registering property",
+   "d": "Dealing with construction permits"
+  },
+  "answer": "a",
+  "explanation": "**Maintenance of law and order** is not part of the World Bank's Ease of Doing Business index.\n\nThe index measured **10 areas** of business regulation:\n- Starting a business\n- **Dealing with construction permits**\n- Getting electricity\n- **Registering property**\n- Getting credit\n- Protecting minority investors\n- **Paying taxes**\n- Trading across borders\n- Enforcing contracts\n- Resolving insolvency\n\nThe report also covered labour market regulation, but that did not count towards the ranking. Law and order affects the investment climate, but it was not measured as an indicator.\n\nRelated: India rose to **77th** in Doing Business 2019, the ranking current at the time of the exam. The World Bank discontinued the report in 2021 after irregularities in its data were found.",
+  "items": [
+   {
+    "key": "2019-gs-077:a",
+    "label": "a",
+    "text": "Maintenance of law and order",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-077:b",
+    "label": "b",
+    "text": "Paying taxes",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-077:c",
+    "label": "c",
+    "text": "Registering property",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-077:d",
+    "label": "d",
+    "text": "Dealing with construction permits",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-088",
+  "subject": "current-ir",
+  "topic": "international-organisations",
+  "stem": "Which of the following adopted a law on data protection and privacy for its citizens known as ‘General Data Protection Regulation’ in April 2016 and started implementation of it from 25th May, 2018?",
+  "options": {
+   "a": "Australia",
+   "b": "Canada",
+   "c": "The European Union",
+   "d": "The United States of America"
+  },
+  "answer": "c",
+  "explanation": "The **General Data Protection Regulation (GDPR)** is a law of the **European Union**. It was adopted in April 2016 and has applied since 25 May 2018.\n\nKey features:\n- It applies to any organisation, inside or outside the EU, that processes personal data of people in the EU.\n- It gives individuals rights such as access to their data, correction, erasure (the \"right to be forgotten\") and data portability.\n- It requires clear consent and the reporting of data breaches.\n- Fines can reach **€20 million or 4% of global annual turnover**, whichever is higher.\n\nThe other options do not have a law called the GDPR. Australia, Canada and the USA have their own privacy laws under other names, and the USA had no single comprehensive federal data protection law as of the exam year.\n\nIndia later enacted the **Digital Personal Data Protection Act, 2023**.",
+  "items": [
+   {
+    "key": "2019-gs-088:a",
+    "label": "a",
+    "text": "Australia",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-088:b",
+    "label": "b",
+    "text": "Canada",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-088:c",
+    "label": "c",
+    "text": "The European Union",
+    "role": "correct-option",
+    "covered": {
+     "text": "The European Union",
+     "appearances": [
+      "2025-gs-090:a"
+     ],
+     "questions": [
+      "op-2025-gs-090-a-1"
+     ]
+    }
+   },
+   {
+    "key": "2019-gs-088:d",
+    "label": "d",
+    "text": "The United States of America",
+    "role": "wrong-option"
+   }
+  ]
+ },
+ {
+  "qid": "2019-gs-089",
+  "subject": "current-ir",
+  "topic": "india-foreign-relations",
+  "stem": "Recently, India signed a deal known as ‘Action Plan for Prioritization and Implementation of Cooperation Areas in the Nuclear Field’ with which of the following countries?",
+  "options": {
+   "a": "Japan",
+   "b": "Russia",
+   "c": "The United Kingdom",
+   "d": "The United States of America"
+  },
+  "answer": "b",
+  "explanation": "The **Action Plan for Prioritization and Implementation of Cooperation Areas in the Nuclear Field** was signed by India and **Russia** in 2018. It identifies areas of civil nuclear cooperation, such as building more Russian-designed reactors at a second site in India, joint work in third countries, and manufacturing components in India.\n\nContext:\n- Russia is India's main partner for nuclear power plants in operation. The **Kudankulam** plant in Tamil Nadu uses Russian VVER reactors.\n- India and Russia are also cooperating on the **Rooppur** nuclear power plant in Bangladesh.\n\nThe other options have separate arrangements with India, such as the India–Japan civil nuclear agreement (2016) and the India–US \"123 Agreement\" (2008). None of them is this action plan.",
+  "items": [
+   {
+    "key": "2019-gs-089:a",
+    "label": "a",
+    "text": "Japan",
+    "role": "wrong-option",
+    "covered": {
+     "text": "Japan",
+     "appearances": [
+      "2023-gs-057:d"
+     ],
+     "questions": [
+      "op-2023-gs-057-d-1"
+     ]
+    }
+   },
+   {
+    "key": "2019-gs-089:b",
+    "label": "b",
+    "text": "Russia",
+    "role": "correct-option"
+   },
+   {
+    "key": "2019-gs-089:c",
+    "label": "c",
+    "text": "The United Kingdom",
+    "role": "wrong-option"
+   },
+   {
+    "key": "2019-gs-089:d",
+    "label": "d",
+    "text": "The United States of America",
+    "role": "wrong-option",
+    "duplicateInYear": true
+   }
+  ]
+ }
+]

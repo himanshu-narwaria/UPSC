@@ -1,0 +1,24 @@
+# Writer's doubts: 2020 sci-tech
+
+- op-2020-gs-037-a-1: the Act was read in the PRS copy of the Gazette, not on indiacode.nic.in (that PDF would not open); no search was made for later amendments to sections 21, 27 or 31.
+- op-2020-gs-037-d-1: Statement I is false because nuclear-gene mitochondrial diseases (Leigh syndrome) come from both parents; some exam books loosely say all mitochondrial disease is maternal. The basis is a US National Library of Medicine page, not NCERT.
+- op-2020-gs-038-2-1: rests on MeitY's own updated text of the IT Rules (February 2026). "Prominently labelled" is the duty for content not barred outright; the statement says "lawful content" for that reason. Check for any later amendment.
+- op-2020-gs-038-3-1: the exact words "in place of human readers, 15 years and above" were read in a journal paper quoting the WHO guideline; the WHO news page opened mentions computer-aided detection only in general terms.
+- op-2020-gs-038-4-1: statement 3 is false on the strength of a PIB line on "support for all 22 scheduled languages through AI platforms like Bhashini and BharatGen"; which tool covers which language was not checked, and the BHASHINI site itself loaded empty.
+- op-2020-gs-038-5-1: NCERT gives the physics; that phone pads use this method comes from a review paper. "Steady current" assumes both coils are at rest.
+- op-2020-gs-040-3-1: the framework's description is from PIB releases of September 2024 and October 2025; nothing newer was found.
+- op-2020-gs-041-1-1, op-2020-gs-041-3-1, op-2020-gs-041-4-1: carbon nanotube facts rest on review papers (PMC), not on NCERT or an official body. For 041-4 the harm is shown in animals only; the statement says "raised a concern".
+- op-2020-gs-042-1-1: a draft Civil Drone Bill was released in 2025. No sign that it has become law was found, and a PIB note of February 2026 still describes the 2021 Rules as in force; confirm again. In green zones the no-permission rule goes with the 400-foot limit (200 feet near airports); the statement says only "in a green zone", as PIB does.
+- op-2020-gs-042-2-1: usgs.gov would not load directly, so an Internet Archive copy (December 2023) was read. "Usually" is in the stem because gas mixes differ from volcano to volcano.
+- op-2020-gs-042-3-1: the blowhole and oxygen-store facts are from The Marine Mammal Center (a non-government body); "respiration is by lungs" is NCERT.
+- op-2020-gs-043-d-1: LISA is still being built; the 2035 launch date and the partners' shares may change.
+- op-2020-gs-044-1-1: the 2017 Guidelines were still cited by the Health Ministry in August 2026; no newer edition was found, but the ICMR site was not searched page by page.
+- op-2020-gs-044-2-1, op-2020-gs-044-3-1: rest on review papers (PMC). The wider meaning of xenotransplantation (cells and tissues as well as organs) is the usual definition; the paper opened says "organs across species" and WHO says "animal products".
+- op-2020-gs-045-1-1: the WHO page used is old (it speaks of 7-type vaccines), but the reason for conjugation has not changed.
+- op-2020-gs-045-1-2: the route of bOPV rests on its name in the PIB note ("Bivalent oral polio vaccine").
+- op-2020-gs-046-a-1: that the CCA is under the electronics ministry is read from the name of the ministry on the CCA's own page.
+- op-2020-gs-046-b-1: the PIB factsheet is of August 2022; the scheme's features were not found changed since.
+- op-2020-gs-046-c-1: HEFA's own page still gives the 90.91 : 9.09 share split; the page is not dated.
+- op-2020-gs-088-1-1: the limit is 10.4 m in theory at sea level (FAO); practical limits are lower, so the stem says "much more than 10 metres".
+- op-2020-gs-088-2-1: a second phase of PM-KUSUM has been planned and its launch could not be confirmed; the pairs use the three components as approved in 2019 and the PIB factsheet of November 2021.
+- Topic labels: op-2020-gs-046-b-1, 046-c-1 and 046-d-1 are filed under economy (agriculture-food, money-banking, industry-infrastructure), because the options they come from are not about technology.

@@ -1,0 +1,29 @@
+# Writer's doubts: 2019, history-culture
+
+- General (all 53): the keys rest on standard textbooks (NCERT old and new, Bipan Chandra, India's Struggle for Independence, Spectrum, Laxmikanth, Satish Chandra, R. S. Sharma, Upinder Singh, Nilakanta Sastri, Basham), read as downloaded text, not on official pages. "General knowledge" below means: not looked up in a source.
+- op-2019-gs-001-1-1: both statements and the link between them rest on one book (NCERT Class VII, older edition).
+- op-2019-gs-004-1-1: that the Portuguese, Dutch and French were the other powers in the trade is general knowledge; the key rests on NCERT Class VIII and Spectrum.
+- op-2019-gs-004-2-1: that the phrase was "already in use" by 1793 and 1833 is my inference from the 1784 Act using it first (Laxmikanth only).
+- op-2019-gs-007-a-1: "single unfortified mound" rests on Upinder Singh only.
+- op-2019-gs-007-c-1: the date of the Sohgaura record is debated (some say pre-Maurya); statement 2 is wrong on any of these dates.
+- op-2019-gs-007-d-1: Upinder Singh's sentence on fortified Kutch sites also names Kuntasi and Bagasra, which she elsewhere puts in or near Saurashtra; I used only Desalpur, Dholavira and Surkotada. No ASI page was opened.
+- op-2019-gs-008-a-1: "Kalaburagi" as the present name of Gulbarga is general knowledge; the river rests on Upinder Singh only.
+- op-2019-gs-009-2-1: the four descriptions rest on Basham only.
+- op-2019-gs-010-a-1: Upinder Singh warns that Gupta fiscal terms are hard to define; hiranya as a cash share is "generally understood", bhoga "may have" meant fruit and firewood.
+- op-2019-gs-011-b-1: Mahoba as capital, and the Alha and Udal story, rest on Satish Chandra only; Upinder Singh gives Khajuraho as the earlier capital (hence "then" in the stem).
+- op-2019-gs-012-1-1: all four statements rest on Satish Chandra only.
+- op-2019-gs-013-1-1: rests on Nilakanta Sastri only; no date for Nimbarka is given because writers differ.
+- op-2019-gs-013-2-1: Satish Chandra uses "tauhid" for the unity of God and created being; other writers call the same idea wahdat al-wujud.
+- op-2019-gs-014-1-1: rests on the 2020-21 NCERT Class X text; this section has been cut from the current edition.
+- op-2019-gs-014-2-1: rests on Gandhi's own account (Autobiography).
+- op-2019-gs-015-2-1: the career facts in the explanation (Advisory Planning Board, minister) rest on the Centre for Law and Policy Research page, which has a wrong date for his time as Finance Minister; the key rests on Laxmikanth.
+- op-2019-gs-016-a-1: Badauni says Bandhogarh (Rewa), the Akbarnama calls the same raja "of Pannah"; both read in Moti Chandra's essay on Sahapedia, not in the chronicles and not on an official site. That the wrong options were other Rajput states is general knowledge.
+- op-2019-gs-016-b-1, 016-c-1, 016-d-1: rest on Satish Chandra only; how much Khusrau himself introduced is debated, so the stem says "is said to have".
+- op-2019-gs-017-c-1: NCERT gives no source for the two titles; the 1621 date of the zebra is from the same chapter.
+- op-2019-gs-051-1-1: rests on the State-wise list in a PIB release of July 2019; no later list was opened. The release spells Tripura's group "Raing" (Reang in the explanation).
+- op-2019-gs-051-2-1: the older name rests on a National Commission for Scheduled Tribes page; the year of the change was not found on an official page, so it is left out. The two PIB lists of criteria word the third one differently ("economic backwardness" in 2019, "subsistence level of economy" in 2018).
+- op-2019-gs-051-3-1: the cost shares are those approved in November 2023. The programme was still being reported on in December 2026 (PIB), but no page on a change of outlay or on an extension was found.
+- op-2019-gs-051-4-1: rests on PIB releases of 2019 and 2020.
+- op-2019-gs-092-a-1: Rajasaurus rests on Paul Sereno's university page and the Lameta facts on a PLoS One paper; no Geological Survey of India page was opened. Filed under geography, geomorphology, for want of a closer topic.
+- op-2019-gs-092-c-1: the reference point is from the ICS notice of June 2018; what a speleothem is, and the notes on lake mud and tree rings, are general knowledge.
+- op-2019-gs-092-d-1: Upinder Singh calls the start of the Holocene "wetter" and, for western India, "warmer and wetter"; Statement II says only "wetter".
