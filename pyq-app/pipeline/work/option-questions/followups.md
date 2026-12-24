@@ -57,3 +57,14 @@
   - Text to correct, keys not affected: op-2024-gs-081-1-1, op-2024-gs-081-2-1, op-2023-gs-080-4-1 (Article 54
     list), UPSC 2024 GS Q71 explanation (freeze "until the first Census taken after 2026"), UPSC 2018 GS Q32
     explanation (Article 54 list), mk-2027-gs-004, mk-2029-gs-035. To check: mk-2028-gs-093 (Delimitation Act).
+
+## After the r5 corrections (24 Dec 2026)
+The out-of-date lines listed above were corrected on 24 Dec 2026 (16 texts; before and after in
+`docs/corrections/2026-12-24.md`). Still to watch:
+- Section 9D of the MMDR Act (State taxes on minerals, in force 22 Aug 2026): news reports say several States are
+  challenging it in the Supreme Court; no stay found on 24 Dec 2026. If it is stayed or struck down, look again at the
+  section 9D lines in the 2025 GS Q89 explanation, mk-2027b-gs-035 and mk-2028-gs-047.
+- 107th Amendment: when the new Delimitation Commission is notified, look again at the 2024 GS Q71 explanation and
+  mk-2028-gs-093.
+- 2024 GS Q71 explanation says all four Commissions were set up "under Delimitation Commission Acts"; the 1972 and 2002
+  laws were called Delimitation Acts. Loose wording, not corrected.
