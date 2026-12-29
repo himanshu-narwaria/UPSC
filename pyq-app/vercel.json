@@ -2,8 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
   "installCommand": "npm install",
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist",
+  "buildCommand": "npm run site",
+  "outputDirectory": "site",
+  "trailingSlash": true,
   "headers": [
     {
       "source": "/(.*)",
@@ -22,7 +23,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-6owj4qKDjBSydDUF6DDi6kFle9pmHvs04GnTzuLqBkI='; style-src 'self' 'sha256-nDF9OtinCZKo1cR7gaddD3BcYqcp7Zr88BL7imzEOSw='; img-src 'self' data:; font-src 'self'; connect-src 'self' https://YOUR-PROJECT.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-6owj4qKDjBSydDUF6DDi6kFle9pmHvs04GnTzuLqBkI=' 'sha256-X7rKvklWmd7gKN7R7LoCtIYwSYyzsXuja3JmOjouzCU=' 'sha256-MLf71gvvWCaogkJ68srFEmA9QMvHoGpvlXswxUekS4w=' 'sha256-Gwi7UMEVFXOyZ+Ylo+s9d+VLqc/UFXJdPNUPA0sWDzo='; style-src 'self' 'sha256-nDF9OtinCZKo1cR7gaddD3BcYqcp7Zr88BL7imzEOSw=' 'sha256-PUzQIp8TRPxu3JK7dVAJgFLZJjy0hxIdD43Oaego+Cc=' 'sha256-r9QPSxsjZhmck18PIpwM7lM0joWzwLZxTYSC8rdE6fw='; img-src 'self' data:; font-src 'self'; connect-src 'self' https://YOUR-PROJECT.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
         }
       ]
     },

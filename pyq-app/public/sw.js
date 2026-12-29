@@ -19,6 +19,14 @@ const APP = APP_PREFIX + VERSION
 // Scanned pages, figures and the mock papers are kept as they are opened. They outlive app versions:
 // SCANS_VERSION is a hash of those files alone, so this cache is only replaced when one has actually changed.
 const SCANS = SCANS_PREFIX + SCANS_VERSION
+// On the website this app is one of several (start/build.mjs): the folder's own page is the start page, where a
+// subject is chosen, and this app is pyq.html beside it. Both belong to the build and are kept with it.
+const PAGES = ['', 'index.html', 'pyq.html']
+// The other subjects, economy/ and polity/, are apps of their own and are kept once opened, like the scans.
+// SUBJECTS_VERSION is a hash of their files, so a new version of one of them is fetched afresh.
+const SUBJECTS_VERSION = '__SUBJECTS__'
+const SUBJECTS_PREFIX = 'pyq-subjects-'
+const SUBJECTS = SUBJECTS_PREFIX + SUBJECTS_VERSION
 // The page is kept under the address it is opened at (the folder itself, not index.html: some hosts redirect one
 // to the other, and a browser will not open a page from an answer that was a redirect).
 const SCOPE = self.registration.scope
@@ -47,7 +55,8 @@ async function dropOldBuilds() {
   // a newer worker on its way in is filling its own cache: leave everything to it
   if (self.registration.installing || self.registration.waiting) return
   const keys = await caches.keys()
-  await Promise.all(keys.filter((k) => k.startsWith(APP_PREFIX) && k !== APP).map((k) => caches.delete(k)))
+  const old = (k) => (k.startsWith(APP_PREFIX) && k !== APP) || (k.startsWith(SUBJECTS_PREFIX) && k !== SUBJECTS)
+  await Promise.all(keys.filter(old).map((k) => caches.delete(k)))
 }
 
 // When a scan has been changed the scans cache gets a new name. Move what this device had kept into it,
@@ -90,24 +99,24 @@ function tidy(event) {
   event.waitUntil(tidying)
 }
 
-// The app and the question banks: this build's kept copy, at once.
-async function fromBuild(event, isPage) {
+// The app and the question banks: this build's kept copy, at once. For a page, `page` is the address it is kept under.
+async function fromBuild(event, page) {
   const { request } = event
   const cache = await caches.open(APP)
-  const hit = await cache.match(isPage ? SCOPE : request, { ignoreSearch: true })
+  const hit = await cache.match(page ?? request, { ignoreSearch: true })
   // (a kept answer that was itself a redirect cannot open a page: hand over its content as a plain answer)
-  if (hit) return isPage && hit.redirected ? new Response(hit.body, { status: hit.status, statusText: hit.statusText, headers: hit.headers }) : hit
+  if (hit) return page && hit.redirected ? new Response(hit.body, { status: hit.status, statusText: hit.statusText, headers: hit.headers }) : hit
   // Not in this build's cache: either a file of the previous build that an app still open is asking for, or
   // the browser has cleared the cache. Any kept copy will do, then the network.
   const other = await caches.match(request, { ignoreSearch: true })
   if (other) return other
   // the page itself is missing, so the cache is gone: fill it again alongside
-  if (isPage) event.waitUntil(keepBuild().catch(() => {}))
+  if (page) event.waitUntil(keepBuild().catch(() => {}))
   return fetch(request)
 }
 
-async function scan(request) {
-  const cache = await caches.open(SCANS)
+async function onceOpened(request, name) {
+  const cache = await caches.open(name)
   const hit = await cache.match(request)
   if (hit) return hit
   try {
@@ -126,21 +135,23 @@ self.addEventListener('fetch', (event) => {
   const { request } = event
   if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return
   const path = request.url.slice(SCOPE.length).replace(/[?#].*$/, '')
-  if (request.mode === 'navigate') {
+  if (/^(economy|polity)\//.test(path)) {
+    event.respondWith(onceOpened(request, SUBJECTS))
+  } else if (request.mode === 'navigate') {
     // a mock paper (mock-papers/, a page of its own) is kept as it is opened, like a scan: its script, styles
     // and fonts come through the branch below, so a paper opened once opens again with no connection
     if (path.startsWith('mock-papers/')) {
-      event.respondWith(scan(request))
+      event.respondWith(onceOpened(request, SCANS))
       return
     }
-    if (path !== '' && path !== 'index.html') return
-    event.respondWith(fromBuild(event, true))
+    if (!PAGES.includes(path)) return
+    event.respondWith(fromBuild(event, path === 'pyq.html' ? SCOPE + path : SCOPE))
     // the app is being opened afresh from this build, so nothing needs the previous build's files any more
     tidy(event)
   } else if (/^(pages|figures|mock-papers)\//.test(path)) {
-    event.respondWith(scan(request))
-  } else if (/^(assets|data|icons)\//.test(path) || path === 'manifest.webmanifest') {
-    event.respondWith(fromBuild(event, false))
+    event.respondWith(onceOpened(request, SCANS))
+  } else if (/^(assets|data|icons|fonts)\//.test(path) || path === 'manifest.webmanifest') {
+    event.respondWith(fromBuild(event))
   }
   // anything else (this file itself, for one) goes to the network as usual
 })

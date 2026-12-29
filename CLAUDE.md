@@ -53,6 +53,8 @@ Every screen has one `<h1>`; see "Notes for changing the code" in the README (a1
 
 - `pyq-app/src/`: the app (React + TypeScript + Vite). `lib/store.ts` and `lib/optionStore.ts` (progress, on
   `lib/tabStore.ts`), `lib/cloud/` (sign-in and sync), `pages/`, `components/`, `styles.css` and `styles/*.css`.
+- `pyq-app/start/`: the website's start page (choose Prelims PYQ, Economy or Polity) and what puts the website together;
+  `start/subjects/` holds built copies of Economy and Polity: never edit them, see "The website" in the README.
 - `pyq-app/data/`: source data (papers, answers, classification, explanations, statements, concepts,
   option-questions). `public/data/bank.js` and `options-bank.js` are built from it.
 - `pyq-app/pipeline/`: Python build steps and the `*-SPEC.md` rules each data stage follows.
@@ -64,7 +66,7 @@ Every screen has one `<h1>`; see "Notes for changing the code" in the README (a1
 
 ## Checking your work
 
-Run from `pyq-app/`. Always: `npm run build`, `npm test`, `node scripts/open-check.mjs`. Then what fits the change:
+Run from `pyq-app/`. Always: `npm run site` (it builds the app first), `npm test`, `node scripts/open-check.mjs`. Then what fits the change:
 
 | You changed | Also run |
 |---|---|
@@ -75,6 +77,7 @@ Run from `pyq-app/`. Always: `npm run build`, `npm test`, `node scripts/open-che
 | mock papers | `mock-build`, `mock-check` (and `--site`) |
 | Quick solve cards or card screen | `pipeline/quick_check.py <year>-gs <year>-csat`, `quick-check` |
 | service worker, loading | `offline-check`, `r3-phone-check` |
+| start page, Economy or Polity | `node start/check.mjs` (and with the live address after a push) |
 
 (`node scripts/<name>.mjs`.) Look at the screenshots the checks save before calling UI work done. Browser
 scripts must answer the app's `window.confirm` prompts. `r3-data-check`'s three-tabs test can fail under load;

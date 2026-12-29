@@ -1,7 +1,7 @@
 // Opens the deployed app and walks a few screens. Usage: node scripts/live-check.mjs [url]
 import { chromium } from 'playwright-core'
 
-const URL_ = process.argv[2] ?? 'https://upsc-prelims-pyq-fawn.vercel.app/'
+const URL_ = process.argv[2] ?? 'https://upsc-ochre-delta.vercel.app/pyq.html'
 const b = await chromium.launch({ channel: 'chrome', headless: true })
 const page = await (await b.newContext({ viewport: { width: 390, height: 844 } })).newPage()
 page.setDefaultTimeout(45000)

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121211" />
+    <meta name="apple-mobile-web-app-title" content="Prelims PYQ" />
+    <title>UPSC Practice: Prelims PYQ, Economy and Polity</title>
+    <meta name="description" content="Practice for UPSC Prelims: every GS and CSAT question since 2016, and new ones on Economy and Polity, with explanations, revision and mocks." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b6b4a'/%3E%3Cpath d='M9 16.500l5 5 9-11' fill='none' stroke='%23fff' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <!-- The style and script below are allowed by hash in vercel.json's Content-Security-Policy: after changing
+         either, run "npm run site", which stops and prints the new value to paste there. -->
+    <script>
+      ;(function () {
+        // Prelims PYQ used to be at this address. Links saved then, such as /#/revision, still open the same screen.
+        if (/^#\/./.test(location.hash)) return location.replace('pyq.html' + location.hash)
+        // light or dark, when one of them was chosen in Prelims PYQ
+        try {
+          var theme = localStorage.getItem('pyq-theme')
+          if (theme === 'light' || theme === 'dark') {
+            document.documentElement.setAttribute('data-theme', theme)
+            var bars = document.querySelectorAll('meta[name="theme-color"]')
+            for (var i = 0; i < bars.length; i++) bars[i].setAttribute('content', theme === 'dark' ? '#121211' : '#ffffff')
+          }
+        } catch (e) {}
+        // browsers refuse the install file for a page opened straight from a folder, so do not ask for it there
+        if (location.protocol === 'file:') document.head.removeChild(document.querySelector('link[rel="manifest"]'))
+      })()
+    </script>
+    <style>
+      @font-face { font-family: 'Lexend'; font-weight: 100 900; font-display: swap; src: url('fonts/lexend.woff2') format('woff2'); }
+      @font-face { font-family: 'Atkinson Hyperlegible Next'; font-weight: 200 800; font-display: swap; src: url('fonts/atkinson-hyperlegible-next.woff2') format('woff2'); }
+      :root {
+        color-scheme: light;
+        --bg: #ffffff; --surface: #ffffff; --ink: #1d1d1b; --muted: #6b6a64; --edge: #cfcdc5;
+        --accent: #1b6b4a; --accent-ink: #ffffff; --focus: #2a78d6; --shadow: 0 6px 20px rgba(0, 0, 0, 0.09);
+        --head: 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        --body: 'Atkinson Hyperlegible Next', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme='light']) {
+          color-scheme: dark;
+          --bg: #121211; --surface: #1b1b19; --ink: #eeede8; --muted: #96948b; --edge: #46453f;
+          --accent: #6fc29f; --accent-ink: #0c1a14; --focus: #7db3f0; --shadow: none;
+        }
+      }
+      :root[data-theme='dark'] {
+        color-scheme: dark;
+        --bg: #121211; --surface: #1b1b19; --ink: #eeede8; --muted: #96948b; --edge: #46453f;
+        --accent: #6fc29f; --accent-ink: #0c1a14; --focus: #7db3f0; --shadow: none;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.55 var(--body); }
+      main { max-width: 1120px; margin: 0 auto; padding: 20px 16px 28px; }
+      .name { margin: 0 0 4px; color: var(--muted); font: 600 0.95rem/1.3 var(--head); }
+      h1 { margin: 0 0 16px; font: 700 clamp(1.3rem, 6vw, 2.1rem)/1.2 var(--head); letter-spacing: -0.02em; }
+      ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+      li { display: flex; }
+      .subject { flex: 1; display: flex; flex-direction: column; padding: 14px 16px; border: 1px solid var(--edge); border-radius: 16px; background: var(--surface); color: inherit; text-decoration: none; transition: border-color 0.12s, box-shadow 0.15s; }
+      .subject:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+      .subject:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+      .top { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+      .subject svg { flex: none; width: 40px; height: 40px; }
+      .subject rect { fill: var(--accent); }
+      .subject path { fill: none; stroke: var(--accent-ink); stroke-linecap: round; stroke-linejoin: round; }
+      h2 { margin: 0; font: 700 1.35rem/1.2 var(--head); letter-spacing: -0.015em; }
+      .subject p { margin: 0 0 4px; line-height: 1.4; }
+      .subject .has { color: var(--muted); font-size: 0.97rem; }
+      .go { display: none; align-self: flex-start; margin-top: auto; padding: 12px 20px; border-radius: 12px; background: var(--accent); color: var(--accent-ink); font: 600 1rem/1.25 var(--head); }
+      .arrow { margin-left: auto; color: var(--accent); font: 600 1.4rem/1 var(--head); }
+      .kept { margin: 16px 0 0; color: var(--muted); font-size: 0.97rem; }
+      @media (min-width: 700px) {
+        main { padding-top: 12vh; }
+        h1 { margin-bottom: 26px; }
+        ul { gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+        .subject { padding: 24px; }
+        .top { margin-bottom: 14px; }
+        .subject svg { width: 44px; height: 44px; }
+        .subject p { margin-bottom: 10px; }
+        .subject .has { margin-bottom: 20px; }
+        .go { display: block; }
+        .arrow { display: none; }
+      }
+      @media (prefers-reduced-motion: reduce) { .subject { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="name">UPSC Practice</p>
+      <h1>What do you want to study?</h1>
+      <!-- what stands in double braces, start/build.mjs fills in from the question banks -->
+      <ul>
+        <li>
+          <a class="subject" href="pyq.html">
+            <div class="top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" /><path stroke-width="3.2" d="M9 16.5l5 5 9-11" /></svg><h2>Prelims PYQ</h2><span class="arrow" aria-hidden="true">→</span></div>
+            <p>Every GS and CSAT question from 2016 to 2026, all subjects together.</p>
+            <p class="has">{{pyq.upsc}} UPSC questions and {{pyq.new}} new ones made from their options, with full mocks.</p>
+            <span class="go">Open Prelims PYQ</span>
+          </a>
+        </li>
+        <li>
+          <a class="subject" href="economy/index.html">
+            <div class="top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" /><path stroke-width="3.2" d="M8 22v-5M13.3 22V13M18.7 22v-7M24 22V9" /></svg><h2>Economy</h2><span class="arrow" aria-hidden="true">→</span></div>
+            <p>Banking, budget and tax, trade, farming and industry, infrastructure, social sector.</p>
+            <p class="has">{{economy.upsc}} UPSC questions and {{economy.new}} new ones, with timed tests.</p>
+            <span class="go">Open Economy</span>
+          </a>
+        </li>
+        <li>
+          <a class="subject" href="polity/index.html">
+            <div class="top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" /><path stroke-width="2.4" d="M7.500 13.500L16 8l8.500 5.500zM10.500 17v4.500M16 17v4.500M21.500 17v4.500M7.500 25h17" /></svg><h2>Polity</h2><span class="arrow" aria-hidden="true">→</span></div>
+            <p>Constitution, rights, Centre and States, Parliament, courts, elections, laws.</p>
+            <p class="has">{{polity.upsc}} UPSC questions and {{polity.new}} new ones, with notes, memory cards and timed tests.</p>
+            <span class="go">Open Polity</span>
+          </a>
+        </li>
+      </ul>
+      <p class="kept">Your progress in each one is kept in this browser.</p>
+    </main>
+  </body>
+</html>

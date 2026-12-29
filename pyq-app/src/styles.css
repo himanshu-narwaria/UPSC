@@ -3835,3 +3835,38 @@ textarea {
   white-space: normal;
   text-align: left;
 }
+
+/* back to the website's start page: in the top bar on a wide screen, above Today on a phone */
+.to-start {
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font: 600 var(--fs-sm)/1.2 var(--head);
+  text-decoration: none;
+  white-space: pre;
+}
+.to-start:hover {
+  text-decoration: underline;
+}
+main > .to-start {
+  display: inline-flex;
+  padding: 0 16px;
+}
+main > .to-start + .page {
+  padding-top: 2px;
+}
+.nav > .to-start {
+  display: none;
+}
+@media (min-width: 940px) {
+  main > .to-start {
+    display: none;
+  }
+  main > .to-start + .page {
+    padding-top: 28px;
+  }
+  .nav > .to-start {
+    display: flex;
+    margin-left: auto;
+  }
+}

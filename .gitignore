@@ -4,8 +4,9 @@ node_modules/
 __pycache__/
 *.pyc
 
-# build output: `npm run build` in pyq-app makes dist/ again
+# build output: `npm run site` in pyq-app makes both again
 pyq-app/dist/
+pyq-app/site/
 
 # scratch work: screenshots, test output, page renders, zoomed crops and backups
 pyq-app/pipeline/work/tmp/

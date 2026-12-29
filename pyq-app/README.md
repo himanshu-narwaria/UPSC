@@ -7,7 +7,8 @@ A practice app for the UPSC Civil Services Prelims past papers from 2016 to 2026
 
 **On this laptop:** double-click **`Open Prelims PYQ.html`** in this folder. It opens in your
 browser; no command and no server are needed. (Double-clicking `index.html` works too: it forwards
-to the same place.)
+to the same place.) **`Open UPSC Practice.html`** opens the website's start page instead, where you choose between
+Prelims PYQ, Economy and Polity; your progress is the same either way.
 
 **On your phone:** double-click **`Use on phone.bat`**, keep its window open, and on a phone that is
 on the same Wi-Fi open the "Network" address it prints (for example `http://192.168.1.20:4173`). The
@@ -68,7 +69,8 @@ on each device and stay with it. Clearing the browser's site data deletes it, so
 
 ```sh
 npm install        # first time only
-npm run build      # rebuilds dist/, which is what the two files above open (and what the hosted site serves)
+npm run build      # rebuilds dist/, which is what `Open Prelims PYQ.html` opens
+npm run site       # the same, and then site/: the whole website with its start page (what the hosted site serves)
 ```
 
 `npm run dev` runs a live-reloading version at http://localhost:5173 for development.
@@ -480,12 +482,34 @@ is opened it is the new build. So a deploy reaches each device on the second ope
 Scanned pages and figures are kept as they are opened, in a cache named after a hash of the scans alone. It
 survives app updates. When a scan is changed, the scans a device had kept are checked with the server one
 by one: unchanged ones cost a short "not modified" answer, changed ones are downloaded again. The mock papers
-(`mock-papers/`) are kept the same way, in the same cache, and are part of that hash.
+(`mock-papers/`) are kept the same way, in the same cache, and are part of that hash. So are Economy and Polity, in a
+cache of their own: each opens without a connection once it has been opened with one.
+
+### The website: start page, Economy and Polity
+
+The website opens with a page that asks what to study: Prelims PYQ, Economy or Polity. `npm run site` puts it together in
+`site/` (`start/build.mjs`):
+
+| Address | What it is | Where it comes from |
+|---|---|---|
+| `/` | the start page | `start/index.html`; its numbers are counted from the question banks |
+| `/pyq.html` | this app; its other files stay at `/assets`, `/data`, `/pages` and so on, as before the start page | `dist/` |
+| `/economy/`, `/polity/` | two apps of their own, with their own progress | `start/subjects/`, built files only |
+
+- Links from before (`/#/revision`) are sent on to the same screen in `pyq.html`.
+- The build writes `<meta name="start-page">` into each app's page; only then does the app show its way back.
+- **To update Economy or Polity:** change them in their own folders (`Economy-PYQ` and `Polity-UPSC`, next to this repository;
+  on GitHub both are in `himanshu-narwaria/Economy-PYQ`), run `npm run site` in `Economy-PYQ/economy-app`, then here
+  `node start/copy-subjects.mjs` and `npm run site`. If the page's inline script changed, the build stops and prints the
+  hash to add to `vercel.json`.
+- **Check:** `node start/check.mjs` uses the finished website like a student, also with no connection. With an address after
+  it, it checks the one online.
 
 ### Hosting on Vercel
 
 `vercel.json` sets:
 
+- the build: `npm run site`, served from `site/`.
 - caching: `/assets/*` (hashed names) for a year, immutable; `/data/*` and `sw.js` checked with the server
   on every use; `/pages/*` and `/figures/*` for a day, then refreshed in the background for up to a week.
 - security headers on every response: `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`,

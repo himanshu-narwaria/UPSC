@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="start-page" content="../index.html" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- the browser bar matches the page in both themes; the script below pins it when a theme is chosen in the app -->
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121211" />
+    <title>Economy Practice</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b6b4a'/%3E%3Cpath d='M8 22v-5M13.300 22V13M18.700 22v-7M24 22V9' fill='none' stroke='%23fff' stroke-width='3.200' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <!-- The loading screen's own few rules, so it can show before the app's stylesheet arrives. -->
+    <style>html{--boot-bg:#fff;--boot-ink:#1d1d1b;--boot-muted:#6b6a64;--boot-accent:#1b6b4a;--boot-on-accent:#fff;--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;background:var(--boot-bg);color:var(--boot-ink)}@media (prefers-color-scheme:dark){html:not([data-theme=light]){--boot-bg:#121211;--boot-ink:#eeede8;--boot-muted:#96948b;--boot-accent:#6fc29f;--boot-on-accent:#0c1a14;--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}}html[data-theme=dark]{--boot-bg:#121211;--boot-ink:#eeede8;--boot-muted:#96948b;--boot-accent:#6fc29f;--boot-on-accent:#0c1a14;--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}body{margin:0}#boot{box-sizing:border-box;text-align:center;min-height:72vh;color:var(--boot-muted);flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:40px 24px;font:16.5px/1.55 Atkinson Hyperlegible Next,system-ui,-apple-system,Segoe UI,sans-serif;display:flex}.boot-name{color:var(--boot-ink);letter-spacing:-.015em;margin:0;font:600 1.5rem/1.2 Lexend,system-ui,-apple-system,Segoe UI,sans-serif}.boot-msg,.boot-detail{max-width:34em;margin:0}.boot-msg strong{color:var(--boot-ink);margin-bottom:6px;display:block}.boot-detail{overflow-wrap:anywhere;font-size:.8rem}.boot-retry{background:var(--boot-accent);min-height:44px;color:var(--boot-on-accent);cursor:pointer;border:0;border-radius:12px;margin-top:8px;padding:10px 22px;font:600 1rem/1.2 Lexend,system-ui,-apple-system,Segoe UI,sans-serif}.boot-retry:focus-visible{outline-offset:2px;outline:2px solid #2a78d6}</style>
+    <script>
+      // Runs before anything is drawn: the chosen theme, and the loading screen's three controls, which the
+      // app calls (src/lib/boot.ts). Plain old JavaScript on purpose: it must run on any phone.
+      ;(function () {
+        var doc = document
+        var finished = false
+
+        // with no argument: the saved choice; the app passes the new choice when the student changes it
+        function theme(t) {
+          if (t === undefined) {
+            try {
+              t = localStorage.getItem('eco-theme')
+            } catch (e) {}
+          }
+          var chosen = t === 'light' || t === 'dark'
+          if (chosen) doc.documentElement.setAttribute('data-theme', t)
+          else doc.documentElement.removeAttribute('data-theme')
+          var metas = doc.querySelectorAll('meta[name="theme-color"]')
+          for (var i = 0; i < metas.length; i++) {
+            var m = metas[i]
+            if (!m.getAttribute('data-media')) m.setAttribute('data-media', m.getAttribute('media') || '')
+            var forDark = /dark/.test(m.getAttribute('data-media'))
+            if (chosen) {
+              m.removeAttribute('media')
+              m.setAttribute('content', t === 'dark' ? '#121211' : '#ffffff')
+            } else {
+              m.setAttribute('media', m.getAttribute('data-media'))
+              m.setAttribute('content', forDark ? '#121211' : '#ffffff')
+            }
+          }
+        }
+
+        function el(tag, cls, text) {
+          var n = doc.createElement(tag)
+          if (cls) n.className = cls
+          if (text) n.textContent = text
+          return n
+        }
+
+        // the app, or part of it, did not arrive
+        function fail(detail) {
+          var box = doc.getElementById('boot')
+          if (finished || !box || box.getAttribute('data-failed')) return
+          box.setAttribute('data-failed', '1')
+          var msg = doc.getElementById('boot-msg')
+          msg.textContent = ''
+          msg.appendChild(el('strong', '', 'The app could not be loaded.'))
+          var help = location.protocol === 'file:' ? 'Open the file “Open Economy Practice.html” in the Economy-PYQ folder.' : 'Check your internet connection, then try again.'
+          msg.appendChild(doc.createTextNode(help + ' Your answers are safe: they are kept in this browser.'))
+          var retry = el('button', 'boot-retry', 'Try again')
+          retry.type = 'button'
+          retry.onclick = function () {
+            location.reload()
+          }
+          box.appendChild(retry)
+          if (detail) box.appendChild(el('p', 'boot-detail', String(detail)))
+        }
+
+        // the app has drawn its first screen
+        function done() {
+          var box = doc.getElementById('boot')
+          if (box && box.getAttribute('data-failed')) {
+            // it started although a file is missing (its stylesheet, say), so it is not fit to use: this
+            // screen stays, and the bare app stays out of sight
+            doc.getElementById('root').style.display = 'none'
+            return
+          }
+          finished = true
+          removeEventListener('error', missed, true)
+          if (box) box.parentNode.removeChild(box)
+        }
+
+        // one of the files the page needs did not load: the bank, the app's script or its stylesheet
+        // (the dev page's module script is not one of them)
+        function missed(e) {
+          var t = e.target
+          if (!t || !t.tagName) return
+          var file = t.tagName === 'SCRIPT' && t.type !== 'module' ? t.src : t.tagName === 'LINK' && t.rel === 'stylesheet' ? t.href : ''
+          if (file) fail('Missing file: ' + file.replace(/^.*\//, ''))
+        }
+
+        theme()
+        addEventListener('error', missed, true)
+        window.__ecoBoot = { done: done, fail: fail, theme: theme }
+      })()
+    </script>
+    <!-- the question bank; must stay above the app script, which the build adds at the end of <head> -->
+    <script defer src="./data/bank.js"></script>
+    <script defer src="./assets/index-BXI6LJw_.js"></script>
+  </head>
+  <body>
+    <!-- Shown at once, while the question bank and the app load. The app removes it when its first screen is up. -->
+    <div id="boot" class="boot" role="status">
+      <p class="boot-name">Economy Practice</p>
+      <p class="boot-msg" id="boot-msg">Loading the questions…</p>
+    </div>
+    <link rel="stylesheet" href="./assets/style-USbfhg5i.css">
+    <div id="root"></div>
+    <noscript>Economy Practice needs JavaScript to run.</noscript>
+    <!-- Opened without the dev server (double-click), the source below cannot load, so go to the built app
+         instead. The build replaces this tag, so there is no loop. -->
+  </body>
+</html>

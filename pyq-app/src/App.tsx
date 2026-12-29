@@ -60,6 +60,19 @@ function screenName(pathname: string, subjectName: (id: string) => string | unde
  */
 const NO_HEADING = new Set<string>()
 
+/** The page where a subject is chosen. Only the website has one: its build (start/build.mjs) writes the address into the page. */
+const startPage = document.querySelector<HTMLMetaElement>('meta[name="start-page"]')?.content
+
+/** Back to that page: in the top bar on a wide screen, above Today on a phone. */
+function StartLink() {
+  if (!startPage) return null
+  return (
+    <a className="to-start" href={startPage}>
+      <span aria-hidden="true">← </span>Start page
+    </a>
+  )
+}
+
 function Shell() {
   const { pathname } = useLocation()
   const bank = useBank()
@@ -112,8 +125,10 @@ function Shell() {
             </NavLink>
           ))}
         </div>
+        <StartLink />
       </nav>
       <main id="main" ref={main}>
+        {pathname === '/' && <StartLink />}
         {NO_HEADING.has(pathname) && <h1 className="sr-only">{screenName(pathname, () => undefined)}</h1>}
         <ErrorBoundary resetKey={pathname}>
         <Routes>
