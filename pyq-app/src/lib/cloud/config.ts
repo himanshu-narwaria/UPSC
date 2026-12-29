@@ -20,15 +20,17 @@ const WRITTEN: { url: string; anonKey: string; turnstileSiteKey: string; siteUrl
   siteUrl: '',
 }
 
-/** A value given when the app is built instead (an environment variable, e.g. in the host's settings). */
-const built = (name: string): string => (import.meta.env as Record<string, string | undefined>)[name] ?? ''
-
-/** What is written above, or else the build variable of that name (the checks in scripts/r3-sync-check.mjs use those). */
+/**
+ * What is written above, or else a value given when the app is built (an environment variable, e.g. in the host's
+ * settings; the checks in scripts/r3-sync-check.mjs use those).
+ * Spell each variable out in full: with a computed name, `import.meta.env[name]`, the build puts every VITE_ variable
+ * into the public script, and Vercel sets some that hold the author's name and the commit message.
+ */
 export const CLOUD_CONFIG = {
-  url: WRITTEN.url || built('VITE_PYQ_SUPABASE_URL'),
-  anonKey: WRITTEN.anonKey || built('VITE_PYQ_SUPABASE_ANON_KEY'),
-  turnstileSiteKey: WRITTEN.turnstileSiteKey || built('VITE_PYQ_TURNSTILE_SITE_KEY'),
-  siteUrl: WRITTEN.siteUrl || built('VITE_PYQ_SITE_URL'),
+  url: WRITTEN.url || (import.meta.env.VITE_PYQ_SUPABASE_URL ?? ''),
+  anonKey: WRITTEN.anonKey || (import.meta.env.VITE_PYQ_SUPABASE_ANON_KEY ?? ''),
+  turnstileSiteKey: WRITTEN.turnstileSiteKey || (import.meta.env.VITE_PYQ_TURNSTILE_SITE_KEY ?? ''),
+  siteUrl: WRITTEN.siteUrl || (import.meta.env.VITE_PYQ_SITE_URL ?? ''),
 }
 
 /**
